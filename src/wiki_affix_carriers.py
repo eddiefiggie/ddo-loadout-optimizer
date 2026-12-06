@@ -351,7 +351,7 @@ def _rune_rows(path, timestamp, key):
     return indexed
 
 
-def _verify_rune_coordinates(row):
+def _verify_rune_fields(row, observed):
     def evidence(filename, key):
         path = SHARD.with_name(filename)
         return _rune_rows(path, path.stat().st_mtime_ns, key).get(row["url"])
@@ -369,8 +369,12 @@ def _verify_rune_coordinates(row):
         raise ValueError("Changed rune-arm structural identity or placement")
     prefix = [["Maximum Charge Tier", ranks[tier["maximum_charge_tier"]]],
               ["Rune Arm Imbue", fixed["imbue"]], fixed["blast"]]
-    if row["lines"][:3] != prefix:
+    if observed != prefix:
         raise ValueError("Changed printed rune-arm tier, imbue or shot")
+
+
+def _verify_rune_coordinates(row):
+    _verify_rune_fields(row, row["lines"][:3])
     printed = row.get("printed_positions")
     if (not isinstance(printed, list) or any(type(i) is not int for i in printed)
             or printed != [3 + i for i in row["positions"]]):
@@ -502,6 +506,69 @@ def ordered_numeric_carrier(item, receipt, row):
     return prefix + digest, output
 
 
+# Each entry identifies a separately owned effect between the activation and a
+# target grant: printed line, table, effect revision, literal, stored value/type.
+_ACTIVATED_INSERTS = {
+    "Wolf Whistle": [(1, "fixed_ranked_equipment", 527599, "Heightened Awareness 2", "Heightened Awareness", "2", "Insight")],
+    "Epic Wolf Whistle": [(1, "fixed_ranked_equipment", 527601, "Heightened Awareness 4", "Heightened Awareness", "4", "Insight")],
+    "Legendary Wolf Whistle": [(1, "fixed_ranked_equipment", 527603, "Heightened Awareness 6", "Heightened Awareness", "6", "Insight")],
+    "Twisted Talisman": [(1, "fixed_named_effect_families", 206376, "Blood Sacrifice", "Blood Sacrifice", "Blood Sacrifice", "Bool"),
+                        (2, "fixed_equipment_lore", 635639, "Void Lore +10%", "Void Lore", "10", "Equipment")],
+    "The Magic Conch": [(2, "fixed_equipment_lore", 635390, "Sonic Lore +9%", "Sonic Lore", "9", "Equipment")],
+    "Bloodrage Symbiont": [(3, "fixed_sensory_defense", 527640, "Proof Against Poison +6", "Proof Against Poison", "6", "Enhancement")],
+    "Epic Token of the Proven": [(1, "fixed_guard_procs", 697806, "Invisibility Guard", "Invisibility Guard", "Invisibility Guard", "Bool")],
+    "Epic Helm of the Red Dragon": [(2, "fixed_accessory_families", 206374, "Magma Surge Guard", "Magma Surge Guard", "Magma Surge Guard", "Bool")],
+    "Legendary Helm of the Red Dragon": [(2, "fixed_guard_immunities", 632461, "Legendary Magma Surge Guard", "Legendary Magma Surge Guard", "Legendary Magma Surge Guard", "Bool")],
+}
+
+# Retained raw occurrences also identify whether the typed item list contains them.
+_ACTIVATED_RETAINED = {
+    "Noxious Embers": (2, "Efficient Metamagic - Enlarge I", "Efficient Metamagic - Enlarge", "Enhancement", "1", False),
+    "Epic Noxious Embers": (1, "Efficient Metamagic - Enlarge II", "Efficient Metamagic - Enlarge", "Enhancement", "2", False),
+    "Thaarak Bracelet": (2, "DR 3/Lawful", "DR", "Lawful", "3", False),
+    "Bloodrage Symbiont": (2, "DR 5/-", "DR", "-", "5", False),
+    "Epic Token of the Proven": (3, "Lesser Displacement", "Lesser Displacement", "Bool", 1, True),
+    "Legendary Dusk Heart": (1, "Dusk", "Dusk", "Bool", 1, True),
+    "The Magic Conch": (1, "Soundproof", "Soundproof", "Bool", 1, True),
+    "Epic Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
+    "Legendary Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
+}
+
+
+def verified_activation_coordinates(row, grants, tail):
+    name = row["name"]
+    lines = row["lines"]
+    inserted = set()
+    for pos, table, revision, literal, effect, value, bonus in _ACTIVATED_INSERTS.get(name, ()):
+        with SHARD.with_name(table + ".csv").open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["effect"] == effect and r["catalog_name"] == name]
+        fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
+        expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
+                    str(pos), str(revision), value, bonus, "1"]
+        if (len(anchors) != 1 or [anchors[0][field] for field in fields] != expected or lines[pos:pos+1] != [literal]
+                or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed independent {effect} occurrence")
+        inserted.add(pos)
+    retained = _ACTIVATED_RETAINED.get(name)
+    coords = []
+    typed, export = 0, 1
+    for printed in range(1, len(lines)):
+        if printed in inserted:
+            continue
+        if retained and printed == retained[0]:
+            _, literal, stat, bonus, value, in_receipt = retained
+            raw = dict(name=stat, type=bonus, value=value)
+            if (lines[printed] != literal or tail[1:2] != [raw] or tail.count(raw) != 1
+                    or (in_receipt and grants[typed:typed+1] != [[stat, bonus, value]])):
+                raise ValueError(f"{name}: retained {stat} occurrence changed")
+            typed += int(in_receipt)
+        else:
+            coords.append([printed, typed, export])
+            typed += 1
+        export += 1
+    return coords
+
+
 def activated_prefix_carrier(item, receipt, row):
     """The activation occupies printed/export slot zero, outside the typed stat list."""
     name = item["name"]
@@ -510,7 +577,7 @@ def activated_prefix_carrier(item, receipt, row):
     categories = {("Trinket items", "Trinket"): 353097, ("Head items", "Helm"): 206374}
     individual = row.get("source_kind") == "individual item"
     if individual:
-        domains = {("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
+        domains = {("Trinket items", "Trinket"), ("Head items", "Helm"), ("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
                    ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
                    ("Waist items", "Belt"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
                    ("Quarterstaffs", "Weapon"), ("Clubs", "Weapon"), ("Back items", "Cloak"), ("Orbs", "Offhand")}
@@ -639,6 +706,8 @@ def activated_prefix_carrier(item, receipt, row):
         if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[printed] != effect
                 or any(a["name"] == effect for a in tail)):
             raise ValueError(f"{name}: changed independent {effect} occurrence")
+    if name in _ACTIVATED_INSERTS or name in _ACTIVATED_RETAINED:
+        expected_coords = verified_activation_coordinates(row, grants, tail)
     if not coords or coords != expected_coords or coords[-1][1] >= len(grants):
         raise ValueError(f"{name}: incorrect activation coordinates")
     output = list(tail)
@@ -652,7 +721,16 @@ def activated_prefix_carrier(item, receipt, row):
                        ("Universal Spell Lore", "Exceptional", 5, "Exceptional Universal Spell Lore +5%")
                     or name == "Perfected Helm of the Red Dragon" and (stat, bonus, value, lines[printed]) ==
                        ("Armor-Piercing", "Insight", 11, "Insightful Armor-Piercing 11%")
-                    or name == "Mindfury Symbiont" and stat in ("Constitution", "Fortitude Save")
+                    or name == "Legendary Severed Tentacle" and (stat, bonus, value, lines[printed]) ==
+                       ("Doublestrike", "Quality", 3, "Quality Doublestrike 3%")
+                    # The Spelllore template ruling (#884) explicitly resolves this base rank to 3%.
+                    or name == "Noxious Embers" and row["item_revision"] == 633792 and
+                       (stat, bonus, value, lines[printed]) == ("Spell Lore", "Equipment", 3, "Spell Lore III")
+                    or name == "Twisted Talisman" and (stat, bonus, value, lines[printed]) ==
+                       ("False Life", "Profane", 15, "Profane Lifeforce +15")
+                    or name == "Thaarak Bracelet" and (stat, bonus, value, lines[printed]) ==
+                       ("False Life", "Vitality", 20, "Vitality +20")
+                    or (name, stat) in (("Mindfury Symbiont", "Constitution"), ("Mindfury Symbiont", "Fortitude Save"), ("Bloodrage Symbiont", "Constitution"), ("Bloodrage Symbiont", "Will Save"))
                        and bonus == "Penalty" and value == -2 and lines[printed] == f"{stat} -2"
                     or name == "Legendary Ring of Baphomet" and (stat, bonus, value, lines[printed]) ==
                        ("Alignment Absorption", "Enhancement", 22, "Alignment Absorption +22%")
@@ -662,6 +740,403 @@ def activated_prefix_carrier(item, receipt, row):
     payload = [row, signature(name, receipt), len(tail)]
     digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
     return "partial:item:activated:" + digest, output
+
+
+# Already-owned fixed grants in the observed prefix, keyed by the literal line.
+_PASSIVE_FIXED = {
+    "Feat: Mobility": ("fixed_ranked_equipment", 600577, "Feat: Mobility", "1", "Bool"),
+    "Proof Against Poison +8": ("fixed_sensory_defense", 527640, "Proof Against Poison", "8", "Enhancement"),
+    "Legendary Demonic Shield": ("fixed_guard_procs", 509118, "Legendary Demonic Shield", "Legendary Demonic Shield", "Bool"),
+    "Demonic Shield": ("fixed_wards_lore", 352754, "Demonic Shield", "1", "Bool"),
+    "Life Shield": ("fixed_category_procs", 699587, "Life Shield", "Life Shield", "Bool"),
+    "Hallowed +13": ("fixed_wards_lore", 408649, "Hallowed", "13", "Enhancement"),
+    "Overwhelming Incineration": ("fixed_category_procs", 670928, "Overwhelming Incineration", "Overwhelming Incineration", "Bool"),
+    "Suppress Madness": ("fixed_named_effect_families", 353097, "Suppress Madness", "Suppress Madness", "Bool"),
+    "Greater Heroism": ("fixed_accessory_families", 206376, "Greater Heroism", "Greater Heroism", "Bool"),
+    "Magical Efficiency 5%": ("fixed_ranked_equipment", 527620, "Magical Efficiency", "5", "Enhancement"),
+    "Deathblock": ("defensive_effects", 695513, "Deathblock", "29", None),
+    "Unstoppable Staggering Blow": ("fixed_accessory_families", 650636, "Unstoppable Staggering Blow", "Unstoppable Staggering Blow", "Bool"),
+    "Armor-Piercing 12%": ("fixed_enhancement_combat", 399204, "Armor-Piercing", "12", "Enhancement"),
+    "Armor-Piercing 20%": ("fixed_enhancement_combat", 399208, "Armor-Piercing", "20", "Enhancement"),
+    "Hallowed +2": ("fixed_wards_lore", 408649, "Hallowed", "2", "Enhancement"),
+    "Stunning +15": ("fixed_enhancement_combat", 395891, "Stunning", "15", "Enhancement"),
+    "Superior Reinforced Fists": ("fixed_accessory_families", 353097, "Superior Reinforced Fists", "Superior Reinforced Fists", "Bool"),
+    "Insightful Spell Lore V": ("fixed_wards_lore", 395131, "Spell Lore", "5", "Insight"),
+    "Healing Lore +12%": ("fixed_wards_lore", 628161, "Healing Lore", "12", "Equipment"),
+    "Hallowed +10": ("fixed_wards_lore", 408649, "Hallowed", "10", "Enhancement"),
+    "Insightful Assassinate +2": ("fixed_vorpal_insight", 508440, "Assassinate", "2", "Insight"),
+    "Insightful Assassinate +8": ("fixed_vorpal_insight", 508440, "Assassinate", "8", "Insight"),
+    "Magical Efficiency 10%": ("fixed_ranked_equipment", 674412, "Magical Efficiency", "10", "Enhancement"),
+    "Pierce Adamantine": ("fixed_accessory_families", 206372, "Pierce Adamantine", "Pierce Adamantine", "Bool"),
+    "Scorching Sun": ("fixed_accessory_families", 206372, "Scorching Sun", "Scorching Sun", "Bool"),
+    "Greater Dispelling Guard": ("fixed_accessory_families", 206372, "Greater Dispelling Guard", "Greater Dispelling Guard", "Bool"),
+}
+
+_PASSIVE_RETAINED = {
+    "+15 Orb Bonus": ("Orb Bonus", "Orb", "+15"),
+    "Lifeblood of the Undead Prince": ("Lifeblood of the Undead Prince", "Bool", 1),
+    "Arcane Augmentation IX": ("Arcane Augmentation", "Untyped", "9"),
+    "Efficient Metamagic - Embolden II": ("Efficient Metamagic - Embolden", "Enhancement", "2"),
+    "Extra Smites 2": ("Smite Evil Charges", "Untyped", "2"),
+    "Shadow Striker": ("Shadow Striker", "Bool", 1),
+}
+
+
+_ORB_SHIELDS = {
+    "Death's Handiwork": (690654, 15, 3),
+    "Legendary Death's Handiwork": (690658, 29, 6),
+    "Increased Potential": (690650, 14, 3),
+    "Epic Increased Potential": (690652, 28, 6),
+}
+_NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25: 649311}
+
+
+# Literal preceding lines at these exact item revisions. Some historical
+# structural entries have no type field. Keep their original representation.
+_ITEM_PREFIXES = {
+    ('Breastplate of the Shining Sun', 708258): {'Efficient Metamagic - Empower Healing II': ('Efficient Metamagic - Empower Healing', 'Enhancement', '2')},
+    ("Templar's Bastion", 708411): {'DR 5/Evil': ('DR', 'Evil', '5')},
+    ("Epic Templar's Bastion", 708417): {'DR 15/Evil': ('DR', 'Evil', '15')},
+    ("Legendary Templar's Bastion", 633060): {'DR 50/Evil': ('DR', 'Evil', '50')},
+    ("Templar's Docent", 635260): {'DR 5/Evil': ('DR', 'Evil', '5')},
+    ("Epic Templar's Docent", 630539): {'DR 15/Evil': ('DR', 'Evil', '15')},
+    ("Legendary Templar's Docent", 633062): {'DR 50/Evil': ('DR', 'Evil', '50')},
+    ('Full Plate of the Defender', 708403): {'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
+    ('Cavalry Plate (level 4)', 717898): {'DR 10/Chaotic': ('DR', 'Chaotic', '10')},
+    ('Cavalry Plate (level 8)', 717897): {'DR 10/Chaotic': ('DR', 'Chaotic', '10')},
+    ('Cavalry Plate (level 12)', 717896): {'DR 10/Chaotic': ('DR', 'Chaotic', '10')},
+    ('Cavalry Plate (level 16)', 717895): {'DR 14/Chaotic': ('DR', 'Chaotic', '14')},
+    ('Epic Cavalry Plate (level 20)', 717894): {'DR 15/Chaotic': ('DR', 'Chaotic', '15')},
+    ('Epic Cavalry Plate (level 24)', 717893): {'DR 20/Chaotic': ('DR', 'Chaotic', '20')},
+    ('Epic Cavalry Plate (level 28)', 717892): {'DR 30/Chaotic': ('DR', 'Chaotic', '30')},
+    ('Legendary Cavalry Plate (level 32)', 718278): {'DR 30/Chaotic': ('DR', 'Chaotic', '30')},
+    ('Legendary Cavalry Plate (level 36)', 715363): {'DR 30/Chaotic': ('DR', 'Chaotic', '30')},
+    ('Epic Full Plate of the Ringleader', 708421): {'DR 15/-': ('DR', '-', '15')},
+    ("Legendary Blademark's Docent", 631834): {'Angelic Grace': ('Angelic Grace', 'Bool', 1)},
+    ('Drow Outrunner Armor', 708474): {'Quality Proof Against Poison +1': ('Proof Against Poison', 'Quality', '1')},
+    ('Legendary Drow Outrunner Armor', 647809): {'Quality Proof Against Poison +2': ('Proof Against Poison', 'Quality', '2')},
+    ('Legendary Infested Chainmail', 644166): {'DR 30/Good': ('DR', 'Good', '30')},
+    ('Legendary Infested Scalemail', 644167): {'DR 30/Good': ('DR', 'Good', '30')},
+    ('Legendary Infested Armor', 632492): {'DR 30/Good': ('DR', 'Good', '30')},
+    ('Epic Infested Armor', 630187): {'DR 15/Good': ('DR', 'Good', '15')},
+    ("Elocator's Habiliment", 708498): {'Displacement — 5 Charges (Recharged/Day:2)': ('Displacement clicky', 'Bool', 1), 'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
+    ("Epic Stinkpelt's Hide", 630478): {'Cloudkill — 2 Charges': ('Cloudkill clicky', 'Bool', 1)},
+    ('Docent of Insight', 629554): {'Quality Armor Bonus +2': ('Armor Class', 'Quality', '2')},
+    ('Epic Docent of Insight', 629993): {'Quality Armor Bonus +4': ('Armor Class', 'Quality', '4')},
+    ("Emissary's Stone", 652062): {'Quality Stunning +1': ('Stunning', 'Quality', '1')},
+    ("Legendary Emissary's Stone", 652063): {'Quality Stunning +3': ('Stunning', 'Quality', '3')},
+    ('Epic Red Dragonscale Docent', 630315): {'Eternal Fire': ('Eternal Fire', 'Bool', 1)},
+    ('Legendary Red Dragonscale Docent', 632733): {'Dripping with Magma': ('Dripping with Magma', 'Bool', 1)},
+    ('Epic Coronach', 699587): {'Coronach': ('Coronach', 'Bool', 1)},
+    ('Knives Eternal', 699631): {'Spike Guard': ('Spike Guard', 'Bool', 1)},
+    ('Necronomicannon', 676775): {'Ghostly': ('Ghostly', 'Bool', 1), 'Trap the Soul': ('Trap the Soul', 'Bool', 1)},
+    ('Legendary Necronomicannon', 722687): {'Ghostly': ('Ghostly', 'Bool', 1), 'Legendary Trap the Soul': ('Legendary Trap the Soul', 'Bool', 1)},
+    ('Machination of Madness', 690653): {'Taint of Chaos': ('Taint of Chaos', 'Bool', 1), 'Rune Arm Charge Rate: 30%': ('Rune Arm Charge Rate', 'Enhancement', '30')},
+    ('Echo of the Wand of Orcus', 714124): {'Legendary Negation': ('Legendary Negation', 'Bool', 1)},
+    ('Spiral, the Voice of the Elements', 654048): {'Elemental Spiral': ('Elemental Spiral', 'Bool', 1)},
+    ("The Inferno's Demands", 690211): {'Keen': ('Keen', 'Bool', 1), 'Fire Vulnerability': ('Fire Vulnerability', 'Bool', 1)},
+    ("The Inferno's Desire", 672490): {'Mind Tear': ('Mind Tear', 'Bool', 1)},
+    ("Lindal's Mighty Belt", 633258): {'Extra Lay on Hands 3': ('Extra Lay on Hands', None, '3'), 'Extra Smites 3': ('Smite Evil Charges', 'Untyped', '3')},
+    ('Tattered Scrolls of the Broken One', 681153): {'Sacred +13': ('Turn Undead', 'Enhancement', '13')},
+    ("Legendary Cloak of the City's Champion", 640703): {'Extra Smites 2': ('Smite Evil Charges', 'Untyped', '2')},
+    ('Page Regalia: Exiled Tactica', 681175): {'Undying +270': ('Undying', 'Enhancement', '270')},
+    ('Entropic Heartstone', 629812): {'Required Trait: Chaotic (UMD: 0)': ('Required Trait: Chaotic (UMD', None, '0'), '+5 Enhancement Bonus': ('Enhancement Bonus (Armor)', 'Enhancement', '+5'), 'Physical Sheltering +19': ('Physical Sheltering', 'Enhancement', '19'), 'Quality Physical Sheltering +4': ('Physical Sheltering', 'Quality', '4')},
+    ('Legendary Entropic Heartstone', 632167): {'Required Trait: Chaotic (UMD: 0)': ('Required Trait: Chaotic (UMD', None, '0'), '+13 Enhancement Bonus': ('Enhancement Bonus (Armor)', 'Enhancement', '+13'), 'Physical Sheltering +33': ('Physical Sheltering', 'Enhancement', '33'), 'Quality Physical Sheltering +8': ('Physical Sheltering', 'Quality', '8')},
+    ('Arcane Shard', 628289): {'Efficient Metamagic - Maximize II': ('Efficient Metamagic - Maximize', 'Enhancement', '2')},
+    ('Creeping Dust Conduit', 689887): {'Power of Creeping Dust +94': ('Power of Creeping Dust', 'Equipment', '94')},
+    ('Legendary Creeping Dust Conduit', 688276): {'Power of Creeping Dust +142': ('Power of Creeping Dust', 'Equipment', '142')},
+    ('Legendary Echo of Wave', 722378): {'Legendary Cerulean Wave': ('Legendary Cerulean Wave', 'Bool', 1)},
+    ('Reflection of Wave', 654939): {'Paragon Cerulean Wave': ('Paragon Cerulean Wave', 'Bool', 1)},
+    ('Staff of the Winter Solstice', 691458): {'Shielded by Moonlight': ('Shielded by Moonlight', 'Bool', 1)},
+    ('Staff of the Demonic Resurrector', 699660): {'Blighted Lore +13%': ('Blighted Lore', 'Equipment', '13')},
+    ('Legendary Staff of the Demonic Resurrector', 700285): {'Blighted Lore +25%': ('Blighted Lore', 'Equipment', '25')},
+    ('Staff of the Summer Solstice', 691457): {"Titania's Warmth": ("Titania's Warmth", 'Bool', 1), 'Purifying Flame Lore +22%': ('Purifying Flame Lore', 'Equipment', '22')},
+    ('Immaculate Globe', 631527): {'Stability': ('Stability', 'Bool', 1)},
+    ('Epic Immaculate Globe', 630184): {'Permanent Efficacy': ('Permanent Efficacy', 'Bool', 1), 'Superior Stability': ('Superior Stability', 'Bool', 1)},
+    ('Legendary Immaculate Globe', 632481): {'Permanent Efficacy': ('Permanent Efficacy', 'Bool', 1), 'Superior Stability': ('Superior Stability', 'Bool', 1)},
+    ('Glasses of the Studious Mage', 685181): {'Efficient Metamagic - Empower I': ('Efficient Metamagic - Empower', 'Enhancement', '1')},
+    ('Legendary Glasses of the Studious Mage', 710245): {'Efficient Metamagic - Empower II': ('Efficient Metamagic - Empower', 'Enhancement', '2')},
+    ('Goggles of Perception', 631182): {'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
+    ("Baphomet's Reign", 700300): {"Legendary Conditioning +15%": ("False Life (%)", "Legendary", "15")},
+    ("Black Pearl Ring", 628574): {"Frozen Depths Lore +22%": ("Frozen Depths Lore", "Equipment", "22")},
+    ("Legendary Deathwarden", 632042): {"Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2")},
+    ("Ring of Thelis", 634268): {"Efficient Metamagic - Empower II": ("Efficient Metamagic - Empower", "Enhancement", "2")},
+    ("Tumbleweed", 635625): {"Attack Bonus +2": ("Accuracy", "Competence", "2")},
+    ("Boots of Blessed Travels", 628666): {"Quality Armor Mastery +2": ("Armor Mastery", "Quality", "2"),
+                                           "Freedom of Movement": ("Freedom of Movement", "Bool", 1)},
+    ("Bugkickers", 685052): {"Enhanced Ki +1": ("Ki", "Untyped", "1"), "Crippling": ("Crippling", "Bool", 1)},
+    ("Legendary Bugkickers", 703079): {"Enhanced Ki +5": ("Ki", "Untyped", "5"), "Crippling": ("Crippling", "Bool", 1)},
+    ("Knife Toed Boots", 631667): {"Thorn Guard +4": ("Thorn Guard", None, "4")},
+    ("Legendary Knife Toed Boots", 632514): {"Thorn Guard +6": ("Thorn Guard", None, "6")},
+    ("Epic Headman's Hood", 630153): {"Blood Rage": ("Blood Rage", "Bool", 1)},
+    ("Helm of the Artblade", 685230): {"Power of Creeping Dust +87": ("Power of Creeping Dust", "Equipment", "87")},
+    ("Legendary Helm of the Artblade", 685368): {"Power of Creeping Dust +156": ("Power of Creeping Dust", "Equipment", "156")},
+    ("Plume of Adherence", 633996): {"Efficient Metamagic - Maximize I": ("Efficient Metamagic - Maximize", "Enhancement", "1")},
+    ("Wallwatch Circlet", 635751): {"Tendon Slice +6": ("Tendon Slice", "Untyped", "6")},
+    ("Legendary Wallwatch Circlet", 633161): {"Tendon Slice +10": ("Tendon Slice", "Untyped", "10")},
+    ("Purple Chiton Pouch", 707336): {"Power in Pact +1": ("Power in Pact", "Enhancement", "1")},
+    ("Legendary Purple Chiton Pouch", 707321): {"Power in Pact +3": ("Power in Pact", "Enhancement", "3")},
+    ("Shard of Xoriat", 634625): {"Summon Xoriat Horror — 3 Charges": ("Summon Xoriat Horror clicky", "Bool", 1)},
+    ("Demogorgon's Reign", 703543): {"Curse Absorption - 10 Charges (Recharged/Day: 10)": ("Curse Absorption clicky", "Bool", 1)},
+    ("Legendary Fragment of a Flayed Mind", 632301): {"Enhanced Ki +4": ("Ki", "Untyped", "4")},
+    ("Legendary Corroded Iron Figurine", 691883): {"Insightful Stunning +6": ("Stunning", "Insight", "6")},
+    ("Adherent's Pendant", 628161): {"Required Class: Paladin (UMD: 0)": ("Required Class: Paladin (UMD", None, "0")},
+    ("Epic Adherent's Pendant", 629817): {"Required Class: Paladin (UMD: 16)": ("Required Class: Paladin (UMD", None, "16")},
+    ("Sign of Xoriat", 634749): {"Required Trait: Chaotic (UMD: 20)": ("Required Trait: Chaotic (UMD", None, "20"),
+                                 "Shout — 3 Charges": ("Shout clicky", "Bool", 1)},
+    ("Conduit of the Soul", 629110): {"Lesser Divine Augmentation IX": ("Lesser Divine Augmentation", None, "9")},
+    ("Legendary Conduit of the Soul", 631977): {"Divine Augmentation IX": ("Divine Augmentation", "Untyped", "9")},
+    ("Elder's Focus", 629716): {"Efficient Metamagic - Extend I": ("Efficient Metamagic - Extend", "Enhancement", "1")},
+    ("Chains of Yeenoghu", 699244): {"Blood Rage": ("Blood Rage", "Bool", 1)},
+    ("Epic Locus of Vol", 693990): {label: (label, "Bool", 1) for label in ("Taint of Evil", "Fearsome", "Blood Rage", "Manslayer")},
+}
+
+
+_WEAPON_PREFIX = {
+    714124: (35, 16), 654048: (28, 15), 690211: (29, 15), 672490: (29, 15),
+    628289: (15, 5), 689887: (15, 5), 688276: (29, 15), 722378: (29, 15),
+    700285: (35, 16), 645956: (30, 15), 654939: (29, 15), 699660: (11, 5),
+    691457: (29, 15), 691458: (29, 15),
+}
+_ZERO_SHIELD_ORBS = {630184, 700642, 700643, 631527, 632481}
+_FALSE_LIFE_RANKS = {"Lesser False Life": 5, "Greater False Life": 30, "Superior False Life": 40}
+
+
+def shadow_retained_prefix(row, grants):
+    """The activation has its own owner. The historical carrier spells Lore as its rank."""
+    ml, name = row["ml"], row["name"]
+    kind = {"Docents": "Docent", "Cloth armor": "Robe"}[row["type"]]
+    charges, roman, rank, false_life = {12: (2, "IV", 4, "Improved False Life"),
+                                      16: (3, "V", 5, "Greater False Life"),
+                                      20: (5, "VI", 6, "Superior False Life"),
+                                      24: (5, "VI", 6, "Superior False Life")}[ml]
+    expected_name = f"{'Epic ' if ml >= 20 else ''}{kind} of Shadow (level {ml})"
+    activation = f"Nightshield — {charges} Charges" + (" (Recharged/Day:3)" if ml == 16 else "")
+    with SHARD.with_name("fixed_activated_effects.csv").open(newline="") as stream:
+        anchors = [a for a in csv.DictReader(stream) if a["item_path"] == row["url"]]
+    fields = ("catalog_name", "item_revision", "ml", "category", "slot", "effect", "printed",
+              "uses_per_day", "position", "copies")
+    expected = (name, str(row["item_revision"]), str(ml),row["type"], "Armor", "Nightshield clicky",
+                "Nightshield", str(charges), "0", "1")
+    path = SHARD.with_name("roman_element_lore.json")
+    entry = dict(stat="Void Lore", numeral=roman, **{"from": str(rank), "to": str(rank+10)},
+                 category=f"Category:Void Lore {roman} items")
+    if (name != expected_name or row["url"] != "/page/Item:" + name.replace(" ", "_")
+            or row.get("effect_revision") != 718160 or row["lines"][0] != activation
+            or row["lines"][2:4] != [f"Void Lore {roman}", false_life]
+            or len(anchors) != 1 or tuple(anchors[0][k] for k in fields) != expected
+            or _lore_members(path, path.stat().st_mtime_ns).get(name) != [entry]
+            or grants[1:2] != [["Negative Lore", "Equipment", rank+10]]):
+        raise ValueError(f"{name}: changed Shadow activation, Lore or False Life")
+    hp = {"Improved False Life": 20, **_FALSE_LIFE_RANKS}[false_life]
+    return {f"Void Lore {roman}": ("Negative Lore", "Equipment", str(rank)),
+            false_life: ("False Life", "Enhancement", str(hp))}
+
+
+def passive_item_carrier(item, receipt, row):
+    name = item["name"]
+    if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"))
+            or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
+        raise ValueError(f"{name}: passive item receipt or identity changed")
+    tail = item["affixes"]
+    grants = receipt["affixes"]
+    output, coords = [], []
+    raw_index = typed = 0
+    retained = dict(_PASSIVE_RETAINED)
+    retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
+    ranked = {}
+    category_row = category_enhancement_hosts().get(name)
+    category_token = None
+    if category_row:
+        if (row["category_revision"] != int(category_row["category_revision"]) or row["lines"][0] != category_row["line"]
+                or (row["url"], row["type"], row["ml"]) != (category_row["path"], category_row["category"], int(category_row["ml"]))):
+            raise ValueError(f"{name}: conflicting item and category enhancement receipts")
+        category_token, prior = category_first_enhancement(item, receipt, category_row)
+        output.append(prior[0])
+        typed = 1
+    heartstone = row["item_revision"] in (629812, 632167)
+    if heartstone:
+        body = [15, 8, 6] if row["ml"] == 15 else [26, 15, 6]
+        if row["type"] != "Docents" or row.get("body_bonuses") != body or any(a["name"] == "Armor Class" for a in tail):
+            raise ValueError(f"{name}: changed docent body armor")
+    if row["type"] == "Rune Arms":
+        if row.get("required_trait") != "Artificer Rune Arm Use":
+            raise ValueError(f"{name}: changed rune-arm trait")
+        _verify_rune_fields(row, row.get("rune_fields"))
+    if name == "Tattered Scrolls of the Broken One" and row.get("effect_revision") != 682735:
+        raise ValueError(f"{name}: missing Sacred source")
+    shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
+    if shadow:
+        retained.update(shadow_retained_prefix(row, grants))
+        rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
+        ranked[f"Necromancy Focus {rank}"] = ["Necromancy Focus", "Equipment", {"I": 1, "II": 2, "III": 3}[rank]]
+    if row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+        implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], (None, None))
+        literal = f"+{enhancement} Enhancement Bonus"
+        if (row.get("damage_bonus") != enhancement or implement is None
+                or row["lines"][:2] != [f"Spellcasting Implement +{implement}", literal]):
+            raise ValueError(f"{name}: changed staff implement, damage or enhancement")
+        retained[row["lines"][0]] = ("Universal Spell Power", "Implement", str(implement))
+        retained[literal] = ("Enhancement Bonus (Weapon)", "Enhancement", f"+{enhancement}")
+    if row["item_revision"] in _ZERO_SHIELD_ORBS:
+        if row["type"] != "Orbs" or row.get("shield_bonus") != "+0" or any(a["name"] == "Armor Class" for a in tail):
+            raise ValueError(f"{name}: changed zero shield bonus")
+        retained.pop("+15 Orb Bonus")
+    if name in ("Crude Bauble", "Vim and Vigor", "Epic Vim and Vigor", "Sustaining Symbiont") and len(row["lines"]) > 1:
+        label = {"Crude Bauble": "Lesser False Life", "Epic Vim and Vigor": "Superior False Life"}.get(name, "Greater False Life")
+        if row.get("effect_revision") != 718160 or label not in row["lines"]:
+            raise ValueError(f"{name}: changed False Life source")
+        retained[label] = ("False Life", "Enhancement", str(_FALSE_LIFE_RANKS[label]))
+    if name in _ORB_SHIELDS:
+        revision, ml, shield = _ORB_SHIELDS[name]
+        armor = dict(name="Armor Class", type="Shield", value=str(shield))
+        if ((row["item_revision"], row["ml"], row.get("shield_bonus")) != (revision, ml, f"+{shield}")
+                or tail[:1] != [armor] or tail.count(armor) != 1):
+            raise ValueError(f"{name}: changed infobox Shield Bonus")
+        output.append(armor)
+        raw_index = 1
+        if name.endswith("Handiwork"):
+            retained[f"Spellcasting Implement +{ml}"] = ("Universal Spell Power", "Implement", str(ml))
+        else:
+            epic = ml == 28
+            rank = "II" if epic else "I"
+            focus = "Spell Focus Mastery" if epic else "Spell Focus"
+            ranked = {
+                "Wizardry XI" if epic else "Wizardry V": ["Wizardry", "Enhancement", 11 if epic else 5],
+                f"Insightful Spell Penetration {rank}": ["Spell Penetration", "Insight", 2 if epic else 1],
+                f"Quality {focus} {rank}": [focus, "Quality", 2 if epic else 1],
+            }
+    elif name == f"Nether Grasps (level {row['ml']})":
+        lesser = row["ml"] in (16, 17, 18, 23)
+        label = "Lesser Arcane Casting Dexterity" if lesser else "Arcane Casting Dexterity"
+        if (_NETHER_LEVELS.get(row["ml"]) != row["item_revision"] or row.get("effect_revision") != 270270
+                or row["lines"][:2] != ["Diversion 20% (Insight)", label]):
+            raise ValueError(f"{name}: changed casting dexterity membership")
+        retained["Diversion 20% (Insight)"] = ("Diversion 20% (Insight)", "Bool", 1)
+        retained[label] = ("Arcane Casting Dexterity", "Untyped", "5" if lesser else "10")
+    elif (name, row["item_revision"]) == ("Boots of Blessed Travels", 628666):
+        if row.get("effect_revision") != 682815:
+            raise ValueError(f"{name}: missing Speed rank receipt")
+        ranked["Speed XV"] = ["Speed", "Enhancement", 15]
+    elif (name, row["item_revision"]) == ("Ring of Thelis", 634268):
+        ranked["Wizardry VII"] = ["Wizardry", "Enhancement", 7]
+    elif name == "Seraphim":
+        if (row["item_revision"] != 693998 or row.get("effect_revision") != 682735
+                or row["lines"][:2] != ["Sacred", "Hallowed +2"]):
+            raise ValueError(f"{name}: changed unranked Sacred or Hallowed occurrence")
+        retained["Sacred"] = ("Sacred", "Bool", 1)
+    elif name == "Hallowed Gauntlets":
+        if row.get("effect_revision") != 682735 or row["lines"][:2] != ["Hallowed +10", "Sacred +10"]:
+            raise ValueError(f"{name}: changed Sacred occurrence")
+        retained["Sacred +10"] = ("Turn Undead", "Enhancement", "10")
+    for printed, line in enumerate(row["lines"]):
+        if row["lines"].count(line) != 1:
+            raise ValueError(f"{name}: duplicate passive item line")
+        if category_row and printed == 0:
+            continue
+        if shadow and printed == 0:
+            if any(a["name"] == "Nightshield clicky" for a in tail):
+                raise ValueError(f"{name}: duplicate activation owner")
+            continue
+        fixed = _PASSIVE_FIXED.get(line)
+        if category_row and line in ("Legendary Disease Guard", "Greater Disease Guard", "Disease Guard"):
+            fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
+        if category_row and line == "Life Shield":
+            fixed = ("fixed_category_procs", row["category_revision"], line, line, "Bool")
+        if category_row and line == "Mithral":
+            fixed = ("fixed_material_labels", row["category_revision"], line, line, "Bool")
+        if category_row and line == "Improved Demonic Shield":
+            fixed = ("fixed_wards_lore", 479912, line, "1", "Bool")
+        if category_row and name.endswith("Marilith Chain") and re.fullmatch(r"Shatter \+\d+", line):
+            fixed = ("fixed_sensory_defense", 431555, "Shatter", line.split("+")[1], "Enhancement")
+        if category_row and name.endswith("Tourney Armor") and re.fullmatch(r"Protection \+\d+", line):
+            fixed = ("fixed_ac_and_tier_labels", row["item_revision"], "Armor Class", line.split("+")[1], "Deflection")
+        if fixed:
+            table, rev, effect, value, bonus = fixed
+            with SHARD.with_name(table + ".csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+            fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
+            expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
+                        str(printed), str(rev), value, bonus, "1"]
+            if (len(anchors) != 1 or [anchors[0].get(key) for key in fields] != expected
+                    or any(a["name"] == effect for a in tail
+                           if not (name == "Legendary Corroded Iron Figurine" and line == "Stunning +15"
+                                   and a == dict(name="Stunning", type="Insight", value="6")))):
+                raise ValueError(f"{name}: changed separate owner at {printed}")
+            continue
+        if line in retained:
+            stat, bonus, value = retained[line]
+            raw = dict(name=stat, type=bonus, value=value)
+            if bonus is None:
+                del raw["type"]
+            if tail[raw_index:raw_index+1] != [raw] or tail.count(raw) != 1:
+                raise ValueError(f"{name}: changed retained occurrence at {printed}")
+            output.append(raw)
+            raw_index += 1
+            if ((name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
+                    or (name == "Boots of Blessed Travels" and line == "Freedom of Movement")
+                    or (name in ("Bugkickers", "Legendary Bugkickers") and line == "Crippling")):
+                if grants[typed:typed+1] != [[stat, bonus, value]]:
+                    raise ValueError(f"{name}: changed typed presence")
+                typed += 1
+            if shadow and printed == 2:
+                typed += 1
+            if line in ("Eternal Fire", "Dripping with Magma", "Angelic Grace") and category_row:
+                if grants[typed:typed+1] != [[stat, bonus, value]]:
+                    raise ValueError(f"{name}: changed typed fire effect")
+                typed += 1
+            if ((line == "Ghostly" and name in ("Necronomicannon", "Legendary Necronomicannon"))
+                    or (line == "Keen" and name == "The Inferno's Demands")):
+                if grants[typed:typed+1] != [[stat, bonus, value]]:
+                    raise ValueError(f"{name}: changed typed presence")
+                typed += 1
+            if (bonus in ("Orb", "Implement") or stat == "Enhancement Bonus (Weapon)"
+                    or (heartstone and stat in ("Enhancement Bonus (Armor)", "Physical Sheltering"))):
+                if grants[typed:typed+1] != [[stat, bonus, int(value)]]:
+                    raise ValueError(f"{name}: changed typed orb bonus")
+                typed += 1
+            continue
+        if typed >= len(grants):
+            raise ValueError(f"{name}: missing typed grant")
+        stat, bonus, value = grants[typed]
+        special_literal = {
+            ("Armor-Piercing", "Legendary"): f"Legendary Armor-Piercing {value}%",
+            ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",
+            ("Combat Mastery", "Profane"): f"Profane Combat Mastery +{value}",
+            ("Creeping Dust Lore", "Equipment"): f"Creeping Dust Lore +{value}%",
+            ("Frozen Storm Lore", "Equipment"): f"Frozen Storm Lore +{value}%",
+            ("Frozen Thunderstorm Lore", "Equipment"): f"Frozen Thunderstorm Lore +{value}%",
+            ("Spell Focus Mastery", "Sacred"): f"Sacred Spell Focus Mastery +{value}",
+            ("Spell Focus Mastery", "Profane"): f"Profane Spell Focus Mastery +{value}",
+            ("Mystic Diversion", "Enhancement"): f"Mystic Diversion +{value}%",
+            ("Deadly", "Legendary"): f"Legendary Deadly +{value}",
+            ("Dodge", "Enhancement"): f"Dodge +{value}%",
+            ("Doublestrike", "Enhancement"): f"Doublestrike {value}%",
+            ("Mystic Diversion", "Quality"): f"Quality Mystic Diversion +{value}%",
+            ("Fortification", "Insight"): f"Insightful Fortification +{value}%",
+            ("False Life", "Profane"): f"Profane Lifeforce +{value}",
+            ("False Life", "Vitality"): f"Vitality +{value}",
+            ("Will Save", "Penalty"): f"Will Save {value}",
+            ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
+            ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
+        }.get((stat, bonus))
+        if (type(value) is not int or sum(g[0] == stat for g in grants) != 1
+                or any(a["name"] == stat for a in tail)
+                or not (printed_numeric_matches(line, grants[typed]) or line == special_literal
+                        or ranked.get(line) == grants[typed])):
+            raise ValueError(f"{name}: changed passive grant at {printed}")
+        coords.append([printed, typed, len(output)])
+        output.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+        typed += 1
+    if not coords or coords != row["coordinates"]:
+        raise ValueError(f"{name}: changed passive grant coordinates")
+    payload = [row, signature(name, receipt), len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    if category_token:
+        digest = hashlib.sha256((category_token + digest).encode()).hexdigest()
+        return "partial:category:item:passive:" + digest, output + tail[raw_index:]
+    return "partial:item:passive:" + digest, output + tail[raw_index:]
 
 
 def carrier_affixes(item):
@@ -674,6 +1149,10 @@ def carrier_affixes(item):
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith(("partial:item:passive:", "partial:category:item:passive:")):
+            path = SHARD.with_name("passive_item_prefix_rows.json")
+            row = _records(path, path.stat().st_mtime_ns).get(name)
+            expected, result = passive_item_carrier(item, receipt, row)
         elif token.startswith("partial:item:activated:"):
             path = SHARD.with_name("activated_prefix_rows.json")
             row = _records(path, path.stat().st_mtime_ns).get(name)

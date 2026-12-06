@@ -775,16 +775,6 @@
                 "value": "0"
             },
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "80"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "121"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -795,7 +785,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:26444a270c144cb9bfdf983cc589bda6f64c976c11be807b65c197f4670a8823"
     },
     {
         "affixes": [],
@@ -1694,16 +1685,6 @@
                 "name": "Chain Lightning clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
             }
         ],
         "name": "Amulet of the Stormreaver",
@@ -1711,7 +1692,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f",
-        "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0"
+        "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0",
+        "affix_carrier_source": "partial:item:activated:68047c3189aeedb4287726eb67650b1d8ec813fad61f9c46d95572469d90d424"
     },
     {
         "affixes": [],
@@ -1801,16 +1783,6 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Upgrades",
                 "type": "Bool",
                 "value": 1
@@ -1821,7 +1793,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:65f2df5e38665bda8e9566a896c51b69290aaa09319cca70d768301a91fb217a"
+        "affix_carrier_source": "partial:category:item:passive:7e45b283e6344cbbaa8035c18fb445e4060ce0e46e027e3a0b360461672a9b12"
     },
     {
         "affixes": [
@@ -2179,23 +2151,14 @@
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "40"
             }
         ],
         "name": "Arcane Shard",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:31ec8703a712cd115266f0b70c6083058e6b56e729f89cf9a06e4cdf311f6b0d"
+        "url_source": "wiki_socket_path:31ec8703a712cd115266f0b70c6083058e6b56e729f89cf9a06e4cdf311f6b0d",
+        "affix_carrier_source": "partial:item:passive:752673678c780a32b7e520bd5a7221477d5771e162dd421a242e37f60120ed30"
     },
     {
         "affixes": [],
@@ -3595,11 +3558,6 @@
     {
         "affixes": [
             {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "5"
@@ -3620,15 +3578,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f37418e81d92daec4099b32b7a3d38f5ae77fd5b47652668ddb109c5d413ac1c"
+        "url_source": "wiki_socket_path:f37418e81d92daec4099b32b7a3d38f5ae77fd5b47652668ddb109c5d413ac1c",
+        "affix_carrier_source": "partial:item:passive:1c08f75e7699799f275ce4065912af39bb72265724e3db3a365258d420ba02d6"
     },
     {
         "affixes": [
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "20"
-            },
             {
                 "name": "Deception",
                 "type": "Sneak Attack",
@@ -3650,15 +3604,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1a211bb9f9bb2ade460dc33c65577dc8d76d9399f8bbe6cd72e2397c2cc5c18e"
+        "url_source": "wiki_socket_path:1a211bb9f9bb2ade460dc33c65577dc8d76d9399f8bbe6cd72e2397c2cc5c18e",
+        "affix_carrier_source": "partial:item:passive:1c817a1cf11fb900232487d8411377b5d75444887450afa6f93044afe6b9ccee"
     },
     {
         "affixes": [
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "20"
-            },
             {
                 "name": "Deception",
                 "type": "Sneak Attack",
@@ -3680,7 +3630,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5d609e9f0ae61b97a464050c6f8489f101c1e97ef534f02f90887904cbcd8d53"
+        "url_source": "wiki_socket_path:5d609e9f0ae61b97a464050c6f8489f101c1e97ef534f02f90887904cbcd8d53",
+        "affix_carrier_source": "partial:item:passive:a7cde821b8cb8e3c50cb772003b30689014485de6f63d4fedce11ed994903981"
     },
     {
         "affixes": [],
@@ -3890,16 +3841,6 @@
                 "value": "15"
             },
             {
-                "name": "Deadly",
-                "type": "Legendary",
-                "value": "3"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Quality",
-                "value": "11"
-            },
-            {
                 "name": "Mind Drain",
                 "type": "Bool",
                 "value": 1
@@ -3911,7 +3852,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f4f367b3c9bc3c2d843eaafc4d98807f200ce8a69ead6dc525119f63f46b0e23"
     },
     {
         "affixes": [
@@ -5659,19 +5601,9 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Frozen Depths Lore",
                 "type": "Equipment",
                 "value": "22"
-            },
-            {
-                "name": "Power of the Frozen Depths",
-                "type": "Equipment",
-                "value": "154"
             },
             {
                 "name": "Negative Energy Absorption clicky",
@@ -5685,7 +5617,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f22dfd152cb595c874b66c62a82027bd8e263ea7b5d3699c15a56d2d96e5baf5"
     },
     {
         "affixes": [],
@@ -6110,16 +6043,6 @@
     {
         "affixes": [
             {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
@@ -6129,7 +6052,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e0311bb37b244f7725b829510da1e388d4bb4257e603e67dd567df6304ec78f1"
     },
     {
         "affixes": [
@@ -6215,26 +6139,17 @@
                 "value": 1
             },
             {
-                "name": "Constitution",
-                "type": "Penalty",
-                "value": "-2"
-            },
-            {
                 "name": "DR",
                 "type": "-",
                 "value": "5"
-            },
-            {
-                "name": "Will Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Bloodrage Symbiont",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "pack_source": "wiki_quests_export:Vault of Night"
+        "pack_source": "wiki_quests_export:Vault of Night",
+        "affix_carrier_source": "partial:item:activated:a2ce1ee35aef845def46288d8a1215b90601deb6232c43ebc16ed6b5fd3c2340"
     },
     {
         "affixes": [
@@ -6445,16 +6360,6 @@
                 "name": "Efficient Metamagic - Embolden",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Quality",
-                "value": "4"
-            },
-            {
-                "name": "Well Rounded",
-                "type": "Profane",
-                "value": "2"
             }
         ],
         "name": "Bluescale Guides",
@@ -6462,7 +6367,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:612d84a53dbe48dbfc3e40320530cb194c381d42368aadbdf42ef00c6bc4c9f8"
     },
     {
         "affixes": [
@@ -6699,29 +6605,14 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Armor Mastery",
                 "type": "Quality",
                 "value": "2"
             },
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Boots of Blessed Travels",
@@ -6729,7 +6620,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d536f482aa0c2e9a7da542734ae992251b3cfcd1e4cab3378321929429e9ebf9"
+        "url_source": "wiki_socket_path:d536f482aa0c2e9a7da542734ae992251b3cfcd1e4cab3378321929429e9ebf9",
+        "affix_carrier_source": "partial:item:passive:87870a6e6afc0983d121e47d448cb0c3795a71315ca441e5d32a962053a077ec"
     },
     {
         "affixes": [],
@@ -7675,16 +7567,6 @@
                 "value": 1
             },
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "6"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "38"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -7699,7 +7581,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e"
+        "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e",
+        "affix_carrier_source": "partial:item:activated:c8573c1ec81884888e9c6b367759230ede4b78feeeca9edc7269b395259d0a3c"
     },
     {
         "affixes": [],
@@ -7842,19 +7725,9 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "20"
             }
         ],
         "name": "Breastplate of the Shining Sun",
@@ -7862,7 +7735,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "reward_pack_source": "8a7330bbbcdcfe449cbe6a79e282502caa90bfb0e4fce07e5c6330e0e706cd9d",
-        "affix_carrier_source": "partial:category:0:0:88b70a73ff6301e859d02b037b41d19b0a1939e5bff823285f574679466e1ae0"
+        "affix_carrier_source": "partial:category:item:passive:b324b30f67512b7756e321340081f30b0ad56f0fd0a7188448cd230567f55021"
     },
     {
         "affixes": [
@@ -8541,26 +8414,17 @@
                 "value": "1"
             },
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "name": "Bugkickers",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7daddd41f210481e234b47fb0fbb591f6a6f1d28d4c6adeda71c65e8e7878501"
+        "url_source": "wiki_receipt_path:7daddd41f210481e234b47fb0fbb591f6a6f1d28d4c6adeda71c65e8e7878501",
+        "affix_carrier_source": "partial:item:passive:326dc46ee782c85947faf835f9f79181e7a600525609c63eeff07995762164b0"
     },
     {
         "affixes": [],
@@ -9914,19 +9778,9 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
             }
         ],
         "name": "Cavalry Plate (level 12)",
@@ -9934,24 +9788,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:b77e40debf4162f7f076163bb248e29eff8eeefdb84dd1089fcee1c39c712f04"
+        "affix_carrier_source": "partial:category:item:passive:d6b63dd15e20ef539a14ede94db339a8fd1a44e3d30e9cc29df61db25054d9d6"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "14"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
             }
         ],
         "name": "Cavalry Plate (level 16)",
@@ -9959,24 +9803,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:4c916be74e41adad650188920cbc6f2f3547ea60b7b4692aa9fbef0b8ec26b22"
+        "affix_carrier_source": "partial:category:item:passive:cd7f2b05bde55b7c75725e7d55ef2225f874d2d3bc697abbde8aa18f67152592"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "3"
             }
         ],
         "name": "Cavalry Plate (level 4)",
@@ -9984,24 +9818,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:95f27c6e7b8b8bf9c77ac968e70e8e565d61ade3ff5aee2ddc425046d1f15860"
+        "affix_carrier_source": "partial:category:item:passive:fea8c476e2ce97dda290cc7d21269ad125a959ed13d5d77c9589e05998974c76"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "18"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "4"
             }
         ],
         "name": "Cavalry Plate (level 8)",
@@ -10009,7 +9833,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:c8ac4d3c941562a5f1456549e236a591f3ac17a7701c04bd6098893449edc002"
+        "affix_carrier_source": "partial:category:item:passive:aa893d1060690cbb5db010fa42f213aaa80d02e7ef7634b77e47976f35c96c15"
     },
     {
         "affixes": [],
@@ -10329,19 +10153,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "62"
             },
             {
                 "name": "False Life (%)",
@@ -10354,7 +10168,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:91b0b6f79824c37f2b24259eb176f35646540d27908fa7398d3bfcc24bb664de"
+        "url_source": "wiki_receipt_path:91b0b6f79824c37f2b24259eb176f35646540d27908fa7398d3bfcc24bb664de",
+        "affix_carrier_source": "partial:item:passive:48511394a2bcf0b1e0cce625dea425eefa65722e4dcdc6803f0a1fc817da239c"
     },
     {
         "affixes": [],
@@ -12570,21 +12385,6 @@
             {
                 "name": "Lesser Divine Augmentation",
                 "value": "9"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "154"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Quality",
-                "value": "23"
             }
         ],
         "name": "Conduit of the Soul",
@@ -12592,7 +12392,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2025b45c636902cda9b8dbe3268f5e9ecdde48bf5788770fe7f22b849aaf518c"
+        "url_source": "wiki_socket_path:2025b45c636902cda9b8dbe3268f5e9ecdde48bf5788770fe7f22b849aaf518c",
+        "affix_carrier_source": "partial:item:passive:08e5e9895cc45c3b1119ed7ae16e19e9cc96de2f597951fbab30a52176f5c737"
     },
     {
         "affixes": [],
@@ -13294,23 +13095,14 @@
                 "name": "Water Breathing clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Swim",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "Corsair's Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ed49a5fc173ec6ae22a1893449641a6f2d67cfd263e3e261e3ad948e638e7849"
+        "url_source": "wiki_receipt_path:ed49a5fc173ec6ae22a1893449641a6f2d67cfd263e3e261e3ad948e638e7849",
+        "affix_carrier_source": "partial:item:activated:fa5a363938ec52ce218110ec6d543f9fd310872de7ec77a5ab7ca7fd80c35098"
     },
     {
         "affixes": [
@@ -13557,34 +13349,14 @@
                 "value": "+5"
             },
             {
-                "name": "Creeping Dust Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "94"
             },
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Creeping Dust Conduit",
@@ -13592,7 +13364,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:87ba1e2df86a1590cc9ff5327fa92c9af0cf68a4be227bae74b6272b2d51f41c"
+        "url_source": "wiki_receipt_path:87ba1e2df86a1590cc9ff5327fa92c9af0cf68a4be227bae74b6272b2d51f41c",
+        "affix_carrier_source": "partial:item:passive:b71e18277d31ffa7f0e5c6003b4ebc3d0dcd6ab09ebd6a21084dc11d7dcfd4ab"
     },
     {
         "affixes": [],
@@ -13866,22 +13639,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Crude Bauble",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2c553e0d285786391cd2c6c0ce661c951e635cedf2ffff3db348c8130c3e7e5c"
+        "url_source": "wiki_receipt_path:2c553e0d285786391cd2c6c0ce661c951e635cedf2ffff3db348c8130c3e7e5c",
+        "affix_carrier_source": "partial:item:passive:ac1ebf4611b9452a423fcde3c130e257de5b93980c885e161f3e585486bbe0ad"
     },
     {
         "affixes": [],
@@ -15193,31 +14957,6 @@
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "15"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+4"
-            },
-            {
-                "name": "Negative Amplification",
-                "type": "Profane",
-                "value": "30"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "94"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "29"
             }
         ],
         "name": "Death's Handiwork",
@@ -15225,7 +14964,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2110a7b131903b972c5ade2ed3cbed9e82d78f8ffaf7da323de1accec4eeb949"
+        "url_source": "wiki_socket_path:2110a7b131903b972c5ade2ed3cbed9e82d78f8ffaf7da323de1accec4eeb949",
+        "affix_carrier_source": "partial:item:passive:0739a8fccf15558efd76a8c2d8e00a7854b1b400891222af3940ce2738cce7c9"
     },
     {
         "affixes": [
@@ -16239,16 +15979,6 @@
                 "name": "Lesser Heighten clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Deific Diadem",
@@ -16256,7 +15986,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f",
         "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:3e5cef8a9e9d7c460bcb871e3104b75bd3844895a7b1b59ab4625fc41b473697"
     },
     {
         "affixes": [],
@@ -16311,19 +16042,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "87"
-            },
-            {
                 "name": "Curse Absorption clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "30"
             }
         ],
         "artifact_source": "wiki",
@@ -16332,7 +16053,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6e8f5438d727d40babca595eb0868dc461a6f8d3b3f62c6f0461d71d34bf6db1"
     },
     {
         "affixes": [],
@@ -17729,24 +17451,9 @@
     {
         "affixes": [
             {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Docent of Insight",
@@ -17755,7 +17462,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d56d64733bff6620e0a9dbdf9d9da88b42714d3bb3b0e4e650b5c5b66da76f5c",
-        "affix_carrier_source": "partial:category:0:0:6804fa42afe09b9bbeb1e0b81f76b6d24f9e0e0b7685cd81bed19c351980c47f"
+        "affix_carrier_source": "partial:category:item:passive:935ab163892fa67d8ca1836ff191b7a41b603c8d3d7ef9e8be2458b63c033f3a"
     },
     {
         "affixes": [],
@@ -17808,11 +17515,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "5"
@@ -17821,17 +17523,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Docent of Shadow (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f"
     },
     {
         "affixes": [
@@ -18105,24 +17803,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Docent of the Warblade's Reflection",
@@ -18130,7 +17813,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:002db4d56dad13fa650a2109e8f100f679e6c42ebfa753e3376982ddf07c501c",
-        "affix_carrier_source": "partial:category:0:0:f1ffa74fb08722f78d7bb5111488484a037c3d138cc5c2474926e431af5aac51"
+        "affix_carrier_source": "partial:category:item:passive:e5baa54e8ec6b0359b2cadb126f5e14fb9d1817f4a3d8ba86c37e56dcb13c6de"
     },
     {
         "affixes": [],
@@ -19228,22 +18911,7 @@
     {
         "affixes": [
             {
-                "name": "Spell Resistance",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
-            {
                 "name": "Proof Against Poison",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Spell Save",
                 "type": "Quality",
                 "value": "1"
             }
@@ -19253,7 +18921,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c723871c9cbe3899bd503fc8d9b9c0937e3bfbf095b1c47208d4fb957722f12e",
-        "affix_carrier_source": "partial:category:0:0:5a06fe558d07bfb7002e995a02c81a73298957c9d04203c0b8f5dffa4d4e7c5e"
+        "affix_carrier_source": "partial:category:item:passive:ab10443eaf69c8e99f23a703c8b2bfb9f091e144d2e5154fdd404e8e96d9e3d5"
     },
     {
         "affixes": [
@@ -20889,16 +20557,6 @@
                 "value": 1
             },
             {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "84"
-            },
-            {
                 "name": "Orcus' Magic: Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -20909,7 +20567,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fdb0fbcbf451f5e237a717e331e98f23ad4238bf586d38d52b0b82d778cd23ed"
     },
     {
         "affixes": [
@@ -21015,23 +20674,14 @@
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Spellcraft",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "60"
             }
         ],
         "name": "Elder's Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:eda39eba8c7a6ea847df5a6a1621d5b8ea8f97542371e1bdc7a345989064aa9a"
     },
     {
         "affixes": [],
@@ -21466,21 +21116,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Jump",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
             }
         ],
         "name": "Elocator's Habiliment",
@@ -21488,7 +21123,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:1d48e5a9970d3141779990b76d0e89911867ead4fc94e6202ac3dbac57651be5"
+        "affix_carrier_source": "partial:category:item:passive:f7e90dd84494ad7fbfc3cbbbf51a88b8792943a06c3327a453c462b733347957"
     },
     {
         "affixes": [],
@@ -21817,23 +21452,14 @@
                 "name": "Symbol of Fear clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "7"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "7"
             }
         ],
         "name": "Emerald Claw Pendant",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2ff986259bceb60c974b097161bc74cde3ffff0fce0fa9d689ae131fad13fef3",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2",
+        "affix_carrier_source": "partial:item:activated:7781b425c599e427c0f4aea840d69e5fa1708f57f05722b84a816c5f7ad63a77"
     },
     {
         "affixes": [
@@ -21841,16 +21467,6 @@
                 "name": "Symbol of Fear clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "11"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "11"
             },
             {
                 "name": "Fearsome",
@@ -21862,7 +21478,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:878026fbc5a20cc85d7f54bc1f6b30e97c4b6adf1f2e89f47c4ea08e7e92b0e3",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3",
+        "affix_carrier_source": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e"
     },
     {
         "affixes": [
@@ -21908,24 +21525,9 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "77"
             }
         ],
         "name": "Emissary's Stone",
@@ -21934,7 +21536,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:27b65a2d9823e4ca33d457f9cc04848f728fdb3e4aab2632e75e67ff16204617",
-        "affix_carrier_source": "partial:category:0:0:6a9ae7f433fe50a377163c50dc5d9e133d2fd53353f024b59ab3f0c7c65310c5"
+        "affix_carrier_source": "partial:category:item:passive:2115eac9ec77ac0b2b37d35754b3d38f3977ad34533c149191a3c9bf81f49385"
     },
     {
         "affixes": [
@@ -22183,11 +21785,6 @@
                 "value": "+5"
             },
             {
-                "name": "Reconstruction",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "19"
@@ -22196,18 +21793,14 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "4"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "name": "Entropic Heartstone",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1a611879bb5c5a742874ae376d8ae6b6b137c3ec3ddc45b45bc584637d9ae357"
+        "url_source": "wiki_socket_path:1a611879bb5c5a742874ae376d8ae6b6b137c3ec3ddc45b45bc584637d9ae357",
+        "affix_carrier_source": "partial:item:passive:72e454efbbc02fb3fdf7413806b82a61f7049f063ad7ecadf8f6f190e1300a4a"
     },
     {
         "affixes": [],
@@ -22282,21 +21875,6 @@
                 "value": "16"
             },
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -22305,7 +21883,8 @@
         "name": "Epic Adherent's Pendant",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:6d205afd03e42696a2fa384e5c6554fd7e97e7b321d83f110eecb9333ed5484b"
     },
     {
         "affixes": [],
@@ -23322,19 +22901,9 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "15"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "8"
             }
         ],
         "name": "Epic Cavalry Plate (level 20)",
@@ -23342,24 +22911,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:44a5328db7262e231ccf7956bb13b968af9b19beb0c31f06f50e4f3ef2bb304b"
+        "affix_carrier_source": "partial:category:item:passive:bf125466fb67d718d78662cf356f555c2b05943ae8795afc6df4f2b6cf848e7c"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "42"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "20"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "9"
             }
         ],
         "name": "Epic Cavalry Plate (level 24)",
@@ -23367,24 +22926,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e8b964b632c01fc12dc892befb793624be6440b5bc2d11a5739792d70742d96e"
+        "affix_carrier_source": "partial:category:item:passive:15f6b1e4840544e54fd43ef7c7376a5e647307d441a9d6498da813ee420b49bb"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "48"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "30"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "10"
             }
         ],
         "name": "Epic Cavalry Plate (level 28)",
@@ -23392,7 +22941,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:504e572e6aa63005d61c6798c1749e76fc495ca098368fcc4da3e06806d1754f"
+        "affix_carrier_source": "partial:category:item:passive:c760d756dfaf7518c72ed0bbae6a97195f604ddb253b966082c6d5cf171b2dde"
     },
     {
         "affixes": [
@@ -23717,23 +23266,14 @@
                 "name": "Coronach",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Epic Coronach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:46375f186acc766d5b1fce9f99d44f8ff2ae422d6f0da202e246d0b9e8d15568"
     },
     {
         "affixes": [],
@@ -24283,24 +23823,9 @@
     {
         "affixes": [
             {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "4"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Epic Docent of Insight",
@@ -24309,15 +23834,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f39e3f6983f7e6cfdf1a660d1f8ae6651eab23aa88e866cea0e6d962137ea583",
-        "affix_carrier_source": "partial:category:0:0:ec9215b6c96f432231feae0195ab46597f70475d7a70e72332926717f6a648df"
+        "affix_carrier_source": "partial:category:item:passive:f3a5d4ba90d92d87714de905a43921fda9752c14131cb7e095adf4f000d46819"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -24327,25 +23847,16 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Epic Docent of Shadow (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:22078e7a0eac93d96b10a1b630276e1088d3a7c8b9401d6777f76c9aabcc6933"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -24355,17 +23866,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Epic Docent of Shadow (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3706582a51e3ef71e57800a7c461f8386325da50c9f8470cb4ee8a26c4e14777"
     },
     {
         "affixes": [
@@ -25342,23 +24849,13 @@
                 "name": "DR",
                 "type": "-",
                 "value": "15"
-            },
-            {
-                "name": "Command",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "name": "Epic Full Plate of the Ringleader",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:b685b7db2c5d6eba5c6cd78c935eb9b92b5c66a5372c5618a8ba8d4d975b534f"
+        "affix_carrier_source": "partial:category:item:passive:6c4e9c27463e2945dc19bfef9a8ab33b7633d82ebb5cf388a651a85e194c053d"
     },
     {
         "affixes": [],
@@ -25633,16 +25130,6 @@
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "19"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "107"
             }
         ],
         "name": "Epic Headman's Hood",
@@ -25650,7 +25137,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ff0fe049d72281305142ca32b877a425283876d0be837897718295b06724af67"
     },
     {
         "affixes": [],
@@ -25732,19 +25220,9 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Improved Fire Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
             }
         ],
         "name": "Epic Helm of the Red Dragon",
@@ -25752,7 +25230,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "pack_source": "wiki_quests_export:Vault of Night"
+        "pack_source": "wiki_quests_export:Vault of Night",
+        "affix_carrier_source": "partial:item:activated:d6db185a5b740c30e5a881675e105c4429375337be865cdeaef7c7dd9a3e8001"
     },
     {
         "affixes": [],
@@ -25895,11 +25374,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+6"
-            },
-            {
                 "name": "Permanent Efficacy",
                 "type": "Bool",
                 "value": 1
@@ -25908,23 +25382,14 @@
                 "name": "Superior Stability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "6"
             }
         ],
         "name": "Epic Immaculate Globe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:c0346990731e657b7a0ec615c11fec449dc884b9d55b38fae89aed3b66820c49"
     },
     {
         "affixes": [
@@ -25932,26 +25397,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "6"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+12"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Epic Increased Potential",
@@ -25959,7 +25404,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2a49e551dacc9a97e4ed0a4553490d83bc29f6e00c09cd1cb38566ea055c149a"
+        "url_source": "wiki_socket_path:2a49e551dacc9a97e4ed0a4553490d83bc29f6e00c09cd1cb38566ea055c149a",
+        "affix_carrier_source": "partial:item:passive:78cfa27443128b4bb179adc768d45509f05fe827bf48d49adb3be7bc8f238739"
     },
     {
         "affixes": [],
@@ -25973,24 +25419,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
             }
         ],
         "name": "Epic Infested Armor",
@@ -25998,7 +25429,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:24eca55ac1fbb065bd087a7bb7e9ae15a164f3ef21b58d924c9215d7461fb558"
+        "affix_carrier_source": "partial:category:item:passive:94c8420c1f6883e06d600c6a2e0baa98c525ad7520027b2ae9bd0b47be2f1308"
     },
     {
         "affixes": [
@@ -26409,23 +25840,14 @@
                 "name": "Manslayer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "40"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "name": "Epic Locus of Vol",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e976c8ea19a253495c9a9c1b4af16cdf50f29c5d56ea04f7c6cc1cd14e4d0bf4",
-        "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb"
+        "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb",
+        "affix_carrier_source": "partial:item:passive:8fd0032356cf0d69b82367d39cec14a940d9b3ecba371c77c97163f57bddabf2"
     },
     {
         "affixes": [],
@@ -26449,16 +25871,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
@@ -26478,7 +25890,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:57e255506a68f83dafb0c722f0b1f8f576af68adfc46c6febcf77741faf263e9"
+        "affix_carrier_source": "partial:category:item:passive:0a5580e6caace3ea455d224c862143c84e9c0e50c14fee74b9c6600a741f6aa3"
     },
     {
         "affixes": [
@@ -26811,16 +26223,6 @@
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "12"
             }
         ],
         "name": "Epic Noxious Embers",
@@ -26828,7 +26230,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08",
         "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:67ca7505f34f4dbc4d623e130dc2a3bcddeff04129490c010a3a287fed8dc31a"
     },
     {
         "affixes": [
@@ -27436,21 +26839,6 @@
                 "value": 1
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -27462,7 +26850,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:0:0:5fe1a9a85708f251279030ae2a15486b7b9d9b9d90f288f08db0e63a7f114ee0"
+        "affix_carrier_source": "partial:category:item:passive:9eaca861723cb607b56ce0f33a43c3d24977d198409d64462244348bbe20175e"
     },
     {
         "affixes": [],
@@ -27936,11 +27324,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -27949,25 +27332,16 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Epic Robe of Shadow (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:2b8d905c9c75269e540bb0d4e3e70e2b97108264b1ee10bf938deafa37370b59"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -27977,17 +27351,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Epic Robe of Shadow (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5154059c61271c455597b4d7701fe50a68fe960f34f84948282990503897f2eb"
     },
     {
         "affixes": [
@@ -29161,21 +28531,6 @@
                 "value": 1
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Poison Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "9"
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -29185,7 +28540,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:d86f094b37f1bbec42613379be54ce7122034244da3b756a0122a7717d31337c"
+        "affix_carrier_source": "partial:category:item:passive:60cd4185889bd78ab349aa59f0833b8bf5fc9e0a728915b3076e8abf2ba59ab0"
     },
     {
         "affixes": [],
@@ -29695,23 +29050,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "name": "Epic Templar's Bastion",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:5cd36b22723a7263987410e3985729c504f0a37193c89e8284d9522addd052b0"
+        "affix_carrier_source": "partial:category:item:passive:1d34b44fb9d457a2211b2106aafda98e0ca27720e912101646a8560b62455cb4"
     },
     {
         "affixes": [],
@@ -29737,23 +29082,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "name": "Epic Templar's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:df9766a0a912f0db8b6fe8c970c99984a3439b64fb2ee1361295362455af2c97"
+        "affix_carrier_source": "partial:category:item:passive:c8e792b1196e6daa8e780c45f1096c2bf9e24c4fd8d7b1e5b0af3ef53d237217"
     },
     {
         "affixes": [],
@@ -29864,26 +29199,17 @@
                 "value": 1
             },
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "150"
-            },
-            {
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Epic Token of the Proven",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:0f093c927ded94e681c551f1803959b82ac8d7c11f13330299512de606d72cbd"
     },
     {
         "affixes": [],
@@ -30015,19 +29341,9 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "9"
             }
         ],
         "name": "Epic Vim and Vigor",
@@ -30035,7 +29351,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7c1388a27dc7fc862f1ae2536cad5dfdc60d34f4b6b80e00a7b5678aff595b55"
     },
     {
         "affix_carrier_source": "769d1511279bbf325643c22ea44a25c4f2be1f065d0b5ecd797dca338be8bd80",
@@ -30153,22 +29470,13 @@
                 "name": "Summon Epic Thaarak Hound clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "9"
             }
         ],
         "name": "Epic Wolf Whistle",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:3578b3b26101b9a407a279e5a957fb6ccf56b1eb1477e909dda3498f46027286"
     },
     {
         "affixes": [
@@ -34284,19 +33592,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
             }
         ],
         "name": "Full Plate of the Defender",
@@ -34304,7 +33602,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:817170bfd708962c548e7b405e5c12a7078ce74331dbca34ac7dc13c756e81cd"
+        "affix_carrier_source": "partial:category:item:passive:5f93f6d80ba620e428cbbbff5ada7d0e7d86d42e2589d0d201e04236d3898e05"
     },
     {
         "affixes": [],
@@ -34566,24 +33864,9 @@
     {
         "affixes": [
             {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spellcraft",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Quality",
-                "value": "67"
             }
         ],
         "name": "Gauntlets of the Arcane Soldier",
@@ -34591,7 +33874,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:cd34f8cd1f879bdc99b028b2dc8d26f2174d33e55385c9c9b2eadb481f109b76"
+        "url_source": "wiki_socket_path:cd34f8cd1f879bdc99b028b2dc8d26f2174d33e55385c9c9b2eadb481f109b76",
+        "affix_carrier_source": "partial:item:passive:b9dae98bf4eb17fc34405cdd0a32db827217c977a7a99ba41d9b55be1eee6a98"
     },
     {
         "affixes": [],
@@ -35454,16 +34738,6 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "27"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "name": "Glasses of the Studious Mage",
@@ -35471,7 +34745,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5fabe530588927f4df1b073333a603b19cbe38250b6d886cb1c9fe111ae20dff"
     },
     {
         "affixes": [],
@@ -36270,23 +35545,14 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Goggles of Perception",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f83de47697a7a01af8c054a1ba60045756a710f1b8699283bd19011e05c4f5c7"
+        "url_source": "wiki_socket_path:f83de47697a7a01af8c054a1ba60045756a710f1b8699283bd19011e05c4f5c7",
+        "affix_carrier_source": "partial:item:passive:22b8d1146b37954f190f18c593faa4d8bf576b7493b65f601c7f17f17c33dec3"
     },
     {
         "affixes": [
@@ -36453,11 +35719,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+10"
-            },
-            {
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
                 "value": "20"
@@ -36477,15 +35738,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5"
+        "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5",
+        "affix_carrier_source": "partial:item:passive:d651ffa8d90a541cbf5f4e110452566935c6865edcaf24d11aec66fc924118bf"
     },
     {
         "affixes": [
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+3"
-            },
             {
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
@@ -36506,7 +35763,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb"
+        "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb",
+        "affix_carrier_source": "partial:item:passive:01474cf80930f40ac6afdf99f0bb15149fcea1815a300451565db9e438536f31"
     },
     {
         "affixes": [
@@ -38478,23 +37736,14 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "9"
             }
         ],
         "name": "Hallowed Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ecb452418d5ffa2089831d6e507eed028760b53206b5b902b33f8a4efb5bef37"
     },
     {
         "affixes": [],
@@ -39069,24 +38318,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Heavy Armor of the Warblade's Reflection",
@@ -39094,7 +38328,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00ea0e789a9548956c603c87656af50338ac7eed323b0ee7cfe97793ac5b4ca6",
-        "affix_carrier_source": "partial:category:0:0:c74149f7e15e79dcbca237db813abac35dbd2b07bb61fbaa756ce7377fdd5999"
+        "affix_carrier_source": "partial:category:item:passive:19cd3c231f5ebcf5c50f00a080d517abe7e8e3c7c963b7525fd6b2d3c9e02b85"
     },
     {
         "affixes": [],
@@ -39409,16 +38643,6 @@
                 "value": "87"
             },
             {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "17"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "8"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -39430,7 +38654,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:35bc122f70498cad02de9a01e12db8e4b5c2e37401296132b520c2030c7a3598"
+        "url_source": "wiki_receipt_path:35bc122f70498cad02de9a01e12db8e4b5c2e37401296132b520c2030c7a3598",
+        "affix_carrier_source": "partial:item:passive:fa0cc921817959e069ada7350516bd33d99674e211b3f8beb5dfd523cbdb3128"
     },
     {
         "affixes": [],
@@ -40507,19 +39732,9 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+2"
-            },
-            {
                 "name": "Stability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Immaculate Globe",
@@ -40527,7 +39742,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4204f760633f2d1903b61e598eed7efd75d82d0aa0d259dea4eff295bd26efb4"
     },
     {
         "affixes": [],
@@ -40657,26 +39873,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "3"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+5"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Spell Focus",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Increased Potential",
@@ -40684,7 +39880,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7d69fac391ae1f068f6247e3836938b0aae3756c9c0241262de47e04b2f42c61"
+        "url_source": "wiki_socket_path:7d69fac391ae1f068f6247e3836938b0aae3756c9c0241262de47e04b2f42c61",
+        "affix_carrier_source": "partial:item:passive:f2cb37ccfed7d9ffde0f64a7f05f078b6367c2950b485777b5d9be7654c667d0"
     },
     {
         "affixes": [],
@@ -40825,16 +40022,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "5"
@@ -40846,7 +40033,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:dd291e7bb4ca56ae1e76afc15742be6add5868969bd692baca34c06c1feb0d6a"
+        "affix_carrier_source": "partial:category:item:passive:10aa94dbf7cce3b92537f6ff8a2553bd3b5115382e0a6feae336d4f4b46e3260"
     },
     {
         "affixes": [
@@ -40877,16 +40064,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "5"
@@ -40898,7 +40075,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8e23e695a9b6ce9b6f1841406325fc8ca4b349bf12f4060a4b7a344968b50218"
+        "affix_carrier_source": "partial:category:item:passive:8ed8a961d7061c4221d2db14584d1ca54e9d4aa13baf83ef02ba20886a0f412f"
     },
     {
         "affixes": [
@@ -42303,23 +41480,14 @@
             {
                 "name": "Thorn Guard",
                 "value": "4"
-            },
-            {
-                "name": "Seeker",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Knife Toed Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:07350e148427f5f26302de39949ca840afab21e30a1c8073d38800dcb3661a62"
     },
     {
         "affixes": [],
@@ -42413,16 +41581,6 @@
                 "value": 1
             },
             {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -42433,7 +41591,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
         "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:94952200135442b7fc766813625a86512d90f481379f2e605298bfa6dc799213"
     },
     {
         "affixes": [
@@ -44787,19 +43946,9 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
                 "name": "Angelic Grace",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "51"
             },
             {
                 "name": "Fortification",
@@ -44811,7 +43960,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:5d21ec6007c12b321c887511fd71a59a164f148465d606a08c9439ed797e5229"
+        "affix_carrier_source": "partial:category:item:passive:7aa7085c6bb60235035a998188e36224f605250d33bc8f1f92f7eac9150e1fef"
     },
     {
         "affixes": [],
@@ -44886,16 +44035,6 @@
     {
         "affixes": [
             {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
@@ -44905,7 +44044,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fb89b86c0ccad2f7b150ffc13a05a4a5a5285bb1ef77116514ae8648262e582f"
     },
     {
         "affixes": [],
@@ -45758,26 +44898,17 @@
                 "value": "5"
             },
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "name": "Legendary Bugkickers",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dff95f5c142cf1c1483dd2c5d48b9a85c68cb52e62bb8a4565c7cb2c7d6a2c49"
+        "url_source": "wiki_receipt_path:dff95f5c142cf1c1483dd2c5d48b9a85c68cb52e62bb8a4565c7cb2c7d6a2c49",
+        "affix_carrier_source": "partial:item:passive:32274c061f0ea81f78bdb37acff5a2184340982daf695921dc511a709ca36119"
     },
     {
         "affixes": [],
@@ -46967,19 +46098,9 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "54"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "30"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "11"
             }
         ],
         "name": "Legendary Cavalry Plate (level 32)",
@@ -46987,24 +46108,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:68afecda3d9dae24e0bf7ba0bcff61ae86b622c575b5d710c2fcc88174822934"
+        "affix_carrier_source": "partial:category:item:passive:c4ef1f43063eb9b69a5c6b88de1965874683363f02e2c45b09229ab6ec8ec4bb"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "60"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "30"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "12"
             }
         ],
         "name": "Legendary Cavalry Plate (level 36)",
@@ -47012,7 +46123,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:9c5918dbdd6aa65f3d505ad3a69435f26d94448500c46b5e42fd50c772dc3ee9"
+        "affix_carrier_source": "partial:category:item:passive:cf1ce7327ba39e8cf37f02011d7409b9efb5692b8b684955ed389f662d07ca51"
     },
     {
         "affixes": [
@@ -47152,11 +46263,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
@@ -47177,7 +46283,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b33adf9f0a4bc54b77680390bc5152843d6c9ff2041dc172873375d79a206458"
+        "url_source": "wiki_receipt_path:b33adf9f0a4bc54b77680390bc5152843d6c9ff2041dc172873375d79a206458",
+        "affix_carrier_source": "partial:item:passive:9b9df6b14e31b976dcff5d3dcea083bb4ec10cc1a9c5b783b0eedbd356b51196"
     },
     {
         "affixes": [],
@@ -47556,21 +46663,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Quality",
-                "value": "8"
             }
         ],
         "name": "Legendary Cloak of the City's Champion",
@@ -47578,7 +46670,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:257bcd60528a618cefe89bfbf9310baabf2db686b7e84aedca376babe12d0822"
+        "url_source": "wiki_socket_path:257bcd60528a618cefe89bfbf9310baabf2db686b7e84aedca376babe12d0822",
+        "affix_carrier_source": "partial:item:passive:b5678dbcbb01f77eb0fac68480ee0fdde67168d88eebfb98075de87b0da6c016"
     },
     {
         "affixes": [
@@ -47876,21 +46969,6 @@
                 "name": "Divine Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "269"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Quality",
-                "value": "35"
             }
         ],
         "name": "Legendary Conduit of the Soul",
@@ -47898,7 +46976,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3c148fb876859a3a4cc5c1cf0d8567c66c9e6a4aa6be3d4a165b447b6166e55b"
+        "url_source": "wiki_socket_path:3c148fb876859a3a4cc5c1cf0d8567c66c9e6a4aa6be3d4a165b447b6166e55b",
+        "affix_carrier_source": "partial:item:passive:cdc99aa241b3e7ee44ef691dbf96de68b6a04dc09b2fa77e4e73dfa5bf1a3d36"
     },
     {
         "affixes": [],
@@ -47980,23 +47059,14 @@
                 "name": "Stunning",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "10"
             }
         ],
         "name": "Legendary Corroded Iron Figurine",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ce7e4f34cf9c995a61c5f12862ed0ea162928af88d88a5ac271c32a7dfcf2435"
     },
     {
         "affixes": [],
@@ -48140,34 +47210,14 @@
                 "value": "+15"
             },
             {
-                "name": "Creeping Dust Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "142"
             },
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Legendary Creeping Dust Conduit",
@@ -48175,7 +47225,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a4a1c789cd789a41d6809db8338ef938f9378fba80624630e07d235e56f79f81"
+        "url_source": "wiki_receipt_path:a4a1c789cd789a41d6809db8338ef938f9378fba80624630e07d235e56f79f81",
+        "affix_carrier_source": "partial:item:passive:52633c9592988ea242feac3f88f3e7a72c3a99bb60e55465eca3c82e3c65501c"
     },
     {
         "affixes": [],
@@ -48744,31 +47795,6 @@
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "29"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+9"
-            },
-            {
-                "name": "Negative Amplification",
-                "type": "Profane",
-                "value": "53"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "50"
             }
         ],
         "name": "Legendary Death's Handiwork",
@@ -48776,7 +47802,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:49c52351764c8f0e3345133d48fd9ebe781ac99602778352e8d20fc5d6923d6f"
+        "url_source": "wiki_socket_path:49c52351764c8f0e3345133d48fd9ebe781ac99602778352e8d20fc5d6923d6f",
+        "affix_carrier_source": "partial:item:passive:a03825f8c5e096d80e7ab5c38d3d45af35b1c9c6d1dd7184b7f97a39d7bc191b"
     },
     {
         "affixes": [],
@@ -48802,19 +47829,9 @@
     {
         "affixes": [
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Exceptional",
-                "value": "15"
             }
         ],
         "name": "Legendary Deathwarden",
@@ -48822,7 +47839,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:0bbcf88324aeff6847d24155d658461410bc1e55e9b15893ecde6323288971a1"
     },
     {
         "affixes": [],
@@ -50362,22 +49380,7 @@
     {
         "affixes": [
             {
-                "name": "Spell Resistance",
-                "type": "Quality",
-                "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "10"
-            },
-            {
                 "name": "Proof Against Poison",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Spell Save",
                 "type": "Quality",
                 "value": "2"
             }
@@ -50387,7 +49390,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b850b9714237436d35895a60d32652461c23554b712bdb55857d553ee4f5500",
-        "affix_carrier_source": "partial:category:0:0:39969422a4c451f97832def6cd9a8675673432522ce91fda2374c1746c3958cc"
+        "affix_carrier_source": "partial:category:item:passive:bbd5c0d09ce094a9a533419b87c333ef402a98b341935e17af9c0a19fc3f933b"
     },
     {
         "affixes": [
@@ -51183,22 +50186,13 @@
                 "name": "Dusk",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
             }
         ],
         "name": "Legendary Dusk Heart",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:f578b09bda09f7d363d454c7fd3ade9d1d47d07c876e1652aca8a9e4967d94cf"
     },
     {
         "affixes": [
@@ -51363,16 +50357,6 @@
                 "value": 1
             },
             {
-                "name": "Frozen Storm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
@@ -51387,7 +50371,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e313c144dc37436d8ffbe0c8ab8c4d316d0d312783fe9915d7fe981a93e0de96"
     },
     {
         "affixes": [
@@ -51626,24 +50611,9 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "142"
             }
         ],
         "name": "Legendary Emissary's Stone",
@@ -51652,7 +50622,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7b3a2da3c4e03752d30f4da4e8f42ae91716563fc69e0fc4b92e9c9327c4c89a",
-        "affix_carrier_source": "partial:category:0:0:b2c99ea466c7d0965d84179f191a1764f5e928fac4cfae7d595e6dc2438c4721"
+        "affix_carrier_source": "partial:category:item:passive:7de4cda14e07522727f20a7e3e65fe807257d98c87807edbbd3b6601d64a2c38"
     },
     {
         "affixes": [
@@ -51726,11 +50696,6 @@
                 "value": "+13"
             },
             {
-                "name": "Reconstruction",
-                "type": "Quality",
-                "value": "35"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
@@ -51739,18 +50704,14 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "53"
             }
         ],
         "name": "Legendary Entropic Heartstone",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:01a14815cc06a48808167595c86cd7326000e6e7a7d61525b36af9e143b19d50"
+        "url_source": "wiki_socket_path:01a14815cc06a48808167595c86cd7326000e6e7a7d61525b36af9e143b19d50",
+        "affix_carrier_source": "partial:item:passive:a86857f5e18fb78d3a490ee6bd5a41e5a71e0909f0b00280902c9aea1cdbd0de"
     },
     {
         "affixes": [
@@ -53284,26 +52245,17 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "4"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "name": "Legendary Fragment of a Flayed Mind",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fc080d5ec0d3906ac07a023f521afbafbb72372dba61a5e58e49a5a3a241a312"
     },
     {
         "affixes": [],
@@ -53804,16 +52756,6 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "54"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Enhancement",
-                "value": "23"
             }
         ],
         "name": "Legendary Glasses of the Studious Mage",
@@ -53821,7 +52763,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:416348458f66543e6e31b8a4aed54147d743a8d56af4f1084a6354fe7dd1a0f8"
     },
     {
         "affixes": [],
@@ -55675,16 +54618,6 @@
                 "value": "156"
             },
             {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "37"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "18"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -55696,7 +54629,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8c5c9ba43a1bf6dbeb3bf8ffa65b2f692cbf518387225e84064caa4b18aba4ca"
+        "url_source": "wiki_receipt_path:8c5c9ba43a1bf6dbeb3bf8ffa65b2f692cbf518387225e84064caa4b18aba4ca",
+        "affix_carrier_source": "partial:item:passive:bb268f65af368eed4e51b40c0bfe9bf7cdd4d8d82e75762e68a4f9692986eb32"
     },
     {
         "affixes": [],
@@ -55725,25 +54659,16 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Improved Fire Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
             }
         ],
         "name": "Legendary Helm of the Red Dragon",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:5332288feb869883313385f2e9ac4dfc5ce69f2c5e5e7d14e14eae87f6eb6ea2"
     },
     {
         "affixes": [],
@@ -56036,11 +54961,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
                 "name": "Permanent Efficacy",
                 "type": "Bool",
                 "value": 1
@@ -56049,16 +54969,6 @@
                 "name": "Superior Stability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "45"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "9"
             }
         ],
         "name": "Legendary Immaculate Globe",
@@ -56066,7 +54976,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:b5099d0b547a72d6f79e84b964dad8d0f193d861f0b89304490a4216c133d784"
     },
     {
         "affixes": [],
@@ -56179,24 +55090,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Infested Armor",
@@ -56204,29 +55100,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8b4c0aa2422b4714ea9c075cb433b99d1ab70466cfb99d0b473cbb5a6fd12e4d"
+        "affix_carrier_source": "partial:category:item:passive:9033148b62bbb90e708e06b23de86420bb35628ea2c778802ab0b1b35b113954"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Infested Chainmail",
@@ -56234,29 +55115,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:898c2f9a9d8a798a653b4bf175a5ba9387a7a1a6f0c42b6ff40120001a31eac4"
+        "affix_carrier_source": "partial:category:item:passive:79de6b910dbf6585acef366bfc868e5368c50bc0b8897f4d3268feb54a88042f"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Infested Scalemail",
@@ -56264,7 +55130,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:64a5d43b31da9a8fc078c3b18ff7137bd2f3f78cdbf7b33391361609bdbde101"
+        "affix_carrier_source": "partial:category:item:passive:f0bf654862568706598a2e885f8bf7f8977247c05a077fb85b9badaa76c225ce"
     },
     {
         "affixes": [],
@@ -56590,23 +55456,14 @@
             {
                 "name": "Thorn Guard",
                 "value": "6"
-            },
-            {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Seeker",
-                "type": "Quality",
-                "value": "3"
             }
         ],
         "name": "Legendary Knife Toed Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3c32fdc544a22d9ceb9d509086bb84c00792aa5474372b671cf0dd32baff35b3"
     },
     {
         "affixes": [],
@@ -57927,16 +56784,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "30"
@@ -57956,7 +56803,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:722a080b2c273ab2a6590c37ce22175fe156894b2a0d87b275abc44b117f3564"
+        "affix_carrier_source": "partial:category:item:passive:6b7867f30ecf4c5f5ea1fec3efa6957d37d5e70601145b0d22fba4879688366c"
     },
     {
         "affixes": [],
@@ -58639,16 +57486,6 @@
                 "name": "Legendary Trap the Soul",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "44"
             }
         ],
         "name": "Legendary Necronomicannon",
@@ -58656,7 +57493,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:1c63f4c64cbcda10e2d29b9428de7e18c3d55002079caadbbde30dbc388051af"
     },
     {
         "affixes": [],
@@ -59857,16 +58695,6 @@
                 "name": "Power in Pact",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "19"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "52"
             }
         ],
         "name": "Legendary Purple Chiton Pouch",
@@ -59875,7 +58703,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "f97c36632cc2f379beaedade300dc539e6ece5c5f8617fc1d433bdace5534a10",
-        "url_source": "wiki_receipt_path:77c7e4c5569fa4d0c904fcc36577f0f0144427ad518d541fd43dba96e2ec2b4e"
+        "url_source": "wiki_receipt_path:77c7e4c5569fa4d0c904fcc36577f0f0144427ad518d541fd43dba96e2ec2b4e",
+        "affix_carrier_source": "partial:item:passive:a8dcdff5114a740fb0b1b7ea6011eeefd28c022107e50914e3a7b06b8f05222a"
     },
     {
         "affixes": [],
@@ -60089,21 +58918,6 @@
                 "value": 1
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "151"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "54"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -60114,7 +58928,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:0620aea162fc36b68402da8d76e798a296c0499fa634e59792e039f7597f56d2"
+        "affix_carrier_source": "partial:category:item:passive:e29459c871192a256c09e3b0e7612d94ff1a2e8ce95e8ca34ad24a1b72a26db6"
     },
     {
         "affixes": [],
@@ -61619,16 +60433,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "3"
@@ -61638,7 +60442,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fb01e15546653a16526b53f36717dcb20d11c2f2f41078075f97d699858e3c8f"
+        "url_source": "wiki_socket_path:fb01e15546653a16526b53f36717dcb20d11c2f2f41078075f97d699858e3c8f",
+        "affix_carrier_source": "partial:item:activated:5ccd268eb3f92e7b870db8b49c7087dbcf61564d52775f11e9939149e3b971d5"
     },
     {
         "affixes": [],
@@ -63565,19 +62370,9 @@
                 "value": "+16"
             },
             {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "25"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "169"
             },
             {
                 "name": "Arcane Augmentation",
@@ -63590,7 +62385,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:edb32802369ab0ae775a9682188b4f2567135520b797020055056225bc1cf475"
+        "url_source": "wiki_socket_path:edb32802369ab0ae775a9682188b4f2567135520b797020055056225bc1cf475",
+        "affix_carrier_source": "partial:item:passive:0ed286745c447c572aa93576b6d63b884a2bdb5db2b92428b51716f721a58b05"
     },
     {
         "affixes": [],
@@ -64762,16 +63558,6 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "50"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "39"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
             }
         ],
         "name": "Legendary Templar's Bastion",
@@ -64779,7 +63565,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6c10f457a55e737cc9616fc70d227f64c633ab38bf2071df0b67fff260d9b375"
+        "affix_carrier_source": "partial:category:item:passive:b8a8b7a2fc97f7329d93860d9181ccaf4c08c64008d311fd34bbf15c36c23fa4"
     },
     {
         "affixes": [],
@@ -64795,16 +63581,6 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "50"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "39"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
             }
         ],
         "name": "Legendary Templar's Docent",
@@ -64812,7 +63588,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:18d5174612fd17d3bc3c25096124819a3b94d746fe94d8d0c2536b28ca348a60"
+        "affix_carrier_source": "partial:category:item:passive:5bae38001c95e63d8de88d407ee4717ca60aee452cbb0c1df5ab5960256d8ae4"
     },
     {
         "affixes": [],
@@ -65407,16 +64183,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
@@ -65426,7 +64192,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:9eaac15f3c3b5a9e2d8b60a21d92595bc70d05e5cf2da9f251ecf15812772228"
+        "affix_carrier_source": "partial:category:item:passive:69776c44be8a0611a0b96a9102a9a6cdd4244547eb027186ecedbe4e3d45da51"
     },
     {
         "affixes": [
@@ -66287,16 +65053,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "11"
             }
         ],
         "name": "Legendary Wallwatch Circlet",
@@ -66304,7 +65060,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:67e2b7b4b3d180e02e035b5c0c6fdd3e1ecb5606b15e408953b6cc61f8b8014a"
     },
     {
         "affixes": [],
@@ -66713,16 +65470,6 @@
                 "value": 1
             },
             {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
                 "name": "Summon Legendary Werewolf",
                 "type": "Bool",
                 "value": 1
@@ -66731,7 +65478,8 @@
         "name": "Legendary Wolf Whistle",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:804d5a7fb78ec2f2bbd3099eee68c36dc0a48686e2e51085ac3e58e456b9faf6"
     },
     {
         "affixes": [],
@@ -67237,24 +65985,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Light Armor of the Warblade's Reflection",
@@ -67262,7 +65995,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c1b1378edeeea15f4020481e122cbc59b1853a79089cae049db1e126a50b9caa",
-        "affix_carrier_source": "partial:category:0:0:8611793652686df4e5e9480f4ff9bbf8a1523c2783912e7fdd1881708b70ab31"
+        "affix_carrier_source": "partial:category:item:passive:89f59cd09cd1823b8bfd51030df1aab81e5127ba28e1b8f3d6f21bdda365a0e5"
     },
     {
         "affixes": [],
@@ -67572,16 +66305,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "19"
             }
         ],
         "name": "Lindal's Mighty Belt",
@@ -67589,7 +66312,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:51696e3bf960e32aaa6fc4899e32b7eff6f09699f0c26279fd13c24503d30255"
     },
     {
         "affixes": [
@@ -69046,26 +67770,6 @@
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "141"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Insight",
-                "value": "26"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Machination of Madness",
@@ -69073,7 +67777,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aedae8b23cde4f57d0b59801caa93b7a33e8d8f3ffe1558cf50d6355e3666a34",
-        "pack_source": "wiki_access:0cc13854a405dd1cc226df2654fc37ea828da4adbc5bd3c7b24d70cc24c39c0b"
+        "pack_source": "wiki_access:0cc13854a405dd1cc226df2654fc37ea828da4adbc5bd3c7b24d70cc24c39c0b",
+        "affix_carrier_source": "partial:item:passive:96e0b451ba61257e9af99911474c759b1db9439ab606cab1262049ce481963d9"
     },
     {
         "affixes": [
@@ -69684,23 +68389,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ddc39fa2523a3129b416235f89b0b9dba8a4af33cbcb5f0aa7c2870021c701be"
+        "url_source": "wiki_receipt_path:ddc39fa2523a3129b416235f89b0b9dba8a4af33cbcb5f0aa7c2870021c701be",
+        "affix_carrier_source": "partial:item:activated:cabad0612e5d90dd9e4a3cb1a1d112fdb014a777abad8337ae4bee25644731c6"
     },
     {
         "affixes": [
@@ -69708,23 +68404,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:484d65e770ee2315380dd9a6e4d1f04773c7d4e97d7d576211136741d4ee8aaf"
+        "url_source": "wiki_receipt_path:484d65e770ee2315380dd9a6e4d1f04773c7d4e97d7d576211136741d4ee8aaf",
+        "affix_carrier_source": "partial:item:activated:67aa3477da74e938209f0e5492e5ae4b63a05336c9f4fdccb98af142f2051197"
     },
     {
         "affixes": [
@@ -69732,23 +68419,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:559d30ab4a32f0abaf047cfd0bb53d5f6386ad8af8ab4707ec17bb5eb7f1da00"
+        "url_source": "wiki_receipt_path:559d30ab4a32f0abaf047cfd0bb53d5f6386ad8af8ab4707ec17bb5eb7f1da00",
+        "affix_carrier_source": "partial:item:activated:1d6c19a66b0fcafe3c9f84322f40e70e14f78084d1241a0500e3315aba97beae"
     },
     {
         "affixes": [
@@ -69756,22 +68434,13 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "7"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:424df7fb1ea83146d8862045b53fbfaa50f2ed03baf27078023859b0810c2e4a"
+        "url_source": "wiki_receipt_path:424df7fb1ea83146d8862045b53fbfaa50f2ed03baf27078023859b0810c2e4a",
+        "affix_carrier_source": "partial:item:activated:2a42fc4392661639ccddbf712c3cd8c27d4eb8c6006c3bb7d44f62a6cd57c667"
     },
     {
         "affixes": [
@@ -69779,22 +68448,13 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3eba98dc3c43c9b7c7d275fa4e607cd9029b54f92824afc87e2f232bb70eea1b"
+        "url_source": "wiki_receipt_path:3eba98dc3c43c9b7c7d275fa4e607cd9029b54f92824afc87e2f232bb70eea1b",
+        "affix_carrier_source": "partial:item:activated:65c80405af4217427e4cc77ed0864b74502b340d839deeaa820dffc7f22ba7ff"
     },
     {
         "affixes": [
@@ -69802,23 +68462,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:162285a4ba07f6c90196b7249fd7c6aa1d17118a04743a9ebe28958af0cb0538"
+        "url_source": "wiki_socket_path:162285a4ba07f6c90196b7249fd7c6aa1d17118a04743a9ebe28958af0cb0538",
+        "affix_carrier_source": "partial:item:activated:bf3bdff5c5fb49ea7ad2a972f9a607d0ec009307ec774ded2595b21c1f97aeec"
     },
     {
         "affixes": [],
@@ -70082,16 +68733,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "5"
@@ -70107,7 +68748,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:78296898a45a7c17759526608d7eb0c5812b526d3385f819b1d1d9b5a0cacb6a"
+        "affix_carrier_source": "partial:category:item:passive:c4a5c7b8df623938fafe01586c4b9bab82a9a5f528339b1b5a25fe72dacecac9"
     },
     {
         "affixes": [],
@@ -70595,24 +69236,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Medium Armor of the Warblade's Reflection",
@@ -70620,7 +69246,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fee81182d5a47049a1ff84be243c96bfb3aa6ebae8f5218529df2a148fa077f5",
-        "affix_carrier_source": "partial:category:0:0:29d1f94312dd7a5d80c891b07bdb19e522cc770fc123050e14bdd81540021024"
+        "affix_carrier_source": "partial:category:item:passive:6571ee97f360b26933a9ad328d1bcc92d43be390579cb4aec98f1507604fe280"
     },
     {
         "affixes": [
@@ -71355,16 +69981,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -71375,7 +69991,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f773b1eac4a81041040b9e88450bcac92da84bdf1b6876e7574473ceb50155ce"
     },
     {
         "affixes": [],
@@ -73031,16 +71648,6 @@
                 "name": "Trap the Soul",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "12"
             }
         ],
         "name": "Necronomicannon",
@@ -73048,7 +71655,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:5962e02265ee8e5f339548289867a4411b072bbe96634411a401636d946cd978"
     },
     {
         "affixes": [],
@@ -73171,23 +71779,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Nether Grasps (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8fe36ad8b556c00856a192a8c8f38767cbe411248dd2283d2dd4091a868d1e34"
+        "url_source": "wiki_receipt_path:8fe36ad8b556c00856a192a8c8f38767cbe411248dd2283d2dd4091a868d1e34",
+        "affix_carrier_source": "partial:item:passive:50613beee759a00e40f48a0552df7502d820c6dfd16c0c9ab6b6c54f6ce3b2b8"
     },
     {
         "affixes": [
@@ -73200,23 +71799,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Nether Grasps (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5bd7fb03b2b4304060eea1ef1e5f0f1baf4c1c79f9758dff86b6924e7565d1b8"
+        "url_source": "wiki_receipt_path:5bd7fb03b2b4304060eea1ef1e5f0f1baf4c1c79f9758dff86b6924e7565d1b8",
+        "affix_carrier_source": "partial:item:passive:6a641479818d5dd76371a96c9be024e659fca6c9d9de4daba68eef5d21eecd33"
     },
     {
         "affixes": [
@@ -73229,23 +71819,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Nether Grasps (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2eecd1ea3dd21c71782edb543d83e14d9ab0b1e048fed676e151595e7553d024"
+        "url_source": "wiki_receipt_path:2eecd1ea3dd21c71782edb543d83e14d9ab0b1e048fed676e151595e7553d024",
+        "affix_carrier_source": "partial:item:passive:a5c10c3eabd3189f927850852070dc7fbe6b855058088b9562da99e33c973250"
     },
     {
         "affixes": [
@@ -73258,23 +71839,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Nether Grasps (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:b234946ff92148690744424a2705494a2242aa3b992065fa3076d9efaa6f85b9"
     },
     {
         "affixes": [
@@ -73287,23 +71859,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Nether Grasps (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:22650b18c0ebadaf6650a94d94221a966be1bbf5c3978b396dd64af61a10dea8"
     },
     {
         "affixes": [
@@ -73315,16 +71878,6 @@
             {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
-                "value": "10"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
                 "value": "10"
             }
         ],
@@ -73332,7 +71885,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3ced22706d6ba8965849df2427e59bc7c2e5b3271f599c6c29c13dce359107f9"
     },
     {
         "affixes": [],
@@ -73620,23 +72174,14 @@
                 "name": "Protection from Evil clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Nightforge Darkhelm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7440cdc5351c8979a1b8d944f7dc330eb150d4be185efa439e97fe31e9690690"
+        "url_source": "wiki_socket_path:7440cdc5351c8979a1b8d944f7dc330eb150d4be185efa439e97fe31e9690690",
+        "affix_carrier_source": "partial:item:activated:52ffe202ab1fff3493f94cfe648da83bc58bf41bd5cf27bdd6eb328aa75d1bd8"
     },
     {
         "affixes": [],
@@ -74370,19 +72915,9 @@
                 "value": 1
             },
             {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Noxious Embers",
@@ -74390,7 +72925,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5",
         "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:9435eb1840793e7306a79144dd2280cf9d387da3a61c801b3c513bbad06bc94a"
     },
     {
         "affixes": [],
@@ -75101,24 +73637,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Outfit of the Warblade's Reflection",
@@ -75126,7 +73647,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:181252d33506a4cd147ab9ceabb6a25c9afe708712bd3be3092dd59f8a877edd",
-        "affix_carrier_source": "partial:category:0:0:f200c8470a95ba7617a9b25dd9a9808c4b0a8fdb531d797356df72282000baf4"
+        "affix_carrier_source": "partial:category:item:passive:8d11116a6155afae7735ced3cf7b4591445b7dd895da6800d84ae57a0c9f6f64"
     },
     {
         "affixes": [],
@@ -75262,16 +73783,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "270"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Profane",
-                "value": "3"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "11"
             }
         ],
         "name": "Page Regalia: Exiled Tactica",
@@ -75280,7 +73791,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988"
+        "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988",
+        "affix_carrier_source": "partial:item:passive:eae580eef72aa2da9cb86252371a503fc0b46b1969626341c5c21797fe91be7f"
     },
     {
         "affixes": [
@@ -76982,23 +75494,14 @@
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "78"
             }
         ],
         "name": "Plume of Adherence",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:070afb6b0dd0d161d5acbaae2d16a5934c613be80b7f60f450603f6ad9532f6c"
+        "url_source": "wiki_socket_path:070afb6b0dd0d161d5acbaae2d16a5934c613be80b7f60f450603f6ad9532f6c",
+        "affix_carrier_source": "partial:item:passive:a06381829a6b35f4d6874170d9096e8e8e6cf19add0c00edcf258243c4b5d0e1"
     },
     {
         "affixes": [],
@@ -77899,16 +76402,6 @@
                 "name": "Power in Pact",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "20"
             }
         ],
         "name": "Purple Chiton Pouch",
@@ -77917,7 +76410,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "33722d3a2a45919e845a9579f95ad0019d5ee737a798e273837e31d52bb39433",
-        "url_source": "wiki_receipt_path:9048a5d93e255f8562eac5e2885d4846f1de87628c8ce8f98ff38d4a5b8e0541"
+        "url_source": "wiki_receipt_path:9048a5d93e255f8562eac5e2885d4846f1de87628c8ce8f98ff38d4a5b8e0541",
+        "affix_carrier_source": "partial:item:passive:8f7912453ac972f9c640645b07025a7e9585e79934d1f83abd472d2bf745023f"
     },
     {
         "affixes": [
@@ -78973,16 +77467,6 @@
                 "value": 1
             },
             {
-                "name": "Frozen Thunderstorm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Power of the Frozen Thunderstorm",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
                 "name": "Greater Water Elemental Form",
                 "type": "Bool",
                 "value": 1
@@ -78997,7 +77481,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6885525d4514606d2bfe1b5671da1514235e829e6fbfd7e5fcab2e9a1117b612"
     },
     {
         "affixes": [],
@@ -80162,23 +78647,14 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "22"
             }
         ],
         "name": "Ring of Thelis",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b7475dee5908d1ce8b3e6cc3073a612105136dd585d85bda893fe94d7b3a0a37"
+        "url_source": "wiki_receipt_path:b7475dee5908d1ce8b3e6cc3073a612105136dd585d85bda893fe94d7b3a0a37",
+        "affix_carrier_source": "partial:item:passive:2ee97c25cbcf36eab5d9dcb22661499ffc380a37d7db4950d7cb2142ae202c9a"
     },
     {
         "affixes": [
@@ -81107,11 +79583,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "4"
@@ -81120,25 +79591,16 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Robe of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:49b135680005737a6c203fef45873ffb10270f8fc7ec59cbb64e6bd3279ed005"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -81148,17 +79610,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Robe of Shadow (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:089e9d2d67d1bdb1a5bd563ca40202ccd4bf59fc7bfcc4448e7c83709b040a8d"
     },
     {
         "affixes": [
@@ -81333,24 +79791,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Robe of the Warblade's Reflection",
@@ -81358,7 +79801,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9bf2e0d052f088c6f030e1fdc1ee2b97f6a53ff1f7bfe33e039dbcf1a79b5f61",
-        "affix_carrier_source": "partial:category:0:0:0492111af4ccdf673dea8b221e48eab3a054c6bc2c8087a094e6c1d6d444fded"
+        "affix_carrier_source": "partial:category:item:passive:e27855d434e4f02078f88eb062246f63073cda7822276755f5320fcad6cc3cc5"
     },
     {
         "affixes": [],
@@ -82400,16 +80843,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Sanctified Gages",
@@ -82417,7 +80850,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "upgrade_host_source": "60ba5359859cf69e36e5f7ba3f720147c1d293bfa3d1a54ae7b67d838e880b59",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:aa5bd68ff3cacf1bc15e437491c6fecd36de1cae6473cc7d252e0d7bd3eb2cd2"
     },
     {
         "affixes": [
@@ -83532,22 +81966,13 @@
                 "name": "Sacred",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Abjuration Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "66"
             }
         ],
         "name": "Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:cc44e080d308a42e98addfe39b3d8aa6211d5cff917016ec7d8e9ec9a3baca93"
     },
     {
         "affixes": [],
@@ -84860,26 +83285,17 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
                 "name": "Summon Xoriat Horror clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Shard of Xoriat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2bf952a462850f0631c81875f56e5555bceceb6196dbdddeba7640f70890f97b"
+        "url_source": "wiki_receipt_path:2bf952a462850f0631c81875f56e5555bceceb6196dbdddeba7640f70890f97b",
+        "affix_carrier_source": "partial:item:passive:8aee411fb5fb8fabd94b0afb5fd18e639353491e5e80cca0727bd11a981db7cf"
     },
     {
         "affixes": [],
@@ -86398,23 +84814,14 @@
                 "name": "Shout clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Will Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Sign of Xoriat",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:05f290eb2bdb150c958b53d88d76e3ef558932a467cc6abd8a8de008a441838c"
+        "url_source": "wiki_socket_path:05f290eb2bdb150c958b53d88d76e3ef558932a467cc6abd8a8de008a441838c",
+        "affix_carrier_source": "partial:item:passive:bf28d8e2c193dbaff1284c4d9bdd60ecb787bfdedb5891509f013c384d862a49"
     },
     {
         "affixes": [],
@@ -89133,26 +87540,6 @@
                 "name": "Elemental Spiral",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "145"
             }
         ],
         "name": "Spiral, the Voice of the Elements",
@@ -89160,7 +87547,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:407ec63ad713a13249cf2e0286138502dab44067cab49eff6d0cf3a5207c5bd4"
+        "url_source": "wiki_socket_path:407ec63ad713a13249cf2e0286138502dab44067cab49eff6d0cf3a5207c5bd4",
+        "affix_carrier_source": "partial:item:passive:a21a38c2f6d5312b4c83f1485e0939bfaaf359d4ae2745d9f06dfbdb291988fa"
     },
     {
         "affixes": [
@@ -89455,19 +87843,9 @@
                 "value": "+5"
             },
             {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "13"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "86"
             },
             {
                 "name": "Lesser Arcane Augmentation",
@@ -89480,7 +87858,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c5530d93da7a369854bbb2be25f7d39368e1044e0444197484ba2d195e4f3e62"
     },
     {
         "affixes": [
@@ -89554,16 +87933,6 @@
                 "value": "22"
             },
             {
-                "name": "Power of the Flames of Purity",
-                "type": "Equipment",
-                "value": "148"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Sacred",
-                "value": "2"
-            },
-            {
                 "name": "Summer's Impertenence",
                 "type": "Bool",
                 "value": 1
@@ -89574,7 +87943,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:519d8b3d2bb7bd1404a0979167d86a7f06ffccc3d59b4364c9e9f2e233dd10a8"
+        "url_source": "wiki_receipt_path:519d8b3d2bb7bd1404a0979167d86a7f06ffccc3d59b4364c9e9f2e233dd10a8",
+        "affix_carrier_source": "partial:item:passive:d17a835c7398b7eb233d71154d629c71632988b5b9c1559bc402e7ae842af7d9"
     },
     {
         "affixes": [
@@ -89594,21 +87964,6 @@
                 "value": 1
             },
             {
-                "name": "Moonlit Haunt Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Power of the Moonlit Haunt",
-                "type": "Equipment",
-                "value": "148"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Profane",
-                "value": "2"
-            },
-            {
                 "name": "Winter's Impertenence",
                 "type": "Bool",
                 "value": 1
@@ -89619,7 +87974,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e41aed94d8d69c356257491d2bd81f87227804e316ad6d0cb01de731ffe85643"
+        "url_source": "wiki_receipt_path:e41aed94d8d69c356257491d2bd81f87227804e316ad6d0cb01de731ffe85643",
+        "affix_carrier_source": "partial:item:passive:bf0c25fe846760fe6ebb57f68e9c4d7d910287b361630a3c1e49a34d69db6116"
     },
     {
         "affixes": [],
@@ -90605,11 +88961,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Deception",
                 "value": "8"
             },
@@ -90629,7 +88980,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9ebfb94b1eb6bf649f4718ad0cd246a0b027765f8206d9935927b5ac93081df4"
+        "url_source": "wiki_receipt_path:9ebfb94b1eb6bf649f4718ad0cd246a0b027765f8206d9935927b5ac93081df4",
+        "affix_carrier_source": "partial:item:passive:b8c57c37fee4dded4157567a5a2a353f3ac01b3017376149ea45e912463a7784"
     },
     {
         "affixes": [],
@@ -91094,11 +89446,6 @@
                 "value": "30"
             },
             {
-                "name": "Constitution",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -91108,7 +89455,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0f0676dbd82ec1bbca752c8f0213ec4f065188847e1d75e5b21c49f25a26c9d1"
     },
     {
         "affixes": [
@@ -92381,16 +90729,6 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "35"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "18"
             }
         ],
         "name": "Tattered Scrolls of the Broken One",
@@ -92398,7 +90736,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4861a5a20ef17d140292898a724d236734f051511e5ab63f552a4fb1f4d6c97e"
     },
     {
         "affixes": [
@@ -92457,23 +90796,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "5"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "name": "Templar's Bastion",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:64c14eaa5a6bb5c520000607af1f12c23d8d5a79b1a2658f7c47b74b17dadf4a"
+        "affix_carrier_source": "partial:category:item:passive:7b613f0f82b5866ca604c39a19e7fc6939c19c2d6a2a546540ff41e30d40a0d2"
     },
     {
         "affixes": [],
@@ -92500,23 +90829,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "5"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "name": "Templar's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6c8538c3e16cc3d3f7ed72631bb3d14bf8b1ead9598436c7272807d7ca1d7dc4"
+        "affix_carrier_source": "partial:category:item:passive:a26e4370ec5a14df99979f57e645db408076ab87a9688e8864eafb2bb42bf85b"
     },
     {
         "affixes": [],
@@ -92681,26 +91000,17 @@
                 "value": 1
             },
             {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "20"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "3"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Thaarak Bracelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741"
+        "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741",
+        "affix_carrier_source": "partial:item:activated:29d6a9715f8e035a0f25cb00e7a96895f52a056c69f56f0bbde08f8c65deae77"
     },
     {
         "affixes": [],
@@ -93058,23 +91368,14 @@
                 "name": "Otto's Resistible Dance clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "The Big Top",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a"
+        "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a",
+        "affix_carrier_source": "partial:item:activated:de6a718504099d49bf66222400365fd7069f520e193e43df9ae82a8d7b9d36bf"
     },
     {
         "affixes": [],
@@ -94212,26 +92513,6 @@
                 "value": 1
             },
             {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "53"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "53"
-            },
-            {
-                "name": "Negative Amplification",
-                "type": "Profane",
-                "value": "53"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Energy Siphon",
                 "type": "Bool",
                 "value": 1
@@ -94247,7 +92528,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:05a38bbe95865cd1012b54064ec2725a6d2bbaa74e0d516215697e9ad8f40397"
     },
     {
         "affixes": [
@@ -94426,23 +92708,14 @@
                 "name": "Fire Vulnerability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "name": "The Inferno's Demands",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2e4daa4e8660bdb0036ceae77afb33ebc39c226c99352750ff8c01a5f37c6501"
+        "url_source": "wiki_receipt_path:2e4daa4e8660bdb0036ceae77afb33ebc39c226c99352750ff8c01a5f37c6501",
+        "affix_carrier_source": "partial:item:passive:3a8505206864db244668ef72fb8b7d555c78268297249ab4bc2b77a9a3f2187e"
     },
     {
         "affixes": [
@@ -94460,23 +92733,14 @@
                 "name": "Mind Tear",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "148"
             }
         ],
         "name": "The Inferno's Desire",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:324df60b472a7bff8b8d85e56c320e2c941479d6d554d024b7a1ae6eff47f6f3"
     },
     {
         "affixes": [],
@@ -94944,23 +93208,14 @@
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "63"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "name": "The Magic Conch",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:4a64783378f9cf8a43d331e6191a6012c453cb9c938d69b067fb1e5ece657c9d"
     },
     {
         "affixes": [],
@@ -96027,16 +94282,6 @@
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Power of the Frozen Thunderstorm",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "hand_prefix_source": "07f61e2fcbded704c604a651295266a0616e19a3acaa63c3465daac5e60ed65d",
@@ -96045,7 +94290,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a6cd5534a06d870e02892adc12c6ba5d0fbbd3e63eea1969518df32daf8b6c5a"
     },
     {
         "affixes": [],
@@ -97708,16 +95954,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "5"
@@ -97728,7 +95964,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:7bfde46b77af8f8c2f1adadb5e72cf2f74dc9d80c0b60ac1db97123440ab29f2"
+        "affix_carrier_source": "partial:category:item:passive:b27e9e28e3c09fe00127cdba881d4fcf185f6f649a0e6aa425625f712d2ee901"
     },
     {
         "affixes": [
@@ -98249,23 +96485,14 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Tumbleweed",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e0ff494549d6726856f8526ac3d2aaa6fcfd287be40852f355c670ae6d87331d"
+        "url_source": "wiki_receipt_path:e0ff494549d6726856f8526ac3d2aaa6fcfd287be40852f355c670ae6d87331d",
+        "affix_carrier_source": "partial:item:passive:89fab4e308ec40452aca2974142c8a7fab6e982b93e3a14ab4581e7cbba5f075"
     },
     {
         "affixes": [],
@@ -98408,23 +96635,14 @@
                 "name": "Blood Sacrifice clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "15"
             }
         ],
         "name": "Twisted Talisman",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:5c1293105507f22b38413938eee2004f6eaba3803cf4a683be94379d5c361610"
     },
     {
         "affixes": [],
@@ -99296,19 +97514,9 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
             }
         ],
         "name": "Vim and Vigor",
@@ -99316,7 +97524,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c95c33dabc2843a29d6c2030cba2c1f2d337f2bf8f843f804b6b6c44d36fc040"
     },
     {
         "affixes": [],
@@ -99814,16 +98023,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "6"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "7"
             }
         ],
         "name": "Wallwatch Circlet",
@@ -99831,7 +98030,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f6262571b9dfa5b3a50ec4dc19380d3c7782a3e6f643dc23c1000fd65ad97004"
     },
     {
         "affixes": [
@@ -101046,23 +99246,14 @@
                 "name": "Charm Canine clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "6"
             }
         ],
         "name": "Wolf Whistle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:82637ba9e5e4b455c1adec297eea2605a64e5cd3cf384dfcdd8485dacb405b95"
     },
     {
         "affixes": [

@@ -1,0 +1,4416 @@
+{
+  "records": {
+    "The Heart of the Prince": {
+      "name": "The Heart of the Prince",
+      "url": "/page/Item:The_Heart_of_the_Prince",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 707886,
+      "lines": [
+        "+15 Orb Bonus",
+        "Lifeblood of the Undead Prince",
+        "Competence Healing Amplification +53",
+        "Repair Amplification +53",
+        "Profane Negative Amplification +53",
+        "Constitution +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Gauntlets of the Arcane Soldier": {
+      "name": "Gauntlets of the Arcane Soldier",
+      "url": "/page/Item:Gauntlets_of_the_Arcane_Soldier",
+      "ml": 26,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 694881,
+      "lines": [
+        "Quality Spell Focus Mastery +2",
+        "Arcane Augmentation IX",
+        "Quality Spellcraft +5",
+        "Quality Wizardry +67"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 23)": {
+      "name": "Backstabber's Gloves (level 23)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_23)",
+      "ml": 23,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 677128,
+      "lines": [
+        "Bluff +17"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 24)": {
+      "name": "Backstabber's Gloves (level 24)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_24)",
+      "ml": 24,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 677124,
+      "lines": [
+        "Bluff +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 25)": {
+      "name": "Backstabber's Gloves (level 25)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_25)",
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 677121,
+      "lines": [
+        "Bluff +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Blood-Stained Doctor's Gloves": {
+      "name": "Blood-Stained Doctor's Gloves",
+      "url": "/page/Item:Blood-Stained_Doctor%27s_Gloves",
+      "ml": 8,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 685039,
+      "lines": [
+        "Insightful Assassinate +2",
+        "Insightful Deception +1",
+        "Improved Deception +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Blood-Stained Doctor's Gloves": {
+      "name": "Legendary Blood-Stained Doctor's Gloves",
+      "url": "/page/Item:Legendary_Blood-Stained_Doctor%27s_Gloves",
+      "ml": 34,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 685273,
+      "lines": [
+        "Insightful Assassinate +8",
+        "Insightful Deception +6",
+        "Improved Deception +22"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Bluescale Guides": {
+      "name": "Bluescale Guides",
+      "url": "/page/Item:Bluescale_Guides",
+      "ml": 27,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 628648,
+      "lines": [
+        "Efficient Metamagic - Embolden II",
+        "Magical Efficiency 10%",
+        "Quality Mystic Diversion +4%",
+        "Profane Well Rounded +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Molten Adamantine Gauntlets": {
+      "name": "Molten Adamantine Gauntlets",
+      "url": "/page/Item:Molten_Adamantine_Gauntlets",
+      "ml": 29,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 633517,
+      "lines": [
+        "Pierce Adamantine",
+        "Insightful Accuracy +10",
+        "Doublestrike 15%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Sanctified Gages": {
+      "name": "Sanctified Gages",
+      "url": "/page/Item:Sanctified_Gages",
+      "ml": 26,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 684824,
+      "lines": [
+        "Scorching Sun",
+        "Greater Dispelling Guard",
+        "Extra Smites 2",
+        "Deadly +10",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "The Volley's Aria": {
+      "name": "The Volley's Aria",
+      "url": "/page/Item:The_Volley%27s_Aria",
+      "ml": 35,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 715899,
+      "lines": [
+        "Shadow Striker",
+        "Power of the Frozen Thunderstorm +169",
+        "Insightful Enchantment Focus +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Death's Handiwork": {
+      "name": "Death's Handiwork",
+      "url": "/page/Item:Death%27s_Handiwork",
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690654,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+4 Orb Bonus",
+        "Profane Negative Amplification +30",
+        "Nullification +94",
+        "Insightful Necromancy Focus +2",
+        "False Life +29"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          5,
+          5,
+          6
+        ]
+      ],
+      "shield_bonus": "+3"
+    },
+    "Legendary Death's Handiwork": {
+      "name": "Legendary Death's Handiwork",
+      "url": "/page/Item:Legendary_Death%27s_Handiwork",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690658,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+9 Orb Bonus",
+        "Profane Negative Amplification +53",
+        "Nullification +142",
+        "Insightful Necromancy Focus +3",
+        "False Life +50"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          5,
+          5,
+          6
+        ]
+      ],
+      "shield_bonus": "+6"
+    },
+    "Increased Potential": {
+      "name": "Increased Potential",
+      "url": "/page/Item:Increased_Potential",
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690650,
+      "lines": [
+        "+5 Orb Bonus",
+        "Wizardry V",
+        "Insightful Spell Penetration I",
+        "Quality Spell Focus I"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": "+3"
+    },
+    "Epic Increased Potential": {
+      "name": "Epic Increased Potential",
+      "url": "/page/Item:Epic_Increased_Potential",
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690652,
+      "lines": [
+        "+12 Orb Bonus",
+        "Wizardry XI",
+        "Insightful Spell Penetration II",
+        "Quality Spell Focus Mastery II"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": "+6"
+    },
+    "Nether Grasps (level 16)": {
+      "name": "Nether Grasps (level 16)",
+      "url": "/page/Item:Nether_Grasps_(level_16)",
+      "ml": 16,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649299,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +15",
+        "Seeker +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 17)": {
+      "name": "Nether Grasps (level 17)",
+      "url": "/page/Item:Nether_Grasps_(level_17)",
+      "ml": 17,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649309,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +15",
+        "Seeker +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 18)": {
+      "name": "Nether Grasps (level 18)",
+      "url": "/page/Item:Nether_Grasps_(level_18)",
+      "ml": 18,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649290,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +17",
+        "Seeker +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 23)": {
+      "name": "Nether Grasps (level 23)",
+      "url": "/page/Item:Nether_Grasps_(level_23)",
+      "ml": 23,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649253,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +17",
+        "Seeker +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 24)": {
+      "name": "Nether Grasps (level 24)",
+      "url": "/page/Item:Nether_Grasps_(level_24)",
+      "ml": 24,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649313,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Arcane Casting Dexterity",
+        "Open Lock +17",
+        "Seeker +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 25)": {
+      "name": "Nether Grasps (level 25)",
+      "url": "/page/Item:Nether_Grasps_(level_25)",
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649311,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Arcane Casting Dexterity",
+        "Open Lock +20",
+        "Seeker +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Hallowed Gauntlets": {
+      "name": "Hallowed Gauntlets",
+      "url": "/page/Item:Hallowed_Gauntlets",
+      "ml": 21,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 631348,
+      "lines": [
+        "Hallowed +10",
+        "Sacred +10",
+        "Sheltering +25",
+        "Fortitude Save +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "Adherent's Pendant": {
+      "name": "Adherent's Pendant",
+      "url": "/page/Item:Adherent%27s_Pendant",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 628161,
+      "lines": [
+        "Required Class: Paladin (UMD: 0)",
+        "Healing Lore +12%",
+        "Devotion +80",
+        "Wizardry +121"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Adherent's Pendant": {
+      "name": "Epic Adherent's Pendant",
+      "url": "/page/Item:Epic_Adherent%27s_Pendant",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629817,
+      "lines": [
+        "Required Class: Paladin (UMD: 16)",
+        "Healing Lore +16%",
+        "Devotion +111",
+        "Wizardry +195"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Conduit of the Soul": {
+      "name": "Conduit of the Soul",
+      "url": "/page/Item:Conduit_of_the_Soul",
+      "ml": 15,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629110,
+      "lines": [
+        "Lesser Divine Augmentation IX",
+        "Wizardry +154",
+        "Healing Lore +14%",
+        "Quality Devotion +23"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Conduit of the Soul": {
+      "name": "Legendary Conduit of the Soul",
+      "url": "/page/Item:Legendary_Conduit_of_the_Soul",
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 631977,
+      "lines": [
+        "Divine Augmentation IX",
+        "Wizardry +269",
+        "Healing Lore +21%",
+        "Quality Devotion +35"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Elder's Focus": {
+      "name": "Elder's Focus",
+      "url": "/page/Item:Elder%27s_Focus",
+      "ml": 7,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629716,
+      "lines": [
+        "Efficient Metamagic - Extend I",
+        "Spellcraft +10",
+        "Wizardry +60"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Chains of Yeenoghu": {
+      "name": "Chains of Yeenoghu",
+      "url": "/page/Item:Chains_of_Yeenoghu",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 699244,
+      "lines": [
+        "Quality Accuracy +2",
+        "Blood Rage",
+        "Incite +62"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Chains of Yeenoghu": {
+      "name": "Legendary Chains of Yeenoghu",
+      "url": "/page/Item:Legendary_Chains_of_Yeenoghu",
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 700046,
+      "lines": [
+        "Quality Accuracy +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Locus of Vol": {
+      "name": "Epic Locus of Vol",
+      "url": "/page/Item:Epic_Locus_of_Vol",
+      "ml": 27,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 693990,
+      "lines": [
+        "Taint of Evil",
+        "Fearsome",
+        "Blood Rage",
+        "Manslayer",
+        "Vitality +40",
+        "Intimidate +20"
+      ],
+      "coordinates": [
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Sign of Xoriat": {
+      "name": "Sign of Xoriat",
+      "url": "/page/Item:Sign_of_Xoriat",
+      "ml": 9,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 634749,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 20)",
+        "Shout — 3 Charges",
+        "Spot +10",
+        "Will Save -2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Vim and Vigor": {
+      "name": "Vim and Vigor",
+      "url": "/page/Item:Vim_and_Vigor",
+      "ml": 18,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 635721,
+      "lines": [
+        "Strength +7",
+        "Greater False Life",
+        "Greater Heroism",
+        "Natural Armor +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Vim and Vigor": {
+      "name": "Epic Vim and Vigor",
+      "url": "/page/Item:Epic_Vim_and_Vigor",
+      "ml": 26,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 630574,
+      "lines": [
+        "Strength +11",
+        "Superior False Life",
+        "Greater Heroism",
+        "Natural Armor +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Headman's Hood": {
+      "name": "Epic Headman's Hood",
+      "url": "/page/Item:Epic_Headman%27s_Hood",
+      "ml": 25,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630153,
+      "lines": [
+        "Blood Rage",
+        "Intimidate +19",
+        "Incite +107"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Helm of the Artblade": {
+      "name": "Helm of the Artblade",
+      "url": "/page/Item:Helm_of_the_Artblade",
+      "ml": 13,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 685230,
+      "lines": [
+        "Power of Creeping Dust +87",
+        "Magical Sheltering +17",
+        "Insightful Physical Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Helm of the Artblade": {
+      "name": "Legendary Helm of the Artblade",
+      "url": "/page/Item:Legendary_Helm_of_the_Artblade",
+      "ml": 33,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 685368,
+      "lines": [
+        "Power of Creeping Dust +156",
+        "Magical Sheltering +37",
+        "Insightful Physical Sheltering +18"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Plume of Adherence": {
+      "name": "Plume of Adherence",
+      "url": "/page/Item:Plume_of_Adherence",
+      "ml": 15,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633996,
+      "lines": [
+        "Efficient Metamagic - Maximize I",
+        "Magnetism +78",
+        "Combustion +78"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Wallwatch Circlet": {
+      "name": "Wallwatch Circlet",
+      "url": "/page/Item:Wallwatch_Circlet",
+      "ml": 15,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 635751,
+      "lines": [
+        "Tendon Slice +6",
+        "Accuracy +12",
+        "Reflex Save +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Wallwatch Circlet": {
+      "name": "Legendary Wallwatch Circlet",
+      "url": "/page/Item:Legendary_Wallwatch_Circlet",
+      "ml": 29,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633161,
+      "lines": [
+        "Tendon Slice +10",
+        "Accuracy +20",
+        "Reflex Save +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Purple Chiton Pouch": {
+      "name": "Purple Chiton Pouch",
+      "url": "/page/Item:Purple_Chiton_Pouch",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 707336,
+      "lines": [
+        "Power in Pact +1",
+        "Insightful Magical Sheltering +7",
+        "Profane Lifeforce +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Purple Chiton Pouch": {
+      "name": "Legendary Purple Chiton Pouch",
+      "url": "/page/Item:Legendary_Purple_Chiton_Pouch",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 707321,
+      "lines": [
+        "Power in Pact +3",
+        "Insightful Magical Sheltering +19",
+        "Profane Lifeforce +52"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Shard of Xoriat": {
+      "name": "Shard of Xoriat",
+      "url": "/page/Item:Shard_of_Xoriat",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 634625,
+      "lines": [
+        "Exceptional Charisma +1",
+        "Summon Xoriat Horror — 3 Charges",
+        "Enchantment Focus +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Demogorgon's Reign": {
+      "name": "Demogorgon's Reign",
+      "url": "/page/Item:Demogorgon%27s_Reign",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 703543,
+      "lines": [
+        "Insightful Fortification +87%",
+        "Insightful Spell Lore V",
+        "Curse Absorption - 10 Charges (Recharged/Day: 10)",
+        "Quality Potency +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Fragment of a Flayed Mind": {
+      "name": "Legendary Fragment of a Flayed Mind",
+      "url": "/page/Item:Legendary_Fragment_of_a_Flayed_Mind",
+      "ml": 32,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632301,
+      "lines": [
+        "Quality Wisdom +3",
+        "Superior Reinforced Fists",
+        "Enhanced Ki +4",
+        "Concentration +21"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Corroded Iron Figurine": {
+      "name": "Legendary Corroded Iron Figurine",
+      "url": "/page/Item:Legendary_Corroded_Iron_Figurine",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 691883,
+      "lines": [
+        "Stunning +15",
+        "Insightful Stunning +6",
+        "Insightful Sheltering +17",
+        "Protection +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Seraphim": {
+      "name": "Seraphim",
+      "url": "/page/Item:Seraphim",
+      "ml": 11,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 693998,
+      "lines": [
+        "Sacred",
+        "Hallowed +2",
+        "Abjuration Focus +1",
+        "Devotion +66"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "Baphomet's Reign": {
+      "name": "Baphomet's Reign",
+      "url": "/page/Item:Baphomet%27s_Reign",
+      "ml": 35,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 700300,
+      "lines": [
+        "Legendary Conditioning +15%",
+        "Legendary Deadly +3",
+        "Unstoppable Staggering Blow",
+        "Quality Sheltering +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Black Pearl Ring": {
+      "name": "Black Pearl Ring",
+      "url": "/page/Item:Black_Pearl_Ring",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 628574,
+      "lines": [
+        "Wisdom +14",
+        "Frozen Depths Lore +22%",
+        "Power of the Frozen Depths +154"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Deathwarden": {
+      "name": "Legendary Deathwarden",
+      "url": "/page/Item:Legendary_Deathwarden",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 632042,
+      "lines": [
+        "Deathblock",
+        "Healing Lore +21%",
+        "Efficient Metamagic - Empower Healing II",
+        "Exceptional Devotion +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Ring of Thelis": {
+      "name": "Ring of Thelis",
+      "url": "/page/Item:Ring_of_Thelis",
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 634268,
+      "lines": [
+        "Efficient Metamagic - Empower II",
+        "Wizardry VII",
+        "Spell Resistance +22"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Strange Tidings": {
+      "name": "Strange Tidings",
+      "url": "/page/Item:Strange_Tidings",
+      "ml": 26,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 681159,
+      "lines": [
+        "Dexterity +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Tumbleweed": {
+      "name": "Tumbleweed",
+      "url": "/page/Item:Tumbleweed",
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 635625,
+      "lines": [
+        "Attack Bonus +2",
+        "Dexterity +6",
+        "Tumble +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Boots of Blessed Travels": {
+      "name": "Boots of Blessed Travels",
+      "url": "/page/Item:Boots_of_Blessed_Travels",
+      "ml": 26,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 628666,
+      "lines": [
+        "Dodge +13%",
+        "Quality Armor Mastery +2",
+        "Speed XV",
+        "Freedom of Movement",
+        "Insightful Reflex Save +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "effect_revision": 682815
+    },
+    "Bugkickers": {
+      "name": "Bugkickers",
+      "url": "/page/Item:Bugkickers",
+      "ml": 4,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 685052,
+      "lines": [
+        "Enhanced Ki +1",
+        "Deadly +3",
+        "Crippling",
+        "Combat Mastery +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Bugkickers": {
+      "name": "Legendary Bugkickers",
+      "url": "/page/Item:Legendary_Bugkickers",
+      "ml": 33,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 703079,
+      "lines": [
+        "Enhanced Ki +5",
+        "Deadly +12",
+        "Crippling",
+        "Combat Mastery +12"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Knife Toed Boots": {
+      "name": "Knife Toed Boots",
+      "url": "/page/Item:Knife_Toed_Boots",
+      "ml": 13,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 631667,
+      "lines": [
+        "Thorn Guard +4",
+        "Armor-Piercing 12%",
+        "Quality Seeker +1",
+        "Quality Strength +1"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Knife Toed Boots": {
+      "name": "Legendary Knife Toed Boots",
+      "url": "/page/Item:Legendary_Knife_Toed_Boots",
+      "ml": 28,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 632514,
+      "lines": [
+        "Thorn Guard +6",
+        "Armor-Piercing 20%",
+        "Quality Strength +3",
+        "Quality Seeker +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Arcane Shard": {
+      "name": "Arcane Shard",
+      "url": "/page/Item:Arcane_Shard",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 628289,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Efficient Metamagic - Maximize II",
+        "Spell Penetration II",
+        "Potency +40"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Creeping Dust Conduit": {
+      "name": "Creeping Dust Conduit",
+      "url": "/page/Item:Creeping_Dust_Conduit",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 689887,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Creeping Dust Lore +14%",
+        "Power of Creeping Dust +94",
+        "Conjuration Focus +5",
+        "Evocation Focus +5",
+        "Arcane Augmentation IX",
+        "Quality Spell Focus Mastery +1"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          7,
+          5,
+          7
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Legendary Creeping Dust Conduit": {
+      "name": "Legendary Creeping Dust Conduit",
+      "url": "/page/Item:Legendary_Creeping_Dust_Conduit",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 688276,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Creeping Dust Lore +21%",
+        "Power of Creeping Dust +142",
+        "Conjuration Focus +7",
+        "Evocation Focus +7",
+        "Arcane Augmentation IX",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          7,
+          5,
+          7
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Staff of the Demonic Resurrector": {
+      "name": "Staff of the Demonic Resurrector",
+      "url": "/page/Item:Staff_of_the_Demonic_Resurrector",
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 699660,
+      "lines": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Insightful Necromancy Focus +2",
+        "Blighted Lore +13%",
+        "Power of the Blight +86"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Legendary Staff of the Demonic Resurrector": {
+      "name": "Legendary Staff of the Demonic Resurrector",
+      "url": "/page/Item:Legendary_Staff_of_the_Demonic_Resurrector",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 700285,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Insightful Necromancy Focus +7",
+        "Blighted Lore +25%",
+        "Power of the Blight +169"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 16
+    },
+    "Legendary Echo of Wave": {
+      "name": "Legendary Echo of Wave",
+      "url": "/page/Item:Legendary_Echo_of_Wave",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 722378,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Legendary Cerulean Wave",
+        "Frozen Storm Lore +21%",
+        "Power of the Frozen Storm +142"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Reflection of Wave": {
+      "name": "Reflection of Wave",
+      "url": "/page/Item:Reflection_of_Wave",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 654939,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Paragon Cerulean Wave",
+        "Frozen Thunderstorm Lore +21%",
+        "Power of the Frozen Thunderstorm +145"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Staff of the Summer Solstice": {
+      "name": "Staff of the Summer Solstice",
+      "url": "/page/Item:Staff_of_the_Summer_Solstice",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 691457,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Titania's Warmth",
+        "Purifying Flame Lore +22%",
+        "Power of the Flames of Purity +148",
+        "Sacred Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Staff of the Winter Solstice": {
+      "name": "Staff of the Winter Solstice",
+      "url": "/page/Item:Staff_of_the_Winter_Solstice",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 691458,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Shielded by Moonlight",
+        "Moonlit Haunt Lore +22%",
+        "Power of the Moonlit Haunt +148",
+        "Profane Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Robe of Shadow (level 12)": {
+      "name": "Robe of Shadow (level 12)",
+      "url": "/page/Item:Robe_of_Shadow_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722207,
+      "lines": [
+        "Nightshield — 2 Charges",
+        "Nullification +66",
+        "Void Lore IV",
+        "Improved False Life",
+        "Necromancy Focus I"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Robe of Shadow (level 16)": {
+      "name": "Robe of Shadow (level 16)",
+      "url": "/page/Item:Robe_of_Shadow_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722754,
+      "lines": [
+        "Nightshield — 3 Charges (Recharged/Day:3)",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Robe of Shadow (level 20)": {
+      "name": "Epic Robe of Shadow (level 20)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722756,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +90",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus II"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Robe of Shadow (level 24)": {
+      "name": "Epic Robe of Shadow (level 24)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722757,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +114",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus III"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Docent of Shadow (level 16)": {
+      "name": "Docent of Shadow (level 16)",
+      "url": "/page/Item:Docent_of_Shadow_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722711,
+      "lines": [
+        "Nightshield — 3 Charges (Recharged/Day:3)",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Docent of Shadow (level 20)": {
+      "name": "Epic Docent of Shadow (level 20)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722712,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +90",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus II"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Docent of Shadow (level 24)": {
+      "name": "Epic Docent of Shadow (level 24)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722713,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +114",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus III"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Golden Orb of Death (level 7)": {
+      "name": "Golden Orb of Death (level 7)",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_7)",
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 700643,
+      "lines": [
+        "+3 Orb Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Golden Orb of Death (level 26)": {
+      "name": "Golden Orb of Death (level 26)",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_26)",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 700642,
+      "lines": [
+        "+10 Orb Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Immaculate Globe": {
+      "name": "Immaculate Globe",
+      "url": "/page/Item:Immaculate_Globe",
+      "ml": 3,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 631527,
+      "lines": [
+        "+2 Orb Bonus",
+        "Stability",
+        "Spell Penetration +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Epic Immaculate Globe": {
+      "name": "Epic Immaculate Globe",
+      "url": "/page/Item:Epic_Immaculate_Globe",
+      "ml": 20,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 630184,
+      "lines": [
+        "+6 Orb Bonus",
+        "Permanent Efficacy",
+        "Superior Stability",
+        "Elemental Resistance +30",
+        "Spell Penetration +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Legendary Immaculate Globe": {
+      "name": "Legendary Immaculate Globe",
+      "url": "/page/Item:Legendary_Immaculate_Globe",
+      "ml": 30,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 632481,
+      "lines": [
+        "+15 Orb Bonus",
+        "Permanent Efficacy",
+        "Superior Stability",
+        "Elemental Resistance +45",
+        "Spell Penetration +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Glasses of the Studious Mage": {
+      "name": "Glasses of the Studious Mage",
+      "url": "/page/Item:Glasses_of_the_Studious_Mage",
+      "ml": 13,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 685181,
+      "lines": [
+        "Efficient Metamagic - Empower I",
+        "Insightful Potency +27",
+        "Magical Efficiency 5%",
+        "Mystic Diversion +11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Glasses of the Studious Mage": {
+      "name": "Legendary Glasses of the Studious Mage",
+      "url": "/page/Item:Legendary_Glasses_of_the_Studious_Mage",
+      "ml": 33,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 710245,
+      "lines": [
+        "Efficient Metamagic - Empower II",
+        "Insightful Potency +54",
+        "Magical Efficiency 10%",
+        "Mystic Diversion +23%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Goggles of Perception": {
+      "name": "Goggles of Perception",
+      "url": "/page/Item:Goggles_of_Perception",
+      "ml": 9,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 631182,
+      "lines": [
+        "Attack Bonus +2",
+        "Spot +10",
+        "Search +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Crude Bauble": {
+      "name": "Crude Bauble",
+      "url": "/page/Item:Crude_Bauble",
+      "ml": 2,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 629240,
+      "lines": [
+        "Lesser False Life",
+        "Fortification +25%",
+        "Intimidate +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Sustaining Symbiont": {
+      "name": "Sustaining Symbiont",
+      "url": "/page/Item:Sustaining_Symbiont",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635129,
+      "lines": [
+        "Greater False Life",
+        "Suppress Madness",
+        "Exceptional Constitution +1"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Coronach": {
+      "name": "Epic Coronach",
+      "url": "/page/Item:Epic_Coronach",
+      "ml": 25,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 699587,
+      "lines": [
+        "Life Shield",
+        "Coronach",
+        "Quality Resistance +2",
+        "Parrying +5"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Light IV"
+        ],
+        "Light Spirals"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Knives Eternal": {
+      "name": "Knives Eternal",
+      "url": "/page/Item:Knives_Eternal",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 699631,
+      "lines": [
+        "Spike Guard",
+        "Impulse +142",
+        "Kinetic Lore +21%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Knife Shot VI"
+        ],
+        "Knife Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Necronomicannon": {
+      "name": "Necronomicannon",
+      "url": "/page/Item:Necronomicannon",
+      "ml": 5,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 676775,
+      "lines": [
+        "Ghostly",
+        "Trap the Soul",
+        "Insightful Shatter +1",
+        "Profane Lifeforce +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "II"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Evil Shot I"
+        ],
+        "Book Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Legendary Necronomicannon": {
+      "name": "Legendary Necronomicannon",
+      "url": "/page/Item:Legendary_Necronomicannon",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 722687,
+      "lines": [
+        "Ghostly",
+        "Legendary Trap the Soul",
+        "Insightful Shatter +6",
+        "Profane Lifeforce +44"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Evil Shot VI"
+        ],
+        "Book Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Machination of Madness": {
+      "name": "Machination of Madness",
+      "url": "/page/Item:Machination_of_Madness",
+      "ml": 27,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 690653,
+      "lines": [
+        "Taint of Chaos",
+        "Rune Arm Charge Rate: 30%",
+        "Impulse +141",
+        "Natural Armor +13",
+        "Insightful Repair Amplification +26",
+        "Insightful Evocation Focus +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Knife Shot VI"
+        ],
+        "Bee Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Echo of the Wand of Orcus": {
+      "name": "Echo of the Wand of Orcus",
+      "url": "/page/Item:Echo_of_the_Wand_of_Orcus",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 714124,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Legendary Negation",
+        "Power of the Blight +169",
+        "Insightful Nullification +84"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 16
+    },
+    "Spiral, the Voice of the Elements": {
+      "name": "Spiral, the Voice of the Elements",
+      "url": "/page/Item:Spiral,_the_Voice_of_the_Elements",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 654048,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Elemental Spiral",
+        "Combustion +145",
+        "Glaciation +145",
+        "Magnetism +145",
+        "Corrosion +145"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          6,
+          5,
+          6
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "The Inferno's Demands": {
+      "name": "The Inferno's Demands",
+      "url": "/page/Item:The_Inferno%27s_Demands",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "item_revision": 690211,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Fire Vulnerability",
+        "Insightful Combustion +74",
+        "Insightful Evocation Focus +4"
+      ],
+      "coordinates": [
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "The Inferno's Desire": {
+      "name": "The Inferno's Desire",
+      "url": "/page/Item:The_Inferno%27s_Desire",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "item_revision": 672490,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Overwhelming Incineration",
+        "Mind Tear",
+        "Fire Lore +22%",
+        "Combustion +148"
+      ],
+      "coordinates": [
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Lindal's Mighty Belt": {
+      "name": "Lindal's Mighty Belt",
+      "url": "/page/Item:Lindal%27s_Mighty_Belt",
+      "ml": 31,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 633258,
+      "lines": [
+        "Extra Lay on Hands 3",
+        "Extra Smites 3",
+        "Strength +14",
+        "Insightful Sheltering +19"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Tattered Scrolls of the Broken One": {
+      "name": "Tattered Scrolls of the Broken One",
+      "url": "/page/Item:Tattered_Scrolls_of_the_Broken_One",
+      "ml": 29,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 681153,
+      "lines": [
+        "Hallowed +13",
+        "Sacred +13",
+        "Magical Sheltering +35",
+        "Insightful Sheltering +18"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "Legendary Cloak of the City's Champion": {
+      "name": "Legendary Cloak of the City's Champion",
+      "url": "/page/Item:Legendary_Cloak_of_the_City%27s_Champion",
+      "ml": 29,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 640703,
+      "lines": [
+        "Extra Smites 2",
+        "Parrying +6",
+        "Insightful Constitution +6",
+        "Quality Physical Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Page Regalia: Exiled Tactica": {
+      "name": "Page Regalia: Exiled Tactica",
+      "url": "/page/Item:Page_Regalia:_Exiled_Tactica",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 681175,
+      "lines": [
+        "Undying +270",
+        "Profane Combat Mastery +3",
+        "Insightful Armor-Piercing 11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Entropic Heartstone": {
+      "name": "Entropic Heartstone",
+      "url": "/page/Item:Entropic_Heartstone",
+      "ml": 15,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 629812,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 0)",
+        "+5 Enhancement Bonus",
+        "Quality Reconstruction +23",
+        "Physical Sheltering +19",
+        "Quality Physical Sheltering +4",
+        "Repair Amplification +30"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "body_bonuses": [
+        15,
+        8,
+        6
+      ]
+    },
+    "Legendary Entropic Heartstone": {
+      "name": "Legendary Entropic Heartstone",
+      "url": "/page/Item:Legendary_Entropic_Heartstone",
+      "ml": 28,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 632167,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 0)",
+        "+13 Enhancement Bonus",
+        "Quality Reconstruction +35",
+        "Physical Sheltering +33",
+        "Quality Physical Sheltering +8",
+        "Repair Amplification +53"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "body_bonuses": [
+        26,
+        15,
+        6
+      ]
+    },
+    "Drow Outrunner Armor": {
+      "name": "Drow Outrunner Armor",
+      "url": "/page/Item:Drow_Outrunner_Armor",
+      "ml": 15,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708474,
+      "category_revision": 412487,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Quality Spell Resistance +5",
+        "Resistance +7",
+        "Quality Proof Against Poison +1",
+        "Quality Spell Save +1"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        13,
+        22,
+        10
+      ]
+    },
+    "Legendary Drow Outrunner Armor": {
+      "name": "Legendary Drow Outrunner Armor",
+      "url": "/page/Item:Legendary_Drow_Outrunner_Armor",
+      "ml": 28,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 647809,
+      "category_revision": 412487,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Quality Spell Resistance +10",
+        "Resistance +10",
+        "Quality Proof Against Poison +2",
+        "Quality Spell Save +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        22,
+        22,
+        10
+      ]
+    },
+    "Legendary Infested Chainmail": {
+      "name": "Legendary Infested Chainmail",
+      "url": "/page/Item:Legendary_Infested_Chainmail",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 644166,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        25,
+        20,
+        10
+      ]
+    },
+    "Legendary Infested Scalemail": {
+      "name": "Legendary Infested Scalemail",
+      "url": "/page/Item:Legendary_Infested_Scalemail",
+      "ml": 30,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 644167,
+      "category_revision": 412492,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        33,
+        10,
+        20
+      ]
+    },
+    "Legendary Infested Armor": {
+      "name": "Legendary Infested Armor",
+      "url": "/page/Item:Legendary_Infested_Armor",
+      "ml": 30,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 632492,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        40,
+        1,
+        35
+      ]
+    },
+    "Epic Infested Armor": {
+      "name": "Epic Infested Armor",
+      "url": "/page/Item:Epic_Infested_Armor",
+      "ml": 20,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 630187,
+      "category_revision": 535846,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good",
+        "Spell Resistance +28"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        1,
+        35
+      ]
+    },
+    "Light Armor of the Warblade's Reflection": {
+      "name": "Light Armor of the Warblade's Reflection",
+      "url": "/page/Item:Light_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 685449,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        50,
+        20,
+        10
+      ]
+    },
+    "Medium Armor of the Warblade's Reflection": {
+      "name": "Medium Armor of the Warblade's Reflection",
+      "url": "/page/Item:Medium_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 685466,
+      "category_revision": 412492,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        55,
+        10,
+        25
+      ]
+    },
+    "Heavy Armor of the Warblade's Reflection": {
+      "name": "Heavy Armor of the Warblade's Reflection",
+      "url": "/page/Item:Heavy_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 685226,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        58,
+        6,
+        35
+      ]
+    },
+    "Docent of the Warblade's Reflection": {
+      "name": "Docent of the Warblade's Reflection",
+      "url": "/page/Item:Docent_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 685123,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        26,
+        15,
+        6
+      ]
+    },
+    "Outfit of the Warblade's Reflection": {
+      "name": "Outfit of the Warblade's Reflection",
+      "url": "/page/Item:Outfit_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 685488,
+      "category_revision": 512261,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "clothing_ac": [
+        15
+      ]
+    },
+    "Robe of the Warblade's Reflection": {
+      "name": "Robe of the Warblade's Reflection",
+      "url": "/page/Item:Robe_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 685527,
+      "category_revision": 512261,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "clothing_ac": [
+        15
+      ]
+    },
+    "Elocator's Habiliment": {
+      "name": "Elocator's Habiliment",
+      "url": "/page/Item:Elocator%27s_Habiliment",
+      "ml": 18,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708498,
+      "category_revision": 412492,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Displacement — 5 Charges (Recharged/Day:2)",
+        "Attack Bonus +2",
+        "Jump +10",
+        "Tumble +10",
+        "Feat: Mobility",
+        "Resistance +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          6,
+          3,
+          5
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        22,
+        5,
+        30
+      ]
+    },
+    "Epic Stinkpelt's Hide": {
+      "name": "Epic Stinkpelt's Hide",
+      "url": "/page/Item:Epic_Stinkpelt%27s_Hide",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 630478,
+      "category_revision": 412492,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Cloudkill — 2 Charges",
+        "Constitution +9",
+        "Proof Against Poison +8",
+        "Poison Resistance +36",
+        "Reflex Save +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        14,
+        14,
+        20
+      ]
+    },
+    "Docent of Insight": {
+      "name": "Docent of Insight",
+      "url": "/page/Item:Docent_of_Insight",
+      "ml": 14,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 629554,
+      "category_revision": 412496,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Insightful Intelligence +2",
+        "Quality Armor Bonus +2",
+        "Insightful Wizardry II",
+        "Insightful Potency +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        12,
+        5,
+        1
+      ]
+    },
+    "Epic Docent of Insight": {
+      "name": "Epic Docent of Insight",
+      "url": "/page/Item:Epic_Docent_of_Insight",
+      "ml": 28,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 629993,
+      "category_revision": 412496,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Insightful Intelligence +4",
+        "Quality Armor Bonus +4",
+        "Insightful Wizardry V",
+        "Insightful Potency +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        24,
+        12,
+        4
+      ]
+    },
+    "Emissary's Stone": {
+      "name": "Emissary's Stone",
+      "url": "/page/Item:Emissary%27s_Stone",
+      "ml": 10,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 652062,
+      "category_revision": 412496,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Physical Sheltering +14",
+        "Insightful Magical Sheltering +6",
+        "Quality Stunning +1",
+        "Fortification +77%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        15,
+        8,
+        6
+      ]
+    },
+    "Legendary Emissary's Stone": {
+      "name": "Legendary Emissary's Stone",
+      "url": "/page/Item:Legendary_Emissary%27s_Stone",
+      "ml": 28,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 652063,
+      "category_revision": 412496,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Physical Sheltering +33",
+        "Insightful Magical Sheltering +16",
+        "Quality Stunning +3",
+        "Fortification +142%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        26,
+        15,
+        6
+      ]
+    },
+    "Epic Red Dragonscale Docent": {
+      "name": "Epic Red Dragonscale Docent",
+      "url": "/page/Item:Epic_Red_Dragonscale_Docent",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 630315,
+      "category_revision": 412496,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Eternal Fire",
+        "Fire Lore +16%",
+        "Combustion +111",
+        "Fire Resistance +36"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        21,
+        10,
+        4
+      ]
+    },
+    "Legendary Red Dragonscale Docent": {
+      "name": "Legendary Red Dragonscale Docent",
+      "url": "/page/Item:Legendary_Red_Dragonscale_Docent",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 632733,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "Fire Lore +22%",
+        "Combustion +151",
+        "Fire Resistance +54"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        28,
+        14,
+        5
+      ]
+    },
+    "Marilith Chain": {
+      "name": "Marilith Chain",
+      "url": "/page/Item:Marilith_Chain",
+      "ml": 12,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708314,
+      "category_revision": 412487,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Seeker +6",
+        "Shatter +7",
+        "Sheltering +16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        12,
+        9,
+        15
+      ]
+    },
+    "Epic Marilith Chain": {
+      "name": "Epic Marilith Chain",
+      "url": "/page/Item:Epic_Marilith_Chain",
+      "ml": 20,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708302,
+      "category_revision": 412487,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Seeker +9",
+        "Shatter +11",
+        "Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        15,
+        11,
+        15
+      ]
+    },
+    "Legendary Marilith Chain": {
+      "name": "Legendary Marilith Chain",
+      "url": "/page/Item:Legendary_Marilith_Chain",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 632596,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Seeker +14",
+        "Shatter +16",
+        "Sheltering +36"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        30,
+        20,
+        15
+      ]
+    },
+    "Tourney Armor": {
+      "name": "Tourney Armor",
+      "url": "/page/Item:Tourney_Armor",
+      "ml": 10,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 635576,
+      "category_revision": 412487,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Sheltering +14",
+        "Protection +5",
+        "Parrying +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        16,
+        9,
+        20
+      ]
+    },
+    "Legendary Tourney Armor": {
+      "name": "Legendary Tourney Armor",
+      "url": "/page/Item:Legendary_Tourney_Armor",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 633096,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Sheltering +34",
+        "Protection +11",
+        "Parrying +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        40,
+        10,
+        25
+      ]
+    },
+    "Breastplate of the Shining Sun": {
+      "name": "Breastplate of the Shining Sun",
+      "url": "/page/Item:Breastplate_of_the_Shining_Sun",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708258,
+      "category_revision": 412492,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Resistance +6",
+        "Efficient Metamagic - Empower Healing II",
+        "Vitality +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        20,
+        6,
+        25
+      ]
+    },
+    "Templar's Bastion": {
+      "name": "Templar's Bastion",
+      "url": "/page/Item:Templar%27s_Bastion",
+      "ml": 16,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708411,
+      "category_revision": 412492,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Mithral",
+        "DR 5/Evil",
+        "Spell Resistance +23",
+        "Magical Sheltering +20"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        20,
+        3,
+        25
+      ]
+    },
+    "Epic Templar's Bastion": {
+      "name": "Epic Templar's Bastion",
+      "url": "/page/Item:Epic_Templar%27s_Bastion",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708417,
+      "category_revision": 412492,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/Evil",
+        "Spell Resistance +28",
+        "Magical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        3,
+        25
+      ]
+    },
+    "Legendary Templar's Bastion": {
+      "name": "Legendary Templar's Bastion",
+      "url": "/page/Item:Legendary_Templar%27s_Bastion",
+      "ml": 30,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 633060,
+      "category_revision": 412492,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "DR 50/Evil",
+        "Spell Resistance +39",
+        "Magical Sheltering +34"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        35,
+        3,
+        25
+      ]
+    },
+    "Templar's Docent": {
+      "name": "Templar's Docent",
+      "url": "/page/Item:Templar%27s_Docent",
+      "ml": 16,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 635260,
+      "category_revision": 412496,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "DR 5/Evil",
+        "Spell Resistance +23",
+        "Magical Sheltering +20"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        16,
+        7,
+        2
+      ]
+    },
+    "Epic Templar's Docent": {
+      "name": "Epic Templar's Docent",
+      "url": "/page/Item:Epic_Templar%27s_Docent",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 630539,
+      "category_revision": 412496,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/Evil",
+        "Spell Resistance +28",
+        "Magical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        20,
+        9,
+        3
+      ]
+    },
+    "Legendary Templar's Docent": {
+      "name": "Legendary Templar's Docent",
+      "url": "/page/Item:Legendary_Templar%27s_Docent",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 633062,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "DR 50/Evil",
+        "Spell Resistance +39",
+        "Magical Sheltering +34"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        28,
+        14,
+        5
+      ]
+    },
+    "Full Plate of the Defender": {
+      "name": "Full Plate of the Defender",
+      "url": "/page/Item:Full_Plate_of_the_Defender",
+      "ml": 14,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708403,
+      "category_revision": 412492,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Mithral",
+        "Fortification +100%",
+        "Attack Bonus +2",
+        "Protection +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        25,
+        3,
+        25
+      ]
+    },
+    "Infested Scalemail": {
+      "name": "Infested Scalemail",
+      "url": "/page/Item:Infested_Scalemail",
+      "ml": 4,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 631554,
+      "category_revision": 412492,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        8,
+        2,
+        20
+      ]
+    },
+    "Infested Armor": {
+      "name": "Infested Armor",
+      "url": "/page/Item:Infested_Armor",
+      "ml": 4,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 708363,
+      "category_revision": 535846,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        11,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 4)": {
+      "name": "Cavalry Plate (level 4)",
+      "url": "/page/Item:Cavalry_Plate_(level_4)",
+      "ml": 4,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717898,
+      "category_revision": 535846,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Life Shield",
+        "False Life +12",
+        "DR 10/Chaotic",
+        "Resistance +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        10,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 8)": {
+      "name": "Cavalry Plate (level 8)",
+      "url": "/page/Item:Cavalry_Plate_(level_8)",
+      "ml": 8,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717897,
+      "category_revision": 535846,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Life Shield",
+        "False Life +18",
+        "DR 10/Chaotic",
+        "Resistance +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        15,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 12)": {
+      "name": "Cavalry Plate (level 12)",
+      "url": "/page/Item:Cavalry_Plate_(level_12)",
+      "ml": 12,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717896,
+      "category_revision": 535846,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Life Shield",
+        "False Life +24",
+        "DR 10/Chaotic",
+        "Resistance +5"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        16,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 16)": {
+      "name": "Cavalry Plate (level 16)",
+      "url": "/page/Item:Cavalry_Plate_(level_16)",
+      "ml": 16,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717895,
+      "category_revision": 535846,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Life Shield",
+        "False Life +30",
+        "DR 14/Chaotic",
+        "Resistance +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        21,
+        1,
+        35
+      ]
+    },
+    "Epic Cavalry Plate (level 20)": {
+      "name": "Epic Cavalry Plate (level 20)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_20)",
+      "ml": 20,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717894,
+      "category_revision": 535846,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +36",
+        "DR 15/Chaotic",
+        "Resistance +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        1,
+        35
+      ]
+    },
+    "Epic Cavalry Plate (level 24)": {
+      "name": "Epic Cavalry Plate (level 24)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_24)",
+      "ml": 24,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717893,
+      "category_revision": 535846,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +42",
+        "DR 20/Chaotic",
+        "Resistance +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        31,
+        1,
+        35
+      ]
+    },
+    "Epic Cavalry Plate (level 28)": {
+      "name": "Epic Cavalry Plate (level 28)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_28)",
+      "ml": 28,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717892,
+      "category_revision": 535846,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +48",
+        "DR 30/Chaotic",
+        "Resistance +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        40,
+        1,
+        35
+      ]
+    },
+    "Legendary Cavalry Plate (level 32)": {
+      "name": "Legendary Cavalry Plate (level 32)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_32)",
+      "ml": 32,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 718278,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +54",
+        "DR 30/Chaotic",
+        "Resistance +11"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        43,
+        1,
+        35
+      ]
+    },
+    "Legendary Cavalry Plate (level 36)": {
+      "name": "Legendary Cavalry Plate (level 36)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_36)",
+      "ml": 36,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 715363,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +60",
+        "DR 30/Chaotic",
+        "Resistance +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        43,
+        1,
+        35
+      ]
+    },
+    "Epic Full Plate of the Ringleader": {
+      "name": "Epic Full Plate of the Ringleader",
+      "url": "/page/Item:Epic_Full_Plate_of_the_Ringleader",
+      "ml": 20,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 708421,
+      "category_revision": 535846,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/-",
+        "Insightful Command +5",
+        "Charisma +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        1,
+        35
+      ]
+    },
+    "Ancient Gemstone": {
+      "name": "Ancient Gemstone",
+      "url": "/page/Item:Ancient_Gemstone",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 628258,
+      "category_revision": 412496,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Resistance +6",
+        "Constitution +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "docent_body_ac": [
+        20,
+        9,
+        3
+      ]
+    },
+    "Legendary Blademark's Docent": {
+      "name": "Legendary Blademark's Docent",
+      "url": "/page/Item:Legendary_Blademark%27s_Docent",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 631834,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Sheltering +34",
+        "Angelic Grace",
+        "False Life +51"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        28,
+        14,
+        5
+      ]
+    }
+  }
+}

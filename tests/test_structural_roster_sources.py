@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4708
+    assert sum(len(r["affixes"]) for r in rows) == 4321
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1975,8 +1975,8 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     receipts = json.loads(c.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
-    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 62
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 216
+    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 90
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 272
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2054,3 +2054,108 @@ def test_activated_weapon_prefixes_and_inserted_armor_effects_are_exact():
             lines[position] = "Different effect"
             with TestCase().assertRaises(ValueError):
                 c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))
+
+
+def test_individual_activations_preserve_separate_owners_and_base_charges():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    rows = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, positions in (("Bloodrage Symbiont", (2, 3)), ("Epic Token of the Proven", (1, 3)),
+                            ("Twisted Talisman", (1, 2)), ("Epic Wolf Whistle", (1,)),
+                            ("Legendary Helm of the Red Dragon", (2, 3))):
+        row = rows[name]
+        for pos in positions:
+            lines = row["lines"].copy()
+            lines[pos] = "Different effect"
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))
+    assert rows["Amulet of the Stormreaver"]["lines"][1:] == ["Electric Resistance +30", "Protection +4"]
+    assert rows["Noxious Embers"]["activation"] == "Lesser Maximize — 3 Charges"
+    row = rows["Noxious Embers"]
+    assert row["lines"][-1] == "Spell Lore III"
+    assert all(a["name"] != "Spell Lore" for a in items["Noxious Embers"]["affixes"])
+    with TestCase().assertRaises(ValueError):
+        c.activated_prefix_carrier(items["Noxious Embers"], receipts["Noxious Embers"],
+                                   dict(row, lines=[*row["lines"][:-1], "Spell Lore VI"]))
+    assert "Drow Captain's Mask" not in rows and receipts["Drow Captain's Mask"]["revid"] == 702010
+
+
+def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
+    assert len(owners) == len(rows) == 145
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 331
+    for item in owners:
+        n = item["name"]
+        row = rows[n]
+        _, rebuilt = c.carrier_affixes(item)
+        p, t, e = row["coordinates"][0]
+        for change in ({"item_revision": 0}, {"coordinates": [[p+1,t,e], *row["coordinates"][1:]]},
+                       {"coordinates": [[p,t,e+1], *row["coordinates"][1:]]},
+                       {"lines": ["Unknown occurrence", *row["lines"][1:]]}):
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, **change))
+        for change in ({"url": "/page/Item:Other"}, {"ml": -1}, {"slot": "Unknown"},
+                       {"affixes": [*item["affixes"], rebuilt[e]]}):
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(dict(item, **change), receipts[n], row)
+        for field in ("shield_bonus", "effect_revision"):
+            if field in row:
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(item, receipts[n], dict(row, **{field: 0}))
+        if n in ("Sign of Xoriat", "Epic Adherent's Pendant", "Adherent's Pendant"):
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, lines=[row["lines"][0].replace("UMD:", "Level:"), *row["lines"][1:]]))
+        if n == "Sign of Xoriat":
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, lines=[row["lines"][0], "Shout — 4 Charges", *row["lines"][2:]]))
+        if n == "Legendary Corroded Iron Figurine":
+            for bonus in ("Insight", "Enhancement"):
+                collision = dict(name="Stunning", type=bonus, value="6")
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(dict(item, affixes=[*item["affixes"], collision]), receipts[n], row)
+        if n == "Demogorgon's Reign":
+            lines = [line.replace("Recharged/Day: 10", "Recharged/Day: 1") for line in row["lines"]]
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, lines=lines))
+        if n == "Boots of Blessed Travels":
+            for replacement in ("Speed +30%", "Speed XIV"):
+                lines = [replacement if line == "Speed XV" else line for line in row["lines"]]
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(item, receipts[n], dict(row, lines=lines))
+        if "damage_bonus" in row:
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, damage_bonus=row["damage_bonus"] + 1))
+        if n == "Robe of Shadow (level 16)":
+            for index, replacement in ((0, "Nightshield — 5 Charges"), (2, "Void Lore VI"), (3, "Superior False Life")):
+                changed = row["lines"].copy()
+                changed[index] = replacement
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(item, receipts[n], dict(row, lines=changed))
+        if "rune_fields" in row:
+            tier, imbue, shot = row["rune_fields"]
+            for fields in ([["Maximum Charge Tier", "IX"], imbue, shot], [tier, ["Rune Arm Imbue", "Other"], shot],
+                           [tier, imbue, "Other Shot"]):
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(item, receipts[n], dict(row, rune_fields=fields))
+        if "body_bonuses" in row:
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, body_bonuses=list(reversed(row["body_bonuses"]))))
+        if "category_revision" in row:
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, category_revision=0))
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(dict(item, affixes=[rebuilt[0], *item["affixes"]]), receipts[n], row)
+
+        if n in ("Marilith Chain", "Cavalry Plate (level 4)", "Legendary Tourney Armor"):
+            printed = 1 if n.startswith("Cavalry") else 2
+            altered = row["lines"].copy()
+            altered[printed] += " (conditional)"
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, lines=altered))
