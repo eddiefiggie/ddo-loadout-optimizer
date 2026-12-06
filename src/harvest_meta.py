@@ -388,6 +388,8 @@ def _reward_pack(item, record, receipts):
 
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    from src.wiki_affix_carriers import category_enhancement_hosts
+    first_enhancement_hosts = category_enhancement_hosts()
     rune_arm_hosts = None
     prefix_hosts = {}
     blank_hosts = None
@@ -411,6 +413,8 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             yield item
             continue
         if "structure_source" in item:
+            if item["name"] in first_enhancement_hosts and "affix_carrier_source" not in item:
+                raise ValueError(f"{item['name']}: missing category enhancement ownership")
             if shard is None:
                 shard = load()
             receipt = shard["records"].get(item["name"], {})

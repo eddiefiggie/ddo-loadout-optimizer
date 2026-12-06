@@ -21,3 +21,13 @@ carrier token binds the complete observed lines, typed receipt and host identity
 to source and export offsets 0 and 0. Murderous Edge retains its existing raw
 placement. The crafting, socket and conditional Mythic lines supply no
 additional entries to this carrier.
+
+On December 6, 09:50–09:52 UTC, rendered Light armor (412487), Medium armor
+(412492), Docents (412496), Daggers (671053) and Heavy armor (535846) category
+tables supplied 173 more first-line receipts. The observer inspected nested
+lists as well: the first top-level line was the sole enhancement bonus, with
+no Spellcasting Implement line. The CSV retains only this verified literal;
+category revision and item metadata revision are distinct. Sixteen rows with
+tiered upgrades or a leading Nightshield or Stoneskin remain outside this
+cohort. The digest binds the observed row, typed receipt, offsets and remaining
+carrier length. No subsequent enchantment is owned by this receipt.

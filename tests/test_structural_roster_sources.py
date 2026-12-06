@@ -1631,3 +1631,38 @@ def test_partial_weapon_enhancements_reject_drift_and_keep_one_raw_tail():
                   ("+15 Enhancement Bonus (conditional)",)):
         with patch("src.viktranium_weapon_hosts.unique_weapon_lines", return_value=lines), raises(ValueError):
             carriers.carrier_affixes(host)
+
+
+def test_category_first_enhancement_receipts_and_negative_controls():
+    from collections import Counter
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    rows = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in rows if r.get("affix_carrier_source", "").startswith("partial:category:")]
+    hosts = carriers.category_enhancement_hosts()
+    assert set(hosts) == {r["name"] for r in owners}
+    assert Counter(row["category"] for row in hosts.values()) == {
+        "Light armor": 48, "Medium armor": 34, "Heavy armor": 26, "Docents": 34, "Daggers": 31}
+    assert sum(len(r["affixes"]) for r in rows) == 5919
+    sample = owners[0]
+    name = sample["name"]
+    evidence = hosts[name]
+    typed = json.loads(carriers.SHARD.read_text())["records"][name]
+    resolved = next(HM.resolve_structure([sample]))
+    assert resolved["affixes"][1:] == sample["affixes"]
+    raises = TestCase().assertRaises
+    for field, value in (("category_revision", 1), ("item_revision", 1), ("line", "+1 Enhancement Bonus (Tier 1)"),
+                         ("item", "another host"), ("path", "/page/Item:Other"), ("ml", 99)):
+        with raises(ValueError):
+            carriers.category_first_enhancement(dict(resolved, affixes=sample["affixes"]), typed,
+                                                dict(evidence, **{field: value}))
+    for grants in ([*typed["affixes"], typed["affixes"][0]],
+                   [*typed["affixes"], ["Universal Spell Power", "Implement", 3]]):
+        with raises(ValueError):
+            carriers.category_first_enhancement(sample, dict(typed, affixes=grants), evidence)
+    for patch in ({"affixes": resolved["affixes"]}, {"affixes": sample["affixes"] + sample["affixes"]},
+                  {"affix_carrier_source": sample["affix_carrier_source"].replace("0:0:", "0:1:")}):
+        with raises(ValueError):
+            carriers.carrier_affixes(dict(sample, **patch))
+    with raises(ValueError):
+        next(HM.resolve_structure([{k: v for k, v in sample.items() if k != "affix_carrier_source"}]))

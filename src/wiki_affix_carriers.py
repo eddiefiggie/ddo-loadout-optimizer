@@ -125,6 +125,53 @@ def first_weapon_enhancement(item, receipt):
     return "partial:0:0:" + digest, [dict(name=stat, type=bonus, value=fmt(stat, value, bonus)), *tail]
 
 
+CATEGORY_ENHANCEMENTS = {
+    "Light armor": 412487, "Medium armor": 412492, "Heavy armor": 535846,
+    "Docents": 412496, "Daggers": 671053,
+}
+
+
+def category_first_enhancement(item, receipt, row):
+    """Resolve the sole first-line enhancement in a verified rendered category row."""
+    name = item["name"]
+    if not row or row["item"] != name or CATEGORY_ENHANCEMENTS.get(row["category"]) != int(row["category_revision"]):
+        raise ValueError(f"{name}: invalid category enhancement receipt")
+    slot = "Weapon" if row["category"] == "Daggers" else "Armor"
+    identity = (row["path"], int(row["ml"]), row["category"], slot)
+    for field, expected in zip(("url", "ml", "type", "slot"), identity):
+        if field in item and item[field] != expected:
+            raise ValueError(f"{name}: category enhancement identity mismatch")
+    match = re.fullmatch(r"\+([1-9]\d*) Enhancement Bonus", row["line"])
+    stat = f"Enhancement Bonus ({slot})"
+    grants = receipt.get("affixes", [])
+    if (not match or receipt.get("unread") or receipt.get("revid") != int(row["item_revision"])
+            or not grants or grants[0] != [stat, "Enhancement", int(match[1])]
+            or sum(g[0] == stat for g in grants) != 1 or any(g[1] == "Implement" for g in grants)):
+        raise ValueError(f"{name}: typed first grant disagrees with category enhancement")
+    tail = item.get("affixes")
+    if not isinstance(tail, list) or any(not isinstance(a, dict) or a.get("name") == stat for a in tail):
+        raise ValueError(f"{name}: invalid or overlapping partial affix tail")
+    payload = [row, signature(name, receipt), [0, 0], len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    grant = dict(name=stat, type="Enhancement", value=fmt(stat, int(match[1]), "Enhancement"))
+    return "partial:category:0:0:" + digest, [grant, *tail]
+
+
+@lru_cache(maxsize=1)
+def _category_rows(path, timestamp):
+    with path.open(newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    hosts = {row["item"]: row for row in rows}
+    if len(hosts) != len(rows) or len({row["path"] for row in rows}) != len(rows):
+        raise ValueError("duplicate first enhancement receipt")
+    return hosts
+
+
+def category_enhancement_hosts():
+    path = SHARD.with_name("category_first_enhancements.csv")
+    return _category_rows(path, path.stat().st_mtime_ns)
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -133,7 +180,10 @@ def carrier_affixes(item):
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
     if token.startswith("partial:"):
-        expected, result = first_weapon_enhancement(item, receipt)
+        if token.startswith("partial:category:"):
+            expected, result = category_first_enhancement(item, receipt, category_enhancement_hosts().get(name))
+        else:
+            expected, result = first_weapon_enhancement(item, receipt)
         if token != expected:
             raise ValueError(f"{name}: changed partial enhancement positions or receipt")
         return receipt["revid"], result
