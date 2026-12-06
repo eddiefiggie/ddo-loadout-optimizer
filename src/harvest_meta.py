@@ -349,7 +349,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "rune_arm_essence_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "orb_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "rune_arm_essence_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -445,7 +445,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 rune_arm_hosts = host_receipts(os.path.dirname(SHARD_PATH))
             item = dict(item, crafting=restore_menus(item, rune_arm_hosts))
             del item["rune_arm_essence_source"]
-        for table in ("trinket", "finger", "back", "head", "neck", "wrist", "waist", "hand", "feet", "quarterstaff", "runearm", "club", "docent", "longbow", "shortsword", "scimitar", "eye", "cloth", "heavy", "medium", "light", "viktranium_weapon", "viktranium_shield"):
+        for table in ("trinket", "finger", "back", "head", "neck", "wrist", "waist", "hand", "feet", "quarterstaff", "runearm", "club", "docent", "longbow", "shortsword", "scimitar", "eye", "cloth", "orb", "heavy", "medium", "light", "viktranium_weapon", "viktranium_shield"):
             source = table + "_prefix_source"
             if source not in item:
                 continue
@@ -463,7 +463,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             if (entry is None or entry[0] != item[source]
                     or item.get("socket_source") != "wiki_tail"
                     or "crafting" in item or "augmentUpgrades" in item):
-                domain = {"quarterstaff": "weapon", "runearm": "rune arm", "club": "weapon", "viktranium_weapon": "weapon", "docent": "docent", "cloth": "cloth armor", "heavy": "heavy armor", "medium": "medium armor", "light": "light armor", "longbow": "weapon", "shortsword": "weapon", "scimitar": "weapon"}.get(table, "accessory")
+                domain = {"quarterstaff": "weapon", "runearm": "rune arm", "club": "weapon", "viktranium_weapon": "weapon", "docent": "docent", "cloth": "cloth armor", "orb": "orb", "heavy": "heavy armor", "medium": "medium armor", "light": "light armor", "longbow": "weapon", "shortsword": "weapon", "scimitar": "weapon"}.get(table, "accessory")
                 raise ValueError(f"{key}: invalid or duplicate {domain} crafting prefix")
             if any("(artifact)" in label for label in entry[1]):
                 if item.get("artifact") is not True or artifact_roster is None or (key[0], key[2]) not in artifact_roster:

@@ -6,6 +6,8 @@ The raw transfer covers 105 positions and 385 labels. Eighteen previously source
 
 The Heavy (revision 535846), Medium (412492) and Light (412487) armor tables establish all 54 previously outstanding armor mood labels and 17 Nearly Complete declarations. Their three Dinosaur Bone layouts corroborate existing blank receipts.
 
+The Orbs table (revision 383631) also establishes 16 Weapon-domain mood labels and six Nearly Complete prefixes. The two Slaver’s set labels on Mutilator of Minds and its Legendary counterpart remain raw.
+
 This snapshot lists residual catalog labels in export order. Each row still needs independent confirmation of its complete printed menu and domains. An exact typed category row can establish this directly. Membership alone needs a station rule that uniquely determines the entire menu for every listed member.
 
 | Equipment type | Literal item path | ML | Labels | Remaining catalog prefix |
@@ -22,14 +24,6 @@ This snapshot lists residual catalog labels in export order. Each row still need
 | Light Crossbows | /page/Item:The_Slaughtering_Shot | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Light Picks | /page/Item:The_Piercing_Pain | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Mauls | /page/Item:The_Shattering_Death | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Orbs | /page/Item:Arcane_Contraption | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Death%27s_Anchor | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Flickering_Divinity | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Frostwell | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Legendary_Arcane_Contraption | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Legendary_Death%27s_Anchor | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Legendary_Flickering_Divinity | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Orbs | /page/Item:Legendary_Frostwell | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
 | Sickles | /page/Item:The_Reaper_of_Lives | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Small shields | /page/Item:Cataclysmic_Small_Shield | 8 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Small shields | /page/Item:Frostforged_Small_Shield | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
@@ -38,3 +32,5 @@ This snapshot lists residual catalog labels in export order. Each row still need
 | Tower shields | /page/Item:Frostforged_Tower_Shield | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
 | Tower shields | /page/Item:Legendary_Frostforged_Tower_Shield | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
 | Tower shields | /page/Item:The_Heart%27s_Walls | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
+
+The Orb category also confirms the membership and magnitudes of eight already item-sourced Nearly Finished menus. The catalog exports Charisma, Intelligence, Wisdom. The category prints that order for heroic Resplendant Fury and Stygian Wrath only. It prints Intelligence, Wisdom, Charisma on the other six. These observations do not replace the item-page menus. The ML31 Dinosaur Bone Orb already has an independent mixed Weapon/Armor blank receipt.

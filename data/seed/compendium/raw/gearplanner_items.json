@@ -1535,8 +1535,8 @@
         "name": "Alchemical Stone",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Alchemical_Stone",
-        "affix_carrier_source": "numeric:54d3a23f2480475d8ebc38aeaac6c1c8783ca4ea628a55a21e35bb8e1c671a4b"
+        "affix_carrier_source": "numeric:54d3a23f2480475d8ebc38aeaac6c1c8783ca4ea628a55a21e35bb8e1c671a4b",
+        "url_source": "wiki_receipt_path:6282ba28f542049064581d34fa95304050b92db366e94abf69b52e39817d36bf"
     },
     {
         "affixes": [],
@@ -2252,17 +2252,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Arcane Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:099678765c8cbb7e11f82cb8c9f67aae6e9165dd0ea2cc8e6d42585de82906af",
-        "affix_carrier_source": "numeric:5a9c0f16b1a33a4a6ad5015ac33890c9e45f1179332122d81b5a4ef19067a23d"
+        "affix_carrier_source": "numeric:5a9c0f16b1a33a4a6ad5015ac33890c9e45f1179332122d81b5a4ef19067a23d",
+        "orb_prefix_source": "9f839e8e9af2502f1da8f246f27d9f51643ef5064cff3b606f671b7876935f11"
     },
     {
         "affixes": [],
@@ -9451,8 +9448,8 @@
         "name": "Burning Light",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Burning_Light",
-        "affix_carrier_source": "numeric:56245baaa3a4973694f5a1013aaa53da50dfd4966b173533c0dbd75a9a0a2405"
+        "affix_carrier_source": "numeric:56245baaa3a4973694f5a1013aaa53da50dfd4966b173533c0dbd75a9a0a2405",
+        "url_source": "wiki_receipt_path:f9f1327a8531bc43643b8a8fe9e48001164d6bbd36b15ed8726c60a0cf0c1fbf"
     },
     {
         "affixes": [],
@@ -16513,17 +16510,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Death's Anchor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:16f9d5ec10b3d7ae6d04c9ba7f4f596d140ba20d6f47f90e17f6a5ae8e55814c",
-        "affix_carrier_source": "numeric:c8129f62c418b748ccce9f4ad0655df5c9b3c122985eba064753ac57d448e74b"
+        "affix_carrier_source": "numeric:c8129f62c418b748ccce9f4ad0655df5c9b3c122985eba064753ac57d448e74b",
+        "orb_prefix_source": "f6ac8f71c5f0d4d98e05e7796a1391fe591b80b0fe40e19c7d239e60b8d743bc"
     },
     {
         "affixes": [
@@ -36719,17 +36713,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Flickering Divinity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7e7a2a748915f03b37709771782bc861b4cf6c849d3cf6ecace99441b8848b32",
-        "affix_carrier_source": "numeric:d28f701827fd1d1e61aca8f05ec768f1011669a8bbf4061e8fdf2793cea6f53b"
+        "affix_carrier_source": "numeric:d28f701827fd1d1e61aca8f05ec768f1011669a8bbf4061e8fdf2793cea6f53b",
+        "orb_prefix_source": "34abea9876b302b7c5a8a804c8e6d4ea9c454c088311a10ddd5113e91526c77e"
     },
     {
         "affixes": [],
@@ -37370,17 +37361,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frostwell",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:14f70d36cdfc44330d64c817a57d50026886fb4d0d45a15faaa1fa5cc01cac1a",
-        "affix_carrier_source": "numeric:2018fb08f81ab461bd5ccf9cd78c2bec9c621f1b604e2d55ff3d86ab79b98728"
+        "affix_carrier_source": "numeric:2018fb08f81ab461bd5ccf9cd78c2bec9c621f1b604e2d55ff3d86ab79b98728",
+        "orb_prefix_source": "8639f483eeea5d1814c8ed91c41c2b070e40707e66f909dc94876bedcd7b922d"
     },
     {
         "affixes": [],
@@ -43491,16 +43479,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "High Priestess' Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eec0312e87a7e760c40da030e3f2cf85d3c17617054211702bb50fe3ba0197b0",
-        "affix_carrier_source": "numeric:ca84dfe1e5f98ad662a624e25181c6f8742ff86bbefa83ab070a12d4306fe995"
+        "affix_carrier_source": "numeric:ca84dfe1e5f98ad662a624e25181c6f8742ff86bbefa83ab070a12d4306fe995",
+        "orb_prefix_source": "cbe4f339613ceeeb2002caca4a549983f2c5ffd5752f34d2bef727f3e85b1afa"
     },
     {
         "affixes": [],
@@ -47929,17 +47915,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Arcane Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eea76f5bfaaa23122c2c6327ab841465afe9465ac5f548f5814d0fa43dae8b26",
-        "affix_carrier_source": "numeric:d94ab02c7cbc56d7e83330d268900868ed78aea8414e6db4de064a2c74f6016e"
+        "affix_carrier_source": "numeric:d94ab02c7cbc56d7e83330d268900868ed78aea8414e6db4de064a2c74f6016e",
+        "orb_prefix_source": "40a7ed1a562a05a6b234b24b8204077b0fbc1bd40f6dff7d7508a22d0d8fa483"
     },
     {
         "affixes": [],
@@ -52927,17 +52910,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Death's Anchor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1601d40114194d8cf078699c8491e5c02c397869225206cda9ce9b6228ed327f",
-        "affix_carrier_source": "numeric:90757b7fbc66e81057c0a4e162135cea46520e92f8df685633406ca1d2635ddb"
+        "affix_carrier_source": "numeric:90757b7fbc66e81057c0a4e162135cea46520e92f8df685633406ca1d2635ddb",
+        "orb_prefix_source": "1509d0b6dffce4db321861836e88dc2d94a9091fb46e9265ad5551698b9b13a2"
     },
     {
         "affixes": [
@@ -57729,17 +57709,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Flickering Divinity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bed7ad7e9e7dc128dd197c9614eefafca52b98985304f7024701b6e7af8104bf",
-        "affix_carrier_source": "numeric:947a592a58c1757aed13740d795f3130eccdf0fb37af3dd73cc0cbb622db505a"
+        "affix_carrier_source": "numeric:947a592a58c1757aed13740d795f3130eccdf0fb37af3dd73cc0cbb622db505a",
+        "orb_prefix_source": "2419fb07c3f243262810f6825078719dbb08cf3d3bce3a1b3afb6539c3061d1e"
     },
     {
         "affixes": [],
@@ -58026,17 +58003,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frostwell",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3fe5c4299e371bcb3b748db193cff2c40f7ea729ca9fdc95a76dab2f7b3c9eb",
-        "affix_carrier_source": "numeric:d48bb39418a7f2ba1c17cc3911b35cc4504039ca50b4c83216a1e060b33fd7f2"
+        "affix_carrier_source": "numeric:d48bb39418a7f2ba1c17cc3911b35cc4504039ca50b4c83216a1e060b33fd7f2",
+        "orb_prefix_source": "516d241c3072f9058cebba425c65062e4194a29c45e061f4278514d510bdb9c7"
     },
     {
         "affixes": [],
@@ -60672,16 +60646,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary High Priestess' Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ab8d9d4f0e0382b2482a25e888312e0c2112744255a41d6dd34ce74611056bf7",
-        "affix_carrier_source": "numeric:947c7d656170c20cd4dc50098bd8b1440ec47f0ef2b9eae76310901a19c942c8"
+        "affix_carrier_source": "numeric:947c7d656170c20cd4dc50098bd8b1440ec47f0ef2b9eae76310901a19c942c8",
+        "orb_prefix_source": "a11b436c117875acd5f8dfa3bfc9fa4d5ef5fc37d064f949a71c0d4233e2c877"
     },
     {
         "affixes": [],
@@ -69072,16 +69044,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Healing Amplification"
-        ],
         "name": "Legendary Sporesphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:209bee7ba7499dd7b63a65e7f6def21f772cbf84d129ec9d9e5ab2f442346ad9"
+        "affix_carrier_source": "numeric:209bee7ba7499dd7b63a65e7f6def21f772cbf84d129ec9d9e5ab2f442346ad9",
+        "orb_prefix_source": "cba5e25da2dadf72a3d8d71bbf0c3fcd7f37c6e6ca686cac52f15a0975c1191f"
     },
     {
         "affixes": [
@@ -79574,8 +79544,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Orb",
-        "affix_carrier_source": "numeric:6f0402921a7637aecb4d93a48ed397739d8bb103b326d8f2f2e9aa1e487a3ecf"
+        "affix_carrier_source": "numeric:6f0402921a7637aecb4d93a48ed397739d8bb103b326d8f2f2e9aa1e487a3ecf",
+        "url_source": "wiki_receipt_path:afeaba4e58f12e1442a2138fb77e80fd40cc3d4239f202bfa6a3842cfab34a85"
     },
     {
         "affixes": [],
@@ -97192,16 +97162,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Healing Amplification"
-        ],
         "name": "Sporesphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5582f2659c3cf464f4e5e0c744a2236f0eaef45d3d23d86c1eeab150eeb64e2f"
+        "affix_carrier_source": "numeric:5582f2659c3cf464f4e5e0c744a2236f0eaef45d3d23d86c1eeab150eeb64e2f",
+        "orb_prefix_source": "737c194944c98356c695056cb8c3c79ea3a3fb57130b49e03bb80a71d2044a69"
     },
     {
         "affixes": [],
@@ -101460,15 +101428,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "The Butcher's Mind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "orb_prefix_source": "5825c3456d2e8ed25408bd07fda4408871f4ed2564b60d1cc8b1987925ec3e3e"
     },
     {
         "affixes": [
@@ -104459,15 +104425,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "The Unspeakable Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "orb_prefix_source": "80626fe9858eda25cf09b81d527449e5514b05eae3426832d5514f44f87f7819"
     },
     {
         "affixes": [],
@@ -109849,8 +109813,8 @@
         "quest_source": "wiki",
         "spell_roll_source": 690624,
         "structure_source": "wiki",
-        "url": "/page/Item:Wizard%27s_Ward_(level_16)",
-        "affix_carrier_source": "numeric:69b3a3f4cde8de7f35027a199f824ee7ec7850debfd1096f5119c128fce9a131"
+        "affix_carrier_source": "numeric:69b3a3f4cde8de7f35027a199f824ee7ec7850debfd1096f5119c128fce9a131",
+        "url_source": "wiki_receipt_path:49252c8a33d7aaa26edd3873b463bda078eea182c1a512fcddba5423aff8793e"
     },
     {
         "affixes": [],
@@ -109859,8 +109823,8 @@
         "quest_source": "wiki",
         "spell_roll_source": 690641,
         "structure_source": "wiki",
-        "url": "/page/Item:Wizard%27s_Ward_(level_17)",
-        "affix_carrier_source": "numeric:473c00153e3e95b749114697c69797866f9ebbce17df1294aaf9b3c8e089e582"
+        "affix_carrier_source": "numeric:473c00153e3e95b749114697c69797866f9ebbce17df1294aaf9b3c8e089e582",
+        "url_source": "wiki_receipt_path:1630f3466baa751a67161cc89918664983a6cf5c3e6258fc1efb3477da017b2b"
     },
     {
         "affixes": [],
@@ -109869,8 +109833,8 @@
         "quest_source": "wiki",
         "spell_roll_source": 690633,
         "structure_source": "wiki",
-        "url": "/page/Item:Wizard%27s_Ward_(level_18)",
-        "affix_carrier_source": "numeric:598ae75e8a126df0c28bea70b0a641e01a6de7495c97b43ce2278fd116ac065a"
+        "affix_carrier_source": "numeric:598ae75e8a126df0c28bea70b0a641e01a6de7495c97b43ce2278fd116ac065a",
+        "url_source": "wiki_receipt_path:74c68bf29f31531a7c37b06140689aa506a5a956e2a974154c54a39d27e36d42"
     },
     {
         "affixes": [],
@@ -109879,8 +109843,8 @@
         "quest_source": "wiki",
         "spell_roll_source": 690615,
         "structure_source": "wiki",
-        "url": "/page/Item:Wizard%27s_Ward_(level_23)",
-        "affix_carrier_source": "numeric:364b105cc3822d59d6c5bd655bec18ff101855de7b417d636cda1ebf8f3df500"
+        "affix_carrier_source": "numeric:364b105cc3822d59d6c5bd655bec18ff101855de7b417d636cda1ebf8f3df500",
+        "url_source": "wiki_receipt_path:dca85b4193dd4030ac3ec7046c4552c88e478cdac8f14d4e1b70893734ab8e76"
     },
     {
         "affixes": [],
@@ -109889,8 +109853,8 @@
         "quest_source": "wiki",
         "spell_roll_source": 690614,
         "structure_source": "wiki",
-        "url": "/page/Item:Wizard%27s_Ward_(level_24)",
-        "affix_carrier_source": "numeric:839b9a98747832dd2f793b3785a287af82b751f4e44a667990d959a8d21f4bba"
+        "affix_carrier_source": "numeric:839b9a98747832dd2f793b3785a287af82b751f4e44a667990d959a8d21f4bba",
+        "url_source": "wiki_receipt_path:c22a2ec7fc8d13c6972cee30509034ad2206670809a00b9f257588627db4bda6"
     },
     {
         "affixes": [],
@@ -109899,8 +109863,8 @@
         "quest_source": "wiki",
         "spell_roll_source": 690613,
         "structure_source": "wiki",
-        "url": "/page/Item:Wizard%27s_Ward_(level_25)",
-        "affix_carrier_source": "numeric:9f17fe7e43048a80ed742c020af735d642cead79b6cefa21b9c5d04b97a0e937"
+        "affix_carrier_source": "numeric:9f17fe7e43048a80ed742c020af735d642cead79b6cefa21b9c5d04b97a0e937",
+        "url_source": "wiki_receipt_path:fdd2aef85f5cddc34a357a6bf1caccc57a083c8d5ac81550b9a2999597282bf7"
     },
     {
         "affixes": [

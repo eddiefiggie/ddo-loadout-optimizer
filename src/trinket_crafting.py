@@ -17,6 +17,7 @@ def host_prefixes(directory, table="trinket"):
         "longbow": ("Long Bows", 671066, "Weapon"),
         "shortsword": ("Short Swords", 706056, "Weapon"),
         "scimitar": ("Scimitars", 671063, "Weapon"),
+        "orb": ("Orbs", 383631, "Offhand"),
         "eye": ("Eye items", 206373, "Goggles"),
         "heavy": ("Heavy armor", 535846, "Armor"),
         "medium": ("Medium armor", 412492, "Armor"),
@@ -71,6 +72,12 @@ def host_prefixes(directory, table="trinket"):
             pairs = list(zip(melancholy, domains))[:size]
             printed = tuple(f"Lamordia: {mood} Slot ({domain})" for mood, domain in pairs)
             menus[printed] = tuple(sorted(f"{mood} ({domain})" for mood, domain in pairs))
+
+    if table == "orb":
+        menus = {(f"Nearly Complete: {pool}",): (f"Nearly Complete: {pool}",)
+                 for pool in ("Skill", "Healing Amplification", "Spell Focus")}
+        menus[("Lamordia: Melancholic Slot (Weapon)", "Lamordia: Dolorous Slot (Weapon)")] = (
+            "Dolorous (Weapon)", "Melancholic (Weapon)")
 
     if table == "runearm":
         weapon = ("Melancholic (Weapon)", "Dolorous (Weapon)")
