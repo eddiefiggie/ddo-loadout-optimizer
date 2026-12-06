@@ -3673,7 +3673,7 @@
         "name": "Arcane Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Arcane_Gloves"
+        "url_source": "wiki_receipt_path:e2fcab240d0d2f9c0f8f37af2d3a00d527c06a122b367596685fa58fcf7cdac5"
     },
     {
         "affixes": [
@@ -6175,7 +6175,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Backstabber%27s_Gloves_(level_12)"
+        "url_source": "wiki_receipt_path:446cc94de4dc1e799bb7acbdad87ed7cf7e6491de583c8c7adc97e558990aeaf"
     },
     {
         "affixes": [
@@ -6199,7 +6199,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Backstabber%27s_Gloves_(level_13)"
+        "url_source": "wiki_receipt_path:4d4d287f4127536afe1bf31cf857e1920320558dcd0395969cf999496499f92c"
     },
     {
         "affixes": [
@@ -6337,7 +6337,7 @@
         "name": "Balanced Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Balanced_Boots"
+        "url_source": "wiki_receipt_path:c5891e89ecdc391345a8e7d6978c0c24bbca2af05c21140e89c444e2fa90e3dd"
     },
     {
         "affixes": [
@@ -6425,9 +6425,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "eea7f2889607568e33a7017bd0fd9e3d4ce43081cd95d5856f369f5c1f38dbe9",
         "name": "Balorskin Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -6937,10 +6935,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "d1a8e9881211350dbd3ca5f8863f8a82a7fd0bf09294f417f96fec587216dd7f",
         "name": "Baron Aubrecker's Monogrammed Gloves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -12705,7 +12700,7 @@
         "name": "Boots of Nimbleness",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Boots_of_Nimbleness"
+        "url_source": "wiki_receipt_path:880980a199cb765cad44fa1261976a2412f78f385e3c305d770befba17778021"
     },
     {
         "affixes": [],
@@ -16415,9 +16410,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
+        "feet_prefix_source": "d304ca5a11d546742b2a8bc68a4bb6749ab8aaf27f992ae162e640687d529a47",
         "name": "Bulette-Armored Boots",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -16933,9 +16926,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "14dff16c25c0ee60403600bd4e383f79004c53231935f53be83f6cdd1ee8ce48",
         "name": "Burrowing Claws",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -19569,7 +19560,7 @@
         "name": "Cesti",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cesti"
+        "url_source": "wiki_receipt_path:b879b1ba7be71b6d0cb45a50c9100a7e89271f734d46fcd7a90b391acd572e8f"
     },
     {
         "affixes": [
@@ -21810,10 +21801,7 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "3953e3a008bf89170ef35c5e5a88e2c1708ec09f65416d7087946364b63bb5b8",
         "name": "Claws of the Coldlight Walker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -23347,7 +23335,7 @@
         "name": "Cloth Half-Sleeve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloth_Half-Sleeve"
+        "url_source": "wiki_receipt_path:cacc1767a27eb53f2f7a9053d9033129cdbef0059f69fc8a6ac756e3f14205cb"
     },
     {
         "affixes": [
@@ -24184,10 +24172,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "33a4df0c5a4f006eda2044107b6cd01ba3a678dd781afd0d360c90d40e1c2705",
         "name": "Coldlight Runners",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -27197,7 +27182,7 @@
         "name": "Creation Forge Sabatons",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Creation_Forge_Sabatons"
+        "url_source": "wiki_receipt_path:884c797a82a1142c9c76e3c9aca68e6b61c9f66288bb9a7249046c8ebd9087a1"
     },
     {
         "affixes": [
@@ -31044,7 +31029,7 @@
         "name": "Decorated Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Decorated_Boots"
+        "url_source": "wiki_receipt_path:977bac1c909c68acad64acb945b0e215a4cd71039668f719adb96ea26539fe96"
     },
     {
         "affixes": [
@@ -38501,9 +38486,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "feet_prefix_source": "63ae31e9114315fdab9cce2aebf31df29c820ec96f7a45237aa85acd3ca62a69",
         "name": "Drow Wizard's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -42408,10 +42391,7 @@
     {
         "affix_carrier_source": "a2a4d58a6d17ac2ae00867e292c29d3efa1639c1b22e81a91370ead4d9324a00",
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "38123f711a3d29ed99f73feebbe5ee37eeb129a14ffe98d2d312ff99d079b1b2",
         "name": "Elise's Grasp",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55234,7 +55214,7 @@
         "name": "Epic Rock Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Rock_Boots"
+        "url_source": "wiki_receipt_path:04989d546c42f3ec05cdea6474005593edb1b5179bef0c72f0c7ba5feff6ae21"
     },
     {
         "affixes": [
@@ -61831,7 +61811,7 @@
         "name": "Expeditious Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Expeditious_Boots"
+        "url_source": "wiki_receipt_path:0f3c6bd53034af3d8e3bccf85548219095a8af19b3f851481c34e4df6b32f3d1"
     },
     {
         "affixes": [
@@ -61875,10 +61855,7 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "4232f57d15a4e9579a16396afbadf6b47c082723940d9c088251a3f31c778c44",
         "name": "Experimental Rocket Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -62327,7 +62304,7 @@
         "name": "Faded Tracker's Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Faded_Tracker%27s_Boots"
+        "url_source": "wiki_receipt_path:c9d4a7b82694dacce95539d829eb6272203a9f9780f1ecefdb147e13747f7223"
     },
     {
         "affixes": [
@@ -64292,7 +64269,7 @@
         "name": "Fingerless Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Fingerless_Gloves"
+        "url_source": "wiki_receipt_path:9761e3580f9c9d5969d4c551cfb4a1bf654bde9ebfba2bf32cdbe73d45b332c0"
     },
     {
         "affixes": [
@@ -65307,7 +65284,7 @@
         "name": "Fists of Justice",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Fists_of_Justice"
+        "url_source": "wiki_receipt_path:03ac712965d5bdfb90eeabb1c1f3fb0bc12b3f9f90e147d1584ec7e318efcd9d"
     },
     {
         "affixes": [],
@@ -70031,9 +70008,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "2092b07b9275887494ddeb7a7f50c1d39fabaf499a09f6f5aa31db79c20ed484",
         "name": "Gauntlets of Devoured Divinity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -70138,7 +70113,7 @@
         "name": "Gauntlets of Ogre Power",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gauntlets_of_Ogre_Power"
+        "url_source": "wiki_receipt_path:7abb15a02d87da19db09fafd40ad6789fa7015089deff05d0c8a1471ed9d62b9"
     },
     {
         "affixes": [
@@ -71308,7 +71283,7 @@
         "name": "Giyar's Boots of Dashing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Giyar%27s_Boots_of_Dashing"
+        "url_source": "wiki_receipt_path:f8a3feee6e61ee1940afb04476c59359097c57c943491086092f005f83c8797c"
     },
     {
         "affixes": [
@@ -72398,7 +72373,7 @@
         "name": "Gloves of Dexterity",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gloves_of_Dexterity"
+        "url_source": "wiki_receipt_path:c6d0b28b20efceae79a82e726962d2f1e88134e40008cdaf3f57a687e1a0c4a3"
     },
     {
         "affixes": [
@@ -72661,10 +72636,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "9807513740ed9e8bae85dd29c03fd4a443b77d5bd0ed9283c404561739ce6520",
         "name": "Gloves of the Graverobber",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -72808,7 +72780,7 @@
         "name": "Gloves of the Miner",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gloves_of_the_Miner"
+        "url_source": "wiki_receipt_path:57a354137dc35f08c149f94446acc85fec5e03813986aeb0ba889feb1658d6b7"
     },
     {
         "affixes": [
@@ -72857,7 +72829,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gloves_of_the_Poet"
+        "url_source": "wiki_receipt_path:97f059e5394f79fe502823cd5e4bc4248b08b3cfd312e35dbe044f11c0fdd735"
     },
     {
         "affixes": [
@@ -74303,10 +74275,7 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "f280485fee49ccfbb4a5220a501057e7d0b88dfb4e7d82cd54af3111520d3fe1",
         "name": "Gravekeeper's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -76506,10 +76475,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "05519282580d5d25662ec32cfad24578e5d74651620a88c1d996163afef361c3",
         "name": "Grick-skin Gauntlets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -76596,9 +76562,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "ef7a45f488d69866e10dc48671db916ffec1432ab95bad16b878203c68e375bd",
         "name": "Grip of the Marilith",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -76813,7 +76777,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Boots_(level_15)"
+        "url_source": "wiki_receipt_path:0ff73b557da4bc81efafc42940d1080d51895468d94db27d65159e279af7955c"
     },
     {
         "affixes": [
@@ -76832,7 +76796,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Boots_(level_27)"
+        "url_source": "wiki_receipt_path:fbf1084ee4842f19c3a0445323681e6630963e57bedc8f45daaca4d8eb58e21b"
     },
     {
         "affixes": [],
@@ -76925,7 +76889,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Gauntlets_(level_15)"
+        "url_source": "wiki_receipt_path:cefa86655a78ab4b7027b193baea0e7e75f715cfb8311d2432e1dfe659929d84"
     },
     {
         "affixes": [
@@ -80306,10 +80270,7 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "e79f6bfa56303ef70b5605b2a02ac639b38f3760e9978b61535da589a66c0106",
         "name": "Hooves of the Nightmare",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -80678,7 +80639,7 @@
         "name": "Hunger's Hands",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Hunger%27s_Hands"
+        "url_source": "wiki_receipt_path:292e8f7af645817c4937d8d221aaff1d6e1a6d2d5741ce76fd946131d8ab461f"
     },
     {
         "affixes": [
@@ -81042,10 +81003,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "f893555ee2e29f8a806c0a6b51183991e37e7687b98c4b408fb717134ce4b9fb",
         "name": "Icewalkers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -85148,7 +85106,7 @@
         "name": "Knight's Gauntlets",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Knight%27s_Gauntlets"
+        "url_source": "wiki_receipt_path:a6fc27d4278d177eac0e7aa9a245e5dd84b141bdd4924d4c713305c48908f102"
     },
     {
         "affixes": [
@@ -85225,7 +85183,7 @@
         "name": "Knight's Sabatons",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Knight%27s_Sabatons"
+        "url_source": "wiki_receipt_path:192cbb71ee7c85e179dd4238e69b9b3b3a66fd751a23b2828438090b0d905a80"
     },
     {
         "affixes": [
@@ -87343,9 +87301,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
+        "hand_prefix_source": "798d29c4ff8b0d08de41b1574af7907ff5fdbff05755c53b33defbcad4e27fcd",
         "name": "Legendary Admiral's Gloves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -87371,9 +87327,7 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
+        "feet_prefix_source": "faed845f98d64dd626427114c6e9930b34353d114c22f5b6a59d8b2dc598a20b",
         "name": "Legendary Admiral's Gumshoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -88855,9 +88809,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "33479fef093e88edd3a1114243688a00d24506b54d88600241a4cb39cac09956",
         "name": "Legendary Balorskin Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -89168,10 +89120,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "d93deede7da769f74421ad4ef427b0ff095a56aa01cdaf11cfecf50a1b3da157",
         "name": "Legendary Baron Aubrecker's Monogrammed Gloves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -89436,9 +89385,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
+        "feet_prefix_source": "da3c1846726ed070bfc8560bd502274f7f5b3aeb6757257abd2a7f857363d33c",
         "name": "Legendary Beachcombers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -89972,9 +89919,7 @@
                 "value": "47"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
+        "hand_prefix_source": "c870e164d8c541efad484ca821cc1d6e9237e14a8c7053651f3c9694be34f45e",
         "name": "Legendary Birchlore Gauntlets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -92564,9 +92509,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
+        "feet_prefix_source": "4cce3ff58d88907e9f6807496f3a2745098dbe95251fbaeb313c8a3b0f7cb6d8",
         "name": "Legendary Bulette-Armored Boots",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -92864,9 +92807,7 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "c040348ba95f60add7242a6798c617e9c5844098cabc1bdbd3bec7212df04baa",
         "name": "Legendary Burrowing Claws",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -95717,10 +95658,7 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "afefe26387335ec38c9dae2748527f3f5711da41187e05e7dfe62b2b14e62851",
         "name": "Legendary Claws of the Coldlight Walker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -96448,10 +96386,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "e0142e54a7f17722afe80db9b6f1d5d757dda8d6d331fc4204c8bed5b3b6813f",
         "name": "Legendary Coldlight Runners",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -103191,9 +103126,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "feet_prefix_source": "97e3a9ec92ab1e4a3c7c3be2f0d5443902af27988342bbfd11ca97c6f7aac43f",
         "name": "Legendary Drow Wizard's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -105543,10 +105476,7 @@
     {
         "affix_carrier_source": "eb6be3af39e728daadfbaf8b45406699b1422513b90688f2cfa47fec3aab2661",
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "deaea0fc393480e63384092dd7cc0e4a707897f37b1bec1403232c7e022f047b",
         "name": "Legendary Elise's Grasp",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -106146,11 +106076,7 @@
         "affix_carrier_source": "b1baed581987ce3ddd58659c65cdb8ab64f50b5ba1919bba15fdb23207f12d20",
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "feet_prefix_source": "b31f3bb06ca3dd9264d45b6a3b929f913c910e3bf49a9572fca874ed3508aa56",
         "name": "Legendary Experimental Rocket Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -110475,9 +110401,7 @@
     {
         "affix_carrier_source": "e8971552add7ed6f42c31946f329316ef0cffabd84bfdaf7d5ea56d375706358",
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "0d617d5e22981865341a5bb06aa3bfdb7d07732d79f7354f51c02fb547b5a441",
         "name": "Legendary Gauntlets of Devoured Divinity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -111272,10 +111196,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "541f14cc40d3d137a828616a0c79a72e9e71e243b1a48e2772c7f6c2db9d9590",
         "name": "Legendary Gloves of the Graverobber",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112014,10 +111935,7 @@
                 "value": "79"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "4fd5f7100e0cccc31c0278fc1ff5ca049f3699d72865d0f0db565d91c7d2e1bb",
         "name": "Legendary Gravekeeper's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -113906,9 +113824,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
+        "hand_prefix_source": "c818f11b6796706113989b41a45c7e8fc0641a0f71c6c63e985140cd78f3c8b6",
         "name": "Legendary Greenpine Gauntlets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -113987,10 +113903,7 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "hand_prefix_source": "d395ca73c905839d594781a8bb1933ede41608aa6004e8ab78b818569e42c423",
         "name": "Legendary Grick-skin Gauntlets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -114044,9 +113957,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "a5c8d5590fae35ace7a6c6143861c435016abc7641e71808e788079cf9f3cbb7",
         "name": "Legendary Grip of the Marilith",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -115699,10 +115610,7 @@
                 "value": "39"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "09ab75f534ffe3905732fe4b693d106aacfc2b409290bed7bee97b3a7dc86cca",
         "name": "Legendary Hooves of the Nightmare",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -115997,10 +115905,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "feet_prefix_source": "b7d949e99970803940c63cc1898b14f7b900daf831097c84cef6b5e846a2ec25",
         "name": "Legendary Icewalkers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -119358,9 +119263,7 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
+        "feet_prefix_source": "1d7b2391d1a136a6f5eecf828fdc017a98893b50be229b652bc705dcf26ea010",
         "name": "Legendary Lightning Soles",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -120297,9 +120200,7 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
+        "feet_prefix_source": "841ea86e5eb8fc6f10fc0586aca471d6f38df571f77646f6b6fdc50776e9d5c9",
         "name": "Legendary Magma Waders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -121150,9 +121051,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "feet_prefix_source": "d00803195b2257b539b4d091dc5ca1fdaa85af3dd7d130296cba26397be1bd82",
         "name": "Legendary Marilithskin Boots",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -129743,7 +129642,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki_slavers_alternate",
-        "url": "/page/Item:Legendary_Shackles"
+        "url_source": "wiki_receipt_path:7a366ac16c6b68c5334c0819d567d2d22f8605c11fa72501b929ebf70caaf5c2"
     },
     {
         "affixes": [],
@@ -144038,9 +143937,7 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
+        "feet_prefix_source": "bf04a9f4b376d15cb977b54ec77e8dffbc562590df632a85d5fe0b1f47267786",
         "name": "Lightning Soles",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -149261,9 +149158,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "feet_prefix_source": "0d341221f6e75b2d2ccff609a63495f391b9e45a8aea81a76acf7457a2383140",
         "name": "Marilithskin Boots",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
@@ -150894,7 +150789,7 @@
         "name": "Mind's Reach",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mind%27s_Reach"
+        "url_source": "wiki_receipt_path:4ee81579d9040fe2dfc7643f9be92203bd226edfdc6a4589ffe42b335e4425cd"
     },
     {
         "affixes": [
@@ -151971,7 +151866,7 @@
         "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Molb%27s_Fist"
+        "url_source": "wiki_receipt_path:0bdf1ecbc084a4526cd54e810fbee5a6e4772843b1ae645f7e4ea7816e771851"
     },
     {
         "affixes": [
@@ -155956,7 +155851,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nether_Grasps_(level_16)"
+        "url_source": "wiki_receipt_path:8fe36ad8b556c00856a192a8c8f38767cbe411248dd2283d2dd4091a868d1e34"
     },
     {
         "affixes": [
@@ -155985,7 +155880,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nether_Grasps_(level_17)"
+        "url_source": "wiki_receipt_path:5bd7fb03b2b4304060eea1ef1e5f0f1baf4c1c79f9758dff86b6924e7565d1b8"
     },
     {
         "affixes": [
@@ -156014,7 +155909,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nether_Grasps_(level_18)"
+        "url_source": "wiki_receipt_path:2eecd1ea3dd21c71782edb543d83e14d9ab0b1e048fed676e151595e7553d024"
     },
     {
         "affixes": [
@@ -159057,7 +158952,7 @@
         "name": "Official Risia Ice Games Ice Skates",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Official_Risia_Ice_Games_Ice_Skates"
+        "url_source": "wiki_receipt_path:6773af430d93053ed3cfae52d31f534523809e73fe696ac55c34d3e3550b6015"
     },
     {
         "affixes": [
@@ -165447,7 +165342,7 @@
         "name": "Protective Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Protective_Gloves"
+        "url_source": "wiki_receipt_path:75e4dc0608482fb97616030eda15c51d029f014f5f5ad8e43ab8ebce4a95a3fe"
     },
     {
         "affixes": [
@@ -165845,7 +165740,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Purple_Dragon_Gauntlets"
+        "url_source": "wiki_receipt_path:1b7250c8a875fa06818a7110dd3af617ef763be7d74d831aa388e91433c22644"
     },
     {
         "affixes": [
@@ -168008,7 +167903,7 @@
         "name": "Reliable Duergar Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Reliable_Duergar_Boots"
+        "url_source": "wiki_receipt_path:e0b46e8c69c111ecdefa12251648c8dfaec3ab9557dfcc234f87e234455e0e82"
     },
     {
         "affixes": [
@@ -172542,14 +172437,14 @@
         "name": "Rock Boots (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rock_Boots_(level_11)"
+        "url_source": "wiki_receipt_path:e4a3faf81ad2caa3db7ef84e3aaf9d50a49e42443a0de655432e3f8573cd4175"
     },
     {
         "affixes": [],
         "name": "Rock Boots (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rock_Boots_(level_15)"
+        "url_source": "wiki_receipt_path:5ae05508740562dddaeb3f6fae4684f21b65ffdcf77a0e424c64d4b333c677cd"
     },
     {
         "affixes": [
@@ -172574,7 +172469,7 @@
         "name": "Rock Boots (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rock_Boots_(level_7)"
+        "url_source": "wiki_receipt_path:2a7e43249b290cbf06c3bf6d9524ccd1f8ce0e31429d25bac774328eaddd0da9"
     },
     {
         "affixes": [
@@ -173440,7 +173335,7 @@
         "name": "Runic Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Runic_Gloves"
+        "url_source": "wiki_receipt_path:095702cf5a48fca605bb996331bc558643629dadb23877bd8551c862200f4923"
     },
     {
         "affixes": [
@@ -173766,7 +173661,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Gloves_(level_17)"
+        "url_source": "wiki_receipt_path:c7561b8356095cdd004267242ce69ca253d9b4414a9ee34e188b542b09e7bc36"
     },
     {
         "affixes": [
@@ -173785,7 +173680,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Gloves_(level_26)"
+        "url_source": "wiki_receipt_path:abbc298940129fe3b412fa3fcf8fe781617d9098f8ef78b84c2e87f7038c4a83"
     },
     {
         "affixes": [
@@ -173948,7 +173843,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Shoes_(level_19)"
+        "url_source": "wiki_receipt_path:ff0c910edd31c3522a5898319e991a58e5e750251f2d9da6d804f51665258626"
     },
     {
         "affixes": [
@@ -173967,7 +173862,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Shoes_(level_27)"
+        "url_source": "wiki_receipt_path:28ab20cb7003bc3f1e91017de3ada8285ac40ed8531ac0e51b434eee2fc3a0c9"
     },
     {
         "affixes": [
@@ -176375,7 +176270,7 @@
         "name": "Scuffed Scoundrel's Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scuffed_Scoundrel%27s_Boots"
+        "url_source": "wiki_receipt_path:ac7687f1059c7df46a9ec6833697b5d782d91f2c5855e92ba306c95381cb52ec"
     },
     {
         "affixes": [
@@ -176514,7 +176409,7 @@
         "name": "Season's Anchors",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Season%27s_Anchors"
+        "url_source": "wiki_receipt_path:47b75d4553618dea1530ceee5ad7fea08a0657d5ea88a5a2a16844ef3e69a89b"
     },
     {
         "affixes": [
@@ -176772,7 +176667,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Seven_Fingered_Gloves"
+        "url_source": "wiki_receipt_path:9ef02deba14396f108dc6b1bde66c21ef7727ecac6c671aeb1a04d1334252e72"
     },
     {
         "affixes": [
@@ -177141,7 +177036,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki_slavers_alternate",
-        "url": "/page/Item:Shackles"
+        "url_source": "wiki_receipt_path:4ecbd7dfdc15c307259fdd0a3e0b49128472a0bc59d968cefbeb16d38df4e79c"
     },
     {
         "affixes": [],
@@ -183196,7 +183091,7 @@
         "name": "Silent Steps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silent_Steps"
+        "url_source": "wiki_receipt_path:d0e422d41c051b300d7a369635e71b68362d50fc22519cce62dec328ccf9bc1d"
     },
     {
         "affixes": [
@@ -184343,7 +184238,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Boots_(level_19)"
+        "url_source": "wiki_receipt_path:517a44e553ba2b51ee5df042b42ebed18e0ec481b46d05de206235568cf9d0ff"
     },
     {
         "affixes": [
@@ -184362,7 +184257,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Boots_(level_27)"
+        "url_source": "wiki_receipt_path:9e461b0b6c34c8d22b0cfac3209e1955f71e65832ce343a3644f9d776e385d86"
     },
     {
         "affixes": [
@@ -184486,7 +184381,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Gloves_(level_15)"
+        "url_source": "wiki_receipt_path:e35e13fc8595bb74bb030620aa70ef32c898aa129eb714bd8f5eca35391785fa"
     },
     {
         "affixes": [
@@ -184505,7 +184400,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Gloves_(level_26)"
+        "url_source": "wiki_receipt_path:fc0f5c5585fbaa1c1315945711fe345cb75ad5f24bcfdfb9f21eb49aa9ae1c3d"
     },
     {
         "affixes": [],
@@ -185473,7 +185368,7 @@
         "name": "Sly Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sly_Gloves"
+        "url_source": "wiki_receipt_path:98e78d0c6c1d713d1fe32fdd65f06a81a42688e3d954b9bffdfab476db7d6d60"
     },
     {
         "affixes": [
@@ -188263,7 +188158,7 @@
         "name": "Spellworker's Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spellworker%27s_Gloves"
+        "url_source": "wiki_receipt_path:1db8899cd1a8b6150d29d408571d19871dc25c7a4d20cbade4aaa7bd550b7262"
     },
     {
         "affix_carrier_source": "dd7f943db674be19c0b89d5ab08f470b928544ed30095bfb59208883e990bae9",
@@ -190748,7 +190643,7 @@
         "name": "Stone-steady Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stone-steady_Boots"
+        "url_source": "wiki_receipt_path:069e01bbd8dcdc6456c3d2c17c97488d7c932f7ab731288d4d8689ac7c17d3b5"
     },
     {
         "affixes": [
@@ -192009,7 +191904,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Surefoot_Boots"
+        "url_source": "wiki_receipt_path:208c73b1cedb86fce9357871cc7b71c9a00733bf1ebee833018e1dd78e68c5a0"
     },
     {
         "affixes": [
@@ -195013,7 +194908,7 @@
         "name": "Tattered Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Tattered_Gloves"
+        "url_source": "wiki_receipt_path:6f21fb1b3b79fa52be241922309beb7bfb64b98f22890ace1c9f63669026d2f2"
     },
     {
         "affixes": [
@@ -196839,12 +196734,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
+        "hand_prefix_source": "42d4ddc82ba9d59b4d8e091d1e0ec4fc92d18e19f41d58413d0b503d731bcdb8",
         "name": "The Cruel Hands of Fate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -197881,12 +197771,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
+        "feet_prefix_source": "643eebe7585941d5f194e2244a3e2de36bb4edd4babe1d0fddcdb9e6e092148c",
         "name": "The Final Climb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -201709,9 +201594,7 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "hand_prefix_source": "07f61e2fcbded704c604a651295266a0616e19a3acaa63c3465daac5e60ed65d",
         "name": "The Volley's Aria",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -204230,7 +204113,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Tinker%27s_Gloves"
+        "url_source": "wiki_receipt_path:99a4d36152a811995d515c85e327ea602ae725116a8fb5f25fcc82b2c158f9be"
     },
     {
         "affixes": [
@@ -205075,7 +204958,7 @@
         "name": "Trailblazer's Footwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Trailblazer%27s_Footwraps"
+        "url_source": "wiki_receipt_path:1edac5b923fb9a695fed459fc8de56079a1a66ed4cd716dc88d77fd234730caa"
     },
     {
         "affixes": [
@@ -208099,7 +207982,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vile_Blasphemy"
+        "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee"
     },
     {
         "affixes": [
@@ -210870,7 +210753,7 @@
         "name": "Winter Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Winter_Boots"
+        "url_source": "wiki_receipt_path:d56a62193dd4a96c37fc6638979a7bf40498a9a155f5b238f67142a9866af9f4"
     },
     {
         "affixes": [
@@ -211364,7 +211247,7 @@
         "name": "Worn Razorclaw's Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Worn_Razorclaw%27s_Boots"
+        "url_source": "wiki_receipt_path:e4c95ce2a7b18855e71f096c615bba91d92cedab4e82489cf43c6932523d14f8"
     },
     {
         "affixes": [

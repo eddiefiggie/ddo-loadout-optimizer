@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 334
+    assert sum("url" in r for r in raw) == 272
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 1823 and all("url" not in r for r in owners)
+    assert len(owners) == 1885 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -743,3 +743,27 @@ def test_quarterstaff_prefix_domain_and_specialty_holds():
         except ValueError:
             continue
         raise AssertionError("incorrect or duplicate quarterstaff source accepted")
+
+
+def test_hand_and_feet_prefixes_reject_cross_host_ownership():
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    by_name = {row["name"]: row for row in raw}
+    for table, count in (("hand", 23), ("feet", 22)):
+        key = table + "_prefix_source"
+        hosts = [row for row in raw if key in row]
+        assert len(hosts) == count and all("crafting" not in row for row in hosts)
+        try:
+            list(HM.resolve_structure([dict(hosts[0], **{key: hosts[1][key]})]))
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("another host's crafting prefix was accepted")
+    for name in ("Tinker's Gloves", "Fabricator's Gauntlets"):
+        assert by_name[name]["crafting"] == ["Nearly Finished"]
+    for name, stat in (("Legendary Tinkerer's Gloves", "Dexterity"), ("Legendary Fabricator's Gauntlets", "Strength")):
+        assert {(r["stat"], r["bonus_type"], r["value"]) for r in host_menus()[name]} == {
+            (stat, "Enhancement", 13), (stat, "Insight", 6), (stat, "Quality", 3)}
+    for name, value in (("Legendary Sunken Slippers", 3), ("Sunken Slippers", 1)):
+        assert {(r["stat"], r["bonus_type"], r["value"]) for r in host_menus()[name]} == {
+            (stat, "Quality", value) for stat in ("Intelligence", "Wisdom", "Charisma")}
