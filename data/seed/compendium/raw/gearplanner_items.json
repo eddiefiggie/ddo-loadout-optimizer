@@ -11603,16 +11603,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "84"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "5"
@@ -11622,20 +11612,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:d4bec012b3625a57195e4ee65e926472cb8365acfe638bfacae18b6e6238a059"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "97"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11646,20 +11627,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c5b8cac1ef6898774e21cf7954e5f80f3922affc36c784f83bbed7358bcb01f2"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11670,20 +11642,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:742c178630e5efc770e231c40235a7687c083f652d37bc38ad7cc56d98b6b32c"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "125"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "28"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11694,20 +11657,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:bddd613ed34797c70f1b4735d2b4b61d253a5c3f90fb82d84eb85f5250aab650"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "139"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "32"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11718,7 +11672,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:495a135bf82ac975e13b6da5cfe2c274d1152cb031992b6b1a9747e8f202f62d"
     },
     {
         "affixes": [

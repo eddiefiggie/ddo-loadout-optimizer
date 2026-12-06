@@ -5740,6 +5740,141 @@
           1
         ]
       ]
+    },
+    "Cloak of the Mimic (level 12)": {
+      "name": "Cloak of the Mimic (level 12)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_12)",
+      "ml": 12,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648988,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +84%",
+        "Physical Sheltering +16"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 16)": {
+      "name": "Cloak of the Mimic (level 16)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_16)",
+      "ml": 16,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648978,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +97%",
+        "Physical Sheltering +20"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 20)": {
+      "name": "Cloak of the Mimic (level 20)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_20)",
+      "ml": 20,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648996,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +111%",
+        "Physical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 24)": {
+      "name": "Cloak of the Mimic (level 24)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_24)",
+      "ml": 24,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648977,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +125%",
+        "Physical Sheltering +28"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 28)": {
+      "name": "Cloak of the Mimic (level 28)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_28)",
+      "ml": 28,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648982,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +139%",
+        "Physical Sheltering +32"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
     }
   }
 }

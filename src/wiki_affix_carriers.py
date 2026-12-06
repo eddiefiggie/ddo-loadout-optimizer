@@ -1085,6 +1085,14 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if name == f"Cloak of the Mimic (level {row['ml']})":
+            if (row["type"] != "Back items" or row.get("category_revision") != 206371
+                    or row["lines"][:2] != ["Sticky Goo Guard", "Deathblock"]):
+                raise ValueError(f"{name}: changed cloak category or guard order")
+            if line == "Sticky Goo Guard":
+                fixed = ("fixed_reactive_guards", 697833, line, line, "Bool")
+            elif line == "Deathblock":
+                fixed = ("defensive_effects", 695513, line, str(row["ml"]), None)
         if name == "Boots of the Woodsman" and line == "Striding +30%":
             fixed = ("fixed_speed_riposte", 628684, "Speed", "30", "Enhancement")
         if name in ("Epic Jidz-Tet'ka", "Legendary Jidz-Tet'ka", "Perfected Jidz-Tet'ka") and printed == 0:

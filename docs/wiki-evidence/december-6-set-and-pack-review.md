@@ -88,3 +88,16 @@ Compared with the preceding .8 export, only the source label and the two citatio
 ### Outstanding member-tooltip discrepancies
 
 Both members of Anger's Wrath (628264/628265) and Pathfinders (633876/633877) explicitly describe +2 stacking untyped hit, while the catalog uses Competence. Both Nimble Hand members (633778/633779) describe +1 to hit and +2 nonstacking sneak damage, while the catalog gives +2 Competence to both. Both Protector's Heart members (634056/634057) specify light fortification and +1 nonstacking Insight AC. The catalog's Parrying grant also represents a saving-throw benefit. These differences are held for a separate mechanics review. Deepwood Sniper (629112/629113) omits the bonus types for its ranged alacrity and to-hit grants. Virtuoso (634877/634878) omits the stacking type for its Extend cost reduction. Fabricator's Ingenuity (630710/630711) leaves the fortification type and selectable activation unresolved. Brilliant Crescent (677000) does not establish the stacking type or duplicate-equip requirement.
+
+### Six paired item receipts held after comparison
+
+| Two-piece set | Individual item revisions | Reason for retaining the existing definition |
+|---|---|---|
+| Occult Slayer | 631170, 635736 | Both identify Will and Reflex as Exceptional +2. Neither states a type for Spell Resistance 22; the catalog assigns Exceptional. |
+| Curse Necromancer | 690850, 629275 | Both tooltips include Negative **or Poison** spells in the curse trigger. The catalog's non-scoring flag only mentions Negative spells. The three-stack cap, −1 Fortitude per stack and 30-second duration agree. |
+| Curse Necromancer (Legendary) | 689851, 632024 | The same Poison trigger is absent from the retained flag. The six-stack cap, duration, Artifact amplification 30, lore 6 and spell power 30 agree. |
+| Legendary Raven's Eye | 632727, 632728 | Both specify separate +3 sneak hit and +3 sneak damage. The catalog encodes a single Deception magnitude. The established Seeker equivalence for critical confirmation and damage does not establish those two sneak fields. |
+| Tharne's Wrath | 635281, 677096 | Ghost Touch and −20% melee threat at two pieces, Feather Falling at three. Neither tooltip supplies the catalog's Enhancement type for threat reduction. |
+| Warpriest | 633530, 633531 | Both grant two Turn Undead attempts and +2 Exceptional **melee** to-hit. The catalog's Accuracy grant has no melee-only qualifier. |
+
+The Raven's Eye comparison also appears in [the grouped set review](grouped-set-migration-19.md). The [separate sneak-field audit](vulkoor-sneak-fields.md) documents why a single Deception magnitude cannot establish separate flat sneak damage.
