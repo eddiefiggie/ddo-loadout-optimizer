@@ -2970,7 +2970,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ancient_Band_(level_12)"
+        "url_source": "wiki_receipt_path:7b0acc167ecaacb6a6f75e3a16c01a0f5e8f74c5f849773e00891d252b81e4db"
     },
     {
         "affixes": [
@@ -2989,7 +2989,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ancient_Band_(level_13)"
+        "url_source": "wiki_receipt_path:285699619e6df0cc995b93748abc14e17b4db132e70814e87a7bae0cbb9de1fc"
     },
     {
         "affixes": [
@@ -6574,7 +6574,7 @@
         "name": "Band of Light",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Band_of_Light"
+        "url_source": "wiki_receipt_path:163ebda52ad8078423f9743ee33742635802288868cfa17dd520d6c3a18de9ed"
     },
     {
         "affixes": [
@@ -6723,9 +6723,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "finger_prefix_source": "33f2ca9826ad6e19b109f6f297e50b8b89ab1b72b6412e55ee1f56fc3959ff74",
         "name": "Band of the Imprisoned One",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -10926,7 +10924,7 @@
         "name": "Bladed Steel Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bladed_Steel_Ring"
+        "url_source": "wiki_receipt_path:af98895cae771e8f3a9930407915f111ad68bbbc0f064c74b2683545aab2f58c"
     },
     {
         "affixes": [
@@ -20573,7 +20571,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Chattering_Ring"
+        "url_source": "wiki_receipt_path:b4bd8c3fce1bbcf76bdc0b1e5758a15e1595c441e7a9246fb7206745cffc88c3"
     },
     {
         "affixes": [
@@ -21342,7 +21340,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Circle_of_Hatred"
+        "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8"
     },
     {
         "affixes": [
@@ -21394,7 +21392,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Circle_of_Malevolence"
+        "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959"
     },
     {
         "affixes": [
@@ -25238,11 +25236,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "finger_prefix_source": "867cb10b4abbf60e502ae0e67c53c559adb4538888ae73b18a980ecdf48866cb",
         "name": "Contraption Keyring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -30563,11 +30557,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "finger_prefix_source": "441746f7e841ece698c607adabb005357ece8a987f90cb7fee5e8c5f8db8d0cf",
         "name": "Deadmonger Gang's Signet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34623,12 +34613,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Claw (Accessory) (artifact)",
-            "Fang (Accessory) (artifact)",
-            "Horn (Accessory) (artifact)",
-            "Scale (Accessory) (artifact)"
-        ],
+        "finger_prefix_source": "f52a70b2c7745bca79dd4ef4dbefa797518db55012aa7ef478aa60a6569739ca",
         "name": "Dinosaur Bone Ring",
         "pack": "The Isle of Dread",
         "quest_source": "wiki",
@@ -35036,7 +35021,7 @@
         "name": "Discarded Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Discarded_Ring"
+        "url_source": "wiki_receipt_path:b326db10f7c9b1e4f0985680c301d2a45083e0584b5e4ee031e59d2d2a044c4c"
     },
     {
         "affixes": [
@@ -43492,7 +43477,7 @@
         "name": "Engraved Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Engraved_Ring"
+        "url_source": "wiki_receipt_path:43b6a0331e85da4987465ebc23ca9786b66d125d77c02bdeea90811f9670bdbd"
     },
     {
         "affixes": [
@@ -50318,7 +50303,7 @@
         "name": "Epic Eye of the Beholder",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Eye_of_the_Beholder"
+        "url_source": "wiki_receipt_path:c1d9d09547a33adc3ff00cedf83a0a99b1127ab4339471d215dd08726a8336b7"
     },
     {
         "affixes": [
@@ -54886,7 +54871,7 @@
         "name": "Epic Ring of Master Artifice",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Ring_of_Master_Artifice"
+        "url_source": "wiki_receipt_path:c818c0d11e8695f165d488a8da04a43de9625b603b48b75172e2815ae94b124a"
     },
     {
         "affixes": [
@@ -55212,7 +55197,7 @@
         "name": "Epic Ring of the Stalker",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Ring_of_the_Stalker"
+        "url_source": "wiki_receipt_path:171b844f9ac6623ae9f619039e15860e4862c3c73217d762067e0745d6df2221"
     },
     {
         "affixes": [
@@ -65550,7 +65535,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Five_Rings"
+        "url_source": "wiki_receipt_path:b73e6a7c6fd8b3162f70ed1cbac5d22f6f6747368c2bf725dd5434cb30a04afc"
     },
     {
         "affixes": [],
@@ -68555,7 +68540,7 @@
         "name": "Forged Silver Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Forged_Silver_Band"
+        "url_source": "wiki_receipt_path:46b3795c30a09401e31f69d0c9d1df7c6fccc14fec9a033bb7427ca726bf739f"
     },
     {
         "affixes": [
@@ -69132,10 +69117,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "finger_prefix_source": "30fdde8168d01bd83aff63704be500b0c2a7aac422c1b26e68987baca43c9858",
         "name": "Frost Worm Tooth Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74789,7 +74771,7 @@
         "name": "Gravnok's Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gravnok%27s_Band"
+        "url_source": "wiki_receipt_path:a5f6b0c7665c801f1841a097e23e01c401db7aa364adcb282a0eef47250af14b"
     },
     {
         "affixes": [
@@ -83227,7 +83209,7 @@
         "name": "Iron Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Iron_Band"
+        "url_source": "wiki_receipt_path:fae3ca2788c29a1c627a8877e34cd8ccc42bb61c938593e16c6be3c714353a37"
     },
     {
         "affixes": [
@@ -86204,7 +86186,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Kwan%27s_Band"
+        "url_source": "wiki_receipt_path:f1922416095644bfe642db75a11f45759edd54bedb13518ffa95550829a9e72b"
     },
     {
         "affixes": [
@@ -89402,9 +89384,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "finger_prefix_source": "1ecf5d2d81b9a1e9eea68b5923ba43220c533a833da712615cb9942e1d5e872f",
         "name": "Legendary Band of the Imprisoned One",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -97435,11 +97415,7 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "finger_prefix_source": "f472eba4095312b62c1b837793840fbff8b8dfa28c92281d328fdca7745c4c14",
         "name": "Legendary Contraption Keyring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -99536,11 +99512,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "finger_prefix_source": "02b1128d4c05005e9524963e9825dd816cb39b3923d4cb2af3e3ae4529a446f8",
         "name": "Legendary Deadmonger Gang's Signet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -108513,7 +108485,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Legendary_Five_Rings"
+        "url_source": "wiki_receipt_path:bc1581ab1b7be5dbbdd6c669f6957af94dd4e07d913c223c7032e06eb4b36924"
     },
     {
         "affixes": [],
@@ -110195,10 +110167,7 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "finger_prefix_source": "00dd0fcee059354cf397d55bcc3f9b74c966045d89cc12a832b6d325d6031e79",
         "name": "Legendary Frost Worm Tooth Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -120534,10 +120503,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "finger_prefix_source": "c1bcb935cb151556077dbe54cff22252fcde67c2435461cfe39ddd039aa0a406",
         "name": "Legendary Ludendorf Class Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -128886,9 +128852,7 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
+        "finger_prefix_source": "dcaf186d67f991e85eb14536916681f0d2f35a179d4fde14afa0d12153b0dc8a",
         "name": "Legendary Ruler of Ruin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -133372,9 +133336,7 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)"
-        ],
+        "finger_prefix_source": "fb7a1ab4bc8a3586a45004ffe8c3bcd6812e628aa1853c2c19098f6fec8799da",
         "name": "Legendary Signet Ring of the Earth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -133400,9 +133362,7 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)"
-        ],
+        "finger_prefix_source": "d86fac2526440f0ba8c6c9461c4d8d4ee0e06ec915d22d76358c4df8be440f2e",
         "name": "Legendary Signet Ring of the Sea",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -133428,9 +133388,7 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)"
-        ],
+        "finger_prefix_source": "d9f7f48298a4315055e06f0d03acfead9466f1e14eb023401ffc8799bffc7175",
         "name": "Legendary Signet Ring of the Sky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -133605,9 +133563,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
+        "finger_prefix_source": "cf64866059174c3d057f87e13ce459063bfb428b728a85950533cc5f31daed1d",
         "name": "Legendary Signet of the Prince of Pleasure",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -134562,10 +134518,7 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "finger_prefix_source": "a9d45c28d90df6a352bac0c180e50a06e21e1945883ca4ed734a69fbee82d981",
         "name": "Legendary Socket Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -141618,9 +141571,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "finger_prefix_source": "37587e6ec8523886f658cd03764d22b889e80b63321b1d9fe5092a00a2733ad9",
         "name": "Legendary Vizeran's Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -142898,9 +142849,7 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Healing Amplification"
-        ],
+        "finger_prefix_source": "90544cc59403480bcee2cb5f149681843e520b8a5e26b0951b00a3fc70787307",
         "name": "Legendary Wormwrithe Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -144939,7 +144888,7 @@
         "name": "Livewood Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Band"
+        "url_source": "wiki_receipt_path:a37da9f20fc5270159016ab78e0b1e5011955d31bc9332576ceabe3c5a41bee4"
     },
     {
         "affixes": [
@@ -145956,10 +145905,7 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "finger_prefix_source": "695dfbb41915c59cc52d77c9e7c8831a4b02d3bd8e38e544966719d58b7277b7",
         "name": "Ludendorf Class Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -161099,7 +161045,7 @@
         "name": "Pactbearer's Boon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pactbearer%27s_Boon"
+        "url_source": "wiki_receipt_path:fa74b327dbc6830b411a60a73ad7bcb60401824cd7cbddba883683ee3be5e4da"
     },
     {
         "affixes": [
@@ -161117,7 +161063,7 @@
         "name": "Pactbearer's Debt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pactbearer%27s_Debt"
+        "url_source": "wiki_receipt_path:f83b6199cec17318643f53cdab4ec649f122f09e7f86924fcfc043e40a85a817"
     },
     {
         "affixes": [
@@ -163452,7 +163398,7 @@
         "name": "Peridot Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Peridot_Ring"
+        "url_source": "wiki_receipt_path:adbba31ae30a94c7bcbbfea5c7e2962e020e0e43addc246784f391a6a20b3f64"
     },
     {
         "affixes": [
@@ -168632,7 +168578,7 @@
         "name": "Reinforced Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Reinforced_Ring"
+        "url_source": "wiki_receipt_path:88ec2e046b58de2443e5013ff5e6d55e5c83f84ec940c0e05aea5693b7c95415"
     },
     {
         "affixes": [
@@ -169699,7 +169645,7 @@
         "name": "Ring of Alertness",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Alertness"
+        "url_source": "wiki_receipt_path:9fdbc6593ac9c15ff749c0f07a1bee84556ddbbfadf7110467dab4628cf23639"
     },
     {
         "affixes": [
@@ -169898,7 +169844,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Deceit"
+        "url_source": "wiki_receipt_path:3448772a4a2464be56eda41d14fd4bbca09b2bc2fef9a0b0b7aaa48d9fab5b91"
     },
     {
         "affixes": [
@@ -169931,7 +169877,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Dragon%27s_Breath"
+        "url_source": "wiki_receipt_path:99538bbdeef316535182b8d44c80077e5eacee3d2d6898a498133a7332036673"
     },
     {
         "affixes": [
@@ -169959,7 +169905,7 @@
         "name": "Ring of Elemental Essence",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Elemental_Essence"
+        "url_source": "wiki_receipt_path:df3b02070d6155d2d86ea9b3140334b80d58e61d997acd7920a78326da37906f"
     },
     {
         "affixes": [
@@ -170002,7 +169948,7 @@
         "name": "Ring of Feathers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Feathers"
+        "url_source": "wiki_receipt_path:26855748c743bb688157e9d6830d12595ba04d28110a75324463f83f4c4a8ad1"
     },
     {
         "affixes": [
@@ -170078,7 +170024,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Lies"
+        "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004"
     },
     {
         "affixes": [
@@ -170099,14 +170045,14 @@
         "name": "Ring of Master Artifice (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Master_Artifice_(level_11)"
+        "url_source": "wiki_receipt_path:b22cba8c9b3e26e4d6876e1d94e30ab0c308c090f02bf6fc2a2e1a9d4ff3b4f0"
     },
     {
         "affixes": [],
         "name": "Ring of Master Artifice (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Master_Artifice_(level_15)"
+        "url_source": "wiki_receipt_path:75092f498970ea0036b68a0cedefcac1fa63438d2a279fabc4ce2d10b85a7230"
     },
     {
         "affixes": [
@@ -170141,7 +170087,7 @@
         "name": "Ring of Master Artifice (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Master_Artifice_(level_7)"
+        "url_source": "wiki_receipt_path:21494c91747dbf4a17880ca9402ee2e4a897e0cc56584ffb3aa02186b6435830"
     },
     {
         "affixes": [
@@ -170416,7 +170362,7 @@
         "name": "Ring of Rage",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Rage"
+        "url_source": "wiki_receipt_path:f9b77791af62234537095a43fdebdd1a8da9e375a50ab6a0ab18b1eea33f756b"
     },
     {
         "affixes": [
@@ -170455,7 +170401,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Shadows_(level_12)"
+        "url_source": "wiki_receipt_path:e08718daa8222cf5f53d36b91c4bcd853166ff5b54e74c35a60ab8cffa4ef647"
     },
     {
         "affixes": [
@@ -170479,7 +170425,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Shadows_(level_13)"
+        "url_source": "wiki_receipt_path:0c69a61be6c0d4a25b863c0c6b3a2e442e6b30f0e7ac71417c9ee17a513d90b4"
     },
     {
         "affixes": [
@@ -170726,7 +170672,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Thelis"
+        "url_source": "wiki_receipt_path:b7475dee5908d1ce8b3e6cc3073a612105136dd585d85bda893fe94d7b3a0a37"
     },
     {
         "affixes": [
@@ -170739,7 +170685,7 @@
         "name": "Ring of Time",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Time"
+        "url_source": "wiki_receipt_path:aaf5238e756848bf8708cde7cdba07cc06703b5066d678e3bb6588ab2e817bbb"
     },
     {
         "affixes": [],
@@ -170804,7 +170750,7 @@
         "name": "Ring of Waterbreathing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_Waterbreathing"
+        "url_source": "wiki_receipt_path:afd2f92d97367146223837ed8c7c385fddf60632dcf4a848f14297227166bf25"
     },
     {
         "affixes": [
@@ -170871,7 +170817,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Ancestors"
+        "url_source": "wiki_receipt_path:72f621f7e1e627a24a55bbf3757171f6b2bf528e49e1cd823ef61ce97ad870df"
     },
     {
         "affixes": [
@@ -171051,7 +170997,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Djinn_(level_12)"
+        "url_source": "wiki_receipt_path:a7c9003ec755856ab61160a4066da0da6e423ad692d07a0e04b06d9ab1c2d6a5"
     },
     {
         "affixes": [
@@ -171075,7 +171021,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Djinn_(level_13)"
+        "url_source": "wiki_receipt_path:7f53b1c337b42b1593c5b017ebf3ae0b47105b962f8bdeea54133fc68697cb7b"
     },
     {
         "affixes": [
@@ -171099,7 +171045,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Djinn_(level_14)"
+        "url_source": "wiki_receipt_path:e8e9e361cc325d9c5f376135b4e5b0b009713dee0b1f6623632849d25e216de1"
     },
     {
         "affixes": [
@@ -171122,7 +171068,7 @@
         "name": "Ring of the Djinn (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Djinn_(level_23)"
+        "url_source": "wiki_receipt_path:f6244a3d6ece8574d750f8c13b61f76acbbc80b975b4c23c9b78a63f56d07d19"
     },
     {
         "affixes": [
@@ -171145,7 +171091,7 @@
         "name": "Ring of the Djinn (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Djinn_(level_24)"
+        "url_source": "wiki_receipt_path:6449ad03f05b52b182b8db18b042078f22bec1400bed71993f7bf7a911e15966"
     },
     {
         "affixes": [
@@ -171168,7 +171114,7 @@
         "name": "Ring of the Djinn (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Djinn_(level_25)"
+        "url_source": "wiki_receipt_path:40f13c48e7613d8041f22922a7294a6cd4d383e06474e46e9f4bcd44f021efb5"
     },
     {
         "affixes": [
@@ -171292,7 +171238,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Mire"
+        "url_source": "wiki_receipt_path:848500ce8bfb067979d1bfa3257e251f8d85d40e0da3241df4e07fd85c047f5a"
     },
     {
         "affixes": [
@@ -171410,14 +171356,14 @@
         "name": "Ring of the Stalker (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Stalker_(level_11)"
+        "url_source": "wiki_receipt_path:bfa7965b946d00e4f9b63df34e39c0f5ed938be693fd12e63b7a5b2a99cc48a2"
     },
     {
         "affixes": [],
         "name": "Ring of the Stalker (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Stalker_(level_15)"
+        "url_source": "wiki_receipt_path:8bb7d4bbca5432ea81bc02f6532038092605da7fbd9e7649811a6338c48cb2f3"
     },
     {
         "affixes": [
@@ -171435,14 +171381,14 @@
         "name": "Ring of the Stalker (level 3)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Stalker_(level_3)"
+        "url_source": "wiki_receipt_path:6370030e702756369bdd32a23b9b2ac2f1e3a7b969c9a33310c5de0b03cbfcec"
     },
     {
         "affixes": [],
         "name": "Ring of the Stalker (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Stalker_(level_7)"
+        "url_source": "wiki_receipt_path:f0c3245a7a4eb4a87aeadc7c89d090b6d928bef7674c2c7865387cf388eb2734"
     },
     {
         "affixes": [
@@ -171461,7 +171407,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_12)"
+        "url_source": "wiki_receipt_path:8cda94a1a9f1a15e74a22c11f893a61dd4738b6efefee3a1186e7037bf8b6b0a"
     },
     {
         "affixes": [
@@ -171480,7 +171426,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_13)"
+        "url_source": "wiki_receipt_path:08b6cc8a1ac692e9714f53bc2583c215baad7e9fc1ff04bf2fd7d496c4b3e41c"
     },
     {
         "affixes": [
@@ -173616,7 +173562,7 @@
         "name": "Rough-Forged Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rough-Forged_Band"
+        "url_source": "wiki_receipt_path:f864dc878d240ee0dd38a4c18f8e23ac9c8c9762fdfa2e6a37fdf1a67e819cce"
     },
     {
         "affixes": [
@@ -173897,7 +173843,7 @@
         "name": "Rulebreaker",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rulebreaker"
+        "url_source": "wiki_receipt_path:4471bb60854c13dd38faaae5f3db602c9fe357aae4265250b7de7203f3db4c67"
     },
     {
         "affixes": [
@@ -173912,9 +173858,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
+        "finger_prefix_source": "8b0872ceb19cef6e5d8226f69235d9fc86eb6b9e54f25fbed0fa8746b3f39918",
         "name": "Ruler of Ruin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -176704,7 +176648,7 @@
         "name": "Scoundrel's Bangle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scoundrel%27s_Bangle"
+        "url_source": "wiki_receipt_path:f8789f27b51be9231f23d17caf0c2be7751153b51281872aa291ece239204dfe"
     },
     {
         "affixes": [
@@ -176908,7 +176852,7 @@
         "name": "Scoundrel's Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scoundrel%27s_Ring"
+        "url_source": "wiki_receipt_path:aec618c5648e42872b2534578ae43c7627a88daaf3e149128a0ecdf80c1d2284"
     },
     {
         "affixes": [
@@ -177079,7 +177023,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Seal_of_House_Avithoul"
+        "url_source": "wiki_receipt_path:2ae4a91816e55b747a29ab76fe99212e03f781a91fc6a028b67f9c54685b19a6"
     },
     {
         "affixes": [
@@ -177097,7 +177041,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Seal_of_House_Dun%27Robar"
+        "url_source": "wiki_receipt_path:d8618193d193018926daa5568ff8913a34bb919d99deb295c8c7b0345fd0e2ca"
     },
     {
         "affixes": [
@@ -177119,7 +177063,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Seal_of_House_Szind"
+        "url_source": "wiki_receipt_path:21a959c206867bab955e6af94dc391d3668683cc4013454e41d7b6bd16239df7"
     },
     {
         "affixes": [
@@ -183776,9 +183720,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
+        "finger_prefix_source": "ad4800a9e7bcc3218d6020dbd8d6b822016faab408ea9bf00fcb20d5032a008d",
         "name": "Signet of the Prince of Pleasure",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -183813,7 +183755,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Signet_of_the_Shining_Sun"
+        "url_source": "wiki_receipt_path:6d778050b5d52d605ed42dd4eadc9d31a66a16034c8c0cba122ee86dbb1380e7"
     },
     {
         "affixes": [
@@ -186520,10 +186462,7 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "finger_prefix_source": "6122d70635ef74162ca2ccd398564af25202f667cbd28684ce76475bf08a60fb",
         "name": "Socket Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -189543,7 +189482,7 @@
         "name": "Spontaneity",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spontaneity"
+        "url_source": "wiki_receipt_path:4afec60ba1a355d4e3692194a6359b06f5ed89153ded9e1b64ef211950f68781"
     },
     {
         "affixes": [
@@ -196675,11 +196614,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "finger_prefix_source": "f6ab177bd0c27dc2b731fa02ee92add1f186dcc475ca9c01b72abdd67f6e746a",
         "name": "The Band of Binding",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -202155,12 +202090,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
+        "finger_prefix_source": "219e020a7d6cebcdf2c2d84ce4a115a02b409b087161a879008c6b1cb8d925f0",
         "name": "The Time Taken",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -205795,7 +205725,7 @@
         "name": "Tracker's Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Tracker%27s_Band"
+        "url_source": "wiki_receipt_path:f17be108de934645e546237cad54652561a758fe760bf2b19c2924d4d719e5a2"
     },
     {
         "affixes": [
@@ -206561,7 +206491,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Tumbleweed"
+        "url_source": "wiki_receipt_path:e0ff494549d6726856f8526ac3d2aaa6fcfd287be40852f355c670ae6d87331d"
     },
     {
         "affixes": [
@@ -208942,7 +208872,7 @@
         "name": "Vineweave Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vineweave_Ring"
+        "url_source": "wiki_receipt_path:f1af90de2b145c5e37b43ee589e396293e4ec865f221d4c676f101d4cf36d716"
     },
     {
         "affixes": [
@@ -209147,9 +209077,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "finger_prefix_source": "f824e897013c901fcceafc46c73ae6951981e88337287d98f0dcb71b8574f820",
         "name": "Vizeran's Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -212126,9 +212054,7 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Healing Amplification"
-        ],
+        "finger_prefix_source": "5e6316ecc93aa6133be6591368ed6e8b266e01365643de3872cf9cab8bce0407",
         "name": "Wormwrithe Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
