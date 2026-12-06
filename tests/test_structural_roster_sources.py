@@ -19,6 +19,23 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     def digest(records):
         return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
 
+    assert digest(restored) == "d303a11982443030ffbc4d6571dfae6106c890386b1c825f6e013d63c7e3523d"
+    # U75 preview-only items have no live acquisition pack.
+    for index, suffix in enumerate(("Buckler", "Large Shield", "Small Shield", "Tower Shield"), 803):
+        entry = restored[index]
+        assert entry["name"] == "Cataclysmic " + suffix and "pack" not in entry
+        entry["pack"] = "Lamordia"
+        restored[index] = dict(sorted(entry.items()))
+    assert digest(restored) == "797821a5e206697120f60fbcfca7d1d8e07189c1f843438bfe2bf291069bdb3f"
+    import csv
+    with Path("docs/wiki-evidence/december-6-pack-corrections.csv").open(newline="") as stream:
+        corrections = list(csv.DictReader(stream))
+    assert len({row["index"] for row in corrections}) == len(corrections) == 155
+    for row in corrections:
+        item = restored[int(row["index"])]
+        assert [item[k] for k in ("url", "ml", "type", "slot", "pack", "quests")] == [
+            row["path"], int(row["ml"]), row["type"], row["slot"], row["pack"], [row["source"]]]
+        item["pack"] = row["previous_pack"]
     assert digest(restored) == "3e47f48401b17db470dc8abd4437f2606b90f79ea6a71bda1c40c6502520cd5c"
     # Undo only the reviewed levels at their original positions.
     for index, name, ml in (
@@ -73,9 +90,9 @@ def test_item_link_and_pack_require_both_independent_sources():
     links = [r for r in raw if r.get("url_source") == "wiki_item_revision"]
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
-    assert len(packs) == 3525 and all("pack" not in r for r in packs)
+    assert len(packs) == 3816 and all("pack" not in r for r in packs)
     assert not any("url" in r for r in raw)
-    assert sum("pack" in r for r in raw) == 325
+    assert sum("pack" in r for r in raw) == 30
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
     receipt = shard["records"][item["name"]]
@@ -1452,3 +1469,106 @@ def test_category_exceptions_require_exact_host_revision_and_excluded_index():
         except ValueError:
             continue
         raise AssertionError("accepted conflicting armor or family index evidence")
+
+def test_pack_export_spelling_requires_matching_quest_pack():
+    row = {"name": "Host", "quest_source": "wiki", "pack_source": "wiki_quests_export:Vault of Night"}
+    shard = {"records": {"Host": {"quests": ["Quest"], "revid": 1}}}
+    evidence = {"kind": "pack-quest", "pack": "Vault of Night", "via": "quest infobox"}
+    def resolve(entry):
+        return next(HM.resolve_quest_sources([row], shard, pack_mapping={"Quest": entry}))
+    assert resolve(evidence)["pack"] == "The Vault of Night"
+    for entry in (dict(evidence, pack="The Necropolis, Part 4"), dict(evidence, kind="unknown"),
+                  dict(evidence, pack="Lamordia"), dict(evidence, via="")):
+        try:
+            resolve(entry)
+        except ValueError:
+            continue
+        raise AssertionError("accepted conflicting pack source")
+
+
+def test_printed_lore_rough_hide_and_power_carriers_reject_source_drift():
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = [r for r in raw if r.get("affix_carrier_source", "").startswith("printed:")]
+    assert len(hosts) == 33
+    assert sum(len(r["affixes"]) for r in HM.resolve_structure(hosts)) == 129
+    for host in hosts:
+        name = host["name"]
+        receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)[name]
+        changed = receipt["affixes"][::-1] or [["Power", "Enhancement", 1]]
+        for altered in (dict(receipt, revid=0), dict(receipt, affixes=changed),
+                        dict(receipt, unread=True)):
+            with patch.object(carriers, "_records", return_value={name: altered}):
+                try:
+                    carriers.carrier_affixes(host)
+                except ValueError:
+                    continue
+                raise AssertionError(f"accepted changed receipt for {name}")
+
+
+def test_lore_category_ranks_match_the_exact_ordered_item_receipt():
+    from src import wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = [r for r in raw if r.get("affix_carrier_source", "").startswith("lore:")]
+    resolved = list(HM.resolve_structure(hosts))
+    assert len(hosts) == 48 and sum(len(r["affixes"]) for r in resolved) == 193
+    original = hosts[0]
+    name = original["name"]
+    receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)[name]
+    sheet = carriers.SHARD.with_name("roman_element_lore.json")
+    members = carriers._lore_members(sheet, sheet.stat().st_mtime_ns)[name]
+    host = resolved[0]
+    identity = [host["url"], host["ml"], host["type"], host["slot"], receipt["revid"]]
+    for changed, group, key in [
+            (dict(receipt, affixes=receipt["affixes"][::-1]), members, identity),
+            (dict(receipt, revid=1), members, identity),
+            (receipt, [dict(members[0], numeral="XII")], identity),
+            (receipt, members, [identity[0], 1, *identity[2:]])]:
+        try:
+            signature, _ = carriers.lore_rank_carrier(name, changed, group, key)
+        except ValueError:
+            continue
+        assert signature != original["affix_carrier_source"]
+
+
+def test_reviewed_pack_access_rejects_wrong_pack_revision_host_or_quest():
+    from src import adventure_packs
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("pack_source", "").startswith("wiki_access:")]
+    assert len(owners) == 155
+    host = next(r for r in owners if r["name"] == "Celestial Oak")
+    quest = "Legendary Hound of Xoriat"
+    real = adventure_packs.load()[quest]
+    for item, mapping in [
+            (host, {quest: dict(real, revision=714899)}),
+            (host, {quest: dict(real, pack="The Vale of Twilight")}),
+            (host, {"Legendary Tempest's Spine": real}),
+            (dict(host, name="Terminus"), {quest: real}),
+            (dict(host, pack="The Vale of Twilight"), {quest: real})]:
+        try:
+            list(HM.resolve_quest_sources([item], pack_mapping=mapping))
+        except ValueError:
+            continue
+        raise AssertionError("accepted inconsistent pack access evidence")
+    for r in raw:
+        if r.get("pack") == "Lamordia":
+            assert r["name"] in {"Cataclysmic " + s for s in
+                                 ("Buckler", "Small Shield", "Large Shield", "Tower Shield")}
+
+
+def test_dread_pack_requires_the_exact_accessory_item_and_location():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("pack_source") == "wiki_dread_accessory:704041"]
+    assert len(owners) == 6
+    for host in owners:
+        name = host["name"]
+        receipt = HM.load()["records"][name]
+        assert next(HM.resolve_quest_sources([host]))["pack"] == "The Isle of Dread"
+        for field, invalid in (("revid", 1), ("ml", 30), ("slot", "Weapon"),
+                               ("type", "Daggers"), ("quests", ["Dinosaur Bone crafting"])):
+            try:
+                list(HM.resolve_quest_sources([host], {"records": {name: dict(receipt, **{field: invalid})}}))
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted wrong {field} on {name}")

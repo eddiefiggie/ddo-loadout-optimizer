@@ -129,6 +129,7 @@ def generate_registries(items=None, crafting=None, sets=None):
     ``crafting_slots``, ``augments``. Deterministic (sorted) so a re-import diff is
     reviewable.
     """
+    use_shipped_sets = sets is None
     use_shipped_menus = crafting is None
     items, crafting, sets = _sources(items, crafting, sets)
     names, types = set(), set()
@@ -141,6 +142,18 @@ def generate_registries(items=None, crafting=None, sets=None):
                 names.add(a["name"])
             if isinstance(a.get("type"), str):
                 types.add(a["type"])
+    if use_shipped_sets:
+        # These previously catalog-owned stat names remain in the inventory
+        # after the source of the three-piece definition moves to the Wiki.
+        from src.set_catalog import load_wiki_definitions
+        tier = load_wiki_definitions()["Renegade Champion (Legendary)"]["piece_bonuses"]["3 Pieces"]
+        for clause in tier.split("; "):
+            match = re.fullmatch(r"\+\d+ (Artifact) bonus to (.+)", clause)
+            if not match:
+                raise ValueError("invalid Legendary Renegade Champion grant")
+            bonus_type, name = match.groups()
+            names.add(name)
+            types.add(bonus_type)
     if use_shipped_menus:
         from src import lgs_active_vocabulary
         names.update(lgs_active_vocabulary.affix_names())

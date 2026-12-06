@@ -1,4 +1,5 @@
 """Reconstruct explicitly owned ordered affixes from exact item revisions."""
+import csv
 import hashlib
 import json
 from functools import lru_cache
@@ -24,6 +25,72 @@ def offhand_signature(name, receipt, result):
     return "offhand:" + hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
 
 
+@lru_cache(maxsize=1)
+def _printed_effects(path, timestamp):
+    with path.open(newline="") as stream:
+        return {row["item"]: row for row in csv.DictReader(stream)}
+
+
+def printed_carrier(name, receipt):
+    path = SHARD.with_name("printed_affix_carrier_effects.csv")
+    row = _printed_effects(path, path.stat().st_mtime_ns).get(name)
+    if not row or receipt.get("unread") or receipt.get("revid") != int(row["revision"]):
+        raise ValueError(f"{name}: missing printed effect or changed item revision")
+    values = [list(grant) for grant in receipt["affixes"]]
+    effect = row["printed_effect"]
+    if effect == "Power":
+        # Power rev608588 grants 10 maximum SP per rank. Item carriers
+        # serialize that rank; set definitions serialize its point value.
+        ranks = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
+        if values or row["printed_value"] not in ranks:
+            raise ValueError(f"{name}: unexpected Power carrier or rank")
+        values = [["Power", "Enhancement", ranks.index(row["printed_value"]) + 1]]
+    elif effect == "Rough Hide":
+        if len(values) != 4 or values[-1][:2] != ["Fortification", "Insight"]:
+            raise ValueError(f"{name}: unexpected Rough Hide carrier")
+        values.insert(3, ["Armor Class", "Primal Natural", int(row["printed_value"])])
+    else:
+        # Element Lore V/VI contributes 15/16 percent. The historical roster
+        # encodes the printed rank, while the served item uses the percentage.
+        rank = {"V": 5, "VI": 6}.get(row["printed_value"])
+        if (effect not in ("Acid Lore", "Lightning Lore") or rank is None or len(values) != 6
+                or values[2] != [effect, "Equipment", rank + 10]):
+            raise ValueError(f"{name}: printed lore rank disagrees with typed item receipt")
+        values[2][2] = rank
+    digest = hashlib.sha256(json.dumps([signature(name, receipt), row],
+                                       separators=(",", ":")).encode()).hexdigest()
+    result = [dict(name=stat, type=bonus, value=fmt(stat, value, bonus))
+              for stat, bonus, value in values]
+    return "printed:" + digest, result
+
+
+@lru_cache(maxsize=1)
+def _lore_members(path, timestamp):
+    archive = json.loads(path.read_text())["_retired"]["2026-10-19-own-item-harvest"]
+    return archive["entries"]
+
+
+def lore_rank_carrier(name, receipt, members, identity):
+    """Serialize a printed rank only for an independently matching elemental Lore."""
+    if not members or not receipt.get("affixes") or receipt.get("unread") or receipt["revid"] != identity[-1]:
+        raise ValueError(f"{name}: incomplete Lore receipts")
+    values = [list(row) for row in receipt["affixes"]]
+    ranks = "I II III IV V VI VII VIII IX X XI XII".split()
+    for member in members:
+        stat, numeral = member["stat"], member["numeral"]
+        if numeral not in ranks or member["category"] != f"Category:{stat} {numeral} items":
+            raise ValueError(f"{name}: incorrect Lore category or rank")
+        rank = ranks.index(numeral) + 1
+        label = "Cold Lore" if stat == "Ice Lore" else stat
+        target = [label, "Equipment", rank + 10]
+        if values.count(target) != 1:
+            raise ValueError(f"{name}: ambiguous or mismatched typed Lore grant")
+        values[values.index(target)][2] = rank
+    evidence = [signature(name, receipt), identity, [[m["category"], m["numeral"]] for m in members]]
+    digest = hashlib.sha256(json.dumps(evidence, separators=(",", ":")).encode()).hexdigest()
+    return "lore:" + digest, [dict(name=s, type=b, value=fmt(s, v, b)) for s, b, v in values]
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -31,6 +98,26 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if token.startswith("lore:"):
+        host_path = SHARD.with_name("rank_lore_hosts.csv")
+        host = _printed_effects(host_path, host_path.stat().st_mtime_ns).get(name)
+        member_path = SHARD.with_name("roman_element_lore.json")
+        members = _lore_members(member_path, member_path.stat().st_mtime_ns).get(name)
+        if not host or item.get("affixes") != []:
+            raise ValueError(f"{name}: missing or duplicate Lore owner")
+        identity = [host["path"], int(host["ml"]), host["type"], host["slot"], int(host["revision"])]
+        for key, expected in zip(("url", "ml", "type", "slot"), identity):
+            if key in item and item[key] != expected:
+                raise ValueError(f"{name}: incorrect Lore host {key}")
+        expected, result = lore_rank_carrier(name, receipt, members, identity)
+        if expected != token:
+            raise ValueError(f"{name}: changed Lore identity or receipt")
+        return receipt["revid"], result
+    if token.startswith("printed:"):
+        expected, result = printed_carrier(name, receipt)
+        if item.get("affixes") != [] or expected != token:
+            raise ValueError(f"{name}: changed or duplicate printed affix carrier")
+        return receipt["revid"], result
     if token.startswith("viktranium:"):
         from src.viktranium_weapon_hosts import UNIQUE_WEAPON_PAGES
         suffix = "The_Shattering_Death"

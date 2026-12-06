@@ -50,18 +50,6 @@
             "threshold": 2
         }
     ],
-    "Archivist": [
-        {
-            "affixes": [
-                {
-                    "name": "Power",
-                    "type": "Enhancement",
-                    "value": "20"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Archmage": [
         {
             "affixes": [
@@ -1058,28 +1046,6 @@
                 }
             ],
             "threshold": 2
-        }
-    ],
-    "Renegade Champion (Legendary)": [
-        {
-            "affixes": [
-                {
-                    "name": "Critical Multiplier on a 19-20",
-                    "type": "Artifact",
-                    "value": "1"
-                },
-                {
-                    "name": "Rune Arm DCs",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "Repair Amplification",
-                    "type": "Artifact",
-                    "value": "30"
-                }
-            ],
-            "threshold": 3
         }
     ],
     "Risk and Reward": [

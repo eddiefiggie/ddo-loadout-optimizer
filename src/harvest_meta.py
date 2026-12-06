@@ -705,12 +705,65 @@ def load_structural_roster(path, shard=None):
     return list(resolve_structure(items, shard))
 
 
+# Exact historical export spellings for quest-owned pack identities.
+_PACK_EXPORT_NAMES = {
+    "Ruins of Threnal": "The Ruins of Threnal",
+    "The Reaver's Reach": "Reaver's Reach",
+    "Vault of Night": "The Vault of Night",
+    "The Necropolis, Part 1": "The Necropolis Part 1",
+    "The Necropolis, Part 2": "The Necropolis Part 2",
+    "The Necropolis, Part 3": "The Necropolis Part 3",
+    "The Necropolis, Part 4": "The Necropolis Part 4",
+}
+
+
+_PACK_ACCESS_REVISIONS = {
+    "Ruins of Threnal": {"Hold for Reinforcements": 718179, "The Gate Chamber": 715820,
+                         "The Threnal Arena": 715847},
+    "The Reaver's Reach": {"Prey on the Hunter": 715957},
+}
+
+
+_REVIEWED_PACK_ACCESS = {
+    "Legendary Hound of Xoriat": (715935, "Free to Play"),
+    "Escape Plan": (715572, "Free to Play"),
+    "Disciples of Shar": (715570, "Free to Play"),
+    "Viktranium Experiment crafting": (720728, "The Chill of Ravenloft"),
+}
+
+
+def reviewed_pack_owner(name, receipt, quests, entries):
+    if len(quests) != 1 or quests[0] not in _REVIEWED_PACK_ACCESS or len(entries) != 1:
+        raise ValueError(f"{name}: missing reviewed access source")
+    quest = quests[0]
+    revision, pack = _REVIEWED_PACK_ACCESS[quest]
+    entry = entries[0]
+    if (entry.get("revision") != revision or entry.get("kind") != "pack-quest"
+            or entry.get("pack") != pack):
+        raise ValueError(f"{name}: changed reviewed access source")
+    fields = [name, receipt["revid"], quest, revision, pack]
+    digest = hashlib.sha256(json.dumps(fields, separators=(",", ":")).encode()).hexdigest()
+    return "wiki_access:" + digest
+
+
+# The accessory blanks belong to the Isle of Dread crafting system (station
+# revision 704041). Their exact item pages independently identify the location.
+_DREAD_ACCESSORY_RECEIPTS = {
+    "Dinosaur Bone Belt": (636042, "Waist items", "Belt"),
+    "Dinosaur Bone Boots": (636044, "Feet items", "Boots"),
+    "Dinosaur Bone Bracers": (636045, "Wrist items", "Bracers"),
+    "Dinosaur Bone Gloves": (636046, "Hand items", "Gloves"),
+    "Dinosaur Bone Necklace": (636047, "Neck items", "Necklace"),
+    "Dinosaur Bone Ring": (636048, "Finger items", "Ring"),
+}
+
+
 def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
     """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
     records = None if shard is None else shard["records"]
     for item in items:
         if "pack_source" in item and (item.get("quest_source") != "wiki" or
-                                      item["pack_source"] != "wiki_quests" or "pack" in item):
+                                      "pack" in item):
             raise ValueError(f"{item['name']}: missing or duplicate Wiki pack owner")
         if "quest_source" not in item:
             yield item
@@ -726,6 +779,15 @@ def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
             raise ValueError(f"{item['name']}: invalid or duplicate Wiki quest source")
         resolved = dict(item, quests=list(quests))
         if "pack_source" in resolved:
+            if resolved["pack_source"] == "wiki_dread_accessory:704041":
+                identity = (receipt["revid"], receipt.get("type"), receipt.get("slot"))
+                if (_DREAD_ACCESSORY_RECEIPTS.get(item["name"]) != identity
+                        or receipt.get("ml") != 31 or quests != ["The Isle of Dread"]):
+                    raise ValueError(f"{item['name']}: invalid Dinosaur Bone accessory receipt")
+                resolved["pack"] = quests[0]
+                del resolved["quest_source"], resolved["pack_source"]
+                yield dict(sorted(resolved.items()))
+                continue
             if pack_mapping is None:
                 from src import adventure_packs
                 pack_mapping = adventure_packs.load()
@@ -733,8 +795,24 @@ def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
             packs = {entry.get("pack") for entry in entries}
             if len(packs) != 1 or not all(entry.get("via") and entry.get("pack") for entry in entries):
                 raise ValueError(f"{item['name']}: incomplete or conflicting quest-to-pack evidence")
-            resolved["pack"] = packs.pop()
-            del resolved["pack_source"]
+            pack = packs.pop()
+            owner = resolved.pop("pack_source")
+            if isinstance(owner, str) and owner.startswith("wiki_access:"):
+                if owner != reviewed_pack_owner(item["name"], receipt, quests, entries):
+                    raise ValueError(f"{item['name']}: changed host access receipt")
+                resolved["pack"] = pack
+            elif owner == "wiki_quests":
+                resolved["pack"] = pack
+            elif (pack in _PACK_EXPORT_NAMES and owner == "wiki_quests_export:" + pack
+                  and all(entry.get("kind") == "pack-quest" for entry in entries)):
+                if pack in _PACK_ACCESS_REVISIONS:
+                    revisions = _PACK_ACCESS_REVISIONS[pack]
+                    if any(q not in revisions or entry.get("revision") != revisions[q]
+                           for q, entry in zip(quests, entries)):
+                        raise ValueError(f"{item['name']}: missing exact pack access revision")
+                resolved["pack"] = _PACK_EXPORT_NAMES[pack]
+            else:
+                raise ValueError(f"{item['name']}: invalid pack export owner for {pack}")
         del resolved["quest_source"]
         yield dict(sorted(resolved.items()))
 
