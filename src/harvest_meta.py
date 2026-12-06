@@ -279,11 +279,76 @@ def fixed_host_sockets(status="owned"):
     return sockets
 
 
+def owned_socket_item_paths():
+    """Index literal links in independently owned, ordinary socket receipts."""
+    paths = {}
+    directory = os.path.dirname(SHARD_PATH)
+    with open(os.path.join(directory, "fixed_host_sockets.csv"), newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            if row["status"] != "owned":
+                continue
+            path, level = row["item_path"], row["ml"]
+            if (not path.startswith("/page/Item:") or not path[len("/page/Item:"):]
+                    or row["source_kind"] not in ("item", "category")
+                    or not re.fullmatch(r"[1-9][0-9]*", row["revision"])):
+                raise ValueError(f"{path}: invalid owned URL receipt")
+            if level == "None" and row["source_kind"] == "item":
+                ml = 1
+            elif re.fullmatch(r"[1-9][0-9]*", level):
+                ml = int(level)
+            else:
+                raise ValueError(f"{path}: unknown owned URL receipt level")
+            title = unquote(path[len("/page/Item:"):]).replace("_", " ")
+            key = (title, ml, row["category"], row["slot"])
+            if key in paths:
+                raise ValueError(f"{key}: ambiguous owned URL receipt")
+            # Pin the literal link, printed identity and its provenance on this owner.
+            fields = [path, level, row["category"], row["slot"], row["source_kind"], row["revision"]]
+            signature = hashlib.sha256(json.dumps(fields, separators=(",", ":")).encode()).hexdigest()
+            paths[key] = (path, "wiki_socket_path:" + signature)
+    return paths
+
+
+def ordinary_bone_weapon_hosts():
+    """Bind each reviewed blank to its original linked weapon-category row."""
+    directory = os.path.dirname(SHARD_PATH)
+    with open(os.path.join(directory, "ordinary_bone_weapon_hosts.csv"), encoding="utf-8") as stream:
+        hosts = {}
+        for row in csv.DictReader(stream):
+            key = (row["item_path"], row["category"], row["category_revision"])
+            if key in hosts:
+                raise ValueError(f"{key}: duplicate bone weapon identity")
+            hosts[key] = int(row["item_revision"])
+    matched = {}
+    with open(os.path.join(directory, "fixed_host_sockets.csv"), encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            key = row["item_path"], row["category"], row["revision"]
+            if key not in hosts:
+                continue
+            if (key in matched or row["ml"] != "31" or row["slot"] != "Weapon"
+                    or row["category"] == "Quarterstaffs" or row["source_kind"] != "category"
+                    or row["status"] != "owned socket tail" or row["ordered_colors"] != "Orange|Purple"):
+                raise ValueError(f"{key}: conflicting bone weapon category receipt")
+            matched[key] = hosts[key]
+    if matched != hosts:
+        raise ValueError("missing bone weapon category receipt")
+    by_identity = {(path, category): revision for (path, category, _), revision in matched.items()}
+    if len(by_identity) != len(matched):
+        raise ValueError("ambiguous ordinary bone weapon identity")
+    return by_identity
+
+
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    accessory_hosts = {}
+    blank_hosts = None
+    bone_hosts = None
+    finish_menus = None
+    retained_paths = None
+    socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -309,6 +374,27 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{key}: missing or duplicate revisioned item URL")
             item = dict(item, url=revision_paths[key])
             del item["url_source"]
+        elif str(item.get("url_source", "")).startswith("wiki_receipt_path:"):
+            if retained_paths is None:
+                from src.receipt_urls import receipt_paths
+                if shard is None:
+                    shard = load()
+                retained_paths = receipt_paths(os.path.dirname(SHARD_PATH), shard["records"])
+            key = (item["name"], item["ml"], item["type"], item["slot"])
+            path = retained_paths.get(key, {}).get(item["url_source"])
+            if "url" in item or path is None:
+                raise ValueError(f"{key}: missing, changed or duplicate retained item URL")
+            item = dict(item, url=path)
+            del item["url_source"]
+        elif str(item.get("url_source", "")).startswith("wiki_socket_path:"):
+            if socket_paths is None:
+                socket_paths = owned_socket_item_paths()
+            key = (item["name"], item["ml"], item["type"], item["slot"])
+            entry = socket_paths.get(key)
+            if "url" in item or entry is None or entry[1] != item["url_source"]:
+                raise ValueError(f"{key}: missing, changed or duplicate owned URL receipt")
+            item = dict(item, url=entry[0])
+            del item["url_source"]
         elif "url_source" in item:
             if paths is None:
                 paths = category_item_paths()
@@ -326,6 +412,87 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        for table in ("trinket", "finger", "back"):
+            source = table + "_prefix_source"
+            if source not in item:
+                continue
+            from src.trinket_crafting import host_prefixes
+            if table not in accessory_hosts:
+                accessory_hosts[table] = host_prefixes(os.path.dirname(SHARD_PATH), table)
+            key = (item.get("url"), item["name"], item.get("ml"), item.get("type"), item.get("slot"))
+            entry = accessory_hosts[table].get(key)
+            if (entry is None or entry[0] != item[source]
+                    or item.get("socket_source") != "wiki_tail"
+                    or "crafting" in item or "augmentUpgrades" in item):
+                raise ValueError(f"{key}: invalid or duplicate accessory crafting prefix")
+            if any("(artifact)" in label for label in entry[1]):
+                if item.get("artifact") is not True or artifact_roster is None or (key[0], key[2]) not in artifact_roster:
+                    raise ValueError(f"{key}: missing independent artifact membership")
+            item = dict(item, crafting=list(entry[1]))
+            del item[source]
+        if "bone_blank_source" in item:
+            from src.bone_blank_prefixes import blank_prefixes
+            if shard is None:
+                shard = load()
+            if blank_hosts is None:
+                blank_hosts = blank_prefixes(os.path.dirname(SHARD_PATH), shard["records"])
+            key = tuple(item.get(k) for k in ("url", "name", "ml", "type", "slot"))
+            entry = blank_hosts.get(key)
+            if (entry is None or item["bone_blank_source"] != entry[0]
+                    or bool(item.get("artifact")) != entry[2]
+                    or (entry[2] and (artifact_roster is None or (key[0], key[2]) not in artifact_roster))
+                    or item.get("socket_source") != "wiki_tail" or "crafting" in item or "augmentUpgrades" in item):
+                raise ValueError(f"{key}: invalid nonweapon bone blank prefix")
+            item = dict(item, crafting=list(entry[1]))
+            del item["bone_blank_source"]
+        if "bone_weapon_source" in item:
+            from src.dino_native import ordinary_weapon_prefix
+            if bone_hosts is None:
+                bone_hosts = ordinary_bone_weapon_hosts()
+            if shard is None:
+                shard = load()
+            meta = shard["records"].get(item["name"], {})
+            path = item.get("url", "")
+            revision = bone_hosts.get((path, item.get("type")))
+            if (not revision or item["bone_weapon_source"] != revision or meta.get("revid") != revision
+                    or unquote(path[11:]).replace("_", " ") != item["name"]
+                    or (item["ml"], item["slot"]) != (31, "Weapon")
+                    or any(item[k] != meta.get(k) for k in ("ml", "type", "slot"))
+                    or item.get("socket_source") != "wiki_tail" or "crafting" in item
+                    or "augmentUpgrades" in item):
+                raise ValueError(f"{item['name']}: invalid ordinary bone weapon ownership")
+            item = dict(item, crafting=ordinary_weapon_prefix())
+            del item["bone_weapon_source"]
+        if "finish_source" in item:
+            from src.nearly_finished import host_menus
+            if finish_menus is None:
+                finish_menus = host_menus()
+            if shard is None:
+                shard = load()
+            meta = shard["records"].get(item["name"], {})
+            revision = meta.get("revid")
+            options = finish_menus.get(item["name"], [])
+            pools = {option["pool"] for option in options}
+            dual_menu = item["name"] in ("Collective Sight", "Legendary Collective Sight")
+            expected_pools = {"Almost There", "Nearly Finished"} if dual_menu else {"Nearly Finished"}
+            if ("crafting" in item or item.get("socket_source") != "wiki_tail"
+                    or any(item[k] != meta.get(k) for k in ("ml", "type", "slot"))
+                    or not revision or item["finish_source"] != revision
+                    or pools != expected_pools
+                    or any(option["wiki_url"] != f"https://ddowiki.com/index.php?oldid={revision}"
+                           for option in options)):
+                raise ValueError(f"{item['name']}: invalid host-specific finishing receipt")
+            # Existing export puts Almost There before Nearly Finished on the two dual-menu hosts.
+            item = dict(item, crafting=sorted(pools))
+            del item["finish_source"]
+        if "seal_source" in item:
+            from src.seal import owned_host_label
+            # The exact path, title, level, category and slot are also checked
+            # against the independent socket-tail receipt immediately below.
+            if item.get("socket_source") != "wiki_tail" or "crafting" in item:
+                raise ValueError(f"{item['name']}: missing socket tail or duplicate Seal prefix")
+            item = dict(item, crafting=[owned_host_label(item["name"], item["seal_source"])])
+            del item["seal_source"]
         if "socket_source" in item:
             key = (item["url"], item["name"], item["ml"], item["type"], item["slot"])
             if item["socket_source"] in ("wiki_mythic", "wiki_origin_union"):

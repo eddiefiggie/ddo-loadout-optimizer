@@ -1,0 +1,42 @@
+"""Complete accessory crafting prefixes retained from rendered category tables."""
+import csv
+import hashlib
+import json
+from pathlib import Path
+from urllib.parse import unquote
+
+
+def host_prefixes(directory, table="trinket"):
+    category, revision, slot = {
+        "trinket": ("Trinket items", 353097, "Trinket"),
+        "back": ("Back items", 206371, "Cloak"),
+        "finger": ("Finger items", 650636, "Ring"),
+    }[table]
+    melancholy = ("Melancholic", "Dolorous", "Miserable", "Woeful")
+    menus = {}
+    for size in (2, 3, 4):
+        printed = tuple(f"Lamordia: {mood} Slot (Accessory)" for mood in melancholy[:size])
+        # The serialized prefix places Dolorous first on these verified hosts.
+        menus[printed] = tuple(f"{mood} (Accessory)" for mood in sorted(melancholy[:size]))
+    menus[("Isle of Dread: Fang Slot (Accessory): Empty",)] = ("Fang (Accessory)",)
+    menus[("Isle of Dread: Claw Slot (Accessory): Empty",)] = ("Claw (Accessory)",)
+    artifact_slots = ("Scale", "Fang", "Claw", "Horn")
+    artifact_lines = tuple(f"Isle of Dread: {s} Slot (Accessory): Empty" for s in artifact_slots)
+    menus[artifact_lines] = tuple(f"{s} (Accessory) (artifact)" for s in sorted(artifact_slots))
+    for pool in ("Ability Score", "Spell Focus", "Insightful Ability Score", "Healing Amplification", "Quality Ability Score"):
+        labels = (f"Nearly Complete: {pool}",)
+        menus[labels] = labels
+
+    hosts = {}
+    with (Path(directory) / f"{table}_crafting_rows.csv").open(newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            path = row["item_path"]
+            printed = tuple(row["printed_lines"].split("|"))
+            if None in row or not path.startswith("/page/Item:") or printed not in menus:
+                raise ValueError(f"{path}: invalid trinket menu receipt")
+            key = (path, unquote(path[11:]).replace("_", " "), int(row["ml"]), category, slot)
+            if key in hosts:
+                raise ValueError(f"{path}: duplicate trinket menu")
+            payload = json.dumps(["Category:" + category.replace(" ", "_"), revision, key, printed], separators=(",", ":"))
+            hosts[key] = hashlib.sha256(payload.encode()).hexdigest(), menus[printed]
+    return hosts

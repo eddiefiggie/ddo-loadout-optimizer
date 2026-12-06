@@ -171,3 +171,17 @@ selected host and granted values when saved. [Wiki table](https://ddowiki.com/?o
 Build .35 retires the two planner artifact Scale and Claw menus (17 choices
 each). Removing both from the .34 inputs produced byte-identical dataset JSON.
 The ordinary Wiki menus and the host-specific values above supply all 34 choices.
+
+### Ordinary weapon insert prefixes
+
+The retained Chrome capture of the Dinosaur Bone crafting table (commit
+`3ee5e90`, `data/seed/compendium/raw/dino_crafting.json`, `hostItems`) gives
+both weapon variants four Weapon-domain inserts in the printed order Scale,
+Fang, Claw, Horn. The catalog serializes the four labels alphabetically.
+The exact host allowlist in `ordinary_bone_weapon_hosts.csv` binds the 78
+individually observed links to their weapon-category and item metadata
+revisions. The links, level, category and normal sockets are independently
+checked against `fixed_host_sockets.csv`. The 80 stored positions include
+both Long Bow copies for each variant. Quarterstaffs have specialized menus.
+
+The nonweapon host manifest joins 19 exact ML31 category links and individual metadata revisions to the retained crafting table’s named class members. The source capture is the `hostItems` table in `data/seed/compendium/raw/dino_crafting.json` at commit `3ee5e90`. Its ordered insert domains and set-choice flags are retained in `src/dino_native.py`. The export preserves alphabetical marker order. Six armor blanks and the cloak and helmet include a set choice. The six offhands combine Weapon and Armor insert domains. Five minor-artifact accessories require independent artifact membership. The ring already uses its Finger category receipt. [Dinosaur Bone crafting](https://ddowiki.com/?oldid=704041)

@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8205 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 4578
+    assert sum("url" in r for r in raw) == 538
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -131,15 +131,17 @@ def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
     assert len(mixed) == 955
     assert len(HM.fixed_host_sockets("owned socket tail")) == 948
     for item in mixed:
-        assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
+        assert all(not marker.endswith(" Augment Slot") for marker in item.get("crafting", []))
     host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")
-    assert next(HM.resolve_structure([host]))["crafting"] == host["crafting"] + [
+    assert "back_prefix_source" in host and "crafting" not in host
+    expected = ["Dolorous (Accessory)", "Melancholic (Accessory)"]
+    assert next(HM.resolve_structure([host]))["crafting"] == expected + [
         "Sun Augment Slot", "Blue Augment Slot"]
-    for prefix in ([], host["crafting"] + ["Blue Augment Slot"]):
+    for prefix in ([], expected + ["Blue Augment Slot"]):
         try:
             next(HM.resolve_structure([dict(host, crafting=prefix)]))
         except ValueError as exc:
-            assert "socket tail ownership" in str(exc)
+            assert "duplicate accessory crafting prefix" in str(exc)
         else:
             raise AssertionError("invalid split socket ownership accepted")
 
@@ -274,7 +276,7 @@ def test_export_policy_keeps_magewright_prefix_and_thirteen_positions():
     names = {"Legendary Magewright's Cloak", "Thirteen", "Legendary Thirteen"}
     hosts = {r["name"]: r for r in raw if r["name"] in names}
     cloak = hosts["Legendary Magewright's Cloak"]
-    assert cloak["crafting"] == ["Nearly Finished"]
+    assert "crafting" not in cloak and cloak["finish_source"] == 689657
     assert next(HM.resolve_structure([cloak]))["crafting"] == [
         "Nearly Finished", "Yellow Augment Slot", "Blue Augment Slot"]
     for name in ("Thirteen", "Legendary Thirteen"):
@@ -343,3 +345,248 @@ def test_conditional_socket_receipts_bind_exact_variants_and_preserve_export_ord
             except ValueError:
                 continue
             raise AssertionError(f"Accepted mismatched conditional socket evidence for {item['name']}")
+
+
+def test_socket_receipt_urls_require_exact_identity_and_provenance():
+    from unittest.mock import patch
+    paths = HM.owned_socket_item_paths()
+    key, (path, owner) = next(iter(paths.items()))
+    name, ml, category, slot = key
+    row = dict(name=name, ml=ml, type=category, slot=slot, url_source=owner)
+    assert next(HM.resolve_structure([row]))["url"] == path
+    for altered, index in [
+        (row, {}), (dict(row, url=path), paths),
+        (dict(row, name=name.lower()), paths), (dict(row, ml=ml+1), paths),
+        (dict(row, type="unknown"), paths), (dict(row, slot="unknown"), paths),
+        (dict(row, url_source="wiki_socket_path:" + "0"*64), paths),
+    ]:
+        with patch.object(HM, "owned_socket_item_paths", return_value=index):
+            try:
+                next(HM.resolve_structure([altered]))
+            except ValueError:
+                continue
+            raise AssertionError("missing, mismatched or duplicate owned link accepted")
+
+
+def test_seal_prefix_requires_independent_host_list_and_exact_socket_tail():
+    from unittest.mock import patch
+    from src import seal
+    rows = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in rows if "seal_source" in r]
+    assert len(owned) == 97 and len({r["name"] for r in owned}) == 95
+    assert all("crafting" not in r for r in owned)
+    assert not any(v.startswith("Sealed in ") for r in rows for v in r.get("crafting", []))
+    host = owned[0]
+    for altered in (dict(host, seal_source=0), dict(host, crafting=["Sealed in Mist"]),
+                    dict(host, socket_source="wiki"), dict(host, name="Unknown Seal host")):
+        try:
+            next(HM.resolve_structure([altered]))
+        except ValueError:
+            continue
+        raise AssertionError("invalid Seal ownership accepted")
+    with patch.dict(seal._HOSTS, Fire=[host["name"]], Mist=[host["name"]]):
+        try:
+            next(HM.resolve_structure([host]))
+        except ValueError as exc:
+            assert "conflicting Seal" in str(exc)
+        else:
+            raise AssertionError("contradictory Seal membership accepted")
+
+
+def test_retained_url_and_finishing_receipts_reject_drift():
+    from unittest.mock import patch
+    from src import nearly_finished, receipt_urls
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
+    assert len(owners) == 1619 and all("url" not in r for r in owners)
+    finish = [r for r in raw if "finish_source" in r]
+    assert len(finish) == 43 and all("crafting" not in r for r in finish)
+    host = next(r for r in finish if r["name"] == "Collective Sight")
+    assert next(HM.resolve_structure([host]))["crafting"][:2] == ["Almost There", "Nearly Finished"]
+
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("unverified ownership accepted")
+
+    rejected(dict(host, finish_source=1))
+    rejected(dict(host, crafting=["Nearly Finished"]))
+    with patch.object(nearly_finished, "host_menus", return_value={}):
+        rejected(host)
+    partial = nearly_finished.host_menus()
+    partial[host["name"]] = [o for o in partial[host["name"]] if o["pool"] == "Nearly Finished"]
+    with patch.object(nearly_finished, "host_menus", return_value=partial):
+        rejected(host)
+    row = owners[0]
+    rejected(dict(row, url="/page/Item:Fallback"))
+    rejected(dict(row, url_source="wiki_receipt_path:" + "0"*64))
+    with patch.object(receipt_urls, "receipt_paths", return_value={}):
+        rejected(row)
+
+
+def test_retained_tooltip_url_requires_its_metadata_revision_and_equipment_identity():
+    from src.receipt_urls import receipt_paths
+    directory = Path(HM.SHARD_PATH).parent
+    records = HM.load()["records"]
+    key = ("Acid Rune Arm", 5, "Rune Arms", "Offhand")
+    index = receipt_paths(directory, records)
+    original = next(iter(index[key]))
+    for change in ({"revid": 1}, {"ml": 6}, {"slot": "Weapon"}, {"type": "Clubs"}):
+        altered = {**records, key[0]: {**records[key[0]], **change}}
+        assert original not in receipt_paths(directory, altered).get(key, {})
+
+
+def test_ordinary_bone_weapon_prefix_requires_complete_host_and_class_receipts():
+    from unittest.mock import patch
+    from src import dino_native
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "bone_weapon_source" in r]
+    assert len(owned) == 80 and len({r["name"] for r in owned}) == 78
+    assert all("crafting" not in r for r in owned)
+    host = next(r for r in owned if r["name"] == "Attuned Bone Longbow")
+    assert sum(r == host for r in owned) == 2
+    assert next(HM.resolve_structure([host]))["crafting"] == [
+        "Claw (Weapon)", "Fang (Weapon)", "Horn (Weapon)", "Scale (Weapon)",
+        "Orange Augment Slot", "Purple Augment Slot"]
+
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("invalid bone weapon receipt or prefix accepted")
+
+    for change in (dict(bone_weapon_source=1), dict(crafting=[]), dict(augmentUpgrades={}),
+                   dict(socket_source="wiki"), dict(name="Dinosaur Bone Unverified")):
+        rejected(dict(host, **change))
+    with patch.object(HM, "ordinary_bone_weapon_hosts", return_value={}):
+        rejected(host)
+    for slots in ([], [{"type": "Scale", "category": "Armor"}]):
+        with patch.dict(dino_native._DINO_LAYOUT, crafted_hosts=[
+                {"host_category": "Weapons", "iod_slots": slots, "set_bonus_slot": False}]):
+            rejected(host)
+    staff = next(r for r in raw if r["name"] == "Dinosaur Bone Quarterstaff")
+    assert "bone_weapon_source" not in staff and "Scale (Weapon) (quarterstaff)" in staff["crafting"]
+
+
+def test_trinket_prefix_ownership_and_receipt_drift():
+    from unittest.mock import patch
+    from src import trinket_crafting
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [row for row in raw if "trinket_prefix_source" in row]
+    assert len(owners) == 22 and all("crafting" not in row for row in owners)
+    host = next(row for row in owners if row["name"] == "Heartshard")
+    assert next(HM.resolve_structure([host]))["crafting"][:3] == [
+        "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Accessory)"]
+    for changed in (dict(host, crafting=[]), dict(host, trinket_prefix_source="invalid"),
+                    dict(host, augmentUpgrades=[]), dict(host, socket_source="wiki")):
+        try:
+            next(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified trinket crafting prefix accepted")
+    with patch.object(trinket_crafting, "host_prefixes", return_value={}):
+        try:
+            next(HM.resolve_structure([host]))
+        except ValueError:
+            return
+        raise AssertionError("missing trinket receipt accepted")
+
+
+def test_finger_crafting_rejects_missing_artifact_and_duplicate_prefix():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "finger_prefix_source" in r]
+    assert len(owned) == 26 and all("crafting" not in r for r in owned)
+    ring = next(r for r in owned if r["name"] == "Dinosaur Bone Ring")
+    for field in ("artifact_source", "socket_source"):
+        altered = ring.copy()
+        del altered[field]
+        try:
+            next(HM.resolve_structure([altered]))
+        except ValueError:
+            continue
+        raise AssertionError(f"ring resolved without {field}")
+    for altered in (dict(ring, crafting=[]), dict(ring, finger_prefix_source="wrong")):
+        try:
+            next(HM.resolve_structure([altered]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified Finger prefix accepted")
+
+
+def test_finger_category_corroborates_complete_existing_finishing_menus():
+    import csv
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    menus = host_menus()
+    by_path = {r["url"]: r for r in HM.resolve_structure(raw) if r.get("type") == "Finger items"}
+    with (Path(HM.SHARD_PATH).parent / "finger_finishing_rows.csv").open() as stream:
+        receipts = list(csv.DictReader(stream))
+    assert len({row["item_path"] for row in receipts}) == len(receipts) == 12
+    for receipt in receipts:
+        host = by_path[receipt["item_path"]]
+        assert (host["ml"], host["slot"]) == (int(receipt["ml"]), "Ring")
+        assert host["crafting"].count("Nearly Finished") == 1
+        labels = []
+        for option in menus[host["name"]]:
+            assert option["pool"] == "Nearly Finished" and option["unit"] == "flat"
+            qualifier = {"Enhancement": "", "Insight": "Insightful "}[option["bonus_type"]]
+            labels.append(f"{qualifier}{option['stat']} +{option['value']}")
+        assert sorted(labels) == sorted(receipt["printed_choices"].split("|"))
+
+
+def test_nonweapon_bone_blanks_require_complete_host_and_class_evidence():
+    from unittest.mock import patch
+    from src import bone_blank_prefixes
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "bone_blank_source" in r]
+    assert len(owned) == 19 and all("crafting" not in r for r in owned)
+    belt = next(r for r in owned if r["name"] == "Dinosaur Bone Belt")
+    orb = next(r for r in owned if r["name"] == "Dinosaur Bone Orb")
+    ring = next(r for r in raw if r["name"] == "Dinosaur Bone Ring")
+    assert "finger_prefix_source" in ring and "bone_blank_source" not in ring
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("invalid nonweapon blank ownership accepted")
+    rejected({k:v for k,v in belt.items() if k != "artifact_source"})
+    rejected(dict(orb, crafting=[]))
+    rejected(dict(orb, bone_blank_source=belt["bone_blank_source"]))
+    rejected(dict(orb, socket_source="wiki"))
+    with patch.object(bone_blank_prefixes, "blank_prefixes", return_value={}):
+        rejected(orb)
+    from copy import deepcopy
+    altered = deepcopy(bone_blank_prefixes.native_dino_seed())
+    shields = next(r for r in altered["crafted_hosts"] if r["host_category"] == "Shields")
+    shields["iod_slots"].pop()
+    with patch.object(bone_blank_prefixes, "native_dino_seed", return_value=altered):
+        rejected(orb)
+
+
+def test_back_category_receipts_and_level_holds():
+    import csv
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "back_prefix_source" in r]
+    assert len(owned) == 48 and all("crafting" not in r for r in owned)
+    by_path = {r["url"]: r for r in HM.resolve_structure(raw) if r.get("type") == "Back items"}
+    held = [r for r in raw if "Cloak of Night (level " in r["name"] and "url" in r]
+    assert len(held) == 7 and all(by_path[r["url"]]["ml"] == 1 for r in held)
+    menus = host_menus()
+    with (Path(HM.SHARD_PATH).parent / "back_finishing_rows.csv").open() as stream:
+        receipts = list(csv.DictReader(stream))
+    assert len(receipts) == 4
+    for receipt in receipts:
+        host = by_path[receipt["item_path"]]
+        assert (host["ml"], host["slot"]) == (int(receipt["ml"]), "Cloak")
+        assert host["crafting"].count("Nearly Finished") == 1
+        labels = []
+        for option in menus[host["name"]]:
+            assert option["pool"] == "Nearly Finished" and option["unit"] == "flat"
+            qualifier = {"Enhancement": "", "Insight": "Insightful ", "Quality": "Quality "}[option["bonus_type"]]
+            labels.append(f"{qualifier}{option['stat']} +{option['value']}")
+        assert sorted(labels) == sorted(receipt["printed_choices"].split("|"))

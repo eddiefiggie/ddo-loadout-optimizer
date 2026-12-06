@@ -160,6 +160,16 @@ _HOSTS = {
 SEAL_BY_HOST = {host: family for family, hosts in _HOSTS.items() for host in hosts}
 
 
+HOST_LIST_REVISIONS = {"Fire": 601290, "Undeath": 601291, "Gloom": 626548, "Mist": 626547}
+
+
+def owned_host_label(name, revision):
+    families = [family for family, hosts in _HOSTS.items() if name in hosts]
+    if len(families) != 1 or HOST_LIST_REVISIONS[families[0]] != revision:
+        raise ValueError(f"{name}: missing or conflicting Seal host receipt")
+    return f"Sealed in {families[0]}"
+
+
 _SEAL_LABELS = {f"Sealed in {family}" for family in SEAL_TYPES}
 
 
