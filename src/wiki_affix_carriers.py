@@ -256,6 +256,10 @@ def printed_numeric_matches(line, grant):
         "Radiance Lore", "Kinetic Lore", "Repair Lore", "Lightning Lore", "Blighted Lore",
     ):
         return line == f"{stat} +{value}%"
+    if (stat, bonus) == ("Sonic Spell Power", "Insight"):
+        return line == f"Insightful Resonance +{value}"
+    if (stat, bonus, value) == ("Spell Lore", "Equipment", 8) and line == "Spell Lore VIII":
+        return True
     if (stat, bonus) == ("Sonic Spell Power", "Equipment"):
         return line == f"Resonance +{value}"
     if (stat, bonus) == ("Elemental Resistance", "Competence"):

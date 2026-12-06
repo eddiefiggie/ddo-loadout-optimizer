@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5206
+    assert sum(len(r["affixes"]) for r in rows) == 5203
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 158 and sum(len(row["positions"]) for row in hosts.values()) == 395
+    assert len(hosts) == 158 and sum(len(row["positions"]) for row in hosts.values()) == 398
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1783,10 +1783,9 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
     rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
-    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 91
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 94
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
-    for name, held in (("Prototype I: Siren Test", [0]), ("Legendary Prototype I: Siren Test", [0]),
-                       ("St. Mu'Ray's Fire", [1, 2]), ("The Unspeakable Maw", [1])):
+    for name, held in (("St. Mu'Ray's Fire", [1]), ("The Unspeakable Maw", [1])):
         assert not set(held).intersection(hosts[name]["positions"])
     name = "Glass Cannon"
     row = hosts[name]
@@ -1820,3 +1819,19 @@ def test_neck_wrist_literal_qualifiers_units_and_held_ranks():
     assert rows["Bracers of the Sun Soul"]["positions"] == [0, 1]
     assert 1 not in rows["Brightlord, the Sigil of the Flame"]["positions"]
     assert "Epic Jidz-Tet'ka" not in rows
+
+
+def test_direct_siren_and_st_muray_receipts_preserve_channel_and_rank():
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    for name, rev, value in (("Prototype I: Siren Test", 690547, 52),
+                             ("Legendary Prototype I: Siren Test", 690527, 76)):
+        row = rows[name]
+        assert row["item_revision"] == rev and row["positions"][0] == 0 and row["printed_positions"][0] == 3
+        line = row["lines"][3]
+        assert carriers.printed_numeric_matches(line, ["Sonic Spell Power", "Insight", value])
+        assert not carriers.printed_numeric_matches(line, ["Sonic Spell Power", "Equipment", value])
+    row = rows["St. Mu'Ray's Fire"]
+    assert row["item_revision"] == 699676 and list(zip(row["positions"], row["printed_positions"])) == [(0, 3), (2, 5)]
+    assert not carriers.printed_numeric_matches(row["lines"][5], ["Spell Lore", "Equipment", 18])
+    assert not carriers.printed_numeric_matches("Insightful Spell Lore II", ["Spell Lore", "Insight", 2])

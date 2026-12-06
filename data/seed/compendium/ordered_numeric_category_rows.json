@@ -2332,10 +2332,12 @@
         "Rune Arm Focus +10"
       ],
       "positions": [
+        0,
         1,
         2
       ],
       "printed_positions": [
+        3,
         4,
         5
       ]
@@ -2660,10 +2662,12 @@
         "Rune Arm Focus +5"
       ],
       "positions": [
+        0,
         1,
         2
       ],
       "printed_positions": [
+        3,
         4,
         5
       ]
@@ -3023,10 +3027,12 @@
         "Lightning Lore VII"
       ],
       "positions": [
-        0
+        0,
+        2
       ],
       "printed_positions": [
-        3
+        3,
+        5
       ]
     },
     "The Dumpster Fire": {

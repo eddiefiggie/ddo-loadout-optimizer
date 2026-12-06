@@ -61047,11 +61047,6 @@
     {
         "affixes": [
             {
-                "name": "Sonic Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -61063,7 +61058,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:a5803542f4301d83d878bc6bd47730cc616ec0a1426a922f6663a3f3d9f4d455"
+        "affix_carrier_source": "partial:lines:0b98430d2a2656075778aa898954a2a87212cf93dec14d2da1799b0af91ab26c"
     },
     {
         "affixes": [
@@ -79502,11 +79497,6 @@
     {
         "affixes": [
             {
-                "name": "Sonic Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -79518,7 +79508,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:7c59ea74b2406573af3d709118d296d6dd6906866bfb2864b94e4fd8d741d50f"
+        "affix_carrier_source": "partial:lines:afb07ff707ca9ac5bf228dde5571875b2083edb2725c90efcd44fbac2368d571"
     },
     {
         "affixes": [
@@ -91227,11 +91217,6 @@
                 "value": "10"
             },
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "25"
@@ -91248,7 +91233,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9b16af395cdcf34e78776effbdc48d38edd25aa1484fada642d6809ae16c35bb",
-        "affix_carrier_source": "partial:lines:2154a933a1683f0800de75e97a3df538795c3c5a6acc7c2d8f966d912e547c47"
+        "affix_carrier_source": "partial:lines:f0b7f5c153e50e53f197faa3deef849d9e18c0c3b58921909d8399fb1812296f"
     },
     {
         "affixes": [
