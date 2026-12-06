@@ -275,6 +275,357 @@
           2
         ]
       ]
+    },
+    "Death's Handiwork": {
+      "name": "Death's Handiwork",
+      "url": "/page/Item:Death%27s_Handiwork",
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690654,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+4 Orb Bonus",
+        "Profane Negative Amplification +30",
+        "Nullification +94",
+        "Insightful Necromancy Focus +2",
+        "False Life +29"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          5,
+          5,
+          6
+        ]
+      ],
+      "shield_bonus": "+3"
+    },
+    "Legendary Death's Handiwork": {
+      "name": "Legendary Death's Handiwork",
+      "url": "/page/Item:Legendary_Death%27s_Handiwork",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690658,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+9 Orb Bonus",
+        "Profane Negative Amplification +53",
+        "Nullification +142",
+        "Insightful Necromancy Focus +3",
+        "False Life +50"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          5,
+          5,
+          6
+        ]
+      ],
+      "shield_bonus": "+6"
+    },
+    "Increased Potential": {
+      "name": "Increased Potential",
+      "url": "/page/Item:Increased_Potential",
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690650,
+      "lines": [
+        "+5 Orb Bonus",
+        "Wizardry V",
+        "Insightful Spell Penetration I",
+        "Quality Spell Focus I"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": "+3"
+    },
+    "Epic Increased Potential": {
+      "name": "Epic Increased Potential",
+      "url": "/page/Item:Epic_Increased_Potential",
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 690652,
+      "lines": [
+        "+12 Orb Bonus",
+        "Wizardry XI",
+        "Insightful Spell Penetration II",
+        "Quality Spell Focus Mastery II"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": "+6"
+    },
+    "Nether Grasps (level 16)": {
+      "name": "Nether Grasps (level 16)",
+      "url": "/page/Item:Nether_Grasps_(level_16)",
+      "ml": 16,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649299,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +15",
+        "Seeker +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 17)": {
+      "name": "Nether Grasps (level 17)",
+      "url": "/page/Item:Nether_Grasps_(level_17)",
+      "ml": 17,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649309,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +15",
+        "Seeker +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 18)": {
+      "name": "Nether Grasps (level 18)",
+      "url": "/page/Item:Nether_Grasps_(level_18)",
+      "ml": 18,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649290,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +17",
+        "Seeker +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 23)": {
+      "name": "Nether Grasps (level 23)",
+      "url": "/page/Item:Nether_Grasps_(level_23)",
+      "ml": 23,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649253,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity",
+        "Open Lock +17",
+        "Seeker +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 24)": {
+      "name": "Nether Grasps (level 24)",
+      "url": "/page/Item:Nether_Grasps_(level_24)",
+      "ml": 24,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649313,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Arcane Casting Dexterity",
+        "Open Lock +17",
+        "Seeker +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Nether Grasps (level 25)": {
+      "name": "Nether Grasps (level 25)",
+      "url": "/page/Item:Nether_Grasps_(level_25)",
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 649311,
+      "lines": [
+        "Diversion 20% (Insight)",
+        "Arcane Casting Dexterity",
+        "Open Lock +20",
+        "Seeker +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 270270
+    },
+    "Hallowed Gauntlets": {
+      "name": "Hallowed Gauntlets",
+      "url": "/page/Item:Hallowed_Gauntlets",
+      "ml": 21,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 631348,
+      "lines": [
+        "Hallowed +10",
+        "Sacred +10",
+        "Sheltering +25",
+        "Fortitude Save +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 682735
     }
   }
 }

@@ -15127,31 +15127,6 @@
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "15"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+4"
-            },
-            {
-                "name": "Negative Amplification",
-                "type": "Profane",
-                "value": "30"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "94"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "29"
             }
         ],
         "name": "Death's Handiwork",
@@ -15159,7 +15134,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2110a7b131903b972c5ade2ed3cbed9e82d78f8ffaf7da323de1accec4eeb949"
+        "url_source": "wiki_socket_path:2110a7b131903b972c5ade2ed3cbed9e82d78f8ffaf7da323de1accec4eeb949",
+        "affix_carrier_source": "partial:item:passive:0739a8fccf15558efd76a8c2d8e00a7854b1b400891222af3940ce2738cce7c9"
     },
     {
         "affixes": [
@@ -25830,26 +25806,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "6"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+12"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Epic Increased Potential",
@@ -25857,7 +25813,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2a49e551dacc9a97e4ed0a4553490d83bc29f6e00c09cd1cb38566ea055c149a"
+        "url_source": "wiki_socket_path:2a49e551dacc9a97e4ed0a4553490d83bc29f6e00c09cd1cb38566ea055c149a",
+        "affix_carrier_source": "partial:item:passive:78cfa27443128b4bb179adc768d45509f05fe827bf48d49adb3be7bc8f238739"
     },
     {
         "affixes": [],
@@ -38335,23 +38292,14 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "9"
             }
         ],
         "name": "Hallowed Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ecb452418d5ffa2089831d6e507eed028760b53206b5b902b33f8a4efb5bef37"
     },
     {
         "affixes": [],
@@ -40514,26 +40462,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "3"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+5"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Spell Focus",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Increased Potential",
@@ -40541,7 +40469,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7d69fac391ae1f068f6247e3836938b0aae3756c9c0241262de47e04b2f42c61"
+        "url_source": "wiki_socket_path:7d69fac391ae1f068f6247e3836938b0aae3756c9c0241262de47e04b2f42c61",
+        "affix_carrier_source": "partial:item:passive:f2cb37ccfed7d9ffde0f64a7f05f078b6367c2950b485777b5d9be7654c667d0"
     },
     {
         "affixes": [],
@@ -48592,31 +48521,6 @@
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "29"
-            },
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+9"
-            },
-            {
-                "name": "Negative Amplification",
-                "type": "Profane",
-                "value": "53"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "50"
             }
         ],
         "name": "Legendary Death's Handiwork",
@@ -48624,7 +48528,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:49c52351764c8f0e3345133d48fd9ebe781ac99602778352e8d20fc5d6923d6f"
+        "url_source": "wiki_socket_path:49c52351764c8f0e3345133d48fd9ebe781ac99602778352e8d20fc5d6923d6f",
+        "affix_carrier_source": "partial:item:passive:a03825f8c5e096d80e7ab5c38d3d45af35b1c9c6d1dd7184b7f97a39d7bc191b"
     },
     {
         "affixes": [],
@@ -72920,23 +72825,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Nether Grasps (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8fe36ad8b556c00856a192a8c8f38767cbe411248dd2283d2dd4091a868d1e34"
+        "url_source": "wiki_receipt_path:8fe36ad8b556c00856a192a8c8f38767cbe411248dd2283d2dd4091a868d1e34",
+        "affix_carrier_source": "partial:item:passive:50613beee759a00e40f48a0552df7502d820c6dfd16c0c9ab6b6c54f6ce3b2b8"
     },
     {
         "affixes": [
@@ -72949,23 +72845,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Nether Grasps (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5bd7fb03b2b4304060eea1ef1e5f0f1baf4c1c79f9758dff86b6924e7565d1b8"
+        "url_source": "wiki_receipt_path:5bd7fb03b2b4304060eea1ef1e5f0f1baf4c1c79f9758dff86b6924e7565d1b8",
+        "affix_carrier_source": "partial:item:passive:6a641479818d5dd76371a96c9be024e659fca6c9d9de4daba68eef5d21eecd33"
     },
     {
         "affixes": [
@@ -72978,23 +72865,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Nether Grasps (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2eecd1ea3dd21c71782edb543d83e14d9ab0b1e048fed676e151595e7553d024"
+        "url_source": "wiki_receipt_path:2eecd1ea3dd21c71782edb543d83e14d9ab0b1e048fed676e151595e7553d024",
+        "affix_carrier_source": "partial:item:passive:a5c10c3eabd3189f927850852070dc7fbe6b855058088b9562da99e33c973250"
     },
     {
         "affixes": [
@@ -73007,23 +72885,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Nether Grasps (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:b234946ff92148690744424a2705494a2242aa3b992065fa3076d9efaa6f85b9"
     },
     {
         "affixes": [
@@ -73036,23 +72905,14 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Nether Grasps (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:22650b18c0ebadaf6650a94d94221a966be1bbf5c3978b396dd64af61a10dea8"
     },
     {
         "affixes": [
@@ -73064,16 +72924,6 @@
             {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
-                "value": "10"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
                 "value": "10"
             }
         ],
@@ -73081,7 +72931,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3ced22706d6ba8965849df2427e59bc7c2e5b3271f599c6c29c13dce359107f9"
     },
     {
         "affixes": [],

@@ -740,6 +740,7 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Hallowed +10": ("fixed_wards_lore", 408649, "Hallowed", "10", "Enhancement"),
     "Insightful Assassinate +2": ("fixed_vorpal_insight", 508440, "Assassinate", "2", "Insight"),
     "Insightful Assassinate +8": ("fixed_vorpal_insight", 508440, "Assassinate", "8", "Insight"),
     "Magical Efficiency 10%": ("fixed_ranked_equipment", 674412, "Magical Efficiency", "10", "Enhancement"),
@@ -758,6 +759,15 @@ _PASSIVE_RETAINED = {
 }
 
 
+_ORB_SHIELDS = {
+    "Death's Handiwork": (690654, 15, 3),
+    "Legendary Death's Handiwork": (690658, 29, 6),
+    "Increased Potential": (690650, 14, 3),
+    "Epic Increased Potential": (690652, 28, 6),
+}
+_NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25: 649311}
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
@@ -768,6 +778,39 @@ def passive_item_carrier(item, receipt, row):
     grants = receipt["affixes"]
     output, coords = [], []
     raw_index = typed = 0
+    retained = dict(_PASSIVE_RETAINED)
+    ranked = {}
+    if name in _ORB_SHIELDS:
+        revision, ml, shield = _ORB_SHIELDS[name]
+        armor = dict(name="Armor Class", type="Shield", value=str(shield))
+        if ((row["item_revision"], row["ml"], row.get("shield_bonus")) != (revision, ml, f"+{shield}")
+                or tail[:1] != [armor] or tail.count(armor) != 1):
+            raise ValueError(f"{name}: changed infobox Shield Bonus")
+        output.append(armor)
+        raw_index = 1
+        if name.endswith("Handiwork"):
+            retained[f"Spellcasting Implement +{ml}"] = ("Universal Spell Power", "Implement", str(ml))
+        else:
+            epic = ml == 28
+            rank = "II" if epic else "I"
+            focus = "Spell Focus Mastery" if epic else "Spell Focus"
+            ranked = {
+                "Wizardry XI" if epic else "Wizardry V": ["Wizardry", "Enhancement", 11 if epic else 5],
+                f"Insightful Spell Penetration {rank}": ["Spell Penetration", "Insight", 2 if epic else 1],
+                f"Quality {focus} {rank}": [focus, "Quality", 2 if epic else 1],
+            }
+    elif name == f"Nether Grasps (level {row['ml']})":
+        lesser = row["ml"] in (16, 17, 18, 23)
+        label = "Lesser Arcane Casting Dexterity" if lesser else "Arcane Casting Dexterity"
+        if (_NETHER_LEVELS.get(row["ml"]) != row["item_revision"] or row.get("effect_revision") != 270270
+                or row["lines"][:2] != ["Diversion 20% (Insight)", label]):
+            raise ValueError(f"{name}: changed casting dexterity membership")
+        retained["Diversion 20% (Insight)"] = ("Diversion 20% (Insight)", "Bool", 1)
+        retained[label] = ("Arcane Casting Dexterity", "Untyped", "5" if lesser else "10")
+    elif name == "Hallowed Gauntlets":
+        if row.get("effect_revision") != 682735 or row["lines"][:2] != ["Hallowed +10", "Sacred +10"]:
+            raise ValueError(f"{name}: changed Sacred occurrence")
+        retained["Sacred +10"] = ("Turn Undead", "Enhancement", "10")
     for printed, line in enumerate(row["lines"]):
         if row["lines"].count(line) != 1:
             raise ValueError(f"{name}: duplicate passive item line")
@@ -782,15 +825,15 @@ def passive_item_carrier(item, receipt, row):
                     or any(a["name"] == effect for a in tail)):
                 raise ValueError(f"{name}: changed separate owner at {printed}")
             continue
-        if line in _PASSIVE_RETAINED:
-            stat, bonus, value = _PASSIVE_RETAINED[line]
+        if line in retained:
+            stat, bonus, value = retained[line]
             raw = dict(name=stat, type=bonus, value=value)
             if tail[raw_index:raw_index+1] != [raw] or tail.count(raw) != 1:
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
-            if line == "+15 Orb Bonus":
-                if grants[typed:typed+1] != [["Orb Bonus", "Orb", 15]]:
+            if bonus in ("Orb", "Implement"):
+                if grants[typed:typed+1] != [[stat, bonus, int(value)]]:
                     raise ValueError(f"{name}: changed typed orb bonus")
                 typed += 1
             continue
@@ -805,7 +848,8 @@ def passive_item_carrier(item, receipt, row):
         }.get((stat, bonus))
         if (type(value) is not int or sum(g[0] == stat for g in grants) != 1
                 or any(a["name"] == stat for a in tail)
-                or not (printed_numeric_matches(line, grants[typed]) or line == special_literal)):
+                or not (printed_numeric_matches(line, grants[typed]) or line == special_literal
+                        or ranked.get(line) == grants[typed])):
             raise ValueError(f"{name}: changed passive grant at {printed}")
         coords.append([printed, typed, len(output)])
         output.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
