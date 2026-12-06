@@ -815,3 +815,45 @@ def test_spell_roll_host_receipts_reconstruct_only_the_existing_menu():
         except ValueError:
             continue
         raise AssertionError("unverified or duplicate spell-roll host accepted")
+
+
+def test_numeric_carrier_rejects_changed_receipt_fields_and_ambiguous_amount():
+    from copy import deepcopy
+    from unittest.mock import patch
+    from scripts.build_harvest_affix_shard import build
+    from src import wiki_affix_carriers as carriers
+
+    name = "Combustible Devoted Quarterstaff"
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    host = next(r for r in raw if r["name"] == name)
+    receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)[name]
+    for field, value in enumerate(["Changed stat", "Changed bonus type", 999]):
+        changed = deepcopy(receipt)
+        changed["affixes"][0][field] = value
+        with patch.object(carriers, "_records", return_value={name: changed}):
+            try:
+                carriers.carrier_affixes(host)
+            except ValueError:
+                pass
+            else:
+                raise AssertionError("modified numeric receipt accepted")
+    for changed in (dict(receipt, revid=0), dict(receipt, affixes=receipt["affixes"][::-1])):
+        with patch.object(carriers, "_records", return_value={name: changed}):
+            try:
+                carriers.carrier_affixes(host)
+            except ValueError:
+                pass
+            else:
+                raise AssertionError("modified revision or order accepted")
+
+    # Contradictory catalog affixes must never flow into the Wiki shard.
+    item = dict(name="Receipt fixture", url="/page/Item:Receipt_fixture",
+                affixes=[dict(name="Accuracy", type="Competence", value="999")])
+    title = "Item:Receipt fixture"
+    def read(amount):
+        text = "{{Named item|Weapon\n|enhancements =\n* {{Enhancement bonus|w|" + amount + "}}\n}}"
+        return build([item], {title: dict(revid=123, wikitext=text)})[item["name"]]
+    assert read("4") == dict(revid=123, affixes=[["Enhancement Bonus (Weapon)", "Enhancement", 4]])
+    ambiguous = read("4 or 6")
+    assert ambiguous["unread"] and not ambiguous["affixes"]
+    assert build([item], {}) == {}
