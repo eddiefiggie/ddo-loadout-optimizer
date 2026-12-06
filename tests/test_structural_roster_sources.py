@@ -131,7 +131,7 @@ def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
     assert len(mixed) == 955
     assert len(HM.fixed_host_sockets("owned socket tail")) == 948
     for item in mixed:
-        assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
+        assert all(not marker.endswith(" Augment Slot") for marker in item.get("crafting", []))
     host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")
     assert next(HM.resolve_structure([host]))["crafting"] == host["crafting"] + [
         "Sun Augment Slot", "Blue Augment Slot"]
@@ -364,3 +364,28 @@ def test_socket_receipt_urls_require_exact_identity_and_provenance():
             except ValueError:
                 continue
             raise AssertionError("missing, mismatched or duplicate owned link accepted")
+
+
+def test_seal_prefix_requires_independent_host_list_and_exact_socket_tail():
+    from unittest.mock import patch
+    from src import seal
+    rows = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in rows if "seal_source" in r]
+    assert len(owned) == 97 and len({r["name"] for r in owned}) == 95
+    assert all("crafting" not in r for r in owned)
+    assert not any(v.startswith("Sealed in ") for r in rows for v in r.get("crafting", []))
+    host = owned[0]
+    for altered in (dict(host, seal_source=0), dict(host, crafting=["Sealed in Mist"]),
+                    dict(host, socket_source="wiki"), dict(host, name="Unknown Seal host")):
+        try:
+            next(HM.resolve_structure([altered]))
+        except ValueError:
+            continue
+        raise AssertionError("invalid Seal ownership accepted")
+    with patch.dict(seal._HOSTS, Fire=[host["name"]], Mist=[host["name"]]):
+        try:
+            next(HM.resolve_structure([host]))
+        except ValueError as exc:
+            assert "conflicting Seal" in str(exc)
+        else:
+            raise AssertionError("contradictory Seal membership accepted")

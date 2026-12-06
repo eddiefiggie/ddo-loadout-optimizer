@@ -773,11 +773,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Acera, the Dissolution of All",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -911,11 +909,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Acrida, the Caustic Arbalest",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Acrida,_the_Caustic_Arbalest"
@@ -1468,12 +1464,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Aeon, the Blazing Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -1496,12 +1490,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Aeon, the Blazing Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -2769,11 +2761,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Amplin, the Channeling Bolt",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -3966,11 +3956,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Arctica, the Mystic Cold",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -5896,11 +5884,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Audion, the Shattering Way",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Audion,_the_Shattering_Way"
@@ -8563,11 +8549,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Bastard Sword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bastard_Sword_of_the_Undying_Age"
@@ -9001,11 +8985,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Battle Axe of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Battle_Axe_of_the_Undying_Age"
@@ -9208,12 +9190,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Bauble of Draconic Resistance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bauble_of_Draconic_Resistance"
@@ -11532,11 +11512,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Blessed Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -12816,11 +12794,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Booming Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -14135,12 +14111,10 @@
                 "value": "40"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Bracers of the Battlerager",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_the_Battlerager"
@@ -15257,12 +15231,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Breath of Vitality",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Breath_of_Vitality"
@@ -15672,12 +15644,10 @@
                 "value": "162"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Brimstone, the Heart of the Dracolich",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -17123,11 +17093,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Burning Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -19252,11 +19220,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Caustic Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -19284,11 +19250,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Caustica, the Volley of Pain",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -22003,11 +21967,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Clank, the Echo of Despair",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -22059,11 +22021,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Clatter, the Blunted Edge",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Clatter,_the_Blunted_Edge"
@@ -23936,11 +23896,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Club of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Club_of_the_Undying_Age"
@@ -24650,11 +24608,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Collision, the Unstoppable Arcana",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -25135,11 +25091,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Conduct, the Bolt of Rage",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -29913,11 +29867,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Dagger of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dagger_of_the_Undying_Age"
@@ -30634,11 +30586,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Dart of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dart_of_the_Undying_Age"
@@ -30927,12 +30877,10 @@
                 "value": "285"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Death's Deferral",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Death%27s_Deferral"
@@ -31261,11 +31209,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Deathly Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -37302,12 +37248,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Dracolich's Eye",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -41595,11 +41539,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Dwarven Waraxe of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dwarven_Waraxe_of_the_Undying_Age"
@@ -61409,11 +61351,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Erosion, the Crumbling Arcana",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -63177,11 +63117,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Falchion of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Falchion_of_the_Undying_Age"
@@ -64951,12 +64889,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Finality, the Fall of the Sun",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -66446,12 +66382,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Flamefang, the Blazing Bite",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Flamefang,_the_Blazing_Bite"
@@ -68727,12 +68661,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Folly, the Thorn of Cormanthyr",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -68751,12 +68683,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Footfalls of the Dracolich",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Footfalls_of_the_Dracolich"
@@ -69532,11 +69462,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Freezing Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -72767,11 +72695,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Gleaming Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -75586,11 +75512,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Great Crossbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Great_Crossbow_of_the_Undying_Age"
@@ -76002,11 +75926,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Greataxe of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Greataxe_of_the_Undying_Age"
@@ -76185,11 +76107,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Greatclub of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Greatclub_of_the_Undying_Age"
@@ -76487,11 +76407,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Greatsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Greatsword_of_the_Undying_Age"
@@ -78700,11 +78618,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Hand Axe of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Hand_Axe_of_the_Undying_Age"
@@ -78934,11 +78850,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Handwraps of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Handwraps_of_the_Undying_Age"
@@ -79630,11 +79544,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Heavy Crossbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Crossbow_of_the_Undying_Age"
@@ -79747,11 +79659,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Heavy Mace of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Mace_of_the_Undying_Age"
@@ -79864,11 +79774,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Heavy Pick of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Pick_of_the_Undying_Age"
@@ -81832,11 +81740,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Iceshard, the Bitter Bite",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -85073,11 +84979,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Kama of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Kama_of_the_Undying_Age"
@@ -85515,11 +85419,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Khopesh of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Khopesh_of_the_Undying_Age"
@@ -85615,12 +85517,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Kindling, the Twin Flames of the City",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
@@ -85703,11 +85603,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Kinesis, the Hidden Force",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Kinesis,_the_Hidden_Force"
@@ -85821,11 +85719,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Kinetic Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -86526,11 +86422,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Kukri of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Kukri_of_the_Undying_Age"
@@ -87447,11 +87341,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Lash, the Arbalest of Arcs",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lash,_the_Arbalest_of_Arcs"
@@ -144744,11 +144636,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Light Crossbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Light_Crossbow_of_the_Undying_Age"
@@ -144861,11 +144751,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Light Hammer of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Light_Hammer_of_the_Undying_Age"
@@ -144978,11 +144866,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Light Mace of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Light_Mace_of_the_Undying_Age"
@@ -145095,11 +144981,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Light Pick of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Light_Pick_of_the_Undying_Age"
@@ -146204,11 +146088,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Longbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Longbow_of_the_Undying_Age"
@@ -146226,11 +146108,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Longbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Longbow_of_the_Undying_Age"
@@ -146343,11 +146223,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -151149,11 +151027,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Maul of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Maul_of_the_Undying_Age"
@@ -151181,12 +151057,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Maw, the Dracolich's Bite",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Maw,_the_Dracolich%27s_Bite"
@@ -151999,11 +151873,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Mending Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -155204,11 +155076,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Morningstar of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Morningstar_of_the_Undying_Age"
@@ -159874,12 +159744,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Nova, the Wild Star",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nova,_the_Wild_Star"
@@ -160496,12 +160364,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Omen, Herald of the Fall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Omen,_Herald_of_the_Fall"
@@ -160584,12 +160450,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Ophael's Cincture",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Ophael%27s_Cincture"
@@ -162120,12 +161984,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Palisade, the Ward of Karliath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -167397,11 +167259,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Quarterstaff of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -168308,11 +168168,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Rapier of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Rapier_of_the_Undying_Age"
@@ -168903,12 +168761,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Red Wizard's Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Red_Wizard%27s_Sight"
@@ -169124,11 +168980,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Reflection of the Artblade",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Reflection_of_the_Artblade"
@@ -169166,11 +169020,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Reflection of the Crownblade",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Reflection_of_the_Crownblade"
@@ -169198,11 +169050,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Reflection of the Warblade",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -169490,11 +169340,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Repeating Heavy Crossbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Repeating_Heavy_Crossbow_of_the_Undying_Age"
@@ -169612,11 +169460,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Repeating Light Crossbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age"
@@ -173848,11 +173694,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sealed in Gloom"
-        ],
         "name": "Rocard, Champion's Cuffs",
         "quest_source": "wiki",
+        "seal_source": 626548,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Rocard,_Champion%27s_Cuffs"
@@ -177257,11 +177101,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Scimitar of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Scimitar_of_the_Undying_Age"
@@ -183326,11 +183168,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Shocking Longsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -183456,11 +183296,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Shortbow of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shortbow_of_the_Undying_Age"
@@ -183573,11 +183411,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Shortsword of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shortsword_of_the_Undying_Age"
@@ -183818,11 +183654,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Shuriken of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shuriken_of_the_Undying_Age"
@@ -183978,11 +183812,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Sickle of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Sickle_of_the_Undying_Age"
@@ -187390,11 +187222,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Soniar, the Echo of Pain",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -190297,12 +190127,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Spur, the Claw of Death",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -191402,11 +191230,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Statica, the Concentrated Charge",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -194901,11 +194727,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sealed in Gloom"
-        ],
         "name": "Syne, the Way of the Melody",
         "quest_source": "wiki",
+        "seal_source": 626548,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -197136,12 +196960,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sealed in Undeath"
-        ],
         "name": "Thayan Pactmage's Bangle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -199945,11 +199767,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sealed in Gloom"
-        ],
         "name": "The Hydra's Heart",
         "quest_source": "wiki",
+        "seal_source": 626548,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Hydra%27s_Heart"
@@ -204145,11 +203965,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Throwing Axe of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Throwing_Axe_of_the_Undying_Age"
@@ -204277,11 +204095,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Throwing Dagger of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Throwing_Dagger_of_the_Undying_Age"
@@ -204414,11 +204230,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Throwing Hammer of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -207187,11 +207001,9 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sealed in Gloom"
-        ],
         "name": "Trifalny, Gauntlet of Grace",
         "quest_source": "wiki",
+        "seal_source": 626548,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
@@ -210856,11 +210668,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Fire"
-        ],
         "name": "Warhammer of the Undying Age",
         "quest_source": "wiki",
+        "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Warhammer_of_the_Undying_Age"
@@ -210932,11 +210742,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Waste, the Weak's End",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Waste,_the_Weak%27s_End"
@@ -212523,11 +212331,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sealed in Mist"
-        ],
         "name": "Wither, the Venomous Voice",
         "quest_source": "wiki",
+        "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"

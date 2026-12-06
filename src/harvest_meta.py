@@ -314,7 +314,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -366,6 +366,14 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        if "seal_source" in item:
+            from src.seal import owned_host_label
+            # The exact path, title, level, category and slot are also checked
+            # against the independent socket-tail receipt immediately below.
+            if item.get("socket_source") != "wiki_tail" or "crafting" in item:
+                raise ValueError(f"{item['name']}: missing socket tail or duplicate Seal prefix")
+            item = dict(item, crafting=[owned_host_label(item["name"], item["seal_source"])])
+            del item["seal_source"]
         if "socket_source" in item:
             key = (item["url"], item["name"], item["ml"], item["type"], item["slot"])
             if item["socket_source"] in ("wiki_mythic", "wiki_origin_union"):
