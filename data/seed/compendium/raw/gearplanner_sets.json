@@ -38,30 +38,6 @@
             "threshold": 2
         }
     ],
-    "Arcane Mind": [
-        {
-            "affixes": [
-                {
-                    "name": "Potency",
-                    "type": "Equipment",
-                    "value": "24"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Archmage": [
-        {
-            "affixes": [
-                {
-                    "name": "Universal Spell Lore",
-                    "type": "Artifact",
-                    "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Assassin": [
         {
             "affixes": [
@@ -253,18 +229,6 @@
             "threshold": 2
         }
     ],
-    "Devoted Heart": [
-        {
-            "affixes": [
-                {
-                    "name": "Positive Spell Power",
-                    "type": "Equipment",
-                    "value": "36"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Devotion of the Firemouth": [
         {
             "affixes": [
@@ -324,18 +288,6 @@
                     "name": "+2 artifact bonus to Hit and Damage with Ranged and Thrown weapons",
                     "type": "Bool",
                     "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Dragonmark Heir": [
-        {
-            "affixes": [
-                {
-                    "name": "Greater Dragonmark Charges",
-                    "type": "Untyped",
-                    "value": "2"
                 }
             ],
             "threshold": 2
@@ -468,18 +420,6 @@
             "threshold": 2
         }
     ],
-    "Exorcist of the Silver Flame": [
-        {
-            "affixes": [
-                {
-                    "name": "Turn Undead Charge",
-                    "type": "Untyped",
-                    "value": "3"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Fabricator's Ingenuity": [
         {
             "affixes": [
@@ -517,18 +457,6 @@
                 },
                 {
                     "name": "If Frenzied Berserker III enhancement: +2 Strength and Constitution (stacking)",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Henshin Mystic": [
-        {
-            "affixes": [
-                {
-                    "name": "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows",
                     "type": "Bool",
                     "value": 1
                 }
@@ -821,28 +749,6 @@
                     "name": "Universal Spell Power",
                     "type": "Alchemical",
                     "value": "12"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Mountainskin Set": [
-        {
-            "affixes": [
-                {
-                    "name": "Acid Spell Power",
-                    "type": "Artifact",
-                    "value": "30"
-                },
-                {
-                    "name": "Acid Lore",
-                    "type": "Artifact",
-                    "value": "6"
-                },
-                {
-                    "name": "When struck, you will occasionally have the Stoneskin spell cast on you.",
-                    "type": "Bool",
-                    "value": 1
                 }
             ],
             "threshold": 2
@@ -1141,18 +1047,6 @@
                     "name": "Deception",
                     "type": "Quality",
                     "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Spell Singer": [
-        {
-            "affixes": [
-                {
-                    "name": "Bard Song Charge",
-                    "type": "Untyped",
-                    "value": "2"
                 }
             ],
             "threshold": 2

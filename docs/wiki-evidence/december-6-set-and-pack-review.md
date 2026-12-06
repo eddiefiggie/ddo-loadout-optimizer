@@ -72,3 +72,34 @@ Roster positions 803–806 are the heroic ML8 Cataclysmic Buckler, Large Shield,
 Separate eligibility defect: all four are served with blank quest, null pack and kind, verified status and no-drop-source annotation. On the normalized dataset, Browse includes the preview shields under Off Hand, verified, ML ≤8 and a Cataclysmic search. The solver model with an ML8 cap and Armor Class target includes Cataclysmic Large Shield among its Off Hand candidates after pruning. A separate fix should flag just these preview-only revisions and exclude them from live acquisition/solve candidates, while preserving historical no-drop items and the legendary variants.
 
 The six ML31 Dinosaur Bone accessory pack fields use the existing typed item location receipts and the station's expansion access requirement. This transfer preserves the pack field on the resolved raw record. The served blank records currently have null location pack and kind. The station describes several possible acquisition routes; it does not identify a specific quest for every blank. [Dinosaur Bone crafting revision 704041](https://ddowiki.com/?oldid=704041)
+
+## Korthos two-piece citations
+
+Arcane Goggles and Arcane Necklace each display a tooltip granting 24 Equipment Universal Spell Power. Each page also explicitly corrects that description to 24 Potency. The named-set table independently identifies Potency and excludes Universal Spell Power. Devoted Goggles and Devoted Necklace each describe 36 Equipment Healing Spell Power, rendered as Devotion in the existing export. The named-set table permits the Gem of Many Facets alternate for both sets. [Arcane Goggles](https://ddowiki.com/?oldid=628287) · [Arcane Necklace](https://ddowiki.com/?oldid=628288) · [Devoted Goggles](https://ddowiki.com/?oldid=629456) · [Devoted Necklace](https://ddowiki.com/?oldid=629457) · [Named item sets](https://ddowiki.com/?oldid=739434)
+
+The allowed export diff consists of `set_bonus[0].source` and both citation URLs (`set_bonus[0].wiki_url` and `parsed_set_bonuses[0].wiki_url`) on Arcane Goggles (index 170), Arcane Necklace (171), Devoted Goggles (1349) and Devoted Necklace (1350), plus `metadata.build_id`. All item IDs, grants, selectable Gem groups and membership fields match the earlier export.
+
+## Five two-piece member tooltip comparisons
+
+The two member pages agree on the threshold and grant for Archmage (634111/668589), Dragonmark Heir (629613/629614), Exorcist of the Silver Flame (628238/628239), Spell Singer (634703/634704) and Mountainskin (628739/689051). The three per-rest grants retain their direct charge counts. On Mountainskin, both tooltips distinguish the constant Artifact acid bonuses from the occasional Stoneskin proc when struck. The proc stays in the non-scoring conditional effects.
+
+Compared with the preceding .8 export, only the source label and the two citation URLs change on variants at indices 126, 127, 599, 972, 1499, 1500, 6287, 6288, 6859 and 6860. The derived build ID changes from 81e0eaa97de936a2 to 30f5875feab2f0f1.
+
+### Outstanding member-tooltip discrepancies
+
+Both members of Anger's Wrath (628264/628265) and Pathfinders (633876/633877) explicitly describe +2 stacking untyped hit, while the catalog uses Competence. Both Nimble Hand members (633778/633779) describe +1 to hit and +2 nonstacking sneak damage, while the catalog gives +2 Competence to both. Both Protector's Heart members (634056/634057) specify light fortification and +1 nonstacking Insight AC. The catalog's Parrying grant also represents a saving-throw benefit. These differences are held for a separate mechanics review. Deepwood Sniper (629112/629113) omits the bonus types for its ranged alacrity and to-hit grants. Virtuoso (634877/634878) omits the stacking type for its Extend cost reduction. Fabricator's Ingenuity (630710/630711) leaves the fortification type and selectable activation unresolved. Brilliant Crescent (677000) does not establish the stacking type or duplicate-equip requirement.
+
+### Six paired item receipts held after comparison
+
+| Two-piece set | Individual item revisions | Reason for retaining the existing definition |
+|---|---|---|
+| Occult Slayer | 631170, 635736 | Both identify Will and Reflex as Exceptional +2. Neither states a type for Spell Resistance 22; the catalog assigns Exceptional. |
+| Curse Necromancer | 690850, 629275 | Both tooltips include Negative **or Poison** spells in the curse trigger. The catalog's non-scoring flag only mentions Negative spells. The three-stack cap, −1 Fortitude per stack and 30-second duration agree. |
+| Curse Necromancer (Legendary) | 689851, 632024 | The same Poison trigger is absent from the retained flag. The six-stack cap, duration, Artifact amplification 30, lore 6 and spell power 30 agree. |
+| Legendary Raven's Eye | 632727, 632728 | Both specify separate +3 sneak hit and +3 sneak damage. The catalog encodes a single Deception magnitude. The established Seeker equivalence for critical confirmation and damage does not establish those two sneak fields. |
+| Tharne's Wrath | 635281, 677096 | Ghost Touch and −20% melee threat at two pieces, Feather Falling at three. Neither tooltip supplies the catalog's Enhancement type for threat reduction. |
+| Warpriest | 633530, 633531 | Both grant two Turn Undead attempts and +2 Exceptional **melee** to-hit. The catalog's Accuracy grant has no melee-only qualifier. |
+
+The Raven's Eye comparison also appears in [the grouped set review](grouped-set-migration-19.md). The [separate sneak-field audit](vulkoor-sneak-fields.md) documents why a single Deception magnitude cannot establish separate flat sneak damage.
+
+Oremi's Necklace (633827) and Oremi's Ring (633828) both give Henshin Mystic's two-piece 1d6 fire damage per attack, including glancing blows. This flag-only transfer changes no exported citation field or build ID. Frenzied Berserker (629790/631679) leaves the damage bonus type unspecified. Knight of the Chalice (633291/633292) leaves Spell Resistance untyped and the conditional weapon damage unquantified. Stalwart Defender (628982/635022) specifies melee threat only and leaves its type unspecified. These three definitions remain held.

@@ -677,5 +677,39 @@
       ],
       "threshold": 3
     }
+  ],
+  "Archmage": [
+    {
+      "affixes": [
+        {
+          "name": "Universal Spell Lore",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "Mountainskin Set": [
+    {
+      "affixes": [
+        {
+          "name": "Acid Spell Power",
+          "type": "Artifact",
+          "value": "30"
+        },
+        {
+          "name": "Acid Lore",
+          "type": "Artifact",
+          "value": "6"
+        },
+        {
+          "name": "When struck, you will occasionally have the Stoneskin spell cast on you.",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "threshold": 2
+    }
   ]
 }

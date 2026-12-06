@@ -148,7 +148,11 @@ def generate_registries(items=None, crafting=None, sets=None):
         # These previously catalog-owned stat names remain in the inventory
         # after the source of the three-piece definition moves to the Wiki.
         from src.set_catalog import load_wiki_definitions
-        tier = load_wiki_definitions()["Renegade Champion (Legendary)"]["piece_bonuses"]["3 Pieces"]
+        definitions = load_wiki_definitions()
+        # The conditional Mountainskin flag is part of the legacy name inventory.
+        for set_name in ("Mountainskin", "Henshin Mystic"):
+            names.update(effect["text"] for effect in definitions[set_name]["non_scoring_effects"])
+        tier = definitions["Renegade Champion (Legendary)"]["piece_bonuses"]["3 Pieces"]
         for clause in tier.split("; "):
             match = re.fullmatch(r"\+\d+ (Artifact) bonus to (.+)", clause)
             if not match:

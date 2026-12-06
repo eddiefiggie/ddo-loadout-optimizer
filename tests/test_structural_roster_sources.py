@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4321
+    assert sum(len(r["affixes"]) for r in rows) == 4190
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2089,8 +2089,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     receipts = json.loads(c.SHARD.read_text())["records"]
     items = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
-    assert len(owners) == len(rows) == 145
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 331
+    assert len(owners) == len(rows) == 202
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 462
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2159,3 +2159,26 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
             altered[printed] += " (conditional)"
             with TestCase().assertRaises(ValueError):
                 c.passive_item_carrier(item, receipts[n], dict(row, lines=altered))
+
+
+def test_shield_receipts_keep_infobox_and_distinct_sheltering_bonuses_separate():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, index, wrong in (
+        ("Weathered Targe", 3, "Quality Magical Sheltering +6"),
+        ("Large Shield of the Fallen Age", 1, "Shield Bashing +23%"),
+        ("Buckler of the Demonic Soldier", 1, "Dazing VII"),
+        ("Buckler of the Golden Age", 3, "Greater Shield Spikes"),
+    ):
+        row = rows[name]
+        altered = list(row["lines"])
+        altered[index] = wrong
+        for change in ({"lines": altered}, {"shield_bonus": row["shield_bonus"] + 1}):
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(items[name], receipts[name], dict(row, **change))
+    name = "Mythic Bone Crusher"
+    with TestCase().assertRaises(ValueError):
+        c.passive_item_carrier(items[name], receipts[name], dict(rows[name], damage_bonus=15))

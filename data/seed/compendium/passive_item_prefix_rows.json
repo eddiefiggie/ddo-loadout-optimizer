@@ -4411,6 +4411,1664 @@
         14,
         5
       ]
+    },
+    "Weathered Targe": {
+      "name": "Weathered Targe",
+      "url": "/page/Item:Weathered_Targe",
+      "ml": 10,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 635789,
+      "category_revision": 326877,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Electric Absorption +20%",
+        "Natural Armor +6",
+        "Insightful Magical Sheltering +6",
+        "Quality Magical Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "shield_bonus": 8
+    },
+    "Epic Weathered Targe": {
+      "name": "Epic Weathered Targe",
+      "url": "/page/Item:Epic_Weathered_Targe",
+      "ml": 20,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 630590,
+      "category_revision": 326877,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Electric Absorption +27%",
+        "Natural Armor +9",
+        "Insightful Magical Sheltering +11",
+        "Quality Magical Sheltering +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "shield_bonus": 11
+    },
+    "Legendary Weathered Targe": {
+      "name": "Legendary Weathered Targe",
+      "url": "/page/Item:Legendary_Weathered_Targe",
+      "ml": 30,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 633177,
+      "category_revision": 326877,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Electric Absorption +35%",
+        "Natural Armor +13",
+        "Insightful Magical Sheltering +16",
+        "Quality Magical Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "shield_bonus": 20
+    },
+    "Duergarcraft Large Shield": {
+      "name": "Duergarcraft Large Shield",
+      "url": "/page/Item:Duergarcraft_Large_Shield",
+      "ml": 11,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 719253,
+      "category_revision": 326875,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +15%",
+        "Guardbreaking",
+        "Quality Incite +11"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 15
+    },
+    "Duergarcraft Small Shield": {
+      "name": "Duergarcraft Small Shield",
+      "url": "/page/Item:Duergarcraft_Small_Shield",
+      "ml": 11,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 719254,
+      "category_revision": 326877,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +10%",
+        "Guardbreaking",
+        "Insightful Diversion +4%"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 13
+    },
+    "Duergarcraft Tower Shield": {
+      "name": "Duergarcraft Tower Shield",
+      "url": "/page/Item:Duergarcraft_Tower_Shield",
+      "ml": 11,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 719251,
+      "category_revision": 326878,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Insightful Incite +23",
+        "Legendary Conditioning +20%",
+        "Guardbreaking",
+        "Quality Incite +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": 17
+    },
+    "Small Shield of the Golden Age": {
+      "name": "Small Shield of the Golden Age",
+      "url": "/page/Item:Small_Shield_of_the_Golden_Age",
+      "ml": 13,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 678598,
+      "category_revision": 326877,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Legendary Conditioning +10%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 14
+    },
+    "Large Shield of the Golden Age": {
+      "name": "Large Shield of the Golden Age",
+      "url": "/page/Item:Large_Shield_of_the_Golden_Age",
+      "ml": 13,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 678599,
+      "category_revision": 326875,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Legendary Conditioning +15%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 18
+    },
+    "Buckler of the Golden Age": {
+      "name": "Buckler of the Golden Age",
+      "url": "/page/Item:Buckler_of_the_Golden_Age",
+      "ml": 13,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 678597,
+      "category_revision": 326874,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Legendary Conditioning +5%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 14
+    },
+    "Tower Shield of the Golden Age": {
+      "name": "Tower Shield of the Golden Age",
+      "url": "/page/Item:Tower_Shield_of_the_Golden_Age",
+      "ml": 13,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 678600,
+      "category_revision": 326878,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Legendary Conditioning +20%",
+        "Insightful Incite +27",
+        "Profane Lifeforce +23",
+        "Insightful Intimidate +7"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": 18
+    },
+    "Tower Shield of the Fallen Age": {
+      "name": "Tower Shield of the Fallen Age",
+      "url": "/page/Item:Tower_Shield_of_the_Fallen_Age",
+      "ml": 13,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 635579,
+      "category_revision": 326878,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Insightful Incite +27",
+        "Rough Hide +7",
+        "Profane Lifeforce +23"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 17
+    },
+    "Large Shield of the Fallen Age": {
+      "name": "Large Shield of the Fallen Age",
+      "url": "/page/Item:Large_Shield_of_the_Fallen_Age",
+      "ml": 13,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 631716,
+      "category_revision": 326875,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Insightful Incite +27",
+        "Profane Lifeforce +23"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 15
+    },
+    "Shield of Reflecting": {
+      "name": "Shield of Reflecting",
+      "url": "/page/Item:Shield_of_Reflecting",
+      "ml": 10,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 634637,
+      "category_revision": 326875,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Parrying +2",
+        "Insightful Physical Sheltering +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 9
+    },
+    "Legendary Duergarcraft Large Shield": {
+      "name": "Legendary Duergarcraft Large Shield",
+      "url": "/page/Item:Legendary_Duergarcraft_Large_Shield",
+      "ml": 35,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 719247,
+      "category_revision": 326875,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning +15%",
+        "Guardbreaking",
+        "Quality Incite +31"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 38
+    },
+    "Legendary Duergarcraft Small Shield": {
+      "name": "Legendary Duergarcraft Small Shield",
+      "url": "/page/Item:Legendary_Duergarcraft_Small_Shield",
+      "ml": 35,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 719249,
+      "category_revision": 326877,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning +10%",
+        "Guardbreaking",
+        "Insightful Diversion +11%"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 35
+    },
+    "Legendary Duergarcraft Tower Shield": {
+      "name": "Legendary Duergarcraft Tower Shield",
+      "url": "/page/Item:Legendary_Duergarcraft_Tower_Shield",
+      "ml": 35,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 719250,
+      "category_revision": 326878,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Insightful Incite +62",
+        "Legendary Conditioning +20%",
+        "Guardbreaking",
+        "Quality Incite +31"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": 41
+    },
+    "Legendary Small Shield of the Golden Age": {
+      "name": "Legendary Small Shield of the Golden Age",
+      "url": "/page/Item:Legendary_Small_Shield_of_the_Golden_Age",
+      "ml": 33,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 678634,
+      "category_revision": 326877,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Legendary Conditioning +10%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 35
+    },
+    "Legendary Large Shield of the Golden Age": {
+      "name": "Legendary Large Shield of the Golden Age",
+      "url": "/page/Item:Legendary_Large_Shield_of_the_Golden_Age",
+      "ml": 33,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 678633,
+      "category_revision": 326875,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Legendary Conditioning +15%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 38
+    },
+    "Legendary Buckler of the Golden Age": {
+      "name": "Legendary Buckler of the Golden Age",
+      "url": "/page/Item:Legendary_Buckler_of_the_Golden_Age",
+      "ml": 33,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 678632,
+      "category_revision": 326874,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Legendary Conditioning +5%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 35
+    },
+    "Legendary Tower Shield of the Golden Age": {
+      "name": "Legendary Tower Shield of the Golden Age",
+      "url": "/page/Item:Legendary_Tower_Shield_of_the_Golden_Age",
+      "ml": 33,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 678622,
+      "category_revision": 326878,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Conditioning +20%",
+        "Insightful Incite +59",
+        "Profane Lifeforce +49",
+        "Insightful Intimidate +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "shield_bonus": 41
+    },
+    "Legendary Tower Shield of the Fallen Age": {
+      "name": "Legendary Tower Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Tower_Shield_of_the_Fallen_Age",
+      "ml": 33,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 633098,
+      "category_revision": 326878,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Insightful Incite +59",
+        "Rough Hide +14",
+        "Profane Lifeforce +49"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 40
+    },
+    "Legendary Large Shield of the Fallen Age": {
+      "name": "Legendary Large Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Large_Shield_of_the_Fallen_Age",
+      "ml": 33,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 700338,
+      "category_revision": 326875,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Insightful Incite +59",
+        "Profane Lifeforce +49"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 37
+    },
+    "Legendary Shield of Reflecting": {
+      "name": "Legendary Shield of Reflecting",
+      "url": "/page/Item:Legendary_Shield_of_Reflecting",
+      "ml": 31,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 632848,
+      "category_revision": 326875,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Parrying +6",
+        "Insightful Physical Sheltering +17"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 22
+    },
+    "Purple Dragon Shield": {
+      "name": "Purple Dragon Shield",
+      "url": "/page/Item:Purple_Dragon_Shield",
+      "ml": 26,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 634074,
+      "category_revision": 326878,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Constitution +10",
+        "Charisma +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 20
+    },
+    "Ultimatum": {
+      "name": "Ultimatum",
+      "url": "/page/Item:Ultimatum",
+      "ml": 26,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 713836,
+      "category_revision": 326878,
+      "lines": [
+        "+13 Enhancement Bonus",
+        "Physical Sheltering +33"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 25
+    },
+    "Kobold Admiral's Tiller": {
+      "name": "Kobold Admiral's Tiller",
+      "url": "/page/Item:Kobold_Admiral%27s_Tiller",
+      "ml": 24,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 631680,
+      "category_revision": 326874,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Dodge +10%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 9
+    },
+    "Light and Darkness": {
+      "name": "Light and Darkness",
+      "url": "/page/Item:Light_and_Darkness",
+      "ml": 18,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 633251,
+      "category_revision": 326875,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Superior Stability",
+        "Protection +4",
+        "Resistance +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 12
+    },
+    "The Falling Darkness": {
+      "name": "The Falling Darkness",
+      "url": "/page/Item:The_Falling_Darkness",
+      "ml": 27,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 635339,
+      "category_revision": 326874,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Sheltering +24",
+        "Natural Armor +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 10
+    },
+    "Mythic Bone Crusher": {
+      "name": "Mythic Bone Crusher",
+      "url": "/page/Item:Mythic_Bone_Crusher",
+      "ml": 26,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 633655,
+      "category_revision": 671052,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Seeker +10",
+        "Insightful Combat Mastery +6",
+        "Rockslide",
+        "Shockwave",
+        "Exceptional Stunning +2",
+        "Dexterity +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 10
+    },
+    "Staff of Arcane Power": {
+      "name": "Staff of Arcane Power",
+      "url": "/page/Item:Staff_of_Arcane_Power",
+      "ml": 12,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 689939,
+      "category_revision": 671052,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Spell Focus Mastery +3",
+        "Wizardry +129"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Epic Staff of Arcane Power": {
+      "name": "Epic Staff of Arcane Power",
+      "url": "/page/Item:Epic_Staff_of_Arcane_Power",
+      "ml": 20,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 689889,
+      "category_revision": 671052,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Spell Focus Mastery +5",
+        "Wizardry +195"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 6
+    },
+    "Rahl's Might": {
+      "name": "Rahl's Might",
+      "url": "/page/Item:Rahl%27s_Might",
+      "ml": 18,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 678008,
+      "category_revision": 671052,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Strength +6",
+        "Improved Destruction",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Assassin's Kiss": {
+      "name": "Assassin's Kiss",
+      "url": "/page/Item:Assassin%27s_Kiss",
+      "ml": 7,
+      "type": "Daggers",
+      "slot": "Weapon",
+      "item_revision": 700648,
+      "category_revision": 671053,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Lesser Incorporeal Bane",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 3
+    },
+    "Epic Assassin's Kiss": {
+      "name": "Epic Assassin's Kiss",
+      "url": "/page/Item:Epic_Assassin%27s_Kiss",
+      "ml": 26,
+      "type": "Daggers",
+      "slot": "Weapon",
+      "item_revision": 700649,
+      "category_revision": 671053,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Greater Incorporeal Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "damage_bonus": 7
+    },
+    "Legendary Souleater": {
+      "name": "Legendary Souleater",
+      "url": "/page/Item:Legendary_Souleater",
+      "ml": 30,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 632963,
+      "category_revision": 671052,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Trap the Soul",
+        "Profane Well Rounded +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "The Slime Father's Staff": {
+      "name": "The Slime Father's Staff",
+      "url": "/page/Item:The_Slime_Father%27s_Staff",
+      "ml": 35,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 714120,
+      "category_revision": 671052,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Legendary Slime",
+        "Revel in Blood (Bludgeoning)",
+        "Blunt Trauma"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "damage_bonus": 16
+    },
+    "Shield of the Demonic Soldier": {
+      "name": "Shield of the Demonic Soldier",
+      "url": "/page/Item:Shield_of_the_Demonic_Soldier",
+      "ml": 13,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 634640,
+      "category_revision": 326877,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Dazing IV",
+        "Impact",
+        "Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 7
+    },
+    "Buckler of the Demonic Soldier": {
+      "name": "Buckler of the Demonic Soldier",
+      "url": "/page/Item:Buckler_of_the_Demonic_Soldier",
+      "ml": 13,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 628823,
+      "category_revision": 326874,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Dazing IV",
+        "Impact",
+        "Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 7
+    },
+    "Skiver": {
+      "name": "Skiver",
+      "url": "/page/Item:Skiver",
+      "ml": 14,
+      "type": "Daggers",
+      "slot": "Weapon",
+      "item_revision": 671152,
+      "category_revision": 671053,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Archmagi"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Hammer of Life": {
+      "name": "Hammer of Life",
+      "url": "/page/Item:Hammer_of_Life",
+      "ml": 10,
+      "type": "Mauls",
+      "slot": "Weapon",
+      "item_revision": 631351,
+      "category_revision": 670924,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Disruption",
+        "Greater Disruption Guard",
+        "Heal +12",
+        "Repair +12"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 4
+    },
+    "Piledriver": {
+      "name": "Piledriver",
+      "url": "/page/Item:Piledriver",
+      "ml": 8,
+      "type": "Mauls",
+      "slot": "Weapon",
+      "item_revision": 633964,
+      "category_revision": 670924,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Strength +2",
+        "Curse of Clumsiness",
+        "Balance -5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "damage_bonus": 4
+    },
+    "Reflection of the Artblade": {
+      "name": "Reflection of the Artblade",
+      "url": "/page/Item:Reflection_of_the_Artblade",
+      "ml": 33,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "item_revision": 634177,
+      "category_revision": 671061,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Spell Lore +13",
+        "Sacred Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Epic Jidz-Tet'ka": {
+      "name": "Epic Jidz-Tet'ka",
+      "url": "/page/Item:Epic_Jidz-Tet%27ka",
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 696587,
+      "lines": [
+        "Armor Bonus +9",
+        "Exceptional Wisdom +1",
+        "Will Save +9",
+        "Physical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Jidz-Tet'ka": {
+      "name": "Legendary Jidz-Tet'ka",
+      "url": "/page/Item:Legendary_Jidz-Tet%27ka",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 632500,
+      "lines": [
+        "Armor Bonus +13",
+        "Exceptional Wisdom +1",
+        "Will Save +12",
+        "Physical Sheltering +34"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Perfected Jidz-Tet'ka": {
+      "name": "Perfected Jidz-Tet'ka",
+      "url": "/page/Item:Perfected_Jidz-Tet%27ka",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 633923,
+      "lines": [
+        "Armor Bonus +14",
+        "Wisdom +14",
+        "Insightful Resistance +5",
+        "Insightful Sheltering +19",
+        "Exceptional Wisdom +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ]
+    },
+    "Boots of the Woodsman": {
+      "name": "Boots of the Woodsman",
+      "url": "/page/Item:Boots_of_the_Woodsman",
+      "ml": 20,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 628684,
+      "lines": [
+        "Striding +30%",
+        "Insightful Dexterity +2",
+        "Move Silently +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Cloak of the Mimic (level 12)": {
+      "name": "Cloak of the Mimic (level 12)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_12)",
+      "ml": 12,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648988,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +84%",
+        "Physical Sheltering +16"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 16)": {
+      "name": "Cloak of the Mimic (level 16)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_16)",
+      "ml": 16,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648978,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +97%",
+        "Physical Sheltering +20"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 20)": {
+      "name": "Cloak of the Mimic (level 20)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_20)",
+      "ml": 20,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648996,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +111%",
+        "Physical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 24)": {
+      "name": "Cloak of the Mimic (level 24)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_24)",
+      "ml": 24,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648977,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +125%",
+        "Physical Sheltering +28"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Cloak of the Mimic (level 28)": {
+      "name": "Cloak of the Mimic (level 28)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_28)",
+      "ml": 28,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648982,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +139%",
+        "Physical Sheltering +32"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 206371
+    },
+    "Packrat's Rat Pack": {
+      "name": "Packrat's Rat Pack",
+      "url": "/page/Item:Packrat%27s_Rat_Pack",
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 685489,
+      "lines": [
+        "Dodge +3%",
+        "Insightful Dodge +1%",
+        "Dusk",
+        "Natural Armor +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Legendary Packrat's Rat Pack": {
+      "name": "Legendary Packrat's Rat Pack",
+      "url": "/page/Item:Legendary_Packrat%27s_Rat_Pack",
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 685411,
+      "lines": [
+        "Dodge +14%",
+        "Insightful Dodge +6%",
+        "Lesser Displacement",
+        "Natural Armor +14"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Rune-Sigiled Belt": {
+      "name": "Rune-Sigiled Belt",
+      "url": "/page/Item:Rune-Sigiled_Belt",
+      "ml": 10,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 634406,
+      "lines": [
+        "Fortitude Save +6",
+        "Quality Fortitude Save +2",
+        "Spell Save +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Rune-Sigiled Belt": {
+      "name": "Legendary Rune-Sigiled Belt",
+      "url": "/page/Item:Legendary_Rune-Sigiled_Belt",
+      "ml": 29,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 632804,
+      "lines": [
+        "Fortitude Save +11",
+        "Quality Fortitude Save +3",
+        "Spell Save +10"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Stone Shoes": {
+      "name": "Stone Shoes",
+      "url": "/page/Item:Stone_Shoes",
+      "ml": 15,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 635065,
+      "lines": [
+        "Insightful Corrosion +47",
+        "Quality Corrosion +23",
+        "Weighty Asset",
+        "Parrying +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Stone Shoes": {
+      "name": "Legendary Stone Shoes",
+      "url": "/page/Item:Legendary_Stone_Shoes",
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 632983,
+      "lines": [
+        "Insightful Corrosion +71",
+        "Quality Corrosion +35",
+        "Weighty Asset",
+        "Parrying +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
     }
   }
 }

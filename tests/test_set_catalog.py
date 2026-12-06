@@ -144,7 +144,7 @@ def test_374_load_raw_exposes_the_affix_dicts_that_load_catalog_synthesizes_away
 
 
 def test_374_catalog_from_raw_reads_the_corrected_raw_not_the_file():
-    # The Desert Fire grants are Wiki-owned. Corrosion still exercises the
+    # The Mountainskin grants are Wiki-owned. Nullification still exercises the
     # legacy-to-canonical conversion on a real remaining raw set.
     import sys as _sys, os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
@@ -153,7 +153,7 @@ def test_374_catalog_from_raw_reads_the_corrected_raw_not_the_file():
                             "data", "seed", "compendium",
                             "affix_name_corrections.json"), encoding="utf-8") as fh:
         probe = next(c["source_name"] for c in _json.load(fh)["corrections"]
-                     if c["canonical_name"] == "Corrosion")
+                     if c["canonical_name"] == "Nullification")
 
     raw = SC.load_raw()
     hits = 0
@@ -216,3 +216,46 @@ def test_wiki_flag_only_sets_keep_every_effect_as_a_non_scoring_threshold():
         assert [(flag["threshold"], flag["affix"]) for flag in catalog[name]["flagged"]] == [
             (effect["pieces"], {"name": effect["text"], "type": "Bool", "value": 1}) for effect in effects]
         assert name not in SC.load_raw()
+
+
+def test_korthos_receipts_preserve_corrected_two_piece_channels():
+    cat = _catalog()
+    for name, expected, revisions in (
+        ("Arcane Mind", "+24 Equipment bonus to Potency", ("628287", "628288")),
+        ("Devoted Heart", "+36 Equipment bonus to Devotion", ("629456", "629457")),
+    ):
+        entry = cat[name]["set_bonus"]
+        assert entry["piece_bonuses"] == {"2 Pieces": expected}
+        assert "Universal Spell Power" not in str(entry["piece_bonuses"])
+        assert "required_items" not in entry
+        assert entry["wiki_url"].endswith("oldid=739434")
+        assert all(rev in entry["source"] for rev in revisions)
+
+
+def test_two_piece_member_receipts_preserve_charges_crit_and_conditional_stoneskin():
+    catalog = _catalog()
+    for name, first, second, grant in (
+        ("Archmage", 634111, 668589, "+1 Artifact bonus to Universal Spell Lore"),
+        ("Dragonmark Heir", 629613, 629614, "+2 bonus to Greater Dragonmark Charges"),
+        ("Exorcist of the Silver Flame", 628238, 628239, "+3 bonus to Turn Undead Charge"),
+        ("Spell Singer", 634703, 634704, "+2 bonus to Bard Song Charge"),
+        ("Mountainskin", 628739, 689051, "+30 Artifact bonus to Corrosion; +6 Artifact bonus to Acid Lore"),
+    ):
+        entry = catalog[name]["set_bonus"]
+        assert entry["piece_bonuses"] == {"2 Pieces": grant}
+        assert all(str(rev) in entry["source"] for rev in (first, second))
+        assert entry["wiki_url"].endswith("oldid=" + str(first))
+        assert "Stoneskin" not in str(entry["piece_bonuses"])
+    flags = catalog["Mountainskin"]["flagged"]
+    assert [(flag["threshold"], flag["affix"]) for flag in flags] == [
+        (2, {"name": "When struck, you will occasionally have the Stoneskin spell cast on you.", "type": "Bool", "value": 1})
+    ]
+
+
+def test_henshin_two_piece_damage_remains_a_non_scoring_flag():
+    entry = _catalog()["Henshin Mystic"]
+    assert entry["set_bonus"] is None
+    flags = [(r["threshold"], r["affix"]) for r in entry["flagged"]]
+    assert flags == [(2, {"type": "Bool", "value": 1, "name":
+                          "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows"})]
+    assert "Henshin Mystic" not in SC.load_raw()

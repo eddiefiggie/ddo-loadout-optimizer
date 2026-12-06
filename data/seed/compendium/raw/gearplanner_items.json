@@ -2668,16 +2668,6 @@
     {
         "affixes": [
             {
-                "name": "Lesser Incorporeal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deception",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Dispelling",
                 "type": "Bool",
                 "value": 1
@@ -2688,7 +2678,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:d0a4e0e7329dc460516a43e60db981383922d796de387a55be4a79dcd7ceedc5"
+        "affix_carrier_source": "partial:category:item:passive:8d1c39b33f2b8f0dfd35d7ab044d5eae739c6a05e746ea57eef2e3b9bd6c0222"
     },
     {
         "affixes": [],
@@ -6760,16 +6750,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Move Silently",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
                 "name": "Woodsman's Guile",
                 "type": "Bool",
                 "value": 1
@@ -6779,7 +6759,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "reward_pack_source": "8a459b370cdde62e8746032a367de595f9fe70f981a7d27a85b3a2f35d404277"
+        "reward_pack_source": "8a459b370cdde62e8746032a367de595f9fe70f981a7d27a85b3a2f35d404277",
+        "affix_carrier_source": "partial:item:passive:12978c787c02b27d437927420935d79d91154a247465a5e58ab99a377dc99599"
     },
     {
         "affixes": [
@@ -8324,16 +8305,6 @@
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "name": "Buckler of the Demonic Soldier",
@@ -8342,7 +8313,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:414e8c087102dd52cf123e5da54bbce66d99a21db7a061749eae920a7bb8290d",
-        "affix_carrier_source": "partial:category:0:0:074e178628984dfc4753d8ec93fa461825ce52ca225bf4b90801d96090e99d72"
+        "affix_carrier_source": "partial:category:item:passive:d542e61a89892f3df37760967b5db995b7ea87fe152d11b89fe2e6f11fafc7a7"
     },
     {
         "affixes": [
@@ -8376,16 +8347,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "5"
-            },
-            {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Buckler of the Golden Age",
@@ -8395,7 +8356,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:03a1ccb0e22248d0a8262d32433a611baca733af7dca0f1ff09021b86b56dd07",
-        "affix_carrier_source": "partial:category:0:0:8690acb3136107b4dbab8a7527c04bd5a7cb49d87e175a73b7350ad9a08dd99a"
+        "affix_carrier_source": "partial:category:item:passive:ab35348b208f50e99678a9ae47c7f94ca21256d9cb92d47a7b60ea76c35e3961"
     },
     {
         "affixes": [],
@@ -11642,16 +11603,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "84"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "5"
@@ -11661,20 +11612,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:d4bec012b3625a57195e4ee65e926472cb8365acfe638bfacae18b6e6238a059"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "97"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11685,20 +11627,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c5b8cac1ef6898774e21cf7954e5f80f3922affc36c784f83bbed7358bcb01f2"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11709,20 +11642,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:742c178630e5efc770e231c40235a7687c083f652d37bc38ad7cc56d98b6b32c"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "125"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "28"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11733,20 +11657,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:bddd613ed34797c70f1b4735d2b4b61d253a5c3f90fb82d84eb85f5250aab650"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "139"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "32"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11757,7 +11672,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:495a135bf82ac975e13b6da5cfe2c274d1152cb031992b6b1a9747e8f202f62d"
     },
     {
         "affixes": [
@@ -19647,16 +19563,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incite",
-                "type": "Quality",
-                "value": "11"
             }
         ],
         "name": "Duergarcraft Large Shield",
@@ -19665,7 +19571,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c07847b231c7513d4fbd42016657db51f5575572916d54f4fc4d214fb9a90ba3",
-        "affix_carrier_source": "partial:category:0:0:cb222503a8e080b828e35682eef122563ba34578cd4ba4c14ed9eeb1353b39b8"
+        "affix_carrier_source": "partial:category:item:passive:61fbade29dc19493ed11c58b12384fb609332e3b3a76fa2e446b98b36350a3ba"
     },
     {
         "affixes": [],
@@ -19907,16 +19813,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Diversion",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "name": "Duergarcraft Small Shield",
@@ -19925,7 +19821,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3f8368ec1933852fe7b157ca215a17a11ecc7c33f8d041d037fdf6c0fce5be4d",
-        "affix_carrier_source": "partial:category:0:0:993e4f6e2a164848fedf3228e7c521b5a7096952986bae337bcb2f69b1740b36"
+        "affix_carrier_source": "partial:category:item:passive:88d99f94c2f735d7087f39ecc5eb168ccc58fc9195e2c2cdfed71e676199553d"
     },
     {
         "affixes": [],
@@ -19960,24 +19856,9 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "23"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incite",
-                "type": "Quality",
-                "value": "11"
             }
         ],
         "name": "Duergarcraft Tower Shield",
@@ -19986,7 +19867,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7bb277790a350cf96fb48818d9d9444bac44bdba6edeb1723eae03ba89233986",
-        "affix_carrier_source": "partial:category:0:0:072066fca5195733be5eae0eece60bedd9ab02f281366b3b86425d7442f13142"
+        "affix_carrier_source": "partial:category:item:passive:2cd70806f0aa8f6e9a07b838d2e065916c6cbc36a1f69b4a26ad54fda770d7c8"
     },
     {
         "affixes": [],
@@ -21986,11 +21867,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Incorporeal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
@@ -22006,7 +21882,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:2deb60e20a447e4d9ca8c3ecd079b24a2395d746a7d80f65f5f305b6b8bb64b4"
+        "affix_carrier_source": "partial:category:item:passive:e8350c6b786a8c3aef987e07dc7a5743bd67e2ce098577ac5bd03d73e8ea624e"
     },
     {
         "affixes": [],
@@ -25555,21 +25431,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "9"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
@@ -25579,7 +25440,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4041c65ad8282d08430f2f4c6bc2cc334da64ecdaec3476a3bffa4d0d3f12df6"
     },
     {
         "affixes": [],
@@ -28434,16 +28296,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Focus Mastery",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -28479,7 +28331,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:dad7b488587305d97e206eafbb0eb1207b753fa97a99d2d05ebf7852962650b2"
+        "affix_carrier_source": "partial:category:item:passive:51da3a880bad40c6c86dd3893f21f78b941cf732aa3f4c017c76266827e5ae01"
     },
     {
         "affixes": [],
@@ -29407,26 +29259,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "9"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "11"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
                 "name": "Densewood",
                 "type": "Bool",
                 "value": 1
@@ -29436,7 +29268,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:1bd0438dc7103be6f8802d4cd7cb8324d328a71201ccd9954e488cf5352da739"
+        "affix_carrier_source": "partial:category:item:passive:06079b485b022e59981bbd3555437d778384b726d7bcf2d9e86ab2d9b87b1271"
     },
     {
         "affixes": [],
@@ -37793,16 +37625,6 @@
     {
         "affixes": [
             {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Restoration clicky",
                 "type": "Bool",
                 "value": 1
@@ -37813,7 +37635,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:0:0:ecbd682fd67a667682830a06a238bde0c567997bacf288d4022b3a405f0c6d11"
+        "affix_carrier_source": "partial:category:item:passive:c5cf70e231a118595ef0ef64d5ffcb7c420d92f49e5461a2fa86021600b13a24"
     },
     {
         "affixes": [
@@ -41616,11 +41438,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "7"
@@ -41641,7 +41458,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:46eedb230a1eaa9147221af22cbf5edd39b5eafba8f7ed5a5a251c8551e86051",
-        "affix_carrier_source": "partial:category:0:0:94d9e18ef8dd5a2c3eee20ae99c41043748e28cf55d1993e4114cc625d693390"
+        "affix_carrier_source": "partial:category:item:passive:1247498011b109aa2e5b4d19c78e317bf87986b5b3ddfdbf3ca6d83f8ad4eae9"
     },
     {
         "affixes": [
@@ -42169,16 +41986,6 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "27"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "23"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
@@ -42190,7 +41997,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d5c8cf334f6c56e55a1ebe151d378ad8d12791efed8bef21a41d02124396ae1b",
-        "affix_carrier_source": "partial:category:0:0:0121be478059ab5668db291e22abdc10aa3594e8940226d343fad1a0b8396142"
+        "affix_carrier_source": "partial:category:item:passive:62ac5bbf54921d37c161b3576056d585f31d3d22878a9a45955611095797f3f2"
     },
     {
         "affixes": [
@@ -42198,16 +42005,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
-            },
-            {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Large Shield of the Golden Age",
@@ -42217,7 +42014,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:790b7bc6b35ebe46b8d69a04bf0079fe299a28998756485a44bc29057460150c",
-        "affix_carrier_source": "partial:category:0:0:b661c3f40b2b5ba5ebac070110501e3b7881e0ebfd35250869932b14174d7741"
+        "affix_carrier_source": "partial:category:item:passive:340f36f514cf3edd692aed93e60af2b6e691995138bf83027f530b20647ce5e3"
     },
     {
         "affixes": [],
@@ -44860,16 +44657,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "5"
-            },
-            {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Buckler of the Golden Age",
@@ -44879,7 +44666,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:52e40f2a0ffcdd8481579c70ef25d94abbebcbc3e45df0df5f991e018768c236",
-        "affix_carrier_source": "partial:category:0:0:9e7d068c05b68871e0954d30eeab8847f50fcf140c60ca48efa81a27a9ac8118"
+        "affix_carrier_source": "partial:category:item:passive:2f7cb5336778b3b0b8d1013d250434f37a90a15a1b778ca1ca514b5c3611fed1"
     },
     {
         "affixes": [],
@@ -49824,16 +49611,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incite",
-                "type": "Quality",
-                "value": "31"
             }
         ],
         "name": "Legendary Duergarcraft Large Shield",
@@ -49842,7 +49619,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aff6ffa025247c7f5b906aa5e3bfdce326e497ba8a88f7cbb911f9c7b50223e2",
-        "affix_carrier_source": "partial:category:0:0:5aa18e608ff461db59593586d4535036ab7ad030baee0dd7d02b1d6e5fed1c15"
+        "affix_carrier_source": "partial:category:item:passive:9dea4b2a1dd0f312b0987fab9d08b15a489e160882933f226e0b6537150bb8e2"
     },
     {
         "affixes": [],
@@ -50084,16 +49861,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Diversion",
-                "type": "Insight",
-                "value": "11"
             }
         ],
         "name": "Legendary Duergarcraft Small Shield",
@@ -50102,7 +49869,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:13dc1341d7a6356f782e69df0c689e9fd05060c402f0a69a87bd10cea4ea7a76",
-        "affix_carrier_source": "partial:category:0:0:371e080e2573331db33f3930e37629269884559b2ad0d1ca1c0e76959abf08ed"
+        "affix_carrier_source": "partial:category:item:passive:449f05796d08d420dd858024904c28f0a5df0957dac0984b021870bd3e0f20a4"
     },
     {
         "affixes": [],
@@ -50137,24 +49904,9 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "62"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incite",
-                "type": "Quality",
-                "value": "31"
             }
         ],
         "name": "Legendary Duergarcraft Tower Shield",
@@ -50163,7 +49915,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:737b89be9bee93f51d78d31e0125832ad4658502d24e24e26a10605620ba3567",
-        "affix_carrier_source": "partial:category:0:0:51801dcc90abfa4939b1821ac2ae3578bb560b053f79f44ed961c6014ea0f646"
+        "affix_carrier_source": "partial:category:item:passive:4b559d706e42333d30d798bd93ecc9e93647da512f26f394bb653bc22d3830a8"
     },
     {
         "affixes": [],
@@ -55248,21 +55000,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
                 "name": "Legendary Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
@@ -55271,7 +55008,8 @@
         "name": "Legendary Jidz-Tet'ka",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:94d9f56394a8333f3229614a687bd10628023933dfa99cf196768f00d3b0ce5c"
     },
     {
         "affixes": [],
@@ -55783,16 +55521,6 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "59"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "49"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
@@ -55804,7 +55532,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:96bd7171918ef27c4b007ed039b9b147c66a3aff046aead49e25f34a0d28ded1",
-        "affix_carrier_source": "partial:category:0:0:d2f2d887b8e2eae54d81778c84fdaff676a203ce8c506a07d2cc960af448240f"
+        "affix_carrier_source": "partial:category:item:passive:d49cc1921b2f9c5bedfecac5552d81d47f6535f6889429114b398717b0c966cf"
     },
     {
         "affixes": [
@@ -55812,16 +55540,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
-            },
-            {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Large Shield of the Golden Age",
@@ -55831,7 +55549,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88044390e6c2d24c5a3397bb0267d0a1b251a24633eaf9b270c86379afc04ecc",
-        "affix_carrier_source": "partial:category:0:0:7ba9e5f92d8109746c780c6d9c31f8d154227b9d21f32321ff7daffd2cc593e9"
+        "affix_carrier_source": "partial:category:item:passive:48b1508c409ee6ece473f67b5230488b02a0562374c2c5a872ee661ec322da10"
     },
     {
         "affixes": [],
@@ -57819,26 +57537,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Dodge",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Lesser Displacement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "14"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "15"
@@ -57848,7 +57546,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:01eed5d776a6fbc2d864746816db0b86f862ee6d34df444e34f2c5efd08d4035"
+        "url_source": "wiki_receipt_path:01eed5d776a6fbc2d864746816db0b86f862ee6d34df444e34f2c5efd08d4035",
+        "affix_carrier_source": "partial:item:passive:95dbf24b87c0a5eb617bee6c883a0ee27574344590661e316d1fae924b06f25d"
     },
     {
         "affixes": [],
@@ -59924,21 +59623,6 @@
     {
         "affixes": [
             {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "11"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "10"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "6"
@@ -59949,7 +59633,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:0746361d88201ed88a1fea12857b5b627ba98473f77fcf65eff2a4b32e0a24e4"
     },
     {
         "affixes": [],
@@ -60647,16 +60332,6 @@
     {
         "affixes": [
             {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
                 "name": "Absorb Petrification clicky",
                 "type": "Bool",
                 "value": 1
@@ -60667,7 +60342,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8317f55c3e059cbd635844a48a2c472c772c297ee839ba75ddd08abdd6fcf772"
+        "affix_carrier_source": "partial:category:item:passive:28a24c957ac0cb0338f503685de74457bac29907f3250a3736c8dadb691a5b25"
     },
     {
         "affixes": [],
@@ -61862,16 +61537,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
-            },
-            {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Small Shield of the Golden Age",
@@ -61881,7 +61546,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b68834d096a51462f5052e5289697f11aafa3c2c87dd4581f95a33c168483680",
-        "affix_carrier_source": "partial:category:0:0:5b8b4340d4ac0f7f1e4c7a1b9c6af679798dd84e91aef440b013d3cbe1e66822"
+        "affix_carrier_source": "partial:category:item:passive:51a5b16657fa4f2b3af07d3c4c61c3f3f71a491f2e7b156f933ee17c582d1bd0"
     },
     {
         "affixes": [],
@@ -62037,11 +61702,6 @@
                 "value": 1
             },
             {
-                "name": "Well Rounded",
-                "type": "Profane",
-                "value": "3"
-            },
-            {
                 "name": "Feeding",
                 "type": "Bool",
                 "value": 1
@@ -62062,7 +61722,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5e460c0d644923eff40700911388089b47f2fea24bc2e026a965d5c76e12b98a",
-        "affix_carrier_source": "partial:category:0:0:44285471ba7bc55e5a2d2d5436b5fea6f2d1684eb03639dceabb198382442195"
+        "affix_carrier_source": "partial:category:item:passive:812441cb7ecac99ff6ecea75a550645d779856b51e440c7a21753a10911e8b7b"
     },
     {
         "affixes": [
@@ -62529,24 +62189,9 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "35"
-            },
-            {
                 "name": "Weighty Asset",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "name": "Legendary Stone Shoes",
@@ -62554,7 +62199,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:309877428a1ce465c7676e7101fd1c4afe6a4569948f8be920d15f49507391de"
     },
     {
         "affixes": [],
@@ -64226,19 +63872,9 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "59"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "14"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "49"
             },
             {
                 "name": "False Life (%)",
@@ -64252,7 +63888,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0507c68650a8cdc6cb66da0736a22542b2b155a0a3bc582191b343aea93ba287",
-        "affix_carrier_source": "partial:category:0:0:e5cbf02db6cbe34f4cf68b187bb3a58a18097aa13d09e78433376c3d0b0c83d6"
+        "affix_carrier_source": "partial:category:item:passive:df8f556e4c326b8af0bce1b066e722ea03ffb734f463ade97b0e1f4f2c8ca7ff"
     },
     {
         "affixes": [
@@ -64260,21 +63896,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "59"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "49"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Legendary Tower Shield of the Golden Age",
@@ -64284,7 +63905,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:726df44daa6a236a335c9042da48e28f306b495af3df052211449f5b6c965167",
-        "affix_carrier_source": "partial:category:0:0:d31ba8d1efeafac39c5cacedd1c40a2c025f9d5e52619e10451aae197a15dd1a"
+        "affix_carrier_source": "partial:category:item:passive:eb10d93a4e6d871fe1ad53f5efb7b319e3ce57a20c50567f96979ad4e1d075cb"
     },
     {
         "affixes": [],
@@ -65226,26 +64847,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "35"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "8"
-            },
-            {
                 "name": "Densewood",
                 "type": "Bool",
                 "value": 1
@@ -65255,7 +64856,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:49012080fefc6b8ca0d93b0876f469f78482e8638792f07e921efc1b474ec16d"
+        "affix_carrier_source": "partial:category:item:passive:79dac04eb2df69c89887665d051e9a00caca8b20390ddc3c25c26c8849253915"
     },
     {
         "affixes": [
@@ -66178,16 +65779,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "4"
-            },
-            {
                 "name": "DR",
                 "type": "-",
                 "value": "3"
@@ -66198,7 +65789,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:7dc062e2553e20ab72948f48a0d5cb03762c2971e09ff3e32ccbc4593071b8bd"
+        "affix_carrier_source": "partial:category:item:passive:5746a93bfcfada685ed8dcbabafa70ac5f72250200e3d9f70c601eb2a9c80806"
     },
     {
         "affixes": [
@@ -71395,24 +70986,9 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Stunning",
                 "type": "Exceptional",
                 "value": "2"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "name": "Mythic Bone Crusher",
@@ -71421,7 +70997,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:a53a0c5a141b60ec916e33f4c60d69c1da7ed58a39a42f763c153563f1b84718"
+        "affix_carrier_source": "partial:category:item:passive:de6b0326008b1739658b22a3815e912abc440466ffc7cfa96be8627faaf3030f"
     },
     {
         "affixes": [],
@@ -73688,26 +73264,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Dodge",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Dusk",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "3"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "5"
@@ -73717,7 +73273,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e03ad2c917ced2b907d110a18917ea93cf685dd9cba0a076f296fbbe0edd8f56"
+        "url_source": "wiki_receipt_path:e03ad2c917ced2b907d110a18917ea93cf685dd9cba0a076f296fbbe0edd8f56",
+        "affix_carrier_source": "partial:item:passive:97a0f8116902b5431df5991658df58b88065958baab2a53fe2ba214e4e78e4d5"
     },
     {
         "affixes": [],
@@ -74558,26 +74115,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Resistance",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "19"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "2"
-            },
-            {
                 "name": "Legendary Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
@@ -74588,7 +74125,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0612e510d7ec424d5134704feddc4496143d3064d2967d122bb6e1db0125287f"
     },
     {
         "affixes": [],
@@ -75095,19 +74633,9 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Curse of Clumsiness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Balance",
-                "type": "Penalty",
-                "value": "-5"
             }
         ],
         "name": "Piledriver",
@@ -75115,7 +74643,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4ae2b4a41ebc11d2f4f769678328fc4c9474d236ef2067aa0c1e49b2fe7dd932",
-        "affix_carrier_source": "partial:category:0:0:645e45b5621a7434bd66054d24523b20e7a7990be91e9c6cc7785f7626366416"
+        "affix_carrier_source": "partial:category:item:passive:bd2ff934d8203a1905eef266f4f1021d15799759fb684f00ec6e45645912d339"
     },
     {
         "affixes": [
@@ -76485,16 +76013,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Improved Bashing",
                 "value": "10"
             }
@@ -76504,7 +76022,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:29dde70af619af7a81354d48b8a034486d753b0e756fff21492f985aa2a6bc4f"
+        "affix_carrier_source": "partial:category:item:passive:3ef75b2bd77dec46635852e2dcd6d38330397b96f76bf8b0f7f5faa56dac54f4"
     },
     {
         "affixes": [],
@@ -76907,17 +76425,7 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deception",
                 "type": "Bool",
                 "value": 1
             },
@@ -76934,7 +76442,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:874cb5706efa0ee83cce2c8c0e6ff306f5366aeac7d3d59927f804e2a8cb1add"
+        "affix_carrier_source": "partial:category:item:passive:de4b23c979609c61f7c640a05a6bf6629c348b5d0161a80c003465844837f4d4"
     },
     {
         "affixes": [
@@ -77496,16 +77004,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "13"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Sacred",
-                "value": "2"
-            },
-            {
                 "name": "The Artblade's Gift",
                 "type": "Bool",
                 "value": 1
@@ -77522,7 +77020,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1d694d4f61f4a0eea3900f700fb214bad223970dc574a96bb037b1721d4c1fd8",
-        "affix_carrier_source": "partial:category:0:0:ed3d7eeee335cf2de58abc0ffc3421c144a0ff83ac021a946549540c059e880f"
+        "affix_carrier_source": "partial:category:item:passive:732312b1c8ee2ad5de54728f3cb5460658581079380ad03e4a93c58f9e078e9d"
     },
     {
         "affixes": [
@@ -80340,21 +79838,6 @@
     {
         "affixes": [
             {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "2"
@@ -80365,7 +79848,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:2447d0a0cae81be2bf1c0f21ebeaf849bd2f5ac75ca2b6081b18dc9ddc4ebee4"
     },
     {
         "affixes": [
@@ -83534,16 +83018,6 @@
     {
         "affixes": [
             {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Absorb Petrification clicky",
                 "type": "Bool",
                 "value": 1
@@ -83553,7 +83027,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:0b08c8ab7f3349a95af3c416ed65e0816aeb9646b9892b4aae6410abcc42aa08"
+        "affix_carrier_source": "partial:category:item:passive:8c63b7aa51190568ef24394c273f90c9ac1f92e51c1840c287a613b744b874f2"
     },
     {
         "affixes": [],
@@ -83571,16 +83045,6 @@
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "name": "Shield of the Demonic Soldier",
@@ -83589,7 +83053,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:aacf2f58764ae55f957fb84239d944195908f9d86f8b085d6fca051ccddf08e0",
-        "affix_carrier_source": "partial:category:0:0:c71e193e87a23f28207d9e9e779b9928cb6ad243ca91741d5ffb5b6bf8bb8fa4"
+        "affix_carrier_source": "partial:category:item:passive:f329953ed868208eb367f3e374b7caf52e939c71825e81ee7831089c95c96991"
     },
     {
         "affixes": [],
@@ -85652,11 +85116,6 @@
     {
         "affixes": [
             {
-                "name": "Archmagi",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -85677,7 +85136,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1a1cf03741de39b4c5a4ccef92e81ca8c565949044f83562f9fd47828dc37b10",
-        "affix_carrier_source": "partial:category:0:0:4b93dc8132341e36082d70897c6c7c8e813d53a21f82767c180bb361547c70f2"
+        "affix_carrier_source": "partial:category:item:passive:2d1e93471c097f6a63ca477dd6f1f93e0ecca825c852c8a1f05db04214e40e06"
     },
     {
         "affixes": [
@@ -86206,16 +85665,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
-            },
-            {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guardbreaking",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Small Shield of the Golden Age",
@@ -86225,7 +85674,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:db2f28a368c3e33019db49cb2d9ef101fae99348c429b78360d0bd9785a6733e",
-        "affix_carrier_source": "partial:category:0:0:4b21d0eb0389fedc3727e632880c729312faf254749a38e1b27c57d08d49c3c1"
+        "affix_carrier_source": "partial:category:item:passive:2470889d64eb6d374324832cc4687e7a21f94c1dfbdeb8b6d81e816528c77385"
     },
     {
         "affixes": [],
@@ -87693,16 +87142,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Focus Mastery",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "129"
-            },
-            {
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -87718,7 +87157,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:a2478e13bb6be6780a9c38bd2f480f06fc8482777d77f26be5c7fe683728706f"
+        "affix_carrier_source": "partial:category:item:passive:3d99036cf1459f5b6d22ce62f1272d855f76e4d073a623fc50e6f659b2d4f9c1"
     },
     {
         "affixes": [
@@ -88585,24 +88024,9 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "47"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
                 "name": "Weighty Asset",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Stone Shoes",
@@ -88610,7 +88034,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4cc2e5b95f6917288932f69bb5033a59e89064602655e049b820d59e83893053"
     },
     {
         "affixes": [
@@ -92251,16 +91676,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "10"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "7"
@@ -92271,7 +91686,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:280065aeda667bc34b4c174c7ff53d4d115b59f9834fe2359e620b0a84c589cb",
         "upgrade_host_source": "3abe202c1090b15ab50633b1b0cf5cd3ae012e022217dc5dad9ce690aac31db6",
-        "affix_carrier_source": "partial:category:0:0:eeccb36abd280858ba1d59519aadf15db845ba883164ab1f5cd932207e99493d"
+        "affix_carrier_source": "partial:category:item:passive:c6e88d3674ce5b5988c00954497d0e52992e71175a2898160e0f74a20e1e7ca1"
     },
     {
         "affixes": [],
@@ -93938,11 +93353,6 @@
                 "value": 1
             },
             {
-                "name": "Blunt Trauma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disintegrate",
                 "type": "Bool",
                 "value": 1
@@ -93954,7 +93364,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ad3e3ecec12f81505bd7bd138a58c67852421b700a75cdae8e33866f906b88a7",
-        "affix_carrier_source": "partial:category:0:0:cd5705aa2c00d664d57a95624f3707a8d48bcaea3799dfa6c411ef89efd6aa30"
+        "affix_carrier_source": "partial:category:item:passive:17e87c34b0710d4ce315fab891b2302da63e22b920ea23c7fc7e24c1cf05d311"
     },
     {
         "affixes": [],
@@ -95997,19 +95407,9 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "27"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "7"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "23"
             },
             {
                 "name": "False Life (%)",
@@ -96023,7 +95423,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:471cf99ae919b69afe8b47a7030731056a3982b377bd77fe7593758a33f5f4c3",
-        "affix_carrier_source": "partial:category:0:0:64544bf31743be326aabcd62ee6a02cae69d1479b79739db479c57fb3f594ece"
+        "affix_carrier_source": "partial:category:item:passive:cc9e62d2ad028f392e5e62d21199c7237c8bc1a6d8f73ae9c35da5c61127cf59"
     },
     {
         "affixes": [
@@ -96031,21 +95431,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "27"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "23"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "name": "Tower Shield of the Golden Age",
@@ -96055,7 +95440,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:50d00e80203bd830dfd28b73b0ca8c3e091f289380357cb7ed5919bdd0f1c137",
-        "affix_carrier_source": "partial:category:0:0:5a9d1184d9ba0504c67654d62eaaa3de42ec6ad93918fc4e49f0394d7f29c7cd"
+        "affix_carrier_source": "partial:category:item:passive:ee4612efc967acf3072e4a563c85931acbb4c66c7e0d17ac8e1409f0f6306e8f"
     },
     {
         "affixes": [],
@@ -96692,11 +96077,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
                 "name": "Improved Bashing",
                 "value": "10"
             },
@@ -96712,7 +96092,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:1d962fff3306ee67fe2306c94502956151f2d3b90a2c9262b300ddc3e7eaaf79"
+        "affix_carrier_source": "partial:category:item:passive:24039921591ec2e344620a6bcd821efe88b65f4433574d641538c685abcae64d"
     },
     {
         "affixes": [],
@@ -98364,26 +97744,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Densewood",
                 "type": "Bool",
                 "value": 1
@@ -98394,7 +97754,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:77bd617b22e92ce2fae45942f6350432d8011fe878b621cca0f71a348849c741"
+        "affix_carrier_source": "partial:category:item:passive:b73e749333a11ab4d5ea84c7149f90b9ffa24765385a119d9ba90157b09ac762"
     },
     {
         "affixes": [

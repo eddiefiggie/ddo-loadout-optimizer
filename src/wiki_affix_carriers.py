@@ -793,7 +793,35 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
+_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983}
+
+
 _ITEM_PREFIXES = {
+    ("Stone Shoes", 635065): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
+    ("Legendary Stone Shoes", 632983): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
+    ('Piledriver', 633964): {'Curse of Clumsiness': ('Curse of Clumsiness', 'Bool', 1)},
+    ('Shield of the Demonic Soldier', 634640): {'Dazing IV': ('Dazing', 'Enhancement', '8')},
+    ('Buckler of the Demonic Soldier', 628823): {'Dazing IV': ('Dazing', 'Enhancement', '8')},
+    ('Duergarcraft Large Shield', 719253): {'Legendary Conditioning +15%': ('False Life (%)', 'Legendary', '15')},
+    ('Duergarcraft Small Shield', 719254): {'Legendary Conditioning +10%': ('False Life (%)', 'Legendary', '10')},
+    ('Duergarcraft Tower Shield', 719251): {'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    ('Small Shield of the Golden Age', 678598): {'Legendary Conditioning +10%': ('False Life (%)', 'Legendary', '10')},
+    ('Large Shield of the Golden Age', 678599): {'Legendary Conditioning +15%': ('False Life (%)', 'Legendary', '15')},
+    ('Buckler of the Golden Age', 678597): {'Legendary Conditioning +5%': ('False Life (%)', 'Legendary', '5')},
+    ('Tower Shield of the Golden Age', 678600): {'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    ('Tower Shield of the Fallen Age', 635579): {'Rough Hide +7': ('Armor Class', 'Primal Natural', '7')},
+    ('Legendary Duergarcraft Large Shield', 719247): {'Legendary Conditioning +15%': ('False Life (%)', 'Legendary', '15')},
+    ('Legendary Duergarcraft Small Shield', 719249): {'Legendary Conditioning +10%': ('False Life (%)', 'Legendary', '10')},
+    ('Legendary Duergarcraft Tower Shield', 719250): {'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    ('Legendary Small Shield of the Golden Age', 678634): {'Legendary Conditioning +10%': ('False Life (%)', 'Legendary', '10')},
+    ('Legendary Large Shield of the Golden Age', 678633): {'Legendary Conditioning +15%': ('False Life (%)', 'Legendary', '15')},
+    ('Legendary Buckler of the Golden Age', 678632): {'Legendary Conditioning +5%': ('False Life (%)', 'Legendary', '5')},
+    ('Legendary Tower Shield of the Golden Age', 678622): {'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    ('Legendary Tower Shield of the Fallen Age', 633098): {'Rough Hide +14': ('Armor Class', 'Primal Natural', '14')},
+    ('Mythic Bone Crusher', 633655): {'Exceptional Stunning +2': ('Stunning', 'Exceptional', '2')},
+    ("Rahl's Might", 678008): {'Improved Destruction': ('Improved Destruction', 'Bool', 1)},
+    ('Legendary Souleater', 632963): {'Legendary Trap the Soul': ('Legendary Trap the Soul', 'Bool', 1)},
+    ("The Slime Father's Staff", 714120): {'Legendary Slime': ('Legendary Slime', 'Bool', 1), 'Revel in Blood (Bludgeoning)': ('Revel in Blood (Bludgeoning)', 'Bool', 1)},
     ('Breastplate of the Shining Sun', 708258): {'Efficient Metamagic - Empower Healing II': ('Efficient Metamagic - Empower Healing', 'Enhancement', '2')},
     ("Templar's Bastion", 708411): {'DR 5/Evil': ('DR', 'Evil', '5')},
     ("Epic Templar's Bastion", 708417): {'DR 15/Evil': ('DR', 'Evil', '15')},
@@ -933,10 +961,15 @@ def shadow_retained_prefix(row, grants):
             false_life: ("False Life", "Enhancement", str(hp))}
 
 
+def _dazing_rank_receipt():
+    with SHARD.with_name("affix_tooltip.json").open() as stream:
+        return json.load(stream)["harvested"]["Dazing"]
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -948,6 +981,23 @@ def passive_item_carrier(item, receipt, row):
     ranked = {}
     category_row = category_enhancement_hosts().get(name)
     category_token = None
+    shield = row["type"] in ("Small shields", "Large shields", "Tower shields", "Bucklers")
+    category_weapon = category_row and row["type"] in ("Quarterstaffs", "Daggers", "Mauls", "Long Swords")
+    if shield:
+        with SHARD.with_name("shield_bonuses.csv").open(newline="") as stream:
+            bonuses = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+        if (not category_row or len(bonuses) != 1 or bonuses[0]["shield_type"] != row["type"]
+                or int(bonuses[0]["minimum_level"]) != row["ml"]
+                or int(bonuses[0]["shield_bonus"]) != row.get("shield_bonus")):
+            raise ValueError(f"{name}: changed shield infobox")
+    if shield and "Dazing IV" in row["lines"]:
+        tooltip = _dazing_rank_receipt()
+        if (row["lines"][1] != tooltip["label"] or tooltip["carrier"] != "Item:Buckler_of_the_Demonic_Soldier"
+                or tooltip["provenance"] != "stated"
+                or not tooltip["tooltip"].endswith("Stunning Blow and Stunning Fist combat feats is increased by 8.")):
+            raise ValueError(f"{name}: changed Dazing IV passive bonus")
+    if category_weapon and row.get("damage_bonus") != grants[0][2]:
+        raise ValueError(f"{name}: changed weapon damage enhancement")
     if category_row:
         if (row["category_revision"] != int(category_row["category_revision"]) or row["lines"][0] != category_row["line"]
                 or (row["url"], row["type"], row["ml"]) != (category_row["path"], category_row["category"], int(category_row["ml"]))):
@@ -971,7 +1021,7 @@ def passive_item_carrier(item, receipt, row):
         retained.update(shadow_retained_prefix(row, grants))
         rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
         ranked[f"Necromancy Focus {rank}"] = ["Necromancy Focus", "Equipment", {"I": 1, "II": 2, "III": 3}[rank]]
-    if row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+    if not category_weapon and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
         implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], (None, None))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
@@ -1040,6 +1090,38 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if name == f"Cloak of the Mimic (level {row['ml']})":
+            if (row["type"] != "Back items" or row.get("category_revision") != 206371
+                    or row["lines"][:2] != ["Sticky Goo Guard", "Deathblock"]):
+                raise ValueError(f"{name}: changed cloak category or guard order")
+            if line == "Sticky Goo Guard":
+                fixed = ("fixed_reactive_guards", 697833, line, line, "Bool")
+            elif line == "Deathblock":
+                fixed = ("defensive_effects", 695513, line, str(row["ml"]), None)
+        if name == "Boots of the Woodsman" and line == "Striding +30%":
+            fixed = ("fixed_speed_riposte", 628684, "Speed", "30", "Enhancement")
+        if name in ("Epic Jidz-Tet'ka", "Legendary Jidz-Tet'ka", "Perfected Jidz-Tet'ka") and printed == 0:
+            armor = re.fullmatch(r"Armor Bonus \+(\d+)", line)
+            if not armor:
+                raise ValueError(f"{name}: changed armor bonus label")
+            fixed = ("fixed_ac_and_tier_labels", row["item_revision"], "Armor Class", armor[1], "Armor")
+        if shield and line.startswith("Shield Bashing "):
+            with SHARD.with_name("shield_bashing.csv").open(newline="") as stream:
+                bash = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            if (len(bash) != 1 or any(bash[0][k] != v for k, v in {
+                    "ml": str(row["ml"]), "category": row["type"], "catalog_name": name,
+                    "position": str(printed), "printed_label": line, "tooltip_type": "Enhancement",
+                    "revision": str(row["category_revision"])}.items())
+                    or any(a["name"] == "Shield Bashing" for a in tail)):
+                raise ValueError(f"{name}: changed shield bashing occurrence")
+            continue
+        if shield and line == "Superior Stability":
+            fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
+        if category_weapon and line in ("Disruption", "Greater Disruption Guard"):
+            fixed = ("fixed_weapon_effect_labels", row["category_revision"], line, line, "Bool")
+        if category_weapon and line in ("Rockslide", "Shockwave"):
+            table = "fixed_named_effect_families" if line == "Rockslide" else "fixed_category_procs"
+            fixed = (table, row["category_revision"], line, line, "Bool")
         if category_row and line in ("Legendary Disease Guard", "Greater Disease Guard", "Disease Guard"):
             fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
         if category_row and line == "Life Shield":
@@ -1118,13 +1200,28 @@ def passive_item_carrier(item, receipt, row):
             ("False Life", "Profane"): f"Profane Lifeforce +{value}",
             ("False Life", "Vitality"): f"Vitality +{value}",
             ("Will Save", "Penalty"): f"Will Save {value}",
+            ("Balance", "Penalty"): f"Balance {value}",
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
             ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
         }.get((stat, bonus))
-        if (type(value) is not int or sum(g[0] == stat for g in grants) != 1
-                or any(a["name"] == stat for a in tail)
-                or not (printed_numeric_matches(line, grants[typed]) or line == special_literal
-                        or ranked.get(line) == grants[typed])):
+        pack = row["item_revision"] in (685489, 685411)
+        literal_presence = ((shield or category_weapon or pack) and bonus == "Bool" and value == 1 and line == stat)
+        if shield and (stat, bonus) == ("Diversion", "Insight"):
+            special_literal = f"Insightful Diversion +{value}%"
+        if shield and (stat, bonus) == ("Incite", "Insight"):
+            special_literal = f"Insightful Incite +{value}"
+        # Shield receipts can print the same stat twice with distinct explicit bonus types.
+        if pack and (stat, bonus) == ("Dodge", "Insight"):
+            special_literal = f"Insightful Dodge +{value}%"
+        if shield or name == "Perfected Jidz-Tet'ka" or row["item_revision"] in _TYPED_ACCESSORY_REVISIONS:
+            ambiguous = sum(g[:2] == [stat, bonus] for g in grants) != 1
+            collision = any((a["name"], a.get("type")) == (stat, bonus) for a in tail)
+        else:
+            ambiguous = sum(g[0] == stat for g in grants) != 1
+            collision = any(a["name"] == stat for a in tail)
+        if (type(value) is not int or ambiguous or collision
+                or not (literal_presence or printed_numeric_matches(line, grants[typed])
+                        or line == special_literal or ranked.get(line) == grants[typed])):
             raise ValueError(f"{name}: changed passive grant at {printed}")
         coords.append([printed, typed, len(output)])
         output.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
