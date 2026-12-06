@@ -2268,6 +2268,508 @@
         ]
       ],
       "effect_revision": 718160
+    },
+    "Epic Coronach": {
+      "name": "Epic Coronach",
+      "url": "/page/Item:Epic_Coronach",
+      "ml": 25,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 699587,
+      "lines": [
+        "Life Shield",
+        "Coronach",
+        "Quality Resistance +2",
+        "Parrying +5"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Light IV"
+        ],
+        "Light Spirals"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Knives Eternal": {
+      "name": "Knives Eternal",
+      "url": "/page/Item:Knives_Eternal",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 699631,
+      "lines": [
+        "Spike Guard",
+        "Impulse +142",
+        "Kinetic Lore +21%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Knife Shot VI"
+        ],
+        "Knife Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Necronomicannon": {
+      "name": "Necronomicannon",
+      "url": "/page/Item:Necronomicannon",
+      "ml": 5,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 676775,
+      "lines": [
+        "Ghostly",
+        "Trap the Soul",
+        "Insightful Shatter +1",
+        "Profane Lifeforce +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "II"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Evil Shot I"
+        ],
+        "Book Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Legendary Necronomicannon": {
+      "name": "Legendary Necronomicannon",
+      "url": "/page/Item:Legendary_Necronomicannon",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 722687,
+      "lines": [
+        "Ghostly",
+        "Legendary Trap the Soul",
+        "Insightful Shatter +6",
+        "Profane Lifeforce +44"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Evil Shot VI"
+        ],
+        "Book Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Machination of Madness": {
+      "name": "Machination of Madness",
+      "url": "/page/Item:Machination_of_Madness",
+      "ml": 27,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "item_revision": 690653,
+      "lines": [
+        "Taint of Chaos",
+        "Rune Arm Charge Rate: 30%",
+        "Impulse +141",
+        "Natural Armor +13",
+        "Insightful Repair Amplification +26",
+        "Insightful Evocation Focus +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "rune_fields": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Knife Shot VI"
+        ],
+        "Bee Shot"
+      ],
+      "required_trait": "Artificer Rune Arm Use"
+    },
+    "Echo of the Wand of Orcus": {
+      "name": "Echo of the Wand of Orcus",
+      "url": "/page/Item:Echo_of_the_Wand_of_Orcus",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 714124,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Legendary Negation",
+        "Power of the Blight +169",
+        "Insightful Nullification +84"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 16
+    },
+    "Spiral, the Voice of the Elements": {
+      "name": "Spiral, the Voice of the Elements",
+      "url": "/page/Item:Spiral,_the_Voice_of_the_Elements",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 654048,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Elemental Spiral",
+        "Combustion +145",
+        "Glaciation +145",
+        "Magnetism +145",
+        "Corrosion +145"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          6,
+          5,
+          6
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "The Inferno's Demands": {
+      "name": "The Inferno's Demands",
+      "url": "/page/Item:The_Inferno%27s_Demands",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "item_revision": 690211,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Fire Vulnerability",
+        "Insightful Combustion +74",
+        "Insightful Evocation Focus +4"
+      ],
+      "coordinates": [
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "The Inferno's Desire": {
+      "name": "The Inferno's Desire",
+      "url": "/page/Item:The_Inferno%27s_Desire",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "item_revision": 672490,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Overwhelming Incineration",
+        "Mind Tear",
+        "Fire Lore +22%",
+        "Combustion +148"
+      ],
+      "coordinates": [
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Lindal's Mighty Belt": {
+      "name": "Lindal's Mighty Belt",
+      "url": "/page/Item:Lindal%27s_Mighty_Belt",
+      "ml": 31,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 633258,
+      "lines": [
+        "Extra Lay on Hands 3",
+        "Extra Smites 3",
+        "Strength +14",
+        "Insightful Sheltering +19"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Tattered Scrolls of the Broken One": {
+      "name": "Tattered Scrolls of the Broken One",
+      "url": "/page/Item:Tattered_Scrolls_of_the_Broken_One",
+      "ml": 29,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 681153,
+      "lines": [
+        "Hallowed +13",
+        "Sacred +13",
+        "Magical Sheltering +35",
+        "Insightful Sheltering +18"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "Legendary Cloak of the City's Champion": {
+      "name": "Legendary Cloak of the City's Champion",
+      "url": "/page/Item:Legendary_Cloak_of_the_City%27s_Champion",
+      "ml": 29,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 640703,
+      "lines": [
+        "Extra Smites 2",
+        "Parrying +6",
+        "Insightful Constitution +6",
+        "Quality Physical Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Page Regalia: Exiled Tactica": {
+      "name": "Page Regalia: Exiled Tactica",
+      "url": "/page/Item:Page_Regalia:_Exiled_Tactica",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 681175,
+      "lines": [
+        "Undying +270",
+        "Profane Combat Mastery +3",
+        "Insightful Armor-Piercing 11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Entropic Heartstone": {
+      "name": "Entropic Heartstone",
+      "url": "/page/Item:Entropic_Heartstone",
+      "ml": 15,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 629812,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 0)",
+        "+5 Enhancement Bonus",
+        "Quality Reconstruction +23",
+        "Physical Sheltering +19",
+        "Quality Physical Sheltering +4",
+        "Repair Amplification +30"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "body_bonuses": [
+        15,
+        8,
+        6
+      ]
+    },
+    "Legendary Entropic Heartstone": {
+      "name": "Legendary Entropic Heartstone",
+      "url": "/page/Item:Legendary_Entropic_Heartstone",
+      "ml": 28,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 632167,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 0)",
+        "+13 Enhancement Bonus",
+        "Quality Reconstruction +35",
+        "Physical Sheltering +33",
+        "Quality Physical Sheltering +8",
+        "Repair Amplification +53"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "body_bonuses": [
+        26,
+        15,
+        6
+      ]
     }
   }
 }

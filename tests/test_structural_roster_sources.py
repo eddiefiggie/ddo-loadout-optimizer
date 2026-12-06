@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4470
+    assert sum(len(r["affixes"]) for r in rows) == 4435
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2089,8 +2089,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     receipts = json.loads(c.SHARD.read_text())["records"]
     items = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith("partial:item:passive:")]
-    assert len(owners) == len(rows) == 83
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 182
+    assert len(owners) == len(rows) == 98
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 217
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2138,3 +2138,12 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
                 changed[index] = replacement
                 with TestCase().assertRaises(ValueError):
                     c.passive_item_carrier(item, receipts[n], dict(row, lines=changed))
+        if "rune_fields" in row:
+            tier, imbue, shot = row["rune_fields"]
+            for fields in ([["Maximum Charge Tier", "IX"], imbue, shot], [tier, ["Rune Arm Imbue", "Other"], shot],
+                           [tier, imbue, "Other Shot"]):
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(item, receipts[n], dict(row, rune_fields=fields))
+        if "body_bonuses" in row:
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, body_bonuses=list(reversed(row["body_bonuses"]))))

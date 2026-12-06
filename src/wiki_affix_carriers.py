@@ -351,7 +351,7 @@ def _rune_rows(path, timestamp, key):
     return indexed
 
 
-def _verify_rune_coordinates(row):
+def _verify_rune_fields(row, observed):
     def evidence(filename, key):
         path = SHARD.with_name(filename)
         return _rune_rows(path, path.stat().st_mtime_ns, key).get(row["url"])
@@ -369,8 +369,12 @@ def _verify_rune_coordinates(row):
         raise ValueError("Changed rune-arm structural identity or placement")
     prefix = [["Maximum Charge Tier", ranks[tier["maximum_charge_tier"]]],
               ["Rune Arm Imbue", fixed["imbue"]], fixed["blast"]]
-    if row["lines"][:3] != prefix:
+    if observed != prefix:
         raise ValueError("Changed printed rune-arm tier, imbue or shot")
+
+
+def _verify_rune_coordinates(row):
+    _verify_rune_fields(row, row["lines"][:3])
     printed = row.get("printed_positions")
     if (not isinstance(printed, list) or any(type(i) is not int for i in printed)
             or printed != [3 + i for i in row["positions"]]):
@@ -740,6 +744,9 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Life Shield": ("fixed_category_procs", 699587, "Life Shield", "Life Shield", "Bool"),
+    "Hallowed +13": ("fixed_wards_lore", 408649, "Hallowed", "13", "Enhancement"),
+    "Overwhelming Incineration": ("fixed_category_procs", 670928, "Overwhelming Incineration", "Overwhelming Incineration", "Bool"),
     "Suppress Madness": ("fixed_named_effect_families", 353097, "Suppress Madness", "Suppress Madness", "Bool"),
     "Greater Heroism": ("fixed_accessory_families", 206376, "Greater Heroism", "Greater Heroism", "Bool"),
     "Magical Efficiency 5%": ("fixed_ranked_equipment", 527620, "Magical Efficiency", "5", "Enhancement"),
@@ -783,6 +790,21 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
 _ITEM_PREFIXES = {
+    ('Epic Coronach', 699587): {'Coronach': ('Coronach', 'Bool', 1)},
+    ('Knives Eternal', 699631): {'Spike Guard': ('Spike Guard', 'Bool', 1)},
+    ('Necronomicannon', 676775): {'Ghostly': ('Ghostly', 'Bool', 1), 'Trap the Soul': ('Trap the Soul', 'Bool', 1)},
+    ('Legendary Necronomicannon', 722687): {'Ghostly': ('Ghostly', 'Bool', 1), 'Legendary Trap the Soul': ('Legendary Trap the Soul', 'Bool', 1)},
+    ('Machination of Madness', 690653): {'Taint of Chaos': ('Taint of Chaos', 'Bool', 1), 'Rune Arm Charge Rate: 30%': ('Rune Arm Charge Rate', 'Enhancement', '30')},
+    ('Echo of the Wand of Orcus', 714124): {'Legendary Negation': ('Legendary Negation', 'Bool', 1)},
+    ('Spiral, the Voice of the Elements', 654048): {'Elemental Spiral': ('Elemental Spiral', 'Bool', 1)},
+    ("The Inferno's Demands", 690211): {'Keen': ('Keen', 'Bool', 1), 'Fire Vulnerability': ('Fire Vulnerability', 'Bool', 1)},
+    ("The Inferno's Desire", 672490): {'Mind Tear': ('Mind Tear', 'Bool', 1)},
+    ("Lindal's Mighty Belt", 633258): {'Extra Lay on Hands 3': ('Extra Lay on Hands', None, '3'), 'Extra Smites 3': ('Smite Evil Charges', 'Untyped', '3')},
+    ('Tattered Scrolls of the Broken One', 681153): {'Sacred +13': ('Turn Undead', 'Enhancement', '13')},
+    ("Legendary Cloak of the City's Champion", 640703): {'Extra Smites 2': ('Smite Evil Charges', 'Untyped', '2')},
+    ('Page Regalia: Exiled Tactica', 681175): {'Undying +270': ('Undying', 'Enhancement', '270')},
+    ('Entropic Heartstone', 629812): {'Required Trait: Chaotic (UMD: 0)': ('Required Trait: Chaotic (UMD', None, '0'), '+5 Enhancement Bonus': ('Enhancement Bonus (Armor)', 'Enhancement', '+5'), 'Physical Sheltering +19': ('Physical Sheltering', 'Enhancement', '19'), 'Quality Physical Sheltering +4': ('Physical Sheltering', 'Quality', '4')},
+    ('Legendary Entropic Heartstone', 632167): {'Required Trait: Chaotic (UMD: 0)': ('Required Trait: Chaotic (UMD', None, '0'), '+13 Enhancement Bonus': ('Enhancement Bonus (Armor)', 'Enhancement', '+13'), 'Physical Sheltering +33': ('Physical Sheltering', 'Enhancement', '33'), 'Quality Physical Sheltering +8': ('Physical Sheltering', 'Quality', '8')},
     ('Arcane Shard', 628289): {'Efficient Metamagic - Maximize II': ('Efficient Metamagic - Maximize', 'Enhancement', '2')},
     ('Creeping Dust Conduit', 689887): {'Power of Creeping Dust +94': ('Power of Creeping Dust', 'Equipment', '94')},
     ('Legendary Creeping Dust Conduit', 688276): {'Power of Creeping Dust +142': ('Power of Creeping Dust', 'Equipment', '142')},
@@ -833,7 +855,8 @@ _ITEM_PREFIXES = {
 }
 
 
-_STAFF_PREFIX = {
+_WEAPON_PREFIX = {
+    714124: (35, 16), 654048: (28, 15), 690211: (29, 15), 672490: (29, 15),
     628289: (15, 5), 689887: (15, 5), 688276: (29, 15), 722378: (29, 15),
     700285: (35, 16), 645956: (30, 15), 654939: (29, 15), 699660: (11, 5),
     691457: (29, 15), 691458: (29, 15),
@@ -876,7 +899,7 @@ def shadow_retained_prefix(row, grants):
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -886,13 +909,24 @@ def passive_item_carrier(item, receipt, row):
     retained = dict(_PASSIVE_RETAINED)
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
-    shadow = row["type"] in ("Docents", "Cloth armor")
+    heartstone = row["item_revision"] in (629812, 632167)
+    if heartstone:
+        body = [15, 8, 6] if row["ml"] == 15 else [26, 15, 6]
+        if row["type"] != "Docents" or row.get("body_bonuses") != body or any(a["name"] == "Armor Class" for a in tail):
+            raise ValueError(f"{name}: changed docent body armor")
+    if row["type"] == "Rune Arms":
+        if row.get("required_trait") != "Artificer Rune Arm Use":
+            raise ValueError(f"{name}: changed rune-arm trait")
+        _verify_rune_fields(row, row.get("rune_fields"))
+    if name == "Tattered Scrolls of the Broken One" and row.get("effect_revision") != 682735:
+        raise ValueError(f"{name}: missing Sacred source")
+    shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone
     if shadow:
         retained.update(shadow_retained_prefix(row, grants))
         rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
         ranked[f"Necromancy Focus {rank}"] = ["Necromancy Focus", "Equipment", {"I": 1, "II": 2, "III": 3}[rank]]
-    if row["type"] == "Quarterstaffs":
-        implement, enhancement = _STAFF_PREFIX.get(row["item_revision"], (None, None))
+    if row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+        implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], (None, None))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
                 or row["lines"][:2] != [f"Spellcasting Implement +{implement}", literal]):
@@ -987,7 +1021,13 @@ def passive_item_carrier(item, receipt, row):
                 typed += 1
             if shadow and printed == 2:
                 typed += 1
-            if bonus in ("Orb", "Implement") or stat == "Enhancement Bonus (Weapon)":
+            if ((line == "Ghostly" and name in ("Necronomicannon", "Legendary Necronomicannon"))
+                    or (line == "Keen" and name == "The Inferno's Demands")):
+                if grants[typed:typed+1] != [[stat, bonus, value]]:
+                    raise ValueError(f"{name}: changed typed presence")
+                typed += 1
+            if (bonus in ("Orb", "Implement") or stat == "Enhancement Bonus (Weapon)"
+                    or (heartstone and stat in ("Enhancement Bonus (Armor)", "Physical Sheltering"))):
                 if grants[typed:typed+1] != [[stat, bonus, int(value)]]:
                     raise ValueError(f"{name}: changed typed orb bonus")
                 typed += 1
@@ -996,6 +1036,8 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: missing typed grant")
         stat, bonus, value = grants[typed]
         special_literal = {
+            ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",
+            ("Combat Mastery", "Profane"): f"Profane Combat Mastery +{value}",
             ("Creeping Dust Lore", "Equipment"): f"Creeping Dust Lore +{value}%",
             ("Frozen Storm Lore", "Equipment"): f"Frozen Storm Lore +{value}%",
             ("Frozen Thunderstorm Lore", "Equipment"): f"Frozen Thunderstorm Lore +{value}%",

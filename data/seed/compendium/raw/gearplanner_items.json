@@ -20662,16 +20662,6 @@
                 "value": 1
             },
             {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "84"
-            },
-            {
                 "name": "Orcus' Magic: Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -20682,7 +20672,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fdb0fbcbf451f5e237a717e331e98f23ad4238bf586d38d52b0b82d778cd23ed"
     },
     {
         "affixes": [
@@ -21929,11 +21920,6 @@
                 "value": "+5"
             },
             {
-                "name": "Reconstruction",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "19"
@@ -21942,18 +21928,14 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "4"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "name": "Entropic Heartstone",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1a611879bb5c5a742874ae376d8ae6b6b137c3ec3ddc45b45bc584637d9ae357"
+        "url_source": "wiki_socket_path:1a611879bb5c5a742874ae376d8ae6b6b137c3ec3ddc45b45bc584637d9ae357",
+        "affix_carrier_source": "partial:item:passive:72e454efbbc02fb3fdf7413806b82a61f7049f063ad7ecadf8f6f190e1300a4a"
     },
     {
         "affixes": [],
@@ -23449,23 +23431,14 @@
                 "name": "Coronach",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Epic Coronach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:46375f186acc766d5b1fce9f99d44f8ff2ae422d6f0da202e246d0b9e8d15568"
     },
     {
         "affixes": [],
@@ -41918,16 +41891,6 @@
                 "value": 1
             },
             {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -41938,7 +41901,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
         "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:94952200135442b7fc766813625a86512d90f481379f2e605298bfa6dc799213"
     },
     {
         "affixes": [
@@ -47039,21 +47003,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Quality",
-                "value": "8"
             }
         ],
         "name": "Legendary Cloak of the City's Champion",
@@ -47061,7 +47010,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:257bcd60528a618cefe89bfbf9310baabf2db686b7e84aedca376babe12d0822"
+        "url_source": "wiki_socket_path:257bcd60528a618cefe89bfbf9310baabf2db686b7e84aedca376babe12d0822",
+        "affix_carrier_source": "partial:item:passive:b5678dbcbb01f77eb0fac68480ee0fdde67168d88eebfb98075de87b0da6c016"
     },
     {
         "affixes": [
@@ -51116,11 +51066,6 @@
                 "value": "+13"
             },
             {
-                "name": "Reconstruction",
-                "type": "Quality",
-                "value": "35"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
@@ -51129,18 +51074,14 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "53"
             }
         ],
         "name": "Legendary Entropic Heartstone",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:01a14815cc06a48808167595c86cd7326000e6e7a7d61525b36af9e143b19d50"
+        "url_source": "wiki_socket_path:01a14815cc06a48808167595c86cd7326000e6e7a7d61525b36af9e143b19d50",
+        "affix_carrier_source": "partial:item:passive:a86857f5e18fb78d3a490ee6bd5a41e5a71e0909f0b00280902c9aea1cdbd0de"
     },
     {
         "affixes": [
@@ -57970,16 +57911,6 @@
                 "name": "Legendary Trap the Soul",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "44"
             }
         ],
         "name": "Legendary Necronomicannon",
@@ -57987,7 +57918,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:1c63f4c64cbcda10e2d29b9428de7e18c3d55002079caadbbde30dbc388051af"
     },
     {
         "affixes": [],
@@ -66858,16 +66790,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "19"
             }
         ],
         "name": "Lindal's Mighty Belt",
@@ -66875,7 +66797,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:51696e3bf960e32aaa6fc4899e32b7eff6f09699f0c26279fd13c24503d30255"
     },
     {
         "affixes": [
@@ -68332,26 +68255,6 @@
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "141"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Insight",
-                "value": "26"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Machination of Madness",
@@ -68359,7 +68262,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aedae8b23cde4f57d0b59801caa93b7a33e8d8f3ffe1558cf50d6355e3666a34",
-        "pack_source": "wiki_access:0cc13854a405dd1cc226df2654fc37ea828da4adbc5bd3c7b24d70cc24c39c0b"
+        "pack_source": "wiki_access:0cc13854a405dd1cc226df2654fc37ea828da4adbc5bd3c7b24d70cc24c39c0b",
+        "affix_carrier_source": "partial:item:passive:96e0b451ba61257e9af99911474c759b1db9439ab606cab1262049ce481963d9"
     },
     {
         "affixes": [
@@ -72254,16 +72158,6 @@
                 "name": "Trap the Soul",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "12"
             }
         ],
         "name": "Necronomicannon",
@@ -72271,7 +72165,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:5962e02265ee8e5f339548289867a4411b072bbe96634411a401636d946cd978"
     },
     {
         "affixes": [],
@@ -74413,16 +74308,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "270"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Profane",
-                "value": "3"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "11"
             }
         ],
         "name": "Page Regalia: Exiled Tactica",
@@ -74431,7 +74316,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988"
+        "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988",
+        "affix_carrier_source": "partial:item:passive:eae580eef72aa2da9cb86252371a503fc0b46b1969626341c5c21797fe91be7f"
     },
     {
         "affixes": [
@@ -88194,26 +88080,6 @@
                 "name": "Elemental Spiral",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "145"
             }
         ],
         "name": "Spiral, the Voice of the Elements",
@@ -88221,7 +88087,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:407ec63ad713a13249cf2e0286138502dab44067cab49eff6d0cf3a5207c5bd4"
+        "url_source": "wiki_socket_path:407ec63ad713a13249cf2e0286138502dab44067cab49eff6d0cf3a5207c5bd4",
+        "affix_carrier_source": "partial:item:passive:a21a38c2f6d5312b4c83f1485e0939bfaaf359d4ae2745d9f06dfbdb291988fa"
     },
     {
         "affixes": [
@@ -91402,16 +91269,6 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "35"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "18"
             }
         ],
         "name": "Tattered Scrolls of the Broken One",
@@ -91419,7 +91276,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4861a5a20ef17d140292898a724d236734f051511e5ab63f552a4fb1f4d6c97e"
     },
     {
         "affixes": [
@@ -93410,23 +93268,14 @@
                 "name": "Fire Vulnerability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "name": "The Inferno's Demands",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2e4daa4e8660bdb0036ceae77afb33ebc39c226c99352750ff8c01a5f37c6501"
+        "url_source": "wiki_receipt_path:2e4daa4e8660bdb0036ceae77afb33ebc39c226c99352750ff8c01a5f37c6501",
+        "affix_carrier_source": "partial:item:passive:3a8505206864db244668ef72fb8b7d555c78268297249ab4bc2b77a9a3f2187e"
     },
     {
         "affixes": [
@@ -93444,23 +93293,14 @@
                 "name": "Mind Tear",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "148"
             }
         ],
         "name": "The Inferno's Desire",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:324df60b472a7bff8b8d85e56c320e2c941479d6d554d024b7a1ae6eff47f6f3"
     },
     {
         "affixes": [],
