@@ -14978,32 +14978,13 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "97"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "97"
             }
         ],
         "name": "Darkstorm Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0bb6ae31cbbd14415e5d338fa0ca1a5664d61675694edbfa20beaa93338f8364"
+        "url_source": "wiki_receipt_path:0bb6ae31cbbd14415e5d338fa0ca1a5664d61675694edbfa20beaa93338f8364",
+        "affix_carrier_source": "partial:item:activated:f8a6583dfa297a8d47d2e40ba737b6d2145f1d830cfadc8eab139522623fd15c"
     },
     {
         "affixes": [],
@@ -23094,26 +23075,6 @@
                 "value": 1
             },
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "91"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -23127,7 +23088,8 @@
         "name": "Epic Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:790aec51c27691f7e4a2e4b1fb104b5096c1ffbd53b4604085c325017a9f4506"
+        "url_source": "wiki_socket_path:790aec51c27691f7e4a2e4b1fb104b5096c1ffbd53b4604085c325017a9f4506",
+        "affix_carrier_source": "partial:item:activated:cba477b3bb86dd58c41cc59fb7fd5f3513ed7a8bce9a393e7a7294a0be7405ba"
     },
     {
         "affixes": [],
@@ -24158,32 +24120,13 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "111"
             }
         ],
         "name": "Epic Darkstorm Helm",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b165449caf5d67e4fdf8800619384c401b0e64c2973a4e01cfa3f75bf9a836d6"
+        "url_source": "wiki_socket_path:b165449caf5d67e4fdf8800619384c401b0e64c2973a4e01cfa3f75bf9a836d6",
+        "affix_carrier_source": "partial:item:activated:9aa2d218cc815c41ffe3f8cccdbc873255035f5cba2b069370970bdb4ba72f53"
     },
     {
         "affixes": [
@@ -26754,32 +26697,13 @@
                 "name": "Crushing Despair clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "73"
             }
         ],
         "name": "Epic Mask of Tragedy",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c54cba89b83ee24b17a95f7e2f4be1bfff4945d2bfde4ce6740e4a2fb2176497"
+        "url_source": "wiki_socket_path:c54cba89b83ee24b17a95f7e2f4be1bfff4945d2bfde4ce6740e4a2fb2176497",
+        "affix_carrier_source": "partial:item:activated:8e0ffd7b24beb97fbd6c4bdca55bc2c4d3752adb3cbb392eed9bf8e012ae626c"
     },
     {
         "affixes": [],
@@ -27443,32 +27367,13 @@
                 "name": "Jerky clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "38"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "17"
             }
         ],
         "name": "Epic Pouch of Jerky",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:4ad9d91ea3b87e2fbcfc5f8b33b36251ccb04bc3e4c50a2532d0f583f2856680"
     },
     {
         "affixes": [],
@@ -45896,26 +45801,6 @@
                 "value": 1
             },
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "124"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -45929,7 +45814,8 @@
         "name": "Legendary Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ce7d3a274d64823735a86cd588a0ed6913b1fb934aa643a74644e32070214047"
+        "url_source": "wiki_socket_path:ce7d3a274d64823735a86cd588a0ed6913b1fb934aa643a74644e32070214047",
+        "affix_carrier_source": "partial:item:activated:c27296f025595a25a9ce4806c8836689f779c3c1b65674fff62e4df1f1d764db"
     },
     {
         "affixes": [],
@@ -49011,32 +48897,13 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "146"
             }
         ],
         "name": "Legendary Darkstorm Helm",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ce8e792553a36149e15527214819f8378c4c201a0eecc96af656a6ecbb6f2e33"
+        "url_source": "wiki_socket_path:ce8e792553a36149e15527214819f8378c4c201a0eecc96af656a6ecbb6f2e33",
+        "affix_carrier_source": "partial:item:activated:06d968593e1afc7fabcdc8fdd0d33e0ef822ff781f8a090a8e5ea81c2414f52d"
     },
     {
         "affixes": [],
@@ -58552,32 +58419,13 @@
                 "name": "Crushing Despair clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "100"
             }
         ],
         "name": "Legendary Mask of Tragedy",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9e0eb08a2fb4747954d8caa4e10b41ead17e659a234e1f1ba3148030f52a140a"
+        "url_source": "wiki_socket_path:9e0eb08a2fb4747954d8caa4e10b41ead17e659a234e1f1ba3148030f52a140a",
+        "affix_carrier_source": "partial:item:activated:84f2316fb5804ac3089d0ecb5bfd35429b31eae03be3dfaf41459f421c76a18c"
     },
     {
         "affixes": [],
@@ -60278,32 +60126,13 @@
                 "name": "Jerky clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "54"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "57"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "name": "Legendary Pouch of Jerky",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:23c22b0c69fb3eeda529d94e29428a802b7b4bf0334b99813bd9f278e9bcc8d8"
     },
     {
         "affixes": [],
@@ -70972,28 +70801,14 @@
                 "name": "Crushing Despair clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "55"
             }
         ],
         "name": "Mask of Tragedy",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2302445a7f6a7b592e88f8ddff674ecda8c71c7d8a232551bcd7e1af01ca1b83"
+        "url_source": "wiki_receipt_path:2302445a7f6a7b592e88f8ddff674ecda8c71c7d8a232551bcd7e1af01ca1b83",
+        "affix_carrier_source": "partial:item:activated:1989f681efb1abdbe0c698ee405533278e8a8366ff209791c328260b571132b9"
     },
     {
         "affixes": [],
@@ -77977,33 +77792,14 @@
                 "name": "Jerky clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "13"
             }
         ],
         "name": "Pouch of Jerky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:a108f399aad8453076ece3820ca89ea41d76784e3b710a9275005ba529f0c8f0"
     },
     {
         "affixes": [],

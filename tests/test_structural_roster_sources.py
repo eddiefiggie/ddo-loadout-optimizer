@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4924
+    assert sum(len(r["affixes"]) for r in rows) == 4881
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1965,3 +1965,36 @@ def test_insignia_only_owns_the_first_lore_before_the_unresolved_metamagic_rank(
                        {"lines": [row["lines"][0].replace("21%", "21"), *row["lines"][1:]]}):
             with TestCase().assertRaises(ValueError):
                 c.ordered_numeric_carrier(item, receipts[name], dict(row, **change))
+
+
+def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
+    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 11
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 43
+    for item in owners:
+        name = item["name"]
+        row, receipt = hosts[name], receipts[name]
+        _, restored = c.carrier_affixes(item)
+        assert restored[0] == item["affixes"][0]
+        first, *rest = row["coordinates"]
+        for change in ({"activation": "Rage — 9 Charges"}, {"item_revision": 0}, {"category_revision": 0},
+                       {"coordinates": [[0, 0, 1], *rest]}, {"coordinates": [[1, 1, 1], *rest]},
+                       {"coordinates": [[1, 0, 0], *rest]}, {"coordinates": [first, first, *rest]},
+                       {"lines": [row["activation"], "Unknown +1", *row["lines"][2:]]}):
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(item, receipt, dict(row, **change))
+        for change in ({"ml": -1}, {"slot": "Armor"}, {"type": "Clubs"}, {"url": "/page/Item:Other"},
+                       {"affixes": item["affixes"][1:]}, {"affixes": [*item["affixes"], restored[1]]},
+                       {"affixes": [restored[0], *item["affixes"]]}):
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(dict(item, **change), receipt, row)
+        replacement = row["activation"] + " (Recharged/Day:1)" if "(" not in row["activation"] else row["activation"].split(" (")[0]
+        changed = dict(row, activation=replacement, lines=[replacement, *row["lines"][1:]])
+        with patch.object(c, "_records", side_effect=[receipts, {name: changed}]), TestCase().assertRaises(ValueError):
+            c.carrier_affixes(item)

@@ -502,6 +502,40 @@ def ordered_numeric_carrier(item, receipt, row):
     return prefix + digest, output
 
 
+def activated_prefix_carrier(item, receipt, row):
+    """The activation occupies printed/export slot zero, outside the typed stat list."""
+    name = item["name"]
+    if not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread"):
+        raise ValueError(f"{name}: missing or changed activated item receipt")
+    categories = {("Trinket items", "Trinket"): 353097, ("Head items", "Helm"): 206374}
+    if categories.get((row["type"], row["slot"])) != row["category_revision"]:
+        raise ValueError(f"{name}: invalid activated category")
+    if any(key in item and item[key] != row[key] for key in ("url", "ml", "slot", "type")):
+        raise ValueError(f"{name}: activated host identity changed")
+    lines = row["lines"]
+    activation = re.fullmatch(r"(Jerky|Rage|Call Lightning Storm|Crushing Despair) — [1-9] Charges(?: \(Recharged/Day:[1-9]\))?", row["activation"])
+    if not activation or not lines or lines[0] != row["activation"]:
+        raise ValueError(f"{name}: incorrect printed activation")
+    clicky = dict(name=activation[1] + " clicky", type="Bool", value=1)
+    tail = item["affixes"]
+    if not tail or tail[0] != clicky or sum(a["name"] == clicky["name"] for a in tail) != 1:
+        raise ValueError(f"{name}: invalid retained activation")
+    grants = receipt["affixes"]
+    coords = row["coordinates"]
+    if not coords or coords != [[i+1, i, i+1] for i in range(len(lines)-1)] or len(coords) > len(grants):
+        raise ValueError(f"{name}: incorrect activation coordinates")
+    output = list(tail)
+    for printed, typed, exported in coords:
+        stat, bonus, value = grants[typed]
+        if (lines.count(lines[printed]) != 1 or sum(g[0] == stat for g in grants) != 1
+                or any(a["name"] == stat for a in tail) or not printed_numeric_matches(lines[printed], grants[typed])):
+            raise ValueError(f"{name}: ambiguous or changed grant at {printed}")
+        output.insert(exported, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    payload = [row, signature(name, receipt), len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    return "partial:item:activated:" + digest, output
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -512,6 +546,10 @@ def carrier_affixes(item):
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith("partial:item:activated:"):
+            path = SHARD.with_name("activated_prefix_rows.json")
+            row = _records(path, path.stat().st_mtime_ns).get(name)
+            expected, result = activated_prefix_carrier(item, receipt, row)
         elif token.startswith("partial:item:first:"):
             expected, result = individual_first_grant(item, receipt)
         elif token.startswith("partial:category:"):

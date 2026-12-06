@@ -1,0 +1,427 @@
+{
+  "records": {
+    "Pouch of Jerky": {
+      "name": "Pouch of Jerky",
+      "url": "/page/Item:Pouch_of_Jerky",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 634005,
+      "category_revision": 353097,
+      "activation": "Jerky — 3 Charges",
+      "lines": [
+        "Jerky — 3 Charges",
+        "Constitution +6",
+        "False Life +23",
+        "Competence Healing Amplification +24",
+        "Heal +13"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Pouch of Jerky": {
+      "name": "Epic Pouch of Jerky",
+      "url": "/page/Item:Epic_Pouch_of_Jerky",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630278,
+      "category_revision": 353097,
+      "activation": "Jerky — 5 Charges",
+      "lines": [
+        "Jerky — 5 Charges",
+        "Constitution +9",
+        "False Life +36",
+        "Competence Healing Amplification +38",
+        "Heal +17"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Pouch of Jerky": {
+      "name": "Legendary Pouch of Jerky",
+      "url": "/page/Item:Legendary_Pouch_of_Jerky",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632707,
+      "category_revision": 353097,
+      "activation": "Jerky — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Jerky — 5 Charges (Recharged/Day:5)",
+        "Constitution +14",
+        "False Life +54",
+        "Competence Healing Amplification +57",
+        "Heal +21"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Brawn's Spirits": {
+      "name": "Epic Brawn's Spirits",
+      "url": "/page/Item:Epic_Brawn%27s_Spirits",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 629876,
+      "category_revision": 353097,
+      "activation": "Rage — 5 Charges",
+      "lines": [
+        "Rage — 5 Charges",
+        "Intimidate +17",
+        "Incite +91",
+        "Insightful Strength +4",
+        "Insightful Constitution +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Brawn's Spirits": {
+      "name": "Legendary Brawn's Spirits",
+      "url": "/page/Item:Legendary_Brawn%27s_Spirits",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 631885,
+      "category_revision": 353097,
+      "activation": "Rage — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Rage — 5 Charges (Recharged/Day:5)",
+        "Intimidate +20",
+        "Incite +124",
+        "Insightful Strength +6",
+        "Insightful Constitution +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Darkstorm Helm": {
+      "name": "Darkstorm Helm",
+      "url": "/page/Item:Darkstorm_Helm",
+      "ml": 16,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 629316,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 1 Charges",
+      "lines": [
+        "Call Lightning Storm — 1 Charges",
+        "Lightning Lore +14%",
+        "Void Lore +14%",
+        "Magnetism +97",
+        "Nullification +97"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Darkstorm Helm": {
+      "name": "Epic Darkstorm Helm",
+      "url": "/page/Item:Epic_Darkstorm_Helm",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 699104,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 3 Charges",
+      "lines": [
+        "Call Lightning Storm — 3 Charges",
+        "Lightning Lore +16%",
+        "Void Lore +16%",
+        "Magnetism +111",
+        "Nullification +111"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Darkstorm Helm": {
+      "name": "Legendary Darkstorm Helm",
+      "url": "/page/Item:Legendary_Darkstorm_Helm",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 632031,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+        "Lightning Lore +21%",
+        "Void Lore +21%",
+        "Magnetism +146",
+        "Nullification +146"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Mask of Tragedy": {
+      "name": "Mask of Tragedy",
+      "url": "/page/Item:Mask_of_Tragedy",
+      "ml": 4,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633437,
+      "category_revision": 206374,
+      "activation": "Crushing Despair — 3 Charges",
+      "lines": [
+        "Crushing Despair — 3 Charges",
+        "Wisdom +3",
+        "Void Lore +8%",
+        "Nullification +55"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Mask of Tragedy": {
+      "name": "Epic Mask of Tragedy",
+      "url": "/page/Item:Epic_Mask_of_Tragedy",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630221,
+      "category_revision": 206374,
+      "activation": "Crushing Despair — 5 Charges",
+      "lines": [
+        "Crushing Despair — 5 Charges",
+        "Wisdom +9",
+        "Void Lore +16%",
+        "Nullification +111",
+        "Potency +73"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Mask of Tragedy": {
+      "name": "Legendary Mask of Tragedy",
+      "url": "/page/Item:Legendary_Mask_of_Tragedy",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 632599,
+      "category_revision": 206374,
+      "activation": "Crushing Despair — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Crushing Despair — 5 Charges (Recharged/Day:5)",
+        "Wisdom +13",
+        "Void Lore +21%",
+        "Nullification +146",
+        "Potency +100"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    }
+  }
+}
