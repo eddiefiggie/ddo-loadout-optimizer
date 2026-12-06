@@ -1151,10 +1151,10 @@
             }
         ],
         "name": "Alarphon's Staff",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:21c392dcd4cb4f0d252c9caff3a1b250aaf7c6ee6f5ed8053ce3234134d97d54"
+        "url_source": "wiki_receipt_path:21c392dcd4cb4f0d252c9caff3a1b250aaf7c6ee6f5ed8053ce3234134d97d54",
+        "reward_pack_source": "3d84d268674107ddd6bacda11511c531e0675e61695820793862eb769a61da08"
     },
     {
         "affixes": [
@@ -3929,7 +3929,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Band of Diani ir'Wynarn",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -3937,7 +3936,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3717719587ac2b96a40114d25fd66ef88659d4a96fb052669a936212e5496fdc",
-        "affix_carrier_source": "numeric:36cc7f9f9dffe3d9859c0f0211bafb07e5141f2e6e98a0a54ad86c83c4a30a6d"
+        "affix_carrier_source": "numeric:36cc7f9f9dffe3d9859c0f0211bafb07e5141f2e6e98a0a54ad86c83c4a30a6d",
+        "reward_pack_source": "9606f90a97509feaaaa58c9fbc6af6efc372c3b1a9ea14be38d4d465195c8e2b"
     },
     {
         "affixes": [],
@@ -5698,10 +5698,10 @@
             }
         ],
         "name": "Belt of the Sun Soul",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8953f7d4745e30ca23506f87789297120b0ad618712e87d1301d207990bb2227"
+        "url_source": "wiki_receipt_path:8953f7d4745e30ca23506f87789297120b0ad618712e87d1301d207990bb2227",
+        "reward_pack_source": "b878bf5c76694d17de45c6f42a24bbf3dc1e4665bf45a241e3ab35e59078f462"
     },
     {
         "affixes": [],
@@ -7191,10 +7191,10 @@
             }
         ],
         "name": "Boots of the Woodsman",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "reward_pack_source": "8a459b370cdde62e8746032a367de595f9fe70f981a7d27a85b3a2f35d404277"
     },
     {
         "affixes": [
@@ -7868,10 +7868,10 @@
             }
         ],
         "name": "Bracers of the Sun Soul",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:289bbdf5191cb30fe8f5fb6f3024c05e9260deed99428099389e8bf0c1074c14"
+        "url_source": "wiki_receipt_path:289bbdf5191cb30fe8f5fb6f3024c05e9260deed99428099389e8bf0c1074c14",
+        "reward_pack_source": "474afc3a5f076985289c82fa095d4fa70546e8560a1d24a04e14ad623035c718"
     },
     {
         "affixes": [],
@@ -7978,7 +7978,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Brand of Kalok Shash",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -7986,7 +7985,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a9df3a51b31052d8203a0db53b4a5bf92b48f8d3406a7ff518e29f1b7df2eeec",
-        "affix_carrier_source": "numeric:61e51ebde40cea11b16edfa776b3b836a85f60146b11b8fd65713d37fa4f2cb0"
+        "affix_carrier_source": "numeric:61e51ebde40cea11b16edfa776b3b836a85f60146b11b8fd65713d37fa4f2cb0",
+        "reward_pack_source": "9f43c756c6d13d5524de50c8da692f3e01ee1ce0ea130ad375c55ddbd5ea31a8"
     },
     {
         "affixes": [
@@ -8324,10 +8324,10 @@
             }
         ],
         "name": "Breastplate of the Shining Sun",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "reward_pack_source": "8a7330bbbcdcfe449cbe6a79e282502caa90bfb0e4fce07e5c6330e0e706cd9d"
     },
     {
         "affixes": [
@@ -36652,7 +36652,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Gauntlet of the Iron Council",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -36660,7 +36659,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0aaaae208899b988a41f4f4612be78e38d76a4436aa9e69b423ab8d2b45c3add",
-        "affix_carrier_source": "numeric:68e14b9f5a51a70591ef4ce6590fc93870f7336785212fe9833a90557c6a6452"
+        "affix_carrier_source": "numeric:68e14b9f5a51a70591ef4ce6590fc93870f7336785212fe9833a90557c6a6452",
+        "reward_pack_source": "de938ddb5ec9a721af8ac29f3060d941a1ffbdd21bafb3c328d28e92106a7566"
     },
     {
         "affixes": [],
@@ -42971,10 +42971,10 @@
             }
         ],
         "name": "Implement of the Deep Woods",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:65ab503ad9fea2d6b0d594cf3cb9c5c4519bcd43cc7b8902a48c2011564875b6"
+        "url_source": "wiki_receipt_path:65ab503ad9fea2d6b0d594cf3cb9c5c4519bcd43cc7b8902a48c2011564875b6",
+        "reward_pack_source": "5a241b0967450cffb38936c9be5c669c756664e4cfa72d0c76a7f0be122a4c5b"
     },
     {
         "affixes": [],
@@ -43535,14 +43535,14 @@
         ],
         "artifact_source": "wiki",
         "name": "Ir'Kesslan's Most Prescient Lens",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e7767e36cee6070fc360bf26b7cb3570e4a38bc67a8a526556a2044550cc6221"
+        "url_source": "wiki_receipt_path:e7767e36cee6070fc360bf26b7cb3570e4a38bc67a8a526556a2044550cc6221",
+        "reward_pack_source": "2346ddd5ca9886139b4891e105753a76ca423c01af4d7b23b8593a644d9b6e44"
     },
     {
         "affixes": [],
@@ -44563,7 +44563,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Key of Rhukaan Draal",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -44571,7 +44570,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cd8a7a438d26156083e396f51b5617a1fb7f7c83fd1b57edb7160b199ed11a18",
-        "affix_carrier_source": "numeric:9f894507665cf39ca60b5167d440375d8b95b433885f97c1a2971316aeba7f86"
+        "affix_carrier_source": "numeric:9f894507665cf39ca60b5167d440375d8b95b433885f97c1a2971316aeba7f86",
+        "reward_pack_source": "c23d184151929a9027f32295291fc77d27d1a0e84e73e62f35c71b4fcc604663"
     },
     {
         "affixes": [],
@@ -45779,11 +45779,11 @@
     {
         "affixes": [],
         "name": "Leathers of the Woodsman",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:8ac00586706a8702d597d639dc15eeed92574f7b6cf618c91f86b24a7d89d755"
+        "affix_carrier_source": "numeric:8ac00586706a8702d597d639dc15eeed92574f7b6cf618c91f86b24a7d89d755",
+        "reward_pack_source": "4539a177e57809f3650c067a89d7b3f35163d083da0f7ed9c64e22a5c46c1871"
     },
     {
         "affixes": [
@@ -70987,10 +70987,10 @@
             }
         ],
         "name": "Lenses of the Woodsman",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "reward_pack_source": "071e6d55244351b87da365f31f4dc0ab4f89064f30451447118803d8e777cff8"
     },
     {
         "affixes": [],
@@ -78858,11 +78858,11 @@
     {
         "affixes": [],
         "name": "Oathblade",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:cf82795f74d66346c72658a0a14b5960e75e0a03157f17c5b92d8cf104cdc365"
+        "affix_carrier_source": "numeric:cf82795f74d66346c72658a0a14b5960e75e0a03157f17c5b92d8cf104cdc365",
+        "reward_pack_source": "88924a7f96c36031ad4cfd3a4d49bf51bce666ddeef9dddf6a97bd87022bc816"
     },
     {
         "affixes": [],
@@ -82686,10 +82686,10 @@
             }
         ],
         "name": "Purple Dragon Armor",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "reward_pack_source": "4a85d17d37466ddad1f2086e8b49c00d88e8b6eac72b544b8b4887a3dbf17dc0"
     },
     {
         "affixes": [
@@ -82715,10 +82715,10 @@
             }
         ],
         "name": "Purple Dragon Gauntlets",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1b7250c8a875fa06818a7110dd3af617ef763be7d74d831aa388e91433c22644"
+        "url_source": "wiki_receipt_path:1b7250c8a875fa06818a7110dd3af617ef763be7d74d831aa388e91433c22644",
+        "reward_pack_source": "663dea7dcb016506a8f282c0f501c6b1088494615e84f02c04fef2d5f0dd9e7c"
     },
     {
         "affixes": [
@@ -82744,10 +82744,10 @@
             }
         ],
         "name": "Purple Dragon Helm",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ac8e2bd0d076b2a43ae0f9c28e6da761450019f3a927670dcc330ff7d11ceb99"
+        "url_source": "wiki_receipt_path:ac8e2bd0d076b2a43ae0f9c28e6da761450019f3a927670dcc330ff7d11ceb99",
+        "reward_pack_source": "5b6985d2de0d0895f651072a79823a43e2eae8714457051946e9264c37529df4"
     },
     {
         "affixes": [
@@ -83152,7 +83152,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Radiant Ring of Taer Valaestas",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -83160,7 +83159,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2f19a6259c745f021ad8ac92559716f4e7b883aef254375cb66b637b1b5e1d40",
-        "affix_carrier_source": "numeric:2d3f9918e2782c9ed5e5de8b3ba27289a171637b32579d7a8d718342eb274b82"
+        "affix_carrier_source": "numeric:2d3f9918e2782c9ed5e5de8b3ba27289a171637b32579d7a8d718342eb274b82",
+        "reward_pack_source": "8b30e332a22f3beca468dcdb1b1aa1e6d4098878fd9afd3246c2c38dd2953b5d"
     },
     {
         "affixes": [],
@@ -91650,7 +91650,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Sigil of Regalport",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -91658,7 +91657,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:462edcbe4cfb2c99390958c3ea07cb75ba153c7ded19bad2d16dd128f79145f3",
-        "affix_carrier_source": "numeric:70a5689a5a51d42c60d74bcf3f59fc712791a4690bdbd432640d6cd81f45e77b"
+        "affix_carrier_source": "numeric:70a5689a5a51d42c60d74bcf3f59fc712791a4690bdbd432640d6cd81f45e77b",
+        "reward_pack_source": "cda9cdb03f1a9df4d7b135562248fe6c6030565ec04d5716c8a047a06994fc21"
     },
     {
         "affixes": [],
@@ -91674,7 +91674,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Sigil of the Triumvirate",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -91682,7 +91681,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:277b26865836393d00c80c59c71cd0c18454085600b9ca7cc1d9a65a32df53ef",
-        "affix_carrier_source": "numeric:cc0b1096bbb79bf60989fbced85010b7a87823de20a1c8dec41689afbd91de40"
+        "affix_carrier_source": "numeric:cc0b1096bbb79bf60989fbced85010b7a87823de20a1c8dec41689afbd91de40",
+        "reward_pack_source": "344f79c2af4f75487584e0852832b273aaf8761657954e99e4ae751a2b34fd78"
     },
     {
         "affixes": [
@@ -91875,10 +91875,10 @@
             }
         ],
         "name": "Signet of the Shining Sun",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6d778050b5d52d605ed42dd4eadc9d31a66a16034c8c0cba122ee86dbb1380e7"
+        "url_source": "wiki_receipt_path:6d778050b5d52d605ed42dd4eadc9d31a66a16034c8c0cba122ee86dbb1380e7",
+        "reward_pack_source": "ad8c1ff5093c79c06067d6e83d8ef20edd3b5d94a718ff92fb91511a913768a5"
     },
     {
         "affixes": [],
@@ -95136,12 +95136,12 @@
     {
         "affixes": [],
         "name": "Star of Day",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "affix_carrier_source": "numeric:133db587f162aed2997810213954225c96aa61850bf0f27f61eb389a275ee592",
         "url_source": "wiki_receipt_path:394b19a63fe63d5524b81306ee73651628231245ba9ccea8f28f5b62fa6743ec",
-        "ordered_roll_source": "1fa78e1ff41618aa3b663b6b22936d600456442cc9158f02f953f32bb977d102"
+        "ordered_roll_source": "1fa78e1ff41618aa3b663b6b22936d600456442cc9158f02f953f32bb977d102",
+        "reward_pack_source": "6cba471b24c4b22a81381df648cdbb3961311ebbc9e5e508d380cd994bf2a7ea"
     },
     {
         "affixes": [],
@@ -95673,7 +95673,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "Stolen Signet of ir'Wynarn",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -95681,7 +95680,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1597e3477ed58a0249f444f441791019136cb666e143816dde5c3e40220d5cd3",
-        "affix_carrier_source": "numeric:47cf24e67bfed045f6ae1fe9933dd2ae247fd09c780cd97992a0ee7e6ca912cc"
+        "affix_carrier_source": "numeric:47cf24e67bfed045f6ae1fe9933dd2ae247fd09c780cd97992a0ee7e6ca912cc",
+        "reward_pack_source": "a20a1c20e1341d2c8428b9ba9051f8730efdb4eeea5de77971e5396d7c741a5e"
     },
     {
         "affixes": [],
@@ -96130,11 +96130,11 @@
     {
         "affixes": [],
         "name": "Stout Oak Walking Stick",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d199fae4bcf50272287618d8276f1f87b51ef4af41f93c348fc77764c0e40de0",
-        "affix_carrier_source": "numeric:6b802522dfe8eb42d1f3ccd20af24c1b916920ea1d160d25ca53a75cc03cfc58"
+        "affix_carrier_source": "numeric:6b802522dfe8eb42d1f3ccd20af24c1b916920ea1d160d25ca53a75cc03cfc58",
+        "reward_pack_source": "ab873a4c1554e69f5b4048b729b88e42ec456617c6d7798aee67016e74240875"
     },
     {
         "affixes": [
@@ -97369,10 +97369,10 @@
             }
         ],
         "name": "Symbol of the Shining Sun",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5cfe6840ded0b5be93c71c45eff93189edaff04fb76a6fd2ce8cc37fe5ce30ee"
+        "url_source": "wiki_receipt_path:5cfe6840ded0b5be93c71c45eff93189edaff04fb76a6fd2ce8cc37fe5ce30ee",
+        "reward_pack_source": "d79066a4d8dd650d60389d48441b526e1efda4ad6c7c4465f043ca17d640fd61"
     },
     {
         "affixes": [],
@@ -102007,7 +102007,6 @@
         "affixes": [],
         "artifact_source": "wiki",
         "name": "The Zarash'ak Ward",
-        "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
@@ -102015,7 +102014,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a664e543b946fac5a2a9115535fe66c079c099ee204b03a8edf4ca359fe070d6",
-        "affix_carrier_source": "numeric:518bbc0b1d65b7445896cd70f480a978bcaabb42364b0f33217d8ef5ac2fc742"
+        "affix_carrier_source": "numeric:518bbc0b1d65b7445896cd70f480a978bcaabb42364b0f33217d8ef5ac2fc742",
+        "reward_pack_source": "c9bd821a779317f2259c11a73bd283a2c452a4eea3e44e6ccf890809aefb2492"
     },
     {
         "affix_carrier_source": "3c3c33c5690542e456877d4572332b7bbd84ede56e52be05239c0d5ff74741b8",
@@ -105159,10 +105159,10 @@
             }
         ],
         "name": "Vestments of the Sun Soul",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "reward_pack_source": "2ab466d1c99f49ab58d2e10a870d359529a24209449614869d9bb0f161c7c2d8"
     },
     {
         "affixes": [
@@ -105903,10 +105903,10 @@
             }
         ],
         "name": "War Wizard's Amulet",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:da78490a79ea6034493e4a964d0de88c3ffb8e67e751dbf81e087ea0562682cd"
+        "url_source": "wiki_receipt_path:da78490a79ea6034493e4a964d0de88c3ffb8e67e751dbf81e087ea0562682cd",
+        "reward_pack_source": "4919e12c52c3bb1e0892ef7ef589686ac76eea5c95af00d11afd98142a943b51"
     },
     {
         "affixes": [
@@ -105932,10 +105932,10 @@
             }
         ],
         "name": "War Wizard's Bracers",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "reward_pack_source": "c99f6f44fee2505d0700fc57db7f046ace457071994caffdbae898c77c0355d0"
     },
     {
         "affixes": [
@@ -105966,10 +105966,10 @@
             }
         ],
         "name": "War Wizard's Robes",
-        "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fe019f0c0a42ba04503d706735d4b185714e7340eb8e477b4d3107e93288c789"
+        "url_source": "wiki_receipt_path:fe019f0c0a42ba04503d706735d4b185714e7340eb8e477b4d3107e93288c789",
+        "reward_pack_source": "8b087b9311d78f21715eb457a56a6305c623d651060ae1e29d24adad32b87952"
     },
     {
         "affixes": [],

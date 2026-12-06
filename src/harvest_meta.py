@@ -368,6 +368,24 @@ def _exception_structure(name, owner, receipt, shard):
     raise ValueError(f"{name}: unsupported item equipment category")
 
 
+def _reward_pack(item, record, receipts):
+    """Resolve the historic single-pack field for two documented reward systems."""
+    row = receipts.get(item["name"], {})
+    digest = hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest()
+    if (item["reward_pack_source"] != digest or "pack" in item or not row
+            or item.get("url") != row["path"]
+            or any(item.get(key) != row[key] for key in ("ml", "type", "slot"))
+            or record.get("revid") != row["metadata_revision"]
+            or record.get("quests") != [row["location"]]):
+        raise ValueError(f"{item['name']}: invalid reward pack receipt")
+    if row["group"] == "Sharn artifacts" and row["ml"] == 29 and item.get("quests") == ["Sharn quests"]:
+        return "Masterminds of Sharn"
+    if row["location"] == "Eveningstar" and row["ml"] == 20 and row.get("commendations") in (5, 10, 15):
+        # One supported currency route, retained for single-field export compatibility.
+        return "Menace of the Underdark"
+    raise ValueError(f"{item['name']}: unsupported reward pack route")
+
+
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     rune_arm_hosts = None
@@ -382,13 +400,14 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     random_memberships = None
     named_essence = None
     named_slavers = None
+    reward_packs = None
     purpose_hosts = None
     lgs_blanks = None
     retained_paths = None
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "ordered_roll_source", "staff_insert_source", "ability_roll_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("reward_pack_source", "structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "ordered_roll_source", "staff_insert_source", "ability_roll_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -695,6 +714,16 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 shard = load()
             item = dict(item, crafting=blank_crafting_labels(item, shard["records"].get(item["name"], {})))
             del item["slavers_blank_source"]
+        if "reward_pack_source" in item:
+            if shard is None:
+                shard = load()
+            if reward_packs is None:
+                path = os.path.join(os.path.dirname(SHARD_PATH), "reward_pack_hosts.json")
+                with open(path, encoding="utf-8") as stream:
+                    reward_packs = json.load(stream)
+            pack = _reward_pack(item, shard["records"].get(item["name"], {}), reward_packs)
+            item = dict(item, pack=pack)
+            del item["reward_pack_source"]
         yield dict(sorted(item.items()))
 
 

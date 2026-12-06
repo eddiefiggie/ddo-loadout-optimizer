@@ -92,7 +92,8 @@ def test_item_link_and_pack_require_both_independent_sources():
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3816 and all("pack" not in r for r in packs)
     assert not any("url" in r for r in raw)
-    assert sum("pack" in r for r in raw) == 30
+    assert sum("reward_pack_source" in r for r in raw) == 30
+    assert all("pack" not in r for r in raw)
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
     receipt = shard["records"][item["name"]]
@@ -1572,3 +1573,26 @@ def test_dread_pack_requires_the_exact_accessory_item_and_location():
             except ValueError:
                 continue
             raise AssertionError(f"accepted wrong {field} on {name}")
+
+
+def test_reward_pack_receipts_reject_drift():
+    from unittest import TestCase
+    raises = TestCase().assertRaises
+    receipts = json.loads(Path("data/seed/compendium/reward_pack_hosts.json").read_text())
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    shard = HM.load()
+    for host in (r for r in raw if "reward_pack_source" in r):
+        item = next(HM.resolve_structure([host], shard))
+        item.pop("pack")
+        item["reward_pack_source"] = host["reward_pack_source"]
+        name = item["name"]
+        record = shard["records"][name]
+        for patch in ({"ml": -1}, {"url": ""}, {"type": ""}, {"slot": ""}, {"pack": ""}):
+            with raises(ValueError):
+                HM._reward_pack(dict(item, **patch), record, receipts)
+        for key in receipts[name]:
+            altered = dict(receipts[name], **{key: None})
+            with raises(ValueError):
+                HM._reward_pack(item, record, {name: altered})
+        with raises(ValueError):
+            HM._reward_pack(item, dict(record, revid=0), receipts)
