@@ -504,6 +504,7 @@
     "Disciples of Shar": {
       "kind": "pack-quest",
       "pack": "Free to Play",
+      "revision": 715570,
       "via": "`Free to Play quests` category"
     },
     "Down You Go": {
@@ -579,6 +580,7 @@
     "Escape Plan": {
       "kind": "pack-quest",
       "pack": "Free to Play",
+      "revision": 715572,
       "via": "`Free to Play quests` category"
     },
     "Essence Crafting Tutorial": {
@@ -965,6 +967,7 @@
     "Legendary Hound of Xoriat": {
       "kind": "pack-quest",
       "pack": "Free to Play",
+      "revision": 715935,
       "via": "`Free to Play quests` category"
     },
     "Legendary Lord of Blades": {
@@ -2588,6 +2591,7 @@
     "Viktranium Experiment crafting": {
       "kind": "pack-quest",
       "pack": "The Chill of Ravenloft",
+      "revision": 720728,
       "via": "`Adpack` template on the page (the page IS in that pack)"
     },
     "Violent Delights": {

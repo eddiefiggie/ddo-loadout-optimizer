@@ -19,6 +19,16 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     def digest(records):
         return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
 
+    assert digest(restored) == "797821a5e206697120f60fbcfca7d1d8e07189c1f843438bfe2bf291069bdb3f"
+    import csv
+    with Path("docs/wiki-evidence/december-6-pack-corrections.csv").open(newline="") as stream:
+        corrections = list(csv.DictReader(stream))
+    assert len({row["index"] for row in corrections}) == len(corrections) == 155
+    for row in corrections:
+        item = restored[int(row["index"])]
+        assert [item[k] for k in ("url", "ml", "type", "slot", "pack", "quests")] == [
+            row["path"], int(row["ml"]), row["type"], row["slot"], row["pack"], [row["source"]]]
+        item["pack"] = row["previous_pack"]
     assert digest(restored) == "3e47f48401b17db470dc8abd4437f2606b90f79ea6a71bda1c40c6502520cd5c"
     # Undo only the reviewed levels at their original positions.
     for index, name, ml in (
@@ -73,9 +83,9 @@ def test_item_link_and_pack_require_both_independent_sources():
     links = [r for r in raw if r.get("url_source") == "wiki_item_revision"]
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
-    assert len(packs) == 3655 and all("pack" not in r for r in packs)
+    assert len(packs) == 3810 and all("pack" not in r for r in packs)
     assert not any("url" in r for r in raw)
-    assert sum("pack" in r for r in raw) == 195
+    assert sum("pack" in r for r in raw) == 40
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
     receipt = shard["records"][item["name"]]
@@ -1513,3 +1523,28 @@ def test_lore_category_ranks_match_the_exact_ordered_item_receipt():
         except ValueError:
             continue
         assert signature != original["affix_carrier_source"]
+
+
+def test_reviewed_pack_access_rejects_wrong_pack_revision_host_or_quest():
+    from src import adventure_packs
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("pack_source", "").startswith("wiki_access:")]
+    assert len(owners) == 155
+    host = next(r for r in owners if r["name"] == "Celestial Oak")
+    quest = "Legendary Hound of Xoriat"
+    real = adventure_packs.load()[quest]
+    for item, mapping in [
+            (host, {quest: dict(real, revision=714899)}),
+            (host, {quest: dict(real, pack="The Vale of Twilight")}),
+            (host, {"Legendary Tempest's Spine": real}),
+            (dict(host, name="Terminus"), {quest: real}),
+            (dict(host, pack="The Vale of Twilight"), {quest: real})]:
+        try:
+            list(HM.resolve_quest_sources([item], pack_mapping=mapping))
+        except ValueError:
+            continue
+        raise AssertionError("accepted inconsistent pack access evidence")
+    for r in raw:
+        if r.get("pack") == "Lamordia":
+            assert r["name"] in {"Cataclysmic " + s for s in
+                                 ("Buckler", "Small Shield", "Large Shield", "Tower Shield")}

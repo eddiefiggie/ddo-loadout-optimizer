@@ -724,6 +724,28 @@ _PACK_ACCESS_REVISIONS = {
 }
 
 
+_REVIEWED_PACK_ACCESS = {
+    "Legendary Hound of Xoriat": (715935, "Free to Play"),
+    "Escape Plan": (715572, "Free to Play"),
+    "Disciples of Shar": (715570, "Free to Play"),
+    "Viktranium Experiment crafting": (720728, "The Chill of Ravenloft"),
+}
+
+
+def reviewed_pack_owner(name, receipt, quests, entries):
+    if len(quests) != 1 or quests[0] not in _REVIEWED_PACK_ACCESS or len(entries) != 1:
+        raise ValueError(f"{name}: missing reviewed access source")
+    quest = quests[0]
+    revision, pack = _REVIEWED_PACK_ACCESS[quest]
+    entry = entries[0]
+    if (entry.get("revision") != revision or entry.get("kind") != "pack-quest"
+            or entry.get("pack") != pack):
+        raise ValueError(f"{name}: changed reviewed access source")
+    fields = [name, receipt["revid"], quest, revision, pack]
+    digest = hashlib.sha256(json.dumps(fields, separators=(",", ":")).encode()).hexdigest()
+    return "wiki_access:" + digest
+
+
 def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
     """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
     records = None if shard is None else shard["records"]
@@ -754,7 +776,11 @@ def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
                 raise ValueError(f"{item['name']}: incomplete or conflicting quest-to-pack evidence")
             pack = packs.pop()
             owner = resolved.pop("pack_source")
-            if owner == "wiki_quests":
+            if isinstance(owner, str) and owner.startswith("wiki_access:"):
+                if owner != reviewed_pack_owner(item["name"], receipt, quests, entries):
+                    raise ValueError(f"{item['name']}: changed host access receipt")
+                resolved["pack"] = pack
+            elif owner == "wiki_quests":
                 resolved["pack"] = pack
             elif (pack in _PACK_EXPORT_NAMES and owner == "wiki_quests_export:" + pack
                   and all(entry.get("kind") == "pack-quest" for entry in entries)):
