@@ -307,3 +307,39 @@ def test_socket_export_policy_rejects_malformed_data_rows():
             except ValueError:
                 continue
             raise AssertionError(f"Accepted malformed socket export row: {row!r}")
+
+
+def test_conditional_socket_receipts_bind_exact_variants_and_preserve_export_order():
+    from src.acquisition_origins import SOCKET_RECEIPTS, serialized_socket_labels
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    assert not any(label.endswith(" Augment Slot") for row in raw for label in row.get("crafting", []))
+    records = HM.load()["records"]
+    hosts = [r for r in raw if r.get("socket_source") in ("wiki_mythic", "wiki_origin_union")]
+    assert len(hosts) == len(SOCKET_RECEIPTS) == 4
+    for source in hosts:
+        item = next(HM.resolve_structure([source]))
+        expected = item.pop("crafting")
+        item["socket_source"] = source["socket_source"]
+        receipt = SOCKET_RECEIPTS[item["name"]]
+        metadata = records[item["name"]]
+        assert serialized_socket_labels(item, metadata) == expected
+        if receipt.condition == "mythic":
+            assert receipt.colors_for("ordinary") == ("Green",)
+            extra = "Colorless" if item["ml"] == 24 else "Yellow"
+            assert receipt.colors_for("mythic") == ("Green", extra)
+        else:
+            common = ("Yellow",) if item["ml"] == 23 else ()
+            assert receipt.colors_for("End chest") == common
+            assert receipt.colors_for("Chain end reward") == common + ("Colorless",)
+        other = "wiki_origin_union" if source["socket_source"] == "wiki_mythic" else "wiki_mythic"
+        for change, evidence in [({}, {}), ({}, dict(metadata, revid=1)),
+                                 ({"socket_source": other}, metadata), ({"ml": 1}, metadata),
+                                 ({"slot": "Ring"}, metadata), ({"type": "Hand items"}, metadata),
+                                 ({"url": item["url"] + "_other"}, metadata),
+                                 ({"name": "Unverified"}, metadata), ({"crafting": expected}, metadata)]:
+            try:
+                serialized_socket_labels(dict(item, **change), evidence)
+            except ValueError:
+                continue
+            raise AssertionError(f"Accepted mismatched conditional socket evidence for {item['name']}")

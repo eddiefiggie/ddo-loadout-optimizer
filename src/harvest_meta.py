@@ -328,7 +328,13 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             del item["artifact_source"]
         if "socket_source" in item:
             key = (item["url"], item["name"], item["ml"], item["type"], item["slot"])
-            if item["socket_source"] == "wiki_tail":
+            if item["socket_source"] in ("wiki_mythic", "wiki_origin_union"):
+                from src.acquisition_origins import serialized_socket_labels
+                if shard is None:
+                    shard = load()
+                labels = serialized_socket_labels(item, shard["records"].get(item["name"], {}))
+                item = dict(item, crafting=labels)
+            elif item["socket_source"] == "wiki_tail":
                 if socket_tails is None:
                     socket_tails = fixed_host_sockets("owned socket tail")
                 prefix = item.get("crafting")

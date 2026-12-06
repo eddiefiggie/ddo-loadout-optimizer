@@ -29994,13 +29994,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_mythic",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_24)"
     },
@@ -30012,13 +30009,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_mythic",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_25)"
     },
@@ -84642,12 +84636,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Jeweled Cloak (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweled_Cloak_(level_12)"
     },
@@ -84718,13 +84710,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Jeweled Cloak (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweled_Cloak_(level_23)"
     },
