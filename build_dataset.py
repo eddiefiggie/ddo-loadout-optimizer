@@ -929,6 +929,7 @@ def build() -> dict:
     # `from` no longer matches upstream rather than pinning a stale number.
     _value_corrections = value_corrections_mod.load(VALUE_CORRECTIONS_PATH)
     _value_coverage = value_corrections_mod.apply(planner_records, _value_corrections)
+    value_corrections_mod.correct_legendary_madness(planner_records)
     # #227 — wiki-sourced NAME corrections. gear-planner stores some enchantments
     # under a shortened name (`Ki` for the wiki's `Enhanced Ki`). Rename here, before
     # variant expansion and before rankable_affixes, so the corrected name reaches the
