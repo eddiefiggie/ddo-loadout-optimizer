@@ -1289,3 +1289,25 @@ def test_fixed_raid_markers_bind_both_revisions_and_preserve_duplicate_and_litan
         except ValueError:
             continue
         raise AssertionError(f"incorrect fixed raid marker accepted for {change}")
+
+
+def test_membership_receipts_preserve_order_and_reject_stale_or_duplicate_carriers():
+    from src.random_membership_hosts import host_receipts, restore_markers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "random_membership_source" in r]
+    assert len(owned) == 4 and all("crafting" not in r for r in owned)
+    hosts = host_receipts()
+    for r, item in zip(owned, HM.resolve_structure(owned)):
+        entry = hosts[item["url"]]
+        labels = item["crafting"]
+        assert labels[3:3 + len(entry[1])] == list(entry[1])
+        meta = HM.load()["records"][item["name"]]
+        probe = dict(item, random_membership_source=r["random_membership_source"])
+        del probe["crafting"]
+        for change, m in (({"random_membership_source": ""}, meta), ({"crafting": []}, meta),
+                          ({"slot": "other"}, meta), ({}, dict(meta, revid=0))):
+            try:
+                restore_markers(dict(probe, **change), hosts, m)
+            except ValueError:
+                continue
+            raise AssertionError(f"invalid random membership receipt accepted for {change}")

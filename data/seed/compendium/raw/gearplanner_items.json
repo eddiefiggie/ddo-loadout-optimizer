@@ -27494,11 +27494,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:849f0ac03de1d74bd39161f6655359468497d53f041d1aa74bdef2d1d5a546cc",
-        "crafting": [
-            "Random set 1 (from Epic Vault of Night or Epic Red Fens)",
-            "Random set 2 (from Epic Chronoscope or Epic Sands of Menechtarun)"
-        ],
-        "named_essence_source": "2e1c0a32c3fa9dc0d23673a311eb6c69af66d4a762852fb48d07556f549ede15"
+        "named_essence_source": "2e1c0a32c3fa9dc0d23673a311eb6c69af66d4a762852fb48d07556f549ede15",
+        "random_membership_source": "f71c0511d89534ecbb96413c250a0b7e5ec98a4d370d6515adc62dad32c182a0"
     },
     {
         "affixes": [],
@@ -37509,11 +37506,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1893d44123a3e031d9131b8c70dca77f14764c16f2c7e4d14a28f055ba254035",
-        "crafting": [
-            "Random set 1 (from Red Fens or Vault of Night)",
-            "Random set 2 (from Chronoscope or Sands of Menechtarun)"
-        ],
-        "named_essence_source": "a0c6801824952a28a8755124b0d88d6e61c2d06d19a0f2948e5cde777fbe5d89"
+        "named_essence_source": "a0c6801824952a28a8755124b0d88d6e61c2d06d19a0f2948e5cde777fbe5d89",
+        "random_membership_source": "d09be8ef2b654bd6e4e68fe2f751b8fdd00dfbd104086d719c9ad40ce985cbfb"
     },
     {
         "affixes": [],
@@ -57789,11 +57783,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:424582513a1a1a66aa1bfe482dc76b6492e2be27bcc4b9be938f9a27246640af",
-        "crafting": [
-            "Random set 1 (Legendary Vault of Night or Legendary Red Fens)",
-            "Random set 2 (Legendary Chronoscope or Legendary Sands of Menechtarun)"
-        ],
-        "named_essence_source": "2f7d525baa21cc96cf8134c02d334c48014ffeb30fe444524a7a0b9eaeac1b25"
+        "named_essence_source": "2f7d525baa21cc96cf8134c02d334c48014ffeb30fe444524a7a0b9eaeac1b25",
+        "random_membership_source": "607d186559c0e5c9c1d7c7e6a15fc3e9e8016a420d695937abd0828abed8c460"
     },
     {
         "affixes": [],
@@ -78020,10 +78011,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2015d58593e3cf51335d60310b3366c2e761668cfe420986092dce61ec477f66",
-        "crafting": [
-            "One of the following sets, at random"
-        ],
-        "named_essence_source": "9075714a1cb59332c988c8a001985ee521a26aa05d66cc7bdf7debc1dd03460a"
+        "named_essence_source": "9075714a1cb59332c988c8a001985ee521a26aa05d66cc7bdf7debc1dd03460a",
+        "random_membership_source": "e67758736594901ca29f5e7851f49a740f05cc4542055ec71e789d536864e79f"
     },
     {
         "affixes": [],
