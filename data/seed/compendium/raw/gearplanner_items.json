@@ -100,7 +100,7 @@
         "name": "+1 Starter Greatsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Greatsword"
+        "url_source": "wiki_receipt_path:d70ad73a5d688c76ef40f791861c8e2c5ac6d6c09cecd905038e92993abac5ec"
     },
     {
         "affixes": [
@@ -208,7 +208,7 @@
         "name": "+1 Starter Kama",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Kama"
+        "url_source": "wiki_receipt_path:c07517b0e710ac7cdffe58fc8a0cbe1338d365ae080bbf625dafd31dd25ec2fa"
     },
     {
         "affixes": [
@@ -5286,7 +5286,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belashyrra%27s_Cleansed_Scepter"
+        "url_source": "wiki_receipt_path:e9f7789eae25a495e6dfe92bbb7e895be683ce87253d4a605618b10f528d3671"
     },
     {
         "affixes": [],
@@ -10058,29 +10058,29 @@
         "name": "Calomel Falchion (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Calomel_Falchion_(level_12)"
+        "url_source": "wiki_receipt_path:470bb317be52a57bbb3430f565fec77c37a6e165676ce367b9243d9be705918c"
     },
     {
         "affixes": [],
         "name": "Calomel Falchion (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Calomel_Falchion_(level_16)"
+        "url_source": "wiki_receipt_path:5d6ce949bed0cf4ac48d147d0376c15ae02195ff8039a933f99e87e65fd5b894"
     },
     {
         "affixes": [],
         "name": "Calomel Falchion (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Calomel_Falchion_(level_4)",
-        "affix_carrier_source": "numeric:8e3fce01bf86c61c5dbd86dbf072e58bc7861084d4ba05273203679cb8b7c6b4"
+        "affix_carrier_source": "numeric:8e3fce01bf86c61c5dbd86dbf072e58bc7861084d4ba05273203679cb8b7c6b4",
+        "url_source": "wiki_receipt_path:404f65d81a67f02a90e0f16e5d098660b26cb04eaa7fb29f10cb27041a16098e"
     },
     {
         "affixes": [],
         "name": "Calomel Falchion (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Calomel_Falchion_(level_8)"
+        "url_source": "wiki_receipt_path:d3e8a02110bb08a769209666ede76b2381c53174a0afc773f7a8c0d047273f51"
     },
     {
         "affixes": [],
@@ -36548,7 +36548,7 @@
         "name": "Forgeblade",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Forgeblade"
+        "url_source": "wiki_receipt_path:be4086ce55fe913b2f9f2eaa596f2a0611c8834601d78018357c4082e019425f"
     },
     {
         "affixes": [],
@@ -43695,8 +43695,8 @@
         "name": "Illusionist's Focus",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Illusionist%27s_Focus",
-        "affix_carrier_source": "numeric:9a480855a9e5e4017b89713d4b70aba95172a880a30205915bcdb01bc31fc97b"
+        "affix_carrier_source": "numeric:9a480855a9e5e4017b89713d4b70aba95172a880a30205915bcdb01bc31fc97b",
+        "url_source": "wiki_receipt_path:c075a02ca3aee0d23d655b55950b738427c66e77b6cef3975f74edef6acfea07"
     },
     {
         "affixes": [
@@ -43787,7 +43787,7 @@
         "name": "Implement of Stone Magic",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Implement_of_Stone_Magic"
+        "url_source": "wiki_receipt_path:d84c96fecf0c1448efe3f35244ac391e993c2c90045f9f2a7e8d93cdb3d903ec"
     },
     {
         "affixes": [
@@ -77560,29 +77560,29 @@
         "name": "Mournlode Maul (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Maul_(level_12)"
+        "url_source": "wiki_receipt_path:9b1910a31459f604aa83cf249fec9590132d41a0c06fc3fddb2eb05cbb0d68fa"
     },
     {
         "affixes": [],
         "name": "Mournlode Maul (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Maul_(level_16)"
+        "url_source": "wiki_receipt_path:dcc8377b16c156c85f54f81cb1b9b1dfca44da3d20f36b29578547c686632236"
     },
     {
         "affixes": [],
         "name": "Mournlode Maul (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Maul_(level_4)",
-        "affix_carrier_source": "numeric:e2b9b77695e71189f8d4d104affbf8555152d22a96981af62560e74d09d7fb53"
+        "affix_carrier_source": "numeric:e2b9b77695e71189f8d4d104affbf8555152d22a96981af62560e74d09d7fb53",
+        "url_source": "wiki_receipt_path:d350627aa4a55b7a3b4ec3a2f8b77484e4d2365b562b4c3453abd98cda7449a0"
     },
     {
         "affixes": [],
         "name": "Mournlode Maul (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Maul_(level_8)"
+        "url_source": "wiki_receipt_path:bb70b07e159f5a65a4673006fb18ccaaf0b392adfbeffa6501cb3150ec878795"
     },
     {
         "affixes": [],
@@ -78725,7 +78725,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Kama"
+        "url_source": "wiki_receipt_path:88c52e5af9778e7d3cfddf3d24cbe457a2fb6a995664a9041bfc73bc84f31244"
     },
     {
         "affixes": [],
@@ -82071,24 +82071,24 @@
         "name": "Pick of Endless Light (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pick_of_Endless_Light_(level_12)",
-        "affix_carrier_source": "numeric:142b3c9464cf5301a326192513b07fc8b4f2a5f8db30bcd199a5d6dbdee40650"
+        "affix_carrier_source": "numeric:142b3c9464cf5301a326192513b07fc8b4f2a5f8db30bcd199a5d6dbdee40650",
+        "url_source": "wiki_receipt_path:d5a72a42e8de914c2385e630b4ecc52cc607642c1fe909ad3d57059ca75b4e49"
     },
     {
         "affixes": [],
         "name": "Pick of Endless Light (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pick_of_Endless_Light_(level_16)",
-        "affix_carrier_source": "numeric:b8570bfaf2a1777a733600250033a0a65697cf09d2177b0da17eda4bdbd5160e"
+        "affix_carrier_source": "numeric:b8570bfaf2a1777a733600250033a0a65697cf09d2177b0da17eda4bdbd5160e",
+        "url_source": "wiki_receipt_path:65e2c989602f7f13d04a20712f30c4b29e09ac5735439bc360fecd4582d159ec"
     },
     {
         "affixes": [],
         "name": "Pick of Endless Light (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pick_of_Endless_Light_(level_20)",
-        "affix_carrier_source": "numeric:1d48baabf95ac7fd284810119e65fd8b82b133344e6b862b4d9e39b16cb02425"
+        "affix_carrier_source": "numeric:1d48baabf95ac7fd284810119e65fd8b82b133344e6b862b4d9e39b16cb02425",
+        "url_source": "wiki_receipt_path:ddb10ba851fff3d39140faed5f1572897bc414b99f0ecaf6c87b83bf2ce1d796"
     },
     {
         "affixes": [],
@@ -97507,8 +97507,8 @@
         "name": "Stoneworker's Hammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stoneworker%27s_Hammer",
-        "affix_carrier_source": "numeric:fd33ae2132ff216f5c5c98110144846f5072ac9baa33707f725514ccba64e8d3"
+        "affix_carrier_source": "numeric:fd33ae2132ff216f5c5c98110144846f5072ac9baa33707f725514ccba64e8d3",
+        "url_source": "wiki_receipt_path:0d1b2bceca8d46873c8763fc2073b69e44cdbb9018e47f1400449c8f4b42880b"
     },
     {
         "affixes": [],

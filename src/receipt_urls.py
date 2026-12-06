@@ -70,7 +70,9 @@ def receipt_paths(directory, metadata):
             add("fixed_host_sockets", row, row["category"], row["slot"], row["source_kind"], row["revision"])
     weapon_revisions = {"Dwarven War Axes": "671067", "Bastard Swords": "670917",
                         "Daggers": "671053", "Handwraps": "670930", "Long Swords": "671061",
-                        "Rapiers": "670919"}
+                        "Rapiers": "670919", "Falchions": "671064", "Light Hammers": "670922",
+                        "Mauls": "670924", "Great Swords": "671062", "Light Picks": "670921",
+                        "Kamas": "670928"}
     for row in rows("weapon_category_url_rows"):
         category = row["category"]
         add("weapon_category_url_rows", row, category, "Weapon", "category", weapon_revisions[category])
