@@ -350,6 +350,49 @@ def _legacy_category_grant(row, source, position, grant):
     )
 
 
+def _verify_inserted_effect_coordinates(row, grants):
+    ml = row["ml"]
+    shield = row["type"] == "Large shields"
+    if shield and ml in (15, 16, 17, 22, 23, 24):
+        name = f"Wall of Wood (level {ml})"
+        slot = "Offhand"
+        bash = f"Shield Bashing +{10 if ml < 20 else 20}%"
+        filename = "shield_bashing.csv"
+        expected = dict(position="2", printed_label=bash, tooltip_type="Enhancement",
+                        revision=str(row["category_revision"]))
+        anchor, literal = 2, bash
+        exported, printed = [2, 3, 4], [3, 4, 5]
+        amp = "Exceptional" if ml in (15, 16) else "Equipment" if ml in (17, 22) else "Competence"
+        channels = [("Armor Class", "Natural"), ("Healing Amplification", amp),
+                    ("Positive Spell Power", "Equipment")]
+    elif row["type"] in ("Docents", "Cloth armor") and ml in (28, 32, 36):
+        kind = "Docent" if row["type"] == "Docents" else "Robe"
+        name = f"{'Epic' if ml == 28 else 'Legendary'} {kind} of Shadow (level {ml})"
+        slot = "Armor"
+        filename = "fixed_activated_effects.csv"
+        expected = dict(effect="Nightshield clicky", printed="Nightshield", position="0",
+                        uses_per_day="5", copies="1", bonus_type="Bool", slot=slot,
+                        item_revision=str(row["item_revision"]))
+        anchor, literal = 0, "Nightshield — 5 Charges"
+        exported, printed = [0, 1], [1, 2]
+        channels = [("Negative Spell Power", "Equipment"), ("Negative Lore", "Equipment")]
+    else:
+        raise ValueError("Unsupported inserted effect coordinates")
+    if (row["name"] != name or row["url"] != "/page/Item:" + name.replace(" ", "_")
+            or row["slot"] != slot or row["positions"] != exported
+            or row["printed_positions"] != printed or len(grants) <= exported[-1]
+            or len(row["lines"]) <= printed[-1] or row["lines"][anchor] != literal
+            or row["lines"].count(literal) != 1
+            or [tuple(grants[i][:2]) for i in exported] != channels):
+        raise ValueError(f"{name}: inserted effect identity, channel or coordinates changed")
+    with SHARD.with_name(filename).open(newline="") as stream:
+        matches = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+    expected.update(catalog_name=name, category=row["type"], ml=str(ml))
+    if len(matches) != 1 or any(matches[0][k] != v for k, v in expected.items()):
+        raise ValueError(f"{name}: missing or conflicting inserted effect receipt")
+    return printed
+
+
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
     revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369,
@@ -376,13 +419,18 @@ def ordered_numeric_carrier(item, receipt, row):
     offset = int(first is not None)
     output = list(tail)
     printed = _verify_rune_coordinates(row) if row["type"] == "Rune Arms" else positions
+    if row["type"] != "Rune Arms" and "printed_positions" in row:
+        printed = _verify_inserted_effect_coordinates(row, grants)
     for i, source in zip(positions, printed, strict=True):
         if type(i) is not int or not offset <= i < len(grants) or source >= len(lines) or i-offset > len(output):
             raise ValueError(f"{name}: numeric position out of range")
         stat, bonus, value = grants[i]
+        wall_equipment_amp = (row["type"] == "Large shields" and "printed_positions" in row
+                              and (source, i) == (4, 3) and lines[source] == "Equipment Healing Amplification +40"
+                              and grants[i] == ["Healing Amplification", "Equipment", 40])
         if (lines.count(lines[source]) != 1 or sum(g[0] == stat for g in grants) != 1
                 or any(a.get("name") == stat for a in tail) or not (printed_numeric_matches(lines[source], grants[i])
-                        or _legacy_category_grant(row, source, i, grants[i]))):
+                        or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     first_token = None

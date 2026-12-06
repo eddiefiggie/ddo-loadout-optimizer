@@ -24597,16 +24597,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "139"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "20"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -24620,7 +24610,8 @@
         "name": "Epic Docent of Shadow (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:e7e8d1cbe570569b35748906257f7188ddfafbb36ab92ea936f2da827480eabc"
     },
     {
         "affixes": [],
@@ -28336,16 +28327,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "139"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "20"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -28359,7 +28340,8 @@
         "name": "Epic Robe of Shadow (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:e0afdd712ae200c8e838d28ab930d99e5bff5fa38df42ddbe5313d4e995036bf"
     },
     {
         "affixes": [],
@@ -50440,16 +50422,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "153"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -50463,20 +50435,11 @@
         "name": "Legendary Docent of Shadow (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:1e4eb03e023f50c406574c766240f89092a4f5d97c98e562d7cc9f6fbd63f1a8"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "166"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -50491,7 +50454,8 @@
         "name": "Legendary Docent of Shadow (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:3807b7b0feaace25794c8ab86ced13372994dd873d3d49bef3c08a438c1e132a"
     },
     {
         "affixes": [],
@@ -61580,16 +61544,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "153"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -61603,20 +61557,11 @@
         "name": "Legendary Robe of Shadow (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:4b01cfd0ea6f7cdcff23c129361c5cc7a2151da76b033503a0e7f7f88c8afd7e"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "166"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -61631,7 +61576,8 @@
         "name": "Legendary Robe of Shadow (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:51704a6af9a804d972b67db35126260ce4d48e843e7bc3db69f80dab0ea6fdc1"
     },
     {
         "affixes": [],
@@ -100810,21 +100756,6 @@
                 "value": "+4"
             },
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "5"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Exceptional",
-                "value": "20"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
                 "name": "DR",
                 "type": "Slashing",
                 "value": "5"
@@ -100834,7 +100765,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:47fb56edb2bf3cd0513e926744de0666263b3e7a53e3d8b4908db9c6a4ef6a97"
+        "url_source": "wiki_receipt_path:47fb56edb2bf3cd0513e926744de0666263b3e7a53e3d8b4908db9c6a4ef6a97",
+        "affix_carrier_source": "partial:lines:97fa29b3bf9ccfe7f5c2a8e846531bdb2bc2441d3b93d06668250822c86f72b3"
     },
     {
         "affixes": [
@@ -100847,21 +100779,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "5"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Exceptional",
-                "value": "20"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "78"
             },
             {
                 "name": "DR",
@@ -100873,7 +100790,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:16404099489a329a682465a8b70071638052b82677662059f4cd3dfadb0187a3"
+        "url_source": "wiki_receipt_path:16404099489a329a682465a8b70071638052b82677662059f4cd3dfadb0187a3",
+        "affix_carrier_source": "partial:lines:da54f99ff5c1d18ec9402742b1f214ab6a15f961b61c011d29196a8997195721"
     },
     {
         "affixes": [
@@ -100888,21 +100806,6 @@
                 "value": "+5"
             },
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "5"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Equipment",
-                "value": "40"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
                 "name": "DR",
                 "type": "Slashing",
                 "value": "10"
@@ -100912,7 +100815,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:53af574dab409dd7ea663bdaeab38a58c74c370f3425da321ad0fc4bf157a1fd"
+        "url_source": "wiki_receipt_path:53af574dab409dd7ea663bdaeab38a58c74c370f3425da321ad0fc4bf157a1fd",
+        "affix_carrier_source": "partial:lines:2a667c01d0c770ad04381585e362e49879fc24c937bad642df232df35e2e4043"
     },
     {
         "affixes": [
@@ -100925,21 +100829,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Equipment",
-                "value": "40"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "102"
             },
             {
                 "name": "DR",
@@ -100951,7 +100840,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eba60624beb5b66f64d3aceeaaa3eec33903515662a6a93e0f38bf1b230cf0b1"
+        "url_source": "wiki_receipt_path:eba60624beb5b66f64d3aceeaaa3eec33903515662a6a93e0f38bf1b230cf0b1",
+        "affix_carrier_source": "partial:lines:e37b340fbc6d79932cf975c46d7cb338f3de72113dbe92b1b4dff4ea6ef2d701"
     },
     {
         "affixes": [
@@ -100966,21 +100856,6 @@
                 "value": "+6"
             },
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "60"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
                 "name": "DR",
                 "type": "Slashing",
                 "value": "10"
@@ -100990,7 +100865,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1481792ef4073fa064174b99c31fdee1855bdf8cfc65772319af12e57189ca97"
+        "url_source": "wiki_receipt_path:1481792ef4073fa064174b99c31fdee1855bdf8cfc65772319af12e57189ca97",
+        "affix_carrier_source": "partial:lines:2f333e952dbb7661f830193550e3a6cd744904a99856a8424d4471c43d1ddc10"
     },
     {
         "affixes": [
@@ -101005,21 +100881,6 @@
                 "value": "+7"
             },
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "60"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
                 "name": "DR",
                 "type": "Slashing",
                 "value": "15"
@@ -101029,7 +100890,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e2ad966ac7bc5d399dc14f52f02452acd21b0497dc55ede980a2b2a95f9c77da"
+        "url_source": "wiki_receipt_path:e2ad966ac7bc5d399dc14f52f02452acd21b0497dc55ede980a2b2a95f9c77da",
+        "affix_carrier_source": "partial:lines:94824d81e3d363d34cea880ae51759c0b108820c6e2fa173a47d92b965706b82"
     },
     {
         "affixes": [

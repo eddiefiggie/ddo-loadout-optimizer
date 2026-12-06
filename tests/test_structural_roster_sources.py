@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4974
+    assert sum(len(r["affixes"]) for r in rows) == 4944
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 228 and sum(len(row["positions"]) for row in hosts.values()) == 570
+    assert len(hosts) == 240 and sum(len(row["positions"]) for row in hosts.values()) == 600
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1880,6 +1880,44 @@ def test_held_upgrade_tiers_speed_and_shifted_nightshield_grants():
     rows = carriers.ordered_numeric_hosts()
     for level in (20, 24):
         assert f"Epic Ornamented Dagger (legacy) (level {level})" not in rows
-    assert "Epic Docent of Shadow (level 28)" not in rows
+    assert rows["Epic Docent of Shadow (level 28)"]["positions"] == [0, 1]
     assert 2 not in rows["Steel-Toed Steps"]["positions"]
     assert 0 not in rows["Official Kobold Union Buckle"]["positions"]
+
+
+def test_inserted_effect_coordinates_reject_changed_or_duplicate_evidence():
+    from unittest import TestCase
+    from copy import deepcopy
+    from src import wiki_affix_carriers as c
+    hosts = c.ordered_numeric_hosts()
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, anchor, wrong in (
+        ("Wall of Wood (level 17)", 2, "Shield Bashing +20%"),
+        ("Epic Docent of Shadow (level 28)", 0, "Nightshield — 1 Charges"),
+    ):
+        row, receipt = hosts[name], receipts[name]
+        first = row["positions"][0]
+        for field, value in (("url", "/page/Item:Other"), ("slot", "Weapon"),
+                             ("positions", [first, first]), ("printed_positions", row["positions"])):
+            with TestCase().assertRaises(ValueError):
+                c.ordered_numeric_carrier(raw[name], receipt, dict(row, **{field: value}))
+        for lines in (row["lines"] + [row["lines"][anchor]],
+                      row["lines"][:anchor] + [wrong] + row["lines"][anchor + 1:]):
+            with TestCase().assertRaises(ValueError):
+                c.ordered_numeric_carrier(raw[name], receipt, dict(row, lines=lines))
+        changed = deepcopy(receipt)
+        changed["affixes"][first + 1][1] = "Insight"
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(raw[name], changed, row)
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(dict(raw[name], affixes=[{"name": receipt["affixes"][first][0]}]), receipt, row)
+    for ml, qualifier in ((15, "Exceptional"), (16, "Exceptional"), (17, "Equipment"),
+                          (22, "Equipment"), (23, "Competence"), (24, "Competence")):
+        name = f"Wall of Wood (level {ml})"
+        row = hosts[name]
+        assert receipts[name]["affixes"][3][1] == qualifier
+        lines = list(row["lines"])
+        lines[4] = lines[4].replace(qualifier, "Insightful")
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))

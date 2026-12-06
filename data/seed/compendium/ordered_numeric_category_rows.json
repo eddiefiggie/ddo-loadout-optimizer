@@ -5196,6 +5196,330 @@
         3,
         4
       ]
+    },
+    "Wall of Wood (level 15)": {
+      "name": "Wall of Wood (level 15)",
+      "url": "/page/Item:Wall_of_Wood_(level_15)",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635745,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Exceptional Healing Amplification +20",
+        "Devotion +78"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 16)": {
+      "name": "Wall of Wood (level 16)",
+      "url": "/page/Item:Wall_of_Wood_(level_16)",
+      "ml": 16,
+      "printed_ml": "16",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635746,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Exceptional Healing Amplification +20",
+        "Devotion +78"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 17)": {
+      "name": "Wall of Wood (level 17)",
+      "url": "/page/Item:Wall_of_Wood_(level_17)",
+      "ml": 17,
+      "printed_ml": "17",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635747,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Equipment Healing Amplification +40",
+        "Devotion +84"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 22)": {
+      "name": "Wall of Wood (level 22)",
+      "url": "/page/Item:Wall_of_Wood_(level_22)",
+      "ml": 22,
+      "printed_ml": "22",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635748,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Equipment Healing Amplification +40",
+        "Devotion +102"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 23)": {
+      "name": "Wall of Wood (level 23)",
+      "url": "/page/Item:Wall_of_Wood_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635749,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Competence Healing Amplification +60",
+        "Devotion +108"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 24)": {
+      "name": "Wall of Wood (level 24)",
+      "url": "/page/Item:Wall_of_Wood_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635750,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Competence Healing Amplification +60",
+        "Devotion +114"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Epic Docent of Shadow (level 28)": {
+      "name": "Epic Docent of Shadow (level 28)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_28)",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 722202,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Docent of Shadow (level 32)": {
+      "name": "Legendary Docent of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_32)",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 722714,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Docent of Shadow (level 36)": {
+      "name": "Legendary Docent of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_36)",
+      "ml": 36,
+      "printed_ml": "36",
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 722204,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Epic Robe of Shadow (level 28)": {
+      "name": "Epic Robe of Shadow (level 28)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_28)",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 722758,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Robe of Shadow (level 32)": {
+      "name": "Legendary Robe of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Robe_of_Shadow_(level_32)",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 722759,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Robe of Shadow (level 36)": {
+      "name": "Legendary Robe of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Robe_of_Shadow_(level_36)",
+      "ml": 36,
+      "printed_ml": "36",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 722760,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
     }
   }
 }
