@@ -236,6 +236,10 @@ def printed_numeric_matches(line, grant):
     stat, bonus, value = grant
     if type(value) is not int or bonus == "Bool":
         return False
+    if (stat, bonus) in (("Sonic Lore", "Equipment"), ("Fire Lore", "Equipment")):
+        return line == f"{stat} +{value}%"
+    if (stat, bonus) == ("Sonic Spell Power", "Equipment"):
+        return line == f"Resonance +{value}"
     if (stat, bonus) == ("Elemental Resistance", "Competence"):
         return line == f"Competence Elemental Resistance - {value}"
     if (stat, bonus) == ("Armor Class", "Deflection"):
@@ -261,8 +265,13 @@ def ordered_numeric_hosts():
 
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
-    if not row or row["name"] != name or CATEGORY_ENHANCEMENTS.get(row["type"]) != row["category_revision"]:
+    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636}
+    if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
+    if row["type"] == "Finger items":
+        no_requirement = (row["url"], row["ml"]) == ("/page/Item:Ring_of_Alertness", 1)
+        if row.get("printed_ml") != ("None" if no_requirement else str(row["ml"])):
+            raise ValueError(f"{name}: missing or changed printed level")
     for field in ("url", "ml", "type", "slot"):
         if field in item and item[field] != row[field]:
             raise ValueError(f"{name}: numeric category identity mismatch")

@@ -736,6 +736,425 @@
         3,
         4
       ]
+    },
+    "Ring of Lies": {
+      "name": "Ring of Lies",
+      "url": "/page/Item:Ring_of_Lies",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 722364,
+      "lines": [
+        "Charisma +6",
+        "Diplomacy +10",
+        "Bluff +10",
+        "Haggle +10",
+        "Perform +10",
+        "Deception"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Ring of Alertness": {
+      "name": "Ring of Alertness",
+      "url": "/page/Item:Ring_of_Alertness",
+      "ml": 1,
+      "printed_ml": "None",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 634225,
+      "lines": [
+        "Move Silently +3",
+        "Spot +1",
+        "Starter"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Sacred Band": {
+      "name": "Epic Sacred Band",
+      "url": "/page/Item:Epic_Sacred_Band",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 630350,
+      "lines": [
+        "Wisdom +9",
+        "Heal +17",
+        "Devotion +111",
+        "Turning"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Signet of the Shining Sun": {
+      "name": "Signet of the Shining Sun",
+      "url": "/page/Item:Signet_of_the_Shining_Sun",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 634762,
+      "lines": [
+        "Charisma +7",
+        "Insightful Wisdom +2",
+        "Healing Lore VI"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Lantern Ring": {
+      "name": "Lantern Ring",
+      "url": "/page/Item:Lantern_Ring",
+      "ml": 26,
+      "printed_ml": "26",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 693982,
+      "lines": [
+        "Radiance +144",
+        "Insightful Wisdom +2",
+        "Radiant Glory 2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of Prowess": {
+      "name": "Ring of Prowess",
+      "url": "/page/Item:Ring_of_Prowess",
+      "ml": 17,
+      "printed_ml": "17",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 634253,
+      "lines": [
+        "Deadly +7",
+        "Accuracy +14",
+        "Melee Power +2",
+        "Ranged Power +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Ring of Prowess": {
+      "name": "Legendary Ring of Prowess",
+      "url": "/page/Item:Legendary_Ring_of_Prowess",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 632757,
+      "lines": [
+        "Deadly +10",
+        "Accuracy +20",
+        "Melee Power +8",
+        "Ranged Power +8"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Ring of Thelis": {
+      "name": "Legendary Ring of Thelis",
+      "url": "/page/Item:Legendary_Ring_of_Thelis",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 632761,
+      "lines": [
+        "Wizardry +283",
+        "Spell Resistance +40",
+        "Efficient Metamagic - Empower II",
+        "Magical Efficiency 10%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bound Elemental Ring of Flames": {
+      "name": "Bound Elemental Ring of Flames",
+      "url": "/page/Item:Bound_Elemental_Ring_of_Flames",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 628701,
+      "lines": [
+        "Fire Lore +22%",
+        "Combustion +148",
+        "Alchemical Fire Attunement",
+        "Arcane Augmentation IX"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Perfected Salt-Pearl Ring": {
+      "name": "Perfected Salt-Pearl Ring",
+      "url": "/page/Item:Perfected_Salt-Pearl_Ring",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 691050,
+      "lines": [
+        "Insightful Charisma +6",
+        "Sonic Lore +23%",
+        "Resonance +157",
+        "Enchantment Focus +11"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Ring of Unbridled Might": {
+      "name": "Legendary Ring of Unbridled Might",
+      "url": "/page/Item:Legendary_Ring_of_Unbridled_Might",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 632762,
+      "lines": [
+        "Quality Strength +3",
+        "Insightful Shatter +7",
+        "Insightful Stunning +7",
+        "Insightful Accuracy +10"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Storm Signet": {
+      "name": "Storm Signet",
+      "url": "/page/Item:Storm_Signet",
+      "ml": 3,
+      "printed_ml": "3",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 642566,
+      "lines": [
+        "Quality Magnetism +12",
+        "Electric Resistance +11",
+        "Electric Absorption +15%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Storm Signet": {
+      "name": "Legendary Storm Signet",
+      "url": "/page/Item:Legendary_Storm_Signet",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 642564,
+      "lines": [
+        "Quality Magnetism +38",
+        "Electric Resistance +56",
+        "Electric Absorption +37%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Ring of the Djinn (level 12)": {
+      "name": "Ring of the Djinn (level 12)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_12)",
+      "ml": 12,
+      "printed_ml": "12",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650184,
+      "lines": [
+        "Electric Absorption +20%",
+        "Electric Resistance +10",
+        "DR 3/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 13)": {
+      "name": "Ring of the Djinn (level 13)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_13)",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650183,
+      "lines": [
+        "Electric Absorption +20%",
+        "Electric Resistance +20",
+        "DR 3/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 14)": {
+      "name": "Ring of the Djinn (level 14)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_14)",
+      "ml": 14,
+      "printed_ml": "14",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650190,
+      "lines": [
+        "Electric Absorption +20%",
+        "Electric Resistance +30",
+        "DR 5/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 23)": {
+      "name": "Ring of the Djinn (level 23)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650189,
+      "lines": [
+        "Electric Absorption +33%",
+        "Electric Resistance +40",
+        "DR 10/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 24)": {
+      "name": "Ring of the Djinn (level 24)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650191,
+      "lines": [
+        "Electric Absorption +33%",
+        "Electric Resistance +50",
+        "DR 10/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 25)": {
+      "name": "Ring of the Djinn (level 25)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 649375,
+      "lines": [
+        "Electric Absorption +33%",
+        "Electric Resistance +50",
+        "DR 15/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Arraetrikos' Bane (level 15)": {
+      "name": "Arraetrikos' Bane (level 15)",
+      "url": "/page/Item:Arraetrikos%27_Bane_(level_15)",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 628321,
+      "lines": [
+        "Fire Resistance +29",
+        "Insightful Enchantment Save +2",
+        "Insightful Proof Against Poison +2",
+        "Quality Proof Against Disease +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Arraetrikos' Bane (level 29)": {
+      "name": "Arraetrikos' Bane (level 29)",
+      "url": "/page/Item:Arraetrikos%27_Bane_(level_29)",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 628322,
+      "lines": [
+        "Fire Resistance +50",
+        "Insightful Enchantment Save +4",
+        "Insightful Proof Against Poison +4",
+        "Quality Proof Against Disease +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
     }
   }
 }

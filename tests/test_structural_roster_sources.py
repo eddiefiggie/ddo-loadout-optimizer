@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5510
+    assert sum(len(r["affixes"]) for r in rows) == 5460
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 31 and sum(len(row["positions"]) for row in hosts.values()) == 91
+    assert len(hosts) == 52 and sum(len(row["positions"]) for row in hosts.values()) == 141
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1742,3 +1742,24 @@ def test_ordered_numeric_receipts_fail_closed():
         next(HM.resolve_structure([{k: v for k, v in item.items() if k != "affix_carrier_source"}]))
     assert hosts["Stinkpelt's Hide"]["positions"] == [1]
     assert hosts["Scales of Demogorgon"]["positions"] == [1, 2]
+
+
+def test_finger_numeric_positions_require_printed_level_unit_and_revision():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    owned = [row for row in rows.values() if row["type"] == "Finger items"]
+    assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 50
+    assert all(name not in rows for name in ("Deathwarden", "Clouded Dreams"))
+    assert all(row["type"] != "Rune Arms" for row in rows.values())
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    grants = json.loads(carriers.SHARD.read_text())["records"]
+    for name, changes in (
+        ("Ring of Alertness", {"printed_ml": "???"}),
+        ("Ring of Alertness", {"printed_ml": "1"}),
+        ("Storm Signet", {"printed_ml": "None"}),
+        ("Storm Signet", {"category_revision": 622595}),
+        ("Bound Elemental Ring of Flames", {"lines": ["Fire Lore +22", "Combustion +148"]}),
+    ):
+        with TestCase().assertRaises(ValueError):
+            carriers.ordered_numeric_carrier(items[name], grants[name], dict(rows[name], **changes))

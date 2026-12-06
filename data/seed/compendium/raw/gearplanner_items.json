@@ -2575,16 +2575,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "29"
-            },
-            {
-                "name": "Enchantment Save",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Proof Against Poison",
                 "type": "Insight",
                 "value": "2"
@@ -2600,20 +2590,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7974b34d02257ff450c089fced93beb459d317624ca707703a14b206781bf452"
+        "url_source": "wiki_socket_path:7974b34d02257ff450c089fced93beb459d317624ca707703a14b206781bf452",
+        "affix_carrier_source": "partial:lines:bb065fdfe6577cc5146c7754fccd9da81032c0c9afb3a31dbb3617f5c6936a41"
     },
     {
         "affixes": [
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "50"
-            },
-            {
-                "name": "Enchantment Save",
-                "type": "Insight",
-                "value": "4"
-            },
             {
                 "name": "Proof Against Poison",
                 "type": "Insight",
@@ -2630,7 +2611,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:e19e1569e84310c95be7869687be22e4898a3aefdbfba05b4005d659bda44cec"
+        "url_source": "wiki_socket_path:e19e1569e84310c95be7869687be22e4898a3aefdbfba05b4005d659bda44cec",
+        "affix_carrier_source": "partial:lines:ff97d603cb1e4a7cccfa707d178ad443395dc7b706ea28e2383c78cbba444e74"
     },
     {
         "affixes": [],
@@ -7129,16 +7111,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "148"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -7148,7 +7120,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:7c00c06060a4d2f2b4b888dc94e3ee1e532abe480b5ef7f029c7b24c2b6cf4e8"
     },
     {
         "affixes": [],
@@ -29059,21 +29032,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
                 "name": "Turning",
                 "type": "Enhancement",
                 "value": "3"
@@ -29083,7 +29041,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:e9d9c71333b781ee0b62afac747f211be9953261429358f1b60e42e647e34ea6"
     },
     {
         "affixes": [
@@ -44358,16 +44317,6 @@
     {
         "affixes": [
             {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "144"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Radiant Glory",
                 "value": "2"
             }
@@ -44377,7 +44326,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:a5e7fa9d5421f865b42c67c295690055f87e398e7ed3f1f0091752eba5b03944"
     },
     {
         "affixes": [
@@ -62609,16 +62559,6 @@
     {
         "affixes": [
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
                 "name": "Melee Power",
                 "type": "Enhancement",
                 "value": "8"
@@ -62633,7 +62573,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:99c7e5b73bd5ca2c5a47ee657800aef9c01f5d619d0ffbbe20ba2fa2f50408f7"
+        "url_source": "wiki_socket_path:99c7e5b73bd5ca2c5a47ee657800aef9c01f5d619d0ffbbe20ba2fa2f50408f7",
+        "affix_carrier_source": "partial:lines:b953d2bc2c14d06aeaead42847f7a545faf2c3edeb29e0de7fac3afcada74e70"
     },
     {
         "affixes": [
@@ -62671,16 +62612,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "283"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "40"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -62690,20 +62621,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:a17ecfa6b2e1de9ea8343f469eaba26f55cf735a226512a40b7a0a97a3986922"
     },
     {
         "affixes": [
-            {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Shatter",
-                "type": "Insight",
-                "value": "7"
-            },
             {
                 "name": "Stunning",
                 "type": "Insight",
@@ -62719,7 +62641,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c1da8e2a55640f2165ea87a83e5a9fd629f4ecce2a965d4b8911e94b03fdf7d3"
+        "url_source": "wiki_socket_path:c1da8e2a55640f2165ea87a83e5a9fd629f4ecce2a965d4b8911e94b03fdf7d3",
+        "affix_carrier_source": "partial:lines:819f07bd13d278f19af5883b09ab680fa52812a7ba27142f25f255dddd63cfc7"
     },
     {
         "affixes": [],
@@ -66328,21 +66251,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Spell Power",
-                "type": "Quality",
-                "value": "38"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "37"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -66352,7 +66260,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c2ea2424ba5bd03381da16904ffb465d13b1a850140db6fa1330b694b2980daa"
+        "url_source": "wiki_socket_path:c2ea2424ba5bd03381da16904ffb465d13b1a850140db6fa1330b694b2980daa",
+        "affix_carrier_source": "partial:lines:9fb0af9927972fcd861266b0ca2cddbc628eb48df317fca6601899cf77dc9ef4"
     },
     {
         "affixes": [],
@@ -78890,26 +78799,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "157"
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
                 "name": "Anthem Melody: La Victoria!",
                 "type": "Bool",
                 "value": 1
@@ -78920,7 +78809,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:32706183bf22f1557a196b52d857b116e65059ef6dd9b5e604d61ce081a3549e"
     },
     {
         "affixes": [],
@@ -82608,16 +82498,6 @@
     {
         "affixes": [
             {
-                "name": "Move Silently",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -82626,7 +82506,8 @@
         "name": "Ring of Alertness",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9fdbc6593ac9c15ff749c0f07a1bee84556ddbbfadf7110467dab4628cf23639"
+        "url_source": "wiki_receipt_path:9fdbc6593ac9c15ff749c0f07a1bee84556ddbbfadf7110467dab4628cf23639",
+        "affix_carrier_source": "partial:lines:c491685b3236f2c76dd8aeed1829973acf539753b0eb66169aec967a2a16bb0f"
     },
     {
         "affixes": [
@@ -82798,31 +82679,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Haggle",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
                 "name": "Deception",
                 "type": "Bool",
                 "value": 1
@@ -82838,7 +82694,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004",
-        "fixed_raid_source": "535f5395f7973b2c53e9629e770ce1748165d6afda5e0a4795ac0c440d45980a"
+        "fixed_raid_source": "535f5395f7973b2c53e9629e770ce1748165d6afda5e0a4795ac0c440d45980a",
+        "affix_carrier_source": "partial:lines:ee9c80210bb8a4dde2b22b6077a06c1c2aca5f197160d5378c22122da23cb418"
     },
     {
         "affixes": [],
@@ -82982,16 +82839,6 @@
     {
         "affixes": [
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "7"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "14"
-            },
-            {
                 "name": "Melee Power",
                 "type": "Enhancement",
                 "value": "2"
@@ -83006,7 +82853,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:628929a4ad0ec2554b37aa55a3c4bc60e9c8330418f5a540323cd9565b626826"
+        "url_source": "wiki_socket_path:628929a4ad0ec2554b37aa55a3c4bc60e9c8330418f5a540323cd9565b626826",
+        "affix_carrier_source": "partial:lines:1fb6dfe030d5103a9f26c901a1fcd32f4506dfbb1d6f9a8fac76b4a8ff048810"
     },
     {
         "affixes": [
@@ -83365,16 +83213,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "3"
@@ -83384,20 +83222,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a7c9003ec755856ab61160a4066da0da6e423ad692d07a0e04b06d9ab1c2d6a5"
+        "url_source": "wiki_receipt_path:a7c9003ec755856ab61160a4066da0da6e423ad692d07a0e04b06d9ab1c2d6a5",
+        "affix_carrier_source": "partial:lines:016ab1f27b4dcf96402b31aed3ec408a83aa81087b52d9d4364b436b3a1c741d"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "20"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -83408,20 +83237,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7f53b1c337b42b1593c5b017ebf3ae0b47105b962f8bdeea54133fc68697cb7b"
+        "url_source": "wiki_receipt_path:7f53b1c337b42b1593c5b017ebf3ae0b47105b962f8bdeea54133fc68697cb7b",
+        "affix_carrier_source": "partial:lines:06b065a248d586e49db7f45e6dec02593449f580ac49a7c0aa6fa0dfc1a70c12"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -83432,20 +83252,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e8e9e361cc325d9c5f376135b4e5b0b009713dee0b1f6623632849d25e216de1"
+        "url_source": "wiki_receipt_path:e8e9e361cc325d9c5f376135b4e5b0b009713dee0b1f6623632849d25e216de1",
+        "affix_carrier_source": "partial:lines:ad5d8b69556c6484c748f279e34668b69eedf301306cf172cc615a491a722b70"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "40"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -83455,20 +83266,11 @@
         "name": "Ring of the Djinn (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f6244a3d6ece8574d750f8c13b61f76acbbc80b975b4c23c9b78a63f56d07d19"
+        "url_source": "wiki_receipt_path:f6244a3d6ece8574d750f8c13b61f76acbbc80b975b4c23c9b78a63f56d07d19",
+        "affix_carrier_source": "partial:lines:bbcb90e74122eebb8bcaacab0248a18834eb822da075aacc9f19102d3711de9c"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "50"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -83478,20 +83280,11 @@
         "name": "Ring of the Djinn (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6449ad03f05b52b182b8db18b042078f22bec1400bed71993f7bf7a911e15966"
+        "url_source": "wiki_receipt_path:6449ad03f05b52b182b8db18b042078f22bec1400bed71993f7bf7a911e15966",
+        "affix_carrier_source": "partial:lines:f56cddfdbe676aabedc608dc3f9b8dd331d493fb84b183a3d05e9ce12b024987"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "50"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -83501,7 +83294,8 @@
         "name": "Ring of the Djinn (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:40f13c48e7613d8041f22922a7294a6cd4d383e06474e46e9f4bcd44f021efb5"
+        "url_source": "wiki_receipt_path:40f13c48e7613d8041f22922a7294a6cd4d383e06474e46e9f4bcd44f021efb5",
+        "affix_carrier_source": "partial:lines:830bf3ac6afb50e46f16debfd23eea557933ad976d3165e0af674cf56606ca94"
     },
     {
         "affixes": [
@@ -89739,16 +89533,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -89763,7 +89547,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6d778050b5d52d605ed42dd4eadc9d31a66a16034c8c0cba122ee86dbb1380e7",
-        "reward_pack_source": "ad8c1ff5093c79c06067d6e83d8ef20edd3b5d94a718ff92fb91511a913768a5"
+        "reward_pack_source": "ad8c1ff5093c79c06067d6e83d8ef20edd3b5d94a718ff92fb91511a913768a5",
+        "affix_carrier_source": "partial:lines:52be8454afb193a12759452bebe31fae7ccc5a0805b512db805f8eedf534d61a"
     },
     {
         "affixes": [],
@@ -93705,21 +93490,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Spell Power",
-                "type": "Quality",
-                "value": "12"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -93729,7 +93499,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:44f21045074fec2795fce89c4631cfce2f55948fa053573fd91a8c5d7a7b588d"
+        "url_source": "wiki_socket_path:44f21045074fec2795fce89c4631cfce2f55948fa053573fd91a8c5d7a7b588d",
+        "affix_carrier_source": "partial:lines:04adcc1a79218559a1db235932ed37c50612c03fc064526d9a967db47790c22f"
     },
     {
         "affixes": [
