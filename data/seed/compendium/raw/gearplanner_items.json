@@ -7249,11 +7249,9 @@
                 "value": 1
             }
         ],
-        "ml": 1,
         "name": "Bottled Fear",
-        "slot": "Weapon",
-        "type": "Darts",
-        "url": "/page/Item:Bottled_Fear"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:dd5114c92d2b458f4ac64e1c600ef93950a99b1c13710afcebe760e840243eee"
     },
     {
         "affixes": [
@@ -12179,11 +12177,9 @@
                 "value": 1
             }
         ],
-        "ml": 1,
         "name": "Cloak of Night (level 12)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Cloak_of_Night_(level_12)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:eaec8a0ec258e423e8682e92d688739e7add651a60a5d1388af490b1eb1814ca"
     },
     {
         "affixes": [
@@ -12208,11 +12204,9 @@
                 "value": "2"
             }
         ],
-        "ml": 1,
         "name": "Cloak of Night (level 16)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Cloak_of_Night_(level_16)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:30a95b5c58a66848d72f2fe25525e35b38208aec3964aa295683ad0fcf71a7d1"
     },
     {
         "affixes": [
@@ -12222,11 +12216,9 @@
                 "value": 1
             }
         ],
-        "ml": 1,
         "name": "Cloak of Night (level 4)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Cloak_of_Night_(level_4)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:c8f74c25412c8beedf1e5b45a3986c9b63cb0da24ce44f44fd88e73fb2095794"
     },
     {
         "affixes": [
@@ -12241,11 +12233,9 @@
                 "value": 1
             }
         ],
-        "ml": 1,
         "name": "Cloak of Night (level 8)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Cloak_of_Night_(level_8)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:89868957045c6f49a82648b06c2cfab2ae86e1878615017c5f7040aacd23905b"
     },
     {
         "affixes": [],
@@ -25488,11 +25478,9 @@
                 "value": "5"
             }
         ],
-        "ml": 1,
         "name": "Epic Cloak of Night (level 20)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Epic_Cloak_of_Night_(level_20)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:157dac603d328a072853a8bd1e7da7fea3235ebbcbfcbc94c18dff2fccd21b31"
     },
     {
         "affixes": [
@@ -25522,11 +25510,9 @@
                 "value": "10"
             }
         ],
-        "ml": 1,
         "name": "Epic Cloak of Night (level 24)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Epic_Cloak_of_Night_(level_24)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:e9f979d6fab0fd6a2f16c5613215819297ae62675e4c935515d79389806299c3"
     },
     {
         "affixes": [
@@ -25556,11 +25542,9 @@
                 "value": "15"
             }
         ],
-        "ml": 1,
         "name": "Epic Cloak of Night (level 28)",
-        "slot": "Cloak",
-        "type": "Back items",
-        "url": "/page/Item:Epic_Cloak_of_Night_(level_28)"
+        "structure_source": "wiki",
+        "url_source": "wiki_receipt_path:c289d5abea856df2cb32a7ec2c9bfc81db48f0a5d397e732852e73e98588a1fe"
     },
     {
         "affixes": [],

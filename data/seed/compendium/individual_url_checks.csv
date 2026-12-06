@@ -20,3 +20,11 @@ item_path,canonical_path,ml,revision,metadata_revision,category,slot
 /page/Item:Shadow_Star,/page/Item:Shadow_Star,2,668693,668693,Shurikens,Weapon
 /page/Item:Spectral_Throwing_Dagger_(level_4),/page/Item:Spectral_Throwing_Dagger_(level_4),4,722926,722926,Throwing Daggers,Weapon
 /page/Item:Spectral_Warhammer_(level_4),/page/Item:Spectral_Warhammer_(level_4),4,722884,722884,War Hammers,Weapon
+/page/Item:Bottled_Fear,/page/Item:Bottled_Fear,5,720460,720460,Darts,Weapon
+/page/Item:Cloak_of_Night_(level_12),/page/Item:Cloak_of_Night_(level_12),12,738689,722705,Back items,Cloak
+/page/Item:Cloak_of_Night_(level_16),/page/Item:Cloak_of_Night_(level_16),16,738685,722706,Back items,Cloak
+/page/Item:Cloak_of_Night_(level_4),/page/Item:Cloak_of_Night_(level_4),4,738686,722184,Back items,Cloak
+/page/Item:Cloak_of_Night_(level_8),/page/Item:Cloak_of_Night_(level_8),8,738688,722704,Back items,Cloak
+/page/Item:Epic_Cloak_of_Night_(level_20),/page/Item:Epic_Cloak_of_Night_(level_20),20,738687,722703,Back items,Cloak
+/page/Item:Epic_Cloak_of_Night_(level_24),/page/Item:Epic_Cloak_of_Night_(level_24),24,738690,722702,Back items,Cloak
+/page/Item:Epic_Cloak_of_Night_(level_28),/page/Item:Epic_Cloak_of_Night_(level_28),28,738691,722701,Back items,Cloak

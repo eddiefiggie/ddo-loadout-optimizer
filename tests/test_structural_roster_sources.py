@@ -11,15 +11,25 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
-    assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 + 33 + 17 + 32 + 19 + 21 and all("url" not in r for r in linked)
+    assert len(owned) == 8219 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 + 33 + 17 + 32 + 19 + 21 + 8 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
-    # Frozen SHA of the fully restored input from reviewed main d5e2f003;
-    # checks all fields, row order, field order and duplicate copies.
-    serialized = json.dumps(restored, ensure_ascii=True, indent=4).encode()
-    assert hashlib.sha256(serialized).hexdigest() == "6a747bef441f4ab8e3f9b3b87056cd768961bd22e271f5c9b41632cf51649a82"
+    def digest(records):
+        return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
+
+    assert digest(restored) == "3e47f48401b17db470dc8abd4437f2606b90f79ea6a71bda1c40c6502520cd5c"
+    # Undo only the reviewed levels at their original positions.
+    for index, name, ml in (
+        (565, "Bottled Fear", 5), (948, "Cloak of Night (level 12)", 12),
+        (949, "Cloak of Night (level 16)", 16), (950, "Cloak of Night (level 4)", 4),
+        (951, "Cloak of Night (level 8)", 8), (1901, "Epic Cloak of Night (level 20)", 20),
+        (1902, "Epic Cloak of Night (level 24)", 24), (1903, "Epic Cloak of Night (level 28)", 28),
+    ):
+        assert (restored[index]["name"], restored[index]["ml"]) == (name, ml)
+        restored[index]["ml"] = 1
+    assert digest(restored) == "6a747bef441f4ab8e3f9b3b87056cd768961bd22e271f5c9b41632cf51649a82"
 
 
 def test_structural_owner_requires_revision_values_and_an_exact_url_identity():
@@ -64,7 +74,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 8
+    assert not any("url" in r for r in raw)
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +416,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 2149 and all("url" not in r for r in owners)
+    assert len(owners) == 2157 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -582,8 +592,6 @@ def test_back_category_receipts_and_level_holds():
     owned = [r for r in raw if "back_prefix_source" in r]
     assert len(owned) == 48 and all("crafting" not in r for r in owned)
     by_path = {r["url"]: r for r in HM.resolve_structure(raw) if r.get("type") == "Back items"}
-    held = [r for r in raw if "Cloak of Night (level " in r["name"] and "url" in r]
-    assert len(held) == 7 and all(by_path[r["url"]]["ml"] == 1 for r in held)
     menus = host_menus()
     with (Path(HM.SHARD_PATH).parent / "back_finishing_rows.csv").open() as stream:
         receipts = list(csv.DictReader(stream))
@@ -1105,7 +1113,8 @@ def test_greataxe_scale_receipt_and_dart_level_hold():
     held = [(r, i) for r, i in zip(raw, items) if i["name"] == "Bottled Fear"]
     assert len(held) == 1
     carrier, host = held[0]
-    assert host["ml"] == 1 and carrier["url"] == "/page/Item:Bottled_Fear"
+    assert "ml" not in carrier and "url" not in carrier
+    assert host["ml"] == 5 and host["url"] == "/page/Item:Bottled_Fear"
 
 
 def test_lgs_exact_blank_ownership_and_rejected_mismatches():
@@ -1411,3 +1420,15 @@ def test_quarterstaff_receipt_rejects_collapsed_specialty_pool_and_extra_prefix(
         except ValueError:
             continue
         raise AssertionError("accepted changed quarterstaff specialty pool or duplicate prefix")
+
+
+def test_corrected_level_rejects_historical_level_and_wrong_url_receipt():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    bottle = next(r for r in raw if r["name"] == "Bottled Fear")
+    cloak = next(r for r in raw if r["name"] == "Cloak of Night (level 4)")
+    for changed in (dict(bottle, ml=1), dict(bottle, url_source=cloak["url_source"])):
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("accepted a duplicate level or a different item's receipt")

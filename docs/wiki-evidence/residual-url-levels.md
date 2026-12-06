@@ -1,8 +1,8 @@
-# Review the eight remaining catalog minimum levels
+# Eight corrected Night Revels catalog minimum levels
 
-The December 6 individual-page checks at 08:32 UTC and the existing Wiki metadata agree with the served minimum levels. The discrepancy is in the structural catalog before the metadata overlay. Reproduce it by selecting records with an explicit `url` in `data/seed/compendium/raw/gearplanner_items.json`, then joining their `name` to `items[].source_item` in `web/data/items.json`. Both served fields, `ml` and `minimum_level`, already equal the printed level.
+On December 6 at 08:32 UTC, individual page checks confirmed the eight levels already exposed in the served dataset. Each structural row now resolves its fields from independent Wiki metadata and its URL from the individual page receipt.
 
-| Catalog path | Raw ML | Printed and served ML | Individual receipt |
+| Catalog path | Previous raw ML | Printed and served ML | Individual receipt |
 |---|---:|---:|---|
 | `/page/Item:Bottled_Fear` | 1 | 5 | [revision 720460](https://ddowiki.com/?oldid=720460) |
 | `/page/Item:Cloak_of_Night_(level_12)` | 1 | 12 | [revision 738689](https://ddowiki.com/?oldid=738689) |
@@ -13,6 +13,6 @@ The December 6 individual-page checks at 08:32 UTC and the existing Wiki metadat
 | `/page/Item:Epic_Cloak_of_Night_(level_24)` | 1 | 24 | [revision 738690](https://ddowiki.com/?oldid=738690) |
 | `/page/Item:Epic_Cloak_of_Night_(level_28)` | 1 | 28 | [revision 738691](https://ddowiki.com/?oldid=738691) |
 
-Review the eight structural levels separately before transferring the remaining links. A correction should document the eight expected differences in the structural roster and verify byte equality of the served dataset. No change to player eligibility is required.
+The sole release dataset difference is the coverage counter `metadata.planner_coverage.harvest_meta.ml.changed`, from 8 to 0. It counts corrections still needed when the overlay runs. The serialized items and every other metadata field retain their exact bytes. The original roster SHA-256 is `6a747bef441f4ab8e3f9b3b87056cd768961bd22e271f5c9b41632cf51649a82`, and the corrected digest is `3e47f48401b17db470dc8abd4437f2606b90f79ea6a71bda1c40c6502520cd5c`. The regression check reverses only these eight changes at their exact positions and reproduces the original digest.
 
 For the two December 6 redirected links already transferred, the historical requested URL is the export spelling. The individually observed canonical destination, current revision and typed metadata revision are bound to the source marker in `individual_url_checks.csv`. This applies only to the two enumerated paths.
