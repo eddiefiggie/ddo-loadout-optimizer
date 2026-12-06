@@ -1155,6 +1155,841 @@
         0,
         1
       ]
+    },
+    "Accomplice": {
+      "name": "Accomplice",
+      "url": "/page/Item:Accomplice",
+      "ml": 9,
+      "printed_ml": "9",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 628141,
+      "lines": [
+        "Move Silently +10",
+        "Hide +10",
+        "Curse of Repulsiveness",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Drow Piwafwi": {
+      "name": "Drow Piwafwi",
+      "url": "/page/Item:Drow_Piwafwi",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 693731,
+      "lines": [
+        "Hide +15",
+        "Move Silently +15",
+        "Invisibility Guard",
+        "Sneak Attack Bonus +5"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Charune, Grand Burden of Fury": {
+      "name": "Charune, Grand Burden of Fury",
+      "url": "/page/Item:Charune,_Grand_Burden_of_Fury",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 628953,
+      "lines": [
+        "Strength +14",
+        "Quality Seeker +3",
+        "Armor-Piercing 22%",
+        "Raging Strength 3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Pale Rod": {
+      "name": "Pale Rod",
+      "url": "/page/Item:Pale_Rod",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 633869,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Nullification +90",
+        "Void Lore VI",
+        "Light Resistance +20"
+      ],
+      "positions": [
+        2,
+        4
+      ]
+    },
+    "Epic Boneshard Flute": {
+      "name": "Epic Boneshard Flute",
+      "url": "/page/Item:Epic_Boneshard_Flute",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 708893,
+      "lines": [
+        "Spellcasting Implement +25",
+        "+8 Enhancement Bonus",
+        "Perform +19",
+        "Sonic Lore +19%",
+        "Resonance +128"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Scepter of the Ogre Magi": {
+      "name": "Scepter of the Ogre Magi",
+      "url": "/page/Item:Scepter_of_the_Ogre_Magi",
+      "ml": 12,
+      "printed_ml": "12",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 634493,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+5 Enhancement Bonus",
+        "Potency +52",
+        "Concentration +14",
+        "Healing Lore +12%",
+        "Fragmented"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Sceptre of the Oozing Hunger": {
+      "name": "Sceptre of the Oozing Hunger",
+      "url": "/page/Item:Sceptre_of_the_Oozing_Hunger",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 703490,
+      "lines": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Potency +49",
+        "Blighted Lore +12%",
+        "Insightful Acid Intensity +7%",
+        "Acid Intensity +12%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Sceptre of the Oozing Hunger": {
+      "name": "Legendary Sceptre of the Oozing Hunger",
+      "url": "/page/Item:Legendary_Sceptre_of_the_Oozing_Hunger",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 703495,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Lingering Acidic Burn",
+        "Potency +49",
+        "Blighted Lore +25%",
+        "Insightful Acid Intensity +14%",
+        "Acid Intensity +25%"
+      ],
+      "positions": [
+        3,
+        4
+      ]
+    },
+    "Capelet of Cuisine": {
+      "name": "Capelet of Cuisine",
+      "url": "/page/Item:Capelet_of_Cuisine",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 628878,
+      "lines": [
+        "Constitution +9",
+        "Fortification +104%",
+        "Immunity to Fear",
+        "Quality Dexterity +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Cloak of the Crownblade": {
+      "name": "Cloak of the Crownblade",
+      "url": "/page/Item:Cloak_of_the_Crownblade",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 685088,
+      "lines": [
+        "Incite +69",
+        "Distant Incite +23",
+        "Mystic Incite +23",
+        "Natural Armor +7",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Slave Master's Cloak": {
+      "name": "Slave Master's Cloak",
+      "url": "/page/Item:Slave_Master%27s_Cloak",
+      "ml": 8,
+      "printed_ml": "8",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 634866,
+      "lines": [
+        "Insightful False Life +8",
+        "Protection +4",
+        "Spearblock II",
+        "Insightful Resistance +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Defiled Reliquary Blessed Sceptre": {
+      "name": "Defiled Reliquary Blessed Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Blessed_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629387,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Devotion +104",
+        "Healing Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Booming Sceptre": {
+      "name": "Defiled Reliquary Booming Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Booming_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629388,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Resonance +104",
+        "Sonic Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Burning Sceptre": {
+      "name": "Defiled Reliquary Burning Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Burning_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629389,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Combustion +104",
+        "Fire Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Caustic Sceptre": {
+      "name": "Defiled Reliquary Caustic Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Caustic_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629390,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Corrosion +104",
+        "Acid Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Deathly Sceptre": {
+      "name": "Defiled Reliquary Deathly Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Deathly_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629394,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Nullification +104",
+        "Void Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Freezing Sceptre": {
+      "name": "Defiled Reliquary Freezing Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Freezing_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629397,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Glaciation +104",
+        "Ice Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Gleaming Sceptre": {
+      "name": "Defiled Reliquary Gleaming Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Gleaming_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629398,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Radiance +104",
+        "Radiance Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Kinetic Sceptre": {
+      "name": "Defiled Reliquary Kinetic Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Kinetic_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629410,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Impulse +104",
+        "Kinetic Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Mending Sceptre": {
+      "name": "Defiled Reliquary Mending Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Mending_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629420,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Reconstruction +104",
+        "Repair Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Shocking Sceptre": {
+      "name": "Defiled Reliquary Shocking Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Shocking_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629427,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Magnetism +104",
+        "Lightning Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Capelet of Cuisine": {
+      "name": "Legendary Capelet of Cuisine",
+      "url": "/page/Item:Legendary_Capelet_of_Cuisine",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 631911,
+      "lines": [
+        "Constitution +14",
+        "Fortification +153%",
+        "Immunity to Fear",
+        "Quality Dexterity +3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Cloak of the Crownblade": {
+      "name": "Legendary Cloak of the Crownblade",
+      "url": "/page/Item:Legendary_Cloak_of_the_Crownblade",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 685292,
+      "lines": [
+        "Incite +133",
+        "Distant Incite +44",
+        "Mystic Incite +44",
+        "Natural Armor +14",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Legendary Slave Master's Cloak": {
+      "name": "Legendary Slave Master's Cloak",
+      "url": "/page/Item:Legendary_Slave_Master%27s_Cloak",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 632948,
+      "lines": [
+        "Insightful False Life +24",
+        "Protection +10",
+        "Spearblock VIII",
+        "Insightful Resistance +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Defiled Reliquary Blessed Sceptre": {
+      "name": "Legendary Defiled Reliquary Blessed Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Blessed_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632055,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Devotion +153",
+        "Healing Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Booming Sceptre": {
+      "name": "Legendary Defiled Reliquary Booming Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Booming_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632056,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Resonance +153",
+        "Sonic Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Burning Sceptre": {
+      "name": "Legendary Defiled Reliquary Burning Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Burning_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632057,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Combustion +153",
+        "Fire Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Caustic Sceptre": {
+      "name": "Legendary Defiled Reliquary Caustic Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Caustic_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632058,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Corrosion +153",
+        "Acid Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Deathly Sceptre": {
+      "name": "Legendary Defiled Reliquary Deathly Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Deathly_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632062,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Nullification +153",
+        "Void Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Freezing Sceptre": {
+      "name": "Legendary Defiled Reliquary Freezing Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Freezing_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632065,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Glaciation +153",
+        "Ice Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Gleaming Sceptre": {
+      "name": "Legendary Defiled Reliquary Gleaming Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Gleaming_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632066,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Radiance +153",
+        "Radiance Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Kinetic Sceptre": {
+      "name": "Legendary Defiled Reliquary Kinetic Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Kinetic_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632078,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Impulse +153",
+        "Kinetic Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Mending Sceptre": {
+      "name": "Legendary Defiled Reliquary Mending Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Mending_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632087,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Reconstruction +153",
+        "Repair Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Shocking Sceptre": {
+      "name": "Legendary Defiled Reliquary Shocking Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Shocking_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632094,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Magnetism +153",
+        "Lightning Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Epic Phiarlan Mirror Cloak": {
+      "name": "Epic Phiarlan Mirror Cloak",
+      "url": "/page/Item:Epic_Phiarlan_Mirror_Cloak",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 630272,
+      "lines": [
+        "Insightful Hide +8",
+        "Insightful Move Silently +8",
+        "Spell Resistance +28",
+        "Light Resistance +36"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Phiarlan Mirror Cloak": {
+      "name": "Legendary Phiarlan Mirror Cloak",
+      "url": "/page/Item:Legendary_Phiarlan_Mirror_Cloak",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 632696,
+      "lines": [
+        "Insightful Hide +10",
+        "Insightful Move Silently +10",
+        "Spell Resistance +39",
+        "Light Resistance +51"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Ghost-Waking Cloak (level 23)": {
+      "name": "Ghost-Waking Cloak (level 23)",
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 649171,
+      "lines": [
+        "Charisma +8",
+        "Resistance +6",
+        "Ghostly",
+        "DR 10/Evil"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ghost-Waking Cloak (level 24)": {
+      "name": "Ghost-Waking Cloak (level 24)",
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 649173,
+      "lines": [
+        "Charisma +8",
+        "Resistance +7",
+        "Ghostly",
+        "DR 10/Evil"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ghost-Waking Cloak (level 25)": {
+      "name": "Ghost-Waking Cloak (level 25)",
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 649162,
+      "lines": [
+        "Charisma +8",
+        "Resistance +7",
+        "Ghostly",
+        "DR 15/Evil"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Jeweled Cloak (level 13)": {
+      "name": "Jeweled Cloak (level 13)",
+      "url": "/page/Item:Jeweled_Cloak_(level_13)",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 650022,
+      "lines": [
+        "Competence Elemental Resistance - 5",
+        "Magnetism +72"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Jeweled Cloak (level 14)": {
+      "name": "Jeweled Cloak (level 14)",
+      "url": "/page/Item:Jeweled_Cloak_(level_14)",
+      "ml": 14,
+      "printed_ml": "14",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 650017,
+      "lines": [
+        "Competence Elemental Resistance - 5",
+        "Magnetism +72"
+      ],
+      "positions": [
+        0,
+        1
+      ]
     }
   }
 }

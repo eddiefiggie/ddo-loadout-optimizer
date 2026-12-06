@@ -236,7 +236,17 @@ def printed_numeric_matches(line, grant):
     stat, bonus, value = grant
     if type(value) is not int or bonus == "Bool":
         return False
-    if (stat, bonus) in (("Sonic Lore", "Equipment"), ("Fire Lore", "Equipment")):
+    if (stat, bonus) == ("Fortification", "Enhancement"):
+        return line == f"Fortification +{value}%"
+    if (stat, bonus) == ("Armor Class", "Natural"):
+        return line == f"Natural Armor +{value}"
+    if bonus == "Equipment" and stat in ("Cold Lore", "Negative Lore"):
+        label = {"Cold Lore": "Ice Lore", "Negative Lore": "Void Lore"}[stat]
+        return line == f"{label} +{value}%"
+    if bonus == "Equipment" and stat in (
+        "Sonic Lore", "Fire Lore", "Healing Lore", "Acid Lore", "Void Lore", "Ice Lore",
+        "Radiance Lore", "Kinetic Lore", "Repair Lore", "Lightning Lore", "Blighted Lore",
+    ):
         return line == f"{stat} +{value}%"
     if (stat, bonus) == ("Sonic Spell Power", "Equipment"):
         return line == f"Resonance +{value}"
@@ -247,7 +257,8 @@ def printed_numeric_matches(line, grant):
     prefix = {"Insight": "Insightful ", "Quality": "Quality ", "Exceptional": "Exceptional "}.get(bonus, "")
     if stat == "Parrying":
         prefix = ""
-    label = {"Positive Spell Power": "Devotion", "Negative Spell Power": "Nullification",
+    label = {"Acid Spell Power": "Corrosion", "Cold Spell Power": "Glaciation",
+             "Positive Spell Power": "Devotion", "Negative Spell Power": "Nullification",
              "Electric Spell Power": "Magnetism", "Fire Spell Power": "Combustion",
              "Force Spell Power": "Impulse"}.get(stat, stat)
     if stat in ("Wizardry", "Evocation Focus", "Enchantment Focus", "Spell Penetration"):
@@ -265,7 +276,7 @@ def ordered_numeric_hosts():
 
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
-    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636}
+    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371}
     if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
     if row["type"] == "Finger items":

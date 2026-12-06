@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5460
+    assert sum(len(r["affixes"]) for r in rows) == 5370
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 52 and sum(len(row["positions"]) for row in hosts.values()) == 141
+    assert len(hosts) == 93 and sum(len(row["positions"]) for row in hosts.values()) == 231
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1763,3 +1763,16 @@ def test_finger_numeric_positions_require_printed_level_unit_and_revision():
     ):
         with TestCase().assertRaises(ValueError):
             carriers.ordered_numeric_carrier(items[name], grants[name], dict(rows[name], **changes))
+
+
+def test_back_and_club_numeric_literals_keep_unit_bucket_and_ordinal():
+    from src import wiki_affix_carriers as carriers
+    check = carriers.printed_numeric_matches
+    assert check("Ice Lore +15%", ["Cold Lore", "Equipment", 15])
+    assert not check("Ice Lore +15", ["Cold Lore", "Equipment", 15])
+    assert not check("Void Lore +15%", ["Cold Lore", "Equipment", 15])
+    assert not check("Natural Armor +7", ["Armor Class", "Deflection", 7])
+    rows = carriers.ordered_numeric_hosts()
+    assert "Silver Dragonscale Capelet" not in rows
+    assert "Cloak of the Mimic (level 28)" not in rows
+    assert rows["Capelet of Cuisine"]["positions"] == [0, 1]
