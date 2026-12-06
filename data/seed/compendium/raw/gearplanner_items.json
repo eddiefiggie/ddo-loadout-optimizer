@@ -50631,19 +50631,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Buckler",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:002cad5236aaea2cf2e463163b7dfbac8be5db1d0537f76f0f5abf4683f1d0e8",
-        "affix_carrier_source": "numeric:e0e273bb15822065ed5c61a5fcd0ce4fb0abcaede5e170a759b607ed9d36bc59"
+        "affix_carrier_source": "numeric:e0e273bb15822065ed5c61a5fcd0ce4fb0abcaede5e170a759b607ed9d36bc59",
+        "viktranium_shield_prefix_source": "9711e1af2b0d99743c65b929430afd17b36ddb7eedc6bec2bf98c8902460dd8c"
     },
     {
         "affixes": [],
@@ -50845,19 +50840,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Large Shield",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7dc05fd8da9e9df1252061065e982b09dec09f76a35ff14a77fac22c18b3b363",
-        "affix_carrier_source": "numeric:4ca1494b19f29657f0b4eca72105f4cef7c98fe9da0bec2ec000720a7f1f47fb"
+        "affix_carrier_source": "numeric:4ca1494b19f29657f0b4eca72105f4cef7c98fe9da0bec2ec000720a7f1f47fb",
+        "viktranium_shield_prefix_source": "a950f86247c55f9f60cb02cafb38705bf8c55e8e926fe10d7cfb1f4be1728065"
     },
     {
         "affixes": [],
@@ -51059,19 +51049,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Small Shield",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dfab6a667da2e41766b2b2814683102f717b14b04b854d1ccfbff8779ee2d1a7",
-        "affix_carrier_source": "numeric:c30102cef3becdd9fac8f688e299a7d1ffa3aaebe46bee43d690029e3e0b3513"
+        "affix_carrier_source": "numeric:c30102cef3becdd9fac8f688e299a7d1ffa3aaebe46bee43d690029e3e0b3513",
+        "viktranium_shield_prefix_source": "2517d3c37f33070a236eca8f6bd70be347469bed3c913c7b44cdd652f40664c8"
     },
     {
         "affixes": [],
@@ -51108,19 +51093,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Tower Shield",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3c79bfc2846e7e40aac9db9079b2b2e348f0fb2da7f315fbccdaa01813cbedd",
-        "affix_carrier_source": "numeric:71b089a35988308174e351fcf3a6a68b433c4afd74246d8f4e44adbccdac417e"
+        "affix_carrier_source": "numeric:71b089a35988308174e351fcf3a6a68b433c4afd74246d8f4e44adbccdac417e",
+        "viktranium_shield_prefix_source": "c386ed70bc202b8b9858f11e4ddcd14b131d10f29690de73be01796a79568702"
     },
     {
         "affixes": [],

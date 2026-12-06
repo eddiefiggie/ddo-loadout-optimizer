@@ -40,3 +40,34 @@ def weapon_prefixes(directory):
             digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
             hosts[key] = digest, tuple(sorted(f"{mood} (Weapon)" for mood in moods))
     return hosts
+
+
+def shield_prefixes(directory, metadata):
+    """Four individual ML34 item pages, independent of the weapon station roster."""
+    pages = (
+        ("Legendary_Cataclysmic_Buckler", "Bucklers", 683764),
+        ("Legendary_Cataclysmic_Large_Shield", "Large shields", 683761),
+        ("Legendary_Cataclysmic_Small_Shield", "Small shields", 683760),
+        ("Legendary_Cataclysmic_Tower_Shield", "Tower shields", 683757),
+    )
+    moods = ("Melancholic", "Dolorous", "Miserable", "Woeful")
+    enhancements = ("+15 Enhancement Bonus", *(f"Lamordia: {mood} Slot (Weapon)" for mood in moods),
+                    "Purple Augment Slot", "Orange Augment Slot")
+    hosts = {}
+    with (Path(directory) / "fixed_host_sockets.csv").open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream))
+    for suffix, category, revision in pages:
+        path = "/page/Item:" + suffix
+        name = suffix.replace("_", " ")
+        key = (path, name, 34, category, "Offhand")
+        meta = metadata.get(name, {})
+        if (meta.get("ml"), meta.get("type"), meta.get("slot"), meta.get("revid")) != (*key[2:], revision):
+            raise ValueError(f"{name}: shield item page metadata mismatch")
+        matches = [r for r in rows if r["item_path"] == path and r["ml"] == "34"
+                   and r["category"] == category and r["slot"] == "Offhand"]
+        if len(matches) != 1 or matches[0]["ordered_colors"] != "Purple|Orange":
+            raise ValueError(f"{name}: shield socket receipt mismatch")
+        payload = (key, revision, enhancements)
+        digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
+        hosts[key] = digest, tuple(sorted(f"{mood} (Weapon)" for mood in moods))
+    return hosts

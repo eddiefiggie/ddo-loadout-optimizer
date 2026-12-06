@@ -997,3 +997,29 @@ def test_viktranium_station_requires_exact_weapon_membership_and_complete_receip
         except ValueError:
             continue
         raise AssertionError("unverified or duplicate Viktranium prefix accepted")
+
+
+def test_cataclysmic_shield_pages_bind_weapon_menu_and_preserve_existing_affix_carrier():
+    from src.viktranium_weapon_hosts import shield_prefixes
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    marker = "viktranium_shield_prefix_source"
+    hosts = [r for r in raw if marker in r]
+    assert len(hosts) == 4 and all("crafting" not in r and r["affixes"] == [] for r in hosts)
+    for row in HM.resolve_structure(hosts):
+        assert row["affixes"] == [{"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+15"}]
+        assert row["crafting"] == ["Dolorous (Weapon)", "Melancholic (Weapon)", "Miserable (Weapon)",
+                                   "Woeful (Weapon)", "Orange Augment Slot", "Purple Augment Slot"]
+    for invalid in (dict(hosts[0], crafting=[]), {**hosts[0], marker: hosts[1][marker]}):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("invalid shield receipt accepted")
+    metadata = dict(HM.load()["records"])
+    name = hosts[0]["name"]
+    metadata[name] = dict(metadata[name], revid=1)
+    try:
+        shield_prefixes(Path(HM.SHARD_PATH).parent, metadata)
+    except ValueError:
+        return
+    raise AssertionError("changed shield revision accepted")
