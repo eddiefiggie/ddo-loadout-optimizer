@@ -8142,16 +8142,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Breaker of Bodies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:06b35a7d837fc190293736ee667cd5b0a36a87070b3b021602900589c4f22ccf"
+        "affix_carrier_source": "numeric:06b35a7d837fc190293736ee667cd5b0a36a87070b3b021602900589c4f22ccf",
+        "slavers_set_source": "3426914dbc46487edad91e127ff824fadcec86073503fb14a408590d5f04fa10"
     },
     {
         "affixes": [],
@@ -33392,42 +33390,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Executioner's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c23dcbe9c9df9b1c622f330f3a13e84fdd92b12fea032882741b398966e1402b",
-        "affix_carrier_source": "numeric:73948cbdf0a1655b1ec432e6466653b867588e3e1259351892f2bf3ddb4d86fe"
+        "affix_carrier_source": "numeric:73948cbdf0a1655b1ec432e6466653b867588e3e1259351892f2bf3ddb4d86fe",
+        "slavers_set_source": "b6e76f151fff185e41a40845d9c9a12059c85314d2b437e113d46ee9c0f3a652"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Executioner's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f035ed8da3c06798e94e9e53ac2006fbe0a86be37cafd1711159ffff0fe5e69e"
+        "affix_carrier_source": "numeric:f035ed8da3c06798e94e9e53ac2006fbe0a86be37cafd1711159ffff0fe5e69e",
+        "slavers_set_source": "44e14f518494a9322b90b3f498b203a09939d00b5547ab93b4ac0d94aa2d3514"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Executioner's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d5b4857a6116d663b2f9e1054a024432e10cf337d53daa720c362859cd113592",
-        "affix_carrier_source": "numeric:e7dd6d5c0aed8e322ae3984de9aaf54439c16bbcec0dabb122b34f750651abf7"
+        "affix_carrier_source": "numeric:e7dd6d5c0aed8e322ae3984de9aaf54439c16bbcec0dabb122b34f750651abf7",
+        "slavers_set_source": "9223af33c23b71244db90429114f61f34b1094423439b3954fc1949d73543908"
     },
     {
         "affixes": [
@@ -42125,16 +42117,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Hardened Hide Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:771c2ca1849238d5b04fa112ee6965747cc3bcc64896a4aec5d439ee2e8c4b02",
-        "affix_carrier_source": "numeric:53bf45359e1a25ee3cfa061ce183ae88f23e5dda99816e16471f75381454a679"
+        "affix_carrier_source": "numeric:53bf45359e1a25ee3cfa061ce183ae88f23e5dda99816e16471f75381454a679",
+        "slavers_set_source": "0d2d107f5bb24d7388b3502bf89a2ebd3ef5e12673ce0e5cee23d862acde269e"
     },
     {
         "affixes": [],
@@ -49256,16 +49246,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Breaker of Bodies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:33dfb073b700324d6bd37124be17db1949565922b78fe938438f19858dcc8120"
+        "affix_carrier_source": "numeric:33dfb073b700324d6bd37124be17db1949565922b78fe938438f19858dcc8120",
+        "slavers_set_source": "cada4b23e0f5d28fd5ac6ccb91df2f6106585dcac702194dc5ab5768e02362ea"
     },
     {
         "affixes": [],
@@ -55948,42 +55936,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Executioner's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:591065b7e6215aff493cbdf93d9f38e13a6366fc3c4493c37538fa2bd64c0130",
-        "affix_carrier_source": "numeric:150ff8912ac0064563c6e878a57e36da55cf510d9b57c872bfe0c4b1e57676df"
+        "affix_carrier_source": "numeric:150ff8912ac0064563c6e878a57e36da55cf510d9b57c872bfe0c4b1e57676df",
+        "slavers_set_source": "59c4a269771c7f4fd53f0c7eb61acc0a0872f60e0cc72cf2ba5b3fad574d1bd6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Executioner's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:d830351ff8e9dd9cf63ffbf55023b88f2bc00f7d244d5d4d5ce74a0743cdbb5e"
+        "affix_carrier_source": "numeric:d830351ff8e9dd9cf63ffbf55023b88f2bc00f7d244d5d4d5ce74a0743cdbb5e",
+        "slavers_set_source": "fbb05469c4ab2675e176c12768fe65b655c2f1533fcece4103de47b40f5f22b2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Executioner's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c73178027f4356df36f33cbcdc4e1b6c39b1de1c908b2a4e60c95dee343abd75",
-        "affix_carrier_source": "numeric:cec973b2e126d9dbc8c912440ea84ca041ce42db1e4cd411f25aca842e73356c"
+        "affix_carrier_source": "numeric:cec973b2e126d9dbc8c912440ea84ca041ce42db1e4cd411f25aca842e73356c",
+        "slavers_set_source": "6ca2e43e6c2be1f91050b61846f3e3b651465b0060dbdd9d61ee39070e68d051"
     },
     {
         "affixes": [],
@@ -59575,16 +59557,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Hardened Hide",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9e9f9807e8fb776a43310c0ba6d1ac71c97be1d3f8ca57332512568e90e5bbd5",
-        "affix_carrier_source": "numeric:b02de242853967348530849392838b5d9605403e2ffa5e9ef5a64e98cdd97a99"
+        "affix_carrier_source": "numeric:b02de242853967348530849392838b5d9605403e2ffa5e9ef5a64e98cdd97a99",
+        "slavers_set_source": "086de034bef19b3b8033c44edd5d104806be732f357a17667e611fdb257c20ab"
     },
     {
         "affixes": [],
@@ -62973,16 +62953,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Mutilator of Minds",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7e8bccf53fba9ce8d06d41c20421eacd33e9c9739e8dee57df1dcd2c0cdeb1d0",
-        "affix_carrier_source": "numeric:e402182d34282e9c0fc1f3851dc32c5a7a293b95592a0cd502d5e993c71147c3"
+        "affix_carrier_source": "numeric:e402182d34282e9c0fc1f3851dc32c5a7a293b95592a0cd502d5e993c71147c3",
+        "slavers_set_source": "5bb8e719aa08b56d2ec947334d977a12b6d7d9307458e9a7635252d15ed18dca"
     },
     {
         "affixes": [
@@ -65099,16 +65077,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Ring of Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:09ae7508bc701732836ca67386ef606044fa3f76c45ba1a4939757bf8729dd73"
+        "affix_carrier_source": "numeric:09ae7508bc701732836ca67386ef606044fa3f76c45ba1a4939757bf8729dd73",
+        "slavers_set_source": "783fd1706882e771759f1c630cee97f6e4a114d17d35bcd1cc41924db0c49aaf"
     },
     {
         "affixes": [
@@ -67903,15 +67879,13 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fb9df8f32e465d78beda97dcbfc73af483c3f565b50805bfb7b8237cc09ecb13"
+        "url_source": "wiki_receipt_path:fb9df8f32e465d78beda97dcbfc73af483c3f565b50805bfb7b8237cc09ecb13",
+        "slavers_set_source": "a830a2148dd815a3646377cb29eab865c37c3a861742f726bf2a193acb9355c4"
     },
     {
         "affixes": [
@@ -67961,28 +67935,24 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Slave Master's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:100df9f9c96af063cbe9da45d7adf88ce65e8531d6bced1aae5617a0a6a19582"
+        "url_source": "wiki_receipt_path:100df9f9c96af063cbe9da45d7adf88ce65e8531d6bced1aae5617a0a6a19582",
+        "slavers_set_source": "62f1657fe5dd838e614a58bd9f56a5ddb8ab8b67ab70760c0143855e9279f54e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Slave Rags",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cb07ba551edb8a40c40788a34792a0653265deb847c03e319d909dc3137c1b0b",
-        "affix_carrier_source": "numeric:b0f5f247aaabf1bcc01e17ac7447810001b096c1be900da0a330728e6b982be4"
+        "affix_carrier_source": "numeric:b0f5f247aaabf1bcc01e17ac7447810001b096c1be900da0a330728e6b982be4",
+        "slavers_set_source": "c44bec22fd5a5feb3656f3579aab10b90366a28a29d3a020fae9a62c49a6a883"
     },
     {
         "affixes": [
@@ -68422,16 +68392,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Spinneret",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:45d72db0ab6bda73f1a6871ff929cc1524038058723a1b7b02c1d1096a801502",
-        "affix_carrier_source": "numeric:3b7264b227c739142079dda9ef3a048d57221257d2767d0f6c23c92fa38abc9a"
+        "affix_carrier_source": "numeric:3b7264b227c739142079dda9ef3a048d57221257d2767d0f6c23c92fa38abc9a",
+        "slavers_set_source": "6569c10eb9440e8a378abc26b4f4153b67a734d7565df3f3d230062115881935"
     },
     {
         "affixes": [
@@ -69378,16 +69346,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Symbol of the Slave Lords",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:97a627f4667c3190ada7d6a1eab4b5d2b740f5b0d60b7203fbc091db38e58e86"
+        "affix_carrier_source": "numeric:97a627f4667c3190ada7d6a1eab4b5d2b740f5b0d60b7203fbc091db38e58e86",
+        "slavers_set_source": "23302663873f0d21937349042dfd21c9350549864fca6bae3c2718ae177842c4"
     },
     {
         "affixes": [],
@@ -77950,16 +77916,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Mutilator of Minds",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:68b872ab6de7b0ffff44301906e754007d9221c6a06d9494e1229af6e14abecc",
-        "affix_carrier_source": "numeric:c3f01bec33b3ae3e8dcebaf15d81a5f9b6bbb2628fe49b0daa9fe4c3cf0f7cfa"
+        "affix_carrier_source": "numeric:c3f01bec33b3ae3e8dcebaf15d81a5f9b6bbb2628fe49b0daa9fe4c3cf0f7cfa",
+        "slavers_set_source": "e8d4be39ba89bcf3c642f4140968eb6a13b88dc0e76300a5b4bbe0a79fdf58a2"
     },
     {
         "affixes": [],
@@ -86110,16 +86074,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Ring of Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:dcd324c4d9f235f7248ccd61c40cdb65cb0710a77ad81ae58011bb5269335852"
+        "affix_carrier_source": "numeric:dcd324c4d9f235f7248ccd61c40cdb65cb0710a77ad81ae58011bb5269335852",
+        "slavers_set_source": "9856a54e19e4468a95c29e265548edac285781285bb26bcfe041f29e5d7cc64a"
     },
     {
         "affixes": [
@@ -94786,15 +94748,13 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aa8a301297c15cfa1375350e137e2dee8772a33c4640eaaaa19a29120313ceb6"
+        "url_source": "wiki_receipt_path:aa8a301297c15cfa1375350e137e2dee8772a33c4640eaaaa19a29120313ceb6",
+        "slavers_set_source": "702be2243b61b4edf99b549b8b670c5c0d239664381b7e7f5afd435e5be0159a"
     },
     {
         "affixes": [
@@ -94844,28 +94804,24 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Slave Master's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7"
+        "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7",
+        "slavers_set_source": "365662ff00c95ae8d27cf25cce0de14dc6a2da59d90141a6af06865ad7a0d9ac"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Slave Rags",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f494259074dc0a1c07ee4e33a01fb28594e7cbc3e04d9532649b498fda83cbed",
-        "affix_carrier_source": "numeric:3991f2541ec4262abcfd2b7a77d36977008435ba19594bb88874c8d8949c031a"
+        "affix_carrier_source": "numeric:3991f2541ec4262abcfd2b7a77d36977008435ba19594bb88874c8d8949c031a",
+        "slavers_set_source": "fd5a5b4682e0790605e8b90c03e2714fc6df6f360c21bbc91d0785bda89ddadf"
     },
     {
         "affixes": [
@@ -96358,16 +96314,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Spinneret",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2d077275bf350d65eec665342afdb94dee8697dbe5a03b5d4dbd9dbe15f4162f",
-        "affix_carrier_source": "numeric:be58145063b7f91fc15a2121d8035fe66eaf15cb4c1d92f05eb5edd24a243a05"
+        "affix_carrier_source": "numeric:be58145063b7f91fc15a2121d8035fe66eaf15cb4c1d92f05eb5edd24a243a05",
+        "slavers_set_source": "a780ef171ecdfd404618d9ff02a689817985cda564ba268ec6359a93e126c4a0"
     },
     {
         "affixes": [
@@ -99233,16 +99187,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Symbol of the Slave Lords",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5a67b7755dddb29214eaae1a591db755a584f5e18bbf0861689d514ce24302b3"
+        "affix_carrier_source": "numeric:5a67b7755dddb29214eaae1a591db755a584f5e18bbf0861689d514ce24302b3",
+        "slavers_set_source": "c29cbd7cdd010efd035f0edd6055f082d0a303ad305a9d9b9b9bed1ed75238d7"
     },
     {
         "affixes": [],

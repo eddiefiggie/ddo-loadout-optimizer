@@ -1194,3 +1194,29 @@ def test_upgrade_host_evidence_rejects_wrong_revision_domain_order_and_duplicate
             except ValueError:
                 continue
             raise AssertionError(f"accepted altered upgrade evidence: {new}")
+
+
+def test_named_slave_lords_set_precedes_socket_tail_and_requires_exact_evidence():
+    from collections import Counter
+    from src.slavers_set_hosts import host_receipts, restore_set_marker
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [row for row in raw if "slavers_set_source" in row]
+    hosts = host_receipts(Path(HM.SHARD_PATH).parent)
+    assert len(owned) == 24 and all("crafting" not in row for row in owned)
+    restored = list(HM.resolve_structure(owned))
+    assert {i["url"] for i in restored} == set(hosts)
+    assert Counter((i["ml"], i["crafting"][0]) for i in restored) == {
+        (8, "Slaver's Set Bonus"): 12, (28, "Legendary Slaver's Set Bonus"): 12}
+    item = dict(restored[0], slavers_set_source=owned[0]["slavers_set_source"], socket_source="wiki_tail")
+    del item["crafting"]
+    meta = HM.load()["records"][item["name"]]
+    for change, metadata in (({"ml": 28}, meta), ({"url": "/page/Item:Other"}, meta),
+                             ({"socket_source": "wiki"}, meta), ({"crafting": []}, meta),
+                             ({"slavers_set_source": owned[1]["slavers_set_source"]}, meta),
+                             ({}, dict(meta, revid=0))):
+        try:
+            restore_set_marker(dict(item, **change), hosts, metadata)
+        except ValueError:
+            continue
+        raise AssertionError(f"accepted changed Slave Lords set receipt: {change}")
