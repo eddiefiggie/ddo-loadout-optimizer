@@ -1608,7 +1608,7 @@
         "name": "Agile Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Agile_Belt"
+        "url_source": "wiki_receipt_path:51aff878331a6e61ba51fb17f04adfaa8cd81b102dfc50e0f9c6816483a08cda"
     },
     {
         "affixes": [
@@ -4029,7 +4029,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Arkat%27s_Cord_(level_12)"
+        "url_source": "wiki_receipt_path:0670e0e10f753e0db8e6e47c802a115ab2fb1df7bf035077e12aa6c8589b2b56"
     },
     {
         "affixes": [],
@@ -6916,16 +6916,13 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Baron Aubrecker's Monogrammed Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7d9733918d6bd764ff59cacc9305590130a06b16888dc5b5b1078eee041aee51"
+        "url_source": "wiki_receipt_path:7d9733918d6bd764ff59cacc9305590130a06b16888dc5b5b1078eee041aee51",
+        "waist_prefix_source": "ef20a90d1074c3b8a50d29205779fc9fee3a1270bab1483cb82e50e06ecb0b45"
     },
     {
         "affixes": [
@@ -9165,7 +9162,7 @@
         "name": "Beast-leather Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Beast-leather_Belt"
+        "url_source": "wiki_receipt_path:77636dee33d2cfa357845d8f16b97eb68496fc0aeb6cf74d0d59b2b5e0350a51"
     },
     {
         "affixes": [
@@ -9484,7 +9481,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belt_of_Brute_Strength"
+        "url_source": "wiki_receipt_path:63f23c8154216b66c7e9a2542359d318db9867a16c62cebc50230a178b94e139"
     },
     {
         "affixes": [
@@ -9620,7 +9617,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belt_of_Tongue"
+        "url_source": "wiki_receipt_path:c226c6f95a09a6f5deef5bae0ce91302ec866129e8fe90623ad3e84cd2df8c03"
     },
     {
         "affixes": [
@@ -9783,14 +9780,12 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Belt of the Burrower",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:28caee8fc217a938ca99fd68793ca5799ed3ff92dee5e2799cd2dc4064895b5e"
+        "url_source": "wiki_receipt_path:28caee8fc217a938ca99fd68793ca5799ed3ff92dee5e2799cd2dc4064895b5e",
+        "waist_prefix_source": "a83ce72ee425c9aafd853f832dee6c7da195928864e7b594e70f86dfa0616494"
     },
     {
         "affixes": [
@@ -9936,7 +9931,7 @@
         "name": "Belt of the Scoundrel",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belt_of_the_Scoundrel"
+        "url_source": "wiki_receipt_path:9a7d3ecad3b1255475598142ed60f74358b7f022e1645f158f14e008c6153c2e"
     },
     {
         "affixes": [
@@ -9954,7 +9949,7 @@
         "name": "Belt of the Scourge",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belt_of_the_Scourge"
+        "url_source": "wiki_receipt_path:61e8589906356fe0ada87f907fe3645b607bddcd20e72267ceaf26981c551358"
     },
     {
         "affixes": [
@@ -10100,7 +10095,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belt_of_the_Sun_Soul"
+        "url_source": "wiki_receipt_path:8953f7d4745e30ca23506f87789297120b0ad618712e87d1301d207990bb2227"
     },
     {
         "affixes": [
@@ -10143,7 +10138,7 @@
         "name": "Belt of the Wilds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Belt_of_the_Wilds"
+        "url_source": "wiki_receipt_path:0250fa19e61cec1edaecda971c0c55591e835e938d0589dc94aaedf8e5ee052e"
     },
     {
         "affixes": [
@@ -12227,7 +12222,7 @@
         "name": "Bolstered Bandolier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bolstered_Bandolier"
+        "url_source": "wiki_receipt_path:02a13abd75876abbd0f537a8c185c757694f6b542155b62facaf5956a42d866d"
     },
     {
         "affixes": [
@@ -16179,18 +16174,14 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Buckle of Secrets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:46778406fd62edabd835ed0a983928773e5442312d80ed3f5b851940097ea2a3"
+        "url_source": "wiki_receipt_path:46778406fd62edabd835ed0a983928773e5442312d80ed3f5b851940097ea2a3",
+        "waist_prefix_source": "9a1c684b2b33012fa1120733e1dafbe000becbf62441a23eb6bc785b8c5e7d12"
     },
     {
         "affixes": [
@@ -19248,15 +19239,13 @@
                 "value": "121"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Cavernous Chill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "waist_prefix_source": "eba5b6736b9d95350e549cfbcd48a8bd65cc3c672df2f06284814c7e8dd777ae"
     },
     {
         "affixes": [
@@ -20030,7 +20019,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki_slavers_alternate",
-        "url": "/page/Item:Chains"
+        "url_source": "wiki_receipt_path:3aed3da58db57301c65f0195b53ddc23ddde367a7751d66b4c1abded461d1751"
     },
     {
         "affixes": [],
@@ -24783,7 +24772,7 @@
         "name": "Component Carrier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Component_Carrier"
+        "url_source": "wiki_receipt_path:43eda58d5fe4b55466e06d8da79e8d698404252836ead68585b9079c6e918736"
     },
     {
         "affixes": [
@@ -27158,7 +27147,7 @@
         "name": "Creation Forge Girdle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Creation_Forge_Girdle"
+        "url_source": "wiki_receipt_path:298d488c66c4187a3efe85cea8951a0df742d7f623b43e679b8e924d79115d30"
     },
     {
         "affixes": [
@@ -29618,7 +29607,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Daggertooth%27s_Belt_(level_12)"
+        "url_source": "wiki_receipt_path:b01ebefc0a48c36f47f2a8732893dcc784d858f2fddecc42a313474abd9e74f7"
     },
     {
         "affixes": [
@@ -31041,7 +31030,7 @@
         "name": "Decorated Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Decorated_Belt"
+        "url_source": "wiki_receipt_path:55ac606ea222b6faa2bd14e6062eca1d46bf79ee3519139a448cce7a11d06bc1"
     },
     {
         "affixes": [
@@ -46046,7 +46035,7 @@
         "name": "Epic Chord of Reprisals",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Chord_of_Reprisals"
+        "url_source": "wiki_receipt_path:50474f1dccfb08e603609387853e6929c14e557c95ed2555ff572a6ecc6359b2"
     },
     {
         "affixes": [
@@ -57523,7 +57512,7 @@
         "name": "Epic Spare Hand",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Spare_Hand"
+        "url_source": "wiki_receipt_path:8393f7ae04ef71405ab08ef7d8d20e700463e507d15e168405ee0b89e640dcec"
     },
     {
         "affixes": [
@@ -62889,7 +62878,7 @@
         "name": "Feline-Faced Buckle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Feline-Faced_Buckle"
+        "url_source": "wiki_receipt_path:bb26766e96facef3c3b19cd9c3955a7b5692642da26e1cf04ad94b6749803cc3"
     },
     {
         "affixes": [
@@ -66881,14 +66870,12 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Flamewhip Belt",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "waist_prefix_source": "7a76a574e9a65208755fa4e32d154bfb09fbc8491a7b7c5879c28fe59f3233c5"
     },
     {
         "affixes": [
@@ -69999,7 +69986,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gatewarden%27s_Girdle"
+        "url_source": "wiki_receipt_path:470c765aa51b36d04d6b3753554fe45a79dcdc8ffd63bc91323e864586a9669f"
     },
     {
         "affixes": [
@@ -71312,7 +71299,7 @@
         "name": "Girdle of Lesser Fortitude",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Girdle_of_Lesser_Fortitude"
+        "url_source": "wiki_receipt_path:ce7acd236edacb26808fb57fc5dd7f5647bdc34b7249fa466603e700d4c2ef8e"
     },
     {
         "affixes": [
@@ -76970,7 +76957,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Girdle_(level_15)"
+        "url_source": "wiki_receipt_path:1fcf4ee55eda74027a1b6d17541f38cc4a5409145e5e6fffab10a53b2ac2d1be"
     },
     {
         "affixes": [
@@ -76988,7 +76975,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Girdle_(level_26)"
+        "url_source": "wiki_receipt_path:5845a409505ccad2dbdb555fcd11eee73ac7e137de60fefb92448b069a0dfbfa"
     },
     {
         "affixes": [
@@ -85183,7 +85170,7 @@
         "name": "Knight's Girdle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Knight%27s_Girdle"
+        "url_source": "wiki_receipt_path:cd8386888cbc6452d7e4c585abd03aa3df180c18affa59b31e5ad463468a387c"
     },
     {
         "affixes": [
@@ -87334,15 +87321,13 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)"
-        ],
         "name": "Legendary Admiral's Cummerbund",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "waist_prefix_source": "53ee0cfe2a406e4dab9bd4672a6931e2e93ec3cf9d89256671488315a444bfbe"
     },
     {
         "affixes": [
@@ -89166,16 +89151,13 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Baron Aubrecker's Monogrammed Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3874174b1dcc08462aad5592290dd445d03e026467d6964db0fef44ffff64339"
+        "url_source": "wiki_receipt_path:3874174b1dcc08462aad5592290dd445d03e026467d6964db0fef44ffff64339",
+        "waist_prefix_source": "fde80352e7e3957f7d19c2275c9af731413f55cd2f93a1a17547ef45f069bf2d"
     },
     {
         "affixes": [
@@ -89751,15 +89733,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Accessory)"
-        ],
         "name": "Legendary Belt of the Black Sands",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "waist_prefix_source": "0749df32e1ac54633fd6f930e3a150d86f1b711ccd5a62f3c711c950559fbdc9"
     },
     {
         "affixes": [
@@ -89808,14 +89788,12 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Legendary Belt of the Burrower",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:def69bc1f1370c6ffdf687fab1e5cd55a9e837527565aded4234b3d7fad6bfd1"
+        "url_source": "wiki_receipt_path:def69bc1f1370c6ffdf687fab1e5cd55a9e837527565aded4234b3d7fad6bfd1",
+        "waist_prefix_source": "35d0a7dc37289145ffa9bafc8b2994f4297453576c6b8752b52b7f574c8fed3c"
     },
     {
         "affixes": [
@@ -92414,18 +92392,14 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Buckle of Secrets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:72b87d0fee74b0d4a2a33c415314a4d8034027dddaf5fef0926e7071fdff3e67"
+        "url_source": "wiki_receipt_path:72b87d0fee74b0d4a2a33c415314a4d8034027dddaf5fef0926e7071fdff3e67",
+        "waist_prefix_source": "852bf57e00ef702ca8a5d668f467ccec207333f85cef60f4370a5b5dc79279f1"
     },
     {
         "affixes": [
@@ -95111,15 +95085,13 @@
                 "value": "319"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Legendary Cavernous Chill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "waist_prefix_source": "d1bcc8b9a6f34cfaa25d879b7631c7de12e76dc79197c655fe40bf12558b275a"
     },
     {
         "affixes": [
@@ -95329,7 +95301,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki_slavers_alternate",
-        "url": "/page/Item:Legendary_Chains"
+        "url_source": "wiki_receipt_path:aefb4b606e09a43e97b6d24028a702b0c55e897d5b3b1c7336e5a5d4468584bf"
     },
     {
         "affixes": [],
@@ -109265,14 +109237,12 @@
                 "value": "79"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Legendary Flamewhip Belt",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "waist_prefix_source": "5d66a3c89afba8d8dd245e3d2ec3c799473cde06c2dd01083d35e0cf5a00815e"
     },
     {
         "affixes": [
@@ -122050,16 +122020,13 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Miner's Reinforced Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:38a5b3e7e7b15d7710f6e19524a6db76660cfbcd6f4e12da6ef576765e55f445"
+        "url_source": "wiki_receipt_path:38a5b3e7e7b15d7710f6e19524a6db76660cfbcd6f4e12da6ef576765e55f445",
+        "waist_prefix_source": "7f5c67c2142993b63255cc7d3e4788e2beab52166b650b90d89f69004eb57e8d"
     },
     {
         "affixes": [
@@ -125048,15 +125015,13 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Planar Lariat",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "waist_prefix_source": "c6da329797251abb4167831d54c780463a52a87611e9ec4719f249bbb1b45be1"
     },
     {
         "affixes": [
@@ -129664,15 +129629,13 @@
                 "value": "103"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)"
-        ],
         "name": "Legendary Seaweed-woven Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "waist_prefix_source": "978c3f5589a59c61263ef0cf3ee9aef09ca666bf21ae9c3460bd57bee6598c49"
     },
     {
         "affixes": [
@@ -133431,14 +133394,12 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Legendary Six-Blade Belt",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5dd9f6cdf44cce0147c2cd9a6b5bc189a9cac813462de5595704335d8d503554"
+        "url_source": "wiki_receipt_path:5dd9f6cdf44cce0147c2cd9a6b5bc189a9cac813462de5595704335d8d503554",
+        "waist_prefix_source": "55d147e3149e543d4d0f28fcd1f9e6b5b42a3dc69ebd679beefe24f96f60e610"
     },
     {
         "affixes": [
@@ -137549,16 +137510,13 @@
                 "value": "39"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Tangle of Wires",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6d07fd7594a23f6b6150f8ba0e12c1ef41d83b3fd824bbd2e5563b55be4dcb62"
+        "url_source": "wiki_receipt_path:6d07fd7594a23f6b6150f8ba0e12c1ef41d83b3fd824bbd2e5563b55be4dcb62",
+        "waist_prefix_source": "3504b846ea9fc87b2c841c3d557c7158ea375004c4e324be09bdd9c3cc517db1"
     },
     {
         "affixes": [
@@ -137857,16 +137815,13 @@
                 "value": "57"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary The Baron's Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:03b6c881db2e6d610f39ccf7405ce859c85c3d0346d441d650c965c871a3282b"
+        "url_source": "wiki_receipt_path:03b6c881db2e6d610f39ccf7405ce859c85c3d0346d441d650c965c871a3282b",
+        "waist_prefix_source": "2202f20936eddb3460e337c8c0cb4267f12813ff3fd14ab2e9985bbb5f64e03c"
     },
     {
         "affixes": [
@@ -151264,16 +151219,13 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Miner's Reinforced Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:76f94e06e3874b2d025b62e69913382072e9436915bf2818db770631036224bc"
+        "url_source": "wiki_receipt_path:76f94e06e3874b2d025b62e69913382072e9436915bf2818db770631036224bc",
+        "waist_prefix_source": "8200f1d33eb173c90c41e0b2692a6a413a0aca21e44b54f2527ba6602dc924fe"
     },
     {
         "affixes": [
@@ -163854,15 +163806,13 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Planar Lariat",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "waist_prefix_source": "2d552baddd19789e6e2deab6f6c3b15c09b22b4dfb82b061cc02bcf9c7dd827c"
     },
     {
         "affixes": [
@@ -165813,7 +165763,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Purging_the_Pantheon"
+        "url_source": "wiki_receipt_path:03016c9448f3ce182ac6e71dc1ce47a2c71dd85eda0cd7a316d51ff29a25e9e0"
     },
     {
         "affixes": [
@@ -173251,7 +173201,7 @@
         "name": "Rugged Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rugged_Belt"
+        "url_source": "wiki_receipt_path:f87b03a00fe5aba9a684b022f85c56908821439170b422125d5d51e3f252e78d"
     },
     {
         "affixes": [
@@ -173976,7 +173926,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Sash_(level_15)"
+        "url_source": "wiki_receipt_path:e00dc1611c712d11d4e0d4f5445d82fd3adfe806a37d4e9884d6f184002c4b3d"
     },
     {
         "affixes": [
@@ -173995,7 +173945,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Sash_(level_26)"
+        "url_source": "wiki_receipt_path:d84ee3e9e0bf25f55bfc4984ea068e4b3160feb2365ce4eed1dfdb84b1012a8d"
     },
     {
         "affixes": [
@@ -184236,14 +184186,12 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Six-Blade Belt",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c3e67e4f737c93c1169d5777ad90c77e79fce377157bdab96df52bd8e00c8d97"
+        "url_source": "wiki_receipt_path:c3e67e4f737c93c1169d5777ad90c77e79fce377157bdab96df52bd8e00c8d97",
+        "waist_prefix_source": "edeeba6b55eb3859313a2f3f7f0d9c9b2cbe6c6d379247cdd55e1610971611c5"
     },
     {
         "affixes": [
@@ -184373,7 +184321,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Belt_(level_15)"
+        "url_source": "wiki_receipt_path:a3964442a79744546f36c413961d44b8e318acffa8416eabf39fc567cdfb2a39"
     },
     {
         "affixes": [
@@ -184392,7 +184340,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Belt_(level_26)"
+        "url_source": "wiki_receipt_path:fc367675026851fa6e95ff06251d88f83bbd88dcacd9e6c2d2938d3bccbd16cd"
     },
     {
         "affixes": [
@@ -186228,14 +186176,14 @@
         "name": "Spare Hand (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spare_Hand_(level_11)"
+        "url_source": "wiki_receipt_path:e35836abbdacc44baa2932a3ad861cc35f7e48a7ca4f4218d01fc11944388bcc"
     },
     {
         "affixes": [],
         "name": "Spare Hand (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spare_Hand_(level_15)"
+        "url_source": "wiki_receipt_path:b05a108cb4f55c5a68d7ce63adb42fc3aee35e53c0aca864b6f2433ced37d00c"
     },
     {
         "affixes": [
@@ -186265,7 +186213,7 @@
         "name": "Spare Hand (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spare_Hand_(level_7)"
+        "url_source": "wiki_receipt_path:a83716b861ee46c2150d0ee5e24d6b99712d1a2869779d22436f7ad24134acec"
     },
     {
         "affixes": [
@@ -190149,7 +190097,7 @@
         "name": "Steadfast Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Steadfast_Belt"
+        "url_source": "wiki_receipt_path:12988aa78f33dcd4c7ff82848c8556eebff07da3d807fa28f433448ca28004c1"
     },
     {
         "affixes": [
@@ -194977,16 +194925,13 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Tangle of Wires",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e241f1ec316487877f9f92aebad2e841be2a2f07591ddeee5ee590014a8201c1"
+        "url_source": "wiki_receipt_path:e241f1ec316487877f9f92aebad2e841be2a2f07591ddeee5ee590014a8201c1",
+        "waist_prefix_source": "3e2badd042dd7969137a1b21fcbb6ca08d0f81db35f31855990b65d9f6496106"
     },
     {
         "affixes": [
@@ -196083,16 +196028,13 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "The Baron's Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a8e65a4cfc9e17c6cfbebf7f9858a446ec9e920e7ad257f279918c645f1bed7b"
+        "url_source": "wiki_receipt_path:a8e65a4cfc9e17c6cfbebf7f9858a446ec9e920e7ad257f279918c645f1bed7b",
+        "waist_prefix_source": "d360025d5fda62764ca5b36a8b3efc4b1cd9826bac4eadb8ec9c7c2c42ba7413"
     },
     {
         "affixes": [
@@ -201639,18 +201581,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "The Unbreakable Cord",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:70d452a867a02ab6f8c273543f0dc0e90baf5f6a9c5a766d4a70e881cb1d0438"
+        "url_source": "wiki_receipt_path:70d452a867a02ab6f8c273543f0dc0e90baf5f6a9c5a766d4a70e881cb1d0438",
+        "waist_prefix_source": "d3cce11d707f91821f98c181cc1b0f12535b3593b38b2bbf8122bba8574221d4"
     },
     {
         "affixes": [
@@ -206446,7 +206383,7 @@
         "name": "Undeniable Truth",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Undeniable_Truth"
+        "url_source": "wiki_receipt_path:986cdccae994624b7bd07323c57e197b309fea51a8f1eea32f4364a967549fbe"
     },
     {
         "affixes": [
