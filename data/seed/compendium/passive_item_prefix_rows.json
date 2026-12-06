@@ -12944,6 +12944,1505 @@
           0
         ]
       ]
+    },
+    "Abyssal Arbalest": {
+      "name": "Abyssal Arbalest",
+      "url": "/page/Item:Abyssal_Arbalest",
+      "type": "Repeating Heavy Crossbows",
+      "ml": 11,
+      "slot": "Weapon",
+      "item_revision": 700102,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Fiery 3",
+        "Toxic 7",
+        "Disintegrate 2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Axe of Savaran": {
+      "name": "Axe of Savaran",
+      "url": "/page/Item:Axe_of_Savaran",
+      "type": "Throwing Axes",
+      "ml": 10,
+      "slot": "Weapon",
+      "item_revision": 683315,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Electrifying 3",
+        "Jolting 7",
+        "Limb Chopper",
+        "Dragon's Edge 3",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Brussel Sprout Beater": {
+      "name": "Brussel Sprout Beater",
+      "url": "/page/Item:Brussel_Sprout_Beater",
+      "type": "Light Hammers",
+      "ml": 25,
+      "slot": "Weapon",
+      "item_revision": 672542,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Ooze Bane 5",
+        "Bludgeoning 5",
+        "Smashing 12"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670922
+    },
+    "Dagan's Mallet": {
+      "name": "Dagan's Mallet",
+      "url": "/page/Item:Dagan%27s_Mallet",
+      "type": "Throwing Hammers",
+      "ml": 27,
+      "slot": "Weapon",
+      "item_revision": 667627,
+      "lines": [
+        "Returning",
+        "+10 Enhancement Bonus",
+        "Aligned"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Dark Star of the Deep": {
+      "name": "Dark Star of the Deep",
+      "url": "/page/Item:Dark_Star_of_the_Deep",
+      "type": "Shurikens",
+      "ml": 11,
+      "slot": "Weapon",
+      "item_revision": 707037,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Unholy 3",
+        "Crushing 7",
+        "Disintegrate 2",
+        "Vampirism 1",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Dawnbringer (level 28)": {
+      "name": "Dawnbringer (level 28)",
+      "url": "/page/Item:Dawnbringer_(level_28)",
+      "type": "Shurikens",
+      "ml": 28,
+      "slot": "Weapon",
+      "item_revision": 668737,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Duergarcraft Khopesh": {
+      "name": "Duergarcraft Khopesh",
+      "url": "/page/Item:Duergarcraft_Khopesh",
+      "type": "Khopeshes",
+      "ml": 11,
+      "slot": "Weapon",
+      "item_revision": 701508,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Slashing 3",
+        "Gashing 7"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Echo of Whelm": {
+      "name": "Echo of Whelm",
+      "url": "/page/Item:Echo_of_Whelm",
+      "type": "War Hammers",
+      "ml": 9,
+      "slot": "Weapon",
+      "item_revision": 629704,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Whelming Shockwave",
+        "Blunt Trauma",
+        "Lesser Boneshatter",
+        "Giant Bane 3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Crisis Claw": {
+      "name": "Epic Crisis Claw",
+      "url": "/page/Item:Epic_Crisis_Claw",
+      "type": "Heavy Picks",
+      "ml": 27,
+      "slot": "Weapon",
+      "item_revision": 678686,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Entropic 6",
+        "Maiming 6",
+        "Armor-Piercing 19%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Hellfire Crossbow": {
+      "name": "Epic Hellfire Crossbow",
+      "url": "/page/Item:Epic_Hellfire_Crossbow",
+      "type": "Repeating Heavy Crossbows",
+      "ml": 20,
+      "slot": "Weapon",
+      "item_revision": 668708,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Flamebitten",
+        "Flaming Blast 4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Noxious Fang": {
+      "name": "Epic Noxious Fang",
+      "url": "/page/Item:Epic_Noxious_Fang",
+      "type": "Throwing Daggers",
+      "ml": 20,
+      "slot": "Weapon",
+      "item_revision": 713339,
+      "lines": [
+        "+9 Enhancement Bonus",
+        "Poisonous 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Epic Scraps of Enlightenment": {
+      "name": "Epic Scraps of Enlightenment",
+      "url": "/page/Item:Epic_Scraps_of_Enlightenment",
+      "type": "Handwraps",
+      "ml": 28,
+      "slot": "Weapon",
+      "item_revision": 672348,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Holy VI",
+        "Solar VI",
+        "Impact"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Hellstroke Heavy Mace": {
+      "name": "Hellstroke Heavy Mace",
+      "url": "/page/Item:Hellstroke_Heavy_Mace",
+      "type": "Heavy Maces",
+      "ml": 28,
+      "slot": "Weapon",
+      "item_revision": 631408,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Maiming 6",
+        "Impact",
+        "Doublestrike 15%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Ivy Wraps (level 15)": {
+      "name": "Ivy Wraps (level 15)",
+      "url": "/page/Item:Ivy_Wraps_(level_15)",
+      "type": "Handwraps",
+      "ml": 15,
+      "slot": "Weapon",
+      "item_revision": 672364,
+      "lines": [
+        "Spiked",
+        "+4 Enhancement Bonus",
+        "Bleed"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Ivy Wraps (level 16)": {
+      "name": "Ivy Wraps (level 16)",
+      "url": "/page/Item:Ivy_Wraps_(level_16)",
+      "type": "Handwraps",
+      "ml": 16,
+      "slot": "Weapon",
+      "item_revision": 672365,
+      "lines": [
+        "Spiked",
+        "+5 Enhancement Bonus",
+        "Bleed"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Ivy Wraps (level 17)": {
+      "name": "Ivy Wraps (level 17)",
+      "url": "/page/Item:Ivy_Wraps_(level_17)",
+      "type": "Handwraps",
+      "ml": 17,
+      "slot": "Weapon",
+      "item_revision": 672366,
+      "lines": [
+        "Spiked",
+        "+5 Enhancement Bonus",
+        "Hemorrhaging"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Axe of Savaran": {
+      "name": "Legendary Axe of Savaran",
+      "url": "/page/Item:Legendary_Axe_of_Savaran",
+      "type": "Throwing Axes",
+      "ml": 34,
+      "slot": "Weapon",
+      "item_revision": 687101,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Electrifying 7",
+        "Jolting 16",
+        "Limb Chopper",
+        "Dragon's Edge 7",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Echo of Whelm": {
+      "name": "Legendary Echo of Whelm",
+      "url": "/page/Item:Legendary_Echo_of_Whelm",
+      "type": "War Hammers",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 632152,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Whelming Shockwave",
+        "Blunt Trauma",
+        "Bonesplitter",
+        "Giant Bane 6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Envenomed Blade": {
+      "name": "Legendary Envenomed Blade",
+      "url": "/page/Item:Legendary_Envenomed_Blade",
+      "type": "Short Swords",
+      "ml": 30,
+      "slot": "Weapon",
+      "item_revision": 632168,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Poison Blast 6",
+        "Legendary Paralysis",
+        "Armor-Piercing 21%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "Legendary Hellfire Crossbow": {
+      "name": "Legendary Hellfire Crossbow",
+      "url": "/page/Item:Legendary_Hellfire_Crossbow",
+      "type": "Repeating Heavy Crossbows",
+      "ml": 30,
+      "slot": "Weapon",
+      "item_revision": 668710,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flamebitten",
+        "Flaming Blast 6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Midnight Greetings": {
+      "name": "Legendary Midnight Greetings",
+      "url": "/page/Item:Legendary_Midnight_Greetings",
+      "type": "Kukris",
+      "ml": 30,
+      "slot": "Weapon",
+      "item_revision": 672523,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Improved Deception +20",
+        "Utter Disintegration",
+        "Legendary Paralysis"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Repeating Light Crossbow of the Golden Age": {
+      "name": "Legendary Repeating Light Crossbow of the Golden Age",
+      "url": "/page/Item:Legendary_Repeating_Light_Crossbow_of_the_Golden_Age",
+      "type": "Repeating Light Crossbows",
+      "ml": 33,
+      "slot": "Weapon",
+      "item_revision": 666477,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Force Blast 7",
+        "Impactful 7",
+        "Sovereign Vorpal",
+        "Entropic 7"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Savaran's Tooth": {
+      "name": "Legendary Savaran's Tooth",
+      "url": "/page/Item:Legendary_Savaran%27s_Tooth",
+      "type": "Rapiers",
+      "ml": 34,
+      "slot": "Weapon",
+      "item_revision": 683736,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Electrifying 7",
+        "Jolting 16",
+        "Heartseeker VI"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670919
+    },
+    "Legendary Suncrusher": {
+      "name": "Legendary Suncrusher",
+      "url": "/page/Item:Legendary_Suncrusher",
+      "type": "Morningstars",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 641213,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fiery 6",
+        "Coruscating 6",
+        "Aligned"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 671055
+    },
+    "Legendary Wing of Tailara": {
+      "name": "Legendary Wing of Tailara",
+      "url": "/page/Item:Legendary_Wing_of_Tailara",
+      "type": "Khopeshes",
+      "ml": 34,
+      "slot": "Weapon",
+      "item_revision": 683739,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Chilling 7",
+        "Freezing 16"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Nova, the Wild Star": {
+      "name": "Nova, the Wild Star",
+      "url": "/page/Item:Nova,_the_Wild_Star",
+      "type": "Shurikens",
+      "ml": 33,
+      "slot": "Weapon",
+      "item_revision": 668754,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Phosphor": {
+      "name": "Phosphor",
+      "url": "/page/Item:Phosphor",
+      "type": "Heavy Maces",
+      "ml": 14,
+      "slot": "Weapon",
+      "item_revision": 633954,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Sun Burst",
+        "Righteous",
+        "Coruscating 2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Savaran's Tooth": {
+      "name": "Savaran's Tooth",
+      "url": "/page/Item:Savaran%27s_Tooth",
+      "type": "Rapiers",
+      "ml": 10,
+      "slot": "Weapon",
+      "item_revision": 683741,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Electrifying 3",
+        "Jolting 7",
+        "Heartseeker III"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670919
+    },
+    "Savior, the Breaker of Chains": {
+      "name": "Savior, the Breaker of Chains",
+      "url": "/page/Item:Savior,_the_Breaker_of_Chains",
+      "type": "Light Hammers",
+      "ml": 28,
+      "slot": "Weapon",
+      "item_revision": 672578,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Impactful 6",
+        "Bludgeoning 6",
+        "Reverberating 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670922
+    },
+    "Slaver's Hand Crossbow": {
+      "name": "Slaver's Hand Crossbow",
+      "url": "/page/Item:Slaver%27s_Hand_Crossbow",
+      "type": "Repeating Light Crossbows",
+      "ml": 21,
+      "slot": "Weapon",
+      "item_revision": 677122,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Nightshade Venom"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Suncrusher": {
+      "name": "Suncrusher",
+      "url": "/page/Item:Suncrusher",
+      "type": "Morningstars",
+      "ml": 15,
+      "slot": "Weapon",
+      "item_revision": 641214,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Fiery 4",
+        "Coruscating 4",
+        "Aligned"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 671055
+    },
+    "The Hallowed Splinters": {
+      "name": "The Hallowed Splinters",
+      "url": "/page/Item:The_Hallowed_Splinters",
+      "type": "Heavy Crossbows",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 667157,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Labrythine Edge": {
+      "name": "The Labrythine Edge",
+      "url": "/page/Item:The_Labrythine_Edge",
+      "type": "Kukris",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 722370,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Vampiric Rocksplitter": {
+      "name": "Vampiric Rocksplitter",
+      "url": "/page/Item:Vampiric_Rocksplitter",
+      "type": "Heavy Picks",
+      "ml": 12,
+      "slot": "Weapon",
+      "item_revision": 635693,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Sonic Blast 3",
+        "Reverberating 3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Wing of Tailara": {
+      "name": "Wing of Tailara",
+      "url": "/page/Item:Wing_of_Tailara",
+      "type": "Khopeshes",
+      "ml": 10,
+      "slot": "Weapon",
+      "item_revision": 683738,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Chilling 3",
+        "Freezing 7"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Ratkiller (legacy) (level 20)": {
+      "name": "Epic Ratkiller (legacy) (level 20)",
+      "url": "/page/Item:Epic_Ratkiller_(legacy)_(level_20)",
+      "type": "Mauls",
+      "ml": 20,
+      "slot": "Weapon",
+      "item_revision": 630305,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+5 Enhancement Bonus",
+        "Stunning +8",
+        "Greater Animal Bane",
+        "Unbalancing",
+        "Staggering Blow"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Ratkiller (legacy) (level 24)": {
+      "name": "Epic Ratkiller (legacy) (level 24)",
+      "url": "/page/Item:Epic_Ratkiller_(legacy)_(level_24)",
+      "type": "Mauls",
+      "ml": 24,
+      "slot": "Weapon",
+      "item_revision": 630306,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+6 Enhancement Bonus",
+        "Stunning +12",
+        "Greater Animal Bane",
+        "Unbalancing",
+        "Staggering Blow"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Hunter's Slayer (level 24)": {
+      "name": "Hunter's Slayer (level 24)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_24)",
+      "type": "Great Swords",
+      "ml": 24,
+      "slot": "Weapon",
+      "item_revision": 649978,
+      "lines": [
+        "Silver, Alchemical",
+        "+7 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Hunter's Slayer (level 25)": {
+      "name": "Hunter's Slayer (level 25)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_25)",
+      "type": "Great Swords",
+      "ml": 25,
+      "slot": "Weapon",
+      "item_revision": 649983,
+      "lines": [
+        "Silver, Alchemical",
+        "+8 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Hunter's Slayer (level 26)": {
+      "name": "Hunter's Slayer (level 26)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_26)",
+      "type": "Great Swords",
+      "ml": 26,
+      "slot": "Weapon",
+      "item_revision": 649979,
+      "lines": [
+        "Silver, Alchemical",
+        "+8 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Beacon of Night": {
+      "name": "Legendary Beacon of Night",
+      "url": "/page/Item:Legendary_Beacon_of_Night",
+      "type": "Heavy Maces",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 631808,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Reverberating 6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Sunken Obscurity": {
+      "name": "Legendary Sunken Obscurity",
+      "url": "/page/Item:Legendary_Sunken_Obscurity",
+      "type": "Kamas",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 672470,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Negativity 6",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Legendary Sunken Virtue": {
+      "name": "Legendary Sunken Virtue",
+      "url": "/page/Item:Legendary_Sunken_Virtue",
+      "type": "Kamas",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 672472,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Holy 6",
+        "Keen",
+        "Axiomatic 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Needle, Quill-slinger": {
+      "name": "Needle, Quill-slinger",
+      "url": "/page/Item:Needle,_Quill-slinger",
+      "type": "Repeating Light Crossbows",
+      "ml": 23,
+      "slot": "Weapon",
+      "item_revision": 668706,
+      "lines": [
+        "+7 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Ratkiller (legacy) (level 12)": {
+      "name": "Ratkiller (legacy) (level 12)",
+      "url": "/page/Item:Ratkiller_(legacy)_(level_12)",
+      "type": "Mauls",
+      "ml": 12,
+      "slot": "Weapon",
+      "item_revision": 634126,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+3 Enhancement Bonus",
+        "Stunning +6",
+        "Animal Bane",
+        "Unbalancing"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Ratkiller (legacy) (level 16)": {
+      "name": "Ratkiller (legacy) (level 16)",
+      "url": "/page/Item:Ratkiller_(legacy)_(level_16)",
+      "type": "Mauls",
+      "ml": 16,
+      "slot": "Weapon",
+      "item_revision": 634127,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+4 Enhancement Bonus",
+        "Stunning +8",
+        "Greater Animal Bane",
+        "Unbalancing",
+        "Staggering Blow"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Salazar, Borne of Hemlock": {
+      "name": "Salazar, Borne of Hemlock",
+      "url": "/page/Item:Salazar,_Borne_of_Hemlock",
+      "type": "Shurikens",
+      "ml": 29,
+      "slot": "Weapon",
+      "item_revision": 668741,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Spite, the Fractured Shards": {
+      "name": "Spite, the Fractured Shards",
+      "url": "/page/Item:Spite,_the_Fractured_Shards",
+      "type": "Shurikens",
+      "ml": 28,
+      "slot": "Weapon",
+      "item_revision": 668738,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Sunken Obscurity": {
+      "name": "Sunken Obscurity",
+      "url": "/page/Item:Sunken_Obscurity",
+      "type": "Kamas",
+      "ml": 15,
+      "slot": "Weapon",
+      "item_revision": 672483,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Negativity 4",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Sunken Virtue": {
+      "name": "Sunken Virtue",
+      "url": "/page/Item:Sunken_Virtue",
+      "type": "Kamas",
+      "ml": 15,
+      "slot": "Weapon",
+      "item_revision": 672485,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Holy 4",
+        "Keen",
+        "Axiomatic 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670928
     }
   }
 }

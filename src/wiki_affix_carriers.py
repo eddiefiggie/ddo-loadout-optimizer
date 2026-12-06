@@ -1256,6 +1256,56 @@ _SPECTRE_BUCKLERS = {
 
 
 _INDIVIDUAL_WEAPON_PREFIXES = {
+    700102: ('Repeating Heavy Crossbows', 11, '+5 Enhancement Bonus', 'Fiery 3', 'Toxic 7', 'Disintegrate 2'),
+    683315: ('Throwing Axes', 10, '+5 Enhancement Bonus', 'Electrifying 3', 'Jolting 7', 'Limb Chopper', "Dragon's Edge 3", 'Returning'),
+    672542: ('Light Hammers', 25, '+7 Enhancement Bonus', 'Ooze Bane 5', 'Bludgeoning 5', 'Smashing 12'),
+    667627: ('Throwing Hammers', 27, 'Returning', '+10 Enhancement Bonus', 'Aligned'),
+    707037: ('Shurikens', 11, '+5 Enhancement Bonus', 'Unholy 3', 'Crushing 7', 'Disintegrate 2', 'Vampirism 1', 'Returning'),
+    668737: ('Shurikens', 28, '+12 Enhancement Bonus', 'Returning'),
+    701508: ('Khopeshes', 11, '+5 Enhancement Bonus', 'Slashing 3', 'Gashing 7'),
+    629704: ('War Hammers', 9, '+3 Enhancement Bonus', 'Whelming Shockwave', 'Blunt Trauma', 'Lesser Boneshatter', 'Giant Bane 3'),
+    678686: ('Heavy Picks', 27, '+15 Enhancement Bonus', 'Entropic 6', 'Maiming 6', 'Armor-Piercing 19%'),
+    668708: ('Repeating Heavy Crossbows', 20, '+6 Enhancement Bonus', 'Flamebitten', 'Flaming Blast 4'),
+    713339: ('Throwing Daggers', 20, '+9 Enhancement Bonus', 'Poisonous 4'),
+    672348: ('Handwraps', 28, '+12 Enhancement Bonus', 'Holy VI', 'Solar VI', 'Impact'),
+    631408: ('Heavy Maces', 28, '+15 Enhancement Bonus', 'Maiming 6', 'Impact', 'Doublestrike 15%'),
+    672364: ('Handwraps', 15, 'Spiked', '+4 Enhancement Bonus', 'Bleed'),
+    672365: ('Handwraps', 16, 'Spiked', '+5 Enhancement Bonus', 'Bleed'),
+    672366: ('Handwraps', 17, 'Spiked', '+5 Enhancement Bonus', 'Hemorrhaging'),
+    687101: ('Throwing Axes', 34, '+15 Enhancement Bonus', 'Electrifying 7', 'Jolting 16', 'Limb Chopper', "Dragon's Edge 7", 'Returning'),
+    631808: ('Heavy Maces', 29, '+15 Enhancement Bonus', 'Reverberating 6'),
+    632152: ('War Hammers', 29, '+15 Enhancement Bonus', 'Legendary Whelming Shockwave', 'Blunt Trauma', 'Bonesplitter', 'Giant Bane 6'),
+    632168: ('Short Swords', 30, '+15 Enhancement Bonus', 'Poison Blast 6', 'Legendary Paralysis', 'Armor-Piercing 21%'),
+    668710: ('Repeating Heavy Crossbows', 30, '+15 Enhancement Bonus', 'Flamebitten', 'Flaming Blast 6'),
+    672523: ('Kukris', 30, '+15 Enhancement Bonus', 'Improved Deception +20', 'Utter Disintegration', 'Legendary Paralysis'),
+    666477: ('Repeating Light Crossbows', 33, '+15 Enhancement Bonus', 'Force Blast 7', 'Impactful 7', 'Sovereign Vorpal', 'Entropic 7'),
+    683736: ('Rapiers', 34, '+15 Enhancement Bonus', 'Electrifying 7', 'Jolting 16', 'Heartseeker VI'),
+    641213: ('Morningstars', 29, '+15 Enhancement Bonus', 'Fiery 6', 'Coruscating 6', 'Aligned'),
+    672470: ('Kamas', 29, '+15 Enhancement Bonus', 'Negativity 6', 'Keen'),
+    672472: ('Kamas', 29, '+15 Enhancement Bonus', 'Holy 6', 'Keen', 'Axiomatic 6'),
+    683739: ('Khopeshes', 34, '+15 Enhancement Bonus', 'Chilling 7', 'Freezing 16'),
+    668706: ('Repeating Light Crossbows', 23, '+7 Enhancement Bonus'),
+    668754: ('Shurikens', 33, '+15 Enhancement Bonus', 'Dripping with Magma'),
+    633954: ('Heavy Maces', 14, '+5 Enhancement Bonus', 'Sun Burst', 'Righteous', 'Coruscating 2'),
+    668741: ('Shurikens', 29, '+15 Enhancement Bonus'),
+    683741: ('Rapiers', 10, '+5 Enhancement Bonus', 'Electrifying 3', 'Jolting 7', 'Heartseeker III'),
+    672578: ('Light Hammers', 28, '+15 Enhancement Bonus', 'Impactful 6', 'Bludgeoning 6', 'Reverberating 6'),
+    677122: ('Repeating Light Crossbows', 21, '+6 Enhancement Bonus', 'Nightshade Venom'),
+    668738: ('Shurikens', 28, '+15 Enhancement Bonus'),
+    641214: ('Morningstars', 15, '+5 Enhancement Bonus', 'Fiery 4', 'Coruscating 4', 'Aligned'),
+    672483: ('Kamas', 15, '+5 Enhancement Bonus', 'Negativity 4', 'Keen'),
+    672485: ('Kamas', 15, '+5 Enhancement Bonus', 'Holy 4', 'Keen', 'Axiomatic 4'),
+    667157: ('Heavy Crossbows', 29, '+15 Enhancement Bonus'),
+    722370: ('Kukris', 29, '+15 Enhancement Bonus'),
+    635693: ('Heavy Picks', 12, '+5 Enhancement Bonus', 'Sonic Blast 3', 'Reverberating 3'),
+    683738: ('Khopeshes', 10, '+5 Enhancement Bonus', 'Chilling 3', 'Freezing 7'),
+    634126: ('Mauls', 12, 'Upgradeable - Tier 1', '+3 Enhancement Bonus', 'Stunning +6', 'Animal Bane', 'Unbalancing'),
+    634127: ('Mauls', 16, 'Upgradeable - Tier 1', '+4 Enhancement Bonus', 'Stunning +8', 'Greater Animal Bane', 'Unbalancing', 'Staggering Blow'),
+    630305: ('Mauls', 20, 'Upgradeable - Tier 1', '+5 Enhancement Bonus', 'Stunning +8', 'Greater Animal Bane', 'Unbalancing', 'Staggering Blow'),
+    630306: ('Mauls', 24, 'Upgradeable - Tier 1', '+6 Enhancement Bonus', 'Stunning +12', 'Greater Animal Bane', 'Unbalancing', 'Staggering Blow'),
+    649978: ('Great Swords', 24, 'Silver, Alchemical', '+7 Enhancement Bonus', 'Keen'),
+    649983: ('Great Swords', 25, 'Silver, Alchemical', '+8 Enhancement Bonus', 'Keen'),
+    649979: ('Great Swords', 26, 'Silver, Alchemical', '+8 Enhancement Bonus', 'Keen'),
     683312: ("Great Axes", 10, "+5 Enhancement Bonus", "Poisonous 3", "Toxic 7", "Limb Chopper"),
     683313: ("Great Axes", 34, "+15 Enhancement Bonus", "Poisonous 7", "Toxic 16", "Limb Chopper"),
     629765: ("Great Axes", 1, "Masterwork", "Fire Touch"),
@@ -1314,6 +1364,21 @@ def passive_item_carrier(item, receipt, row):
         for line in lines:
             if line.endswith(" Enhancement Bonus"):
                 ranked[line] = ["Enhancement Bonus (Weapon)", "Enhancement", int(line.split()[0])]
+            elif line in ("Whelming Shockwave", "Legendary Whelming Shockwave", "Sovereign Disruption",
+                          "Glass Shards", "Sovereign Vorpal", "Sun Burst", "Utter Disintegration"):
+                retained[line] = (line, "Bool", 1)
+            elif line in ("Vampirism 1", "Maiming 6"):
+                retained[line] = (line.split()[0], "Bool", 1)
+            elif line.startswith("Dragon's Edge "):
+                retained[line] = ("Dragon's Edge", "Enhancement", line.split()[-1])
+            elif line.startswith("Stunning +"):
+                retained[line] = ("Stunning", "Enhancement", line.split("+")[1])
+            elif line.startswith("Armor-Piercing ") or line == "Doublestrike 15%":
+                ranked[line] = [line.split()[0], "Enhancement", int(line.split()[1][:-1])]
+            elif line == "Improved Deception +20":
+                ranked[line] = ["Improved Deception", "Enhancement", 20]
+            elif line in ("Holy VI", "Solar VI", "Heartseeker VI", "Heartseeker III"):
+                ranked[line] = [line.split()[0], "Bool", 1]
             elif line == "Jerky — 3 Charges":
                 retained[line] = ("Jerky clicky", "Bool", 1)
             else:
@@ -1590,7 +1655,7 @@ def passive_item_carrier(item, receipt, row):
     if negative_staff:
         ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
         ranked["Lesser Halfling Bane"] = ["Lesser Halfling Bane", "Bool", 1]
-    if not category_weapon and not first_implement and not holy_starter and not negative_staff and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+    if not direct_weapon and not category_weapon and not first_implement and not holy_starter and not negative_staff and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
         implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], _STAFF_PREFIX_GRANTS.get(row["item_revision"], (None, None)))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
@@ -1691,6 +1756,14 @@ def passive_item_carrier(item, receipt, row):
         if spectre and printed == 1 and not protection:
             continue
         if category_row and printed == 0:
+            continue
+        if revision in (649978, 649983, 649979) and printed == 0:
+            with SHARD.with_name("fixed_weapon_effects.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"] and r["effect"] == "Silver"]
+            if (len(anchors) != 1 or anchors[0]["category"] != "Great_Swords" or anchors[0]["catalog_name"] != name
+                    or anchors[0]["ml"] != str(row["ml"]) or anchors[0]["position"] != "0"
+                    or anchors[0]["copies"] != "1" or any(a["name"] == "Silver" for a in tail)):
+                raise ValueError(f"{name}: changed silver material occurrence")
             continue
         if nightshield_armor and printed == 0:
             with SHARD.with_name("fixed_activated_effects.csv").open(newline="") as stream:
@@ -1811,7 +1884,7 @@ def passive_item_carrier(item, receipt, row):
             continue
         if revision == 671208 and line == "Greater Bleeding":
             fixed = ("fixed_weapon_effect_labels", 671053, line, line, "Bool")
-        if cove_base and printed == 0:
+        if (cove_base or revision in (634126, 634127, 630305, 630306)) and printed == 0:
             if line != "Upgradeable - Tier 1":
                 raise ValueError(f"{name}: changed Crystal Cove base tier")
             fixed = ("cove_tier_labels", revision, "Upgradeable - Tier", "1", "Untyped")
