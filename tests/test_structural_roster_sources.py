@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5279
+    assert sum(len(r["affixes"]) for r in rows) == 5206
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 128 and sum(len(row["positions"]) for row in hosts.values()) == 322
+    assert len(hosts) == 158 and sum(len(row["positions"]) for row in hosts.values()) == 395
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1808,3 +1808,15 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
         carriers.ordered_numeric_carrier(dict(item, affixes=[{"name": "Intelligence"}]), receipt, row)
     with patch.object(carriers, "_rune_rows", return_value={}), raises(ValueError):
         carriers.ordered_numeric_carrier(item, receipt, row)
+
+
+def test_neck_wrist_literal_qualifiers_units_and_held_ranks():
+    from src import wiki_affix_carriers as carriers
+    matches = carriers.printed_numeric_matches
+    assert matches("Quality Fortification +40%", ["Fortification", "Quality", 40])
+    assert not matches("Fortification +40%", ["Fortification", "Quality", 40])
+    assert not matches("Quality Fortification +40", ["Fortification", "Quality", 40])
+    rows = carriers.ordered_numeric_hosts()
+    assert rows["Bracers of the Sun Soul"]["positions"] == [0, 1]
+    assert 1 not in rows["Brightlord, the Sigil of the Flame"]["positions"]
+    assert "Epic Jidz-Tet'ka" not in rows

@@ -3121,6 +3121,599 @@
         3,
         5
       ]
+    },
+    "Lorrik's Necklace": {
+      "name": "Lorrik's Necklace",
+      "url": "/page/Item:Lorrik%27s_Necklace",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 633293,
+      "lines": [
+        "Wisdom +6",
+        "Wizardry VI",
+        "Efficient Metamagic - Empower Healing II"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Beholder Optic Nerves": {
+      "name": "Beholder Optic Nerves",
+      "url": "/page/Item:Beholder_Optic_Nerves",
+      "ml": 7,
+      "printed_ml": "7",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 628508,
+      "lines": [
+        "Search +7",
+        "Spot +7"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Elder's Focus": {
+      "name": "Epic Elder's Focus",
+      "url": "/page/Item:Epic_Elder%27s_Focus",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 690949,
+      "lines": [
+        "Wizardry +195",
+        "Illusion Focus +6",
+        "Magical Sheltering +24"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Elder's Focus": {
+      "name": "Legendary Elder's Focus",
+      "url": "/page/Item:Legendary_Elder%27s_Focus",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 689836,
+      "lines": [
+        "Wizardry +277",
+        "Illusion Focus +8",
+        "Magical Sheltering +34"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Shaman's Beads": {
+      "name": "Epic Shaman's Beads",
+      "url": "/page/Item:Epic_Shaman%27s_Beads",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 689830,
+      "lines": [
+        "Charisma +9",
+        "Evocation Focus +6",
+        "Shield +9"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Shaman's Beads": {
+      "name": "Legendary Shaman's Beads",
+      "url": "/page/Item:Legendary_Shaman%27s_Beads",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 689840,
+      "lines": [
+        "Charisma +13",
+        "Evocation Focus +8",
+        "Shield +13"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "War Wizard's Amulet": {
+      "name": "War Wizard's Amulet",
+      "url": "/page/Item:War_Wizard%27s_Amulet",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 690579,
+      "lines": [
+        "Protection +6",
+        "Spell Focus I",
+        "Greater Elemental Spell Power"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Symbol of the Shining Sun": {
+      "name": "Symbol of the Shining Sun",
+      "url": "/page/Item:Symbol_of_the_Shining_Sun",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 635197,
+      "lines": [
+        "Wisdom +7",
+        "Insightful Charisma +2",
+        "Concentration +15"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Elyd Charm": {
+      "name": "Elyd Charm",
+      "url": "/page/Item:Elyd_Charm",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 629763,
+      "lines": [
+        "Anthem",
+        "Charisma +13",
+        "Insightful Devotion +72"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Lorik's Necklace": {
+      "name": "Legendary Lorik's Necklace",
+      "url": "/page/Item:Legendary_Lorik%27s_Necklace",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 632564,
+      "lines": [
+        "Insightful Wisdom +6",
+        "Wizardry +283",
+        "Efficient Metamagic - Empower Healing II",
+        "Exceptional Healing Amplification +14"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Adherent's Pendant": {
+      "name": "Legendary Adherent's Pendant",
+      "url": "/page/Item:Legendary_Adherent%27s_Pendant",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 640313,
+      "lines": [
+        "Healing Lore +21%",
+        "Devotion +146",
+        "Wizardry +277"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Song-Chime Locket": {
+      "name": "Song-Chime Locket",
+      "url": "/page/Item:Song-Chime_Locket",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 634902,
+      "lines": [
+        "Sonic Absorption +26%",
+        "Insightful Magical Sheltering +10",
+        "Will Save +8"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Song-Chime Locket": {
+      "name": "Legendary Song-Chime Locket",
+      "url": "/page/Item:Legendary_Song-Chime_Locket",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 632962,
+      "lines": [
+        "Sonic Absorption +36%",
+        "Insightful Magical Sheltering +17",
+        "Will Save +12"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Pendant of the Red Abishai": {
+      "name": "Pendant of the Red Abishai",
+      "url": "/page/Item:Pendant_of_the_Red_Abishai",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 633906,
+      "lines": [
+        "Fire Absorption +16%",
+        "Insightful Combat Mastery +2",
+        "Enhanced Ki +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Pendant of the Red Abishai": {
+      "name": "Epic Pendant of the Red Abishai",
+      "url": "/page/Item:Epic_Pendant_of_the_Red_Abishai",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 658854,
+      "lines": [
+        "Quality Wisdom +2",
+        "Fire Absorption +27%",
+        "Insightful Combat Mastery +4",
+        "Enhanced Ki +3"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Pendant of the Red Abishai": {
+      "name": "Legendary Pendant of the Red Abishai",
+      "url": "/page/Item:Legendary_Pendant_of_the_Red_Abishai",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 632678,
+      "lines": [
+        "Quality Wisdom +3",
+        "Fire Absorption +36%",
+        "Insightful Combat Mastery +6",
+        "Enhanced Ki +4"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Breath of Vitality": {
+      "name": "Breath of Vitality",
+      "url": "/page/Item:Breath_of_Vitality",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 685050,
+      "lines": [
+        "Quality Healing Lore +9%",
+        "Quality Devotion +40",
+        "Divine Augmentation IX"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Glabrezu Claw Pendant": {
+      "name": "Glabrezu Claw Pendant",
+      "url": "/page/Item:Glabrezu_Claw_Pendant",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 707337,
+      "lines": [
+        "Quality Accuracy +2",
+        "Quality Seeker +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Glabrezu Claw Pendant": {
+      "name": "Legendary Glabrezu Claw Pendant",
+      "url": "/page/Item:Legendary_Glabrezu_Claw_Pendant",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 707320,
+      "lines": [
+        "Quality Accuracy +5",
+        "Quality Seeker +3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bracers of the Sun Soul": {
+      "name": "Bracers of the Sun Soul",
+      "url": "/page/Item:Bracers_of_the_Sun_Soul",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 628741,
+      "lines": [
+        "Wisdom +7",
+        "Insightful Constitution +2",
+        "Parrying VIII"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Hallowed Castigators": {
+      "name": "Hallowed Castigators",
+      "url": "/page/Item:Hallowed_Castigators",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 631347,
+      "lines": [
+        "Devotion +94",
+        "Healing Lore +14%",
+        "Insightful Sheltering +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Hallowed Castigators": {
+      "name": "Legendary Hallowed Castigators",
+      "url": "/page/Item:Legendary_Hallowed_Castigators",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 632423,
+      "lines": [
+        "Devotion +142",
+        "Healing Lore +21%",
+        "Insightful Sheltering +17"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Brightlord, the Sigil of the Flame": {
+      "name": "Brightlord, the Sigil of the Flame",
+      "url": "/page/Item:Brightlord,_the_Sigil_of_the_Flame",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 628786,
+      "lines": [
+        "Charisma +14",
+        "Speed +30%",
+        "Armor-Piercing 22%",
+        "Extra Smites 3"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Vambrace of the Summer Court": {
+      "name": "Vambrace of the Summer Court",
+      "url": "/page/Item:Vambrace_of_the_Summer_Court",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 635684,
+      "lines": [
+        "Insightful Seeker +1",
+        "Insightful Doublestrike 1%",
+        "Extra Smites 2",
+        "Charisma +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Goristro-Hide Bracers": {
+      "name": "Goristro-Hide Bracers",
+      "url": "/page/Item:Goristro-Hide_Bracers",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 707422,
+      "lines": [
+        "Insightful Incite +23",
+        "Quality Fortification +20%",
+        "Smoke Screen +21%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Goristro-Hide Bracers": {
+      "name": "Legendary Goristro-Hide Bracers",
+      "url": "/page/Item:Legendary_Goristro-Hide_Bracers",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 707400,
+      "lines": [
+        "Insightful Incite +62",
+        "Quality Fortification +40%",
+        "Smoke Screen +39%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bracers of Twisting Shade (level 18)": {
+      "name": "Bracers of Twisting Shade (level 18)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_18)",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648909,
+      "lines": [
+        "Blurry",
+        "Disable Device +17",
+        "Search +17",
+        "Exceptional Seeker +3",
+        "Resistance +5"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Bracers of Twisting Shade (level 23)": {
+      "name": "Bracers of Twisting Shade (level 23)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648911,
+      "lines": [
+        "Blurry",
+        "Disable Device +17",
+        "Search +17",
+        "Exceptional Seeker +4",
+        "Resistance +6"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Bracers of Twisting Shade (level 24)": {
+      "name": "Bracers of Twisting Shade (level 24)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648910,
+      "lines": [
+        "Blurry",
+        "Disable Device +17",
+        "Search +17",
+        "Exceptional Seeker +4",
+        "Resistance +7"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Bracers of Twisting Shade (level 25)": {
+      "name": "Bracers of Twisting Shade (level 25)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648913,
+      "lines": [
+        "Blurry",
+        "Disable Device +20",
+        "Search +20",
+        "Exceptional Seeker +5",
+        "Resistance +7"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
     }
   }
 }

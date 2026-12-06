@@ -236,6 +236,14 @@ def printed_numeric_matches(line, grant):
     stat, bonus, value = grant
     if type(value) is not int or bonus == "Bool":
         return False
+    if (stat, bonus) in (("Fortification", "Quality"), ("Healing Lore", "Quality")):
+        return line == f"Quality {stat} +{value}%"
+    if (stat, bonus) == ("Doublestrike", "Insight"):
+        return line == f"Insightful Doublestrike {value}%"
+    if (stat, bonus, value) == ("Wizardry", "Enhancement", 6) and line == "Wizardry VI":
+        return True
+    if (stat, bonus, value) == ("Spell Focus", "Equipment", 1) and line == "Spell Focus I":
+        return True
     if (stat, bonus) == ("Fortification", "Enhancement"):
         return line == f"Fortification +{value}%"
     if (stat, bonus) == ("Armor Class", "Natural"):
@@ -265,7 +273,7 @@ def printed_numeric_matches(line, grant):
         rank = {2: "II", 3: "III", 5: "V", 10: "X"}.get(value)
         if rank and line == f"{prefix}{label} {rank}":
             return True
-    unit = "%" if stat in ("Cold Absorption", "Electric Absorption", "Fire Absorption") else ""
+    unit = "%" if stat in ("Cold Absorption", "Electric Absorption", "Fire Absorption", "Sonic Absorption") else ""
     return line == f"{prefix}{label} +{value}{unit}"
 
 
@@ -313,7 +321,7 @@ def _verify_rune_coordinates(row):
 
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
-    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595}
+    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369}
     if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
     if row["type"] == "Finger items":

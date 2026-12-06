@@ -5055,16 +5055,6 @@
     {
         "affixes": [
             {
-                "name": "Search",
-                "type": "Competence",
-                "value": "7"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "7"
-            },
-            {
                 "name": "Absorb Beholder Spells clicky",
                 "type": "Bool",
                 "value": 1
@@ -5073,7 +5063,8 @@
         "name": "Beholder Optic Nerves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:67da1dbb839358afeabd0044c5d03ffcbcc0a401d48d322cf56b2c9d06513e4b"
+        "url_source": "wiki_receipt_path:67da1dbb839358afeabd0044c5d03ffcbcc0a401d48d322cf56b2c9d06513e4b",
+        "affix_carrier_source": "partial:lines:f52655de247ea65f2afcc71240e327890ee33e10a311f77d8696da472be9953b"
     },
     {
         "affixes": [],
@@ -7360,31 +7351,17 @@
                 "value": 1
             },
             {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "3"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
             }
         ],
         "name": "Bracers of Twisting Shade (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:38a1278c09a81b860cd24754c28e6268619ff9ec5bd17a7c2a494c09cf58e0b1"
+        "url_source": "wiki_receipt_path:38a1278c09a81b860cd24754c28e6268619ff9ec5bd17a7c2a494c09cf58e0b1",
+        "affix_carrier_source": "partial:lines:eacc1ec17a83a275fe9f55e89187699c72bd3903cd1603ec585789ec3a5c8a3b"
     },
     {
         "affixes": [
@@ -7394,31 +7371,17 @@
                 "value": 1
             },
             {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "4"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
             }
         ],
         "name": "Bracers of Twisting Shade (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8d4b9a996d279dd6f06ea043c0a36edb396079f30d625bcd2998e90f40d7544f"
+        "url_source": "wiki_receipt_path:8d4b9a996d279dd6f06ea043c0a36edb396079f30d625bcd2998e90f40d7544f",
+        "affix_carrier_source": "partial:lines:59816dfddc893a23a8549714fd7b266fc4726071f34caf373f4b9cfcdb019a13"
     },
     {
         "affixes": [
@@ -7428,31 +7391,17 @@
                 "value": 1
             },
             {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "4"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
             }
         ],
         "name": "Bracers of Twisting Shade (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e920e8040d5202cee65fbedb8d320acc56b5e1cc23f28b8803a13d17f99f37bb"
+        "url_source": "wiki_receipt_path:e920e8040d5202cee65fbedb8d320acc56b5e1cc23f28b8803a13d17f99f37bb",
+        "affix_carrier_source": "partial:lines:75c922430b2834b1952883b1d55c73629fad95f9ee152dde17c1256e04aa3d51"
     },
     {
         "affixes": [
@@ -7462,31 +7411,17 @@
                 "value": 1
             },
             {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "5"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
             }
         ],
         "name": "Bracers of Twisting Shade (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0d592db914d19eff90d57e3dba27c5949c8a6cc4f72b9fd244d0a6653d9b3d65"
+        "url_source": "wiki_receipt_path:0d592db914d19eff90d57e3dba27c5949c8a6cc4f72b9fd244d0a6653d9b3d65",
+        "affix_carrier_source": "partial:lines:de6cb770911c069ab9ed3244d2487b4bedffebd0dde58ca115e0a53255a28c26"
     },
     {
         "affixes": [],
@@ -7650,16 +7585,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "8"
@@ -7674,7 +7599,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:289bbdf5191cb30fe8f5fb6f3024c05e9260deed99428099389e8bf0c1074c14",
-        "reward_pack_source": "474afc3a5f076985289c82fa095d4fa70546e8560a1d24a04e14ad623035c718"
+        "reward_pack_source": "474afc3a5f076985289c82fa095d4fa70546e8560a1d24a04e14ad623035c718",
+        "affix_carrier_source": "partial:lines:0ef9c77bae503d05e11cb3ae5364f11f61c976be23f9ffdd0eb8fd68057e34c3"
     },
     {
         "affixes": [],
@@ -8069,16 +7995,6 @@
     {
         "affixes": [
             {
-                "name": "Healing Lore",
-                "type": "Quality",
-                "value": "9"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Quality",
-                "value": "40"
-            },
-            {
                 "name": "Divine Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -8091,7 +8007,8 @@
         "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a70f0fe08517553da6072b465c72deffd3d96f3eb6c0afa76ba44fa3dba062dc"
+        "url_source": "wiki_receipt_path:a70f0fe08517553da6072b465c72deffd3d96f3eb6c0afa76ba44fa3dba062dc",
+        "affix_carrier_source": "partial:lines:b3e0ee9154969b90dc993996c068377633ed5cde82e4cb9d16809bb7bef19b34"
     },
     {
         "affixes": [
@@ -8211,11 +8128,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -8231,7 +8143,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:2f043a4142b2a0b00966ead86f91cb120f8312e50e5a1485ccaf0ecb99bc9852"
     },
     {
         "affixes": [],
@@ -21859,16 +21772,6 @@
                 "value": 1
             },
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Insight",
-                "value": "72"
-            },
-            {
                 "name": "Melody: Imperial Resonance",
                 "type": "Bool",
                 "value": 1
@@ -21879,7 +21782,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c11efda34d9b4c760d49c9a35d683d8adb02a83097dce4b1fd57aa645f87dd98"
+        "url_source": "wiki_receipt_path:c11efda34d9b4c760d49c9a35d683d8adb02a83097dce4b1fd57aa645f87dd98",
+        "affix_carrier_source": "partial:lines:492cda0f52d47e37115ba66f187dba6f460970366c11e167c5e3389c2b53c954"
     },
     {
         "affixes": [],
@@ -25162,21 +25066,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
-                "name": "Illusion Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
@@ -25186,7 +25075,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:2dc5cd74922c50917ad8d27a228df2832674ba2dfef358f93e77edcefd5a1838"
     },
     {
         "affixes": [],
@@ -27746,21 +27636,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "3"
@@ -27770,7 +27645,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:7f7d4c8d25f3407ef1e8189538b288319871d27c0eb7ddb127cdcf219939b5c8"
     },
     {
         "affixes": [],
@@ -29208,16 +29084,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -29227,7 +29093,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:9d3e20f7836259aae98eea5d12ebc08b32d7b1dad8dc3709794766abb55059b8"
     },
     {
         "affixes": [
@@ -36181,16 +36048,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Seeker",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "1"
@@ -36202,7 +36059,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5f5e98568cc6e1c3a94ad76b3fd43732667c632cccb6e0065cb545b539dd5709"
+        "url_source": "wiki_receipt_path:5f5e98568cc6e1c3a94ad76b3fd43732667c632cccb6e0065cb545b539dd5709",
+        "affix_carrier_source": "partial:lines:fe819241e9088b162482282c504b08092b25c3f0e026d46178de9f8a62ef3fa6"
     },
     {
         "affixes": [],
@@ -37555,16 +37413,6 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "23"
-            },
-            {
-                "name": "Fortification",
-                "type": "Quality",
-                "value": "20"
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "21"
@@ -37576,7 +37424,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:834d9bb4db4a026e4aba6602ba81ede4fa1e59a4e090029cd8b890eedde713cd",
-        "wrist_prefix_source": "88acddd859a8ec79e6b67a8dc38df94a67723cc796924091fc81db4b2bf2b81e"
+        "wrist_prefix_source": "88acddd859a8ec79e6b67a8dc38df94a67723cc796924091fc81db4b2bf2b81e",
+        "affix_carrier_source": "partial:lines:b8bd13b3df66fbaf01b7c0b41d7c3e94a931eee47557e0543e30ac88c597224d"
     },
     {
         "affixes": [],
@@ -39441,21 +39290,6 @@
     {
         "affixes": [
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "94"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "1"
@@ -39466,7 +39300,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:904c117c784b23a363d0df2553129852a6073c14483bac04ee0cd5cda16139d8"
     },
     {
         "affixes": [
@@ -44522,21 +44357,6 @@
     {
         "affixes": [
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "277"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -44546,7 +44366,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:ccdc0c79e1637dc6c9465c131f8197526269d3bbf747c23a0ca4b7a408a68901"
     },
     {
         "affixes": [],
@@ -52791,21 +52612,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "277"
-            },
-            {
-                "name": "Illusion Focus",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
@@ -52819,7 +52625,8 @@
         "name": "Legendary Elder's Focus",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:6a6c5f749c846e0c8660291d78ea120f0a10177ccec1d9b6d8eb1735f42b415e"
     },
     {
         "affixes": [],
@@ -54946,16 +54753,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
-                "name": "Seeker",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -54967,7 +54764,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d3894aba87c3f44601ad8fbd948a6cd38285dfd863777d4cccc3e5bc16a48591"
+        "url_source": "wiki_receipt_path:d3894aba87c3f44601ad8fbd948a6cd38285dfd863777d4cccc3e5bc16a48591",
+        "affix_carrier_source": "partial:lines:7f543554a6f7b974a86595e81bb6172aadb0cb76347be2430963e4dc9bf8872e"
     },
     {
         "affixes": [],
@@ -55452,16 +55250,6 @@
     {
         "affixes": [
             {
-                "name": "Incite",
-                "type": "Insight",
-                "value": "62"
-            },
-            {
-                "name": "Fortification",
-                "type": "Quality",
-                "value": "40"
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "39"
@@ -55473,7 +55261,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5690553cf803c88b2f39ae0ac503f6d19c3c3724b3ab85aca81e53e3f7f4e22f",
-        "wrist_prefix_source": "0e3374320674cbabffbbf2eb12cc95534bd1c6d6baa0f67c136adcf072e3d46b"
+        "wrist_prefix_source": "0e3374320674cbabffbbf2eb12cc95534bd1c6d6baa0f67c136adcf072e3d46b",
+        "affix_carrier_source": "partial:lines:41174ef9db547cee6cac45135372b230fa6cba0173500c040b9513411e6f11fa"
     },
     {
         "affixes": [],
@@ -56451,21 +56240,6 @@
     {
         "affixes": [
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -56476,7 +56250,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:4bed1fbca5569c591f13156a42c3ec2b7a2713b6c35502c11c612c81cf0bd4a0"
     },
     {
         "affixes": [],
@@ -58894,16 +58669,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "283"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -58918,7 +58683,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:27dcb3b15edc8f15b71d8fc3d3d4afbbd9b974820397c5f87e3efb4129ead640"
     },
     {
         "affixes": [],
@@ -60714,21 +60480,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "4"
@@ -60738,7 +60489,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:6c6270df5e7b8f9d637ed5d867870e845aa3a7fce9efb040191660bc4318b2d6"
     },
     {
         "affixes": [],
@@ -63385,16 +63137,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -63408,7 +63150,8 @@
         "name": "Legendary Shaman's Beads",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:196f3015c3d58e7bed0cceda0d85fec947f58ee4489eff2b01fdc0387014116f"
     },
     {
         "affixes": [],
@@ -64950,21 +64693,6 @@
     {
         "affixes": [
             {
-                "name": "Sonic Absorption",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
                 "name": "Melody: Bulwark",
                 "type": "Bool",
                 "value": 1
@@ -64975,7 +64703,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:164af34a9ad1e4a19a90345e6ca5ce5b73ab9a5c92b69a9de9a09d63a6c52815"
     },
     {
         "affixes": [
@@ -70045,16 +69774,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -70064,7 +69783,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:1e12e457b4cd1780b089b34946fb06ed326c0463a4be7f2f4caba913143ab3d7"
     },
     {
         "affixes": [
@@ -77741,16 +77461,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
@@ -77761,7 +77471,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:3e95c4b24e32cab250fb36fc83480dcca5f6fd7ff6c64e5bbd97d0db5f1cf9a8"
     },
     {
         "affixes": [],
@@ -90232,21 +89943,6 @@
     {
         "affixes": [
             {
-                "name": "Sonic Absorption",
-                "type": "Enhancement",
-                "value": "26"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "8"
-            },
-            {
                 "name": "Melody: Bulwark",
                 "type": "Bool",
                 "value": 1
@@ -90257,7 +89953,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:06b016fda2ec5f5565ff5eaae80700d39172345fa6872793ea0f80f8f6c980df"
     },
     {
         "affixes": [],
@@ -94069,21 +93766,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Charisma",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
                 "name": "Amaunator's Blessing",
                 "type": "Bool",
                 "value": 1
@@ -94093,7 +93775,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5cfe6840ded0b5be93c71c45eff93189edaff04fb76a6fd2ce8cc37fe5ce30ee",
-        "reward_pack_source": "d79066a4d8dd650d60389d48441b526e1efda4ad6c7c4465f043ca17d640fd61"
+        "reward_pack_source": "d79066a4d8dd650d60389d48441b526e1efda4ad6c7c4465f043ca17d640fd61",
+        "affix_carrier_source": "partial:lines:c3b644bf3e095225abf447d2cdc39303aae1bd1073158a222973ccb4edd20ef6"
     },
     {
         "affixes": [],
@@ -101375,16 +101058,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
@@ -101400,7 +101073,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:a048d6a7cd150ca235fd73e2b5bb0dd1eedc79650eaa169520811c13935e0e2e"
     },
     {
         "affixes": [],
@@ -102409,16 +102083,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "6"
-            },
-            {
-                "name": "Spell Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
                 "name": "Greater Elemental Spell Power",
                 "type": "Bool",
                 "value": 1
@@ -102433,7 +102097,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:da78490a79ea6034493e4a964d0de88c3ffb8e67e751dbf81e087ea0562682cd",
-        "reward_pack_source": "4919e12c52c3bb1e0892ef7ef589686ac76eea5c95af00d11afd98142a943b51"
+        "reward_pack_source": "4919e12c52c3bb1e0892ef7ef589686ac76eea5c95af00d11afd98142a943b51",
+        "affix_carrier_source": "partial:lines:da469d48b8c6057148b491e22109a5c6ea1b957563e479c7f6b4da6eacb3dc92"
     },
     {
         "affixes": [
