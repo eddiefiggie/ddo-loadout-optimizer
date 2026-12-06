@@ -104,7 +104,9 @@ def iter_affixes(obj):
         if "name" in obj and "value" in obj:
             yield obj
         else:
-            for v in obj.values():
+            for key, v in obj.items():
+                if key == "affixes" and "affix_carrier_source" in obj:
+                    continue  # The resolved carrier already includes any retained affixes.
                 yield from iter_affixes(v)
     elif isinstance(obj, list):
         for v in obj:

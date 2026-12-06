@@ -477,6 +477,10 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             label = host_label(item, shard["records"].get(item["name"], {}))
             item = dict(item, crafting=[label])
             del item["spell_roll_source"]
+        if "unique_weapon_prefix_source" in item:
+            from src.wiki_affix_carriers import PARTIAL_WEAPON_HOSTS
+            if item["name"] in PARTIAL_WEAPON_HOSTS and "affix_carrier_source" not in item:
+                raise ValueError(f"{item['name']}: missing partial weapon enhancement receipt")
         if "affix_carrier_source" in item:
             from src.wiki_affix_carriers import carrier_affixes
             if shard is None:

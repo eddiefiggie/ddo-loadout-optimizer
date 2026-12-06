@@ -83,6 +83,14 @@ UNIQUE_WEAPON_PAGES = {
 }
 
 
+def unique_weapon_lines(suffix):
+    _, _, effect, damage = UNIQUE_WEAPON_PAGES[suffix]
+    moods = ("Melancholic", "Dolorous", "Miserable", "Woeful")
+    return ("+15 Enhancement Bonus", effect, f"Revel in Blood ({damage})",
+            *(f"Lamordia: {m} Slot (Weapon)" for m in moods), "Orange Augment Slot",
+            "Purple Augment Slot", "Mythic Weapon Boost +2 or +4")
+
+
 def unique_weapon_receipts(metadata):
     hosts = {}
     moods = ("Melancholic", "Dolorous", "Miserable", "Woeful")
@@ -92,9 +100,7 @@ def unique_weapon_receipts(metadata):
         meta = metadata.get(name, {})
         if (meta.get("ml"), meta.get("type"), meta.get("slot"), meta.get("revid")) != (*key[2:], revision):
             raise ValueError(f"{name}: unique weapon item page mismatch")
-        lines = ("+15 Enhancement Bonus", effect, f"Revel in Blood ({damage})",
-                 *(f"Lamordia: {m} Slot (Weapon)" for m in moods), "Orange Augment Slot",
-                 "Purple Augment Slot", "Mythic Weapon Boost +2 or +4")
+        lines = unique_weapon_lines(suffix)
         payload = json.dumps((key, revision, lines), separators=(",", ":"))
         hosts[key] = hashlib.sha256(payload.encode()).hexdigest(), tuple(f"{m} (Weapon)" for m in sorted(moods))
     return hosts

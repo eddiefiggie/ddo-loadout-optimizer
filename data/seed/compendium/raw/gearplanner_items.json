@@ -98993,11 +98993,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Murderous Edge",
                 "type": "Bool",
                 "value": 1
@@ -99009,7 +99004,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "unique_weapon_prefix_source": "28fe2488b958c3bc346f07e0953211ee063fa4f17c6d2b9637e7aacb2a6c57eb"
+        "unique_weapon_prefix_source": "28fe2488b958c3bc346f07e0953211ee063fa4f17c6d2b9637e7aacb2a6c57eb",
+        "affix_carrier_source": "partial:0:0:c383a4ec2a9a41f77ee3e7220c74dc0116bebfba2c8e0156b1ad81f7fe0fbd9a"
     },
     {
         "affixes": [],
@@ -101184,11 +101180,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Murderous Edge",
                 "type": "Bool",
                 "value": 1
@@ -101200,7 +101191,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "unique_weapon_prefix_source": "92fdca5913281cb7f4d0c0e266fd000d8f8a98248144e2b8f3c9aaa857e9b3b4"
+        "unique_weapon_prefix_source": "92fdca5913281cb7f4d0c0e266fd000d8f8a98248144e2b8f3c9aaa857e9b3b4",
+        "affix_carrier_source": "partial:0:0:f90f4fea20bcd9dc13b8e348abb3e72b7b9c220904230b533da2a1b128420ddc"
     },
     {
         "affixes": [],

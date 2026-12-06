@@ -631,7 +631,7 @@ def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift()
     from src import vocabulary as vocab, wiki_affix_carriers as carriers
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if "affix_carrier_source" in r]
-    assert all(r["affixes"] == [] for r in owners)
+    assert all(r["affixes"] == [] for r in owners if not r["affix_carrier_source"].startswith("partial:"))
     numeric = [r for r in owners if r["affix_carrier_source"].startswith("numeric:")]
     assert len(numeric) == 6103
     assert sum(len(r["affixes"]) for r in HM.resolve_structure(numeric)) == 20066
@@ -1110,7 +1110,8 @@ def test_final_weapon_receipts_require_the_exact_menu_and_complete_affix_carrier
     assert [v["name"] for v in resolved["affixes"]] == [
         "Enhancement Bonus (Weapon)", "Murderous Swing", "Revel in Blood (Bludgeoning)"]
     for name in ("The Reaper of Lives", "The Cleaving Claw"):
-        assert len(hosts[name]["affixes"]) == 2 and "affix_carrier_source" not in hosts[name]
+        assert [a["name"] for a in hosts[name]["affixes"]] == ["Murderous Edge"]
+        assert hosts[name]["affix_carrier_source"].startswith("partial:0:0:")
     for invalid in (dict(maul, crafting=[]), dict(maul, affix_carrier_source="viktranium:bad"),
                     dict(maul, unique_weapon_prefix_source=hosts["The Bloody End"]["unique_weapon_prefix_source"])):
         try:
@@ -1596,3 +1597,37 @@ def test_reward_pack_receipts_reject_drift():
                 HM._reward_pack(item, record, {name: altered})
         with raises(ValueError):
             HM._reward_pack(item, dict(record, revid=0), receipts)
+
+
+def test_partial_weapon_enhancements_reject_drift_and_keep_one_raw_tail():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as carriers, vocabulary
+    rows = json.loads(Path(planner_items.RAW_PATH).read_text())
+    host = next(r for r in rows if r["name"] == "The Cleaving Claw")
+    token = host["affix_carrier_source"]
+    receipt = json.loads(carriers.SHARD.read_text())["records"][host["name"]]
+    expected = next(HM.resolve_structure([host]))["affixes"]
+    assert list(vocabulary.iter_affixes(host)) == expected
+    assert vocabulary._item_affixes(host) == expected
+    raises = TestCase().assertRaises
+    missing = dict(host)
+    del missing["affix_carrier_source"]
+    with raises(ValueError):
+        next(HM.resolve_structure([missing]))
+    for patch_row in ({"affixes": []}, {"affixes": expected}, {"affixes": expected[:1]},
+                      {"affix_carrier_source": token.replace("0:0:", "1:0:")},
+                      {"affix_carrier_source": token.replace("0:0:", "0:1:0:0:")},
+                      {"affix_carrier_source": token[:-1]}, {"url": "/page/Item:Other"}):
+        with raises(ValueError):
+            carriers.carrier_affixes(dict(host, **patch_row))
+    for change in ({"revid": 0}, {"unread": ["Enhancement bonus"]},
+                   {"affixes": receipt["affixes"] * 2},
+                   {"affixes": [["Enhancement Bonus (Weapon)", "Enhancement", 14]]}):
+        with raises(ValueError):
+            carriers.first_weapon_enhancement(host, dict(receipt, **change))
+    for lines in (("Murderous Edge", "+15 Enhancement Bonus"),
+                  ("+15 Enhancement Bonus", "+15 Enhancement Bonus"),
+                  ("+15 Enhancement Bonus (conditional)",)):
+        with patch("src.viktranium_weapon_hosts.unique_weapon_lines", return_value=lines), raises(ValueError):
+            carriers.carrier_affixes(host)

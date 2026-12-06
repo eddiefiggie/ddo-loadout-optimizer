@@ -11,3 +11,13 @@ The Orbs table (revision 383631) also establishes 16 Weapon-domain mood labels a
 Large shields (326875), Tower shields (326878), Bucklers (326874) and Small shields (326877) establish the complete Weapon-domain prefixes for 14 additional hosts and corroborate four Legendary Cataclysmic shield pages. All four Dinosaur Bone layouts already have independent mixed-domain blank receipts.
 
 The six ML34 item pages establish the full four-slot Weapon prefix. The identities and pinned revisions are in `src/viktranium_weapon_hosts.py`. No literal Viktranium host labels remain. The Shattering Death's three ordered raw affixes match its entire represented enhancement and effect list. The Cleaving Claw and The Reaper of Lives omit Revel in Blood (Slashing) from the raw affix list, so their carriers remain held. The three piercing weapons already have source-owned carriers. This transfer preserves the existing serialized affix lists.
+
+### Partial enhancement ownership
+
+The Cleaving Claw (678377) and The Reaper of Lives (700887) each print a
+single unconditional +15 Enhancement Bonus on line zero. The item-specific
+typed harvest agrees on one weapon enhancement at that revision. The partial
+carrier token binds the complete observed lines, typed receipt and host identity
+to source and export offsets 0 and 0. Murderous Edge retains its existing raw
+placement. The crafting, socket and conditional Mythic lines supply no
+additional entries to this carrier.

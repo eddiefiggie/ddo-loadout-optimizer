@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -91,6 +92,39 @@ def lore_rank_carrier(name, receipt, members, identity):
     return "lore:" + digest, [dict(name=s, type=b, value=fmt(s, v, b)) for s, b, v in values]
 
 
+PARTIAL_WEAPON_HOSTS = frozenset(("The Cleaving Claw", "The Reaper of Lives"))
+
+
+def first_weapon_enhancement(item, receipt):
+    """Own only the first literal and exported grant on these two pinned pages."""
+    from src.viktranium_weapon_hosts import UNIQUE_WEAPON_PAGES, unique_weapon_lines
+
+    name = item["name"]
+    if name not in PARTIAL_WEAPON_HOSTS:
+        raise ValueError(f"{name}: unsupported partial enhancement owner")
+    suffix = name.replace(" ", "_")
+    revision, category, effect, _ = UNIQUE_WEAPON_PAGES[suffix]
+    identity = ("/page/Item:" + suffix, 34, category, "Weapon")
+    for key, expected in zip(("url", "ml", "type", "slot"), identity):
+        if key in item and item[key] != expected:
+            raise ValueError(f"{name}: partial enhancement identity mismatch")
+    lines = unique_weapon_lines(suffix)
+    match = re.fullmatch(r"\+(\d+) Enhancement Bonus", lines[0])
+    if not match or sum("Enhancement Bonus" in line for line in lines) != 1:
+        raise ValueError(f"{name}: ambiguous enhancement occurrence")
+    stat, bonus = "Enhancement Bonus (Weapon)", "Enhancement"
+    value = int(match[1])
+    if (receipt.get("revid") != revision or receipt.get("unread")
+            or receipt.get("affixes") != [[stat, bonus, value]]):
+        raise ValueError(f"{name}: typed grant disagrees with literal weapon enhancement")
+    tail = item.get("affixes")
+    if not isinstance(tail, list) or len(tail) != 1 or not isinstance(tail[0], dict) or tail[0].get("name") != effect:
+        raise ValueError(f"{name}: missing or overlapping residual affix")
+    payload = [identity, revision, lines, signature(name, receipt), [0, 0]]
+    digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
+    return "partial:0:0:" + digest, [dict(name=stat, type=bonus, value=fmt(stat, value, bonus)), *tail]
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -98,6 +132,11 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if token.startswith("partial:"):
+        expected, result = first_weapon_enhancement(item, receipt)
+        if token != expected:
+            raise ValueError(f"{name}: changed partial enhancement positions or receipt")
+        return receipt["revid"], result
     if token.startswith("lore:"):
         host_path = SHARD.with_name("rank_lore_hosts.csv")
         host = _printed_effects(host_path, host_path.stat().st_mtime_ns).get(name)
