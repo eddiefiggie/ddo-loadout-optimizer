@@ -579,7 +579,7 @@ def activated_prefix_carrier(item, receipt, row):
     if individual:
         domains = {("Trinket items", "Trinket"), ("Head items", "Helm"), ("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
                    ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
-                   ("Waist items", "Belt"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
+                   ("Waist items", "Belt"), ("Eye items", "Goggles"), ("Heavy armor", "Armor"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
                    ("Quarterstaffs", "Weapon"), ("Clubs", "Weapon"), ("Back items", "Cloak"), ("Orbs", "Offhand")}
         if (row["type"], row["slot"]) not in domains or "category_revision" in row:
             raise ValueError(f"{name}: invalid individual item domain")
@@ -793,10 +793,69 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
-_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983}
+_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983, 681172, 635466, 715900, 707244, 635728, 633536, 701975, 701999, 689074, 628877, 631910, 635851, 628619, 633078, 633891,
+                             707241, 707248, 690556, 690557, 690558, 690559, 690560,
+                             690516, 690518, 690517, 690519, 690520,
+                             690537, 690538, 690539, 690540, 690541}
 
 
 _ITEM_PREFIXES = {
+    ("Club of the Holy Flame (starter)", 640746): {
+        "Starter": ("Starter", "Bool", 1), "Greater Good": ("Greater Good", "Bool", 1),
+    },
+    ("The Unbreakable Divinity", 715900): {"Extra Smites 3": ("Smite Evil Charges", "Untyped", "3"), "Temperance of Spirit": ("Temperance of Spirit", "Bool", 1)},
+    ("Robe of the Magi", 708657): {
+        "Required Class: Wizard, Sorcerer, Bard (UMD: 0)": ("Class Required: Wizard, Sorcerer, Bard (UMD", None, "0"),
+    },
+    ("Drowned Priest's Torch", 629663): {'+7 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+7')},
+    ('Marro, the Bone of Demons', 633431): {'+15 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+15')},
+    ('The Slayer of the Living', 665376): {'+15 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+15')},
+    ('+1 Starter Heavy Mace', 627668): {'+1 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+1')},
+    ('+1 Starter Quarterstaff', 627676): {'+1 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+1')},
+    ("The Shadow Lord's Arcana", 714344): {'+16 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+16'), 'Legendary Negation': ('Legendary Negation', 'Bool', 1)},
+    ("Storna's Pendant", 685535): {'Sacred +3': ('Turn Undead', 'Enhancement', '3'), 'Insightful Faith': ('Faith', 'Bool', 1)},
+    ('Thorn Boots', 635466): {'Rough Hide +3': ('Armor Class', 'Primal Natural', '3')},
+    ("Mori's Focus", 633536): {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Soul Tear": ("Soul Tear", "Bool", 1),
+    },
+    ("Lightning Coil", 722368): {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Static Attraction": ("Static Attraction", "Bool", 1),
+    },
+    ("Muck's Ascension", 701975): {
+        "+5 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+5"),
+        "Acid Intensity +13%": ("Acid Intensity", "Enhancement", "13"),
+    },
+    ("Legendary Muck's Ascension", 701999): {
+        "+16 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+16"),
+        "Acid Intensity +25%": ("Acid Intensity", "Enhancement", "25"),
+    },
+    ("Crystalline Gauntlets", 681172): {
+        "Spell Absorption - 20 Charges (Recharged/Day: 10)": ("Spell Absorption clicky", "Bool", 1),
+    },
+    ("Page Regalia: Unsanctioned Arcana", 689074): {
+        "Turn the Page — 5 Charges": ("Turn the Page clicky", "Bool", 1),
+    },
+    ("Cape of the Roc", 628877): {
+        "Roc's Strength — 3 Charges": ("Roc's Strength clicky", "Bool", 1),
+        "Feather Falling": ("Feather Falling", "Bool", 1),
+    },
+    ("Legendary Cape of the Roc", 631910): {
+        "Roc's Strength — 5 Charges": ("Roc's Strength clicky", "Bool", 1),
+        "Feather Falling": ("Feather Falling", "Bool", 1),
+    },
+    ("Wolfinson's Monocular Enhancer", 635851): {"Reconstruct — 1 Charges": ("Reconstruct clicky", "Bool", 1)},
+    ("Manual of Stealthy Pilfering", 633424): {"Good Luck +2": ("Good Luck", "Luck", "2")},
+    ("Legendary Storna's Pendant", 685433): {
+        "Sacred +14": ("Turn Undead", "Enhancement", "14"),
+        "Insightful Faith": ("Faith", "Bool", 1),
+    },
+    ("Blood of Blossoms", 628619): {"Enhanced Ki +3": ("Ki", "Untyped", "3")},
+    ("Helm of Eternal Day", 685227): {"Undying +90": ("Undying", "Enhancement", "90")},
+    ("Legendary Helm of Eternal Day", 685365): {"Undying +270": ("Undying", "Enhancement", "270")},
+    ("Legendary Thorn Boots", 633078): {"Rough Hide +5": ("Armor Class", "Primal Natural", "5")},
+    ("Pendant of Bottled Moonlight", 633891): {"Enchanting Death 3": ("Enchanting Death", None, "3")},
     ("Stone Shoes", 635065): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ("Legendary Stone Shoes", 632983): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ('Piledriver', 633964): {'Curse of Clumsiness': ('Curse of Clumsiness', 'Bool', 1)},
@@ -920,6 +979,18 @@ _ITEM_PREFIXES = {
 }
 
 
+# Unconditional first-line implements observed on these individual item pages.
+_FIRST_IMPLEMENT = {
+    629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
+    714344: ("Clubs", 35), 627668: ("Heavy Maces", 3), 627676: ("Quarterstaffs", 3),
+    699661: ("Great Clubs", 11), 700286: ("Great Clubs", 35), 634178: ("Long Swords", 33),
+    693680: ("Great Clubs", 15), 666294: ("Heavy Crossbows", 30),
+    631308: ("Heavy Picks", 29), 672535: ("Kukris", 29),
+    722368: ("Light Maces", 28), 633536: ("Light Maces", 29),
+    691105: ("Repeating Heavy Crossbows", 33), 631504: ("Orbs", 29),
+    701975: ("Clubs", 11), 701999: ("Clubs", 35),
+}
+
 _WEAPON_PREFIX = {
     714124: (35, 16), 654048: (28, 15), 690211: (29, 15), 672490: (29, 15),
     628289: (15, 5), 689887: (15, 5), 688276: (29, 15), 722378: (29, 15),
@@ -968,8 +1039,11 @@ def _dazing_rank_receipt():
 
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
+    first_implement = _FIRST_IMPLEMENT.get(row["item_revision"]) if row else None
+    implement_domain = first_implement and (row["type"], row["slot"]) == (
+        first_implement[0], "Offhand" if first_implement[0] == "Orbs" else "Weapon")
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
+            or not implement_domain and (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -1014,14 +1088,24 @@ def passive_item_carrier(item, receipt, row):
         if row.get("required_trait") != "Artificer Rune Arm Use":
             raise ValueError(f"{name}: changed rune-arm trait")
         _verify_rune_fields(row, row.get("rune_fields"))
-    if name == "Tattered Scrolls of the Broken One" and row.get("effect_revision") != 682735:
+    if name in ("Tattered Scrolls of the Broken One", "Legendary Storna's Pendant", "Storna's Pendant") and row.get("effect_revision") != 682735:
         raise ValueError(f"{name}: missing Sacred source")
-    shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
+    cloth_bonus = row["item_revision"] in (708653, 708657, 708661, 686684)
+    shadow = not cloth_bonus and row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
     if shadow:
         retained.update(shadow_retained_prefix(row, grants))
         rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
         ranked[f"Necromancy Focus {rank}"] = ["Necromancy Focus", "Equipment", {"I": 1, "II": 2, "III": 3}[rank]]
-    if not category_weapon and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+    if first_implement:
+        value = first_implement[1]
+        if (not implement_domain or row["lines"][:1] != [f"Spellcasting Implement +{value}"]
+                or grants[:1] != [["Universal Spell Power", "Implement", value]]):
+            raise ValueError(f"{name}: changed first implement")
+        ranked[row["lines"][0]] = ["Universal Spell Power", "Implement", value]
+    holy_starter = (name, row["item_revision"]) == ("Club of the Holy Flame (starter)", 640746)
+    if holy_starter:
+        ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
+    if not category_weapon and not first_implement and not holy_starter and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
         implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], (None, None))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
@@ -1089,7 +1173,28 @@ def passive_item_carrier(item, receipt, row):
             if any(a["name"] == "Nightshield clicky" for a in tail):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
+        if cloth_bonus and line.startswith("Armor Bonus "):
+            with SHARD.with_name("cloth_armor_ac.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            if (row["type"] != "Cloth armor" or len(anchors) != 1
+                    or anchors[0]["minimum_level"] != str(row["ml"])
+                    or anchors[0]["named_index"] != str(printed + 1) or anchors[0]["named_bonus"] != line
+                    or line != "Armor Bonus +" + anchors[0]["armor_class"]):
+                raise ValueError(f"{name}: changed separately sourced cloth armor bonus")
+            continue
         fixed = _PASSIVE_FIXED.get(line)
+        if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
+            fixed = ("fixed_equipment_lore", 722368, "Lightning Lore", "21", "Equipment")
+        if (name, row["item_revision"], line) == ("Mori's Focus", 633536, "Acid Vulnerability"):
+            fixed = ("fixed_named_effect_families", 670591, line, line, "Bool")
+        if (name, row["item_revision"], line) == ("Deathwarden", 629365, "Deathblock"):
+            fixed = ("defensive_effects", 695513, line, "10", None)
+        if (name, row["item_revision"], line) == ("Clouded Dreams", 690597, "Exceptional Universal Spell Lore +5%"):
+            fixed = ("fixed_wards_lore", 495960, "Universal Spell Lore", "5", "Exceptional")
+        if (name, row["item_revision"]) in (("Legendary Thorn Boots", 633078), ("Thorn Boots", 635466)) and line == "Bloody Thorns":
+            fixed = ("fixed_named_effect_families", 206368, line, line, "Bool")
+        if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 633891, "Overwhelming Despair"):
+            fixed = ("fixed_named_effect_families", 206376, line, line, "Bool")
         if name == f"Cloak of the Mimic (level {row['ml']})":
             if (row["type"] != "Back items" or row.get("category_revision") != 206371
                     or row["lines"][:2] != ["Sticky Goo Guard", "Deathblock"]):
@@ -1156,7 +1261,9 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
-            if ((name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
+            if ((name == "The Unbreakable Divinity" and line == "Temperance of Spirit")
+                    or (name in ("Cape of the Roc", "Legendary Cape of the Roc") and line == "Feather Falling")
+                    or (name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
                     or (name == "Boots of Blessed Travels" and line == "Freedom of Movement")
                     or (name in ("Bugkickers", "Legendary Bugkickers") and line == "Crippling")):
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
@@ -1182,6 +1289,10 @@ def passive_item_carrier(item, receipt, row):
         if typed >= len(grants):
             raise ValueError(f"{name}: missing typed grant")
         stat, bonus, value = grants[typed]
+        if name.endswith(" Abishai") and "Ring of the " in name:
+            expected_types = ("Insight", "Quality", "Equipment")
+            if printed >= len(expected_types) or bonus != expected_types[printed]:
+                raise ValueError(f"{name}: changed ring bonus type at {printed}")
         special_literal = {
             ("Armor-Piercing", "Legendary"): f"Legendary Armor-Piercing {value}%",
             ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",
@@ -1204,6 +1315,10 @@ def passive_item_carrier(item, receipt, row):
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
             ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
         }.get((stat, bonus))
+        if name == "Wolfinson's Monocular Enhancer" and (stat, bonus) == ("Search", "Enhancement"):
+            special_literal = f"Enhanced Search +{value}"
+        if name == "Manual of Stealthy Pilfering" and bonus == "Exceptional" and stat in ("Dexterity Skills", "Intelligence Skills"):
+            special_literal = f"{stat} - Exceptional Bonus +{value}"
         pack = row["item_revision"] in (685489, 685411)
         literal_presence = ((shield or category_weapon or pack) and bonus == "Bool" and value == 1 and line == stat)
         if shield and (stat, bonus) == ("Diversion", "Insight"):

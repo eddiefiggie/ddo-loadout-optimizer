@@ -108,19 +108,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "3"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "30"
             },
             {
                 "name": "Starter",
@@ -131,7 +121,8 @@
         "name": "+1 Starter Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2e99d4ac55f05c85e0e6e97a0521f5d08af7331ad78b88f5de7d40a1ff50ea45"
+        "url_source": "wiki_receipt_path:2e99d4ac55f05c85e0e6e97a0521f5d08af7331ad78b88f5de7d40a1ff50ea45",
+        "affix_carrier_source": "partial:item:passive:0770c242927d7c91ac784470b7f2b9f1b68e7df9f9913cbdc4074100a6120931"
     },
     {
         "affixes": [
@@ -238,19 +229,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "3"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "20"
             },
             {
                 "name": "Starter",
@@ -261,7 +242,8 @@
         "name": "+1 Starter Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:36ebfaf22e61d2b5cd84142290ecd4d35e60bb8d40d4ec2da4f194fde3b7f8da"
+        "url_source": "wiki_receipt_path:36ebfaf22e61d2b5cd84142290ecd4d35e60bb8d40d4ec2da4f194fde3b7f8da",
+        "affix_carrier_source": "partial:item:passive:b6a9aa775fccc3fcc98dd42856bc344c7b0ac8175b9bc11638978949c7195319"
     },
     {
         "affixes": [
@@ -1943,16 +1925,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "4"
-            },
-            {
                 "name": "Ice Guard",
                 "value": "2"
             }
@@ -1962,7 +1934,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:c008d512a67d491ac0637639618a52e74bd995353914e7abd502bf0d8e1824e5"
     },
     {
         "affixes": [],
@@ -5974,21 +5947,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "35"
             }
         ],
         "name": "Blood of Blossoms",
@@ -5996,7 +5954,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:09082a5a0d052e16b789fcb85e53ecf555ad5f3699bc9a4d9f73750ec33cb025"
     },
     {
         "affixes": [
@@ -9366,16 +9325,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "21"
@@ -9386,7 +9335,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:b040629177eda2467e45e21b8e924cd5d6923db7fa968eacb9db8567fe8b38b0"
     },
     {
         "affixes": [
@@ -11791,16 +11741,6 @@
     {
         "affixes": [
             {
-                "name": "Potency",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Mind Drain",
                 "type": "Bool",
                 "value": 1
@@ -11816,7 +11756,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:eb529f4f1549a95aec4f2e760b362310f915f49b7069bf3e59740e6740953efb"
     },
     {
         "affixes": [],
@@ -11896,11 +11837,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Penalty",
-                "value": "-1"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -11909,17 +11845,13 @@
                 "name": "Greater Good",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
             }
         ],
         "name": "Club of the Holy Flame (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:705531c90a9576cefd665daac1266e79fe19c90a230a4481189994f6db972ad6"
+        "url_source": "wiki_receipt_path:705531c90a9576cefd665daac1266e79fe19c90a230a4481189994f6db972ad6",
+        "affix_carrier_source": "partial:item:passive:0ac724c1202106007ddebd5280ba78e0f62aec422925822e3d0b598c97655c7b"
     },
     {
         "affixes": [],
@@ -13643,24 +13575,9 @@
     {
         "affixes": [
             {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "35"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "25"
             }
         ],
         "name": "Crystalline Gauntlets",
@@ -13668,7 +13585,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f6a320977cd9bb2c5176a3c2b544e87fcd4513fc694ec5f2ffe14c27e8e65835"
     },
     {
         "affixes": [],
@@ -15077,16 +14995,6 @@
     {
         "affixes": [
             {
-                "name": "Positive Spell Power",
-                "type": "Exceptional",
-                "value": "10"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "1"
@@ -15097,7 +15005,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:5b51aa1f30828ddfbb973d34d83cda167c192fc9eb60ec5b213316f1eb07448d"
     },
     {
         "affixes": [],
@@ -18983,19 +18892,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "114"
             },
             {
                 "name": "Faith",
@@ -19007,7 +18906,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:368ef2a2f9672db0c7139f28a9992c91bc462ef4ba2cc29ea627df0892f7b4ab"
+        "url_source": "wiki_receipt_path:368ef2a2f9672db0c7139f28a9992c91bc462ef4ba2cc29ea627df0892f7b4ab",
+        "affix_carrier_source": "partial:item:passive:c333a1b96647c4daba26f87f31cdb0746ab67ac09ffa4802392fef8624b7450a"
     },
     {
         "affixes": [
@@ -26885,21 +26785,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "27"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
@@ -26909,25 +26794,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4aad431a7abfb007a121f2b4ba86cbb987cf949b1efab6117fc92c012642d730"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Quality",
-                "value": "27"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
             {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
@@ -26938,7 +26809,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:b963f28474163e638e9f76ec8e64005d38d9988ebce2847777a6b869efb514fe"
     },
     {
         "affixes": [],
@@ -26970,21 +26842,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Quality",
-                "value": "27"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
                 "name": "Improved Metamagic: Heighten",
                 "type": "Bool",
                 "value": 1
@@ -26994,7 +26851,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:1a1c5265d212826707759510c90f4d240e2ac95788932487d6f3c7d491fe6bef"
     },
     {
         "affixes": [
@@ -27023,21 +26881,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Quality",
-                "value": "27"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -27047,7 +26890,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:964b488319275511093e27fa3b036d45042c7ebd0e358fc3d2443cf6e9168b92"
     },
     {
         "affixes": [],
@@ -27069,21 +26913,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Quality",
-                "value": "27"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -27093,7 +26922,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:3e5d2440affed7c5c6d6b134c5885874db083297240e5ff3a80834a01bf931e3"
     },
     {
         "affixes": [
@@ -35628,11 +35458,6 @@
                 "value": "+5"
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
@@ -35642,7 +35467,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:b567b971d0e37bae8614e59442e1e522f50e2ee1e408da43d21b8f941e89dc7a"
     },
     {
         "affixes": [
@@ -35655,23 +35481,14 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "name": "Gorgon Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:02e690c6cadf5c83198f555bf3b4fcf382b15e83848000eda3898d07d5f8a64c"
     },
     {
         "affixes": [
@@ -37073,11 +36890,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -37107,7 +36919,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7199da862becf8e1c7f7c7c0e2423b6d794a8415889383f7782f0e9d0ce1e2ec"
+        "url_source": "wiki_receipt_path:7199da862becf8e1c7f7c7c0e2423b6d794a8415889383f7782f0e9d0ce1e2ec",
+        "affix_carrier_source": "partial:item:passive:c8bd4058bae7671f02ac9a0cae95821e95aba8e21c713b635ccc8a7d248bbd5b"
     },
     {
         "affixes": [],
@@ -38388,21 +38201,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "90"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "8"
-            },
-            {
-                "name": "Fortification",
-                "type": "Quality",
-                "value": "21"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "23"
             }
         ],
         "name": "Helm of Eternal Day",
@@ -38410,7 +38208,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6517e1e0b1eedd44838c76f521756f376d65c507d54626d50a7eea01bbc50a43"
+        "url_source": "wiki_receipt_path:6517e1e0b1eedd44838c76f521756f376d65c507d54626d50a7eea01bbc50a43",
+        "affix_carrier_source": "partial:item:passive:6e51d0e7d5a3da0b003765e4e4a46c1ef7c83da2dce796b4309fa25b365ad529"
     },
     {
         "affixes": [],
@@ -39251,11 +39050,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+15"
@@ -39281,7 +39075,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4a010385a370116d64d2b2d99e254462dcaa8038c6ff466afd31e0a7ea5eec0d"
     },
     {
         "affixes": [],
@@ -45286,16 +45081,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -45304,7 +45089,8 @@
         "name": "Legendary Cape of the Roc",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:31a292d01e9088187fb9f9aeda4fa12f3d5f7fe6adc6b7c5ef78bc694cf0c30d"
     },
     {
         "affixes": [
@@ -52812,11 +52598,6 @@
                 "value": "+15"
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "14"
@@ -52826,7 +52607,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:4566fc198f19d5f92519b719f4d19682d1aefd3336c51ace10f668ffd2bc837c"
     },
     {
         "affixes": [
@@ -52839,23 +52621,14 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "35"
             }
         ],
         "name": "Legendary Gorgon Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:c9c68d29fe9a5d782c17c618eae0ffc90066bc1cc2af740dffbadebc211c9132"
     },
     {
         "affixes": [
@@ -54304,21 +54077,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "270"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "18"
-            },
-            {
-                "name": "Fortification",
-                "type": "Quality",
-                "value": "38"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "49"
             }
         ],
         "name": "Legendary Helm of Eternal Day",
@@ -54326,7 +54084,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3511f66ac83199487088a7e9b89f81e8de552c485a85fc4d3e06f120141f9551"
+        "url_source": "wiki_receipt_path:3511f66ac83199487088a7e9b89f81e8de552c485a85fc4d3e06f120141f9551",
+        "affix_carrier_source": "partial:item:passive:f278e09fbcccd681326df651f9003bec532d99feb27e83babaaceb581d69f2ad"
     },
     {
         "affixes": [],
@@ -57049,29 +56808,14 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+16"
             },
             {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "84"
             },
             {
                 "name": "Lingering Acidic Burn",
@@ -57084,7 +56828,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b3ff46841e9775d6d134293ae73d0dc9e5f14fef61b6a59610b3126a1d3eac13"
+        "url_source": "wiki_socket_path:b3ff46841e9775d6d134293ae73d0dc9e5f14fef61b6a59610b3126a1d3eac13",
+        "affix_carrier_source": "partial:item:passive:ac3f8172556fa1b8a80312b6e829c7a50c2b3ab4e7035836a28790890bb580b1"
     },
     {
         "affixes": [],
@@ -59058,21 +58803,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "75"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "37"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
@@ -59082,25 +58812,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4306cd7afa8ea59741a9d30aee0f026f4334c681d07f12706406066ba27111cc"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Insight",
-                "value": "75"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Quality",
-                "value": "37"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
             {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
@@ -59111,7 +58827,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:812954b97db90b8fd4aa69f3d5433169c25017f5177874e4b999752109abc589"
     },
     {
         "affixes": [],
@@ -59158,21 +58875,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "75"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Quality",
-                "value": "37"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Improved Metamagic: Heighten",
                 "type": "Bool",
                 "value": 1
@@ -59182,7 +58884,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:032f8c46eca9eb987041d6d2df2d2a9c521749a94c19d59ca004ce90a44dbb4d"
     },
     {
         "affixes": [],
@@ -59195,21 +58898,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "75"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Quality",
-                "value": "37"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -59219,7 +58907,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:0cd84a5194b0600faa08b8cd3d8ea1e400f0ec336c5868e970334c42cb025e97"
     },
     {
         "affixes": [],
@@ -59250,21 +58939,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Spell Power",
-                "type": "Insight",
-                "value": "75"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Quality",
-                "value": "37"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -59274,7 +58948,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:af8108a88b056ee711e3c33a67a1bae34a27150cddbcf809256d2e955be58b02"
     },
     {
         "affixes": [],
@@ -62252,11 +61927,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -62291,7 +61961,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:7873c9e39432a70534f79e1f57cd7cd16ae924a6d2f11ee65e405bd3a6698a68"
     },
     {
         "affixes": [
@@ -62356,23 +62027,14 @@
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "37"
-            },
-            {
-                "name": "Well Rounded",
-                "type": "Profane",
-                "value": "3"
             }
         ],
         "name": "Legendary Storna's Pendant",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f50f185d77817938d37bca2eca814a00aa80e5e00e73a0332e4a20bbd55204c4"
+        "url_source": "wiki_receipt_path:f50f185d77817938d37bca2eca814a00aa80e5e00e73a0332e4a20bbd55204c4",
+        "affix_carrier_source": "partial:item:passive:88d43492f810d08d0f350fdb0e5325e8b255ffcc3a186d5d73507060dd0bdec9"
     },
     {
         "affixes": [],
@@ -63489,11 +63151,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+16"
@@ -63529,7 +63186,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:620a337be280c2dcb2b887d278775507431b492afef632f4c4f57a6482c9fdcd"
     },
     {
         "affixes": [],
@@ -63552,19 +63210,9 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "5"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
             }
         ],
         "name": "Legendary Thorn Boots",
@@ -63572,7 +63220,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:b7c53a30e854c354204e8ee7c8ae73ff4590c307b52ac8544e0b3a7580c91202"
     },
     {
         "affixes": [],
@@ -64561,16 +64210,6 @@
     {
         "affixes": [
             {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "13"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -64582,7 +64221,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ab61931179d05b650863247bddc13fca64fe0aea1f9ff9bceb3aa162d45c5949"
+        "url_source": "wiki_receipt_path:ab61931179d05b650863247bddc13fca64fe0aea1f9ff9bceb3aa162d45c5949",
+        "affix_carrier_source": "partial:item:passive:afe3615374f004b0208004395901fb72290e88e7a692b30e9f4aeb0ea033cac4"
     },
     {
         "affixes": [],
@@ -65176,23 +64816,14 @@
                 "name": "Boneshatter clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "11"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "11"
             }
         ],
         "name": "Lenses of Doom",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dc1b6df048ce58684aa957ee2cb11930c08922e4c9e22c09ca5feb62e9de190d",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:5896b9345b7a5137c55c68000abdab8db2bf43880b0e0db08d9a189acbe75a2f"
     },
     {
         "affixes": [],
@@ -65794,11 +65425,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -65807,16 +65433,6 @@
                 "name": "Static Attraction",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "7"
             }
         ],
         "name": "Lightning Coil",
@@ -65824,7 +65440,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:11aa633b0c6aae9487551721e8ab7bf4f164ba8ed4521a0ed7e56a2c8b66f40d"
     },
     {
         "affixes": [],
@@ -67395,16 +67012,6 @@
     {
         "affixes": [
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Efficient Metamagic - Quicken",
                 "type": "Enhancement",
                 "value": "1"
@@ -67416,7 +67023,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2509964d8f8cd2589829e76c8c64aa3c8c88ba6f1d77e09437d0fc7573c0e0fe"
+        "url_source": "wiki_receipt_path:2509964d8f8cd2589829e76c8c64aa3c8c88ba6f1d77e09437d0fc7573c0e0fe",
+        "affix_carrier_source": "partial:item:passive:bb8bd3685207613dd507fb4fdf884c0d51b4ed09add22c5c36d49c3e99f3c0be"
     },
     {
         "affixes": [
@@ -68247,43 +67855,14 @@
                 "name": "Good Luck",
                 "type": "Luck",
                 "value": "2"
-            },
-            {
-                "name": "Dexterity Skills",
-                "type": "Exceptional",
-                "value": "4"
-            },
-            {
-                "name": "Intelligence Skills",
-                "type": "Exceptional",
-                "value": "4"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Manual of Stealthy Pilfering",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9d3b49564bebbb27d5c5c1b27279ec5c0787b5146e4421d23ceec4e7f929e09a"
     },
     {
         "affixes": [
@@ -68365,19 +67944,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Power of the Firestorm",
-                "type": "Equipment",
-                "value": "158"
             },
             {
                 "name": "Efficient Metamagic - Embolden",
@@ -68405,7 +67974,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:e6333bc4742533ac95fa205cc390bb28a4e217063b0ec298b9fd3b8a0ac5f873"
     },
     {
         "affixes": [
@@ -69775,11 +69345,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -69788,23 +69353,14 @@
                 "name": "Soul Tear",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "36"
             }
         ],
         "name": "Mori's Focus",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6eb717003868f5b55293aed394862490f22cafb6358cb5d37f80f7625321127d"
     },
     {
         "affixes": [
@@ -70608,29 +70164,14 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
             },
             {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "86"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "43"
             }
         ],
         "name": "Muck's Ascension",
@@ -70638,7 +70179,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:777f381b663e4b436dc794b78a5079be18feaf90f07188fad7ba3a7cbbd81cc7"
     },
     {
         "affixes": [],
@@ -73357,16 +72899,6 @@
                 "name": "Turn the Page clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Page Regalia: Unsanctioned Arcana",
@@ -73375,7 +72907,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "lost_purpose_source": "3087118a43d54417894954fbbf272770c5dc52a6a073468e85c73cf726c3c014"
+        "lost_purpose_source": "3087118a43d54417894954fbbf272770c5dc52a6a073468e85c73cf726c3c014",
+        "affix_carrier_source": "partial:item:passive:63b3f9754e7ec33786452afc3aa6a84136bbc927efe9ec0b4c560a6599643186"
     },
     {
         "affixes": [],
@@ -73693,16 +73226,6 @@
             {
                 "name": "Enchanting Death",
                 "value": "3"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "name": "Pendant of Bottled Moonlight",
@@ -73710,7 +73233,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4b4c07aaf59bb75206eb4d85dd0711101f589716954b0917928ab9fc6e390239"
     },
     {
         "affixes": [],
@@ -77025,11 +76549,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -77060,7 +76579,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:74bee7185dad8a3dc9fa30cf51a7604be49d1e64ecb7da0e0527dda623ab9f60"
+        "url_source": "wiki_receipt_path:74bee7185dad8a3dc9fa30cf51a7604be49d1e64ecb7da0e0527dda623ab9f60",
+        "affix_carrier_source": "partial:item:passive:1d6b1b951a874cbadaeb032305121c746ad31cc0b292b3a6279578712ad7fe2d"
     },
     {
         "affixes": [
@@ -78262,21 +77782,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "14"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "1"
@@ -78287,25 +77792,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:ebbb682caf81ea6d0c3b02d040206ef5503524921073fa0be255872d51879e0e"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Quality",
-                "value": "14"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
             {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
@@ -78317,7 +77808,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:96068391fcfbfcaa249207e7035dfc9876fac86241beb22381ad9b8446e35a5a"
     },
     {
         "affixes": [],
@@ -78469,21 +77961,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Quality",
-                "value": "14"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
                 "name": "Improved Metamagic: Heighten",
                 "type": "Bool",
                 "value": 1
@@ -78494,7 +77971,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:d71bb6262b1a971ed7b9b489e0badb12f64865149b09b6d3d8de0cd7512d255a"
     },
     {
         "affixes": [
@@ -78563,21 +78041,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Quality",
-                "value": "14"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -78588,7 +78051,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4b3072022526923d72adb89614c654d885cae9865bb637a9804224aeeb582dd9"
     },
     {
         "affixes": [],
@@ -78704,21 +78168,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Quality",
-                "value": "14"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "1"
@@ -78729,7 +78178,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:209b58c741bb6af46719e3b09caa32b6128a31897ed038b8431f0cbdaa977a6c"
     },
     {
         "affixes": [],
@@ -79256,16 +78706,6 @@
             {
                 "name": "Class Required: Wizard, Sorcerer, Bard (UMD",
                 "value": "0"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Robe of the Magi",
@@ -79273,7 +78713,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2d3c34c43dc497fd555318e27b9121c19432cbe6883445ccd41c0a550a0c4f22",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:8e3746f242c55adf3be4472dbcf4ed5ed3e389c036a80aba49815ce5fed6de83"
     },
     {
         "affixes": [],
@@ -82842,22 +82283,13 @@
                 "name": "Solid Fog clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Jump",
-                "type": "Competence",
-                "value": "15"
             }
         ],
         "name": "Shen's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dccf99ae93cc99a3f5c2b2774caf2edc8e8bcd56353ebca1036a122c6a2d267e"
+        "url_source": "wiki_receipt_path:dccf99ae93cc99a3f5c2b2774caf2edc8e8bcd56353ebca1036a122c6a2d267e",
+        "affix_carrier_source": "partial:item:activated:e77e93f402411f591ac7787465370ef2dc0256a972c18aa385048a56329ac194"
     },
     {
         "affixes": [],
@@ -84057,11 +83489,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "4"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "5"
@@ -84082,7 +83509,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "fixed_raid_source": "8e92ef647fe6dac626e58bb6ea1e680ca7b87a04075e2e41c01bf3cf4f426b48",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:bfebefa74f8d5f07c8123f408c1b63e6ce0425ce8a593d9a65b870a2321c6a56"
     },
     {
         "affixes": [],
@@ -87616,11 +87044,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -87646,7 +87069,8 @@
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8ee51075d15a9c1b0b3955598f313a3d97ba77128d15c4400e86cbc2f55d1406"
     },
     {
         "affixes": [
@@ -88356,23 +87780,14 @@
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "28"
             }
         ],
         "name": "Storna's Pendant",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a126de94c0eeb6b954e9cd95168604e331e5d5a670c031a4247423a624d68aef"
+        "url_source": "wiki_receipt_path:a126de94c0eeb6b954e9cd95168604e331e5d5a670c031a4247423a624d68aef",
+        "affix_carrier_source": "partial:item:passive:4917f7cc2d7bbb0fe0ddbaa187822c7c432bd50843dd2312264d19a963a9b938"
     },
     {
         "affixes": [],
@@ -92002,11 +91417,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -92036,7 +91446,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8718727c7ab4aa5820e9e113679542b5be23cda484632967c80a1656e4268e74"
     },
     {
         "affixes": [],
@@ -92565,11 +91976,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -92610,7 +92016,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:555db81f46d4e75dc6aa163d2f1a1d9d5ad8ebe209ee1ef5914cb11c482a8141"
     },
     {
         "affixes": [
@@ -93173,11 +92580,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+16"
@@ -93186,11 +92588,6 @@
                 "name": "Legendary Negation",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "14"
             },
             {
                 "name": "Graz'zt's Magic: Trap the Soul",
@@ -93204,7 +92601,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf",
-        "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e"
+        "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e",
+        "affix_carrier_source": "partial:item:passive:6f182c33b950fbaea6c7d7dd9f70c006845676664f34da20ae92f18ebd3ae368"
     },
     {
         "affixes": [],
@@ -93312,19 +92710,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "34"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "116"
             },
             {
                 "name": "Revel in Blood (Magic)",
@@ -93338,7 +92726,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa",
-        "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c"
+        "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c",
+        "affix_carrier_source": "partial:item:passive:caaa87b96668099b67a1e3e04eeb5d6cf2225137415d135062b89606db92fafa"
     },
     {
         "affixes": [
@@ -93612,16 +93001,6 @@
                 "name": "Temperance of Spirit",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deadly",
-                "type": "Quality",
-                "value": "4"
-            },
-            {
-                "name": "Deadly",
-                "type": "Legendary",
-                "value": "3"
             }
         ],
         "name": "The Unbreakable Divinity",
@@ -93630,7 +93009,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:36d49a8865fbd9c2b4497729efd9d857cc17bb6789bca699c032d1c6ed687776"
+        "url_source": "wiki_receipt_path:36d49a8865fbd9c2b4497729efd9d857cc17bb6789bca699c032d1c6ed687776",
+        "affix_carrier_source": "partial:item:passive:14bc4f88478b58f01edf9ae349de2fca51f4ad1e689960dcc0cd2a9f713236d5"
     },
     {
         "affixes": [
@@ -93716,11 +93096,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -93756,7 +93131,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c49dbb4f9f15a5d11fbf0e66357d03650333ea2b326235002517461d72708699"
     },
     {
         "affixes": [],
@@ -94118,19 +93494,9 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "4"
             }
         ],
         "name": "Thorn Boots",
@@ -94138,7 +93504,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:227520ec33b4fdd8ca7423f4608eabeab168cb9a09c51cea48f600cc9e14813a"
     },
     {
         "affixes": [],
@@ -96937,11 +96304,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "3"
@@ -96962,7 +96324,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:50383919db66287016d550d3f6df9695386684235b0d7abe8724eee875ac9108"
+        "url_source": "wiki_receipt_path:50383919db66287016d550d3f6df9695386684235b0d7abe8724eee875ac9108",
+        "affix_carrier_source": "partial:item:passive:05b35414f547508a3c4447316da6dd014c9b509c7c55ab422288f64025ac77a7"
     },
     {
         "affixes": [],
@@ -97033,16 +96396,6 @@
     {
         "affixes": [
             {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -97054,7 +96407,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:62bea6c0d17f016e6aaca6987b24e8b8547dd2371e8e5b006e8e943a9bd9439d"
+        "url_source": "wiki_receipt_path:62bea6c0d17f016e6aaca6987b24e8b8547dd2371e8e5b006e8e943a9bd9439d",
+        "affix_carrier_source": "partial:item:passive:e45c57c21992d78ac48a025f0806f6ffd01afce300f41150fcd2abb0b63961a2"
     },
     {
         "affix_carrier_source": "995284d070cdf4cc9c110a050a79c3fd41d6b447d37e742ea61a6112dcc8ede4",
@@ -97164,16 +96518,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "77"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -97183,7 +96527,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:2f8ef0242ae9aa2c02c0b48d06a6dcdebe5ec4c2fd0f426d8af61fb511232618"
     },
     {
         "affixes": [],
@@ -98621,28 +97966,14 @@
                 "name": "Reconstruct clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Reconstruction",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Search",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "name": "Wolfinson's Monocular Enhancer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20"
+        "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20",
+        "affix_carrier_source": "partial:item:passive:f24910acbb9742634cd69e3623130762f4ec3a0abfcdb12cb65d8a731e3090ce"
     },
     {
         "affixes": [],

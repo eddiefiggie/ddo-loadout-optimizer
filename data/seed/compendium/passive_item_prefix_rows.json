@@ -6069,6 +6069,1599 @@
           3
         ]
       ]
+    },
+    "Ring of the Black Abishai": {
+      "name": "Ring of the Black Abishai",
+      "url": "/page/Item:Ring_of_the_Black_Abishai",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690556,
+      "lines": [
+        "Insightful Corrosion +29",
+        "Quality Corrosion +14",
+        "Conjuration Focus +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Ring of the Blue Abishai": {
+      "name": "Ring of the Blue Abishai",
+      "url": "/page/Item:Ring_of_the_Blue_Abishai",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690557,
+      "lines": [
+        "Insightful Magnetism +29",
+        "Quality Magnetism +14",
+        "Evocation Focus +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Ring of the Green Abishai": {
+      "name": "Ring of the Green Abishai",
+      "url": "/page/Item:Ring_of_the_Green_Abishai",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690558,
+      "lines": [
+        "Insightful Nullification +29",
+        "Quality Nullification +14",
+        "Necromancy Focus +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Ring of the Red Abishai": {
+      "name": "Ring of the Red Abishai",
+      "url": "/page/Item:Ring_of_the_Red_Abishai",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690559,
+      "lines": [
+        "Insightful Combustion +29",
+        "Quality Combustion +14",
+        "Evocation Focus +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Ring of the White Abishai": {
+      "name": "Ring of the White Abishai",
+      "url": "/page/Item:Ring_of_the_White_Abishai",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690560,
+      "lines": [
+        "Insightful Glaciation +29",
+        "Quality Glaciation +14",
+        "Evocation Focus +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Ring of the Black Abishai": {
+      "name": "Epic Ring of the Black Abishai",
+      "url": "/page/Item:Epic_Ring_of_the_Black_Abishai",
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690516,
+      "lines": [
+        "Insightful Corrosion +55",
+        "Quality Corrosion +27",
+        "Conjuration Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Ring of the Blue Abishai": {
+      "name": "Epic Ring of the Blue Abishai",
+      "url": "/page/Item:Epic_Ring_of_the_Blue_Abishai",
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690518,
+      "lines": [
+        "Insightful Magnetism +55",
+        "Quality Magnetism +27",
+        "Evocation Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Ring of the Green Abishai": {
+      "name": "Epic Ring of the Green Abishai",
+      "url": "/page/Item:Epic_Ring_of_the_Green_Abishai",
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690517,
+      "lines": [
+        "Insightful Nullification +55",
+        "Quality Nullification +27",
+        "Necromancy Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Ring of the Red Abishai": {
+      "name": "Epic Ring of the Red Abishai",
+      "url": "/page/Item:Epic_Ring_of_the_Red_Abishai",
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690519,
+      "lines": [
+        "Insightful Combustion +55",
+        "Quality Combustion +27",
+        "Evocation Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Epic Ring of the White Abishai": {
+      "name": "Epic Ring of the White Abishai",
+      "url": "/page/Item:Epic_Ring_of_the_White_Abishai",
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690520,
+      "lines": [
+        "Insightful Glaciation +55",
+        "Quality Glaciation +27",
+        "Evocation Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Ring of the Black Abishai": {
+      "name": "Legendary Ring of the Black Abishai",
+      "url": "/page/Item:Legendary_Ring_of_the_Black_Abishai",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690537,
+      "lines": [
+        "Insightful Corrosion +75",
+        "Quality Corrosion +37",
+        "Conjuration Focus +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Ring of the Blue Abishai": {
+      "name": "Legendary Ring of the Blue Abishai",
+      "url": "/page/Item:Legendary_Ring_of_the_Blue_Abishai",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690538,
+      "lines": [
+        "Insightful Magnetism +75",
+        "Quality Magnetism +37",
+        "Evocation Focus +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Ring of the Green Abishai": {
+      "name": "Legendary Ring of the Green Abishai",
+      "url": "/page/Item:Legendary_Ring_of_the_Green_Abishai",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690539,
+      "lines": [
+        "Insightful Nullification +75",
+        "Quality Nullification +37",
+        "Necromancy Focus +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Ring of the Red Abishai": {
+      "name": "Legendary Ring of the Red Abishai",
+      "url": "/page/Item:Legendary_Ring_of_the_Red_Abishai",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690540,
+      "lines": [
+        "Insightful Combustion +75",
+        "Quality Combustion +37",
+        "Evocation Focus +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Ring of the White Abishai": {
+      "name": "Legendary Ring of the White Abishai",
+      "url": "/page/Item:Legendary_Ring_of_the_White_Abishai",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690541,
+      "lines": [
+        "Insightful Glaciation +75",
+        "Quality Glaciation +37",
+        "Evocation Focus +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Mad Brew Bottle": {
+      "name": "Mad Brew Bottle",
+      "url": "/page/Item:Mad_Brew_Bottle",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 707241,
+      "lines": [
+        "Conjuration Focus +4",
+        "Insightful Conjuration Focus +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Vizeran's Band": {
+      "name": "Legendary Vizeran's Band",
+      "url": "/page/Item:Legendary_Vizeran%27s_Band",
+      "ml": 35,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 707248,
+      "lines": [
+        "Evocation Focus +13",
+        "Insightful Evocation Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Blood of Blossoms": {
+      "name": "Blood of Blossoms",
+      "url": "/page/Item:Blood_of_Blossoms",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 628619,
+      "lines": [
+        "Enhanced Ki +3",
+        "Wisdom +13",
+        "Insightful Wisdom +6",
+        "Sheltering +35"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Helm of Eternal Day": {
+      "name": "Helm of Eternal Day",
+      "url": "/page/Item:Helm_of_Eternal_Day",
+      "ml": 13,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 685227,
+      "lines": [
+        "Undying +90",
+        "Insightful Physical Sheltering +8",
+        "Quality Fortification +21%",
+        "Profane Lifeforce +23"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Helm of Eternal Day": {
+      "name": "Legendary Helm of Eternal Day",
+      "url": "/page/Item:Legendary_Helm_of_Eternal_Day",
+      "ml": 33,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 685365,
+      "lines": [
+        "Undying +270",
+        "Insightful Physical Sheltering +18",
+        "Quality Fortification +38%",
+        "Profane Lifeforce +49"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Manual of Stealthy Pilfering": {
+      "name": "Manual of Stealthy Pilfering",
+      "url": "/page/Item:Manual_of_Stealthy_Pilfering",
+      "ml": 26,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 633424,
+      "lines": [
+        "Good Luck +2",
+        "Dexterity Skills - Exceptional Bonus +4",
+        "Intelligence Skills - Exceptional Bonus +4",
+        "Open Lock +20",
+        "Disable Device +20",
+        "Spot +20",
+        "Use Magic Device +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          6,
+          5,
+          6
+        ]
+      ]
+    },
+    "Deathwarden": {
+      "name": "Deathwarden",
+      "url": "/page/Item:Deathwarden",
+      "ml": 10,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 629365,
+      "lines": [
+        "Deathblock",
+        "Exceptional Devotion +10",
+        "Healing Lore +11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Clouded Dreams": {
+      "name": "Clouded Dreams",
+      "url": "/page/Item:Clouded_Dreams",
+      "ml": 28,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 690597,
+      "lines": [
+        "Exceptional Universal Spell Lore +5%",
+        "Exceptional Potency +15",
+        "Insightful Spell Focus Mastery +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Thorn Boots": {
+      "name": "Legendary Thorn Boots",
+      "url": "/page/Item:Legendary_Thorn_Boots",
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 633078,
+      "lines": [
+        "Bloody Thorns",
+        "Wisdom +13",
+        "Rough Hide +5",
+        "Natural Armor +13"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Pendant of Bottled Moonlight": {
+      "name": "Pendant of Bottled Moonlight",
+      "url": "/page/Item:Pendant_of_Bottled_Moonlight",
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 633891,
+      "lines": [
+        "Overwhelming Despair",
+        "Enchanting Death 3",
+        "Spell Penetration +8",
+        "Insightful Spell Penetration +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Storna's Pendant": {
+      "name": "Legendary Storna's Pendant",
+      "url": "/page/Item:Legendary_Storna%27s_Pendant",
+      "ml": 33,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 685433,
+      "lines": [
+        "Sacred +14",
+        "Insightful Faith",
+        "Physical Sheltering +37",
+        "Profane Well Rounded +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "The Mad Lute": {
+      "name": "The Mad Lute",
+      "url": "/page/Item:The_Mad_Lute",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "item_revision": 693680,
+      "lines": [
+        "Spellcasting Implement +15"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Storm": {
+      "name": "Legendary Storm",
+      "url": "/page/Item:Legendary_Storm",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Heavy Crossbows",
+      "item_revision": 666294,
+      "lines": [
+        "Spellcasting Implement +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Grix's Gouger": {
+      "name": "Grix's Gouger",
+      "url": "/page/Item:Grix%27s_Gouger",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "item_revision": 631308,
+      "lines": [
+        "Spellcasting Implement +29"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Hunter's Darkblade": {
+      "name": "The Hunter's Darkblade",
+      "url": "/page/Item:The_Hunter%27s_Darkblade",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "item_revision": 672535,
+      "lines": [
+        "Spellcasting Implement +29"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Statica, the Concentrated Charge": {
+      "name": "Statica, the Concentrated Charge",
+      "url": "/page/Item:Statica,_the_Concentrated_Charge",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "item_revision": 691105,
+      "lines": [
+        "Spellcasting Implement +33"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Hyrsam's Fiddle": {
+      "name": "Hyrsam's Fiddle",
+      "url": "/page/Item:Hyrsam%27s_Fiddle",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 631504,
+      "lines": [
+        "Spellcasting Implement +29"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Muck's Ascension": {
+      "name": "Muck's Ascension",
+      "url": "/page/Item:Muck%27s_Ascension",
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 701975,
+      "lines": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Corrosion +86",
+        "Acid Intensity +13%",
+        "Insightful Corrosion +43"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Muck's Ascension": {
+      "name": "Legendary Muck's Ascension",
+      "url": "/page/Item:Legendary_Muck%27s_Ascension",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 701999,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Corrosion +169",
+        "Acid Intensity +25%",
+        "Insightful Corrosion +84"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Crystalline Gauntlets": {
+      "name": "Crystalline Gauntlets",
+      "url": "/page/Item:Crystalline_Gauntlets",
+      "ml": 29,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 681172,
+      "lines": [
+        "Magical Sheltering +35",
+        "Insightful Magical Sheltering +17",
+        "Spell Absorption - 20 Charges (Recharged/Day: 10)",
+        "Quality Potency +25"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Page Regalia: Unsanctioned Arcana": {
+      "name": "Page Regalia: Unsanctioned Arcana",
+      "url": "/page/Item:Page_Regalia:_Unsanctioned_Arcana",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 689074,
+      "lines": [
+        "Turn the Page — 5 Charges",
+        "Insightful Spell Focus Mastery +4",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Cape of the Roc": {
+      "name": "Cape of the Roc",
+      "url": "/page/Item:Cape_of_the_Roc",
+      "ml": 11,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 628877,
+      "lines": [
+        "Roc's Strength — 3 Charges",
+        "Feather Falling",
+        "Strength +6",
+        "Insightful Strength +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Cape of the Roc": {
+      "name": "Legendary Cape of the Roc",
+      "url": "/page/Item:Legendary_Cape_of_the_Roc",
+      "ml": 30,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 631910,
+      "lines": [
+        "Roc's Strength — 5 Charges",
+        "Feather Falling",
+        "Strength +13",
+        "Insightful Strength +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Wolfinson's Monocular Enhancer": {
+      "name": "Wolfinson's Monocular Enhancer",
+      "url": "/page/Item:Wolfinson%27s_Monocular_Enhancer",
+      "ml": 18,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 635851,
+      "lines": [
+        "Reconstruct — 1 Charges",
+        "Reconstruction +72",
+        "Search +10",
+        "Enhanced Search +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Lightning Coil": {
+      "name": "Lightning Coil",
+      "url": "/page/Item:Lightning_Coil",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "item_revision": 722368,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Static Attraction",
+        "Lightning Lore +21%",
+        "Magnetism +145",
+        "Evocation Focus +7"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Mori's Focus": {
+      "name": "Mori's Focus",
+      "url": "/page/Item:Mori%27s_Focus",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "item_revision": 633536,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Acid Vulnerability",
+        "Soul Tear",
+        "Insightful Corrosion +74",
+        "Quality Corrosion +36"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Drowned Priest's Torch": {
+      "name": "Drowned Priest's Torch",
+      "url": "/page/Item:Drowned_Priest%27s_Torch",
+      "ml": 24,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 629663,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Combustion +114"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Marro, the Bone of Demons": {
+      "name": "Marro, the Bone of Demons",
+      "url": "/page/Item:Marro,_the_Bone_of_Demons",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 633431,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Power of the Firestorm +158"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "The Slayer of the Living": {
+      "name": "The Slayer of the Living",
+      "url": "/page/Item:The_Slayer_of_the_Living",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 665376,
+      "lines": [
+        "Spellcasting Implement +34",
+        "+15 Enhancement Bonus",
+        "Potency +116"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "+1 Starter Heavy Mace": {
+      "name": "+1 Starter Heavy Mace",
+      "url": "/page/Item:%2B1_Starter_Heavy_Mace",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "item_revision": 627668,
+      "lines": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Devotion +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "+1 Starter Quarterstaff": {
+      "name": "+1 Starter Quarterstaff",
+      "url": "/page/Item:%2B1_Starter_Quarterstaff",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 627676,
+      "lines": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Potency +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "The Wicked Pull": {
+      "name": "The Wicked Pull",
+      "url": "/page/Item:The_Wicked_Pull",
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "item_revision": 699661,
+      "lines": [
+        "Spellcasting Implement +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary The Wicked Pull": {
+      "name": "Legendary The Wicked Pull",
+      "url": "/page/Item:Legendary_The_Wicked_Pull",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "item_revision": 700286,
+      "lines": [
+        "Spellcasting Implement +35"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Reflection of the Crownblade": {
+      "name": "Reflection of the Crownblade",
+      "url": "/page/Item:Reflection_of_the_Crownblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 634178,
+      "lines": [
+        "Spellcasting Implement +33"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Shadow Lord's Arcana": {
+      "name": "The Shadow Lord's Arcana",
+      "url": "/page/Item:The_Shadow_Lord%27s_Arcana",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 714344,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Legendary Negation",
+        "Conjuration Focus +14"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Thorn Boots": {
+      "name": "Thorn Boots",
+      "url": "/page/Item:Thorn_Boots",
+      "ml": 5,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 635466,
+      "lines": [
+        "Bloody Thorns",
+        "Wisdom +4",
+        "Rough Hide +3",
+        "Natural Armor +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Vizeran's Band": {
+      "name": "Vizeran's Band",
+      "url": "/page/Item:Vizeran%27s_Band",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 707244,
+      "lines": [
+        "Evocation Focus +4",
+        "Insightful Evocation Focus +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Storna's Pendant": {
+      "name": "Storna's Pendant",
+      "url": "/page/Item:Storna%27s_Pendant",
+      "ml": 4,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 685535,
+      "lines": [
+        "Sacred +3",
+        "Insightful Faith",
+        "Physical Sheltering +8",
+        "Insightful Fortification +28%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "Visions of Precision": {
+      "name": "Visions of Precision",
+      "url": "/page/Item:Visions_of_Precision",
+      "ml": 26,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 635728,
+      "lines": [
+        "Wisdom +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Antithesis": {
+      "name": "Antithesis",
+      "url": "/page/Item:Antithesis",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708653,
+      "lines": [
+        "Armor Bonus +6",
+        "Protection +4",
+        "Resistance +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Vulkoorim Dervish Robe": {
+      "name": "Vulkoorim Dervish Robe",
+      "url": "/page/Item:Vulkoorim_Dervish_Robe",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 686684,
+      "lines": [
+        "Armor Bonus +6",
+        "Fortification +77%",
+        "Exceptional Universal Spell Power +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Shroud of the Abbot": {
+      "name": "Shroud of the Abbot",
+      "url": "/page/Item:Shroud_of_the_Abbot",
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708661,
+      "lines": [
+        "Armor Bonus +4",
+        "Natural Armor +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Robe of the Magi": {
+      "name": "Robe of the Magi",
+      "url": "/page/Item:Robe_of_the_Magi",
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708657,
+      "lines": [
+        "Required Class: Wizard, Sorcerer, Bard (UMD: 0)",
+        "Armor Bonus +7",
+        "Spell Resistance +25",
+        "Spell Penetration II"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Club of the Holy Flame (starter)": {
+      "name": "Club of the Holy Flame (starter)",
+      "url": "/page/Item:Club_of_the_Holy_Flame_(starter)",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 640746,
+      "lines": [
+        "-1 Enhancement Bonus",
+        "Starter",
+        "Greater Good",
+        "Potency +44"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "The Unbreakable Divinity": {
+      "name": "The Unbreakable Divinity",
+      "url": "/page/Item:The_Unbreakable_Divinity",
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 715900,
+      "lines": [
+        "Extra Smites 3",
+        "Temperance of Spirit",
+        "Quality Deadly +4",
+        "Legendary Deadly +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
     }
   }
 }
