@@ -118,3 +118,27 @@ def assert_all_reached(corrections: dict, *coverages) -> None:
             "item value correction(s) reached no record in any channel: "
             + ", ".join(sorted(repr(m) for m in missing))
             + " — renamed or dropped upstream; re-verify against the wiki")
+
+
+def correct_legendary_madness(records):
+    """Item revision 730992 and Great Swords revision 671062 both print +16 (#1249)."""
+    name = "Legendary Madness of the Demon Lords"
+    path = os.path.join(os.path.dirname(__file__), "../data/seed/compendium/legendary_madness_enhancement.json")
+    with open(path, encoding="utf-8") as source:
+        evidence = json.load(source)
+    magnitude = evidence["damage_row_enhancement"]
+    if ((evidence["item_revision"], evidence["category_revision"]) != (730992, 671062)
+            or evidence["first_enchantment"] != f"+{magnitude} Enhancement Bonus" or magnitude != 16):
+        raise ValueError(f"{name}: changed enhancement evidence")
+    hosts = [r for r in records if r.get("name") == name]
+    if len(hosts) != 1:
+        raise ValueError(f"{name}: expected one verified item")
+    host = hosts[0]
+    if (host["url"], host["ml"], host["type"], host["slot"]) != (
+            evidence["path"], evidence["ml"], evidence["type"], evidence["slot"]):
+        raise ValueError(f"{name}: changed item identity")
+    stat = "Enhancement Bonus (Weapon)"
+    readings = [a for a in host["affixes"] if a["name"] == stat]
+    if len(readings) != 1 or readings[0]["type"] != "Enhancement" or str(readings[0]["value"]) not in ("5", "+5"):
+        raise ValueError(f"{name}: recheck enhancement against the individual item and damage row")
+    readings[0]["value"] = str(magnitude)

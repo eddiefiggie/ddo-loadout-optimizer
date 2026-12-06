@@ -807,3 +807,13 @@ test("#1245: only the four heroic preview shields are unavailable in live Browse
   assert.ok(historical);
   assert.deepStrictEqual(filterVariants([historical], {}), [historical]);
 });
+
+test("#1249: Browse and native buckets distinguish legendary and heroic Madness", () => {
+  const stat = "Enhancement Bonus (Weapon)";
+  const { variantBuckets } = require("../web/model.js");
+  for (const [name, expected] of [["Legendary Madness of the Demon Lords", 16], ["Madness of the Demon Lords", 5]]) {
+    const item = items.find(v => v.variant_id === name);
+    assert.ok(affixText(item).includes(stat + " +" + expected));
+    assert.strictEqual(variantBuckets(item, new Set([stat]), 35).get(stat + "||Enhancement"), expected);
+  }
+});

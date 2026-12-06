@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.6 sources 228 ordered affix placements from DDO Wiki. Legendary Madness of the Demon Lords now grants its printed +16 weapon enhancement. Existing saved item IDs are preserved.
+
 Build 12062026.5 sources 629 ordered affix placements from revision-pinned Wiki receipts. The exported dataset and roster retain their prior order and values.
 
 Build 12062026.4 sources the final 30 pack fields and 529 ordered affix placements. Browse and the solver exclude four heroic Cataclysmic shields available only in the Lamannia Test Dojo. Their catalog IDs remain available for saved builds.
@@ -128,7 +130,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12062026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12062026.6 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

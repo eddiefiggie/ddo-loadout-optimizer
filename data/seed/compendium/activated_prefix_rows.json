@@ -1,0 +1,2264 @@
+{
+  "records": {
+    "Pouch of Jerky": {
+      "name": "Pouch of Jerky",
+      "url": "/page/Item:Pouch_of_Jerky",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 634005,
+      "category_revision": 353097,
+      "activation": "Jerky — 3 Charges",
+      "lines": [
+        "Jerky — 3 Charges",
+        "Constitution +6",
+        "False Life +23",
+        "Competence Healing Amplification +24",
+        "Heal +13"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Pouch of Jerky": {
+      "name": "Epic Pouch of Jerky",
+      "url": "/page/Item:Epic_Pouch_of_Jerky",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630278,
+      "category_revision": 353097,
+      "activation": "Jerky — 5 Charges",
+      "lines": [
+        "Jerky — 5 Charges",
+        "Constitution +9",
+        "False Life +36",
+        "Competence Healing Amplification +38",
+        "Heal +17"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Pouch of Jerky": {
+      "name": "Legendary Pouch of Jerky",
+      "url": "/page/Item:Legendary_Pouch_of_Jerky",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632707,
+      "category_revision": 353097,
+      "activation": "Jerky — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Jerky — 5 Charges (Recharged/Day:5)",
+        "Constitution +14",
+        "False Life +54",
+        "Competence Healing Amplification +57",
+        "Heal +21"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Brawn's Spirits": {
+      "name": "Epic Brawn's Spirits",
+      "url": "/page/Item:Epic_Brawn%27s_Spirits",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 629876,
+      "category_revision": 353097,
+      "activation": "Rage — 5 Charges",
+      "lines": [
+        "Rage — 5 Charges",
+        "Intimidate +17",
+        "Incite +91",
+        "Insightful Strength +4",
+        "Insightful Constitution +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Brawn's Spirits": {
+      "name": "Legendary Brawn's Spirits",
+      "url": "/page/Item:Legendary_Brawn%27s_Spirits",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 631885,
+      "category_revision": 353097,
+      "activation": "Rage — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Rage — 5 Charges (Recharged/Day:5)",
+        "Intimidate +20",
+        "Incite +124",
+        "Insightful Strength +6",
+        "Insightful Constitution +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Darkstorm Helm": {
+      "name": "Darkstorm Helm",
+      "url": "/page/Item:Darkstorm_Helm",
+      "ml": 16,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 629316,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 1 Charges",
+      "lines": [
+        "Call Lightning Storm — 1 Charges",
+        "Lightning Lore +14%",
+        "Void Lore +14%",
+        "Magnetism +97",
+        "Nullification +97"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Darkstorm Helm": {
+      "name": "Epic Darkstorm Helm",
+      "url": "/page/Item:Epic_Darkstorm_Helm",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 699104,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 3 Charges",
+      "lines": [
+        "Call Lightning Storm — 3 Charges",
+        "Lightning Lore +16%",
+        "Void Lore +16%",
+        "Magnetism +111",
+        "Nullification +111"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Darkstorm Helm": {
+      "name": "Legendary Darkstorm Helm",
+      "url": "/page/Item:Legendary_Darkstorm_Helm",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 632031,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+        "Lightning Lore +21%",
+        "Void Lore +21%",
+        "Magnetism +146",
+        "Nullification +146"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Mask of Tragedy": {
+      "name": "Mask of Tragedy",
+      "url": "/page/Item:Mask_of_Tragedy",
+      "ml": 4,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633437,
+      "category_revision": 206374,
+      "activation": "Crushing Despair — 3 Charges",
+      "lines": [
+        "Crushing Despair — 3 Charges",
+        "Wisdom +3",
+        "Void Lore +8%",
+        "Nullification +55"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Mask of Tragedy": {
+      "name": "Epic Mask of Tragedy",
+      "url": "/page/Item:Epic_Mask_of_Tragedy",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630221,
+      "category_revision": 206374,
+      "activation": "Crushing Despair — 5 Charges",
+      "lines": [
+        "Crushing Despair — 5 Charges",
+        "Wisdom +9",
+        "Void Lore +16%",
+        "Nullification +111",
+        "Potency +73"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Mask of Tragedy": {
+      "name": "Legendary Mask of Tragedy",
+      "url": "/page/Item:Legendary_Mask_of_Tragedy",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 632599,
+      "category_revision": 206374,
+      "activation": "Crushing Despair — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Crushing Despair — 5 Charges (Recharged/Day:5)",
+        "Wisdom +13",
+        "Void Lore +21%",
+        "Nullification +146",
+        "Potency +100"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Doctor Lifestone's Hunting Horn": {
+      "name": "Doctor Lifestone's Hunting Horn",
+      "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+      "ml": 31,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 720046,
+      "category_revision": 353097,
+      "activation": "Summon Legendary Dinosaur — 1 Charges (Recharged/Day:1)",
+      "lines": [
+        "Summon Legendary Dinosaur — 1 Charges (Recharged/Day:1)",
+        "Constitution +14",
+        "Sheltering +37",
+        "Deception +12"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Dragon's Eye": {
+      "name": "Epic Dragon's Eye",
+      "url": "/page/Item:Epic_Dragon%27s_Eye",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630002,
+      "category_revision": 353097,
+      "activation": "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+        "Wizardry +195",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Dusk Heart": {
+      "name": "Epic Dusk Heart",
+      "url": "/page/Item:Epic_Dusk_Heart",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630010,
+      "category_revision": 353097,
+      "activation": "Death Ward, Mass — 3 Charges",
+      "lines": [
+        "Death Ward, Mass — 3 Charges",
+        "Dusk",
+        "False Life +36",
+        "Dodge +9%",
+        "Protection +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Wooden Prayer Beads": {
+      "name": "Epic Wooden Prayer Beads",
+      "url": "/page/Item:Epic_Wooden_Prayer_Beads",
+      "ml": 23,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630597,
+      "category_revision": 353097,
+      "activation": "Protection from Elements, Mass — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Protection from Elements, Mass — 3 Charges (Recharged/Day:3)",
+        "Competence Healing Amplification +43",
+        "Wizardry +220",
+        "Physical Sheltering +27"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Dragon's Eye": {
+      "name": "Legendary Dragon's Eye",
+      "url": "/page/Item:Legendary_Dragon%27s_Eye",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632130,
+      "category_revision": 353097,
+      "activation": "Greater Efficacy — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Greater Efficacy — 5 Charges (Recharged/Day:5)",
+        "Wizardry +291",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Mindfury Symbiont": {
+      "name": "Mindfury Symbiont",
+      "url": "/page/Item:Mindfury_Symbiont",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 690580,
+      "category_revision": 353097,
+      "activation": "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+        "Spell Focus I",
+        "Spell Lore VI",
+        "Constitution -2",
+        "Fortitude Save -2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Perfected Dragon's Eye": {
+      "name": "Perfected Dragon's Eye",
+      "url": "/page/Item:Perfected_Dragon%27s_Eye",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 633919,
+      "category_revision": 353097,
+      "activation": "Superior Efficacy — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Superior Efficacy — 5 Charges (Recharged/Day:5)",
+        "Quality Intelligence +3",
+        "Quality Wisdom +3",
+        "Quality Charisma +3",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Storm in a Bottle": {
+      "name": "Storm in a Bottle",
+      "url": "/page/Item:Storm_in_a_Bottle",
+      "ml": 28,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635080,
+      "category_revision": 353097,
+      "activation": "Stormrage — 10 Charges (Recharged/Day:10)",
+      "lines": [
+        "Stormrage — 10 Charges (Recharged/Day:10)",
+        "Elemental Resistance +45",
+        "Reflex Save +12",
+        "Dodge +13%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "The Legendary Magic Conch": {
+      "name": "The Legendary Magic Conch",
+      "url": "/page/Item:The_Legendary_Magic_Conch",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635380,
+      "category_revision": 353097,
+      "activation": "Horn of Thunder — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Horn of Thunder — 3 Charges (Recharged/Day:3)",
+        "Soundproof",
+        "Sonic Lore +21%",
+        "Resonance +142",
+        "Sonic Resistance +50"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Treasure Hunter's Spyglass (level 4)": {
+      "name": "Treasure Hunter's Spyglass (level 4)",
+      "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_4)",
+      "ml": 4,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 718905,
+      "category_revision": 353097,
+      "activation": "Detect Secret Doors — 1 Charges",
+      "lines": [
+        "Detect Secret Doors — 1 Charges",
+        "Intelligence +3",
+        "Exceptional Astute Skills Bonus +3",
+        "Exceptional Prudent Skills Bonus +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Treasure Hunter's Spyglass (level 8)": {
+      "name": "Treasure Hunter's Spyglass (level 8)",
+      "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_8)",
+      "ml": 8,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 718912,
+      "category_revision": 353097,
+      "activation": "Detect Secret Doors — 1 Charges",
+      "lines": [
+        "Detect Secret Doors — 1 Charges",
+        "Intelligence +5",
+        "Exceptional Astute Skills Bonus +5",
+        "Exceptional Prudent Skills Bonus +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Xachosian Eardweller": {
+      "name": "Xachosian Eardweller",
+      "url": "/page/Item:Xachosian_Eardweller",
+      "ml": 18,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 690598,
+      "category_revision": 353097,
+      "activation": "Xachosian Spell Frenzy — 3 Charges (Recharged/Day:1)",
+      "lines": [
+        "Xachosian Spell Frenzy — 3 Charges (Recharged/Day:1)",
+        "Intelligence +6",
+        "Spell Penetration III",
+        "Enchantment Focus II",
+        "Listen -7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Big Top": {
+      "name": "Epic Big Top",
+      "url": "/page/Item:Epic_Big_Top",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 629838,
+      "category_revision": 206374,
+      "activation": "Otto's Irresistible Dance — 3 Charges",
+      "lines": [
+        "Otto's Irresistible Dance — 3 Charges",
+        "Charisma +9",
+        "Dodge +9%",
+        "Perform +17",
+        "Use Magic Device +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Big Top": {
+      "name": "Legendary Big Top",
+      "url": "/page/Item:Legendary_Big_Top",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 631822,
+      "category_revision": 206374,
+      "activation": "Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)",
+        "Charisma +13",
+        "Dodge +13%",
+        "Exceptional Alluring Skills Bonus +10",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Helm of Frost": {
+      "name": "Helm of Frost",
+      "url": "/page/Item:Helm_of_Frost",
+      "ml": 5,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 631413,
+      "category_revision": 206374,
+      "activation": "Frost Lance — 3 Charges",
+      "lines": [
+        "Frost Lance — 3 Charges",
+        "Glaciation +59",
+        "Charisma +4",
+        "Magical Sheltering +9",
+        "Cold Resistance +14"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Helm of Frost": {
+      "name": "Epic Helm of Frost",
+      "url": "/page/Item:Epic_Helm_of_Frost",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630157,
+      "category_revision": 206374,
+      "activation": "Polar Ray — 5 Charges",
+      "lines": [
+        "Polar Ray — 5 Charges",
+        "Glaciation +111",
+        "Charisma +9",
+        "Magical Sheltering +24",
+        "Cold Resistance +36"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Helm of Frost": {
+      "name": "Legendary Helm of Frost",
+      "url": "/page/Item:Legendary_Helm_of_Frost",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 720060,
+      "category_revision": 206374,
+      "activation": "Polar Ray — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Polar Ray — 5 Charges (Recharged/Day:5)",
+        "Glaciation +151",
+        "Charisma +14",
+        "Magical Sheltering +36",
+        "Cold Resistance +54"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Deific Diadem": {
+      "name": "Epic Deific Diadem",
+      "url": "/page/Item:Epic_Deific_Diadem",
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 690645,
+      "category_revision": 206374,
+      "activation": "Lesser Heighten — 5 Charges",
+      "lines": [
+        "Lesser Heighten — 5 Charges",
+        "Deific Focus II",
+        "Intelligence +13",
+        "Wisdom +13",
+        "Charisma +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "Perfected Darkstorm Helm": {
+      "name": "Perfected Darkstorm Helm",
+      "url": "/page/Item:Perfected_Darkstorm_Helm",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633918,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+        "Alchemical Air Attunement",
+        "Legendary Electric Storm",
+        "Lightning Lore +23%",
+        "Void Lore +23%",
+        "Magnetism +157",
+        "Nullification +157"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ]
+    },
+    "Perfected Helm of the Red Dragon": {
+      "name": "Perfected Helm of the Red Dragon",
+      "url": "/page/Item:Perfected_Helm_of_the_Red_Dragon",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633922,
+      "category_revision": 206374,
+      "activation": "Fire Shield (fire version) — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Fire Shield (fire version) — 3 Charges (Recharged/Day:3)",
+        "Strength +14",
+        "Legendary Magma Surge Guard",
+        "Improved Fire Augmentation IX",
+        "Fortification +157%",
+        "Insightful Combat Mastery +6",
+        "Insightful Armor-Piercing 11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          6,
+          3,
+          5
+        ]
+      ]
+    },
+    "Legendary Ring of Baphomet": {
+      "name": "Legendary Ring of Baphomet",
+      "url": "/page/Item:Legendary_Ring_of_Baphomet",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 632744,
+      "source_kind": "individual item",
+      "activation": "Bestow Curse — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Bestow Curse — 5 Charges (Recharged/Day:5)",
+        "Strength +13",
+        "Physical Sheltering +34",
+        "Alignment Absorption +22%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Diabolist's Robe": {
+      "name": "Diabolist's Robe",
+      "url": "/page/Item:Diabolist%27s_Robe",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 690586,
+      "source_kind": "individual item",
+      "activation": "Summon Monster III — 1 Charges",
+      "lines": [
+        "Summon Monster III — 1 Charges",
+        "+2 Enhancement Bonus",
+        "Intelligence +3",
+        "Charisma +3",
+        "Conjuration Focus +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Illusionist's Garb": {
+      "name": "Epic Illusionist's Garb",
+      "url": "/page/Item:Epic_Illusionist%27s_Garb",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 689633,
+      "source_kind": "individual item",
+      "activation": "Prismatic Spray — 5 Charges",
+      "lines": [
+        "Prismatic Spray — 5 Charges",
+        "+6 Enhancement Bonus",
+        "Intelligence +9",
+        "Will Save +9",
+        "Illusion Focus +6",
+        "False Life +36"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Diabolist's Robe": {
+      "name": "Legendary Diabolist's Robe",
+      "url": "/page/Item:Legendary_Diabolist%27s_Robe",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 689635,
+      "source_kind": "individual item",
+      "activation": "Summon Monster IX — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Summon Monster IX — 5 Charges (Recharged/Day:5)",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Charisma +14",
+        "Conjuration Focus +9",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Illusionist's Garb": {
+      "name": "Legendary Illusionist's Garb",
+      "url": "/page/Item:Legendary_Illusionist%27s_Garb",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 689636,
+      "source_kind": "individual item",
+      "activation": "Prismatic Spray — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Prismatic Spray — 5 Charges (Recharged/Day:5)",
+        "+15 Enhancement Bonus",
+        "Intelligence +13",
+        "Will Save +12",
+        "Illusion Focus +8",
+        "False Life +51"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Ironweave Robe": {
+      "name": "Legendary Ironweave Robe",
+      "url": "/page/Item:Legendary_Ironweave_Robe",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 632498,
+      "source_kind": "individual item",
+      "activation": "Greater Spark — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Greater Spark — 3 Charges (Recharged/Day:3)",
+        "+15 Enhancement Bonus",
+        "Wizardry +291",
+        "Lightning Lore +22%",
+        "Magnetism +151"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Shimmering Pendant": {
+      "name": "Epic Shimmering Pendant",
+      "url": "/page/Item:Epic_Shimmering_Pendant",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 630413,
+      "source_kind": "individual item",
+      "activation": "Suggestion — 3 Charges",
+      "lines": [
+        "Suggestion — 3 Charges",
+        "Charisma +9",
+        "Diplomacy +17",
+        "Perform +17",
+        "Use Magic Device +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Shimmering Pendant": {
+      "name": "Legendary Shimmering Pendant",
+      "url": "/page/Item:Legendary_Shimmering_Pendant",
+      "ml": 30,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 632851,
+      "source_kind": "individual item",
+      "activation": "Charm Person — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Charm Person — 3 Charges (Recharged/Day:3)",
+        "Charisma +13",
+        "Diplomacy +20",
+        "Perform +20",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Perfected Torc of Prince Raiyum-de II": {
+      "name": "Perfected Torc of Prince Raiyum-de II",
+      "url": "/page/Item:Perfected_Torc_of_Prince_Raiyum-de_II",
+      "ml": 30,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 690213,
+      "source_kind": "individual item",
+      "activation": "Control Undead — 3 Charges",
+      "lines": [
+        "Control Undead — 3 Charges",
+        "The Mummy's Gift",
+        "Enchantment Focus +11",
+        "Spell Penetration +9",
+        "Wizardry +305"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Rose Quartz Sigil Stone": {
+      "name": "Rose Quartz Sigil Stone",
+      "url": "/page/Item:Rose_Quartz_Sigil_Stone",
+      "ml": 9,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 634382,
+      "source_kind": "individual item",
+      "activation": "Death Ward — 1 Charges",
+      "lines": [
+        "Death Ward — 1 Charges",
+        "Intelligence +5",
+        "Insightful Constitution +2",
+        "Quality Physical Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Rust-Laden Pendant": {
+      "name": "Rust-Laden Pendant",
+      "url": "/page/Item:Rust-Laden_Pendant",
+      "ml": 18,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 634410,
+      "source_kind": "individual item",
+      "activation": "Longstrider — 1 Charges",
+      "lines": [
+        "Longstrider — 1 Charges",
+        "Repair Lore +15%",
+        "Quality Reconstruction +25",
+        "Insightful Constitution +4",
+        "Will Save +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Silver Flame Bracers": {
+      "name": "Epic Silver Flame Bracers",
+      "url": "/page/Item:Epic_Silver_Flame_Bracers",
+      "ml": 23,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 630425,
+      "source_kind": "individual item",
+      "activation": "Restoration — 3 Charges",
+      "lines": [
+        "Restoration — 3 Charges",
+        "Protection +9",
+        "Radiance Lore +18%",
+        "Radiance +122"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Scorched Bracers": {
+      "name": "Legendary Scorched Bracers",
+      "url": "/page/Item:Legendary_Scorched_Bracers",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 720070,
+      "source_kind": "individual item",
+      "activation": "Fire Storm — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Fire Storm — 5 Charges (Recharged/Day:5)",
+        "Combustion +151",
+        "Armor Bonus +14",
+        "Physical Sheltering +36",
+        "Fire Resistance +54"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Scorched Bracers": {
+      "name": "Scorched Bracers",
+      "url": "/page/Item:Scorched_Bracers",
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 678372,
+      "source_kind": "individual item",
+      "activation": "Fireball — 3 Charges",
+      "lines": [
+        "Fireball — 3 Charges",
+        "Combustion +59",
+        "Armor Bonus +4",
+        "Physical Sheltering +9",
+        "Fire Resistance +14"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Diabolist's Docent": {
+      "name": "Diabolist's Docent",
+      "url": "/page/Item:Diabolist%27s_Docent",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 690581,
+      "source_kind": "individual item",
+      "activation": "Summon Monster III — 1 Charges",
+      "lines": [
+        "Summon Monster III — 1 Charges",
+        "Intelligence +3",
+        "Charisma +3",
+        "Conjuration Focus +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Diabolist's Docent": {
+      "name": "Legendary Diabolist's Docent",
+      "url": "/page/Item:Legendary_Diabolist%27s_Docent",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 689655,
+      "source_kind": "individual item",
+      "activation": "Summon Monster IX — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Summon Monster IX — 3 Charges (Recharged/Day:3)",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Charisma +14",
+        "Conjuration Focus +9",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Belt of Braided Beards": {
+      "name": "Belt of Braided Beards",
+      "url": "/page/Item:Belt_of_Braided_Beards",
+      "ml": 26,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 628518,
+      "source_kind": "individual item",
+      "activation": "Teleport — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Teleport — 3 Charges (Recharged/Day:3)",
+        "Intelligence +13",
+        "Spell Resistance +35",
+        "Lesser Displacement",
+        "Acid Resistance +50",
+        "Cold Resistance +50"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Epic Sapphire Studded Buckles": {
+      "name": "Epic Sapphire Studded Buckles",
+      "url": "/page/Item:Epic_Sapphire_Studded_Buckles",
+      "ml": 21,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 630371,
+      "source_kind": "individual item",
+      "activation": "Shield — 3 Charges",
+      "lines": [
+        "Shield — 3 Charges",
+        "Deception +8",
+        "Deadly +8",
+        "Insightful Physical Sheltering +12"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Sapphire Studded Buckles": {
+      "name": "Sapphire Studded Buckles",
+      "url": "/page/Item:Sapphire_Studded_Buckles",
+      "ml": 6,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 634463,
+      "source_kind": "individual item",
+      "activation": "Shield — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Shield — 3 Charges (Recharged/Day:3)",
+        "Deception +3",
+        "Deadly +3",
+        "Insightful Physical Sheltering +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Ruby Encrusted Gauntlets": {
+      "name": "Epic Ruby Encrusted Gauntlets",
+      "url": "/page/Item:Epic_Ruby_Encrusted_Gauntlets",
+      "ml": 20,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 630349,
+      "source_kind": "individual item",
+      "activation": "Meteor Swarm — 5 Charges",
+      "lines": [
+        "Meteor Swarm — 5 Charges",
+        "Fire Lore +16%",
+        "Radiance Lore +16%",
+        "Combustion +111",
+        "Radiance +111"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Ruby Encrusted Gauntlets": {
+      "name": "Legendary Ruby Encrusted Gauntlets",
+      "url": "/page/Item:Legendary_Ruby_Encrusted_Gauntlets",
+      "ml": 30,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 632799,
+      "source_kind": "individual item",
+      "activation": "Meteor Swarm — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Meteor Swarm — 5 Charges (Recharged/Day:5)",
+        "Fire Lore +22%",
+        "Radiance Lore +22%",
+        "Combustion +151",
+        "Radiance +151"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Master Transmuter's Staff": {
+      "name": "Legendary Master Transmuter's Staff",
+      "url": "/page/Item:Legendary_Master_Transmuter%27s_Staff",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 688279,
+      "source_kind": "individual item",
+      "activation": "Disintegrate — 3 Charges",
+      "lines": [
+        "Disintegrate — 3 Charges",
+        "Spellcasting Implement +31",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Transmutation Focus +9",
+        "Devotion +149",
+        "Potency +103",
+        "Concentration +21",
+        "Healing Lore +22%"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          6,
+          5,
+          6
+        ],
+        [
+          7,
+          6,
+          7
+        ],
+        [
+          8,
+          7,
+          8
+        ]
+      ]
+    },
+    "Legendary Staff of Arcane Power": {
+      "name": "Legendary Staff of Arcane Power",
+      "url": "/page/Item:Legendary_Staff_of_Arcane_Power",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 720050,
+      "source_kind": "individual item",
+      "activation": "Staff of Arcane Power: Spell Selection — 50 Charges (Recharged/Day:5)",
+      "lines": [
+        "Staff of Arcane Power: Spell Selection — 50 Charges (Recharged/Day:5)",
+        "+15 Enhancement Bonus",
+        "Spell Focus Mastery +7",
+        "Wizardry +291"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Scepter of the Fleshweaver": {
+      "name": "Legendary Scepter of the Fleshweaver",
+      "url": "/page/Item:Legendary_Scepter_of_the_Fleshweaver",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 689643,
+      "source_kind": "individual item",
+      "activation": "Stone to Flesh — 5 Charges",
+      "lines": [
+        "Stone to Flesh — 5 Charges",
+        "Spellcasting Implement +31",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Transmutation Focus +9",
+        "Devotion +149"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Scepter of the Ogre Magi": {
+      "name": "Legendary Scepter of the Ogre Magi",
+      "url": "/page/Item:Legendary_Scepter_of_the_Ogre_Magi",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 632827,
+      "source_kind": "individual item",
+      "activation": "Cone of Cold — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Cone of Cold — 3 Charges (Recharged/Day:3)",
+        "Spellcasting Implement +31",
+        "+15 Enhancement Bonus",
+        "Potency +103",
+        "Concentration +21",
+        "Healing Lore +22%"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Echo of The Tome of Strahd": {
+      "name": "Echo of The Tome of Strahd",
+      "url": "/page/Item:Echo_of_The_Tome_of_Strahd",
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 629702,
+      "source_kind": "individual item",
+      "activation": "Dark Discorporation — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Dark Discorporation — 3 Charges (Recharged/Day:3)",
+        "Spellcasting Implement +28",
+        "+15 Orb Bonus",
+        "Intelligence +13",
+        "Insightful Spell Lore V",
+        "Spellcraft +20"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Marshreed Cloak": {
+      "name": "Legendary Marshreed Cloak",
+      "url": "/page/Item:Legendary_Marshreed_Cloak",
+      "ml": 30,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 632597,
+      "source_kind": "individual item",
+      "activation": "Camouflage — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Camouflage — 3 Charges (Recharged/Day:3)",
+        "Insightful Intelligence +6",
+        "Exceptional Nimble Skills Bonus +10",
+        "Hide +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Marshreed Cloak": {
+      "name": "Marshreed Cloak",
+      "url": "/page/Item:Marshreed_Cloak",
+      "ml": 3,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 633433,
+      "source_kind": "individual item",
+      "activation": "Camouflage — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Camouflage — 3 Charges (Recharged/Day:3)",
+        "Insightful Intelligence +1",
+        "Hide +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Smuggler's Gear": {
+      "name": "Legendary Smuggler's Gear",
+      "url": "/page/Item:Legendary_Smuggler%27s_Gear",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 632955,
+      "source_kind": "individual item",
+      "activation": "Displacement — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Displacement — 3 Charges (Recharged/Day:3)",
+        "+15 Enhancement Bonus",
+        "Fortification +146%",
+        "Physical Sheltering +34",
+        "Haste Guard",
+        "Reflex Save +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Stinkpelt's Hide": {
+      "name": "Legendary Stinkpelt's Hide",
+      "url": "/page/Item:Legendary_Stinkpelt%27s_Hide",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 632982,
+      "source_kind": "individual item",
+      "activation": "Cloudkill — 2 Charges (Recharged/Day:2)",
+      "lines": [
+        "Cloudkill — 2 Charges (Recharged/Day:2)",
+        "+15 Enhancement Bonus",
+        "Constitution +13",
+        "Proof Against Poison +11",
+        "Poison Resistance +51",
+        "Reflex Save +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Vile Blasphemy": {
+      "name": "Vile Blasphemy",
+      "url": "/page/Item:Vile_Blasphemy",
+      "ml": 13,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 635720,
+      "source_kind": "individual item",
+      "activation": "Power Drain — 1 Charges",
+      "lines": [
+        "Power Drain — 1 Charges",
+        "Dexterity +6",
+        "Use Magic Device +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    }
+  }
+}

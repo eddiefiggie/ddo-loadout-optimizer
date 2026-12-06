@@ -51,11 +51,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Flaming",
                 "type": "Bool",
                 "value": 1
@@ -69,7 +64,8 @@
         "name": "+1 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8"
+        "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8",
+        "affix_carrier_source": "partial:item:first:15b22b5ada71973b1aae4fd60314e5b29d910c1bb02b7243c888885be56871df"
     },
     {
         "affixes": [
@@ -361,11 +357,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Shock",
                 "type": "Bool",
                 "value": 1
@@ -379,7 +370,8 @@
         "name": "+2 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a"
+        "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a",
+        "affix_carrier_source": "partial:item:first:378c30c0bb8ba39f7001593a5e44b03c6582753d6f38aef0b5517538dfb6f31a"
     },
     {
         "affixes": [
@@ -564,11 +556,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -589,7 +576,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a2b290c18834992734b02fafbf29e99eebac26a4b9a8d879d2191ccc4f5802ba"
+        "url_source": "wiki_socket_path:a2b290c18834992734b02fafbf29e99eebac26a4b9a8d879d2191ccc4f5802ba",
+        "affix_carrier_source": "partial:lines:5f0d0f016ea370786fc46091f1eb2baea2e5cba5093e95ee8cd85f80512e3e6e"
     },
     {
         "affixes": [],
@@ -5133,29 +5121,9 @@
                 "value": 1
             },
             {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "35"
-            },
-            {
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Acid Resistance",
-                "type": "Enhancement",
-                "value": "50"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "50"
             }
         ],
         "name": "Belt of Braided Beards",
@@ -5163,7 +5131,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d96efb10c2dc3908d81f847ff140ab834a31b53b04dc9d8a9ae04018ab5be75c"
+        "url_source": "wiki_receipt_path:d96efb10c2dc3908d81f847ff140ab834a31b53b04dc9d8a9ae04018ab5be75c",
+        "affix_carrier_source": "partial:item:activated:d85affbda662f17cfc158422281b1fe2456125a9d7975e5d29ca7472ac2ed401"
     },
     {
         "affixes": [],
@@ -6570,11 +6539,6 @@
     {
         "affixes": [
             {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -6595,7 +6559,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a721ecba4ec8d610b4da7bbe084c782c542d68a5459141206f555e61bd4bdc36"
+        "url_source": "wiki_socket_path:a721ecba4ec8d610b4da7bbe084c782c542d68a5459141206f555e61bd4bdc36",
+        "affix_carrier_source": "partial:lines:590749893ab1bfd4ab66ec0ad33bd2393dc2fb2d460fb3a892a0c3999f660156"
     },
     {
         "affixes": [],
@@ -14994,32 +14959,13 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "97"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "97"
             }
         ],
         "name": "Darkstorm Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0bb6ae31cbbd14415e5d338fa0ca1a5664d61675694edbfa20beaa93338f8364"
+        "url_source": "wiki_receipt_path:0bb6ae31cbbd14415e5d338fa0ca1a5664d61675694edbfa20beaa93338f8364",
+        "affix_carrier_source": "partial:item:activated:f8a6583dfa297a8d47d2e40ba737b6d2145f1d830cfadc8eab139522623fd15c"
     },
     {
         "affixes": [],
@@ -16745,21 +16691,6 @@
                 "name": "Summon Monster III clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Diabolist's Docent",
@@ -16767,7 +16698,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:38dbbf48b1101011e625265c8c9b72c7008b6b7a105aa250f67710e72dc866b1"
     },
     {
         "affixes": [],
@@ -16790,21 +16722,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Diabolist's Robe",
@@ -16812,7 +16729,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:34cf9772344a412ec9f73920102b190cd7ec8927df415930ed9157c543ff8aea"
     },
     {
         "affixes": [
@@ -17702,11 +17620,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -17742,7 +17655,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:722f02a40e9eb1924a8c412c66b0036ef65446987f562faab923d6458d7acaec"
+        "url_source": "wiki_socket_path:722f02a40e9eb1924a8c412c66b0036ef65446987f562faab923d6458d7acaec",
+        "affix_carrier_source": "partial:item:first:71d07a783f9eac68f4b681fcb4c8db1e751a85998bd656b0a66aaa5e5c5381bc"
     },
     {
         "affixes": [],
@@ -18264,21 +18178,6 @@
                 "value": 1
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "37"
-            },
-            {
-                "name": "Deception",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -18294,7 +18193,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:ce8dde0b2f412f5439dbaa49dfe95aec8c4fe918d99e1ac04c65c84ba9cb2727"
     },
     {
         "affixes": [],
@@ -19528,11 +19428,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -19557,7 +19452,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fefb4f3f96df1af2d3b82289332c9064ceaf883056e489bb64bcdde19b832d8b"
+        "url_source": "wiki_socket_path:fefb4f3f96df1af2d3b82289332c9064ceaf883056e489bb64bcdde19b832d8b",
+        "affix_carrier_source": "partial:item:first:26f58a37776c5de347d9f7d20f5921dcb0fe600514bc880033cfa1e99fc7ceb8"
     },
     {
         "affixes": [
@@ -20781,24 +20677,9 @@
                 "value": "28"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Spellcraft",
-                "type": "Competence",
-                "value": "20"
             },
             {
                 "name": "Taint of Evil",
@@ -20811,7 +20692,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9a051ac667f63acad79a2135b285f85aac9753b4d89f874f9fcc3f4f284ee8f6"
+        "url_source": "wiki_socket_path:9a051ac667f63acad79a2135b285f85aac9753b4d89f874f9fcc3f4f284ee8f6",
+        "affix_carrier_source": "partial:item:activated:a33ccc0224732a9a37dea97b682f4d459e0067b505474994321d39161e9312fd"
     },
     {
         "affixes": [
@@ -22717,26 +22599,6 @@
                 "name": "Otto's Irresistible Dance clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Epic Big Top",
@@ -22744,7 +22606,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4d8148e76641def69ba265be7bd4edbe85c518c725560751867e5f920b13ca5a"
+        "url_source": "wiki_socket_path:4d8148e76641def69ba265be7bd4edbe85c518c725560751867e5f920b13ca5a",
+        "affix_carrier_source": "partial:item:activated:ac3fa0f9b59241ea89ce2cd6df04260e955598a677216590e3bfbd5b4f6055db"
     },
     {
         "affixes": [
@@ -23118,26 +22981,6 @@
                 "value": 1
             },
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "91"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -23151,7 +22994,8 @@
         "name": "Epic Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:790aec51c27691f7e4a2e4b1fb104b5096c1ffbd53b4604085c325017a9f4506"
+        "url_source": "wiki_socket_path:790aec51c27691f7e4a2e4b1fb104b5096c1ffbd53b4604085c325017a9f4506",
+        "affix_carrier_source": "partial:item:activated:cba477b3bb86dd58c41cc59fb7fd5f3513ed7a8bce9a393e7a7294a0be7405ba"
     },
     {
         "affixes": [],
@@ -24182,32 +24026,13 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "111"
             }
         ],
         "name": "Epic Darkstorm Helm",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b165449caf5d67e4fdf8800619384c401b0e64c2973a4e01cfa3f75bf9a836d6"
+        "url_source": "wiki_socket_path:b165449caf5d67e4fdf8800619384c401b0e64c2973a4e01cfa3f75bf9a836d6",
+        "affix_carrier_source": "partial:item:activated:9aa2d218cc815c41ffe3f8cccdbc873255035f5cba2b069370970bdb4ba72f53"
     },
     {
         "affixes": [
@@ -24240,21 +24065,6 @@
                 "name": "Deific Focus",
                 "type": "Sacred",
                 "value": "2"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "13"
             }
         ],
         "name": "Epic Deific Diadem",
@@ -24262,7 +24072,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b",
         "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:8d4975524bf8565a66329fef31c5c0019f3c368e8983c7a87537ade94f87377d"
     },
     {
         "affixes": [],
@@ -24609,27 +24420,13 @@
                 "name": "Greater Efficacy clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "name": "Epic Dragon's Eye",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:9a7b8105b1605e9392f2a4551b904c7c20777788819fd3e5384a19ab7234b8ed"
     },
     {
         "affixes": [],
@@ -24753,27 +24550,13 @@
                 "name": "Dusk",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "8"
             }
         ],
         "name": "Epic Dusk Heart",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:7e1d7c3c4a5059d45cd9c6d4fd322b87fc60230bda1f01049ef64621aa8377d5"
     },
     {
         "affixes": [],
@@ -25923,26 +25706,6 @@
                 "name": "Polar Ray clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "36"
             }
         ],
         "name": "Epic Helm of Frost",
@@ -25950,7 +25713,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:911e179164293969af0191ab35346c209d3c58c1b92cd40e76d5a227473f75a1"
     },
     {
         "affixes": [],
@@ -26119,33 +25883,14 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "9"
-            },
-            {
-                "name": "Illusion Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
             }
         ],
         "name": "Epic Illusionist's Garb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bfef64a881a3607d4c144bdaf28cafe4be946639b3f7c14dcff9c2b388cb542d"
+        "url_source": "wiki_socket_path:bfef64a881a3607d4c144bdaf28cafe4be946639b3f7c14dcff9c2b388cb542d",
+        "affix_carrier_source": "partial:item:activated:e33d05225532f86710c8b54811bd60092c095454beab8620fc12c191b396b39e"
     },
     {
         "affixes": [
@@ -26778,32 +26523,13 @@
                 "name": "Crushing Despair clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "73"
             }
         ],
         "name": "Epic Mask of Tragedy",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c54cba89b83ee24b17a95f7e2f4be1bfff4945d2bfde4ce6740e4a2fb2176497"
+        "url_source": "wiki_socket_path:c54cba89b83ee24b17a95f7e2f4be1bfff4945d2bfde4ce6740e4a2fb2176497",
+        "affix_carrier_source": "partial:item:activated:8e0ffd7b24beb97fbd6c4bdca55bc2c4d3752adb3cbb392eed9bf8e012ae626c"
     },
     {
         "affixes": [],
@@ -27467,32 +27193,13 @@
                 "name": "Jerky clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "38"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "17"
             }
         ],
         "name": "Epic Pouch of Jerky",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:4ad9d91ea3b87e2fbcfc5f8b33b36251ccb04bc3e4c50a2532d0f583f2856680"
     },
     {
         "affixes": [],
@@ -27814,11 +27521,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
                 "name": "Bloodletter",
                 "type": "Bool",
                 "value": 1
@@ -27834,7 +27536,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:98a9a9df06311e9f3f5ca7f392b471a25af6407675d3be291a6ab57c5d96297c"
     },
     {
         "affixes": [
@@ -28328,32 +28031,13 @@
                 "name": "Meteor Swarm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "111"
             }
         ],
         "name": "Epic Ruby Encrusted Gauntlets",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b034df31e2060d8d1ea67d665e3e87d3224f08503d59b557ddd8efc0fe497700"
+        "url_source": "wiki_socket_path:b034df31e2060d8d1ea67d665e3e87d3224f08503d59b557ddd8efc0fe497700",
+        "affix_carrier_source": "partial:item:activated:365c5e423552d1c18970a923e98d0947c4781d3f414f958a941a3d05f242e745"
     },
     {
         "affixes": [
@@ -28485,28 +28169,14 @@
                 "name": "Shield clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deception",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "8"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "12"
             }
         ],
         "name": "Epic Sapphire Studded Buckles",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9540ddf0910ef6af8ee70e06d64c7473f8cff76ad70d1597b40ad0245a01ea88"
+        "url_source": "wiki_socket_path:9540ddf0910ef6af8ee70e06d64c7473f8cff76ad70d1597b40ad0245a01ea88",
+        "affix_carrier_source": "partial:item:activated:f17c18b3a67c53e30879fc434d78dcf1a83d92fafadf23322d9f1291ed0a01d1"
     },
     {
         "affixes": [],
@@ -28874,32 +28544,13 @@
                 "name": "Suggestion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Epic Shimmering Pendant",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:be833b229aafdb3ff75c6efb235521014b644562ede9d6eb5103321e365c27a9"
+        "url_source": "wiki_socket_path:be833b229aafdb3ff75c6efb235521014b644562ede9d6eb5103321e365c27a9",
+        "affix_carrier_source": "partial:item:activated:b4ef6f3dbb3c3db6ba1ed144ad44a4099855d8ba1c8e92c48595f56243101cda"
     },
     {
         "affixes": [],
@@ -29039,21 +28690,6 @@
                 "name": "Restoration clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "9"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "18"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "122"
             }
         ],
         "name": "Epic Silver Flame Bracers",
@@ -29061,7 +28697,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ecb1159f6bbc4ef327b6f198e4b1e55820c646cc09a4e7d10ff8a55374fa032f"
+        "url_source": "wiki_socket_path:ecb1159f6bbc4ef327b6f198e4b1e55820c646cc09a4e7d10ff8a55374fa032f",
+        "affix_carrier_source": "partial:item:activated:ca1d6c51a54a19d416e6815e2dc34a438c3f948f08443cd9563394a9c6fd7f9a"
     },
     {
         "affixes": [],
@@ -30539,21 +30176,6 @@
                 "name": "Protection from Elements, Mass clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "43"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "220"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "27"
             }
         ],
         "name": "Epic Wooden Prayer Beads",
@@ -30561,7 +30183,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fe13e5cea7ac6b27cc641a098907ecd1236adb625c9d2ae039bb84ae2b664dc2"
+        "url_source": "wiki_socket_path:fe13e5cea7ac6b27cc641a098907ecd1236adb625c9d2ae039bb84ae2b664dc2",
+        "affix_carrier_source": "partial:item:activated:1316a1ebfc6a487f72425fb5eef21f628349d5fe37e140f1bf42a0d572724a67"
     },
     {
         "affixes": [],
@@ -33124,11 +32747,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -33149,7 +32767,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8c7f3a4f62ae132241a12ae49c27c08af6fc1c42de8cd4b96479a34ac8ca1e0e"
+        "url_source": "wiki_socket_path:8c7f3a4f62ae132241a12ae49c27c08af6fc1c42de8cd4b96479a34ac8ca1e0e",
+        "affix_carrier_source": "partial:lines:e1d9a5d2e656280e2a491184e7704817409badb56745615ffb87d8a97f3fb1eb"
     },
     {
         "affixes": [],
@@ -35668,11 +35287,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -35693,7 +35307,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3f85584015a14d99f43a43bb4f634c8fb12fca6ffa46a772caf1226b4af87cb3"
+        "url_source": "wiki_socket_path:3f85584015a14d99f43a43bb4f634c8fb12fca6ffa46a772caf1226b4af87cb3",
+        "affix_carrier_source": "partial:lines:6cb460c6a4f1d10f0773da450ecdb6a70ba4a8e7cff061280bc3fb2a7c0fbb5f"
     },
     {
         "affixes": [],
@@ -37339,11 +36954,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Break Enchantment clicky",
                 "type": "Bool",
                 "value": 1
@@ -37353,7 +36963,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:8320ddfdda7afaafbce6f23815f9876434e97800622e6c307a4e29cb1bae53ee"
     },
     {
         "affixes": [],
@@ -39771,26 +39382,6 @@
                 "name": "Frost Lance clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "59"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "14"
             }
         ],
         "name": "Helm of Frost",
@@ -39798,7 +39389,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:d552f369a85c67a0dcf08920a7a012dcd780382af67f09c85040ab33dc99d72e"
     },
     {
         "affixes": [],
@@ -45067,32 +44659,13 @@
                 "name": "Otto's Irresistible Dance clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Alluring Skills Bonus",
-                "type": "Exceptional",
-                "value": "10"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Legendary Big Top",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1f3ff81325a2e1bf0c57768011d7113465f799d5f871844e147ebf8ac68b5160"
+        "url_source": "wiki_socket_path:1f3ff81325a2e1bf0c57768011d7113465f799d5f871844e147ebf8ac68b5160",
+        "affix_carrier_source": "partial:item:activated:671a89f0dd20c652cc8bc1b089a99bafe52856db5d3fc0f23d9a2872eed2d6c2"
     },
     {
         "affixes": [],
@@ -45936,26 +45509,6 @@
                 "value": 1
             },
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "124"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -45969,7 +45522,8 @@
         "name": "Legendary Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ce7d3a274d64823735a86cd588a0ed6913b1fb934aa643a74644e32070214047"
+        "url_source": "wiki_socket_path:ce7d3a274d64823735a86cd588a0ed6913b1fb934aa643a74644e32070214047",
+        "affix_carrier_source": "partial:item:activated:c27296f025595a25a9ce4806c8836689f779c3c1b65674fff62e4df1f1d764db"
     },
     {
         "affixes": [],
@@ -49051,32 +48605,13 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "146"
             }
         ],
         "name": "Legendary Darkstorm Helm",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ce8e792553a36149e15527214819f8378c4c201a0eecc96af656a6ecbb6f2e33"
+        "url_source": "wiki_socket_path:ce8e792553a36149e15527214819f8378c4c201a0eecc96af656a6ecbb6f2e33",
+        "affix_carrier_source": "partial:item:activated:06d968593e1afc7fabcdc8fdd0d33e0ef822ff781f8a090a8e5ea81c2414f52d"
     },
     {
         "affixes": [],
@@ -50236,33 +49771,14 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Diabolist's Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:c1574b5bdce4044577fd33d196d7e85f40b2a507cf5e33995f3d054f076b2667"
     },
     {
         "affixes": [],
@@ -50284,33 +49800,14 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Diabolist's Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:d0d1b9dc71fa7270f19bf27ead0a264aa90606537a81003019c1f4faaafa723f"
     },
     {
         "affixes": [
@@ -50739,27 +50236,13 @@
                 "name": "Greater Efficacy clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "291"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "name": "Legendary Dragon's Eye",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:24bdbcd341eb7f4dba6ff7bcf7e2d4b6ff7ad205379e1b1777d694e3fa0a4caa"
     },
     {
         "affixes": [],
@@ -50970,11 +50453,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -50999,7 +50477,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1eeedd70edf5f74699a60fbd50b2720d73331ec803dddeacce92521bce7ac322"
+        "url_source": "wiki_socket_path:1eeedd70edf5f74699a60fbd50b2720d73331ec803dddeacce92521bce7ac322",
+        "affix_carrier_source": "partial:item:first:02141a1df47393f091170823c70530435d019d3ef53686d4032b2d5efaef43ef"
     },
     {
         "affixes": [
@@ -56170,33 +55649,14 @@
                 "name": "Polar Ray clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "151"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "54"
             }
         ],
         "name": "Legendary Helm of Frost",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:3d4eceac5eb115f1be194a0e89994f7005ff61542064b5d800d50d03597e35e6"
     },
     {
         "affixes": [],
@@ -56564,33 +56024,14 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
-                "name": "Illusion Focus",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "51"
             }
         ],
         "name": "Legendary Illusionist's Garb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b2c9a2e54472ada3f437fa6091e9dcae895d1634790ddf9cbdfe4f11e63f06b9"
+        "url_source": "wiki_socket_path:b2c9a2e54472ada3f437fa6091e9dcae895d1634790ddf9cbdfe4f11e63f06b9",
+        "affix_carrier_source": "partial:item:activated:baaed6d4b7f1ed8563583f69ea5646c54b10dff337667af862c22b83b8d2316e"
     },
     {
         "affixes": [
@@ -56864,27 +56305,13 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "291"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "151"
             }
         ],
         "name": "Legendary Ironweave Robe",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:40c069b683697a31b559186a1535008aa367d1701fa1aacc060a856bbd3e73f9"
     },
     {
         "affixes": [],
@@ -58558,21 +57985,6 @@
                 "name": "Camouflage clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Nimble Skills Bonus",
-                "type": "Exceptional",
-                "value": "10"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "name": "Legendary Marshreed Cloak",
@@ -58580,7 +57992,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:42546063265bde4343ee7281211cc1f47f284244efd3aa7ee23ba6084450e0ea"
     },
     {
         "affixes": [],
@@ -58596,32 +58009,13 @@
                 "name": "Crushing Despair clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "100"
             }
         ],
         "name": "Legendary Mask of Tragedy",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9e0eb08a2fb4747954d8caa4e10b41ead17e659a234e1f1ba3148030f52a140a"
+        "url_source": "wiki_socket_path:9e0eb08a2fb4747954d8caa4e10b41ead17e659a234e1f1ba3148030f52a140a",
+        "affix_carrier_source": "partial:item:activated:84f2316fb5804ac3089d0ecb5bfd35429b31eae03be3dfaf41459f421c76a18c"
     },
     {
         "affixes": [],
@@ -58648,43 +58042,14 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "149"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "103"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "22"
             }
         ],
         "name": "Legendary Master Transmuter's Staff",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e9312a5d851aeb2568e28a23241af90313eb89683c95558c11cdb0543c7eb656"
+        "url_source": "wiki_receipt_path:e9312a5d851aeb2568e28a23241af90313eb89683c95558c11cdb0543c7eb656",
+        "affix_carrier_source": "partial:item:activated:2efe7b4924804892b40838e05a541e636bf03013de879a6f46c5597ce020bb5d"
     },
     {
         "affixes": [],
@@ -60322,32 +59687,13 @@
                 "name": "Jerky clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "54"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "57"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "name": "Legendary Pouch of Jerky",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:23c22b0c69fb3eeda529d94e29428a802b7b4bf0334b99813bd9f278e9bcc8d8"
     },
     {
         "affixes": [],
@@ -60938,21 +60284,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
-                "name": "Alignment Absorption",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -60966,7 +60297,8 @@
         "name": "Legendary Ring of Baphomet",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:c54b4d5a7ca6446e71ecab9042b5510ff69b278f3e43e74a76b53bf28836c3fa"
     },
     {
         "affixes": [],
@@ -61704,32 +61036,13 @@
                 "name": "Meteor Swarm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "151"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "151"
             }
         ],
         "name": "Legendary Ruby Encrusted Gauntlets",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:304dfa0df2db5f83d73539bc371be629ffc88c39db6e0b5c8040a6c7c386ae92"
+        "url_source": "wiki_socket_path:304dfa0df2db5f83d73539bc371be629ffc88c39db6e0b5c8040a6c7c386ae92",
+        "affix_carrier_source": "partial:item:activated:63a26ac5259496fb9951c66927ec27d3edc19b4f174343a438bb8471610e76cb"
     },
     {
         "affixes": [],
@@ -62129,28 +61442,14 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "149"
             }
         ],
         "name": "Legendary Scepter of the Fleshweaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:3926ac8d45e313aab0ea9c83ca3177f20a12574f6ccc2d378ffd3909c8a645eb"
     },
     {
         "affixes": [
@@ -62168,21 +61467,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "103"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "22"
             }
         ],
         "name": "Legendary Scepter of the Ogre Magi",
@@ -62190,7 +61474,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:74f1d37a828b3756944de114f63ecb6e687e3dffdeb62751d4874c2b413002e8"
     },
     {
         "affixes": [
@@ -62269,28 +61554,14 @@
                 "name": "Fire Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "151"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "54"
             }
         ],
         "name": "Legendary Scorched Bracers",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:95ccefb841e3f656d3ac5fc461fb4b3f2ef20821975b3fbbb031c6c1bee81628"
     },
     {
         "affixes": [],
@@ -62616,32 +61887,13 @@
                 "name": "Charm Person clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Legendary Shimmering Pendant",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6fba50f61ccb4246f85dbcc03be030774016ca030815307d0020d21bd043d653"
+        "url_source": "wiki_socket_path:6fba50f61ccb4246f85dbcc03be030774016ca030815307d0020d21bd043d653",
+        "affix_carrier_source": "partial:item:activated:a2403bb7d1a7b9c1330bf02ce536f7ec3accb0984e76ed9db551adf27a4a54e1"
     },
     {
         "affixes": [],
@@ -63866,21 +63118,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "146"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
             }
         ],
         "name": "Legendary Smuggler's Gear",
@@ -63888,7 +63125,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:9016f206726059ad38c008c1cdc584e7fa82bf6e4bee167b6c1413b468059b5e"
     },
     {
         "affixes": [],
@@ -64254,16 +63492,6 @@
                 "value": "+15"
             },
             {
-                "name": "Spell Focus Mastery",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "291"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -64293,7 +63521,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:7a508ce02f1436db449d3bbf807a3307eeb00bc412ca3155bf02451664c06c4a"
     },
     {
         "affixes": [],
@@ -64446,21 +63675,6 @@
                 "value": "+15"
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Poison Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -64469,7 +63683,8 @@
         "name": "Legendary Stinkpelt's Hide",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:fd8ebaf5e3820d18d82ae7604c690ff625841a3c4a1e9a2480ad76261b2eb305"
     },
     {
         "affixes": [],
@@ -70966,16 +70181,6 @@
                 "name": "Camouflage clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "Marshreed Cloak",
@@ -70983,7 +70188,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:e367e45b10e8b9e0b81abd000416ccaa21af40fbe46c706c9769af73add3416c"
     },
     {
         "affixes": [],
@@ -71016,28 +70222,14 @@
                 "name": "Crushing Despair clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "55"
             }
         ],
         "name": "Mask of Tragedy",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2302445a7f6a7b592e88f8ddff674ecda8c71c7d8a232551bcd7e1af01ca1b83"
+        "url_source": "wiki_receipt_path:2302445a7f6a7b592e88f8ddff674ecda8c71c7d8a232551bcd7e1af01ca1b83",
+        "affix_carrier_source": "partial:item:activated:1989f681efb1abdbe0c698ee405533278e8a8366ff209791c328260b571132b9"
     },
     {
         "affixes": [],
@@ -71753,31 +70945,17 @@
                 "value": 1
             },
             {
-                "name": "Spell Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Equipment",
                 "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Penalty",
-                "value": "-2"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Mindfury Symbiont",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:69bb6609f7ab8f87a0b70011d5ad3928e78df8f2b1943b04cb55f8106e972924"
+        "url_source": "wiki_receipt_path:69bb6609f7ab8f87a0b70011d5ad3928e78df8f2b1943b04cb55f8106e972924",
+        "affix_carrier_source": "partial:item:activated:1b6664eab8d3a8d49dff6d5d9846a88e8903544b738dfe94087008d54a1557bf"
     },
     {
         "affixes": [],
@@ -76778,26 +75956,6 @@
                 "name": "Call Lightning Storm clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "157"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "157"
             }
         ],
         "artifact_source": "wiki",
@@ -76805,7 +75963,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:c9d62eed4cce5afe90dfa62dae2dff1572db75f54687d2dcefdaede025211fa4"
     },
     {
         "affixes": [
@@ -76813,31 +75972,6 @@
                 "name": "Superior Efficacy clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Charisma",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "artifact_source": "wiki",
@@ -76845,7 +75979,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:269d1b25f5ad5bd7e758325ee992320790482b7e7d44d9f48b25c45edce6cef9"
     },
     {
         "affixes": [],
@@ -76895,29 +76030,9 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Improved Fire Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "157"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "11"
             }
         ],
         "artifact_source": "wiki",
@@ -76925,7 +76040,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:da717e9c3890e1269d888d705dade79176b8d039f1b65ddf415d55716d97f3a4"
     },
     {
         "affixes": [
@@ -77074,21 +76190,6 @@
                 "name": "Control Undead clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "305"
             }
         ],
         "artifact_source": "wiki",
@@ -77096,7 +76197,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:bcff2f9b30aa9cc2a55e74dd2b78564afeb6ac283b6a15d69986a588c0ce8625"
     },
     {
         "affixes": [],
@@ -78021,33 +77123,14 @@
                 "name": "Jerky clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "13"
             }
         ],
         "name": "Pouch of Jerky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:a108f399aad8453076ece3820ca89ea41d76784e3b710a9275005ba529f0c8f0"
     },
     {
         "affixes": [],
@@ -82540,28 +81623,14 @@
                 "name": "Death Ward clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Quality",
-                "value": "3"
             }
         ],
         "name": "Rose Quartz Sigil Stone",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:dd4eb7022a2df579c03284e8e4197a94186346010e0b8a15ca3df66b6a659516"
+        "url_source": "wiki_socket_path:dd4eb7022a2df579c03284e8e4197a94186346010e0b8a15ca3df66b6a659516",
+        "affix_carrier_source": "partial:item:activated:a99a75342722a661013d3a2b6e92894c04c0c87d3260009ef5dce9e59a8c16f7"
     },
     {
         "affixes": [],
@@ -82894,33 +81963,14 @@
                 "name": "Longstrider clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Reconstruction",
-                "type": "Quality",
-                "value": "25"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "8"
             }
         ],
         "name": "Rust-Laden Pendant",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:35030c6443b70fdfd21f4ad5d4a2d40fe827e6f4bced51cd7d8f44c56cd4fd18"
+        "url_source": "wiki_socket_path:35030c6443b70fdfd21f4ad5d4a2d40fe827e6f4bced51cd7d8f44c56cd4fd18",
+        "affix_carrier_source": "partial:item:activated:2adf603e2ffe6c30b1d0cba15b2bfc451efe12590df34add5137f61e5dee4f88"
     },
     {
         "affixes": [],
@@ -83372,11 +82422,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -83412,7 +82457,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ec61c643bfc341e379eb98993bd6b44ab9bd619695ec143c9793c1dc861d80b0"
+        "url_source": "wiki_socket_path:ec61c643bfc341e379eb98993bd6b44ab9bd619695ec143c9793c1dc861d80b0",
+        "affix_carrier_source": "partial:item:first:280cf914b0f554c979464ff468cf31714ca2b06cf9f9cd619afe84b74e572761"
     },
     {
         "affixes": [],
@@ -83487,28 +82533,14 @@
                 "name": "Shield clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deception",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "name": "Sapphire Studded Buckles",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d6e279df0bfc294414055eda19b856b741ebb6fc9508e82c68da678e824b2015"
+        "url_source": "wiki_socket_path:d6e279df0bfc294414055eda19b856b741ebb6fc9508e82c68da678e824b2015",
+        "affix_carrier_source": "partial:item:activated:81c094694aadbab5d69f314e0cc02ef26f2331ce25fd5067ab6c3b3866cf7889"
     },
     {
         "affixes": [
@@ -84158,21 +83190,6 @@
                 "name": "Fireball clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "59"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "14"
             }
         ],
         "name": "Scorched Bracers",
@@ -84180,7 +83197,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:05cb2d0c6c45d2ebeac64e470f4bcbb9f608f079d970e6da8da0389354ffaa47"
     },
     {
         "affixes": [],
@@ -91419,21 +90437,6 @@
                 "name": "Stormrage clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "45"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
             }
         ],
         "name": "Storm in a Bottle",
@@ -91441,7 +90444,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:52feed071b4638d332803cb761ba0867327f54d6672d533be66407303fe7e8d6"
     },
     {
         "affixes": [
@@ -95749,28 +94753,14 @@
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "50"
             }
         ],
         "name": "The Legendary Magic Conch",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:84f4da1c7254ff6843b2b01000b7a6b3e7adcd274c238be4b65b901418851ebb"
+        "url_source": "wiki_socket_path:84f4da1c7254ff6843b2b01000b7a6b3e7adcd274c238be4b65b901418851ebb",
+        "affix_carrier_source": "partial:item:activated:74a3cee70d1978caa1da6a75a3a53ece6d1677cfda3fea68e2312c63ac15120b"
     },
     {
         "affixes": [],
@@ -99166,28 +98156,14 @@
                 "name": "Detect Secret Doors clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Astute Skills Bonus",
-                "type": "Exceptional",
-                "value": "3"
-            },
-            {
-                "name": "Prudent Skills Bonus",
-                "type": "Exceptional",
-                "value": "3"
             }
         ],
         "name": "Treasure Hunter's Spyglass (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:02c4bfc9cc6f421149d8450a66ee775f831a33df51f25ff355df5488c2da13ee"
+        "url_source": "wiki_socket_path:02c4bfc9cc6f421149d8450a66ee775f831a33df51f25ff355df5488c2da13ee",
+        "affix_carrier_source": "partial:item:activated:24fa8d81b8601ad24498c619077e33a1866445fde60567908a6ad87ecd64b05d"
     },
     {
         "affixes": [
@@ -99195,28 +98171,14 @@
                 "name": "Detect Secret Doors clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Astute Skills Bonus",
-                "type": "Exceptional",
-                "value": "5"
-            },
-            {
-                "name": "Prudent Skills Bonus",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "name": "Treasure Hunter's Spyglass (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:31bbede9dde5dd09e11e6afde9102dc682fe8a8c0c40a848c7bd76d6395fd4c4"
+        "url_source": "wiki_socket_path:31bbede9dde5dd09e11e6afde9102dc682fe8a8c0c40a848c7bd76d6395fd4c4",
+        "affix_carrier_source": "partial:item:activated:fabc7d14e1104fc9c896bf72abe7d97a2eef1c0ed091a24a57b71164a99d8f22"
     },
     {
         "affixes": [],
@@ -100321,16 +99283,6 @@
                 "name": "Power Drain clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Vile Blasphemy",
@@ -100338,7 +99290,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
         "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:2c8e67a12da26fc20e8fbd39d8c8d6f5eefcf8e2134739a053e543c4526af224"
     },
     {
         "affixes": [
@@ -102349,33 +101302,14 @@
                 "name": "Xachosian Spell Frenzy clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "2"
-            },
-            {
-                "name": "Listen",
-                "type": "Penalty",
-                "value": "-7"
             }
         ],
         "name": "Xachosian Eardweller",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9cadb0c9122bf9a38b51389383aca3a235ec69cd347ab6aa3ac40a0ff5ff9af4"
+        "url_source": "wiki_receipt_path:9cadb0c9122bf9a38b51389383aca3a235ec69cd347ab6aa3ac40a0ff5ff9af4",
+        "affix_carrier_source": "partial:item:activated:8a3f4f51fea77a5940f8d6202bcf6229f10b6492f811da4e99bd9f3bc6b8d5f6"
     },
     {
         "affixes": [],

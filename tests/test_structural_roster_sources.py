@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4936
+    assert sum(len(r["affixes"]) for r in rows) == 4708
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 242 and sum(len(row["positions"]) for row in hosts.values()) == 608
+    assert len(hosts) == 246 and sum(len(row["positions"]) for row in hosts.values()) == 612
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1921,3 +1921,136 @@ def test_inserted_effect_coordinates_reject_changed_or_duplicate_evidence():
         lines[4] = lines[4].replace(qualifier, "Insightful")
         with TestCase().assertRaises(ValueError):
             c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
+
+
+def test_individual_first_enhancements_pin_conditions_revision_damage_and_identity():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:first:")]
+    assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 8
+    for row in owners:
+        name = row["name"]
+        receipt = receipts[name]
+        c.carrier_affixes(row)
+        for key, value in (("ml", -1), ("slot", "Armor"), ("url", "/page/Item:Other"), ("type", "Clubs")):
+            with TestCase().assertRaises(ValueError):
+                c.individual_first_grant(dict(row, **{key: value}), receipt)
+        for change in ({"unread": ["<unknown>"]}, {"revid": 0}, {"affixes": receipt["affixes"] * 2},
+                       {"affixes": [["Other", "Enhancement", 1], *receipt["affixes"]]}):
+            with TestCase().assertRaises(ValueError):
+                c.individual_first_grant(row, dict(receipt, **change))
+        record = c.ITEM_FIRST_GRANTS[name]
+        with patch.dict(c.ITEM_FIRST_GRANTS, {name: (*record[:-1], 0)}), TestCase().assertRaises(ValueError):
+            c.individual_first_grant(row, receipt)
+        with TestCase().assertRaises(ValueError):
+            c.individual_first_grant(dict(row, affixes=[{"name": "Enhancement Bonus (Weapon)"}]), receipt)
+
+
+def test_insignia_only_owns_the_first_lore_before_the_unresolved_metamagic_rank():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    hosts = c.ordered_numeric_hosts()
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    for prefix in ("Acidic", "Bolt", "Flame", "Glacial"):
+        name = f"{prefix} Insignia"
+        row = hosts[name]
+        item = next(r for r in raw if r["name"] == name)
+        assert row["positions"] == [0]
+        assert item["affixes"][0]["name"] == "Efficient Metamagic - Intensify"
+        for change in ({"positions": [0, 1]}, {"positions": [0, 2]}, {"item_revision": 0},
+                       {"lines": [row["lines"][0].replace("21%", "21"), *row["lines"][1:]]}):
+            with TestCase().assertRaises(ValueError):
+                c.ordered_numeric_carrier(item, receipts[name], dict(row, **change))
+
+
+def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
+    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 62
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 216
+    for item in owners:
+        name = item["name"]
+        row, receipt = hosts[name], receipts[name]
+        _, restored = c.carrier_affixes(item)
+        assert restored[0] == item["affixes"][0]
+        first, *rest = row["coordinates"]
+        for change in ({"activation": "Rage — 9 Charges"}, {"item_revision": 0}, {"category_revision": 0},
+                       {"coordinates": [[0, 0, 1], *rest]}, {"coordinates": [[1, 1, 1], *rest]},
+                       {"coordinates": [[1, 0, 0], *rest]}, {"coordinates": [first, first, *rest]},
+                       {"lines": [row["activation"], "Unknown +1", *row["lines"][2:]]}):
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(item, receipt, dict(row, **change))
+        for change in ({"ml": -1}, {"slot": "WrongSlot"}, {"type": "UnknownType"}, {"url": "/page/Item:Other"},
+                       {"affixes": item["affixes"][1:]}, {"affixes": [*item["affixes"], restored[first[2]]]},
+                       {"affixes": [restored[0], *item["affixes"]]}):
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(dict(item, **change), receipt, row)
+        replacement = row["activation"] + " (Recharged/Day:1)" if "(" not in row["activation"] else row["activation"].split(" (")[0]
+        changed = dict(row, activation=replacement, lines=[replacement, *row["lines"][1:]])
+        with patch.object(c, "_records", side_effect=[receipts, {name: changed}]), TestCase().assertRaises(ValueError):
+            c.carrier_affixes(item)
+
+
+def test_activated_items_reject_changed_intervening_effects_and_rank_ownership():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, printed in (("Perfected Darkstorm Helm", 2), ("Perfected Helm of the Red Dragon", 3),
+                          ("Epic Dragon's Eye", 2), ("Perfected Dragon's Eye", 4),
+                          ("Epic Deific Diadem", 1), ("Mindfury Symbiont", 2)):
+        row = hosts[name]
+        lines = list(row["lines"])
+        lines[printed] = "Changed preceding grant"
+        with TestCase().assertRaises(ValueError):
+            c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))
+    assert {"name": "Speed", "type": "Enhancement", "value": "30"} in items["Doctor Lifestone's Hunting Horn"]["affixes"]
+    assert {"name": "Spell Lore", "type": "Equipment", "value": "6"} in items["Mindfury Symbiont"]["affixes"]
+
+
+def test_individual_activation_receipts_hold_revision_changes_and_intervening_effects():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, observed_revision in (("Circle of Hatred", 731234), ("Circle of Malevolence", 731239),
+                                    ("Epic Ring of Baphomet", 731236), ("Ring of Baphomet", 731232),
+                                    ("Ring of Master Artifice (level 3)", 731224), ("Epic Scorched Bracers", 726887),
+                                    ("Epic Diabolist's Docent", 731631), ("Epic Diabolist's Robe", 731632)):
+        assert receipts[name]["revid"] != observed_revision and name not in hosts
+    for name, idx in (("Scorched Bracers", 2), ("Legendary Scorched Bracers", 2),
+                      ("Perfected Torc of Prince Raiyum-de II", 1), ("Belt of Braided Beards", 3),
+                      ("Legendary Diabolist's Docent", 1)):
+        row = hosts[name]
+        assert row["source_kind"] == "individual item" and "category_revision" not in row
+        lines = row["lines"].copy()
+        lines[idx] = "Unknown"
+        with TestCase().assertRaises(ValueError):
+            c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))
+
+
+def test_activated_weapon_prefixes_and_inserted_armor_effects_are_exact():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    rows = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, positions in (("Legendary Master Transmuter's Staff", (1, 2)), ("Echo of The Tome of Strahd", (1, 4)),
+                            ("Legendary Smuggler's Gear", (1, 4)), ("Legendary Stinkpelt's Hide", (1, 3))):
+        row = rows[name]
+        for position in positions:
+            lines = row["lines"].copy()
+            lines[position] = "Different effect"
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))

@@ -125,6 +125,50 @@ def first_weapon_enhancement(item, receipt):
     return "partial:0:0:" + digest, [dict(name=stat, type=bonus, value=fmt(stat, value, bonus)), *tail]
 
 
+# Individual item pages directly inspected on December 6. Record the first
+# enchantment and the separate damage-row reading for the same revision.
+ITEM_FIRST_GRANTS = {
+    "+1 Starter Great Axe": ("%2B1_Starter_Great_Axe", 2, "Great Axes", 627665, "+1 Enhancement Bonus", 1),
+    "+2 Starter Great Axe": ("%2B2_Starter_Great_Axe", 4, "Great Axes", 627686, "+2 Enhancement Bonus", 2),
+    "Drysvayla's Axe": ("Drysvayla%27s_Axe", 10, "Great Axes", 683312, "+5 Enhancement Bonus", 5),
+    "Epic Riftmaker": ("Epic_Riftmaker", 28, "Great Axes", 630321, "+12 Enhancement Bonus", 12),
+    "Great Axe of the Chained Soldier (historic)": ("Great_Axe_of_the_Chained_Soldier_(historic)", 12,
+                                                    "Great Axes", 631219, "+5 Enhancement Bonus", 5),
+    "Legendary Drysvayla's Axe": ("Legendary_Drysvayla%27s_Axe", 34, "Great Axes", 683313, "+15 Enhancement Bonus", 15),
+    "Divinity, the Morninglord's Goal": ("Divinity,_the_Morninglord%27s_Goal", 28, "Bastard Swords",
+                                         654106, "+15 Enhancement Bonus", 15),
+    "Sanctity, the Morninglord's Keep": ("Sanctity,_the_Morninglord%27s_Keep", 28, "Great Swords",
+                                         654045, "+15 Enhancement Bonus", 15),
+}
+
+
+def individual_first_grant(item, receipt):
+    name = item["name"]
+    if name not in ITEM_FIRST_GRANTS:
+        raise ValueError(f"{name}: missing individual enhancement evidence")
+    suffix, ml, category, rev, line, damage = ITEM_FIRST_GRANTS[name]
+    identity = ["/page/Item:" + suffix, ml, category, "Weapon"]
+    for key, value in zip(("url", "ml", "type", "slot"), identity):
+        if key in item and item[key] != value:
+            raise ValueError(f"{name}: individual enhancement identity changed")
+    # Only these two revisions have a qualified reading, for the later
+    # Paladin-only Coruscating and Metalline effects.
+    unread = ["<qualified>"] if rev in (654106, 654045) else []
+    grants = receipt.get("affixes", [])
+    stat = "Enhancement Bonus (Weapon)"
+    if (receipt.get("revid") != rev or receipt.get("unread", []) != unread
+            or line != f"+{damage} Enhancement Bonus" or not grants
+            or grants[0] != [stat, "Enhancement", damage]
+            or sum(g[0] == stat for g in grants) != 1):
+        raise ValueError(f"{name}: first grant disagrees with independent item or damage reading")
+    tail = item["affixes"]
+    if any(a["name"] == stat for a in tail):
+        raise ValueError(f"{name}: duplicate enhancement owner")
+    payload = [identity, rev, line, damage, unread, signature(name, receipt), len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
+    return "partial:item:first:" + digest, [dict(name=stat, type="Enhancement", value=f"+{damage}"), *tail]
+
+
 CATEGORY_ENHANCEMENTS = {
     "Light armor": 412487, "Medium armor": 412492, "Heavy armor": 535846,
     "Docents": 412496, "Daggers": 671053,
@@ -458,6 +502,168 @@ def ordered_numeric_carrier(item, receipt, row):
     return prefix + digest, output
 
 
+def activated_prefix_carrier(item, receipt, row):
+    """The activation occupies printed/export slot zero, outside the typed stat list."""
+    name = item["name"]
+    if not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread"):
+        raise ValueError(f"{name}: missing or changed activated item receipt")
+    categories = {("Trinket items", "Trinket"): 353097, ("Head items", "Helm"): 206374}
+    individual = row.get("source_kind") == "individual item"
+    if individual:
+        domains = {("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
+                   ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
+                   ("Waist items", "Belt"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
+                   ("Quarterstaffs", "Weapon"), ("Clubs", "Weapon"), ("Back items", "Cloak"), ("Orbs", "Offhand")}
+        if (row["type"], row["slot"]) not in domains or "category_revision" in row:
+            raise ValueError(f"{name}: invalid individual item domain")
+    elif categories.get((row["type"], row["slot"])) != row["category_revision"]:
+        raise ValueError(f"{name}: invalid activated category")
+    if any(key in item and item[key] != row[key] for key in ("url", "ml", "slot", "type")):
+        raise ValueError(f"{name}: activated host identity changed")
+    lines = row["lines"]
+    activation = re.fullmatch(r"([^—]+) — ([1-9][0-9]*) Charges(?: \(Recharged/Day:[1-9][0-9]*\))?", row["activation"])
+    if not activation or not lines or lines[0] != row["activation"]:
+        raise ValueError(f"{name}: incorrect printed activation")
+    clicky = dict(name=activation[1] + " clicky", type="Bool", value=1)
+    tail = item["affixes"]
+    if not tail or tail[0] != clicky or sum(a["name"] == clicky["name"] for a in tail) != 1:
+        raise ValueError(f"{name}: invalid retained activation")
+    grants = receipt["affixes"]
+    coords = row["coordinates"]
+    retained = {"Epic Dusk Heart": "Dusk", "The Legendary Magic Conch": "Soundproof"}.get(name)
+    start = int(retained is not None)
+    if retained and (lines[1:2] != [retained] or grants[:1] != [[retained, "Bool", 1]]
+                     or tail[1:2] != [dict(name=retained, type="Bool", value=1)]):
+        raise ValueError(f"{name}: changed retained fixed effect")
+    expected_coords = [[i+1, i, i+1] for i in range(start, len(lines)-1)]
+    if individual and grants and grants[0][0].startswith("Enhancement Bonus ("):
+        value = grants[0][2]
+        if (row["slot"] not in ("Armor", "Weapon") or grants[0] != [f"Enhancement Bonus ({row['slot']})", "Enhancement", value]
+                or lines[1] != f"+{value} Enhancement Bonus"
+                or tail[1:2] != [dict(name=grants[0][0], type="Enhancement", value=f"+{value}")]):
+            raise ValueError(f"{name}: changed retained armor enhancement")
+        expected_coords = expected_coords[1:]
+    if individual and lines[1].startswith("Spellcasting Implement"):
+        ml = row["ml"]
+        if (row["slot"] not in ("Weapon", "Offhand") or lines[1] != f"Spellcasting Implement +{ml}"
+                or grants[0] != ["Universal Spell Power", "Implement", ml]
+                or tail[1:2] != [dict(name="Universal Spell Power", type="Implement", value=str(ml))]):
+            raise ValueError(f"{name}: changed retained Implement")
+        expected_coords = expected_coords[1:]
+        if row["slot"] == "Weapon":
+            if (lines[2] != "+15 Enhancement Bonus" or grants[1] != ["Enhancement Bonus (Weapon)", "Enhancement", 15]
+                    or tail[2:3] != [dict(name=grants[1][0], type="Enhancement", value="+15")]):
+                raise ValueError(f"{name}: changed retained weapon enhancement")
+            expected_coords = expected_coords[1:]
+    if name == "Echo of The Tome of Strahd":
+        if (lines[4] != "Insightful Spell Lore V" or grants[3] != ["Spell Lore", "Insight", 5]
+                or tail[2:3] != [dict(name="Spell Lore", type="Insight", value="5")]):
+            raise ValueError(f"{name}: changed retained Lore rank")
+        expected_coords.remove([4, 3, 4])
+    armor_sources = {"Legendary Smuggler's Gear": ("Haste Guard", "Haste Guard", 4, "Bool", "fixed_guard_procs.csv", 697802),
+                     "Legendary Stinkpelt's Hide": ("Proof Against Poison", "11", 3, "Enhancement", "fixed_sensory_defense.csv", 527640)}
+    if name in armor_sources:
+        effect, value, pos, bonus, filename, revision = armor_sources[name]
+        with SHARD.with_name(filename).open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+        fields = ("item_path", "item_revision", "category", "slot", "ml", "position", "printed", "bonus_type", "revision", "copies")
+        expected = [row["url"], str(row["item_revision"]), row["type"], row["slot"], str(row["ml"]), str(pos),
+                    value, bonus, str(revision), "1"]
+        literal = value if bonus == "Bool" else f"{effect} +{value}"
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[pos] != literal
+                or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed intervening armor effect")
+        expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(2, len(lines)) if i != pos]
+    if name == "Belt of Braided Beards":
+        fixed = "Lesser Displacement"
+        if lines[3] != fixed or grants[2] != [fixed, "Bool", 1] or tail[1:2] != [dict(name=fixed, type="Bool", value=1)]:
+            raise ValueError(f"{name}: changed retained displacement")
+        expected_coords.remove([3, 2, 3])
+    if name in ("Perfected Torc of Prince Raiyum-de II", "Scorched Bracers", "Legendary Scorched Bracers"):
+        if row["slot"] == "Necklace":
+            pos, filename, effect, literal, value, bonus, revision = (1, "fixed_named_effect_families.csv", "The Mummy's Gift",
+                "The Mummy's Gift", "The Mummy's Gift", "Bool", 206376)
+        else:
+            pos, filename, effect, bonus, revision = 2, "fixed_ac_and_tier_labels.csv", "Armor Class", "Armor", row["item_revision"]
+            value = "4" if name == "Scorched Bracers" else "14"
+            literal = f"Armor Bonus +{value}"
+        with SHARD.with_name(filename).open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+        fields = ("item_path", "item_revision", "category", "slot", "ml", "position", "printed", "bonus_type", "revision", "copies")
+        expected = [row["url"], str(row["item_revision"]), row["type"], row["slot"], str(row["ml"]), str(pos),
+                    value, bonus, str(revision), "1"]
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected
+                or lines[pos] != literal or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed independent fixed grant")
+        expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(1, len(lines)) if i != pos]
+    eye_positions = {"Epic Dragon's Eye": 2, "Legendary Dragon's Eye": 2, "Perfected Dragon's Eye": 4}
+    if name in eye_positions:
+        pos = eye_positions[name]
+        # The builder independently restores Magical Efficiency at this printed position.
+        with SHARD.with_name("fixed_ranked_equipment.csv").open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == "Magical Efficiency"]
+        expected_anchor = [row["url"], str(row["item_revision"]), str(row["ml"]), row["slot"], row["type"],
+                           "674412", str(pos), "10", "Enhancement", "1"]
+        fields = ("item_path", "item_revision", "ml", "slot", "category", "revision", "position", "printed", "bonus_type", "copies")
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected_anchor
+                or lines[pos:pos+1] != ["Magical Efficiency 10%"] or any(a["name"] == "Magical Efficiency" for a in tail)):
+            raise ValueError(f"{name}: changed Magical Efficiency occurrence")
+        expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(1, len(lines)) if i != pos]
+    restored_effects = []
+    if name == "Perfected Darkstorm Helm":
+        restored_effects = [(1, "Alchemical Air Attunement", "fixed_alchemical_attunements.csv", 206374, 1),
+                            (2, "Legendary Electric Storm", "fixed_accessory_families.csv", 206374, 1)]
+        expected_coords = [[3, 0, 1], [4, 1, 2], [5, 2, 3], [6, 3, 4]]
+    elif name == "Perfected Helm of the Red Dragon":
+        restored_effects = [(2, "Legendary Magma Surge Guard", "fixed_guard_immunities.csv", 633922, 2)]
+        if (lines[3:4] != ["Improved Fire Augmentation IX"]
+                or tail[1:2] != [dict(name="Improved Fire Augmentation", type="Untyped", value="9")]):
+            raise ValueError(f"{name}: changed retained augmentation")
+        expected_coords = [[1, 0, 1], [4, 1, 3], [5, 2, 4], [6, 3, 5]]
+    elif name == "Mindfury Symbiont":
+        # Keep the legacy rank in its original carrier. Its value is outside this transfer.
+        if (lines[2:3] != ["Spell Lore VI"] or grants[1:2] != [["Spell Lore", "Equipment", 6]]
+                or tail[1:2] != [dict(name="Spell Lore", type="Equipment", value="6")]):
+            raise ValueError(f"{name}: changed retained Spell Lore occurrence")
+        expected_coords = [[1, 0, 1], [3, 2, 3], [4, 3, 4]]
+    elif name == "Epic Deific Diadem":
+        if lines[1:2] != ["Deific Focus II"] or tail[1:2] != [dict(name="Deific Focus", type="Sacred", value="2")]:
+            raise ValueError(f"{name}: changed retained Deific Focus")
+        expected_coords = [[2, 0, 2], [3, 1, 3], [4, 2, 4]]
+    for printed, effect, filename, revision, position in restored_effects:
+        with SHARD.with_name(filename).open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+        fields = ("printed", "bonus_type", "item_path", "item_revision", "ml", "slot", "category", "revision", "position", "copies")
+        expected = [effect, "Bool", row["url"], str(row["item_revision"]), str(row["ml"]), row["slot"],
+                    row["type"], str(revision), str(position), "1"]
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[printed] != effect
+                or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed independent {effect} occurrence")
+    if not coords or coords != expected_coords or coords[-1][1] >= len(grants):
+        raise ValueError(f"{name}: incorrect activation coordinates")
+    output = list(tail)
+    for printed, typed, exported in coords:
+        stat, bonus, value = grants[typed]
+        if (lines.count(lines[printed]) != 1 or sum(g[0] == stat for g in grants) != 1
+                or any(a["name"] == stat for a in tail) or not (
+                    printed_numeric_matches(lines[printed], grants[typed])
+                    or stat == "Dodge" and bonus == "Enhancement" and lines[printed] == f"Dodge +{value}%"
+                    or name in eye_positions and (stat, bonus, value, lines[printed]) ==
+                       ("Universal Spell Lore", "Exceptional", 5, "Exceptional Universal Spell Lore +5%")
+                    or name == "Perfected Helm of the Red Dragon" and (stat, bonus, value, lines[printed]) ==
+                       ("Armor-Piercing", "Insight", 11, "Insightful Armor-Piercing 11%")
+                    or name == "Mindfury Symbiont" and stat in ("Constitution", "Fortitude Save")
+                       and bonus == "Penalty" and value == -2 and lines[printed] == f"{stat} -2"
+                    or name == "Legendary Ring of Baphomet" and (stat, bonus, value, lines[printed]) ==
+                       ("Alignment Absorption", "Enhancement", 22, "Alignment Absorption +22%")
+                    or stat == "Listen" and bonus == "Penalty" and value == -7 and lines[printed] == "Listen -7")):
+            raise ValueError(f"{name}: ambiguous or changed grant at {printed}")
+        output.insert(exported, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    payload = [row, signature(name, receipt), len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    return "partial:item:activated:" + digest, output
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -468,6 +674,12 @@ def carrier_affixes(item):
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith("partial:item:activated:"):
+            path = SHARD.with_name("activated_prefix_rows.json")
+            row = _records(path, path.stat().st_mtime_ns).get(name)
+            expected, result = activated_prefix_carrier(item, receipt, row)
+        elif token.startswith("partial:item:first:"):
+            expected, result = individual_first_grant(item, receipt)
         elif token.startswith("partial:category:"):
             expected, result = category_first_enhancement(item, receipt, category_enhancement_hosts().get(name))
         else:
