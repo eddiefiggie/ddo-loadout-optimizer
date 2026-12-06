@@ -4059,16 +4059,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Baphomet's Brutality",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:9c3c106f4ab205933228abf12d31339820efac0abe2b17423ed3c1549d453ee0"
+        "affix_carrier_source": "numeric:9c3c106f4ab205933228abf12d31339820efac0abe2b17423ed3c1549d453ee0",
+        "medium_prefix_source": "8655f01171dd1fc59de3855b03d06a4b61381298a0dc1d2b54e652d250259085"
     },
     {
         "affixes": [
@@ -19860,12 +19858,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -19873,7 +19865,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e0c00a6a9ce0e252477d5fc55b83c8708fe8b3eeb15c4a4dfe5239773ebd560c",
-        "affix_carrier_source": "numeric:40848588c30a554355dd276ac7be3c2f2c5a9f53c8661498219d2d7afd2f296b"
+        "affix_carrier_source": "numeric:40848588c30a554355dd276ac7be3c2f2c5a9f53c8661498219d2d7afd2f296b",
+        "heavy_prefix_source": "a4674c747b01bec690f5c31f0db3bdf273dc93883a72907682493d122373f768"
     },
     {
         "affixes": [],
@@ -19945,12 +19938,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -19958,7 +19945,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1c2a1f1a5931d479e9f34f7c5c1490d752fb8e95988becee925990268fa3e376",
-        "affix_carrier_source": "numeric:8e4c296cb6eefeeb1fe259eeb50e02724682debd2954e9e1c41bddfa2b8bcb35"
+        "affix_carrier_source": "numeric:8e4c296cb6eefeeb1fe259eeb50e02724682debd2954e9e1c41bddfa2b8bcb35",
+        "medium_prefix_source": "bb0e2f8bca62a8b19d5a67024574099e1b232f7af7c6034093c644ad266b6ef7"
     },
     {
         "affixes": [],
@@ -20040,12 +20028,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Vest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20053,7 +20035,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b64d25852d2040fdd22c74add916cdc7545ba861fe1eccef94b7551cf1809ed",
-        "affix_carrier_source": "numeric:d3ecc8f5fc85dc5967187a41f3b1d2c2c4d2e4bfcd0520b194204fd3a49ac0d4"
+        "affix_carrier_source": "numeric:d3ecc8f5fc85dc5967187a41f3b1d2c2c4d2e4bfcd0520b194204fd3a49ac0d4",
+        "light_prefix_source": "1812efc3a349175757fb12e7bb8fe8a5d0540f96d6edf719792d2d57eab1fee8"
     },
     {
         "affixes": [],
@@ -21420,16 +21403,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Brigandine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c2b189563c0761713882afe27421a7cbfa84d8615589db7eefb7174a73578af3",
-        "affix_carrier_source": "numeric:93ae33feee2ab861ad77273e11835e72222c13f9e0dd3113cb3eb4ee018565f2"
+        "affix_carrier_source": "numeric:93ae33feee2ab861ad77273e11835e72222c13f9e0dd3113cb3eb4ee018565f2",
+        "medium_prefix_source": "2466200f5c4f21dc89b52dac0a79418ce6526a25048b6193a992a69d54e6ae12"
     },
     {
         "affixes": [
@@ -21463,16 +21444,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ff5e9e9e717a4725565a1ab4f8ab46ace40e0dd5d909873abf2a1b5b4677aa4b",
-        "affix_carrier_source": "numeric:b1ac1d52918933689bd46c87810618291fcf210c1c8177b1be9e131fa11c99c7"
+        "affix_carrier_source": "numeric:b1ac1d52918933689bd46c87810618291fcf210c1c8177b1be9e131fa11c99c7",
+        "light_prefix_source": "17bc34f8f6fab5a6dace1cea653babdf5a3da177d4d6c4cb5ebd475f0df6c212"
     },
     {
         "affixes": [],
@@ -21841,16 +21820,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Plate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d69d50bec46689ec5fe91cfd75605f490aa0deb659b085ab92a3646e6578803",
-        "affix_carrier_source": "numeric:3e837f6e68e474f7fe0cfe544f11a57b5806b1cfd48f33d11456585d9ec9f9b6"
+        "affix_carrier_source": "numeric:3e837f6e68e474f7fe0cfe544f11a57b5806b1cfd48f33d11456585d9ec9f9b6",
+        "heavy_prefix_source": "7156bbe8bb7fb4a5ec99ac8b79cd41580e4e9970fb77af8a51d3c4557904bcc8"
     },
     {
         "affixes": [],
@@ -40220,18 +40197,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5ab819512f823e58409fa495e07013e9c4de17e5af555bd57a82fa6f5a330371"
+        "affix_carrier_source": "numeric:5ab819512f823e58409fa495e07013e9c4de17e5af555bd57a82fa6f5a330371",
+        "heavy_prefix_source": "5d848e425a821c803cdb92f04ef1cf39691efaca3b6e7d65cd8f595cc23e434c"
     },
     {
         "affixes": [],
@@ -40301,18 +40274,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:e5badaf1779b2f45a5a8e842d25a32bbffcb4a42e1ae23181353a3a39c5d83f2"
+        "affix_carrier_source": "numeric:e5badaf1779b2f45a5a8e842d25a32bbffcb4a42e1ae23181353a3a39c5d83f2",
+        "medium_prefix_source": "853f51e43729516ab624eac5fd27f8c47b5fce7f1920ef4cb7ad05c9e162830b"
     },
     {
         "affixes": [],
@@ -40404,18 +40373,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Vest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:0a54a00c3fa65689ca2e555161fd379f3d8800ff47a9e7c5a4b541ba51ba4d73"
+        "affix_carrier_source": "numeric:0a54a00c3fa65689ca2e555161fd379f3d8800ff47a9e7c5a4b541ba51ba4d73",
+        "light_prefix_source": "5385e5b7e0d73c3a05b9488d7b941d46ce52e3969574bce23810b618a975cb3e"
     },
     {
         "affixes": [],
@@ -40562,27 +40527,23 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Brigandine",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fe23e81789a079a268f5242c393e23ba8e48b3b5a941f1e8f270c24465b33eb4",
-        "affix_carrier_source": "numeric:7b0679b0df9e05baa201b64a59100991d2f5f2355d919b9249545f1dff77ac76"
+        "affix_carrier_source": "numeric:7b0679b0df9e05baa201b64a59100991d2f5f2355d919b9249545f1dff77ac76",
+        "medium_prefix_source": "483c619c55076b4d644c0ad2dd179dedc0792015a390c4eaaf6070ab3b8b2934"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Chain",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1b96fbefe740062016d1d38009a9d746e6db39d2551240a38387e0cee92f9841",
-        "affix_carrier_source": "numeric:e9fa1f975ddec6163fed39e0abdc07938f18792810e38823498db0ff02a219b4"
+        "affix_carrier_source": "numeric:e9fa1f975ddec6163fed39e0abdc07938f18792810e38823498db0ff02a219b4",
+        "light_prefix_source": "adf6f98e478c32db9e05c7639ed4e9f7c5157afd24ea0f397227ca7c2f904dd5"
     },
     {
         "affixes": [],
@@ -40639,15 +40600,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Plate",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d481729cc80c5190222360d307976919a0ab5da3f61280ae94623b9441036f3b",
-        "affix_carrier_source": "numeric:9859e74b4b5fb6bc6fb6ba92b6a4db8096ebc851ff805d97ede0894a685b1693"
+        "affix_carrier_source": "numeric:9859e74b4b5fb6bc6fb6ba92b6a4db8096ebc851ff805d97ede0894a685b1693",
+        "heavy_prefix_source": "fa745043cb10a0bc50fa2f47cc81d47bf0d657468ad32b46b653e758902d420b"
     },
     {
         "affixes": [],
@@ -46675,17 +46634,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1672c6ccdd56eda6e325fba6e565ba081510827fedd1c5bbf156402131f8d690",
-        "affix_carrier_source": "numeric:78f8fb0fb724c96622114404baa757dad51da91ffc2fae158596b33c34fd69d1"
+        "affix_carrier_source": "numeric:78f8fb0fb724c96622114404baa757dad51da91ffc2fae158596b33c34fd69d1",
+        "heavy_prefix_source": "a6499386282131a0e7785b0c122368bd6b75843838fe5666e01ca683d2e94c18"
     },
     {
         "affixes": [],
@@ -46755,17 +46711,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:79ed7341d0fb288e2f40947c2c7cd1920d653383bb4225296016f50477b82b72",
-        "affix_carrier_source": "numeric:00661217accd15310c2ff1058d7be5d6e463c5072e37b1569bd2f4eb391d012b"
+        "affix_carrier_source": "numeric:00661217accd15310c2ff1058d7be5d6e463c5072e37b1569bd2f4eb391d012b",
+        "medium_prefix_source": "c1ebd1528b456fb5812cd3dd35d248f6b406866e1f0515170fcfc830745c6a26"
     },
     {
         "affixes": [],
@@ -46846,17 +46799,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Vest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e72324b321fdfc415fd62f4a052cb1a674cc44ac9d157cbfe73d97ded1b1ebd5",
-        "affix_carrier_source": "numeric:862861acce7bfca00a799ef606608b382ac905872bff7e60f7b640bdecbd8288"
+        "affix_carrier_source": "numeric:862861acce7bfca00a799ef606608b382ac905872bff7e60f7b640bdecbd8288",
+        "light_prefix_source": "07f61cf66f425e3168332cc780c5d10981531ec83c35a7530500fc87824f3495"
     },
     {
         "affixes": [
@@ -48344,16 +48294,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Baphomet's Brutality",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:cdcc0187f762b79b4510455f6560c8a24b68fe1374fd0c1473b7f636d25be8d2"
+        "affix_carrier_source": "numeric:cdcc0187f762b79b4510455f6560c8a24b68fe1374fd0c1473b7f636d25be8d2",
+        "medium_prefix_source": "ff91aa8d43c1b89caf637902605975897569a7684e6dc25c57c85ffe95a6f75b"
     },
     {
         "affixes": [
@@ -54463,12 +54411,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -54476,7 +54418,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:571cc5274b723d5688e2004750cbe3fee40310852153a2af66cde1228639d40a",
-        "affix_carrier_source": "numeric:3adc1680b567c84fe121dae6ed9dcee1f92cc23c4023e60f342075c73f41fe2b"
+        "affix_carrier_source": "numeric:3adc1680b567c84fe121dae6ed9dcee1f92cc23c4023e60f342075c73f41fe2b",
+        "heavy_prefix_source": "9c17f2324e297b0f9182c9af0419ddbe85306f1680e5af92c0b35e92c16bc31b"
     },
     {
         "affixes": [],
@@ -54548,12 +54491,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -54561,7 +54498,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6f96dc63ef7e2cf722c1af0f398e5dbf69cb1fdb129f203fb4801e87ef5852e8",
-        "affix_carrier_source": "numeric:fe7c860c8528c96473918a011923d20aff85ca71577932791aa5861d5168ab9a"
+        "affix_carrier_source": "numeric:fe7c860c8528c96473918a011923d20aff85ca71577932791aa5861d5168ab9a",
+        "medium_prefix_source": "fdf5e67d89b1ec196b43786444a65a801ec90500449ea4e9b071bcfe4913000f"
     },
     {
         "affixes": [],
@@ -54643,12 +54581,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Vest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -54656,7 +54588,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:558abec51e235853e86bb297a3ebaba7ee2689732a23d45082189e25682e1b8f",
-        "affix_carrier_source": "numeric:314183ad545295ed95717bee8488e3e5e835abdb6dc28e1c9bc3481722208d70"
+        "affix_carrier_source": "numeric:314183ad545295ed95717bee8488e3e5e835abdb6dc28e1c9bc3481722208d70",
+        "light_prefix_source": "0408ab979d11128dc312b5853d06c34f4356aa240bbf0e42ed0a6cff76e2ca12"
     },
     {
         "affixes": [],
@@ -55033,16 +54966,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Brigandine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c5d67de0f006e1601dcf9cf3e80d42cbe5da0e10ab691dd1dc32f74c9905f4dc",
-        "affix_carrier_source": "numeric:5ff08754392b3fa3a9b4e98ec18b0ee985c502d916a5b7cdf22d86ff8f76a22e"
+        "affix_carrier_source": "numeric:5ff08754392b3fa3a9b4e98ec18b0ee985c502d916a5b7cdf22d86ff8f76a22e",
+        "medium_prefix_source": "ab4d16be3179993bd232bd390d479bf96296ebb4f0d295b74301a00ab02706df"
     },
     {
         "affixes": [
@@ -55076,16 +55007,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:001be3f22edd5f47601e0a2711ffe6ab8ac5688299a0a1263effa0a89d6ab5d0",
-        "affix_carrier_source": "numeric:1238393fe5d3d486c3010acab0dcba8b641ab09cb46557f2d4c4769323b8b758"
+        "affix_carrier_source": "numeric:1238393fe5d3d486c3010acab0dcba8b641ab09cb46557f2d4c4769323b8b758",
+        "light_prefix_source": "fac7855c4e6675e1fafcf173e875de076c0263fc8a514d09208c1301be216e09"
     },
     {
         "affixes": [],
@@ -55434,16 +55363,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Plate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00553ac04870c9c7bf033237fe44b26af7718730e92bbfda3cfa7585e7289c6a",
-        "affix_carrier_source": "numeric:8a980618fbb3a40eb2dbf9453419bc0ccf1069328009ba534f0fe0ae3bc1d72c"
+        "affix_carrier_source": "numeric:8a980618fbb3a40eb2dbf9453419bc0ccf1069328009ba534f0fe0ae3bc1d72c",
+        "heavy_prefix_source": "be6a1f7aa3ea84ca82c44254fcb4640231dece73425b7b8809bbc7e4912cd436"
     },
     {
         "affixes": [],
@@ -58879,18 +58806,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:239145ce8b014138ecaa32279bf949fd0d9a240ff6e7c71c2a62b13ba75f264b"
+        "affix_carrier_source": "numeric:239145ce8b014138ecaa32279bf949fd0d9a240ff6e7c71c2a62b13ba75f264b",
+        "heavy_prefix_source": "2bdedfd3522b4f68a7ac536db67e6eea721f405ba480810f95e2439ae85f40b0"
     },
     {
         "affixes": [],
@@ -58960,18 +58883,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:0ffe9f9217520116aefcad3ecca30211006bb380cf1b36d4735b2c22c0672577"
+        "affix_carrier_source": "numeric:0ffe9f9217520116aefcad3ecca30211006bb380cf1b36d4735b2c22c0672577",
+        "medium_prefix_source": "d9d78d6baeadb01cb9433f6ed811f4b1f3581ef8253c19d259c4198d2457eb61"
     },
     {
         "affixes": [],
@@ -59063,18 +58982,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Vest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:c0fd1ee2ec3348cfc5731324a17c33838d1853a3c718d2cb20ca32c1252d42ab"
+        "affix_carrier_source": "numeric:c0fd1ee2ec3348cfc5731324a17c33838d1853a3c718d2cb20ca32c1252d42ab",
+        "light_prefix_source": "73ab310272db007569196d7c945116c3530e9bfe74682c21243587efad2b5ce6"
     },
     {
         "affixes": [],
@@ -59117,27 +59032,23 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Brigandine",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1dbeccf6df1028195735d6a7767027f64285aad9d978b6f50ee7281510dc5b46",
-        "affix_carrier_source": "numeric:811b7099091f7bb0ce92f8a81cd7435065fc0f399c544ef6f9165fcee245efe3"
+        "affix_carrier_source": "numeric:811b7099091f7bb0ce92f8a81cd7435065fc0f399c544ef6f9165fcee245efe3",
+        "medium_prefix_source": "f4269693764b311f03c13543c2f63c070cbde485967648bfab2e9105010de6f6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Chain",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c79f57e57509f28c33c22591633014edeb7e414322e18f06885fe8294b336087",
-        "affix_carrier_source": "numeric:ef711324c883325ac8fc9984ba1ae7f08cca6b1a4f076d71b11dc612872addf5"
+        "affix_carrier_source": "numeric:ef711324c883325ac8fc9984ba1ae7f08cca6b1a4f076d71b11dc612872addf5",
+        "light_prefix_source": "20ae3ad926e12735836e0f608dc4a44d3860b2a3187993a00aed49d068907e57"
     },
     {
         "affixes": [],
@@ -59194,15 +59105,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Plate",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4f8054e73130fc06b68d67fedb3abd4dde0a5d51d5c7d40f3d1907d7bdc6dc66",
-        "affix_carrier_source": "numeric:1ebe1bbce2a17573b65d857e5ad636ba99c3e5ae96e8b8c507417147cc7e623d"
+        "affix_carrier_source": "numeric:1ebe1bbce2a17573b65d857e5ad636ba99c3e5ae96e8b8c507417147cc7e623d",
+        "heavy_prefix_source": "e4c75b86a7e806996fb473af8da104554edaba6bc6ae4e70b885be395f0b259f"
     },
     {
         "affixes": [],
@@ -61728,17 +61637,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:9059c40a2a9cd9da0b07ce554099d8f910de16ab1e0145dd6df82a6866973d64"
+        "affix_carrier_source": "numeric:9059c40a2a9cd9da0b07ce554099d8f910de16ab1e0145dd6df82a6866973d64",
+        "heavy_prefix_source": "38ba6bc48101a7e3d3c79db3408ce00e9348279c9e21c481203915c7130b6fa4"
     },
     {
         "affixes": [],
@@ -61808,17 +61714,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:350d8480481fec6898f2358d0e2f41b07285045352a839e91b8e396f1c3ef065"
+        "affix_carrier_source": "numeric:350d8480481fec6898f2358d0e2f41b07285045352a839e91b8e396f1c3ef065",
+        "medium_prefix_source": "97099e442f10f6777784ffba67195e059edcbc15c523ca7d60c8ba6ecf83afe1"
     },
     {
         "affixes": [],
@@ -61899,17 +61802,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Vest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:46ce0e56d10e824ea195d1889e3ee996123fdf4ae5631ee6f439dc2a018f950c"
+        "affix_carrier_source": "numeric:46ce0e56d10e824ea195d1889e3ee996123fdf4ae5631ee6f439dc2a018f950c",
+        "light_prefix_source": "79becc1510c16b6fbce3c83881a8db2f0457483459731ed54d429f1d64e832c9"
     },
     {
         "affixes": [
@@ -70869,16 +70769,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary The Shadow King's Cruelty",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:92e47da64b18314ef86ac8571ac0a6f1602779a4021eba6a6b21e6a48f4d4a9d"
+        "affix_carrier_source": "numeric:92e47da64b18314ef86ac8571ac0a6f1602779a4021eba6a6b21e6a48f4d4a9d",
+        "light_prefix_source": "534b377c43de357d42938ee190b5be5a2d390025f721f2ffd3fa37f20ae413dd"
     },
     {
         "affixes": [
@@ -103828,15 +103726,13 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "The Prince of Demons",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2d0a7b5699ba931013678dff39ff0b6b478547e9515b8f2b589ff4cbb01b086a"
+        "url_source": "wiki_receipt_path:2d0a7b5699ba931013678dff39ff0b6b478547e9515b8f2b589ff4cbb01b086a",
+        "medium_prefix_source": "1695b2973d77c842f7b12048d1339d2ec51faa487db7e546f3b2f2b57c36abab"
     },
     {
         "affixes": [],
@@ -103996,16 +103892,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "The Shadow King's Cruelty",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3ed6f76e2c179e6e29883981d63f3b39c420cb126949eab9558167738f29fe2e",
-        "affix_carrier_source": "numeric:a5d9d81b03c2212c7cfc0f0696e63d0fd8134e89d940eb0067861f2a160943bb"
+        "affix_carrier_source": "numeric:a5d9d81b03c2212c7cfc0f0696e63d0fd8134e89d940eb0067861f2a160943bb",
+        "light_prefix_source": "37387d4bc56853b1568f01b1d811ca2dd2ebbb02b6954b07e612d559041c2070"
     },
     {
         "affixes": [

@@ -18,6 +18,9 @@ def host_prefixes(directory, table="trinket"):
         "shortsword": ("Short Swords", 706056, "Weapon"),
         "scimitar": ("Scimitars", 671063, "Weapon"),
         "eye": ("Eye items", 206373, "Goggles"),
+        "heavy": ("Heavy armor", 535846, "Armor"),
+        "medium": ("Medium armor", 412492, "Armor"),
+        "light": ("Light armor", 412487, "Armor"),
         "cloth": ("Cloth armor", 512261, "Armor"),
         "club": ("Clubs", 671051, "Weapon"),
         "docent": ("Docents", 412496, "Armor"),
@@ -61,7 +64,7 @@ def host_prefixes(directory, table="trinket"):
 
     if table == "club":
         menus[("Nearly Complete: Spell Focus",)] = ("Nearly Complete: Spell Focus",)
-    if table in ("docent", "cloth"):
+    if table in ("docent", "cloth", "heavy", "medium", "light"):
         menus = {("Nearly Complete: Ability Score",): ("Nearly Complete: Ability Score",)}
         domains = ("Armor", "Armor", "Accessory", "Accessory")
         for size in (2, 3, 4):

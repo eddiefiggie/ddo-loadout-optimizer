@@ -1023,3 +1023,18 @@ def test_cataclysmic_shield_pages_bind_weapon_menu_and_preserve_existing_affix_c
     except ValueError:
         return
     raise AssertionError("changed shield revision accepted")
+
+
+def test_typed_armor_receipts_reject_cross_type_and_duplicate_prefixes():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    for table, count in (("heavy", 10), ("medium", 13), ("light", 12)):
+        marker = table + "_prefix_source"
+        owners = [r for r in raw if marker in r]
+        assert len(owners) == count and all("crafting" not in r for r in owners)
+        for invalid in (dict(owners[0], crafting=[]), {**owners[0], marker: owners[1][marker]},
+                        {**owners[0], "type": "Cloth armor"}):
+            try:
+                list(HM.resolve_structure([invalid]))
+            except ValueError:
+                continue
+            raise AssertionError("mismatched or duplicate armor crafting prefix accepted")
