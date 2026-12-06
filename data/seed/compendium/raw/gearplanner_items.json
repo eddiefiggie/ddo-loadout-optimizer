@@ -80039,11 +80039,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Helm of Clarity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_Clarity"
     },
@@ -84451,11 +84449,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Jade Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Jade_Ring"
     },
@@ -143808,11 +143804,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Lenses of Peering",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lenses_of_Peering"
     },
@@ -150161,11 +150155,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Mantle of Gentle Descent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_Gentle_Descent"
     },
@@ -170324,11 +170316,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rider's Chapeau",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rider%27s_Chapeau"
     },
@@ -170775,11 +170765,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Magical Attunement",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Magical_Attunement"
     },
@@ -171308,11 +171296,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Spellcasting",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Spellcasting"
     },
@@ -187609,11 +187595,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Sparkring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sparkring"
     },
@@ -192261,11 +192245,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Stonering",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stonering"
     },
@@ -199813,11 +199795,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The High Steps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_High_Steps"
     },
@@ -203648,11 +203628,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thin Black Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thin_Black_Cloak"
     },
@@ -206886,11 +206864,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Traveler's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Traveler%27s_Bracers"
     },
