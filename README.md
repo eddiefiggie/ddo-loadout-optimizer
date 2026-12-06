@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.7 sources 387 ordered affix placements from DDO Wiki item and category revisions. All 9,232 exported variants retain their previous values and order.
+
 Build 12062026.6 sources 228 ordered affix placements from DDO Wiki. Legendary Madness of the Demon Lords now grants its printed +16 weapon enhancement. Existing saved item IDs are preserved.
 
 Build 12062026.5 sources 629 ordered affix placements from revision-pinned Wiki receipts. The exported dataset and roster retain their prior order and values.

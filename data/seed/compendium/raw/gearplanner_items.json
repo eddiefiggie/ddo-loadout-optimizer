@@ -1783,16 +1783,6 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Upgrades",
                 "type": "Bool",
                 "value": 1
@@ -1803,7 +1793,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:65f2df5e38665bda8e9566a896c51b69290aaa09319cca70d768301a91fb217a"
+        "affix_carrier_source": "partial:category:item:passive:7e45b283e6344cbbaa8035c18fb445e4060ce0e46e027e3a0b360461672a9b12"
     },
     {
         "affixes": [
@@ -7735,19 +7725,9 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "20"
             }
         ],
         "name": "Breastplate of the Shining Sun",
@@ -7755,7 +7735,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "reward_pack_source": "8a7330bbbcdcfe449cbe6a79e282502caa90bfb0e4fce07e5c6330e0e706cd9d",
-        "affix_carrier_source": "partial:category:0:0:88b70a73ff6301e859d02b037b41d19b0a1939e5bff823285f574679466e1ae0"
+        "affix_carrier_source": "partial:category:item:passive:b324b30f67512b7756e321340081f30b0ad56f0fd0a7188448cd230567f55021"
     },
     {
         "affixes": [
@@ -9798,19 +9778,9 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
             }
         ],
         "name": "Cavalry Plate (level 12)",
@@ -9818,24 +9788,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:b77e40debf4162f7f076163bb248e29eff8eeefdb84dd1089fcee1c39c712f04"
+        "affix_carrier_source": "partial:category:item:passive:d6b63dd15e20ef539a14ede94db339a8fd1a44e3d30e9cc29df61db25054d9d6"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "14"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
             }
         ],
         "name": "Cavalry Plate (level 16)",
@@ -9843,24 +9803,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:4c916be74e41adad650188920cbc6f2f3547ea60b7b4692aa9fbef0b8ec26b22"
+        "affix_carrier_source": "partial:category:item:passive:cd7f2b05bde55b7c75725e7d55ef2225f874d2d3bc697abbde8aa18f67152592"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "3"
             }
         ],
         "name": "Cavalry Plate (level 4)",
@@ -9868,24 +9818,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:95f27c6e7b8b8bf9c77ac968e70e8e565d61ade3ff5aee2ddc425046d1f15860"
+        "affix_carrier_source": "partial:category:item:passive:fea8c476e2ce97dda290cc7d21269ad125a959ed13d5d77c9589e05998974c76"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "18"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "4"
             }
         ],
         "name": "Cavalry Plate (level 8)",
@@ -9893,7 +9833,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:c8ac4d3c941562a5f1456549e236a591f3ac17a7701c04bd6098893449edc002"
+        "affix_carrier_source": "partial:category:item:passive:aa893d1060690cbb5db010fa42f213aaa80d02e7ef7634b77e47976f35c96c15"
     },
     {
         "affixes": [],
@@ -22961,19 +22901,9 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "15"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "8"
             }
         ],
         "name": "Epic Cavalry Plate (level 20)",
@@ -22981,24 +22911,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:44a5328db7262e231ccf7956bb13b968af9b19beb0c31f06f50e4f3ef2bb304b"
+        "affix_carrier_source": "partial:category:item:passive:bf125466fb67d718d78662cf356f555c2b05943ae8795afc6df4f2b6cf848e7c"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "42"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "20"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "9"
             }
         ],
         "name": "Epic Cavalry Plate (level 24)",
@@ -23006,24 +22926,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e8b964b632c01fc12dc892befb793624be6440b5bc2d11a5739792d70742d96e"
+        "affix_carrier_source": "partial:category:item:passive:15f6b1e4840544e54fd43ef7c7376a5e647307d441a9d6498da813ee420b49bb"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "48"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "30"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "10"
             }
         ],
         "name": "Epic Cavalry Plate (level 28)",
@@ -23031,7 +22941,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:504e572e6aa63005d61c6798c1749e76fc495ca098368fcc4da3e06806d1754f"
+        "affix_carrier_source": "partial:category:item:passive:c760d756dfaf7518c72ed0bbae6a97195f604ddb253b966082c6d5cf171b2dde"
     },
     {
         "affixes": [
@@ -24939,23 +24849,13 @@
                 "name": "DR",
                 "type": "-",
                 "value": "15"
-            },
-            {
-                "name": "Command",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "name": "Epic Full Plate of the Ringleader",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:b685b7db2c5d6eba5c6cd78c935eb9b92b5c66a5372c5618a8ba8d4d975b534f"
+        "affix_carrier_source": "partial:category:item:passive:6c4e9c27463e2945dc19bfef9a8ab33b7633d82ebb5cf388a651a85e194c053d"
     },
     {
         "affixes": [],
@@ -25971,16 +25871,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
@@ -26000,7 +25890,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:57e255506a68f83dafb0c722f0b1f8f576af68adfc46c6febcf77741faf263e9"
+        "affix_carrier_source": "partial:category:item:passive:0a5580e6caace3ea455d224c862143c84e9c0e50c14fee74b9c6600a741f6aa3"
     },
     {
         "affixes": [
@@ -29160,23 +29050,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "name": "Epic Templar's Bastion",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:5cd36b22723a7263987410e3985729c504f0a37193c89e8284d9522addd052b0"
+        "affix_carrier_source": "partial:category:item:passive:1d34b44fb9d457a2211b2106aafda98e0ca27720e912101646a8560b62455cb4"
     },
     {
         "affixes": [],
@@ -29202,23 +29082,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "name": "Epic Templar's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:df9766a0a912f0db8b6fe8c970c99984a3439b64fb2ee1361295362455af2c97"
+        "affix_carrier_source": "partial:category:item:passive:c8e792b1196e6daa8e780c45f1096c2bf9e24c4fd8d7b1e5b0af3ef53d237217"
     },
     {
         "affixes": [],
@@ -33722,19 +33592,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
             }
         ],
         "name": "Full Plate of the Defender",
@@ -33742,7 +33602,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:817170bfd708962c548e7b405e5c12a7078ce74331dbca34ac7dc13c756e81cd"
+        "affix_carrier_source": "partial:category:item:passive:5f93f6d80ba620e428cbbbff5ada7d0e7d86d42e2589d0d201e04236d3898e05"
     },
     {
         "affixes": [],
@@ -40162,16 +40022,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "5"
@@ -40183,7 +40033,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:dd291e7bb4ca56ae1e76afc15742be6add5868969bd692baca34c06c1feb0d6a"
+        "affix_carrier_source": "partial:category:item:passive:10aa94dbf7cce3b92537f6ff8a2553bd3b5115382e0a6feae336d4f4b46e3260"
     },
     {
         "affixes": [
@@ -40214,16 +40064,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "5"
@@ -40235,7 +40075,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8e23e695a9b6ce9b6f1841406325fc8ca4b349bf12f4060a4b7a344968b50218"
+        "affix_carrier_source": "partial:category:item:passive:8ed8a961d7061c4221d2db14584d1ca54e9d4aa13baf83ef02ba20886a0f412f"
     },
     {
         "affixes": [
@@ -44106,19 +43946,9 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
                 "name": "Angelic Grace",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "51"
             },
             {
                 "name": "Fortification",
@@ -44130,7 +43960,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:5d21ec6007c12b321c887511fd71a59a164f148465d606a08c9439ed797e5229"
+        "affix_carrier_source": "partial:category:item:passive:7aa7085c6bb60235035a998188e36224f605250d33bc8f1f92f7eac9150e1fef"
     },
     {
         "affixes": [],
@@ -46268,19 +46098,9 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "54"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "30"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "11"
             }
         ],
         "name": "Legendary Cavalry Plate (level 32)",
@@ -46288,24 +46108,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:68afecda3d9dae24e0bf7ba0bcff61ae86b622c575b5d710c2fcc88174822934"
+        "affix_carrier_source": "partial:category:item:passive:c4ef1f43063eb9b69a5c6b88de1965874683363f02e2c45b09229ab6ec8ec4bb"
     },
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "60"
-            },
-            {
                 "name": "DR",
                 "type": "Chaotic",
                 "value": "30"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "12"
             }
         ],
         "name": "Legendary Cavalry Plate (level 36)",
@@ -46313,7 +46123,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:9c5918dbdd6aa65f3d505ad3a69435f26d94448500c46b5e42fd50c772dc3ee9"
+        "affix_carrier_source": "partial:category:item:passive:cf1ce7327ba39e8cf37f02011d7409b9efb5692b8b684955ed389f662d07ca51"
     },
     {
         "affixes": [
@@ -56974,16 +56784,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "30"
@@ -57003,7 +56803,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:722a080b2c273ab2a6590c37ce22175fe156894b2a0d87b275abc44b117f3564"
+        "affix_carrier_source": "partial:category:item:passive:6b7867f30ecf4c5f5ea1fec3efa6957d37d5e70601145b0d22fba4879688366c"
     },
     {
         "affixes": [],
@@ -63758,16 +63558,6 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "50"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "39"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
             }
         ],
         "name": "Legendary Templar's Bastion",
@@ -63775,7 +63565,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6c10f457a55e737cc9616fc70d227f64c633ab38bf2071df0b67fff260d9b375"
+        "affix_carrier_source": "partial:category:item:passive:b8a8b7a2fc97f7329d93860d9181ccaf4c08c64008d311fd34bbf15c36c23fa4"
     },
     {
         "affixes": [],
@@ -63791,16 +63581,6 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "50"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "39"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
             }
         ],
         "name": "Legendary Templar's Docent",
@@ -63808,7 +63588,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:18d5174612fd17d3bc3c25096124819a3b94d746fe94d8d0c2536b28ca348a60"
+        "affix_carrier_source": "partial:category:item:passive:5bae38001c95e63d8de88d407ee4717ca60aee452cbb0c1df5ab5960256d8ae4"
     },
     {
         "affixes": [],
@@ -64403,16 +64183,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
@@ -64422,7 +64192,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:9eaac15f3c3b5a9e2d8b60a21d92595bc70d05e5cf2da9f251ecf15812772228"
+        "affix_carrier_source": "partial:category:item:passive:69776c44be8a0611a0b96a9102a9a6cdd4244547eb027186ecedbe4e3d45da51"
     },
     {
         "affixes": [
@@ -68963,16 +68733,6 @@
     {
         "affixes": [
             {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "5"
@@ -68988,7 +68748,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:78296898a45a7c17759526608d7eb0c5812b526d3385f819b1d1d9b5a0cacb6a"
+        "affix_carrier_source": "partial:category:item:passive:c4a5c7b8df623938fafe01586c4b9bab82a9a5f528339b1b5a25fe72dacecac9"
     },
     {
         "affixes": [],
@@ -91036,23 +90796,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "5"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "name": "Templar's Bastion",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:64c14eaa5a6bb5c520000607af1f12c23d8d5a79b1a2658f7c47b74b17dadf4a"
+        "affix_carrier_source": "partial:category:item:passive:7b613f0f82b5866ca604c39a19e7fc6939c19c2d6a2a546540ff41e30d40a0d2"
     },
     {
         "affixes": [],
@@ -91079,23 +90829,13 @@
                 "name": "DR",
                 "type": "Evil",
                 "value": "5"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "name": "Templar's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6c8538c3e16cc3d3f7ed72631bb3d14bf8b1ead9598436c7272807d7ca1d7dc4"
+        "affix_carrier_source": "partial:category:item:passive:a26e4370ec5a14df99979f57e645db408076ab87a9688e8864eafb2bb42bf85b"
     },
     {
         "affixes": [],
@@ -96214,16 +95954,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "5"
@@ -96234,7 +95964,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:7bfde46b77af8f8c2f1adadb5e72cf2f74dc9d80c0b60ac1db97123440ab29f2"
+        "affix_carrier_source": "partial:category:item:passive:b27e9e28e3c09fe00127cdba881d4fcf185f6f649a0e6aa425625f712d2ee901"
     },
     {
         "affixes": [

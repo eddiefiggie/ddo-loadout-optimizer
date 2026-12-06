@@ -794,6 +794,25 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
 _ITEM_PREFIXES = {
+    ('Breastplate of the Shining Sun', 708258): {'Efficient Metamagic - Empower Healing II': ('Efficient Metamagic - Empower Healing', 'Enhancement', '2')},
+    ("Templar's Bastion", 708411): {'DR 5/Evil': ('DR', 'Evil', '5')},
+    ("Epic Templar's Bastion", 708417): {'DR 15/Evil': ('DR', 'Evil', '15')},
+    ("Legendary Templar's Bastion", 633060): {'DR 50/Evil': ('DR', 'Evil', '50')},
+    ("Templar's Docent", 635260): {'DR 5/Evil': ('DR', 'Evil', '5')},
+    ("Epic Templar's Docent", 630539): {'DR 15/Evil': ('DR', 'Evil', '15')},
+    ("Legendary Templar's Docent", 633062): {'DR 50/Evil': ('DR', 'Evil', '50')},
+    ('Full Plate of the Defender', 708403): {'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
+    ('Cavalry Plate (level 4)', 717898): {'DR 10/Chaotic': ('DR', 'Chaotic', '10')},
+    ('Cavalry Plate (level 8)', 717897): {'DR 10/Chaotic': ('DR', 'Chaotic', '10')},
+    ('Cavalry Plate (level 12)', 717896): {'DR 10/Chaotic': ('DR', 'Chaotic', '10')},
+    ('Cavalry Plate (level 16)', 717895): {'DR 14/Chaotic': ('DR', 'Chaotic', '14')},
+    ('Epic Cavalry Plate (level 20)', 717894): {'DR 15/Chaotic': ('DR', 'Chaotic', '15')},
+    ('Epic Cavalry Plate (level 24)', 717893): {'DR 20/Chaotic': ('DR', 'Chaotic', '20')},
+    ('Epic Cavalry Plate (level 28)', 717892): {'DR 30/Chaotic': ('DR', 'Chaotic', '30')},
+    ('Legendary Cavalry Plate (level 32)', 718278): {'DR 30/Chaotic': ('DR', 'Chaotic', '30')},
+    ('Legendary Cavalry Plate (level 36)', 715363): {'DR 30/Chaotic': ('DR', 'Chaotic', '30')},
+    ('Epic Full Plate of the Ringleader', 708421): {'DR 15/-': ('DR', '-', '15')},
+    ("Legendary Blademark's Docent", 631834): {'Angelic Grace': ('Angelic Grace', 'Bool', 1)},
     ('Drow Outrunner Armor', 708474): {'Quality Proof Against Poison +1': ('Proof Against Poison', 'Quality', '1')},
     ('Legendary Drow Outrunner Armor', 647809): {'Quality Proof Against Poison +2': ('Proof Against Poison', 'Quality', '2')},
     ('Legendary Infested Chainmail', 644166): {'DR 30/Good': ('DR', 'Good', '30')},
@@ -1021,8 +1040,18 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
         fixed = _PASSIVE_FIXED.get(line)
-        if category_row and line in ("Legendary Disease Guard", "Greater Disease Guard"):
+        if category_row and line in ("Legendary Disease Guard", "Greater Disease Guard", "Disease Guard"):
             fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
+        if category_row and line == "Life Shield":
+            fixed = ("fixed_category_procs", row["category_revision"], line, line, "Bool")
+        if category_row and line == "Mithral":
+            fixed = ("fixed_material_labels", row["category_revision"], line, line, "Bool")
+        if category_row and line == "Improved Demonic Shield":
+            fixed = ("fixed_wards_lore", 479912, line, "1", "Bool")
+        if category_row and name.endswith("Marilith Chain") and re.fullmatch(r"Shatter \+\d+", line):
+            fixed = ("fixed_sensory_defense", 431555, "Shatter", line.split("+")[1], "Enhancement")
+        if category_row and name.endswith("Tourney Armor") and re.fullmatch(r"Protection \+\d+", line):
+            fixed = ("fixed_ac_and_tier_labels", row["item_revision"], "Armor Class", line.split("+")[1], "Deflection")
         if fixed:
             table, rev, effect, value, bonus = fixed
             with SHARD.with_name(table + ".csv").open(newline="") as stream:
@@ -1053,7 +1082,7 @@ def passive_item_carrier(item, receipt, row):
                 typed += 1
             if shadow and printed == 2:
                 typed += 1
-            if line in ("Eternal Fire", "Dripping with Magma") and category_row:
+            if line in ("Eternal Fire", "Dripping with Magma", "Angelic Grace") and category_row:
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
                     raise ValueError(f"{name}: changed typed fire effect")
                 typed += 1

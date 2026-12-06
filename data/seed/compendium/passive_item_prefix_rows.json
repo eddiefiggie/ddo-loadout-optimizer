@@ -3537,6 +3537,880 @@
         14,
         5
       ]
+    },
+    "Marilith Chain": {
+      "name": "Marilith Chain",
+      "url": "/page/Item:Marilith_Chain",
+      "ml": 12,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708314,
+      "category_revision": 412487,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Seeker +6",
+        "Shatter +7",
+        "Sheltering +16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        12,
+        9,
+        15
+      ]
+    },
+    "Epic Marilith Chain": {
+      "name": "Epic Marilith Chain",
+      "url": "/page/Item:Epic_Marilith_Chain",
+      "ml": 20,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708302,
+      "category_revision": 412487,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Seeker +9",
+        "Shatter +11",
+        "Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        15,
+        11,
+        15
+      ]
+    },
+    "Legendary Marilith Chain": {
+      "name": "Legendary Marilith Chain",
+      "url": "/page/Item:Legendary_Marilith_Chain",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 632596,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Seeker +14",
+        "Shatter +16",
+        "Sheltering +36"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        30,
+        20,
+        15
+      ]
+    },
+    "Tourney Armor": {
+      "name": "Tourney Armor",
+      "url": "/page/Item:Tourney_Armor",
+      "ml": 10,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 635576,
+      "category_revision": 412487,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Sheltering +14",
+        "Protection +5",
+        "Parrying +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        16,
+        9,
+        20
+      ]
+    },
+    "Legendary Tourney Armor": {
+      "name": "Legendary Tourney Armor",
+      "url": "/page/Item:Legendary_Tourney_Armor",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 633096,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Sheltering +34",
+        "Protection +11",
+        "Parrying +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        40,
+        10,
+        25
+      ]
+    },
+    "Breastplate of the Shining Sun": {
+      "name": "Breastplate of the Shining Sun",
+      "url": "/page/Item:Breastplate_of_the_Shining_Sun",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708258,
+      "category_revision": 412492,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Resistance +6",
+        "Efficient Metamagic - Empower Healing II",
+        "Vitality +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        20,
+        6,
+        25
+      ]
+    },
+    "Templar's Bastion": {
+      "name": "Templar's Bastion",
+      "url": "/page/Item:Templar%27s_Bastion",
+      "ml": 16,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708411,
+      "category_revision": 412492,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Mithral",
+        "DR 5/Evil",
+        "Spell Resistance +23",
+        "Magical Sheltering +20"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        20,
+        3,
+        25
+      ]
+    },
+    "Epic Templar's Bastion": {
+      "name": "Epic Templar's Bastion",
+      "url": "/page/Item:Epic_Templar%27s_Bastion",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708417,
+      "category_revision": 412492,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/Evil",
+        "Spell Resistance +28",
+        "Magical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        3,
+        25
+      ]
+    },
+    "Legendary Templar's Bastion": {
+      "name": "Legendary Templar's Bastion",
+      "url": "/page/Item:Legendary_Templar%27s_Bastion",
+      "ml": 30,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 633060,
+      "category_revision": 412492,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "DR 50/Evil",
+        "Spell Resistance +39",
+        "Magical Sheltering +34"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        35,
+        3,
+        25
+      ]
+    },
+    "Templar's Docent": {
+      "name": "Templar's Docent",
+      "url": "/page/Item:Templar%27s_Docent",
+      "ml": 16,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 635260,
+      "category_revision": 412496,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "DR 5/Evil",
+        "Spell Resistance +23",
+        "Magical Sheltering +20"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        16,
+        7,
+        2
+      ]
+    },
+    "Epic Templar's Docent": {
+      "name": "Epic Templar's Docent",
+      "url": "/page/Item:Epic_Templar%27s_Docent",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 630539,
+      "category_revision": 412496,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/Evil",
+        "Spell Resistance +28",
+        "Magical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        20,
+        9,
+        3
+      ]
+    },
+    "Legendary Templar's Docent": {
+      "name": "Legendary Templar's Docent",
+      "url": "/page/Item:Legendary_Templar%27s_Docent",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 633062,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "DR 50/Evil",
+        "Spell Resistance +39",
+        "Magical Sheltering +34"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        28,
+        14,
+        5
+      ]
+    },
+    "Full Plate of the Defender": {
+      "name": "Full Plate of the Defender",
+      "url": "/page/Item:Full_Plate_of_the_Defender",
+      "ml": 14,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708403,
+      "category_revision": 412492,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Mithral",
+        "Fortification +100%",
+        "Attack Bonus +2",
+        "Protection +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        25,
+        3,
+        25
+      ]
+    },
+    "Infested Scalemail": {
+      "name": "Infested Scalemail",
+      "url": "/page/Item:Infested_Scalemail",
+      "ml": 4,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 631554,
+      "category_revision": 412492,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        8,
+        2,
+        20
+      ]
+    },
+    "Infested Armor": {
+      "name": "Infested Armor",
+      "url": "/page/Item:Infested_Armor",
+      "ml": 4,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 708363,
+      "category_revision": 535846,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        11,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 4)": {
+      "name": "Cavalry Plate (level 4)",
+      "url": "/page/Item:Cavalry_Plate_(level_4)",
+      "ml": 4,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717898,
+      "category_revision": 535846,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Life Shield",
+        "False Life +12",
+        "DR 10/Chaotic",
+        "Resistance +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        10,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 8)": {
+      "name": "Cavalry Plate (level 8)",
+      "url": "/page/Item:Cavalry_Plate_(level_8)",
+      "ml": 8,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717897,
+      "category_revision": 535846,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Life Shield",
+        "False Life +18",
+        "DR 10/Chaotic",
+        "Resistance +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        15,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 12)": {
+      "name": "Cavalry Plate (level 12)",
+      "url": "/page/Item:Cavalry_Plate_(level_12)",
+      "ml": 12,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717896,
+      "category_revision": 535846,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Life Shield",
+        "False Life +24",
+        "DR 10/Chaotic",
+        "Resistance +5"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        16,
+        1,
+        35
+      ]
+    },
+    "Cavalry Plate (level 16)": {
+      "name": "Cavalry Plate (level 16)",
+      "url": "/page/Item:Cavalry_Plate_(level_16)",
+      "ml": 16,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717895,
+      "category_revision": 535846,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Life Shield",
+        "False Life +30",
+        "DR 14/Chaotic",
+        "Resistance +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        21,
+        1,
+        35
+      ]
+    },
+    "Epic Cavalry Plate (level 20)": {
+      "name": "Epic Cavalry Plate (level 20)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_20)",
+      "ml": 20,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717894,
+      "category_revision": 535846,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +36",
+        "DR 15/Chaotic",
+        "Resistance +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        1,
+        35
+      ]
+    },
+    "Epic Cavalry Plate (level 24)": {
+      "name": "Epic Cavalry Plate (level 24)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_24)",
+      "ml": 24,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717893,
+      "category_revision": 535846,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +42",
+        "DR 20/Chaotic",
+        "Resistance +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        31,
+        1,
+        35
+      ]
+    },
+    "Epic Cavalry Plate (level 28)": {
+      "name": "Epic Cavalry Plate (level 28)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_28)",
+      "ml": 28,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 717892,
+      "category_revision": 535846,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +48",
+        "DR 30/Chaotic",
+        "Resistance +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        40,
+        1,
+        35
+      ]
+    },
+    "Legendary Cavalry Plate (level 32)": {
+      "name": "Legendary Cavalry Plate (level 32)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_32)",
+      "ml": 32,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 718278,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +54",
+        "DR 30/Chaotic",
+        "Resistance +11"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        43,
+        1,
+        35
+      ]
+    },
+    "Legendary Cavalry Plate (level 36)": {
+      "name": "Legendary Cavalry Plate (level 36)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_36)",
+      "ml": 36,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 715363,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +60",
+        "DR 30/Chaotic",
+        "Resistance +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        43,
+        1,
+        35
+      ]
+    },
+    "Epic Full Plate of the Ringleader": {
+      "name": "Epic Full Plate of the Ringleader",
+      "url": "/page/Item:Epic_Full_Plate_of_the_Ringleader",
+      "ml": 20,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 708421,
+      "category_revision": 535846,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/-",
+        "Insightful Command +5",
+        "Charisma +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        1,
+        35
+      ]
+    },
+    "Ancient Gemstone": {
+      "name": "Ancient Gemstone",
+      "url": "/page/Item:Ancient_Gemstone",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 628258,
+      "category_revision": 412496,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Resistance +6",
+        "Constitution +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "docent_body_ac": [
+        20,
+        9,
+        3
+      ]
+    },
+    "Legendary Blademark's Docent": {
+      "name": "Legendary Blademark's Docent",
+      "url": "/page/Item:Legendary_Blademark%27s_Docent",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 631834,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Sheltering +34",
+        "Angelic Grace",
+        "False Life +51"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "docent_body_ac": [
+        28,
+        14,
+        5
+      ]
     }
   }
 }
