@@ -59194,632 +59194,436 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Bastard Sword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:da149367ee04ae04ac5d97121a61905b9b76f6cf8982e0f480dcf1aa6de9c6fb",
-        "affix_carrier_source": "numeric:3246ab6a34d816937ccffc1abadad52795aee988995ceef2db45c293b2d4c7c5"
+        "affix_carrier_source": "numeric:3246ab6a34d816937ccffc1abadad52795aee988995ceef2db45c293b2d4c7c5",
+        "lgs_blank_source": "b2043ef63ec5b24661ba9cae2cc25a0846fb2b85280fe71ecfbf95ba114cad35"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Battle Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7b7619aeee973338786c53eca2af3b526e6403666eeaaccd2fd5ddd55517e062",
-        "affix_carrier_source": "numeric:d04217a3f3700f88a002f09e6620cc817ff053c904d469d0ef7e0793e04e2a2c"
+        "affix_carrier_source": "numeric:d04217a3f3700f88a002f09e6620cc817ff053c904d469d0ef7e0793e04e2a2c",
+        "lgs_blank_source": "f413676c2c5b8ab99cb7b2ac3db2ff6e5a7022a7149de1b803be69d91af131e3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "df2b7876511f6e109716458f769ebbf19ae421c7412e4076492920f828d4643f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "f3e95ad1cfa5491b47a7806b1604bc21c480f8d9f213a44a089d35a012b697c2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9957fb3fbab363966c047174e85a209f14311346d64240cf9b249de92b5d34fe",
-        "affix_carrier_source": "numeric:7982fb9f84ed009686d86c2fca862a4f445155cf8acb1b19a538638359ee76f5"
+        "affix_carrier_source": "numeric:7982fb9f84ed009686d86c2fca862a4f445155cf8acb1b19a538638359ee76f5",
+        "lgs_blank_source": "a20b92545cb1bda3c40a700bf22c48ecc001721aa2fe56dc4f163beb8834a80d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Dart",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5507147f2abb858d274e6321a197032f805485d9b8877ec07702ba05c26d21cb",
-        "affix_carrier_source": "numeric:99b18f93a6cc5e1146fbe081bbf2202ae93ebe8ad9f49f285fbe160bdd0aff1e"
+        "affix_carrier_source": "numeric:99b18f93a6cc5e1146fbe081bbf2202ae93ebe8ad9f49f285fbe160bdd0aff1e",
+        "lgs_blank_source": "0ba740e86e035a46eacf68b7d038966097ba3d1b9e1081fd498abbf389e2dfa4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Dwarven Waraxe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3452f412980533187c70fe5a6446351d25a724a043bfcd935cef45380c5678ee",
-        "affix_carrier_source": "numeric:3b0ee1f5bc815e53a239bfe9bfef4d69baba113abb5c4d46e81cb8aaf297f1e6"
+        "affix_carrier_source": "numeric:3b0ee1f5bc815e53a239bfe9bfef4d69baba113abb5c4d46e81cb8aaf297f1e6",
+        "lgs_blank_source": "b0f790d27e70aa8869de49b5b1d872d6c4e1afe65dc27882a0c40695e6ddc948"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Falchion",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:837071cf570ef6a950d0002802698a15a2f9027a8f1fc70627c9bfa85fb9feb4",
-        "affix_carrier_source": "numeric:8bdb9a1a719b419d3631eec539c6bddf6e060b492c2d8abfc52df238b6637291"
+        "affix_carrier_source": "numeric:8bdb9a1a719b419d3631eec539c6bddf6e060b492c2d8abfc52df238b6637291",
+        "lgs_blank_source": "8f5e2ca633b9e1265809bde7159093af59c65b10b6e00130f7e8106654c47703"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "42b7c31b07e3922c9ac83c6567117c64d99ad32a2aef7faceeffbcc3cf9215da"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Great Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f7c83145ae8253a8f97dffe3d14bad7d8b0fd3fb25b3b06477379046714d61b2"
+        "affix_carrier_source": "numeric:f7c83145ae8253a8f97dffe3d14bad7d8b0fd3fb25b3b06477379046714d61b2",
+        "lgs_blank_source": "812f71751e7c33fa6b011f8b9c89dc4d1709eadaa5eb5d8e52f092f4aa326e66"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Greataxe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9a677afbd030795a0916472f11c7636e9e40b34117f7655eb82059ccc16d59e5",
-        "affix_carrier_source": "numeric:19b432f127a9d8cf29d392182e5d60def0db06116a0329b3d214e8fe25d3a328"
+        "affix_carrier_source": "numeric:19b432f127a9d8cf29d392182e5d60def0db06116a0329b3d214e8fe25d3a328",
+        "lgs_blank_source": "3b1e4ad45e48b27aefb65ef9ca2a7440245fbac564f4b7550b90f2b79d54f072"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Greatclub",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:ef066741c9af9036b7cc87e290a2b7d424e1c3dab5425dd48e073f917de4e6de"
+        "affix_carrier_source": "numeric:ef066741c9af9036b7cc87e290a2b7d424e1c3dab5425dd48e073f917de4e6de",
+        "lgs_blank_source": "8336454ec6ea926b74f9c23d2a622fa3b722f7b70f664fdac171c475d1490006"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Greatsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:54e8564ca7306b5d51f4d7a65565227bcbdae37147e8613b23d057cc6aaca050",
-        "affix_carrier_source": "numeric:6d5bc9460f888fe466a90e45e49940eaf8227f64f90c115bd8056ae31187042b"
+        "affix_carrier_source": "numeric:6d5bc9460f888fe466a90e45e49940eaf8227f64f90c115bd8056ae31187042b",
+        "lgs_blank_source": "de26e99724720b6607d6931e75789b2fdb885bd3b809ba201975a59e0bd7620e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Hand Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bc3dc37133279a0aea32b95b119efe9bcab11b076320bd492122960fb28d235f",
-        "affix_carrier_source": "numeric:90a753fb4922fe83bfef9fc564b18cde239c9b619cf4331c513d5955f25b408a"
+        "affix_carrier_source": "numeric:90a753fb4922fe83bfef9fc564b18cde239c9b619cf4331c513d5955f25b408a",
+        "lgs_blank_source": "44e61eb9d766b9cb3d0beb3926bc35ca66460132cf7dd8ea8d27e05cbfd84c04"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b1f3393c25456d4a0d96a356e545397a4603b66265369521a76283bdbfa2686c",
-        "affix_carrier_source": "numeric:dfe452ce5a40d1bf79c13c0005c3a81daae98398f0bc2e0b0633b41ab70eba2b"
+        "affix_carrier_source": "numeric:dfe452ce5a40d1bf79c13c0005c3a81daae98398f0bc2e0b0633b41ab70eba2b",
+        "lgs_blank_source": "c89ec681263915dbfaf3fdb0f61ed03280378e49847fa3912b4c578c8d5eb7b4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Heavy Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:02b01d15a588f308479caec29925065bc2f897a19577a0ef070237727cc0a249",
-        "affix_carrier_source": "numeric:f14283d7d3e1d0819ddb0f1567e93bcb51f6c616fef3dcfa67d654c5d4d32919"
+        "affix_carrier_source": "numeric:f14283d7d3e1d0819ddb0f1567e93bcb51f6c616fef3dcfa67d654c5d4d32919",
+        "lgs_blank_source": "8778108b49bf1395d2dc1071ba2c4edabfe288b5996b0f6e450fe4dfff6e74ee"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c12a57b798f46cd22eb109f8cd88850aa755be8858b87d21b4c6229bf0171bb0",
-        "affix_carrier_source": "numeric:a4b9004221aef0447ca1593a0658d89104bf9b269a9ea5bb8e60f710e0869f82"
+        "affix_carrier_source": "numeric:a4b9004221aef0447ca1593a0658d89104bf9b269a9ea5bb8e60f710e0869f82",
+        "lgs_blank_source": "2dbbe6af055a8813433c27cff255d0dd7a34faf1e8e0133a06ee2ab347728ee8"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Heavy Pick",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1280a15dd4f6ccfbafe1d91a62f803a61a79de570fc699aed864cb4d83b9070b",
-        "affix_carrier_source": "numeric:e2c8d1e1f2d46e7fa28dcfcb0e0bf46b14e214c9c5fd8264bec6b0cdbc315b6a"
+        "affix_carrier_source": "numeric:e2c8d1e1f2d46e7fa28dcfcb0e0bf46b14e214c9c5fd8264bec6b0cdbc315b6a",
+        "lgs_blank_source": "25da9a48dde0a7b679eddddd2568b8038f5a229a7b4ff360ff0eeae325d023d8"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "233f04c4b3293f5efd1c90f155e129b042581aed8edfb4709d869edce2246699"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Kama",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8bfd372a6dd64a62ef24c8da8571fdc529a75add846ae1cf2322a682dbf53feb",
-        "affix_carrier_source": "numeric:f31501b064994ef823c080d82ffd29df9478c59763ee687f60d8a9f97fe9e031"
+        "affix_carrier_source": "numeric:f31501b064994ef823c080d82ffd29df9478c59763ee687f60d8a9f97fe9e031",
+        "lgs_blank_source": "683560c4fd3ef6dc5397124a143e3c519e0f70cb6b14d862068169469da7e973"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Khopesh",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e51ec8460af585ff8fb0977a7fce040da6b74c0d8807a3dba9f987b441e9126f",
-        "affix_carrier_source": "numeric:7a925b3b1312d8c14919a8dd7a76a40cfac6570d19d1a5abd274428259beabd0"
+        "affix_carrier_source": "numeric:7a925b3b1312d8c14919a8dd7a76a40cfac6570d19d1a5abd274428259beabd0",
+        "lgs_blank_source": "b08978698dc87e52aa45848516ad6ce1c0c46b4d0533ac36f9c44e4a07479928"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Kukri",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7f60409468cef1a07910f898e0b53b978cb3410360eb2e7aaf2a94f3ade4c22a",
-        "affix_carrier_source": "numeric:d29bbad81d0bdc8913d70105fa0f0739a62f2bb0061ea36156672f7141451aec"
+        "affix_carrier_source": "numeric:d29bbad81d0bdc8913d70105fa0f0739a62f2bb0061ea36156672f7141451aec",
+        "lgs_blank_source": "b05a13a21ac98caaba89802142c62bfecc6f906c8f22b352fe0cd7306bffb2e6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:84d657054e4f8a871c8539dc0a88e66c0f9a3f5a77c923b5877f5b3e43e86bab",
-        "affix_carrier_source": "numeric:755f3a9f52e9ec4b3c1d39d6e1d4715b1a2b0c93a9cb676c8484afb62f7c6a90"
+        "affix_carrier_source": "numeric:755f3a9f52e9ec4b3c1d39d6e1d4715b1a2b0c93a9cb676c8484afb62f7c6a90",
+        "lgs_blank_source": "521c53f49627a05f7baf4c394aa1eab22443079298b3d80ac01d8eda96190748"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Hammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:62046a01c390bc8719ffbe6f382032253cc9bbe571e565c8be11017d13500981",
-        "affix_carrier_source": "numeric:d080ec93d459cc1e234cf196705a78e48f508ce3b0ec85fd37f9d94d36caa29e"
+        "affix_carrier_source": "numeric:d080ec93d459cc1e234cf196705a78e48f508ce3b0ec85fd37f9d94d36caa29e",
+        "lgs_blank_source": "5fc2de18fdd7ed296246e49f92e716fa8d1269c7e3d36263ea665eb266b22920"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6d5210ab6deb0a5d46bd1a92532567864f7b3fad342619f55b0806040636d277",
-        "affix_carrier_source": "numeric:30c28b6a7decf2adda4154585688dd5a7c82ff3a127bb74cb0540ba9892cc481"
+        "affix_carrier_source": "numeric:30c28b6a7decf2adda4154585688dd5a7c82ff3a127bb74cb0540ba9892cc481",
+        "lgs_blank_source": "c96a1b19d9bc296b35e9cac9ce658f8fa3acf6fb162c86c458bd2b9677bcd7bf"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Pick",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f2dbcbb124c6002ebc42b724743f8688a2dc9549347c057ef30a092c426bae07",
-        "affix_carrier_source": "numeric:09506c3debe3fc6db1f4473be9236403f4e7fb74e1c6c824efe36466be3f00bf"
+        "affix_carrier_source": "numeric:09506c3debe3fc6db1f4473be9236403f4e7fb74e1c6c824efe36466be3f00bf",
+        "lgs_blank_source": "78f7bea78eedf4d485c98c696e693b111629bec440cb8842d20a86742e9dc6eb"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2"
+        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2",
+        "lgs_blank_source": "4e9352486138226ad75ec2e6db307b2188958113840753a7fd915a5de654f6b5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2"
+        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2",
+        "lgs_blank_source": "4e9352486138226ad75ec2e6db307b2188958113840753a7fd915a5de654f6b5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:642e10e7f9a4e01358067dd39625cee51df049fb36d38e5888b01b4fb4a1f19f",
-        "affix_carrier_source": "numeric:e666e7e57925f26fad3821676101565d207c05b48441666eaea5c47975173b6c"
+        "affix_carrier_source": "numeric:e666e7e57925f26fad3821676101565d207c05b48441666eaea5c47975173b6c",
+        "lgs_blank_source": "5fa175c05bff498f7948623c8850c245873c1e74a9cf4ec934c3eba6fe2a1450"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Maul",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9e5d54a5b497fa0e1ab73ca962ba52167b974c62e701b549ff19e48f3ee7a692",
-        "affix_carrier_source": "numeric:7a220211730ae0d42a832ba218ac9f15b141fe95953af1a670bafbfc080f5003"
+        "affix_carrier_source": "numeric:7a220211730ae0d42a832ba218ac9f15b141fe95953af1a670bafbfc080f5003",
+        "lgs_blank_source": "06ca29dad8f6628e43dc57bb07d401c6ab4a96bea802ce35c789abc7934141dd"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Morningstar",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:244853d15ef5cc2db10a7f517ffcff29707fea67702a70078f5d192a31143a7d",
-        "affix_carrier_source": "numeric:a927dc702dd906f0cd890b0ab91e293c10007abbeb3a9c3df7cc9e764b29b054"
+        "affix_carrier_source": "numeric:a927dc702dd906f0cd890b0ab91e293c10007abbeb3a9c3df7cc9e764b29b054",
+        "lgs_blank_source": "16ecfa8746d591f3a818b49ded197592ca3f282ff4dca8c34b74b62396957426"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Necklace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "6bae7102a6962da41f24d25f68f9102991979391920d791005a293d37add9e2e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:24b07488a4c301e24d8eb73ca1d3871135729ad8c5153ab49b0f0a5b4ca52ae5",
-        "affix_carrier_source": "numeric:32c71612d373496943ed68bc670841015ddb62d871b291627c060a595727187b"
+        "affix_carrier_source": "numeric:32c71612d373496943ed68bc670841015ddb62d871b291627c060a595727187b",
+        "lgs_blank_source": "37171de4f64a39936206eabd934567acc981d51300b3b159efe89fdf9cbb5b30"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:006b085877c023417e18796d242cd3f186c7630c1cb739cf1b84102c314d2d8f",
-        "affix_carrier_source": "numeric:3caba929f9c9bfd919a9d6674d8af9d07a604eb33b6e3d4803e6afc1c47cd60a"
+        "affix_carrier_source": "numeric:3caba929f9c9bfd919a9d6674d8af9d07a604eb33b6e3d4803e6afc1c47cd60a",
+        "lgs_blank_source": "07f0fdf380642ba683be2c1ae4c751aa3d7469deb04fb29bc4c14b3bb7e43bb6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Repeating Heavy Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:96f970ac0e81d784f7ad95b1d657ef882c4a265d488d866610c25ebcb0fff088"
+        "affix_carrier_source": "numeric:96f970ac0e81d784f7ad95b1d657ef882c4a265d488d866610c25ebcb0fff088",
+        "lgs_blank_source": "263a35f243f627f61ec10ec60716fa961a2a09d54006aa092e043f10c9b7d87c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Repeating Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:236823a7877cd0dee0901b06ed84e913de75825144896b9178ba0edf1dce40b7"
+        "affix_carrier_source": "numeric:236823a7877cd0dee0901b06ed84e913de75825144896b9178ba0edf1dce40b7",
+        "lgs_blank_source": "32e757b3f754bab81386ffd56db06ec5856246de51af3d30101346ef84d2e4e6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Sceptre",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9122c4cdf9a7c21b34ad6d9a7d062c4d0a17e8ae9fe5cbfc9660479f9e5a6939",
-        "affix_carrier_source": "numeric:bc347a52af8b57d54802155460338892fa94e4051728f67c0734bced84eb9b22"
+        "affix_carrier_source": "numeric:bc347a52af8b57d54802155460338892fa94e4051728f67c0734bced84eb9b22",
+        "lgs_blank_source": "8f6f3d559319f3d0fb9feccd1618f2453a472f07d786767f0e415e214b57a08c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Scimitar",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:521af28f986acc1d18b4ede79ed71733ca23e60b6e3c457a5fdcf8fdf065e659",
-        "affix_carrier_source": "numeric:54a750d35347535fbfa331534381eefa04a9e286c10223f389db18a5d36af421"
+        "affix_carrier_source": "numeric:54a750d35347535fbfa331534381eefa04a9e286c10223f389db18a5d36af421",
+        "lgs_blank_source": "71d8e6e1f35e8a46e377821e7649fe1bd315298c6f189821b44256ef98b254b3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f0a4d3e16648a1cd1ef7ff447313850455c7f78391e56ac14e8c124c69de9a87"
+        "affix_carrier_source": "numeric:f0a4d3e16648a1cd1ef7ff447313850455c7f78391e56ac14e8c124c69de9a87",
+        "lgs_blank_source": "5ebe2394555208cc1a0d42b168bd7a8c75a5c0d66814c9f38aa72dc827da104d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ed2e3f0d48bcdede340011d2a28fee88acd39b46735d2c40c6673d6b27cc8078",
-        "affix_carrier_source": "numeric:31edd76484517f41af24d6cd920a9f4c8f360749b7b62937eeba4b5d2c08ea78"
+        "affix_carrier_source": "numeric:31edd76484517f41af24d6cd920a9f4c8f360749b7b62937eeba4b5d2c08ea78",
+        "lgs_blank_source": "4c7235a5afed6bca19e72e72a57215f8a843228220f8f279fd5a8b46ac0f14a1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Shuriken",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b629c906f3575d5b998701f2ee8b4b0a729d15ce29eb2c9f8b295e7db30bb15a",
-        "affix_carrier_source": "numeric:a539fd077e6db5151da3e55bf694896913c7a40df78a3e0c024ae21f157ae281"
+        "affix_carrier_source": "numeric:a539fd077e6db5151da3e55bf694896913c7a40df78a3e0c024ae21f157ae281",
+        "lgs_blank_source": "634a8bd1f04a90950b749fd323956579ad572aaa6e3b2450393f1e10cb454a20"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Sickle",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b9d24f1cd5f99f01dc7735120a38c8322a278920c92491b627ae2f0a79fb4e5",
-        "affix_carrier_source": "numeric:e9484b3d138c6e3c9369d68052b592adf921ca3894ceaa04f58f3d25e482d370"
+        "affix_carrier_source": "numeric:e9484b3d138c6e3c9369d68052b592adf921ca3894ceaa04f58f3d25e482d370",
+        "lgs_blank_source": "2dd1f3aebba00de8cac1aff5861dddeca69c24e35886b510b48a3cb2cc4214fa"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Throwing Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:339d2742e78bb80b34446fac330709101342a341df06bda86018f54d93b897d0",
-        "affix_carrier_source": "numeric:135ca4bd167e185239ff2f355af99f9f1d0cc6292830debe82629b7949364656"
+        "affix_carrier_source": "numeric:135ca4bd167e185239ff2f355af99f9f1d0cc6292830debe82629b7949364656",
+        "lgs_blank_source": "ab693b14b7de3acf10443bb3c259b478f82f42ed24e12353acdb0e8470880a58"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Throwing Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b3036588cc65db3a6df40c74a7da8e73d2ebc7c1c1eddcd332a92a2befbc2e88",
-        "affix_carrier_source": "numeric:8215dc82e2874c4d165918ddc24da7933fb458f7dc38accc3a62d49805c85eb9"
+        "affix_carrier_source": "numeric:8215dc82e2874c4d165918ddc24da7933fb458f7dc38accc3a62d49805c85eb9",
+        "lgs_blank_source": "6bfbd679e160e8fb2b617d9b2b5c2c2a5ca8575a2df74935d421725d73ec5390"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Throwing Hammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:249ff194001c18f385cb46c3025315b82d8443b2f9f62aa937f137bb972fd382",
-        "affix_carrier_source": "numeric:8e8cad4d474392cf3a99a1f117064f704bf76e54d03ca1b90f8afad6bf79795b"
+        "affix_carrier_source": "numeric:8e8cad4d474392cf3a99a1f117064f704bf76e54d03ca1b90f8afad6bf79795b",
+        "lgs_blank_source": "5f1b26e7cbb39a8f71dd140cb73cc738ae9ba45500b852b03020476173cff725"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Warhammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:665809e1d86d96ddcd1105fa4aad36837ef458999677c111808492ce85bc5d93"
+        "affix_carrier_source": "numeric:665809e1d86d96ddcd1105fa4aad36837ef458999677c111808492ce85bc5d93",
+        "lgs_blank_source": "72d504aa7ba7ed709c82795314651e1406379f5d24054bd84900fefc00227fbf"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Weave Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "fc3611707ac50a59effe704c14dadb0abced3713f3cf2edbe73028857f37101e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Weave Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "7721a4acddfa8f0cab9d34bcd034d4b9c4e9621f8979b4146de733913c5deb4d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Weave Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "7d215d4c7cf872d2c819365b75da346cb98b646a9ed6d6e8b0a8cf966715c9e0"
     },
     {
         "affixes": [],

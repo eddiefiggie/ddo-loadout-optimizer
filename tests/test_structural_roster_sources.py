@@ -1103,3 +1103,24 @@ def test_greataxe_scale_receipt_and_dart_level_hold():
     assert len(held) == 1
     carrier, host = held[0]
     assert host["ml"] == 1 and carrier["url"] == "/page/Item:Bottled_Fear"
+
+
+def test_lgs_exact_blank_ownership_and_rejected_mismatches():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [row for row in raw if "lgs_blank_source" in row]
+    assert len(owned) == 49 and len({row["name"] for row in owned}) == 48
+    assert all("crafting" not in row for row in owned)
+    restored = list(HM.resolve_structure(owned))
+    assert sum(row["name"] == "Legendary Green Steel Longbow" for row in restored) == 2
+    for row in restored:
+        domain = "Weapon" if row["slot"] == "Weapon" else "Equipment"
+        assert row["crafting"] == [f"T{i} ({domain})" for i in (1, 2, 3)]
+    item = dict(restored[0], lgs_blank_source=owned[0]["lgs_blank_source"])
+    del item["crafting"]
+    for change in ({"ml": 12}, {"type": "Orbs"}, {"slot": "Armor"}, {"name": "Other"},
+                   {"url": "/page/Item:Other"}, {"crafting": []}, {"lgs_blank_source": "unknown"}):
+        try:
+            list(HM.resolve_structure([dict(item, **change)]))
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected Legendary Green Steel receipt match for {change}")
