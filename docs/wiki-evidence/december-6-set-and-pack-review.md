@@ -101,3 +101,5 @@ Both members of Anger's Wrath (628264/628265) and Pathfinders (633876/633877) ex
 | Warpriest | 633530, 633531 | Both grant two Turn Undead attempts and +2 Exceptional **melee** to-hit. The catalog's Accuracy grant has no melee-only qualifier. |
 
 The Raven's Eye comparison also appears in [the grouped set review](grouped-set-migration-19.md). The [separate sneak-field audit](vulkoor-sneak-fields.md) documents why a single Deception magnitude cannot establish separate flat sneak damage.
+
+Oremi's Necklace (633827) and Oremi's Ring (633828) both give Henshin Mystic's two-piece 1d6 fire damage per attack, including glancing blows. This flag-only transfer changes no exported citation field or build ID. Frenzied Berserker (629790/631679) leaves the damage bonus type unspecified. Knight of the Chalice (633291/633292) leaves Spell Resistance untyped and the conditional weapon damage unquantified. Stalwart Defender (628982/635022) specifies melee threat only and leaves its type unspecified. These three definitions remain held.

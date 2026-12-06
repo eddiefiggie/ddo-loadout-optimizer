@@ -464,18 +464,6 @@
             "threshold": 2
         }
     ],
-    "Henshin Mystic": [
-        {
-            "affixes": [
-                {
-                    "name": "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Hunter of the Dead": [
         {
             "affixes": [

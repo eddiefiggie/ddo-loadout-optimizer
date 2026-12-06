@@ -250,3 +250,12 @@ def test_two_piece_member_receipts_preserve_charges_crit_and_conditional_stonesk
     assert [(flag["threshold"], flag["affix"]) for flag in flags] == [
         (2, {"name": "When struck, you will occasionally have the Stoneskin spell cast on you.", "type": "Bool", "value": 1})
     ]
+
+
+def test_henshin_two_piece_damage_remains_a_non_scoring_flag():
+    entry = _catalog()["Henshin Mystic"]
+    assert entry["set_bonus"] is None
+    flags = [(r["threshold"], r["affix"]) for r in entry["flagged"]]
+    assert flags == [(2, {"type": "Bool", "value": 1, "name":
+                          "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows"})]
+    assert "Henshin Mystic" not in SC.load_raw()

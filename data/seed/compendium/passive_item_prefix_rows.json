@@ -5875,6 +5875,200 @@
         ]
       ],
       "category_revision": 206371
+    },
+    "Packrat's Rat Pack": {
+      "name": "Packrat's Rat Pack",
+      "url": "/page/Item:Packrat%27s_Rat_Pack",
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 685489,
+      "lines": [
+        "Dodge +3%",
+        "Insightful Dodge +1%",
+        "Dusk",
+        "Natural Armor +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Legendary Packrat's Rat Pack": {
+      "name": "Legendary Packrat's Rat Pack",
+      "url": "/page/Item:Legendary_Packrat%27s_Rat_Pack",
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 685411,
+      "lines": [
+        "Dodge +14%",
+        "Insightful Dodge +6%",
+        "Lesser Displacement",
+        "Natural Armor +14"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Rune-Sigiled Belt": {
+      "name": "Rune-Sigiled Belt",
+      "url": "/page/Item:Rune-Sigiled_Belt",
+      "ml": 10,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 634406,
+      "lines": [
+        "Fortitude Save +6",
+        "Quality Fortitude Save +2",
+        "Spell Save +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Rune-Sigiled Belt": {
+      "name": "Legendary Rune-Sigiled Belt",
+      "url": "/page/Item:Legendary_Rune-Sigiled_Belt",
+      "ml": 29,
+      "slot": "Belt",
+      "type": "Waist items",
+      "item_revision": 632804,
+      "lines": [
+        "Fortitude Save +11",
+        "Quality Fortitude Save +3",
+        "Spell Save +10"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Stone Shoes": {
+      "name": "Stone Shoes",
+      "url": "/page/Item:Stone_Shoes",
+      "ml": 15,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 635065,
+      "lines": [
+        "Insightful Corrosion +47",
+        "Quality Corrosion +23",
+        "Weighty Asset",
+        "Parrying +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Stone Shoes": {
+      "name": "Legendary Stone Shoes",
+      "url": "/page/Item:Legendary_Stone_Shoes",
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 632983,
+      "lines": [
+        "Insightful Corrosion +71",
+        "Quality Corrosion +35",
+        "Weighty Asset",
+        "Parrying +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
     }
   }
 }

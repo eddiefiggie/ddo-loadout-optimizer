@@ -793,7 +793,12 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
+_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983}
+
+
 _ITEM_PREFIXES = {
+    ("Stone Shoes", 635065): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
+    ("Legendary Stone Shoes", 632983): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ('Piledriver', 633964): {'Curse of Clumsiness': ('Curse of Clumsiness', 'Bool', 1)},
     ('Shield of the Demonic Soldier', 634640): {'Dazing IV': ('Dazing', 'Enhancement', '8')},
     ('Buckler of the Demonic Soldier', 628823): {'Dazing IV': ('Dazing', 'Enhancement', '8')},
@@ -1199,13 +1204,16 @@ def passive_item_carrier(item, receipt, row):
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
             ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
         }.get((stat, bonus))
-        literal_presence = ((shield or category_weapon) and bonus == "Bool" and value == 1 and line == stat)
+        pack = row["item_revision"] in (685489, 685411)
+        literal_presence = ((shield or category_weapon or pack) and bonus == "Bool" and value == 1 and line == stat)
         if shield and (stat, bonus) == ("Diversion", "Insight"):
             special_literal = f"Insightful Diversion +{value}%"
         if shield and (stat, bonus) == ("Incite", "Insight"):
             special_literal = f"Insightful Incite +{value}"
         # Shield receipts can print the same stat twice with distinct explicit bonus types.
-        if shield or name == "Perfected Jidz-Tet'ka":
+        if pack and (stat, bonus) == ("Dodge", "Insight"):
+            special_literal = f"Insightful Dodge +{value}%"
+        if shield or name == "Perfected Jidz-Tet'ka" or row["item_revision"] in _TYPED_ACCESSORY_REVISIONS:
             ambiguous = sum(g[:2] == [stat, bonus] for g in grants) != 1
             collision = any((a["name"], a.get("type")) == (stat, bonus) for a in tail)
         else:

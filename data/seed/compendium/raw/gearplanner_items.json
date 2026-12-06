@@ -57537,26 +57537,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Dodge",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Lesser Displacement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "14"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "15"
@@ -57566,7 +57546,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:01eed5d776a6fbc2d864746816db0b86f862ee6d34df444e34f2c5efd08d4035"
+        "url_source": "wiki_receipt_path:01eed5d776a6fbc2d864746816db0b86f862ee6d34df444e34f2c5efd08d4035",
+        "affix_carrier_source": "partial:item:passive:95dbf24b87c0a5eb617bee6c883a0ee27574344590661e316d1fae924b06f25d"
     },
     {
         "affixes": [],
@@ -59642,21 +59623,6 @@
     {
         "affixes": [
             {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "11"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "10"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "6"
@@ -59667,7 +59633,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:0746361d88201ed88a1fea12857b5b627ba98473f77fcf65eff2a4b32e0a24e4"
     },
     {
         "affixes": [],
@@ -62222,24 +62189,9 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "35"
-            },
-            {
                 "name": "Weighty Asset",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "name": "Legendary Stone Shoes",
@@ -62247,7 +62199,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:309877428a1ce465c7676e7101fd1c4afe6a4569948f8be920d15f49507391de"
     },
     {
         "affixes": [],
@@ -73311,26 +73264,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Dodge",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Dusk",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "3"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "5"
@@ -73340,7 +73273,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e03ad2c917ced2b907d110a18917ea93cf685dd9cba0a076f296fbbe0edd8f56"
+        "url_source": "wiki_receipt_path:e03ad2c917ced2b907d110a18917ea93cf685dd9cba0a076f296fbbe0edd8f56",
+        "affix_carrier_source": "partial:item:passive:97a0f8116902b5431df5991658df58b88065958baab2a53fe2ba214e4e78e4d5"
     },
     {
         "affixes": [],
@@ -79904,21 +79838,6 @@
     {
         "affixes": [
             {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "2"
@@ -79929,7 +79848,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:2447d0a0cae81be2bf1c0f21ebeaf849bd2f5ac75ca2b6081b18dc9ddc4ebee4"
     },
     {
         "affixes": [
@@ -88104,24 +88024,9 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "47"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
                 "name": "Weighty Asset",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Stone Shoes",
@@ -88129,7 +88034,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4cc2e5b95f6917288932f69bb5033a59e89064602655e049b820d59e83893053"
     },
     {
         "affixes": [

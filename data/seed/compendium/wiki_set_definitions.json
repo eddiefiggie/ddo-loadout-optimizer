@@ -1521,5 +1521,15 @@
     "piece_bonuses": {
       "2 Pieces": "+2 bonus to Bard Song Charge"
     }
+  },
+  "Henshin Mystic": {
+    "source": "DDO Wiki: Oremi's Necklace 633827 and Oremi's Ring 633828",
+    "wiki_url": "https://ddowiki.com/index.php?oldid=633827",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows"
+      }
+    ]
   }
 }

@@ -150,7 +150,8 @@ def generate_registries(items=None, crafting=None, sets=None):
         from src.set_catalog import load_wiki_definitions
         definitions = load_wiki_definitions()
         # The conditional Mountainskin flag is part of the legacy name inventory.
-        names.update(effect["text"] for effect in definitions["Mountainskin"]["non_scoring_effects"])
+        for set_name in ("Mountainskin", "Henshin Mystic"):
+            names.update(effect["text"] for effect in definitions[set_name]["non_scoring_effects"])
         tier = definitions["Renegade Champion (Legendary)"]["piece_bonuses"]["3 Pieces"]
         for clause in tier.split("; "):
             match = re.fullmatch(r"\+\d+ (Artifact) bonus to (.+)", clause)
