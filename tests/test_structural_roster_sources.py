@@ -1644,8 +1644,14 @@ def test_category_first_enhancement_receipts_and_negative_controls():
     assert Counter(row["category"] for row in hosts.values()) == {
         "Light armor": 48, "Medium armor": 34, "Heavy armor": 26, "Docents": 34, "Daggers": 31,
         "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
-        "Mauls": 13, "Large shields": 18, "Clubs": 15}
-    assert sum(len(r["affixes"]) for r in rows) == 5790
+        "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
+        "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12}
+    assert sum(len(r["affixes"]) for r in rows) == 5720
+    bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
+    copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
+    assert copies == {name: 2 for name in bow_names}
+    assert "Dampened Greatclub of the Scrag" not in hosts
+    assert all(receipt["category"] != "Dwarven War Axes" for receipt in hosts.values())
     assert "Legendary Null Blade" not in hosts
     shield = next(r for r in owners if r["name"] == "Adherence")
     restored = next(HM.resolve_structure([shield]))

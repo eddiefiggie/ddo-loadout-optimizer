@@ -37,3 +37,9 @@ tables. The typed shield enhancement exports as an armor enhancement on the
 Offhand slot. Six legacy Ratkiller tier rows remain held. Legendary Null
 Blade's first enchantment and typed receipt read +5, while its damage row
 reads +16. That host remains outside this source transfer.
+
+The next five tables supplied 63 host receipts for 70 placements. Each of
+seven Long Bows has two frozen roster positions sharing the same Wiki host.
+The Great Clubs category independently confirms the first line on all nine
+Crystallized Eternity variants. The Dampened Greatclub row has different order.
+The Dwarven War Axes observation lacked a confirmed category revision.
