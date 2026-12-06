@@ -6838,6 +6838,383 @@
         ]
       ],
       "effect_revision": 682735
+    },
+    "The Mad Lute": {
+      "name": "The Mad Lute",
+      "url": "/page/Item:The_Mad_Lute",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "item_revision": 693680,
+      "lines": [
+        "Spellcasting Implement +15"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Storm": {
+      "name": "Legendary Storm",
+      "url": "/page/Item:Legendary_Storm",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Heavy Crossbows",
+      "item_revision": 666294,
+      "lines": [
+        "Spellcasting Implement +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Grix's Gouger": {
+      "name": "Grix's Gouger",
+      "url": "/page/Item:Grix%27s_Gouger",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "item_revision": 631308,
+      "lines": [
+        "Spellcasting Implement +29"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Hunter's Darkblade": {
+      "name": "The Hunter's Darkblade",
+      "url": "/page/Item:The_Hunter%27s_Darkblade",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "item_revision": 672535,
+      "lines": [
+        "Spellcasting Implement +29"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Statica, the Concentrated Charge": {
+      "name": "Statica, the Concentrated Charge",
+      "url": "/page/Item:Statica,_the_Concentrated_Charge",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "item_revision": 691105,
+      "lines": [
+        "Spellcasting Implement +33"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Hyrsam's Fiddle": {
+      "name": "Hyrsam's Fiddle",
+      "url": "/page/Item:Hyrsam%27s_Fiddle",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 631504,
+      "lines": [
+        "Spellcasting Implement +29"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Muck's Ascension": {
+      "name": "Muck's Ascension",
+      "url": "/page/Item:Muck%27s_Ascension",
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 701975,
+      "lines": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Corrosion +86",
+        "Acid Intensity +13%",
+        "Insightful Corrosion +43"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Muck's Ascension": {
+      "name": "Legendary Muck's Ascension",
+      "url": "/page/Item:Legendary_Muck%27s_Ascension",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 701999,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Corrosion +169",
+        "Acid Intensity +25%",
+        "Insightful Corrosion +84"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Crystalline Gauntlets": {
+      "name": "Crystalline Gauntlets",
+      "url": "/page/Item:Crystalline_Gauntlets",
+      "ml": 29,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 681172,
+      "lines": [
+        "Magical Sheltering +35",
+        "Insightful Magical Sheltering +17",
+        "Spell Absorption - 20 Charges (Recharged/Day: 10)",
+        "Quality Potency +25"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Page Regalia: Unsanctioned Arcana": {
+      "name": "Page Regalia: Unsanctioned Arcana",
+      "url": "/page/Item:Page_Regalia:_Unsanctioned_Arcana",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 689074,
+      "lines": [
+        "Turn the Page — 5 Charges",
+        "Insightful Spell Focus Mastery +4",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Cape of the Roc": {
+      "name": "Cape of the Roc",
+      "url": "/page/Item:Cape_of_the_Roc",
+      "ml": 11,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 628877,
+      "lines": [
+        "Roc's Strength — 3 Charges",
+        "Feather Falling",
+        "Strength +6",
+        "Insightful Strength +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Cape of the Roc": {
+      "name": "Legendary Cape of the Roc",
+      "url": "/page/Item:Legendary_Cape_of_the_Roc",
+      "ml": 30,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 631910,
+      "lines": [
+        "Roc's Strength — 5 Charges",
+        "Feather Falling",
+        "Strength +13",
+        "Insightful Strength +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Wolfinson's Monocular Enhancer": {
+      "name": "Wolfinson's Monocular Enhancer",
+      "url": "/page/Item:Wolfinson%27s_Monocular_Enhancer",
+      "ml": 18,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 635851,
+      "lines": [
+        "Reconstruct — 1 Charges",
+        "Reconstruction +72",
+        "Search +10",
+        "Enhanced Search +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Lightning Coil": {
+      "name": "Lightning Coil",
+      "url": "/page/Item:Lightning_Coil",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "item_revision": 722368,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Static Attraction",
+        "Lightning Lore +21%",
+        "Magnetism +145",
+        "Evocation Focus +7"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Mori's Focus": {
+      "name": "Mori's Focus",
+      "url": "/page/Item:Mori%27s_Focus",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "item_revision": 633536,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Acid Vulnerability",
+        "Soul Tear",
+        "Insightful Corrosion +74",
+        "Quality Corrosion +36"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
     }
   }
 }

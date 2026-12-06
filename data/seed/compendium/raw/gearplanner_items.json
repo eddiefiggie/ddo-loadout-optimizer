@@ -9352,16 +9352,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "21"
@@ -9372,7 +9362,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:b040629177eda2467e45e21b8e924cd5d6923db7fa968eacb9db8567fe8b38b0"
     },
     {
         "affixes": [
@@ -13620,24 +13611,9 @@
     {
         "affixes": [
             {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "35"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "25"
             }
         ],
         "name": "Crystalline Gauntlets",
@@ -13645,7 +13621,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f6a320977cd9bb2c5176a3c2b544e87fcd4513fc694ec5f2ffe14c27e8e65835"
     },
     {
         "affixes": [],
@@ -36971,11 +36948,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -37005,7 +36977,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7199da862becf8e1c7f7c7c0e2423b6d794a8415889383f7782f0e9d0ce1e2ec"
+        "url_source": "wiki_receipt_path:7199da862becf8e1c7f7c7c0e2423b6d794a8415889383f7782f0e9d0ce1e2ec",
+        "affix_carrier_source": "partial:item:passive:c8bd4058bae7671f02ac9a0cae95821e95aba8e21c713b635ccc8a7d248bbd5b"
     },
     {
         "affixes": [],
@@ -39135,11 +39108,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+15"
@@ -39165,7 +39133,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4a010385a370116d64d2b2d99e254462dcaa8038c6ff466afd31e0a7ea5eec0d"
     },
     {
         "affixes": [],
@@ -45170,16 +45139,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -45188,7 +45147,8 @@
         "name": "Legendary Cape of the Roc",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:31a292d01e9088187fb9f9aeda4fa12f3d5f7fe6adc6b7c5ef78bc694cf0c30d"
     },
     {
         "affixes": [
@@ -56919,29 +56879,14 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+16"
             },
             {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "84"
             },
             {
                 "name": "Lingering Acidic Burn",
@@ -56954,7 +56899,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b3ff46841e9775d6d134293ae73d0dc9e5f14fef61b6a59610b3126a1d3eac13"
+        "url_source": "wiki_socket_path:b3ff46841e9775d6d134293ae73d0dc9e5f14fef61b6a59610b3126a1d3eac13",
+        "affix_carrier_source": "partial:item:passive:ac3f8172556fa1b8a80312b6e829c7a50c2b3ab4e7035836a28790890bb580b1"
     },
     {
         "affixes": [],
@@ -62052,11 +61998,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -62091,7 +62032,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:7873c9e39432a70534f79e1f57cd7cd16ae924a6d2f11ee65e405bd3a6698a68"
     },
     {
         "affixes": [
@@ -65567,11 +65509,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -65580,16 +65517,6 @@
                 "name": "Static Attraction",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "7"
             }
         ],
         "name": "Lightning Coil",
@@ -65597,7 +65524,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:11aa633b0c6aae9487551721e8ab7bf4f164ba8ed4521a0ed7e56a2c8b66f40d"
     },
     {
         "affixes": [],
@@ -69510,11 +69438,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -69523,23 +69446,14 @@
                 "name": "Soul Tear",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "36"
             }
         ],
         "name": "Mori's Focus",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6eb717003868f5b55293aed394862490f22cafb6358cb5d37f80f7625321127d"
     },
     {
         "affixes": [
@@ -70343,29 +70257,14 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
             },
             {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "86"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "43"
             }
         ],
         "name": "Muck's Ascension",
@@ -70373,7 +70272,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:777f381b663e4b436dc794b78a5079be18feaf90f07188fad7ba3a7cbbd81cc7"
     },
     {
         "affixes": [],
@@ -73092,16 +72992,6 @@
                 "name": "Turn the Page clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Page Regalia: Unsanctioned Arcana",
@@ -73110,7 +73000,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "lost_purpose_source": "3087118a43d54417894954fbbf272770c5dc52a6a073468e85c73cf726c3c014"
+        "lost_purpose_source": "3087118a43d54417894954fbbf272770c5dc52a6a073468e85c73cf726c3c014",
+        "affix_carrier_source": "partial:item:passive:63b3f9754e7ec33786452afc3aa6a84136bbc927efe9ec0b4c560a6599643186"
     },
     {
         "affixes": [],
@@ -87272,11 +87163,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -87302,7 +87188,8 @@
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8ee51075d15a9c1b0b3955598f313a3d97ba77128d15c4400e86cbc2f55d1406"
     },
     {
         "affixes": [
@@ -91658,11 +91545,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -91692,7 +91574,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8718727c7ab4aa5820e9e113679542b5be23cda484632967c80a1656e4268e74"
     },
     {
         "affixes": [],
@@ -92221,11 +92104,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -92266,7 +92144,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:555db81f46d4e75dc6aa163d2f1a1d9d5ad8ebe209ee1ef5914cb11c482a8141"
     },
     {
         "affixes": [
@@ -98277,28 +98156,14 @@
                 "name": "Reconstruct clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Reconstruction",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Search",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "name": "Wolfinson's Monocular Enhancer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20"
+        "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20",
+        "affix_carrier_source": "partial:item:passive:f24910acbb9742634cd69e3623130762f4ec3a0abfcdb12cb65d8a731e3090ce"
     },
     {
         "affixes": [],
