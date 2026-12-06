@@ -7662,6 +7662,215 @@
           3
         ]
       ]
+    },
+    "Hammer of the Leaden Clouds (level 13)": {
+      "name": "Hammer of the Leaden Clouds (level 13)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_13)",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "item_revision": 649948,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Sonic Lore V",
+        "Resonance +66"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Hammer of the Leaden Clouds (level 25)": {
+      "name": "Hammer of the Leaden Clouds (level 25)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_25)",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "item_revision": 649254,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Sonic Lore VI",
+        "Resonance +120"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Cloak of the Mimic (level 4)": {
+      "name": "Cloak of the Mimic (level 4)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_4)",
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648994,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +55%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "Cloak of the Mimic (level 8)": {
+      "name": "Cloak of the Mimic (level 8)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_8)",
+      "ml": 8,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648981,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +70%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "Battle-Plated Cloak": {
+      "name": "Battle-Plated Cloak",
+      "url": "/page/Item:Battle-Plated_Cloak",
+      "ml": 15,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 628491,
+      "lines": [
+        "Protection +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Cloak of Ice": {
+      "name": "Epic Cloak of Ice",
+      "url": "/page/Item:Epic_Cloak_of_Ice",
+      "ml": 27,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 684809,
+      "lines": [
+        "Fire Resistance +40"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Mantle of the Deep": {
+      "name": "Mantle of the Deep",
+      "url": "/page/Item:Mantle_of_the_Deep",
+      "ml": 15,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 690655,
+      "lines": [
+        "Efficient Metamagic - Maximize II",
+        "Illusion Focus II"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Guardian's Cloak (level 27)": {
+      "name": "Guardian's Cloak (level 27)",
+      "url": "/page/Item:Guardian%27s_Cloak_(level_27)",
+      "ml": 27,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 649933,
+      "lines": [
+        "Axeblock VI",
+        "Spearblock VI",
+        "Accuracy VI"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    "Dream of the Worldshaper": {
+      "name": "Dream of the Worldshaper",
+      "url": "/page/Item:Dream_of_the_Worldshaper",
+      "ml": 11,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 715859,
+      "lines": [
+        "Heroic Inspiration",
+        "Spell Absorption - 5 Charges (Recharged/Day: 1)",
+        "Nullmagic Guard",
+        "Spell Save +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Dream of the Worldshaper": {
+      "name": "Legendary Dream of the Worldshaper",
+      "url": "/page/Item:Legendary_Dream_of_the_Worldshaper",
+      "ml": 35,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 715860,
+      "lines": [
+        "Heroic Inspiration",
+        "Spell Absorption - 20 Charges (Recharged/Day: 5)",
+        "Nullmagic Guard",
+        "Spell Save +13"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
     }
   }
 }

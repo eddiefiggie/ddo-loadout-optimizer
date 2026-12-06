@@ -4702,11 +4702,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -4715,7 +4710,8 @@
         "name": "Battle-Plated Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:24eb19f8790d8568d4a6c1c52f61567fe1118a7722450a10a0f349de79a948bf"
+        "url_source": "wiki_receipt_path:24eb19f8790d8568d4a6c1c52f61567fe1118a7722450a10a0f349de79a948bf",
+        "affix_carrier_source": "partial:item:passive:6640d8b2bdd305cba47ff55259a26711310f33dcbb78226d625dc811551dbf80"
     },
     {
         "affixes": [],
@@ -11628,11 +11624,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "55"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "5"
@@ -11642,15 +11633,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:d369c3066bf548c6cbfcd254d777f5bc2153f68ad596876b554d8ff2fdf61ad4"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "70"
-            },
             {
                 "name": "DR",
                 "type": "Lawful",
@@ -11661,7 +11648,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9f385108e9da586fff9ee45f620b9b891d0533b2baa95906298cc3454e633571"
     },
     {
         "affixes": [],
@@ -18538,11 +18526,6 @@
                 "value": 1
             },
             {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
                 "name": "Strength of Purpose",
                 "type": "Bool",
                 "value": 1
@@ -18553,7 +18536,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5b41069612ccada7d00008a6bc26bd3cad3862e08ee213ac67b8fd0d2917e417"
     },
     {
         "affixes": [],
@@ -22860,11 +22844,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "40"
-            },
-            {
                 "name": "Freezing Ice",
                 "type": "Bool",
                 "value": 1
@@ -22874,7 +22853,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "upgrade_host_source": "ab7045ad4d539cdcfce7453e4ca186265ff4ab74e61c1651709a675d985c82ba"
+        "upgrade_host_source": "ab7045ad4d539cdcfce7453e4ca186265ff4ab74e61c1651709a675d985c82ba",
+        "affix_carrier_source": "partial:item:passive:e3139de8e1634530f242609bb65bd4da474fa484cbc7285f048817addd4fc11a"
     },
     {
         "affixes": [
@@ -37059,18 +37039,14 @@
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "6"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "Guardian's Cloak (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c76bff991bcbac4a4e9e71afc839bddb4327402cdcd5fea82f2c8c640a277cec"
+        "url_source": "wiki_receipt_path:c76bff991bcbac4a4e9e71afc839bddb4327402cdcd5fea82f2c8c640a277cec",
+        "affix_carrier_source": "partial:item:passive:837ea5a460ac1dc4ade7ac1ed878294e9aa8f396bb884e8cf42398d5ba07c3d1"
     },
     {
         "affixes": [],
@@ -37516,11 +37492,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -37529,11 +37500,6 @@
                 "name": "Sonic Lore",
                 "type": "Equipment",
                 "value": "5"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "66"
             },
             {
                 "name": "Thundering",
@@ -37545,7 +37511,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:464e84a90b85648d681274bf3309f3ad90893e833efbf61dbfda563da366f751"
     },
     {
         "affixes": [],
@@ -37575,11 +37542,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -37590,11 +37552,6 @@
                 "value": "6"
             },
             {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
                 "name": "Wailing",
                 "type": "Bool",
                 "value": 1
@@ -37603,7 +37560,8 @@
         "name": "Hammer of the Leaden Clouds (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8a0219ecc21408ca30d0a836b76bd40cc11c5b67e9697492478b115313011d01"
     },
     {
         "affixes": [],
@@ -40653,18 +40611,14 @@
                 "name": "Regrowth clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Jungle Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dec38f386b39619850db9d0d891c9800d3eb4033226052e56fa8abfb8f435b0a"
+        "url_source": "wiki_receipt_path:dec38f386b39619850db9d0d891c9800d3eb4033226052e56fa8abfb8f435b0a",
+        "affix_carrier_source": "partial:item:activated:87a9739e2a9798d668a9bbb746cdedba57e036e11edbe1ed32201bff64afc951"
     },
     {
         "affixes": [],
@@ -48882,11 +48836,6 @@
                 "value": 1
             },
             {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "13"
-            },
-            {
                 "name": "Strength of Purpose",
                 "type": "Bool",
                 "value": 1
@@ -48897,7 +48846,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f7d206dd50a2d197a712601d19b352e3109a2ff93a027f14e6ae7064a1b28b46"
     },
     {
         "affixes": [],
@@ -67740,11 +67690,6 @@
                 "value": "2"
             },
             {
-                "name": "Illusion Focus",
-                "type": "Equipment",
-                "value": "2"
-            },
-            {
                 "name": "Feather Falling",
                 "type": "Bool",
                 "value": 1
@@ -67753,7 +67698,8 @@
         "name": "Mantle of the Deep",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d1fd47efa99ae7556848ec5fd302378842b1daaa3e160160466cd7aed959029c"
+        "url_source": "wiki_receipt_path:d1fd47efa99ae7556848ec5fd302378842b1daaa3e160160466cd7aed959029c",
+        "affix_carrier_source": "partial:item:passive:ba10e2f6d6c532c21805e38a00b2905f2cb913cb861efa7fa89937bab5fa9fdd"
     },
     {
         "affixes": [],

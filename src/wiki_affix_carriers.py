@@ -802,6 +802,8 @@ _TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983, 68
 
 
 _ITEM_PREFIXES = {
+    ("Mantle of the Deep", 690655): {"Efficient Metamagic - Maximize II": ("Efficient Metamagic - Maximize", "Enhancement", "2")},
+    ("Guardian's Cloak (level 27)", 649933): {f"{effect} VI": (effect, "Untyped", "6") for effect in ("Axeblock", "Spearblock")},
     ("Club of the Holy Flame (starter)", 640746): {
         "Starter": ("Starter", "Bool", 1), "Greater Good": ("Greater Good", "Bool", 1),
     },
@@ -983,6 +985,7 @@ _ITEM_PREFIXES = {
 
 # Unconditional first-line implements observed on these individual item pages.
 _FIRST_IMPLEMENT = {
+    649948: ("War Hammers", 15), 649254: ("War Hammers", 21),
     629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
     714344: ("Clubs", 35), 627668: ("Heavy Maces", 3), 627676: ("Quarterstaffs", 3),
     699661: ("Great Clubs", 11), 700286: ("Great Clubs", 35), 634178: ("Long Swords", 33),
@@ -1104,6 +1107,20 @@ def passive_item_carrier(item, receipt, row):
                 or grants[:1] != [["Universal Spell Power", "Implement", value]]):
             raise ValueError(f"{name}: changed first implement")
         ranked[row["lines"][0]] = ["Universal Spell Power", "Implement", value]
+    hammer_rank = {649948: ("V", 5, 5), 649254: ("VI", 6, 7)}.get(row["item_revision"])
+    if hammer_rank:
+        roman, rank, enhancement = hammer_rank
+        retained[f"+{enhancement} Enhancement Bonus"] = ("Enhancement Bonus (Weapon)", "Enhancement", f"+{enhancement}")
+        retained[f"Sonic Lore {roman}"] = ("Sonic Lore", "Equipment", str(rank))
+    dream = {("Dream of the Worldshaper", 715859): (5, 1), ("Legendary Dream of the Worldshaper", 715860): (20, 5)}.get((name, row["item_revision"]))
+    if dream:
+        charges, recharge = dream
+        retained["Heroic Inspiration"] = ("Heroic Inspiration", "Bool", 1)
+        retained[f"Spell Absorption - {charges} Charges (Recharged/Day: {recharge})"] = ("Spell Absorption clicky", "Bool", 1)
+    if (name, row["item_revision"]) == ("Mantle of the Deep", 690655):
+        ranked["Illusion Focus II"] = ["Illusion Focus", "Equipment", 2]
+    if (name, row["item_revision"]) == ("Guardian's Cloak (level 27)", 649933):
+        ranked["Accuracy VI"] = ["Accuracy", "Competence", 6]
     holy_starter = (name, row["item_revision"]) == ("Club of the Holy Flame (starter)", 640746)
     if holy_starter:
         ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
@@ -1185,6 +1202,8 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed separately sourced cloth armor bonus")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if dream and line == "Nullmagic Guard":
+            fixed = ("fixed_guard_immunities", row["item_revision"], line, line, "Bool")
         if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
             fixed = ("fixed_equipment_lore", 722368, "Lightning Lore", "21", "Equipment")
         if (name, row["item_revision"], line) == ("Mori's Focus", 633536, "Acid Vulnerability"):
@@ -1198,7 +1217,10 @@ def passive_item_carrier(item, receipt, row):
         if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 633891, "Overwhelming Despair"):
             fixed = ("fixed_named_effect_families", 206376, line, line, "Bool")
         if name == f"Cloak of the Mimic (level {row['ml']})":
-            if (row["type"] != "Back items" or row.get("category_revision") != 206371
+            individual_revision = {4: 648994, 8: 648981}.get(row["ml"])
+            source_matches = (row["item_revision"] == individual_revision and "category_revision" not in row
+                              if individual_revision else row.get("category_revision") == 206371)
+            if (row["type"] != "Back items" or not source_matches
                     or row["lines"][:2] != ["Sticky Goo Guard", "Deathblock"]):
                 raise ValueError(f"{name}: changed cloak category or guard order")
             if line == "Sticky Goo Guard":
@@ -1263,7 +1285,12 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
-            if ((name == "The Unbreakable Divinity" and line == "Temperance of Spirit")
+            if hammer_rank and stat == "Sonic Lore":
+                if grants[typed:typed+1] != [[stat, bonus, rank + 10]]:
+                    raise ValueError(f"{name}: changed elemental Lore percentage")
+                typed += 1
+            if ((dream and line == "Heroic Inspiration")
+                    or (name == "The Unbreakable Divinity" and line == "Temperance of Spirit")
                     or (name in ("Cape of the Roc", "Legendary Cape of the Roc") and line == "Feather Falling")
                     or (name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
                     or (name == "Boots of Blessed Travels" and line == "Freedom of Movement")

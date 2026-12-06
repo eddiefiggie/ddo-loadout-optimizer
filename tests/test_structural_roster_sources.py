@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4041
+    assert sum(len(r["affixes"]) for r in rows) == 4028
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1975,8 +1975,8 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     receipts = json.loads(c.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
-    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 96
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 284
+    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 97
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 285
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2089,8 +2089,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     receipts = json.loads(c.SHARD.read_text())["records"]
     items = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
-    assert len(owners) == len(rows) == 262
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 599
+    assert len(owners) == len(rows) == 272
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 611
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2198,3 +2198,23 @@ def test_abishai_spell_power_channels_and_school_bonus_types_are_distinct():
     wrong_grants[2][1] = "Enhancement"
     with TestCase().assertRaises(ValueError):
         c.passive_item_carrier(item, dict(receipt, affixes=wrong_grants), row)
+
+
+def test_leaden_clouds_and_worldshaper_keep_distinct_intervening_grants():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, index, wrong in (
+        ("Hammer of the Leaden Clouds (level 13)", 2, "Sonic Lore VI"),
+        ("Hammer of the Leaden Clouds (level 25)", 2, "Sonic Lore V"),
+        ("Dream of the Worldshaper", 2, "Nightmare Guard"),
+        ("Legendary Dream of the Worldshaper", 1, "Spell Absorption - 5 Charges (Recharged/Day: 1)"),
+    ):
+        row = rows[name]
+        lines = list(row["lines"])
+        lines[index] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))

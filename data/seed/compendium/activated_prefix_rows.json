@@ -3202,6 +3202,27 @@
           3
         ]
       ]
+    },
+    "Jungle Cloak": {
+      "name": "Jungle Cloak",
+      "url": "/page/Item:Jungle_Cloak",
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 9,
+      "item_revision": 687219,
+      "source_kind": "individual item",
+      "lines": [
+        "Regrowth — 1 Charges",
+        "Hide +10"
+      ],
+      "activation": "Regrowth — 1 Charges",
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
     }
   }
 }
