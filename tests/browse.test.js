@@ -817,14 +817,3 @@ test("#1249: Browse and native buckets distinguish legendary and heroic Madness"
     assert.strictEqual(variantBuckets(item, new Set([stat]), 35).get(stat + "||Enhancement"), expected);
   }
 });
-
-test("#379: Browse renders the four corrected raid armor resistance types", () => {
-  for (const name of ["Epic Death's Rampart", "Epic Chain of Conviction"]) {
-    const item = items.find(v => v.variant_id === name);
-    const parts = affixText(item);
-    for (const element of ["Acid", "Cold", "Fire", "Electric"]) {
-      assert.ok(parts.some(text => text.includes(element + " Resistance +10 Competence")));
-    }
-    assert.ok(!parts.some(text => text.includes("Sonic Resistance +10")));
-  }
-});

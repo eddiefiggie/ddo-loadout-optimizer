@@ -299,24 +299,6 @@ async function withCrossAdd(map, fn) {
       "the twin appears in the program's colour-supply terms, not only its pick constraint");
   });
 
-  await test("#379: the two raid armors stack four +10 grants in Competence", async () => {
-    const { items } = normalizeDataset(require("../web/data/items.json"));
-    const stats = ["Acid", "Cold", "Fire", "Electric"].map(element => element + " Resistance");
-    for (const name of ["Epic Death's Rampart", "Epic Chain of Conviction"]) {
-      const armor = items.find(v => v.variant_id === name);
-      for (const [type, expected] of [["Insight", 50], ["Competence", 40]]) {
-        const ring = item("control", "Ring", stats.map(stat => [stat, type, 10]));
-        const result = await S.solveLexicographic({
-          targets: [...stats, "Sonic Resistance"], mlCap: 27,
-          worn: [slot("Armor", [armor]), slot("Ring", [ring])],
-        }, highs);
-        assert.strictEqual(result.status, "optimal");
-        for (const stat of stats) assert.strictEqual(result.effective[stat], expected);
-        assert.strictEqual(result.effective["Sonic Resistance"], 30);
-      }
-    }
-  });
-
   await test("AE2: same bonus-type does NOT stack (only highest counts)", async () => {
     const model = {
       targets: ["Intelligence"], mlCap: 34,

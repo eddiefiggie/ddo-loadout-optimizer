@@ -446,25 +446,3 @@ def check_against_snapshots(shard: dict) -> dict:
 
     return {"checked": checked, "compared": compared, "independent": independent,
             "stated": stated, "problems": problems}
-
-
-def apply_raid_armor_competence(records, item_rows):
-    """Resolve the #379 label/tooltip conflict only on these two reviewed hosts."""
-    for name, revision in (("Epic Chain of Conviction", 684804), ("Epic Death's Rampart", 684797)):
-        row = item_rows[name]
-        hosts = [r for r in records if r["name"] == name]
-        if (len(hosts) != 1 or row["item_revision"] != revision or row["ml"] != 27
-                or row["lines"][4] != "Competence Elemental Resistance - 10"):
-            raise ValueError(f"{name}: recheck ML27 item and resistance reading")
-        host = hosts[0]
-        if any(host[key] != row[key] for key in ("url", "type", "ml", "slot")):
-            raise ValueError(f"{name}: resistance host identity changed")
-        # The historical shard resolves the four-element scope using its Insight
-        # tooltip. Keep that evidence intact and correct only the resulting type.
-        components = [a for a in host["affixes"] if a.get(PROVENANCE_KEY) == COMPOUND
-                      and a["type"] == "Insight"]
-        if (sorted(a["name"] for a in components) != sorted(WITHOUT_SONIC)
-                or any(str(a["value"]) != "10" for a in components)):
-            raise ValueError(f"{name}: changed +10 resistance component scope")
-        for component in components:
-            component["type"] = "Competence"
