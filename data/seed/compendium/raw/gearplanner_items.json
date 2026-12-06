@@ -980,7 +980,7 @@
         "name": "Adamantine Cloak of the Bear",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Adamantine_Cloak_of_the_Bear"
+        "url_source": "wiki_receipt_path:f268731348002dd66aa0a42a8d1c69bd89e943b2e80104b4215e1e052748179d"
     },
     {
         "affixes": [
@@ -1008,7 +1008,7 @@
         "name": "Adamantine Cloak of the Dragon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Adamantine_Cloak_of_the_Dragon"
+        "url_source": "wiki_receipt_path:326a732ed8ed5cc5d55016c6925b4290d82d25892a8ff9490223e68a90718c15"
     },
     {
         "affixes": [
@@ -1036,7 +1036,7 @@
         "name": "Adamantine Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Adamantine_Cloak_of_the_Wolf"
+        "url_source": "wiki_receipt_path:cd3736982d1c19fbaaec06fb412b5e395164966d19007fe7f1333d55e4559076"
     },
     {
         "affixes": [
@@ -6861,7 +6861,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bard%27s_Cloak"
+        "url_source": "wiki_receipt_path:3efca9b7cdb9b49280b2f1fac461c415dab0736de3af4ea94ec42c6d8a0f6cb9"
     },
     {
         "affixes": [
@@ -8825,7 +8825,7 @@
         "name": "Battle-Plated Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Battle-Plated_Cloak"
+        "url_source": "wiki_receipt_path:24eb19f8790d8568d4a6c1c52f61567fe1118a7722450a10a0f349de79a948bf"
     },
     {
         "affixes": [
@@ -22109,21 +22109,21 @@
         "name": "Cloak of Faith",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloak_of_Faith"
+        "url_source": "wiki_receipt_path:2c6a433a24bfcd84b42b144fa35e6b50749db967f9a9d93b797552e6a05de7c1"
     },
     {
         "affixes": [],
         "name": "Cloak of Flames (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloak_of_Flames_(level_11)"
+        "url_source": "wiki_receipt_path:82dc46ca96eaa84370542dfe5425f4de85e6febd9aacdaf8fc392c0919f46f0d"
     },
     {
         "affixes": [],
         "name": "Cloak of Flames (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloak_of_Flames_(level_15)"
+        "url_source": "wiki_receipt_path:28b24080e3ce1a4e82c238bd49ce6abb0af2eeaf7a14559af69d688d9119b470"
     },
     {
         "affixes": [
@@ -22148,7 +22148,7 @@
         "name": "Cloak of Flames (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloak_of_Flames_(level_7)"
+        "url_source": "wiki_receipt_path:20c2893993cfc5a6f96f2b0ac78f759b701e038307b1a333c906ab4c94eef702"
     },
     {
         "affixes": [],
@@ -22320,7 +22320,7 @@
         "name": "Cloak of Seasons",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloak_of_Seasons"
+        "url_source": "wiki_receipt_path:895177e57a1e61ea0cc612196dce57187331f6cb19590974d75fc2f4d5c775e2"
     },
     {
         "affixes": [
@@ -23041,7 +23041,7 @@
         "name": "Cloak of the Dawn",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cloak_of_the_Dawn"
+        "url_source": "wiki_receipt_path:c368aa0764ac8dcaae62818197465a4fb1aceb183e017d0f427d04b00b3de910"
     },
     {
         "affixes": [
@@ -26898,7 +26898,7 @@
         "name": "Covert Cape",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Covert_Cape"
+        "url_source": "wiki_receipt_path:a90597f34ba44572e20118881e887beca959f32d1fe0ec66db918a355025a81e"
     },
     {
         "affixes": [
@@ -28930,7 +28930,7 @@
         "name": "Curative Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Curative_Cloak"
+        "url_source": "wiki_receipt_path:e475125de622e02f7b65f67febb964ebb5610533ff474035b5d50dac16869a8b"
     },
     {
         "affixes": [
@@ -36467,10 +36467,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "d9460d4937f7ca53f2da5c42584a820020c9cc2c5dc015502d6ccd053d8cb9ec",
         "name": "Downcast Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36518,10 +36515,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "029f0a1cf9f589c362d294b0c0cf08761a3b1eeac44f63d85f4b022c9d85e765",
         "name": "Downcast Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36566,10 +36560,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "4996111d425cb3209296e9944e7a7baaa14a69fc8250a4054007b73fb6cc660d",
         "name": "Downcast Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36590,10 +36581,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "abc56ea38d10b0f58767ac40977f594d70d4df52537fe8332471c0f52d182a0b",
         "name": "Downcast Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36641,10 +36629,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "3c0408a2e6f9c6ea8f663c164e43af09a8a7d85629020b158bc9ff72dd339b83",
         "name": "Downcast Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -39206,9 +39191,7 @@
                 "value": "40"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "2b3c983bef7a6fb7b98688d51af49a51651ecb73e57a2749353b41a3c99bdf3b",
         "name": "Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -40322,9 +40305,7 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "93f9def17901caf99a22573ac2baccaecdfe45ae8dd9f342d94fc4b5e79eeaf7",
         "name": "Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -46173,7 +46154,7 @@
         "name": "Epic Cloak of Flames",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Cloak_of_Flames"
+        "url_source": "wiki_receipt_path:d280388b6c1b6494b31a921689651e7d952f7fa674f6d583abf2c32e7e2ba7cc"
     },
     {
         "affixes": [
@@ -62396,7 +62377,7 @@
         "name": "Faded Hunter's Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Faded_Hunter%27s_Cloak"
+        "url_source": "wiki_receipt_path:b352d781a5502737a37d547ec147670183f61cdcd1c6fdeb2997fe13913a56a7"
     },
     {
         "affixes": [
@@ -62967,7 +62948,7 @@
         "name": "Feather Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Feather_Cloak"
+        "url_source": "wiki_receipt_path:6dbcb4d03db3cf53594adf55d7d7574637f592311c4fc0995b235128d7a399f9"
     },
     {
         "affixes": [
@@ -69665,7 +69646,7 @@
         "name": "Furor's Hide",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Furor%27s_Hide"
+        "url_source": "wiki_receipt_path:d3a4c269cca0ad6b82f6c854d4200eb32c02ad801ae65c0889a0a125156ffe28"
     },
     {
         "affixes": [
@@ -70477,7 +70458,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ghost-Waking_Cloak_(level_12)"
+        "url_source": "wiki_receipt_path:420deaa6bae3f4b443b2c1df91e6f7f30372ac9d7d9b635938fae08136f679a9"
     },
     {
         "affixes": [
@@ -70501,7 +70482,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ghost-Waking_Cloak_(level_13)"
+        "url_source": "wiki_receipt_path:abdee60687ac3b619248df39d7358dd3a980aa4602c2770548f90450bd16a36b"
     },
     {
         "affixes": [
@@ -70555,7 +70536,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ghost-Waking_Cloak_(level_23)"
+        "url_source": "wiki_receipt_path:3c9c269936d2176cfa9576a93abfd0b81278a815bcd088318d8736d8af9623fc"
     },
     {
         "affixes": [
@@ -70584,7 +70565,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ghost-Waking_Cloak_(level_24)"
+        "url_source": "wiki_receipt_path:8e6b1364f4a54d70bf1e555b8c72f812913eb6939d445d660235576df2f1a607"
     },
     {
         "affixes": [
@@ -70613,7 +70594,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ghost-Waking_Cloak_(level_25)"
+        "url_source": "wiki_receipt_path:28127be28bee0959433f61e8abb212ad12205c5a5fd40ad94f0e8a0d94897796"
     },
     {
         "affixes": [
@@ -74393,10 +74374,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "5166ac89af93c65875a34a14f62bf1f84dbe3a912902fe9a9968bc31c8348b1c",
         "name": "Gravekeeper's Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74466,10 +74444,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "4223612065eed9d5d0050e6073aa99d3743e09085016269a58b70160215ac70f",
         "name": "Gravekeeper's Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74514,10 +74489,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "864e49abf1fdccd25a8401e166230deacd4119a0427a985544830ce395631647",
         "name": "Gravekeeper's Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74538,10 +74510,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "c9c6de413a7a091d838e3b8c5d364df0832e14a3579884fb527f1824202b61f2",
         "name": "Gravekeeper's Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74587,10 +74556,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "3bff116d472354cf1881d3493a42c5c1db269e0aa1f91958c3b15f2ed397b521",
         "name": "Gravekeeper's Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75057,9 +75023,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "aa8100ca2260a1bca2c07c28e5236e346d443dadf127f6e4f99cd673b92d226c",
         "name": "Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75264,9 +75228,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "3bdc487967559f4513f3b3dfc7bc20f70192a149982fb881a868af65cb5a2514",
         "name": "Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -77032,7 +76994,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Cloak_(level_19)"
+        "url_source": "wiki_receipt_path:292caa4b41d6d2a97c584ccda59e9017669b750c5e15d92cf56a4cb62fe09918"
     },
     {
         "affixes": [
@@ -77056,7 +77018,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Cloak_(level_27)"
+        "url_source": "wiki_receipt_path:c76bff991bcbac4a4e9e71afc839bddb4327402cdcd5fea82f2c8c640a277cec"
     },
     {
         "affixes": [
@@ -83265,7 +83227,7 @@
         "name": "Iron Cloak of the Bear",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Iron_Cloak_of_the_Bear"
+        "url_source": "wiki_receipt_path:e84ba998cc7a61acd59330b026f224eed20562e41163cf5fe462385b881e4ec6"
     },
     {
         "affixes": [
@@ -83293,7 +83255,7 @@
         "name": "Iron Cloak of the Dragon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Iron_Cloak_of_the_Dragon"
+        "url_source": "wiki_receipt_path:80af53af1087e251a86229689bc41fcf222cb5590ef380ebe3171b876ee485bf"
     },
     {
         "affixes": [
@@ -83321,7 +83283,7 @@
         "name": "Iron Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Iron_Cloak_of_the_Wolf"
+        "url_source": "wiki_receipt_path:321a215e770818d50efba3039c0ca73a234996a5c9f2b07d6047fd2e9bc08157"
     },
     {
         "affixes": [
@@ -83999,7 +83961,7 @@
         "quest_source": "wiki",
         "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
-        "url": "/page/Item:Jeweled_Cloak_(level_12)"
+        "url_source": "wiki_receipt_path:cf48413708db5d30e33478aa787eaae3205750f963e083f277d5a03072a85445"
     },
     {
         "affixes": [
@@ -84023,7 +83985,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Jeweled_Cloak_(level_13)"
+        "url_source": "wiki_receipt_path:a1b9447a75c6b2dffbe85bd9ef5da50ce7174d7ac669f52ed6957368ad385554"
     },
     {
         "affixes": [
@@ -84314,7 +84276,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Jungle_Cloak"
+        "url_source": "wiki_receipt_path:dec38f386b39619850db9d0d891c9800d3eb4033226052e56fa8abfb8f435b0a"
     },
     {
         "affixes": [],
@@ -85295,7 +85257,7 @@
         "name": "Knight's Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Knight%27s_Cloak"
+        "url_source": "wiki_receipt_path:08a77d4fb68f8fdc8e5afbd65b92645aabd3923cbbc2f85a823271953acaf46c"
     },
     {
         "affixes": [
@@ -86359,10 +86321,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "b61a908d91c194aa5ab6a0b257bda20d3c4a492a9ffeeea5f99e28c3af675699",
         "name": "Lamordian Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86412,10 +86371,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "300b4db36d4c26ee1b435f70dd082c747d8e2aca0d23537b166d9868e40647c0",
         "name": "Lamordian Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86460,10 +86416,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "df043ca2c8ef9cc08ce6e6b60672a1cf4e70fa4fa7e8bf93c636fc98788fa03b",
         "name": "Lamordian Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86479,10 +86432,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "325712a631a0b99e1e0091fc4a59dfef4d3a69df776603ee40c9b410b751b3fc",
         "name": "Lamordian Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86532,10 +86482,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "e6c7efb2cc6cf67074190ea63424ddba5a238db321b6f15f9ec0daa1431341eb",
         "name": "Lamordian Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102868,10 +102815,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "f1165228eeeda37ce543e94e912bfc42291188a6069dc4a0fa3a9b24e79004e2",
         "name": "Legendary Downcast Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102919,10 +102863,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "8cd9d7feb55775e75915adabe199a60573fb6f08c5a6ae634693b4d5228c0603",
         "name": "Legendary Downcast Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102967,10 +102908,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "224cfdc3b83043eccaf0e69d698da82ee1a2b962443c00299fa32a5ef8191758",
         "name": "Legendary Downcast Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102991,10 +102929,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "195d2d9fd542a7c3e7ab48d827006d590302871e1ef9166fdfda17813431dbfa",
         "name": "Legendary Downcast Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -103042,10 +102977,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "0da31b53e34d30956fff378fdbac842daea39829a7662cf07767ee2c9d7a51d4",
         "name": "Legendary Downcast Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -103837,9 +103769,7 @@
                 "value": "81"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "38ed77af2368d9e10add221e22204e4aa7a234f7037206a51d85de3089d830a2",
         "name": "Legendary Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -104948,9 +104878,7 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "e49274ef6d3aac1022dc1aa9815b1dcffd38559b5eb8f35f48188698e5020eea",
         "name": "Legendary Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112303,10 +112231,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "1ccd1a0e24d380b1f18e262354ba98280e1a595f92341c7b0622449b137683d1",
         "name": "Legendary Gravekeeper's Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112376,10 +112301,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "f9dbae0814a3f92492e230b2c8aad4f64d834aef8d23947338286283a10e80b7",
         "name": "Legendary Gravekeeper's Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112424,10 +112346,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "80b9ea988bd559b6080be40c52ccb029aafa60b1d5d102560e7062532546afe9",
         "name": "Legendary Gravekeeper's Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112448,10 +112367,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "9be2f410937bc86395350dd072b6574282e4e9df11a4a58fd5e3a7686bb5579b",
         "name": "Legendary Gravekeeper's Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112497,10 +112413,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "fd490ed313f9ce9451f80e41bc6ef1edb4ee0add67c33900d32d12380a92c469",
         "name": "Legendary Gravekeeper's Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112768,9 +112681,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "f8a08071946a13e34e89c5646049342a0a89a92016d2e8b167de355cdf352f01",
         "name": "Legendary Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112975,9 +112886,7 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "e2b18d288b2cea3d7032dc7673422ba86150b4a435eac464d9632abc6a9fe7da",
         "name": "Legendary Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118510,10 +118419,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "b75ec9be00b67a9b7d4f18d69b87515628f4fcb49187250bf229e02f7307b76f",
         "name": "Legendary Lamordian Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118558,10 +118464,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "c047c508fd4c05290995303ad71f4162530e5e7aa37acf5ad2e25196b343e7d1",
         "name": "Legendary Lamordian Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118606,10 +118509,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "2e7133ae9c1b43ce550b1753d06c7119e88fc32f85c7224e014ab664b9242855",
         "name": "Legendary Lamordian Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118625,10 +118525,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "05ee0ccdf531564880a059f65cfb61cf2e96349e7ecd22ffc11b1fabf400650e",
         "name": "Legendary Lamordian Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118673,10 +118570,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "back_prefix_source": "02dd84003920e852aa1a17db4dacd1ad6de1b23ec19479a281f37bccfffa9584",
         "name": "Legendary Lamordian Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -135457,9 +135351,7 @@
                 "value": "81"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "db63b4f169b6390651ecb9f17f3ad4f0e03dce744f73be8aca15e822735c4a29",
         "name": "Legendary Stitched Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -135485,9 +135377,7 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "40d7b8874a055ee8c9edcac36775ea6685676c6c51e83dfbdd9f6581bf8f705d",
         "name": "Legendary Stitched Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -135513,9 +135403,7 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "3183198838904516bc3bcf8769c86f610a85e8abe43883fe2785866be4f3a730",
         "name": "Legendary Stitched Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -135536,9 +135424,7 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "03cf9bf8aa0f20e28b86b3a479332a960014d8180bf260e24997ef35657c66bc",
         "name": "Legendary Stitched Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -147914,7 +147800,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Magewright%27s_Cloak"
+        "url_source": "wiki_receipt_path:04ca22fe6b9e55e000db3d3a72def50679d7593b68621adb3a4791a23f8749ab"
     },
     {
         "affixes": [
@@ -149404,7 +149290,7 @@
         "name": "Mantle of the Deep",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mantle_of_the_Deep"
+        "url_source": "wiki_receipt_path:d1fd47efa99ae7556848ec5fd302378842b1daaa3e160160466cd7aed959029c"
     },
     {
         "affixes": [
@@ -151629,7 +151515,7 @@
         "name": "Mindcleaver's Mantle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mindcleaver%27s_Mantle"
+        "url_source": "wiki_receipt_path:76971c2e9f072f5c81affa0f359275f26f6306da3ae12b12195cc60c03e443ca"
     },
     {
         "affixes": [
@@ -152253,7 +152139,7 @@
         "name": "Mist-touched Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mist-touched_Cloak"
+        "url_source": "wiki_receipt_path:d30ac0ccb173081f0ab5d528724d3c1a64180ee66cf4bd49a514ad17fafbd790"
     },
     {
         "affixes": [
@@ -152304,7 +152190,7 @@
         "name": "Mithral Cloak of the Bear",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mithral_Cloak_of_the_Bear"
+        "url_source": "wiki_receipt_path:65dcdd5c9dcc2d14ca55898f779758ed44418e91d60d63a239dc89187fc05c87"
     },
     {
         "affixes": [
@@ -152332,7 +152218,7 @@
         "name": "Mithral Cloak of the Dragon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mithral_Cloak_of_the_Dragon"
+        "url_source": "wiki_receipt_path:f563a64146174412a06d2a1ceedd5867b44b2e4af17ff50ec3b0b58ca8eaaa91"
     },
     {
         "affixes": [
@@ -152360,7 +152246,7 @@
         "name": "Mithral Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mithral_Cloak_of_the_Wolf"
+        "url_source": "wiki_receipt_path:3140249cd93e2ea5a1cea6f7845dc311e7594380a08639769bee6dc86adeef12"
     },
     {
         "affixes": [
@@ -163572,7 +163458,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Phiarlan_Mirror_Cloak"
+        "url_source": "wiki_receipt_path:9b100a896fa72c400460b060e78fea7a66333b9e91815776b731dc05f771d635"
     },
     {
         "affixes": [
@@ -167898,7 +167784,7 @@
         "name": "Razorclaw's Mantle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Razorclaw%27s_Mantle"
+        "url_source": "wiki_receipt_path:426da5eee97839a8ff931dd8688df7aafc6a6719ddf868523c787aa1b43388e9"
     },
     {
         "affixes": [
@@ -174332,7 +174218,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Mantle_(level_19)"
+        "url_source": "wiki_receipt_path:efdfd6e5d49b8e8357d9fdda20044f4b3ed437cda9cb1d1c2b3356d59675ae52"
     },
     {
         "affixes": [
@@ -174351,7 +174237,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Mantle_(level_27)"
+        "url_source": "wiki_receipt_path:0302618b055b7a38316c152a9d51f8aba2dbe56addf3628ef7d887c71b7edb7f"
     },
     {
         "affixes": [
@@ -176670,7 +176556,7 @@
         "name": "Scoundrel's Half-Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scoundrel%27s_Half-Cloak"
+        "url_source": "wiki_receipt_path:518a5bd2a8bb1a511d3cd9d5772a9059eb83d8c90398a4601bfc392ce9390dcb"
     },
     {
         "affixes": [
@@ -176893,7 +176779,7 @@
         "name": "Scurvy's Wrap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scurvy%27s_Wrap"
+        "url_source": "wiki_receipt_path:5ad2a124ae0a9d928341146506c5672e98072691d83eb9fa4adf3a6eee6d5a66"
     },
     {
         "affixes": [
@@ -184965,7 +184851,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Cloak_(level_19)"
+        "url_source": "wiki_receipt_path:10e986d55d81c94e56cfcf840cd39f5998276d91036a2c7530dd4c7173edf819"
     },
     {
         "affixes": [
@@ -184984,7 +184870,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Cloak_(level_25)"
+        "url_source": "wiki_receipt_path:cb9b1d9f121d67b5386bfa73b4eb7937c5bd50295b3829397980cb7815279664"
     },
     {
         "affixes": [
@@ -190865,9 +190751,7 @@
                 "value": "40"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "feabdb59a15c81195afa2bee54c59517377393f315194b7a6c3f0adb1d299b26",
         "name": "Stitched Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -190893,9 +190777,7 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "627172300c069aee05f48873cd7a09b19f65bcc88e1e995691c027d3092822a1",
         "name": "Stitched Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -190921,9 +190803,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "dff0105124ad7157cefcb0c01d1e907c84acfe657e2a89b0e02b5517c5ff6eb4",
         "name": "Stitched Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -190944,9 +190824,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "back_prefix_source": "6eb50b7bb264edbbdb26775f27ec926d35583afac0b523f2373e3d625785e474",
         "name": "Stitched Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -191691,7 +191569,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stormreaver%27s_Napkin"
+        "url_source": "wiki_receipt_path:4a8cdafefc8a5f90e2719e81e1e9ead8c6728d2a3c4bfd94841820376e5f7a3b"
     },
     {
         "affixes": [
@@ -191720,7 +191598,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stormreaver%27s_Tablecloth"
+        "url_source": "wiki_receipt_path:a67328eeadd4f2c4ab9f54a4f7b1b1c5d2d32325965258c922aa3820b0eb5836"
     },
     {
         "affixes": [
@@ -197450,12 +197328,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
+        "back_prefix_source": "6ff4f00cd0554c9c065ace9374b6d33146e85bf4f027d10fb0f104826de4accc",
         "name": "The Deathly Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -201234,9 +201107,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
+        "back_prefix_source": "b9755be12ee38944f6a341542bb9b6a4002fcae02cd6692666e98ac05d338177",
         "name": "The Queen of Rot",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -205736,7 +205607,7 @@
         "name": "Trailblazer's Tattered Scarf",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Trailblazer%27s_Tattered_Scarf"
+        "url_source": "wiki_receipt_path:2797e9fe729bcf1d361dfc95a212117303ee74574e5318cc87f8f89e08cf9285"
     },
     {
         "affixes": [
@@ -211547,7 +211418,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Witchdoctor%27s_Mantle"
+        "url_source": "wiki_receipt_path:284689f12766503e877357b173b2bdc6cfa8a4b6ed748553e1102e012ca8a272"
     },
     {
         "affixes": [
@@ -212327,7 +212198,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wretched_Twilight"
+        "url_source": "wiki_receipt_path:2b8ff1baa2db5b0649e59b2ae10d374f1ff7dc207505bb319a4d2fd600a07d0b"
     },
     {
         "affixes": [

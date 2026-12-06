@@ -9,6 +9,7 @@ from urllib.parse import unquote
 def host_prefixes(directory, table="trinket"):
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
+        "back": ("Back items", 206371, "Cloak"),
         "finger": ("Finger items", 650636, "Ring"),
     }[table]
     melancholy = ("Melancholic", "Dolorous", "Miserable", "Woeful")
@@ -22,7 +23,7 @@ def host_prefixes(directory, table="trinket"):
     artifact_slots = ("Scale", "Fang", "Claw", "Horn")
     artifact_lines = tuple(f"Isle of Dread: {s} Slot (Accessory): Empty" for s in artifact_slots)
     menus[artifact_lines] = tuple(f"{s} (Accessory) (artifact)" for s in sorted(artifact_slots))
-    for pool in ("Ability Score", "Spell Focus", "Insightful Ability Score", "Healing Amplification"):
+    for pool in ("Ability Score", "Spell Focus", "Insightful Ability Score", "Healing Amplification", "Quality Ability Score"):
         labels = (f"Nearly Complete: {pool}",)
         menus[labels] = labels
 
