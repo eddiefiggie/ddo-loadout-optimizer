@@ -7562,11 +7562,6 @@
     {
         "affixes": [
             {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "8"
-            },
-            {
                 "name": "Way of the Sun Soul",
                 "type": "Bool",
                 "value": 1
@@ -7577,7 +7572,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:289bbdf5191cb30fe8f5fb6f3024c05e9260deed99428099389e8bf0c1074c14",
         "reward_pack_source": "474afc3a5f076985289c82fa095d4fa70546e8560a1d24a04e14ad623035c718",
-        "affix_carrier_source": "partial:lines:0ef9c77bae503d05e11cb3ae5364f11f61c976be23f9ffdd0eb8fd68057e34c3"
+        "affix_carrier_source": "partial:lines:9181c7b4f806a6f5510d290ad21970d35c307a2380f5a5df44ae4ea56015a650"
     },
     {
         "affixes": [],
@@ -90853,11 +90848,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Resistance",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "25"
@@ -90874,7 +90864,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9b16af395cdcf34e78776effbdc48d38edd25aa1484fada642d6809ae16c35bb",
-        "affix_carrier_source": "partial:lines:f0b7f5c153e50e53f197faa3deef849d9e18c0c3b58921909d8399fb1812296f"
+        "affix_carrier_source": "partial:lines:9c8bef1520c3709e34ac9b384973acae467dd71b15b9a1a6d62e5e27c8405c8a"
     },
     {
         "affixes": [

@@ -332,6 +332,22 @@ def _verify_rune_coordinates(row):
     return printed
 
 
+# Exact legacy spellings. Electric Resistance 697608 and Inherent bonus
+# 619637 document the U14 conversion. Parrying 682746 documents rank VIII.
+def _legacy_category_grant(row, source, position, grant):
+    identity = tuple(row[key] for key in (
+        "name", "url", "ml", "type", "slot", "category_revision", "item_revision"))
+    occurrence = (identity, source, position, row["lines"][source], tuple(grant))
+    return occurrence in (
+        (("St. Mu'Ray's Fire", "/page/Item:St._Mu%27Ray%27s_Fire", 24,
+          "Rune Arms", "Offhand", 622595, 699676), 4, 1,
+         "Inherent Electric Resistance - 10", ("Electric Resistance", "Insight", 10)),
+        (("Bracers of the Sun Soul", "/page/Item:Bracers_of_the_Sun_Soul", 20,
+          "Wrist items", "Bracers", 206369, 628741), 2, 2,
+         "Parrying VIII", ("Parrying", "Insight", 8)),
+    )
+
+
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
     revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369,
@@ -362,7 +378,8 @@ def ordered_numeric_carrier(item, receipt, row):
             raise ValueError(f"{name}: numeric position out of range")
         stat, bonus, value = grants[i]
         if (lines.count(lines[source]) != 1 or sum(g[0] == stat for g in grants) != 1
-                or any(a.get("name") == stat for a in tail) or not printed_numeric_matches(lines[source], grants[i])):
+                or any(a.get("name") == stat for a in tail) or not (printed_numeric_matches(lines[source], grants[i])
+                        or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     first_token = None

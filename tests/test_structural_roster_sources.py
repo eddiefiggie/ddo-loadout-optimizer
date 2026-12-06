@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5104
+    assert sum(len(r["affixes"]) for r in rows) == 5102
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 198 and sum(len(row["positions"]) for row in hosts.values()) == 497
+    assert len(hosts) == 198 and sum(len(row["positions"]) for row in hosts.values()) == 499
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1783,10 +1783,9 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
     rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
-    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 94
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 95
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
-    for name, held in (("St. Mu'Ray's Fire", [1]), ("The Unspeakable Maw", [1])):
-        assert not set(held).intersection(hosts[name]["positions"])
+    assert 1 not in hosts["The Unspeakable Maw"]["positions"]
     name = "Glass Cannon"
     row = hosts[name]
     item = raw[name]
@@ -1816,7 +1815,7 @@ def test_neck_wrist_literal_qualifiers_units_and_held_ranks():
     assert not matches("Fortification +40%", ["Fortification", "Quality", 40])
     assert not matches("Quality Fortification +40", ["Fortification", "Quality", 40])
     rows = carriers.ordered_numeric_hosts()
-    assert rows["Bracers of the Sun Soul"]["positions"] == [0, 1]
+    assert rows["Bracers of the Sun Soul"]["positions"] == [0, 1, 2]
     assert 1 not in rows["Brightlord, the Sigil of the Flame"]["positions"]
     assert "Epic Jidz-Tet'ka" not in rows
 
@@ -1832,7 +1831,7 @@ def test_direct_siren_and_st_muray_receipts_preserve_channel_and_rank():
         assert carriers.printed_numeric_matches(line, ["Sonic Spell Power", "Insight", value])
         assert not carriers.printed_numeric_matches(line, ["Sonic Spell Power", "Equipment", value])
     row = rows["St. Mu'Ray's Fire"]
-    assert row["item_revision"] == 699676 and list(zip(row["positions"], row["printed_positions"])) == [(0, 3), (2, 5)]
+    assert row["item_revision"] == 699676 and list(zip(row["positions"], row["printed_positions"])) == [(0, 3), (1, 4), (2, 5)]
     assert not carriers.printed_numeric_matches(row["lines"][5], ["Spell Lore", "Equipment", 18])
     assert not carriers.printed_numeric_matches("Insightful Spell Lore II", ["Spell Lore", "Insight", 2])
 
@@ -1847,3 +1846,24 @@ def test_orb_and_accessory_literal_positions_and_qualifiers():
     assert not carriers.printed_numeric_matches("Competence Healing Amplification +18",
                                                ["Healing Amplification", "Equipment", 18])
     assert not carriers.printed_numeric_matches("Linguistics 15", ["Linguistics", "Untyped", 15])
+
+
+def test_legacy_category_grants_require_exact_identity_spelling_and_coordinates():
+    from src import wiki_affix_carriers as c
+    for name, printed, exported, grant, changed in (
+        ("St. Mu'Ray's Fire", 4, 1, ["Electric Resistance", "Insight", 10],
+         ["Insightful Electric Resistance - 10", "Inherent Electric Resistance - 5"]),
+        ("Bracers of the Sun Soul", 2, 2, ["Parrying", "Insight", 8], ["Parrying VII"]),
+    ):
+        row = c.ordered_numeric_hosts()[name]
+        assert c._legacy_category_grant(row, printed, exported, grant)
+        for key in ("name", "url", "ml", "type", "slot", "item_revision", "category_revision"):
+            assert not c._legacy_category_grant(dict(row, **{key: None}), printed, exported, grant)
+        for line in changed:
+            lines = row["lines"].copy()
+            lines[printed] = line
+            assert not c._legacy_category_grant(dict(row, lines=lines), printed, exported, grant)
+        assert not c._legacy_category_grant(row, printed, exported + 1, grant)
+        assert not c._legacy_category_grant(row, printed - 1, exported, grant)
+        assert not c._legacy_category_grant(row, printed, exported, [grant[0], "Equipment", grant[2]])
+        assert not c._legacy_category_grant(row, printed, exported, [*grant[:2], grant[2] + 1])
