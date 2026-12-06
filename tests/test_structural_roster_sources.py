@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5370
+    assert sum(len(r["affixes"]) for r in rows) == 5279
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 93 and sum(len(row["positions"]) for row in hosts.values()) == 231
+    assert len(hosts) == 128 and sum(len(row["positions"]) for row in hosts.values()) == 322
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1751,7 +1751,6 @@ def test_finger_numeric_positions_require_printed_level_unit_and_revision():
     owned = [row for row in rows.values() if row["type"] == "Finger items"]
     assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 50
     assert all(name not in rows for name in ("Deathwarden", "Clouded Dreams"))
-    assert all(row["type"] != "Rune Arms" for row in rows.values())
     items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     grants = json.loads(carriers.SHARD.read_text())["records"]
     for name, changes in (
@@ -1776,3 +1775,36 @@ def test_back_and_club_numeric_literals_keep_unit_bucket_and_ordinal():
     assert "Silver Dragonscale Capelet" not in rows
     assert "Cloak of the Mimic (level 28)" not in rows
     assert rows["Capelet of Cuisine"]["positions"] == [0, 1]
+
+
+def test_rune_numeric_coordinates_require_independent_structural_receipts():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as carriers
+    hosts = carriers.ordered_numeric_hosts()
+    rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 91
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, held in (("Prototype I: Siren Test", [0]), ("Legendary Prototype I: Siren Test", [0]),
+                       ("St. Mu'Ray's Fire", [1, 2]), ("The Unspeakable Maw", [1])):
+        assert not set(held).intersection(hosts[name]["positions"])
+    name = "Glass Cannon"
+    row = hosts[name]
+    item = raw[name]
+    receipt = json.loads(carriers.SHARD.read_text())["records"][name]
+    raises = TestCase().assertRaises
+    for index, changed in enumerate((["Maximum Charge Tier", "IV"],
+                                     ["Rune Arm Imbue", "Fire V, Bludgeon V"], "Force Shot")):
+        lines = list(row["lines"])
+        lines[index] = changed
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(item, receipt, dict(row, lines=lines))
+    for change in ({"category_revision": 0}, {"item_revision": 1}, {"ml": 23}, {"url": "/page/Item:Other"},
+                   {"slot": "Weapon"}, {"type": "Clubs"}, {"positions": [0, 0]}, {"positions": [1]},
+                   {"printed_positions": [2, 3, 4]}):
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(item, receipt, dict(row, **change))
+    with raises(ValueError):
+        carriers.ordered_numeric_carrier(dict(item, affixes=[{"name": "Intelligence"}]), receipt, row)
+    with patch.object(carriers, "_rune_rows", return_value={}), raises(ValueError):
+        carriers.ordered_numeric_carrier(item, receipt, row)

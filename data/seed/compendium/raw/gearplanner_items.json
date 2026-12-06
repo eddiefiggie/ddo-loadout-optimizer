@@ -13424,16 +13424,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "52"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
@@ -13443,20 +13433,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:656ca0b8d7d33e174da555d12b9c21214d63f55254bf8a3181c83275fcf2b146"
+        "url_source": "wiki_receipt_path:656ca0b8d7d33e174da555d12b9c21214d63f55254bf8a3181c83275fcf2b146",
+        "affix_carrier_source": "partial:lines:32414ba3f0e18469117df94acbbd2468f24007e8d36b2986414dd504ddf01820"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "56"
-            },
             {
                 "name": "Armor Class",
                 "type": "Primal Natural",
@@ -13467,20 +13448,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e3606ba747f99000bc668d45f4e18916a291bce8959e92687a6d5336ff37cd6d"
+        "url_source": "wiki_receipt_path:e3606ba747f99000bc668d45f4e18916a291bce8959e92687a6d5336ff37cd6d",
+        "affix_carrier_source": "partial:lines:b7db6288789e53720569c90dc2aee5a3da39c474ba9a4b447b195d9101e370c7"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "56"
-            },
             {
                 "name": "Armor Class",
                 "type": "Primal Natural",
@@ -13491,20 +13463,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3db7484a7e943e5e13257ebdc98ce4cbdc6e384f778deb8a737ad93610429b5f"
+        "url_source": "wiki_receipt_path:3db7484a7e943e5e13257ebdc98ce4cbdc6e384f778deb8a737ad93610429b5f",
+        "affix_carrier_source": "partial:lines:7c032f4d450412a79bd6a5ca87274f9086f6dc2e1382b85324aff55d640394de"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "102"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "68"
-            },
             {
                 "name": "Armor Class",
                 "type": "Primal Natural",
@@ -13520,20 +13483,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bb6a5456a738b26e7e3895161498e190c5de1329339e2e3bb60a8a7dfab0ec62"
+        "url_source": "wiki_receipt_path:bb6a5456a738b26e7e3895161498e190c5de1329339e2e3bb60a8a7dfab0ec62",
+        "affix_carrier_source": "partial:lines:b44c9ad6c72246e41e0bf91a726a2bd46d5ecb251991d14b126c59ea9afb30a5"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "72"
-            },
             {
                 "name": "Armor Class",
                 "type": "Primal Natural",
@@ -13549,20 +13503,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:29485bc161954725837842dbe4764e4691573c7f328d6579d2509912d3ad49e9"
+        "url_source": "wiki_receipt_path:29485bc161954725837842dbe4764e4691573c7f328d6579d2509912d3ad49e9",
+        "affix_carrier_source": "partial:lines:7d15fc78f0729ab1973e248c5c40a6dad2a26cc589894532cc553390c7051ed2"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "76"
-            },
             {
                 "name": "Armor Class",
                 "type": "Primal Natural",
@@ -13578,7 +13523,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8fce5eef7a72be140edd5257b74a510dd91f33b04b65e523dd816e27d42c9eb2"
+        "url_source": "wiki_receipt_path:8fce5eef7a72be140edd5257b74a510dd91f33b04b65e523dd816e27d42c9eb2",
+        "affix_carrier_source": "partial:lines:ba795490302c19d7ef08e520b96f51eeaa23ec53a73cf7613165c43aafe3800c"
     },
     {
         "affixes": [],
@@ -21347,21 +21293,6 @@
     {
         "affixes": [
             {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "56"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "5"
@@ -21371,7 +21302,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bd710a906e7c739ececab6e54a4d258a2928fc644f4aa9b01f8b7919c12b9a1a"
+        "url_source": "wiki_socket_path:bd710a906e7c739ececab6e54a4d258a2928fc644f4aa9b01f8b7919c12b9a1a",
+        "affix_carrier_source": "partial:lines:0de9897973942ed33f9243fb98acfa456d6338ccc5c8f336afc5a978c3193a9e"
     },
     {
         "affixes": [
@@ -36369,21 +36301,6 @@
     {
         "affixes": [
             {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "125"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "18"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Fortification",
                 "type": "Penalty",
                 "value": "-25"
@@ -36393,7 +36310,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:69a59574b6ae3d4d7c19f0999315684b418d7a41a69d1e186bca0217c1b16b8e"
+        "url_source": "wiki_socket_path:69a59574b6ae3d4d7c19f0999315684b418d7a41a69d1e186bca0217c1b16b8e",
+        "affix_carrier_source": "partial:lines:ffc6070708ce73c50bf893bd5f960398b280d80503095941f7fbc4ecd725a806"
     },
     {
         "affixes": [],
@@ -52850,21 +52768,6 @@
     {
         "affixes": [
             {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "156"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "30"
@@ -52874,7 +52777,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6114c8d10d3f88cf6b268120abe753d003406d091ab5173a827f51a6f18bd4ac"
+        "url_source": "wiki_socket_path:6114c8d10d3f88cf6b268120abe753d003406d091ab5173a827f51a6f18bd4ac",
+        "affix_carrier_source": "partial:lines:7f1a9d4e853cca36a4fca9e6eef6756963b1fae6058ccad577889378722f2646"
     },
     {
         "affixes": [],
@@ -59029,16 +58933,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "102"
-            },
-            {
                 "name": "Sovereign Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -59053,7 +58947,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:efa9b87d18093fda5bdffdf634c3e639429e5bd3651abd76cc3505331ba4cb5c"
     },
     {
         "affixes": [
@@ -61405,16 +61300,6 @@
                 "value": "76"
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -61425,25 +61310,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:a5803542f4301d83d878bc6bd47730cc616ec0a1426a922f6663a3f3d9f4d455"
     },
     {
         "affixes": [
-            {
-                "name": "Cold Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -61455,25 +61326,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:8a001230c9c0954cd6e4c26222ddd4e5acae939dc904f8c9dd84880eac1a1751"
     },
     {
         "affixes": [
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -61485,25 +61342,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:aea89468b0187581da69354efed6adea03c21ef55258de4d358dccd2116081c4"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -61515,25 +61358,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:c640a86e705cfd9567f99ceaaaf1768bc393e23c0959f6a96676ecf4d2f39fd5"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -61545,25 +61374,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:442b68f34873cd00d32871bb8a8a443b25353ad4cef95a371ba3b85959e271a8"
     },
     {
         "affixes": [
-            {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -61575,25 +61390,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:5457946f373563ca5bd70276ee952e811be95e827852a3c97116709d1ae31651"
     },
     {
         "affixes": [
-            {
-                "name": "Radiance",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -61605,7 +61406,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:f842d0f34ac6e1090689977c3be03940468ac12d6fe647c87a9d126c9f8f3422"
     },
     {
         "affixes": [
@@ -61645,21 +61447,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
                 "name": "Occasional Overcooling",
                 "type": "Bool",
                 "value": 1
@@ -61669,7 +61456,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:93211f2de4ff7407eea59d086af0060bf42ce8e4e220e659a03ec95eeed5eb90"
     },
     {
         "affixes": [],
@@ -62902,21 +62690,6 @@
     {
         "affixes": [
             {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "78"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "30"
@@ -62928,25 +62701,11 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a97ffe074c9c6e375896b56e0a1285521a09da75dee82f63e1349083a76f385f"
+        "url_source": "wiki_socket_path:a97ffe074c9c6e375896b56e0a1285521a09da75dee82f63e1349083a76f385f",
+        "affix_carrier_source": "partial:lines:0593c0e97a66cb9fa3a9b93422f742d347555b4e696d0bde65e2e75991c09e8c"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "78"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "11"
-            },
             {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
@@ -62958,7 +62717,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:03ed6790c0780d8c64ae4267ea6708377c53af2be0734b8642cccd38dc008fb0"
+        "url_source": "wiki_socket_path:03ed6790c0780d8c64ae4267ea6708377c53af2be0734b8642cccd38dc008fb0",
+        "affix_carrier_source": "partial:lines:8cafecee646166f760e779d0c71016fe83b5ac220abb4dcff1401e07b3c7a0cb"
     },
     {
         "affixes": [
@@ -80036,16 +79796,6 @@
                 "value": "52"
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -80056,25 +79806,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:7c59ea74b2406573af3d709118d296d6dd6906866bfb2864b94e4fd8d741d50f"
     },
     {
         "affixes": [
-            {
-                "name": "Cold Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -80086,25 +79822,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:394d8255dbcdfb9be57861e2874f3439bb63c29bc35d4e743b9b8b3271df5c03"
     },
     {
         "affixes": [
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -80116,25 +79838,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:e4cbe5799666579698a206b710623ae5bc8b2a1a79db6d702c6f7c514aa9a524"
     },
     {
         "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -80146,25 +79854,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:e2068813819b5e21ea7c37e9609e05cd93d601fe7265a9fe971fbcf8aa225b27"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -80176,25 +79870,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:75ce84d2540f633d308417a85cfcf3821e434e9a333a1d263a40d08452eb0325"
     },
     {
         "affixes": [
-            {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -80206,25 +79886,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:01ffed34d34b8500812a24b6f84c339dcd3c10f5e63059a3ec453fb01a931dd8"
     },
     {
         "affixes": [
-            {
-                "name": "Radiance",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -80236,7 +79902,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:55fcfba4cc065882e80ef2c1a0d39337fdf4dde7a2b6c7cfa83dd6efc30c131f"
     },
     {
         "affixes": [],
@@ -80467,21 +80134,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "7"
-            },
-            {
                 "name": "Occasional Overcooling",
                 "type": "Bool",
                 "value": 1
@@ -80491,7 +80143,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c1a471c3904ea57fc22b71792f1c54b16bb82643b17c7d4267414a446746d609"
+        "url_source": "wiki_socket_path:c1a471c3904ea57fc22b71792f1c54b16bb82643b17c7d4267414a446746d609",
+        "affix_carrier_source": "partial:lines:23ad0cfab1ba2b7ade1a580e00799b35b10b4834f0d1eb758cf4301aba036ae3"
     },
     {
         "affixes": [],
@@ -84320,21 +83973,6 @@
     {
         "affixes": [
             {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "43"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "13"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "20"
@@ -84346,25 +83984,11 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a2757e2689478fb55ded7d2d0e7a8bdefa6935628ca1d6befb6e02964021c3fa"
+        "url_source": "wiki_socket_path:a2757e2689478fb55ded7d2d0e7a8bdefa6935628ca1d6befb6e02964021c3fa",
+        "affix_carrier_source": "partial:lines:a678f55c7b7fd39b33ed3541f35b63e81cfb657cdf5c968d0d52a2024a5bcea0"
     },
     {
         "affixes": [
-            {
-                "name": "Acid Spell Power",
-                "type": "Insight",
-                "value": "43"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "13"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
@@ -84376,7 +84000,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7508643d1f265aa1762132e11fd3236123e87eba328df0ec679e5f59989415e5"
+        "url_source": "wiki_socket_path:7508643d1f265aa1762132e11fd3236123e87eba328df0ec679e5f59989415e5",
+        "affix_carrier_source": "partial:lines:7750cc1efd2dc91a3ce970da2b6e80f10400f779bb68fe4fb571ee972b731a1d"
     },
     {
         "affixes": [],
@@ -89546,21 +89171,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "39"
-            },
-            {
                 "name": "Legendary Ice Shards Guard",
                 "type": "Bool",
                 "value": 1
@@ -89571,7 +89181,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:d514d69ef23b8725e1d3d4ac9297bd247af3f068c5fd15a1aeaec9a4db0ddd63"
     },
     {
         "affixes": [],
@@ -91914,11 +91525,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
                 "name": "Electric Resistance",
                 "type": "Insight",
                 "value": "10"
@@ -91944,7 +91550,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9b16af395cdcf34e78776effbdc48d38edd25aa1484fada642d6809ae16c35bb"
+        "url_source": "wiki_socket_path:9b16af395cdcf34e78776effbdc48d38edd25aa1484fada642d6809ae16c35bb",
+        "affix_carrier_source": "partial:lines:2154a933a1683f0800de75e97a3df538795c3c5a6acc7c2d8f966d912e547c47"
     },
     {
         "affixes": [
@@ -96486,16 +96093,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "94"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "8"
@@ -96506,7 +96103,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:66f90d84d2f4a87d93d1e29434f6566d1df993c8197322b4286c9cc12be6b1e5"
+        "url_source": "wiki_socket_path:66f90d84d2f4a87d93d1e29434f6566d1df993c8197322b4286c9cc12be6b1e5",
+        "affix_carrier_source": "partial:lines:8b96cae8e8133253ffbc4e2b07cadb47b21bf2534c1c2799eaf5317986c2d4e8"
     },
     {
         "affixes": [],
@@ -97392,16 +96990,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "13"
@@ -97412,7 +97000,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d050b08172284a4ed937c54fd71a22d2a4cb076ef2f93411e9fa7a6aa08c2f3d"
+        "url_source": "wiki_socket_path:d050b08172284a4ed937c54fd71a22d2a4cb076ef2f93411e9fa7a6aa08c2f3d",
+        "affix_carrier_source": "partial:lines:a08de4fbfccd699c581ce2f1c3e4b8d21b18357032d12e1fe5bc78debf68aa49"
     },
     {
         "affixes": [],
@@ -98794,19 +98383,9 @@
     {
         "affixes": [
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "25"
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Insight",
-                "value": "7"
             },
             {
                 "name": "Rune Arm Charge Rate",
@@ -98824,7 +98403,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4e2abfb43b0a940c4cb5244ccb29aafe8312b7ea13e11ba877306171394374e3"
+        "url_source": "wiki_socket_path:4e2abfb43b0a940c4cb5244ccb29aafe8312b7ea13e11ba877306171394374e3",
+        "affix_carrier_source": "partial:lines:b66f33e90f175e0ad50c25de9e0252d62f26ca5e63a7e973a422e07b9faba893"
     },
     {
         "affixes": [

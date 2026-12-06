@@ -274,9 +274,46 @@ def ordered_numeric_hosts():
     return _records(path, path.stat().st_mtime_ns)
 
 
+@lru_cache(maxsize=2)
+def _rune_rows(path, timestamp, key):
+    with path.open(newline="") as stream:
+        records = list(csv.DictReader(stream))
+    indexed = {record[key]: record for record in records}
+    if len(indexed) != len(records):
+        raise ValueError(f"Duplicate rune-arm host in {path.name}")
+    return indexed
+
+
+def _verify_rune_coordinates(row):
+    def evidence(filename, key):
+        path = SHARD.with_name(filename)
+        return _rune_rows(path, path.stat().st_mtime_ns, key).get(row["url"])
+
+    tier = evidence("rune_arm_charge_tiers.csv", "path")
+    fixed = evidence("fixed_rune_arm_grants.csv", "item_path")
+    if not tier or not fixed:
+        raise ValueError("Missing structural rune-arm receipt")
+    ranks = {"1": "I", "2": "II", "3": "III", "4": "IV", "5": "V"}
+    if (fixed["catalog_name"] != row["name"] or fixed["slot"] != row["slot"]
+            or row["slot"] != "Offhand" or row["ml"] != int(fixed["ml"])
+            or row["ml"] != int(tier["minimum_level"]) or row["item_revision"] != int(fixed["item_revision"])
+            or [tier["legacy_affix_index"], fixed["imbue_position"], fixed["blast_position"]] != ["0", "0", "1"]
+            or tier["maximum_charge_tier"] not in ranks):
+        raise ValueError("Changed rune-arm structural identity or placement")
+    prefix = [["Maximum Charge Tier", ranks[tier["maximum_charge_tier"]]],
+              ["Rune Arm Imbue", fixed["imbue"]], fixed["blast"]]
+    if row["lines"][:3] != prefix:
+        raise ValueError("Changed printed rune-arm tier, imbue or shot")
+    printed = row.get("printed_positions")
+    if (not isinstance(printed, list) or any(type(i) is not int for i in printed)
+            or printed != [3 + i for i in row["positions"]]):
+        raise ValueError("Changed printed or exported rune-arm coordinate")
+    return printed
+
+
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
-    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371}
+    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595}
     if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
     if row["type"] == "Finger items":
@@ -297,12 +334,13 @@ def ordered_numeric_carrier(item, receipt, row):
     first = category_enhancement_hosts().get(name)
     offset = int(first is not None)
     output = list(tail)
-    for i in positions:
-        if type(i) is not int or not offset <= i < min(len(lines), len(grants)) or i-offset > len(output):
+    printed = _verify_rune_coordinates(row) if row["type"] == "Rune Arms" else positions
+    for i, source in zip(positions, printed, strict=True):
+        if type(i) is not int or not offset <= i < len(grants) or source >= len(lines) or i-offset > len(output):
             raise ValueError(f"{name}: numeric position out of range")
         stat, bonus, value = grants[i]
-        if (lines.count(lines[i]) != 1 or sum(g[0] == stat for g in grants) != 1
-                or any(a.get("name") == stat for a in tail) or not printed_numeric_matches(lines[i], grants[i])):
+        if (lines.count(lines[source]) != 1 or sum(g[0] == stat for g in grants) != 1
+                or any(a.get("name") == stat for a in tail) or not printed_numeric_matches(lines[source], grants[i])):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     first_token = None
