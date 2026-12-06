@@ -626,6 +626,283 @@
         ]
       ],
       "effect_revision": 682735
+    },
+    "Adherent's Pendant": {
+      "name": "Adherent's Pendant",
+      "url": "/page/Item:Adherent%27s_Pendant",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 628161,
+      "lines": [
+        "Required Class: Paladin (UMD: 0)",
+        "Healing Lore +12%",
+        "Devotion +80",
+        "Wizardry +121"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Adherent's Pendant": {
+      "name": "Epic Adherent's Pendant",
+      "url": "/page/Item:Epic_Adherent%27s_Pendant",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629817,
+      "lines": [
+        "Required Class: Paladin (UMD: 16)",
+        "Healing Lore +16%",
+        "Devotion +111",
+        "Wizardry +195"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Conduit of the Soul": {
+      "name": "Conduit of the Soul",
+      "url": "/page/Item:Conduit_of_the_Soul",
+      "ml": 15,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629110,
+      "lines": [
+        "Lesser Divine Augmentation IX",
+        "Wizardry +154",
+        "Healing Lore +14%",
+        "Quality Devotion +23"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Conduit of the Soul": {
+      "name": "Legendary Conduit of the Soul",
+      "url": "/page/Item:Legendary_Conduit_of_the_Soul",
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 631977,
+      "lines": [
+        "Divine Augmentation IX",
+        "Wizardry +269",
+        "Healing Lore +21%",
+        "Quality Devotion +35"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Elder's Focus": {
+      "name": "Elder's Focus",
+      "url": "/page/Item:Elder%27s_Focus",
+      "ml": 7,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629716,
+      "lines": [
+        "Efficient Metamagic - Extend I",
+        "Spellcraft +10",
+        "Wizardry +60"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Chains of Yeenoghu": {
+      "name": "Chains of Yeenoghu",
+      "url": "/page/Item:Chains_of_Yeenoghu",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 699244,
+      "lines": [
+        "Quality Accuracy +2",
+        "Blood Rage",
+        "Incite +62"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Chains of Yeenoghu": {
+      "name": "Legendary Chains of Yeenoghu",
+      "url": "/page/Item:Legendary_Chains_of_Yeenoghu",
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 700046,
+      "lines": [
+        "Quality Accuracy +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Locus of Vol": {
+      "name": "Epic Locus of Vol",
+      "url": "/page/Item:Epic_Locus_of_Vol",
+      "ml": 27,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 693990,
+      "lines": [
+        "Taint of Evil",
+        "Fearsome",
+        "Blood Rage",
+        "Manslayer",
+        "Vitality +40",
+        "Intimidate +20"
+      ],
+      "coordinates": [
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Sign of Xoriat": {
+      "name": "Sign of Xoriat",
+      "url": "/page/Item:Sign_of_Xoriat",
+      "ml": 9,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 634749,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 20)",
+        "Shout — 3 Charges",
+        "Spot +10",
+        "Will Save -2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Vim and Vigor": {
+      "name": "Vim and Vigor",
+      "url": "/page/Item:Vim_and_Vigor",
+      "ml": 18,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 635721,
+      "lines": [
+        "Strength +7"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Vim and Vigor": {
+      "name": "Epic Vim and Vigor",
+      "url": "/page/Item:Epic_Vim_and_Vigor",
+      "ml": 26,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 630574,
+      "lines": [
+        "Strength +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
     }
   }
 }

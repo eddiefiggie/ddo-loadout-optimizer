@@ -775,16 +775,6 @@
                 "value": "0"
             },
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "80"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "121"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -795,7 +785,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:26444a270c144cb9bfdf983cc589bda6f64c976c11be807b65c197f4670a8823"
     },
     {
         "affixes": [],
@@ -10272,19 +10263,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "62"
             },
             {
                 "name": "False Life (%)",
@@ -10297,7 +10278,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:91b0b6f79824c37f2b24259eb176f35646540d27908fa7398d3bfcc24bb664de"
+        "url_source": "wiki_receipt_path:91b0b6f79824c37f2b24259eb176f35646540d27908fa7398d3bfcc24bb664de",
+        "affix_carrier_source": "partial:item:passive:48511394a2bcf0b1e0cce625dea425eefa65722e4dcdc6803f0a1fc817da239c"
     },
     {
         "affixes": [],
@@ -12513,21 +12495,6 @@
             {
                 "name": "Lesser Divine Augmentation",
                 "value": "9"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "154"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Quality",
-                "value": "23"
             }
         ],
         "name": "Conduit of the Soul",
@@ -12535,7 +12502,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2025b45c636902cda9b8dbe3268f5e9ecdde48bf5788770fe7f22b849aaf518c"
+        "url_source": "wiki_socket_path:2025b45c636902cda9b8dbe3268f5e9ecdde48bf5788770fe7f22b849aaf518c",
+        "affix_carrier_source": "partial:item:passive:08e5e9895cc45c3b1119ed7ae16e19e9cc96de2f597951fbab30a52176f5c737"
     },
     {
         "affixes": [],
@@ -20916,23 +20884,14 @@
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Spellcraft",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "60"
             }
         ],
         "name": "Elder's Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:eda39eba8c7a6ea847df5a6a1621d5b8ea8f97542371e1bdc7a345989064aa9a"
     },
     {
         "affixes": [],
@@ -22165,21 +22124,6 @@
                 "value": "16"
             },
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -22188,7 +22132,8 @@
         "name": "Epic Adherent's Pendant",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:6d205afd03e42696a2fa384e5c6554fd7e97e7b321d83f110eecb9333ed5484b"
     },
     {
         "affixes": [],
@@ -26264,23 +26209,14 @@
                 "name": "Manslayer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "40"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "name": "Epic Locus of Vol",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e976c8ea19a253495c9a9c1b4af16cdf50f29c5d56ea04f7c6cc1cd14e4d0bf4",
-        "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb"
+        "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb",
+        "affix_carrier_source": "partial:item:passive:8fd0032356cf0d69b82367d39cec14a940d9b3ecba371c77c97163f57bddabf2"
     },
     {
         "affixes": [],
@@ -29852,11 +29788,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -29872,7 +29803,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8d9f1536ad666ccc4d832f3187208be9465d47c1b9d001d4f65744bd07fed243"
     },
     {
         "affix_carrier_source": "769d1511279bbf325643c22ea44a25c4f2be1f065d0b5ecd797dca338be8bd80",
@@ -46929,11 +46861,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
@@ -46954,7 +46881,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b33adf9f0a4bc54b77680390bc5152843d6c9ff2041dc172873375d79a206458"
+        "url_source": "wiki_receipt_path:b33adf9f0a4bc54b77680390bc5152843d6c9ff2041dc172873375d79a206458",
+        "affix_carrier_source": "partial:item:passive:9b9df6b14e31b976dcff5d3dcea083bb4ec10cc1a9c5b783b0eedbd356b51196"
     },
     {
         "affixes": [],
@@ -47653,21 +47581,6 @@
                 "name": "Divine Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "269"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Quality",
-                "value": "35"
             }
         ],
         "name": "Legendary Conduit of the Soul",
@@ -47675,7 +47588,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3c148fb876859a3a4cc5c1cf0d8567c66c9e6a4aa6be3d4a165b447b6166e55b"
+        "url_source": "wiki_socket_path:3c148fb876859a3a4cc5c1cf0d8567c66c9e6a4aa6be3d4a165b447b6166e55b",
+        "affix_carrier_source": "partial:item:passive:cdc99aa241b3e7ee44ef691dbf96de68b6a04dc09b2fa77e4e73dfa5bf1a3d36"
     },
     {
         "affixes": [],
@@ -85971,23 +85885,14 @@
                 "name": "Shout clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Will Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Sign of Xoriat",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:05f290eb2bdb150c958b53d88d76e3ef558932a467cc6abd8a8de008a441838c"
+        "url_source": "wiki_socket_path:05f290eb2bdb150c958b53d88d76e3ef558932a467cc6abd8a8de008a441838c",
+        "affix_carrier_source": "partial:item:passive:bf28d8e2c193dbaff1284c4d9bdd60ecb787bfdedb5891509f013c384d862a49"
     },
     {
         "affixes": [],
@@ -98805,11 +98710,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -98825,7 +98725,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:719a2531ef85d132207b77d29981f06780a5e5d4a4616391b8c80402972a58ab"
     },
     {
         "affixes": [],

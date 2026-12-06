@@ -740,6 +740,7 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Healing Lore +12%": ("fixed_wards_lore", 628161, "Healing Lore", "12", "Equipment"),
     "Hallowed +10": ("fixed_wards_lore", 408649, "Hallowed", "10", "Enhancement"),
     "Insightful Assassinate +2": ("fixed_vorpal_insight", 508440, "Assassinate", "2", "Insight"),
     "Insightful Assassinate +8": ("fixed_vorpal_insight", 508440, "Assassinate", "8", "Insight"),
@@ -768,10 +769,25 @@ _ORB_SHIELDS = {
 _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25: 649311}
 
 
+# Literal preceding lines at these exact item revisions. Some historical
+# structural entries have no type field. Keep their original representation.
+_NECK_PREFIXES = {
+    ("Adherent's Pendant", 628161): {"Required Class: Paladin (UMD: 0)": ("Required Class: Paladin (UMD", None, "0")},
+    ("Epic Adherent's Pendant", 629817): {"Required Class: Paladin (UMD: 16)": ("Required Class: Paladin (UMD", None, "16")},
+    ("Sign of Xoriat", 634749): {"Required Trait: Chaotic (UMD: 20)": ("Required Trait: Chaotic (UMD", None, "20"),
+                                 "Shout — 3 Charges": ("Shout clicky", "Bool", 1)},
+    ("Conduit of the Soul", 629110): {"Lesser Divine Augmentation IX": ("Lesser Divine Augmentation", None, "9")},
+    ("Legendary Conduit of the Soul", 631977): {"Divine Augmentation IX": ("Divine Augmentation", "Untyped", "9")},
+    ("Elder's Focus", 629716): {"Efficient Metamagic - Extend I": ("Efficient Metamagic - Extend", "Enhancement", "1")},
+    ("Chains of Yeenoghu", 699244): {"Blood Rage": ("Blood Rage", "Bool", 1)},
+    ("Epic Locus of Vol", 693990): {label: (label, "Bool", 1) for label in ("Taint of Evil", "Fearsome", "Blood Rage", "Manslayer")},
+}
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -779,6 +795,7 @@ def passive_item_carrier(item, receipt, row):
     output, coords = [], []
     raw_index = typed = 0
     retained = dict(_PASSIVE_RETAINED)
+    retained.update(_NECK_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
     if name in _ORB_SHIELDS:
         revision, ml, shield = _ORB_SHIELDS[name]
@@ -828,10 +845,16 @@ def passive_item_carrier(item, receipt, row):
         if line in retained:
             stat, bonus, value = retained[line]
             raw = dict(name=stat, type=bonus, value=value)
+            if bonus is None:
+                del raw["type"]
             if tail[raw_index:raw_index+1] != [raw] or tail.count(raw) != 1:
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
+            if name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"):
+                if grants[typed:typed+1] != [[stat, bonus, value]]:
+                    raise ValueError(f"{name}: changed typed presence")
+                typed += 1
             if bonus in ("Orb", "Implement"):
                 if grants[typed:typed+1] != [[stat, bonus, int(value)]]:
                     raise ValueError(f"{name}: changed typed orb bonus")
@@ -843,6 +866,8 @@ def passive_item_carrier(item, receipt, row):
         special_literal = {
             ("Doublestrike", "Enhancement"): f"Doublestrike {value}%",
             ("Mystic Diversion", "Quality"): f"Quality Mystic Diversion +{value}%",
+            ("False Life", "Vitality"): f"Vitality +{value}",
+            ("Will Save", "Penalty"): f"Will Save {value}",
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
             ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
         }.get((stat, bonus))
