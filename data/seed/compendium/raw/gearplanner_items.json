@@ -1684,7 +1684,7 @@
         "name": "Alabaster of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Alabaster_of_the_Twelve"
+        "url_source": "wiki_receipt_path:6e8c1c6e7c0a689e8b6b47406c172ff9eb6c6bbc815f6ac2c56f656d99e2e801"
     },
     {
         "affixes": [
@@ -3259,7 +3259,7 @@
         "name": "Anti-Beholder Crystal",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Anti-Beholder_Crystal"
+        "url_source": "wiki_receipt_path:1e0a6b5fa7c061f11479d56bd35754b307a65f396aa7fd5e78f18188e29476eb"
     },
     {
         "affixes": [
@@ -5726,7 +5726,7 @@
         "name": "Aussiredar's Gem",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Aussiredar%27s_Gem"
+        "url_source": "wiki_receipt_path:e0c5c0b34ad9418afa3a16460edc6643bec8467c1562671db563b10607be1384"
     },
     {
         "affixes": [
@@ -8809,7 +8809,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Battle_Coin"
+        "url_source": "wiki_receipt_path:6945b8dac1b30a2d1c59dbda5d668b81f7b8c92b0d99e5704b4d2c6f8a55fbb9"
     },
     {
         "affixes": [
@@ -10199,7 +10199,7 @@
         "name": "Benign Breath",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Benign_Breath"
+        "url_source": "wiki_receipt_path:287a40a8854dc72a93528aa432642ee47c0b0a9dcba7fcd5297de512e0977a47"
     },
     {
         "affixes": [
@@ -11041,14 +11041,14 @@
         "name": "Blasting Chime (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blasting_Chime_(level_11)"
+        "url_source": "wiki_receipt_path:ef6e107ac63629e1f47cdfd13d18a3f7c5506e38ade16ce67497ec4127306bc6"
     },
     {
         "affixes": [],
         "name": "Blasting Chime (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blasting_Chime_(level_15)"
+        "url_source": "wiki_receipt_path:774a452c0495553d186c3e3a85eefad08cc80ac1cf08d3191194fb9113f81880"
     },
     {
         "affixes": [
@@ -11073,7 +11073,7 @@
         "name": "Blasting Chime (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blasting_Chime_(level_7)"
+        "url_source": "wiki_receipt_path:bf26366c7e09e559b8dff0160122f6dd83534060156ad3e3d1a721b6441c40fb"
     },
     {
         "affixes": [
@@ -12442,7 +12442,7 @@
         "name": "Book of Amaunator",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Book_of_Amaunator"
+        "url_source": "wiki_receipt_path:18397b0d6f11cc60844f2bbfcdb6985186592fc70611e6a7f7de70208b77699e"
     },
     {
         "affixes": [
@@ -13425,7 +13425,7 @@
         "name": "Bracelet of Friends",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracelet_of_Friends"
+        "url_source": "wiki_receipt_path:14981208d353e7ee4b74bd1e8b3437ad0618521fc48c976af75e4f7c73027b3b"
     },
     {
         "affixes": [
@@ -14671,7 +14671,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Brawn%27s_Spirits"
+        "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e"
     },
     {
         "affixes": [
@@ -16047,7 +16047,7 @@
         "name": "Brooch of Shielding",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Brooch_of_Shielding"
+        "url_source": "wiki_receipt_path:246bd2df878894c17f5050cb9d98a8d743b1b9312bc89f0641dd7a9df56b87aa"
     },
     {
         "affixes": [
@@ -16060,7 +16060,7 @@
         "name": "Brooch of Waterbreathing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Brooch_of_Waterbreathing"
+        "url_source": "wiki_receipt_path:c63bca358b3fdab97a3c4cce559ed7e7ffcaee3123b8e2d0fb21a38dafdb4ad5"
     },
     {
         "affixes": [
@@ -20956,7 +20956,7 @@
         "name": "Chiku's Bauble",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Chiku%27s_Bauble"
+        "url_source": "wiki_receipt_path:5fec1dc92c00fec991463298616331f8a8b67f09bb0b2b6e0ae502fdec0981a6"
     },
     {
         "affixes": [
@@ -22014,7 +22014,7 @@
         "name": "Climbing Hook",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Climbing_Hook"
+        "url_source": "wiki_receipt_path:9bcff8ed19d90f2705292b710e74f624185743f3d4fe93de77a96d73d592e2ec"
     },
     {
         "affixes": [
@@ -28108,7 +28108,7 @@
         "name": "Crude Bauble",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crude_Bauble"
+        "url_source": "wiki_receipt_path:2c553e0d285786391cd2c6c0ce661c951e635cedf2ffff3db348c8130c3e7e5c"
     },
     {
         "affixes": [
@@ -29962,7 +29962,7 @@
         "name": "Dark Bargainer's Pactscroll",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dark_Bargainer%27s_Pactscroll"
+        "url_source": "wiki_receipt_path:501fc0d39ae886f362e8d92c3c596192396a33a7e000f764286b12fecaa7bbce"
     },
     {
         "affixes": [
@@ -29998,7 +29998,7 @@
         "name": "Dark Blue Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dark_Blue_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:756ad894f2efb025a48f357d3c672d51aef50a62467310a80b094cdef391ba1f"
     },
     {
         "affixes": [
@@ -31248,7 +31248,7 @@
         "name": "Deep Red Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Deep_Red_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:f4557841ddd3d2f8fc2899584f6abd41afbbfee4d46b8137cce9a6ecdb8cb89a"
     },
     {
         "affixes": [
@@ -31281,7 +31281,7 @@
         "name": "Deezil's Ornament",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Deezil%27s_Ornament"
+        "url_source": "wiki_receipt_path:d138b62a4028831ea162efbf68a5db196e619528a3e9806bc49c2cad91af629b"
     },
     {
         "affixes": [
@@ -33816,7 +33816,7 @@
         "name": "Diamond of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Diamond_of_the_Twelve"
+        "url_source": "wiki_receipt_path:9a90246a03d80e6a5b1c4fd111e5d92458e7461528282f4b7b66b13a2298c84c"
     },
     {
         "affixes": [
@@ -40958,7 +40958,7 @@
         "name": "Dusty Rose Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dusty_Rose_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:c9c03f9a4c655a8e73e128abc8fa89fdc3df9caeee038d449d349fcd0340e45e"
     },
     {
         "affixes": [
@@ -43210,7 +43210,7 @@
         "name": "Emerald of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Emerald_of_the_Twelve"
+        "url_source": "wiki_receipt_path:aeec2bc3e818ca3e5ff7ffe410d7407aeedb3a50d823314682a14706a425fe89"
     },
     {
         "affixes": [
@@ -43336,7 +43336,7 @@
         "name": "Enchanted Chocolates by Fabiano & Zelda",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Enchanted_Chocolates_by_Fabiano_%26_Zelda"
+        "url_source": "wiki_receipt_path:996482ce04245a3f2212ebbc9d77da67746f77fc7fb6c544a660cec3c9d6a99a"
     },
     {
         "affixes": [
@@ -43757,7 +43757,7 @@
         "name": "Entropic Vessel",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Entropic_Vessel"
+        "url_source": "wiki_receipt_path:fa920fa9db5562d9d22887145ebf85e9fb484e6bdb2ddff3e6139b1374b7bf47"
     },
     {
         "affixes": [
@@ -44627,7 +44627,7 @@
         "name": "Epic Blasting Chime",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Blasting_Chime"
+        "url_source": "wiki_receipt_path:c8182503c8822c322d9083df580c3fcd6795fc96b949a32d862fad018a54dbfc"
     },
     {
         "affixes": [
@@ -64242,7 +64242,7 @@
         "name": "Festival Luck Charms",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Festival_Luck_Charms"
+        "url_source": "wiki_receipt_path:1e0a144a89f49382ec5235f4c46ae179893b5b1907185fce3a2034c76172b0bf"
     },
     {
         "affixes": [
@@ -65561,7 +65561,7 @@
         "slavers_blank_source": "wiki",
         "slot": "Trinket",
         "type": "Trinket items",
-        "url": "/page/Item:Five_Rings"
+        "url_source": "wiki_receipt_path:0d2014b900bc70da46343e5903eed60e74f33bb403e6f6dedf656e251f60bea1"
     },
     {
         "affixes": [
@@ -65920,7 +65920,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame%27s_Gift"
+        "url_source": "wiki_receipt_path:4bff77130858d8ca80d545cfc675eb8025aa9883afde0d49282426b611bafe9f"
     },
     {
         "affixes": [
@@ -71136,7 +71136,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Giantcraft_Siberys_Compass_(level_12)"
+        "url_source": "wiki_receipt_path:e1e95aa7e4ed85277ef41d2d91fa4ec9df33eb5bc5e74d67772317e7dd854e5c"
     },
     {
         "affixes": [
@@ -71160,7 +71160,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Giantcraft_Siberys_Compass_(level_13)"
+        "url_source": "wiki_receipt_path:a65d92e00667fd07876c77bbf33cde21418700e2cdf1c5b9b0614a80ae05557a"
     },
     {
         "affixes": [
@@ -72317,7 +72317,7 @@
         "name": "Glik's Bangle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Glik%27s_Bangle"
+        "url_source": "wiki_receipt_path:737fd7302f0760e948835a68568deeab54c42076ed52da62fc695bafba09ffa3"
     },
     {
         "affixes": [
@@ -73863,17 +73863,13 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Golden Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "ee8db83402a03bacdec777e84210b612552edc1aebcfbb6764948ff5a9195855",
         "url_source": "wiki_receipt_path:aeed62af95258ad3dfa69c0bce5eb04c0966ce055a67577ec260ca0ef2855c5f"
     },
     {
@@ -75736,7 +75732,7 @@
         "name": "Greater Bracelet of Friends",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Greater_Bracelet_of_Friends"
+        "url_source": "wiki_receipt_path:0f1497671332818b325a9c751c708b3e4f39a3a715343a9281ac0da2bf5adcdd"
     },
     {
         "affixes": [
@@ -78600,17 +78596,13 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Heartshard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "63f97fa0b88e57a985198bbbe3192da462fa7efc1602c642343315ffa8773c4f",
         "url_source": "wiki_receipt_path:4cf2e27e3c3bd056a7ab166876be245b03155aa39acea92ca1e8753741fe0b32"
     },
     {
@@ -79412,7 +79404,7 @@
         "name": "Heirloom Map Case",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Heirloom_Map_Case"
+        "url_source": "wiki_receipt_path:921ac1df2ad9e55d6b0ea3df41320c90928ebb049267e80600dea429afd78633"
     },
     {
         "affixes": [
@@ -81437,7 +81429,7 @@
         "name": "Icon of the Lord of Blades",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Icon_of_the_Lord_of_Blades"
+        "url_source": "wiki_receipt_path:24dbf2e686ed541e3130e0ee7541e5e866302d1bdbe0f13682d85f2a19e5f476"
     },
     {
         "affixes": [
@@ -81723,7 +81715,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Idol_of_Fortune"
+        "url_source": "wiki_receipt_path:15e0822046c39d9ffdfe392065d9a76757df0b4b4f3b7cb1c2f2acdb016b708e"
     },
     {
         "affixes": [
@@ -82332,7 +82324,7 @@
         "name": "Incandescent Blue Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Incandescent_Blue_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:50fe86141edc8e78a034d5d0ce45a4ab6141b39aabf3fec6b282114ac67adff7"
     },
     {
         "affixes": [
@@ -83026,7 +83018,7 @@
         "name": "Intangible Whetstone",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Intangible_Whetstone"
+        "url_source": "wiki_receipt_path:eacdb518345ea0425a5acdb916ef0cb73fcc71e07d192f6c24cc186b8055a850"
     },
     {
         "affixes": [
@@ -83721,7 +83713,7 @@
         "name": "Iskaryte's Gem",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Iskaryte%27s_Gem"
+        "url_source": "wiki_receipt_path:edd1e4f3c9c4651502378081ca1979ab93758f816e57d0540b895e20efdb33bb"
     },
     {
         "affixes": [
@@ -83947,7 +83939,7 @@
         "name": "Jade of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Jade_of_the_Twelve"
+        "url_source": "wiki_receipt_path:79fd144b43eaf128be9ebf4fed5d4c0692a80bf709e58d916dbdcae8e99e1b8d"
     },
     {
         "affixes": [
@@ -84575,14 +84567,12 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Karazikar's Cube",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "3eba102cb5e791a78211f5f2fd05123a790f469e9978a45540ada3cb3f733eb1",
         "url_source": "wiki_item_revision"
     },
     {
@@ -84826,7 +84816,7 @@
         "name": "Keoghtom's Ointment",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Keoghtom%27s_Ointment"
+        "url_source": "wiki_receipt_path:5aa7fbad2f1a97656dac33bd69aa6a3d8d8395a93255c35023695031e3ce98a0"
     },
     {
         "affixes": [
@@ -85342,7 +85332,7 @@
         "name": "Kneeza's Bauble",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Kneeza%27s_Bauble"
+        "url_source": "wiki_receipt_path:438f7d91b2a4dc8c4021efb8ff798cb8f421601a23104ac9288aa1d58db064ff"
     },
     {
         "affixes": [
@@ -86190,7 +86180,7 @@
         "name": "Kutik's Bead",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Kutik%27s_Bead"
+        "url_source": "wiki_receipt_path:a6a71d61820f9a29df31dad1dfcc1c91e2f29ab81e00b2ae6fe62255554530f0"
     },
     {
         "affixes": [
@@ -91133,14 +91123,12 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Fang (Accessory)"
-        ],
         "name": "Legendary Blue Raptor Feather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "b8ef59be2561b5e901941807486b00eaeb7573bfe3ef6345b077dc2d4d6540ca",
         "url_source": "wiki"
     },
     {
@@ -108536,7 +108524,7 @@
         "slavers_blank_source": "wiki",
         "slot": "Trinket",
         "type": "Trinket items",
-        "url": "/page/Item:Legendary_Five_Rings"
+        "url_source": "wiki_receipt_path:7de058a948e7c4908a9bc25c0ca2c307c6b337c22e5ab4ae8bc07dd78ba1df29"
     },
     {
         "affixes": [
@@ -112165,17 +112153,13 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Golden Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "15db003dc88d99cf8c1445b56dcdcc6ad31ade3c7975ef7445907a555735ebdb",
         "url_source": "wiki_receipt_path:6e8a30398dfcb9d530805fea90583e17834a2885d27d05f62da9e1291849e211"
     },
     {
@@ -115078,17 +115062,13 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Heartshard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "40f3f2ec534d24cea5c03572d73cfee79cbbb20227d519d87f4ef61dad608ae4",
         "url_source": "wiki_receipt_path:574aee6393c001ff446e10bd73ef4ed8418cc2e6304ce0a90812da26bd13a237"
     },
     {
@@ -117737,14 +117717,12 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Karazikar's Cube",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "872c124f2e832ee761ba41d89fc1e06de74d6e25f6e76669af24a36ceb28f012",
         "url_source": "wiki_item_revision"
     },
     {
@@ -121731,15 +121709,12 @@
                 "value": "49"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Mark of the Dark Powers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "b3da7086b082f45064981a980922e089203ee33e1caa64a0fadcfe0cc5ab0baf",
         "url_source": "wiki_receipt_path:ad2cf20c86b8722115fc9457b11c8adf20e0871045b5b178c316186d01cc6b14"
     },
     {
@@ -122605,14 +122580,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Legendary Minotaur Calling Horn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "1fab811c40d8d176a3fbd33a156623ecae0d29b3acaefe55e114241cfe3ac92e",
         "url_source": "wiki_item_revision"
     },
     {
@@ -126213,14 +126186,12 @@
                 "value": "52"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
         "name": "Legendary Purple Chiton Pouch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "f97c36632cc2f379beaedade300dc539e6ece5c5f8617fc1d433bdace5534a10",
         "url_source": "wiki_receipt_path:77c7e4c5569fa4d0c904fcc36577f0f0144427ad518d541fd43dba96e2ec2b4e"
     },
     {
@@ -126851,14 +126822,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Fang (Accessory)"
-        ],
         "name": "Legendary Red Raptor Feather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "16fe725eaa20a96cd155e960577754c5d9dd484b759bce9acb4440db29b28539",
         "url_source": "wiki"
     },
     {
@@ -130696,14 +130665,12 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Shard of the Mad Gem",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "9481d74e7e8cf2c6b1e2fcca0b2d69067e54b3c376ca99d52e2280017d60376d",
         "url_source": "wiki_receipt_path:56bddb9246e46c4dc42ffb9b9bd1dca6c49651512fa62d6fc21434334e7af54a"
     },
     {
@@ -134806,15 +134773,12 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "932d220c86c228961d70d44d07e075306738156dbf9e79bc9a90018804805303",
         "url_source": "wiki_receipt_path:c39f0e19905923149cc8d77e2fa715674f5835f179a9a8f750ef17e5542a2b19"
     },
     {
@@ -139604,15 +139568,12 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Tiny Brain in a Tiny Jar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "4bba9e354714e07db5235dcbe67e359e969ef55ca458e031d41cfbb0830539d4",
         "url_source": "wiki_receipt_path:6952d42798aa73f1281a6992ad11183aafdf6f1892484d4a2a94cc21637c0631"
     },
     {
@@ -143335,7 +143296,7 @@
         "name": "Lesser Anti-Beholder Crystal",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lesser_Anti-Beholder_Crystal"
+        "url_source": "wiki_receipt_path:3376b1c0a1c442ba8efc1c6f61b272edf2c8c4453b2bc3609e95c70c5212b54d"
     },
     {
         "affixes": [
@@ -144889,7 +144850,7 @@
         "name": "Litany of the Bond",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Litany_of_the_Bond"
+        "url_source": "wiki_receipt_path:f68fdc892454c9818be1c17915fb4d2eee6c6a84a2446e8ac8fae497988abf01"
     },
     {
         "affixes": [
@@ -144920,7 +144881,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Litany_of_the_Dead"
+        "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198"
     },
     {
         "affixes": [
@@ -145285,7 +145246,7 @@
         "name": "Lockup Property Log",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lockup_Property_Log"
+        "url_source": "wiki_receipt_path:7a7f0c219fb1eaed028bcf07d497148ec24f1624f8e08b5931b25bc8fa6902ae"
     },
     {
         "affixes": [
@@ -145303,7 +145264,7 @@
         "name": "Lockup Property Log: Razorclaw Shifter",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lockup_Property_Log:_Razorclaw_Shifter"
+        "url_source": "wiki_receipt_path:24ada777084b828c4e70eafe3fd4813dbad608e4cd325bbb70e50b20c68d2ec3"
     },
     {
         "affixes": [
@@ -145387,7 +145348,7 @@
         "name": "Lomizir's To-Do List",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lomizir%27s_To-Do_List"
+        "url_source": "wiki_receipt_path:3d977fcc0c12bc2d84ea8e05fd33eaacd77fbea38bcb9279cd2961e0cbab01c0"
     },
     {
         "affixes": [
@@ -149954,15 +149915,12 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Mark of the Dark Powers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "e270b0c7873c355fab0b25836f9ffd51ab668df7794daf403e5b809c940a4e79",
         "url_source": "wiki_receipt_path:bc926cbcecf5c58fc854b8f455aa0e5edcfa2969b1d6da76c7cd09b954d354b9"
     },
     {
@@ -150972,7 +150930,7 @@
         "name": "Medium Shard Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Medium_Shard_Trinket"
+        "url_source": "wiki_receipt_path:c1cda212631864d96bc71182a1cf5e3617b80261c10ba5e331e1f57b20615c73"
     },
     {
         "affixes": [
@@ -151862,7 +151820,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mindfury_Symbiont"
+        "url_source": "wiki_receipt_path:69bb6609f7ab8f87a0b70011d5ad3928e78df8f2b1943b04cb55f8106e972924"
     },
     {
         "affixes": [
@@ -152213,14 +152171,12 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Minotaur Calling Horn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "89ae56881287636126ea838d364bd1a78ecc9d24fc64616159f1d6014d2ca5e0",
         "url_source": "wiki_item_revision"
     },
     {
@@ -152778,7 +152734,7 @@
         "name": "Momento of War",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Momento_of_War"
+        "url_source": "wiki_receipt_path:e9baf6864fe6f237eee9d1e83165dc76c72d8a38e478410470627f30f569de35"
     },
     {
         "affixes": [
@@ -152791,7 +152747,7 @@
         "name": "Moog's Ornament",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moog%27s_Ornament"
+        "url_source": "wiki_receipt_path:e2abecd8b4482d7a4a384dc6241c8559e268ac7b5cd85602a74a5f9287248599"
     },
     {
         "affixes": [
@@ -155195,7 +155151,7 @@
         "name": "Mummified Bat",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mummified_Bat"
+        "url_source": "wiki_receipt_path:54fc12c1214d939b47041868a9e537553b01025bfe3835898acde79471c0bb45"
     },
     {
         "affixes": [
@@ -155232,7 +155188,7 @@
         "name": "Murlynd's Spoon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Murlynd%27s_Spoon"
+        "url_source": "wiki_receipt_path:be15b52f3d48312a817b8bae9b1386751ce81fa4acf081629f417adf6c117030"
     },
     {
         "affixes": [
@@ -155399,7 +155355,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mysterious_Bauble"
+        "url_source": "wiki_receipt_path:392bc0e1dd07436fae32e58fb541312bf9c9a0c8580d69172dcec83c79ef0d29"
     },
     {
         "affixes": [
@@ -156528,7 +156484,7 @@
         "name": "Neecha's Bead",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Neecha%27s_Bead"
+        "url_source": "wiki_receipt_path:c26f214fd488790dc01233beaf60e99644a422d7a3c90f987602ba4882768216"
     },
     {
         "affixes": [
@@ -159664,7 +159620,7 @@
         "name": "Obsidian of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Obsidian_of_the_Twelve"
+        "url_source": "wiki_receipt_path:fac081fceb375fa1ac2a5e13bdc903a8d0c54449730ab760194d533d594e7292"
     },
     {
         "affixes": [
@@ -159875,7 +159831,7 @@
         "name": "Omaekrix's Gem",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Omaekrix%27s_Gem"
+        "url_source": "wiki_receipt_path:6856052f4724fe3f178e33bc6d71a5044eb1abee0619e5634014a8fff4897dab"
     },
     {
         "affixes": [
@@ -159938,7 +159894,7 @@
         "name": "Onyx of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Onyx_of_the_Twelve"
+        "url_source": "wiki_receipt_path:8f239e3439e810cd741e91b5b7b84d7d1313712c8c67a8d939845f3c36f38266"
     },
     {
         "affixes": [
@@ -161358,7 +161314,7 @@
         "name": "Pale Blue Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pale_Blue_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:659e7bc4781a9af72dd57828e4e40849459a65fbb6595ef0d95963e67f40e1bb"
     },
     {
         "affixes": [
@@ -161377,7 +161333,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pale_Green_Ioun_Stone"
+        "url_source": "wiki_receipt_path:580dc9fcb54621319d7b1e983850d2407e5e8a98b9a0c84a9ef6b5dfb056626e"
     },
     {
         "affixes": [
@@ -161403,7 +161359,7 @@
         "name": "Pale Lavender Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pale_Lavender_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:3e1e59c045dd58e8ca5ff6bedebf809810e3aa7427fa6f11b3749c021bf8831a"
     },
     {
         "affixes": [
@@ -161706,7 +161662,7 @@
         "name": "Pearl of Power I",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_I"
+        "url_source": "wiki_receipt_path:a6b3fac796d3eaf5111da158aafc373d9f65d89d048c99f1005f716a5ae874f6"
     },
     {
         "affixes": [
@@ -161719,7 +161675,7 @@
         "name": "Pearl of Power II",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_II"
+        "url_source": "wiki_receipt_path:64773a6e8f280bba19d49daea0d3a99dae14e2c029267ea3357c26643f14c0a9"
     },
     {
         "affixes": [
@@ -161732,7 +161688,7 @@
         "name": "Pearl of Power III",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_III"
+        "url_source": "wiki_receipt_path:2c45c16a0890af5981cf5444597584efe96abe317376f04143f09d443f9c4456"
     },
     {
         "affixes": [
@@ -161745,7 +161701,7 @@
         "name": "Pearl of Power IV",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_IV"
+        "url_source": "wiki_receipt_path:4022be15a72d9aecce79ef9fee3115169ebbccf4dcfaed272d5ee9203268f5ef"
     },
     {
         "affixes": [
@@ -161758,7 +161714,7 @@
         "name": "Pearl of Power IX",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_IX"
+        "url_source": "wiki_receipt_path:05c227cdabdc32a423ab36683f2982535a237ae6d61c85fca4c7f76ee4c6af6d"
     },
     {
         "affixes": [
@@ -161771,7 +161727,7 @@
         "name": "Pearl of Power V",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_V"
+        "url_source": "wiki_receipt_path:3be9267d1ec7994dce04e912440e9654f8aa0768beddd64b37573a450a11e1fd"
     },
     {
         "affixes": [
@@ -161784,7 +161740,7 @@
         "name": "Pearl of Power VI",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_VI"
+        "url_source": "wiki_receipt_path:73ea323d0a847e167d8ea7692807d5b3ecd72bfb801d07c77c4e20c8b98023c1"
     },
     {
         "affixes": [
@@ -161797,7 +161753,7 @@
         "name": "Pearl of Power VII",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_VII"
+        "url_source": "wiki_receipt_path:23ac6a03eda29ce0911922527a34ccb865471f59cbf59c74ac16152f742d1936"
     },
     {
         "affixes": [
@@ -161810,7 +161766,7 @@
         "name": "Pearl of Power VIII",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_VIII"
+        "url_source": "wiki_receipt_path:ba63dfdd9f0ea640638e4d91495e0a1dcfe635190a8994a489ef9da52970ef7e"
     },
     {
         "affixes": [
@@ -161823,7 +161779,7 @@
         "name": "Pearl of Power X",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pearl_of_Power_X"
+        "url_source": "wiki_receipt_path:44a82a85140b012be6c44f7e210fe588ee97e76579094de2434c02ca5bee3dc7"
     },
     {
         "affixes": [
@@ -163837,7 +163793,7 @@
         "name": "Phiarlan's Pendant of Time",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Phiarlan%27s_Pendant_of_Time"
+        "url_source": "wiki_receipt_path:dc74d887dd4838f4ab29e799f5cffe02430d91081d0249db20c301a8cdd4e856"
     },
     {
         "affixes": [
@@ -164289,7 +164245,7 @@
         "name": "Pink Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pink_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:ce0db94c6f3eab54b8c160e33d2baef26761cec41489af75d50cfc41675aa77c"
     },
     {
         "affixes": [
@@ -164320,7 +164276,7 @@
         "name": "Pink and Green Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pink_and_Green_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:24b81b6468748a7d1fcdc9448b865b498fbbb13cff135e20b3654773127d334f"
     },
     {
         "affixes": [
@@ -165297,7 +165253,7 @@
         "name": "Power Evidence",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Power_Evidence"
+        "url_source": "wiki_receipt_path:a12eb3fcc73daa34f23f005785ff35942ae555481bd1041189bc135b3fc62e03"
     },
     {
         "affixes": [
@@ -166472,14 +166428,12 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
         "name": "Purple Chiton Pouch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "33722d3a2a45919e845a9579f95ad0019d5ee737a798e273837e31d52bb39433",
         "url_source": "wiki_receipt_path:9048a5d93e255f8562eac5e2885d4846f1de87628c8ce8f98ff38d4a5b8e0541"
     },
     {
@@ -167540,7 +167494,7 @@
         "name": "Rakhat's Spangle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rakhat%27s_Spangle"
+        "url_source": "wiki_receipt_path:56ced1ccd606a4f176bbf1f3c853c9952917dc7b13472a65ed541e8a599ed0db"
     },
     {
         "affixes": [
@@ -167553,7 +167507,7 @@
         "name": "Rakhat's Trifle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rakhat%27s_Trifle"
+        "url_source": "wiki_receipt_path:ee354b3db213f137f72463ef5033af3992d01ff951fc8c278d4194cb63be1e21"
     },
     {
         "affixes": [
@@ -167594,7 +167548,7 @@
         "name": "Raktu's Trifle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Raktu%27s_Trifle"
+        "url_source": "wiki_receipt_path:42098a10d3406699d6b05386458b1de2097a74cc139faa5fbe411239959ac715"
     },
     {
         "affixes": [
@@ -173925,7 +173879,7 @@
         "name": "Ruined Signet Brooch",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ruined_Signet_Brooch"
+        "url_source": "wiki_receipt_path:d759bae298385614a74d10bce347c911cc1e27945e9779e5ae6ce46b15c6cc14"
     },
     {
         "affixes": [
@@ -174164,7 +174118,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Runic_Trinket"
+        "url_source": "wiki_receipt_path:1859688ebae39c9e41d9465e979099b59e5dd0b091ec78a49e7bd105e7ccb8fa"
     },
     {
         "affixes": [
@@ -175262,7 +175216,7 @@
         "name": "Sapphire of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sapphire_of_the_Twelve"
+        "url_source": "wiki_receipt_path:f2afcaaa45fe0a7c432704e9205815cec11b86585d903e42f4e984d034261927"
     },
     {
         "affixes": [
@@ -175763,7 +175717,7 @@
         "name": "Scarab of Protection",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scarab_of_Protection"
+        "url_source": "wiki_receipt_path:bb5e546e6e48723d25d709be018abc121e947068c54f5a797a8c4a9fe700f308"
     },
     {
         "affixes": [
@@ -175776,7 +175730,7 @@
         "name": "Scarab of Spell Absorption",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scarab_of_Spell_Absorption"
+        "url_source": "wiki_receipt_path:79ddcc21c44314c2fb73df8fccd9fe58c56ac234fbab84d3bac01417466f9812"
     },
     {
         "affixes": [
@@ -175919,7 +175873,7 @@
         "name": "Scarlet and Blue Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scarlet_and_Blue_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:fdb8ebb4813e8fbb9c3075a3f4e653da980fdf0c365b5f45ff9ce8024b0c9121"
     },
     {
         "affixes": [
@@ -179189,7 +179143,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shamanic_Fetish_(level_12)"
+        "url_source": "wiki_receipt_path:269299807ca9809b04c5c5f6ce8732bf7c71a7e4a15fd392c9c417d26be81d7f"
     },
     {
         "affixes": [
@@ -179435,7 +179389,7 @@
         "name": "Shard Trinket of Greater Restoration",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_Trinket_of_Greater_Restoration"
+        "url_source": "wiki_receipt_path:cb6ed8a40aad04f53d5556b8f35ddd0a6a446f7a9c345b385848b3aa52e597ab"
     },
     {
         "affixes": [
@@ -179448,7 +179402,7 @@
         "name": "Shard Trinket of Mass Hold Person",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_Trinket_of_Mass_Hold_Person"
+        "url_source": "wiki_receipt_path:e1850072df2df81cdaf523f2babccfca8672274debd6f0341ea7517ba498e318"
     },
     {
         "affixes": [
@@ -179461,7 +179415,7 @@
         "name": "Shard Trinket of Mass Protection Elements",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_Trinket_of_Mass_Protection_Elements"
+        "url_source": "wiki_receipt_path:26629d6078221aea5e7491c061cb59a69b4ecf8b255cf89567aaecb5f9c96d0f"
     },
     {
         "affixes": [
@@ -179474,7 +179428,7 @@
         "name": "Shard Trinket of Mnemonic Enhancement",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_Trinket_of_Mnemonic_Enhancement"
+        "url_source": "wiki_receipt_path:1543c37ac6c406ea4ee12897c226e6bcff6a4785b8a4db4a0fc4175099c64230"
     },
     {
         "affixes": [
@@ -179487,7 +179441,7 @@
         "name": "Shard Trinket of Summon Monster VII",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_Trinket_of_Summon_Monster_VII"
+        "url_source": "wiki_receipt_path:7266fcfe2978ffa83dd9874cc908e2c460b7658af9dfb60d3b2bb4c543892a6a"
     },
     {
         "affixes": [
@@ -179500,7 +179454,7 @@
         "name": "Shard Trinket of Sunburst",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_Trinket_of_Sunburst"
+        "url_source": "wiki_receipt_path:d63f00cd52f52fce405a41b1024bc433feff4f2b83bc09171edc2f608a60a02c"
     },
     {
         "affixes": [
@@ -179553,7 +179507,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_of_Xoriat"
+        "url_source": "wiki_receipt_path:2bf952a462850f0631c81875f56e5555bceceb6196dbdddeba7640f70890f97b"
     },
     {
         "affixes": [
@@ -179573,14 +179527,12 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Shard of the Mad Gem",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "4dfe70ae09c8fa61bcdd7ca80e4308449e3d3c54085e6d8d379451ec9e8cb853",
         "url_source": "wiki_receipt_path:0c15ae35ec3e65165a69a1416edda9a0253e66b4585a524794b998241ea13d42"
     },
     {
@@ -179599,7 +179551,7 @@
         "name": "Shard of the Shadowfell",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shard_of_the_Shadowfell"
+        "url_source": "wiki_receipt_path:acbc65aec18cca9a676bffdc50f24c1ea769ba9af6b1c0fa96b13857b3921257"
     },
     {
         "affixes": [
@@ -180103,7 +180055,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shimmering_Arrowhead"
+        "url_source": "wiki_receipt_path:bf706f0c174384ee4f6e3757574883e87a3c0c448c9b0d0d264c6aa76437b1ee"
     },
     {
         "affixes": [
@@ -186207,7 +186159,7 @@
         "name": "Small Shard Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Small_Shard_Trinket"
+        "url_source": "wiki_receipt_path:25be3db6aaa7f406ec98cf3836264794e515d4dd99b3634f74d351fb35dfe784"
     },
     {
         "affixes": [
@@ -186874,15 +186826,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "4614e69ec429c932c84588b29eb26f563708fa131e7e9ce708d29f2c65dca694",
         "url_source": "wiki_receipt_path:9307798fe308bffd6b269e477fe658a60af35ad55c7fa2a40aa639114bf9a4bf"
     },
     {
@@ -192926,7 +192875,7 @@
         "name": "Sventusk's Gem",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sventusk%27s_Gem"
+        "url_source": "wiki_receipt_path:53f1be2e71ecacd833044dd157a9b9feace9c955aaf816a3977ec4719a795db6"
     },
     {
         "affixes": [
@@ -196364,7 +196313,7 @@
         "name": "Thadargix's Gem",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Thadargix%27s_Gem"
+        "url_source": "wiki_receipt_path:67166d272723ba9106940e88a2ba1cc18df8f7c52e2a9c2cc54cf50c6257d471"
     },
     {
         "affixes": [
@@ -197085,17 +197034,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "The Bloodstained Letter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "9c67ed752d1a6b26acd38197ae3e185415cffe48e57425f9ead52aa06a520187",
         "url_source": "wiki_receipt_path:627206749afc954c242b4551ffe9c9c27340c6481229691877563513179754f4"
     },
     {
@@ -201876,14 +201820,12 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Insightful Ability Score"
-        ],
         "name": "The Sixth Toe of the Shadow King",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "184150a59e483097500924f34d22853cc9b3b14eb69d3299ced2582f6c35d98e",
         "url_source": "wiki_item_revision"
     },
     {
@@ -205094,15 +205036,12 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Tiny Brain in a Tiny Jar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
+        "trinket_prefix_source": "b76c370cb6bc57b739bb431fb01a7e73081d69d76dd36581ea342a113352b8e5",
         "url_source": "wiki_receipt_path:39c150e6741ce0fba879db6d225494dd7e4404981ca46912f67399cc63c0317f"
     },
     {
@@ -205282,7 +205221,7 @@
         "name": "Topaz of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Topaz_of_the_Twelve"
+        "url_source": "wiki_receipt_path:da5acee4a8df18c584df46ca5a78106771c8145c3d2862b4a96958fadd7dcde9"
     },
     {
         "affixes": [
@@ -206532,7 +206471,7 @@
         "name": "Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Trinket"
+        "url_source": "wiki_receipt_path:fe9a964af891aa62cec108dcb341499012ec38f3d0faf89668fd75223cd24a98"
     },
     {
         "affixes": [
@@ -208858,7 +208797,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vial_of_Slumberdust"
+        "url_source": "wiki_receipt_path:39bb4a08ce25bb618dc1c472b614913a89949cc42c2fb379705a22396f5e5b94"
     },
     {
         "affixes": [
@@ -208889,7 +208828,7 @@
         "name": "Vibrant Purple Ioun Stone (unsuppressed)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vibrant_Purple_Ioun_Stone_(unsuppressed)"
+        "url_source": "wiki_receipt_path:b3ae35203a555f735d11e9c105e595eb556cbd47cbb4c640b2f2a1341c60364b"
     },
     {
         "affixes": [
@@ -209459,7 +209398,7 @@
         "name": "Vuthesjing's Gem",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vuthesjing%27s_Gem"
+        "url_source": "wiki_receipt_path:a7cb9984a5edee72c2c9d5026e79b8c2aa7cbb203b8e19b0c6088afc2bd4655e"
     },
     {
         "affixes": [
@@ -212624,7 +212563,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Xachosian_Eardweller"
+        "url_source": "wiki_receipt_path:9cadb0c9122bf9a38b51389383aca3a235ec69cd347ab6aa3ac40a0ff5ff9af4"
     },
     {
         "affixes": [
@@ -212883,7 +212822,7 @@
         "name": "Zizoo's Spangle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Zizoo%27s_Spangle"
+        "url_source": "wiki_receipt_path:c7a7b9fbc7075a45d5b9b0c952c4b0bc5e366415b95efdc1cd2f2f17b0aab10c"
     },
     {
         "affixes": [

@@ -29,7 +29,7 @@ def receipt_paths(directory, metadata):
         level = row.get("ml", row.get("minimum_level"))
         if not path.startswith("/page/Item:") or not re.fullmatch(r"[1-9][0-9]*", revision or ""):
             return
-        if level == "None" and kind == "item":
+        if level == "None" and (kind == "item" or table == "trinket_identity_rows"):
             ml = 1
         elif re.fullmatch(r"[1-9][0-9]*", level or ""):
             ml = int(level)
@@ -68,6 +68,9 @@ def receipt_paths(directory, metadata):
     for row in rows("fixed_host_sockets"):
         if row["status"] in SOCKET_STATUSES and row["source_kind"] in ("item", "category"):
             add("fixed_host_sockets", row, row["category"], row["slot"], row["source_kind"], row["revision"])
+    for table in ("trinket_identity_rows", "trinket_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Trinket items", "Trinket", "category", "353097")
     for row in rows("armor_ac"):
         category = row["armor_type"]
         add("armor_ac", row, category, "Armor", "category", ARMOR_REVISIONS[category])

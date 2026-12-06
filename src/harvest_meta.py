@@ -340,13 +340,14 @@ def ordinary_bone_weapon_hosts():
 
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    trinket_hosts = None
     bone_hosts = None
     finish_menus = None
     retained_paths = None
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -410,6 +411,18 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        if "trinket_prefix_source" in item:
+            from src.trinket_crafting import host_prefixes
+            if trinket_hosts is None:
+                trinket_hosts = host_prefixes(os.path.dirname(SHARD_PATH))
+            key = (item.get("url"), item["name"], item.get("ml"), item.get("type"), item.get("slot"))
+            entry = trinket_hosts.get(key)
+            if (entry is None or entry[0] != item["trinket_prefix_source"]
+                    or item.get("socket_source") != "wiki_tail"
+                    or "crafting" in item or "augmentUpgrades" in item):
+                raise ValueError(f"{key}: invalid or duplicate trinket crafting prefix")
+            item = dict(item, crafting=list(entry[1]))
+            del item["trinket_prefix_source"]
         if "bone_weapon_source" in item:
             from src.dino_native import ordinary_weapon_prefix
             if bone_hosts is None:
