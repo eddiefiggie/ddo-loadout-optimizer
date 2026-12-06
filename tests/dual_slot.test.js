@@ -138,6 +138,7 @@ const aug = (id, stat) => ({ variant_id: id, source_item: id, slot: "Augment", c
       "Five Rings": ["Ring", "Trinket"], "Legendary Five Rings": ["Ring", "Trinket"],
       "Shackles": ["Bracers", "Boots"], "Legendary Shackles": ["Bracers", "Boots"],
     });
+    for (const v of dual) assert.deepStrictEqual(v.augment_slots_norm.colors, ["Green"]);
     assert.ok(dual.every((v) => v.duplicable_worn === true), "none is Exclusive or a Minor Artifact");
     assert.deepStrictEqual(d.metadata.dual_slot_coverage, { dual_slot_items: 6, duplicable: 6 });
     assert.ok(dual.every((v) => (v.slavers_slots || []).length === 4), "each copy keeps its Slaver's slots");

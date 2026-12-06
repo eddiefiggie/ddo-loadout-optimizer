@@ -187,12 +187,14 @@ def test_long_bow_socket_receipts_preserve_both_catalog_copies_and_positions():
 
 
 def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
-    from src.slavers import BLANK_REVISIONS
+    from unittest.mock import patch
+    from src.slavers import BLANK_REVISIONS, STATION_SOCKET_CHOICES
 
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     blanks = [x for x in raw if "slavers_blank_source" in x]
     assert len(blanks) == 12
-    assert all(x["crafting"] == ["Green Augment Slot"] for x in blanks)
+    assert all("crafting" not in x for x in blanks)
+    assert STATION_SOCKET_CHOICES == ("Colorless", "Blue", "Yellow", "Green")
     records = HM.load()["records"]
     restored = list(HM.resolve_structure(blanks))
     for name in BLANK_REVISIONS:
@@ -200,8 +202,18 @@ def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
         assert len(pair) == 2 and {x["slot"] for x in pair} == set(records[name]["worn_slots"])
         assert pair[0]["crafting"] == pair[1]["crafting"] and len(pair[0]["crafting"]) == 6
 
+        assert pair[0]["crafting"][-1:] == ["Green Augment Slot"]
+
     host = next(x for x in blanks if x.get("slot") == "Belt")
-    for changes in ({"ml": 9}, {"url": "/page/Item:Shackles"}, {"slot": "Boots"},
+    with patch("src.slavers.STATION_SOCKET_CHOICES", ("Colorless", "Blue", "Yellow")):
+        try:
+            list(HM.resolve_structure([host]))
+        except ValueError as exc:
+            assert "missing from station menu" in str(exc)
+        else:
+            raise AssertionError("Unsupported finished configuration accepted")
+    for changes in ({"name": "Unsupported blank"}, {"crafting": ["Green Augment Slot"]},
+                    {"augmentUpgrades": {}}, {"ml": 9}, {"url": "/page/Item:Shackles"}, {"slot": "Boots"},
                     {"type": "Feet items"}, {"crafting": ["Slaver's Extra Slot"]}):
         try:
             list(HM.resolve_structure([dict(host, **changes)]))

@@ -20312,9 +20312,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 8,
         "name": "Chains",
         "pack_source": "wiki_quests",
@@ -20326,9 +20323,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -66055,9 +66049,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -66067,9 +66058,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 8,
         "name": "Five Rings",
         "pack_source": "wiki_quests",
@@ -96259,9 +96247,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 28,
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
@@ -96273,9 +96258,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -109134,9 +109116,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -109146,9 +109125,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 28,
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
@@ -130947,9 +130923,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 28,
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
@@ -130961,9 +130934,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -178549,9 +178519,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 8,
         "name": "Shackles",
         "pack_source": "wiki_quests",
@@ -178563,9 +178530,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
