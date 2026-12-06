@@ -10223,7 +10223,6 @@
     {
         "affixes": [],
         "name": "Cataclysmic Buckler",
-        "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b79cb9d2da89276f1f090cd5016facb5efb7a863ac9f970f2ed3ff6605800a8",
@@ -10233,7 +10232,6 @@
     {
         "affixes": [],
         "name": "Cataclysmic Large Shield",
-        "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b67f4eb32aaab90372030a4980f35ad31d305676feeeea1ae01dcfd20360b160",
@@ -10243,7 +10241,6 @@
     {
         "affixes": [],
         "name": "Cataclysmic Small Shield",
-        "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:29bd3b899e67660b9ce8dfdd066287b8725f665c56dfa328cc0283ffaa3edec4",
@@ -10253,7 +10250,6 @@
     {
         "affixes": [],
         "name": "Cataclysmic Tower Shield",
-        "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:531cd84f9c240e9ae33adf3b9cfdfe5fd773e59f403e4ad02c1e34cf85b4eb2f",
@@ -17699,33 +17695,33 @@
         "artifact_source": "wiki",
         "bone_blank_source": "e4d476bc8c4a42da72c534e21f57db6125337d36a6aec241893469b844a0bd30",
         "name": "Dinosaur Bone Belt",
-        "pack": "The Isle of Dread",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_dread_accessory:704041"
     },
     {
         "affixes": [],
         "artifact_source": "wiki",
         "bone_blank_source": "8ac4f1193d223ec9703202c3274a381f8da78a9231822f2192940d1b7b91b7f0",
         "name": "Dinosaur Bone Boots",
-        "pack": "The Isle of Dread",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_dread_accessory:704041"
     },
     {
         "affixes": [],
         "artifact_source": "wiki",
         "bone_blank_source": "c8ffdbfad0d4a22ac17be06198c59c959194d030ae90c2b53c8489c61e047639",
         "name": "Dinosaur Bone Bracers",
-        "pack": "The Isle of Dread",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_dread_accessory:704041"
     },
     {
         "affixes": [],
@@ -17819,11 +17815,11 @@
         "artifact_source": "wiki",
         "bone_blank_source": "10fc3bc4baf81c5d2221961edd0df18d5afe0bea0a3db409ba8920c0116491eb",
         "name": "Dinosaur Bone Gloves",
-        "pack": "The Isle of Dread",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_dread_accessory:704041"
     },
     {
         "affixes": [],
@@ -18093,11 +18089,11 @@
         "artifact_source": "wiki",
         "bone_blank_source": "799f2b81408fc5077e07fbcdf4c7222d374aa4a8be0119974b7f3f97b668cae3",
         "name": "Dinosaur Bone Necklace",
-        "pack": "The Isle of Dread",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_dread_accessory:704041"
     },
     {
         "affixes": [],
@@ -18170,11 +18166,11 @@
         "artifact_source": "wiki",
         "finger_prefix_source": "f52a70b2c7745bca79dd4ef4dbefa797518db55012aa7ef478aa60a6569739ca",
         "name": "Dinosaur Bone Ring",
-        "pack": "The Isle of Dread",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_dread_accessory:704041"
     },
     {
         "affixes": [],

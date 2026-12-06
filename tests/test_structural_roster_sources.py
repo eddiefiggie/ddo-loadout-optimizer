@@ -19,6 +19,13 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     def digest(records):
         return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
 
+    assert digest(restored) == "d303a11982443030ffbc4d6571dfae6106c890386b1c825f6e013d63c7e3523d"
+    # U75 preview-only items have no live acquisition pack.
+    for index, suffix in enumerate(("Buckler", "Large Shield", "Small Shield", "Tower Shield"), 803):
+        entry = restored[index]
+        assert entry["name"] == "Cataclysmic " + suffix and "pack" not in entry
+        entry["pack"] = "Lamordia"
+        restored[index] = dict(sorted(entry.items()))
     assert digest(restored) == "797821a5e206697120f60fbcfca7d1d8e07189c1f843438bfe2bf291069bdb3f"
     import csv
     with Path("docs/wiki-evidence/december-6-pack-corrections.csv").open(newline="") as stream:
@@ -83,9 +90,9 @@ def test_item_link_and_pack_require_both_independent_sources():
     links = [r for r in raw if r.get("url_source") == "wiki_item_revision"]
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
-    assert len(packs) == 3810 and all("pack" not in r for r in packs)
+    assert len(packs) == 3816 and all("pack" not in r for r in packs)
     assert not any("url" in r for r in raw)
-    assert sum("pack" in r for r in raw) == 40
+    assert sum("pack" in r for r in raw) == 30
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
     receipt = shard["records"][item["name"]]
@@ -1548,3 +1555,20 @@ def test_reviewed_pack_access_rejects_wrong_pack_revision_host_or_quest():
         if r.get("pack") == "Lamordia":
             assert r["name"] in {"Cataclysmic " + s for s in
                                  ("Buckler", "Small Shield", "Large Shield", "Tower Shield")}
+
+
+def test_dread_pack_requires_the_exact_accessory_item_and_location():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("pack_source") == "wiki_dread_accessory:704041"]
+    assert len(owners) == 6
+    for host in owners:
+        name = host["name"]
+        receipt = HM.load()["records"][name]
+        assert next(HM.resolve_quest_sources([host]))["pack"] == "The Isle of Dread"
+        for field, invalid in (("revid", 1), ("ml", 30), ("slot", "Weapon"),
+                               ("type", "Daggers"), ("quests", ["Dinosaur Bone crafting"])):
+            try:
+                list(HM.resolve_quest_sources([host], {"records": {name: dict(receipt, **{field: invalid})}}))
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted wrong {field} on {name}")

@@ -746,6 +746,18 @@ def reviewed_pack_owner(name, receipt, quests, entries):
     return "wiki_access:" + digest
 
 
+# The accessory blanks belong to the Isle of Dread crafting system (station
+# revision 704041). Their exact item pages independently identify the location.
+_DREAD_ACCESSORY_RECEIPTS = {
+    "Dinosaur Bone Belt": (636042, "Waist items", "Belt"),
+    "Dinosaur Bone Boots": (636044, "Feet items", "Boots"),
+    "Dinosaur Bone Bracers": (636045, "Wrist items", "Bracers"),
+    "Dinosaur Bone Gloves": (636046, "Hand items", "Gloves"),
+    "Dinosaur Bone Necklace": (636047, "Neck items", "Necklace"),
+    "Dinosaur Bone Ring": (636048, "Finger items", "Ring"),
+}
+
+
 def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
     """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
     records = None if shard is None else shard["records"]
@@ -767,6 +779,15 @@ def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
             raise ValueError(f"{item['name']}: invalid or duplicate Wiki quest source")
         resolved = dict(item, quests=list(quests))
         if "pack_source" in resolved:
+            if resolved["pack_source"] == "wiki_dread_accessory:704041":
+                identity = (receipt["revid"], receipt.get("type"), receipt.get("slot"))
+                if (_DREAD_ACCESSORY_RECEIPTS.get(item["name"]) != identity
+                        or receipt.get("ml") != 31 or quests != ["The Isle of Dread"]):
+                    raise ValueError(f"{item['name']}: invalid Dinosaur Bone accessory receipt")
+                resolved["pack"] = quests[0]
+                del resolved["quest_source"], resolved["pack_source"]
+                yield dict(sorted(resolved.items()))
+                continue
             if pack_mapping is None:
                 from src import adventure_packs
                 pack_mapping = adventure_packs.load()
