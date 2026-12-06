@@ -1805,14 +1805,12 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Amulet of the Stormreaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f"
+        "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f",
+        "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0"
     },
     {
         "affixes": [],
@@ -8383,14 +8381,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Breeze",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "164fb208cb2fdd9eb884bd522164b68b41d72b7922db4929a49a882ddc06c965"
     },
     {
         "affixes": [],
@@ -11786,14 +11782,12 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Circle of Hatred",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8"
+        "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8",
+        "fixed_raid_source": "2ae7975e1adfb36bce6824aff653737f2e43c8c7b1b55ac1c7b7c6d69c8e51ca"
     },
     {
         "affixes": [
@@ -12871,15 +12865,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Cloudburst",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:fbba81039c9fc9a381edd259809e0a868c3df4c9458a98ab8c18f930c3f076d5"
+        "affix_carrier_source": "numeric:fbba81039c9fc9a381edd259809e0a868c3df4c9458a98ab8c18f930c3f076d5",
+        "fixed_raid_source": "ac5ef318dcba0699e7c97beae4ac0c0675d147eaabd8c721788f947b14715674"
     },
     {
         "affixes": [
@@ -17689,14 +17681,12 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Deific Diadem",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f"
+        "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f",
+        "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58"
     },
     {
         "affixes": [],
@@ -20660,15 +20650,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Dreamspitter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:d977ac1644aa78684640cc3cffb1d2d13b0435efd40801d677b26c073092f17e"
+        "affix_carrier_source": "numeric:d977ac1644aa78684640cc3cffb1d2d13b0435efd40801d677b26c073092f17e",
+        "fixed_raid_source": "055b01b3716391fbe01f22c8e85673c68e0789c7a0a36d37ec2b82ebd1cef1d4"
     },
     {
         "affixes": [],
@@ -23796,15 +23784,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Enduring Conviction",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a2d73af077a460d790bae2d33b5c6d94d7b0488deca35f1968747c3009b71da2"
+        "affix_carrier_source": "numeric:a2d73af077a460d790bae2d33b5c6d94d7b0488deca35f1968747c3009b71da2",
+        "fixed_raid_source": "fb5119c9068e867a05475e34fcf25681a00ad1548978056a13be4ab2bd0116f0"
     },
     {
         "affixes": [],
@@ -37416,14 +37402,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Gauntlets of Eternity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "861646602a622955cf5394d0079a091567a249e447f5f715ded28666e9cd1aa9"
     },
     {
         "affixes": [
@@ -42170,15 +42154,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Head of Good Fortune",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a4693c76d2fb3cddd54abb9bd34b9b197c98c0f20bd69359311e6f77a6484442"
+        "affix_carrier_source": "numeric:a4693c76d2fb3cddd54abb9bd34b9b197c98c0f20bd69359311e6f77a6484442",
+        "fixed_raid_source": "8ccf04731cd3f5bdb58a103aff4233055b5b6153328cdc434a8a0cac7f4f381e"
     },
     {
         "affixes": [
@@ -72822,14 +72804,12 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Litany of the Dead",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198"
+        "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198",
+        "fixed_raid_source": "4e08279f7664bc3a680afbe6399c82ddc8065de33aca38e935d9f0ef661e6ffe"
     },
     {
         "affixes": [],
@@ -74396,14 +74376,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Madstone Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "6d1f982685879d7038295b9cde08cdf6b2914e6baa03d30310cc64ea906d3e06"
     },
     {
         "affixes": [
@@ -74426,15 +74404,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Madstone Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:71ad5aab0b0e1adfd55e589c4caca77f221ae5e74ecad17aebd655cba307a15e"
+        "affix_carrier_source": "numeric:71ad5aab0b0e1adfd55e589c4caca77f221ae5e74ecad17aebd655cba307a15e",
+        "fixed_raid_source": "0c776fa5c23ac2f69b557494e624dec6ff2035742e901a243d318933523ef734"
     },
     {
         "affixes": [],
@@ -79785,14 +79761,12 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Noxious Embers",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5"
+        "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5",
+        "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d"
     },
     {
         "affixes": [],
@@ -83779,14 +83753,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Purging the Pantheon",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:03016c9448f3ce182ac6e71dc1ce47a2c71dd85eda0cd7a316d51ff29a25e9e0"
+        "url_source": "wiki_receipt_path:03016c9448f3ce182ac6e71dc1ce47a2c71dd85eda0cd7a316d51ff29a25e9e0",
+        "fixed_raid_source": "278d60e5381e3a86fef73774f1a999505308c1bd6fd22d85a24cb5871358cb1c"
     },
     {
         "affixes": [
@@ -84067,14 +84039,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Quiver of Alacrity",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "282a9e0d0e91cb7bdd75a7edc638f09bd7766be5092a3ae31858b4195c9a4041"
     },
     {
         "affixes": [
@@ -85911,14 +85881,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Ring of Lies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004"
+        "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004",
+        "fixed_raid_source": "535f5395f7973b2c53e9629e770ce1748165d6afda5e0a4795ac0c440d45980a"
     },
     {
         "affixes": [],
@@ -93051,14 +93019,12 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Shroud of the Abbot",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "8e92ef647fe6dac626e58bb6ea1e680ca7b87a04075e2e41c01bf3cf4f426b48"
     },
     {
         "affixes": [],
@@ -96737,15 +96703,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Staff of the Petitioner",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:659cdf56d8b1da197b60d0fd3fe40e54d0bf880574d557eb482f8c862968a995",
-        "affix_carrier_source": "numeric:f081535bc9face9bca62e4ffb491148bc3eed83dcc925f0f8d45542404d948ec"
+        "affix_carrier_source": "numeric:f081535bc9face9bca62e4ffb491148bc3eed83dcc925f0f8d45542404d948ec",
+        "fixed_raid_source": "287748cf0aef60d6e6728f103a78d9fb6eea4292a007dafe6ea0b5cd5e23024d"
     },
     {
         "affixes": [],
@@ -97846,15 +97810,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Stormreaver's Napkin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4a8cdafefc8a5f90e2719e81e1e9ead8c6728d2a3c4bfd94841820376e5f7a3b",
-        "affix_carrier_source": "numeric:9f81d6b50befc0d9d3879aa4766fa7f33b04239bdb725e01c8004423f5230e9e"
+        "affix_carrier_source": "numeric:9f81d6b50befc0d9d3879aa4766fa7f33b04239bdb725e01c8004423f5230e9e",
+        "fixed_raid_source": "7b232dfb938770999edfcb76522d3c6838ba5df7e97d850d83e91cf54d3f92b5"
     },
     {
         "affixes": [],
@@ -99978,14 +99940,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Tenderizer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "f9e6333969150cbf5353bc48b639b170e34430540a22a5c0b8e4ac1fe2036eac"
     },
     {
         "affixes": [],
@@ -105790,14 +105750,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Treason",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "043c16cb463aba14dff10fa06d4dc855fa74c7b39592f2ddd8c249250bd262b0"
     },
     {
         "affixes": [],
@@ -106577,27 +106535,23 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Unwavering Ardency",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825"
+        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825",
+        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Unwavering Ardency",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825"
+        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825",
+        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e"
     },
     {
         "affixes": [],
@@ -106873,15 +106827,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Ventilated Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:bebf8ddf43b47630cb83d6d831543450557707f39616ee763c95ac521748844f"
+        "affix_carrier_source": "numeric:bebf8ddf43b47630cb83d6d831543450557707f39616ee763c95ac521748844f",
+        "fixed_raid_source": "5603d32108068db8f75a35286ca22d41d8e15ea704a1dad72091ac8313be3e67"
     },
     {
         "affixes": [
@@ -107045,14 +106997,12 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Vile Blasphemy",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee"
+        "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
+        "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c"
     },
     {
         "affixes": [
@@ -109248,14 +109198,12 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Wretched Twilight",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2b8ff1baa2db5b0649e59b2ae10d374f1ff7dc207505bb319a4d2fd600a07d0b"
+        "url_source": "wiki_receipt_path:2b8ff1baa2db5b0649e59b2ae10d374f1ff7dc207505bb319a4d2fd600a07d0b",
+        "fixed_raid_source": "a1876cf77b0e423d39746fbb83379930b82fe229a0b62cb05cdb4d790cdbaecb"
     },
     {
         "affixes": [],

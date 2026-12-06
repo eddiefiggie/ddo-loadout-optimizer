@@ -1264,3 +1264,28 @@ def test_named_scale_ownership_excludes_quarterstaff_layouts():
         except ValueError:
             continue
         raise AssertionError(f"unexpected named Scale receipt match for {change}")
+
+
+def test_fixed_raid_markers_bind_both_revisions_and_preserve_duplicate_and_litany():
+    from collections import Counter
+    from src.upgraded_items import host_receipts, restore_marker
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = host_receipts(Path(HM.SHARD_PATH).parent)
+    owned = [r for r in raw if "fixed_raid_source" in r]
+    assert len(owned) == 26 and all("crafting" not in r for r in owned)
+    restored = list(HM.resolve_structure(owned))
+    assert len(hosts) == 25 and set(hosts) == {i["url"] for i in restored}
+    assert all(i["crafting"] == ["Upgradeable Item"] for i in restored)
+    counts = Counter(i["name"] for i in restored)
+    assert counts["Unwavering Ardency"] == 2 and counts["Litany of the Dead"] == 1
+    item = dict(restored[0], fixed_raid_source=owned[0]["fixed_raid_source"])
+    del item["crafting"]
+    meta = HM.load()["records"][item["name"]]
+    for change, m in (({"ml": 2}, meta), ({"type": "Orbs"}, meta), ({"url": "/page/Item:Other"}, meta),
+                      ({"fixed_raid_source": owned[1]["fixed_raid_source"]}, meta), ({"crafting": []}, meta),
+                      ({}, dict(meta, revid=0))):
+        try:
+            restore_marker(dict(item, **change), hosts, m)
+        except ValueError:
+            continue
+        raise AssertionError(f"incorrect fixed raid marker accepted for {change}")

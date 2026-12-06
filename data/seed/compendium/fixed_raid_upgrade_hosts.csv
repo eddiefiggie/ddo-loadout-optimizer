@@ -1,0 +1,26 @@
+item_path,printed_ml,type,slot,item_revision,metadata_revision,printed_marker,stage_summary
+/page/Item:Quiver_of_Alacrity,None,Quiver items,Quiver,634094,634094,Upgradeable Item (Black Abbot),Adds Striding +30%
+/page/Item:Amulet_of_the_Stormreaver,13,Neck items,Necklace,628247,628247,Upgradeable Item (Stormreaver),"Protection 4 to 5, Electric Resistance 30 to 40"
+/page/Item:Circle_of_Hatred,13,Finger items,Ring,731234,628985,Upgradeable Item (Black Abbot),"Harm 3 to 5 charges, Incite 20 to 30"
+/page/Item:Deific_Diadem,13,Head items,Helm,690596,690596,Upgradeable Item (Black Abbot),"Lesser Heighten 3 to 5 charges, adds Evocation Focus 2"
+/page/Item:Gauntlets_of_Eternity,13,Hand items,Gloves,631036,631036,Upgradeable Item (Stormreaver),"Heal and Repair 13 to 15, Devotion 60 to 72"
+/page/Item:Head_of_Good_Fortune,13,Trinket items,Trinket,631377,631377,Upgradeable Item (Stormreaver),"Fortification 75 to 100%, adds Dodge 4%"
+/page/Item:Litany_of_the_Dead,13,Trinket items,Trinket,633265,633265,Upgradeable Item (Black Abbot),Removes Taint of Evil
+/page/Item:Madstone_Boots,13,Feet items,Boots,633358,633358,Upgradeable Item (Stormreaver),"Dexterity 4 to 6, Potency 48 to 52, Striding 20 to 30%"
+/page/Item:Noxious_Embers,13,Neck items,Necklace,633792,633792,Upgradeable Item (Black Abbot),"Lesser Maximize 3 to 5 charges, Spell Lore III to VI"
+/page/Item:Purging_the_Pantheon,13,Waist items,Belt,731216,634068,Upgradeable Item (Black Abbot),"Quell 3 to 5 charges, Fortification 75 to 100%"
+/page/Item:Ring_of_Lies,13,Finger items,Ring,722364,722364,Upgradeable Item (Stormreaver),"Adds Exceptional Charisma skills 2, Deception to Improved"
+/page/Item:Stormreaver%27s_Napkin,13,Back items,Cloak,690584,690584,Upgradeable Item (Stormreaver),Adds Spell Penetration II
+/page/Item:Ventilated_Bracers,13,Wrist items,Bracers,635708,635708,Upgradeable Item (Stormreaver),"Armor Bonus 6 to 7, Enhanced Disable and Open Lock 3 to 5"
+/page/Item:Vile_Blasphemy,13,Hand items,Gloves,635720,635720,Upgradeable Item (Black Abbot),"Power Drain 1 to 3 charges, adds Greater Dispelling Guard"
+/page/Item:Wretched_Twilight,13,Back items,Cloak,677098,677098,Upgradeable Item (Black Abbot),"Sneak Attack Bonus 4 to 5, adds Void Lore V"
+/page/Item:Breeze,14,Quarterstaffs,Weapon,691302,691302,Upgradeable Item (Black Abbot),"Adds Greater Sirocco, Telekinetic to Greater"
+/page/Item:Cloudburst,14,Great Swords,Weapon,629070,629070,Upgradeable Item (Stormreaver),Adds Lightning Strike
+/page/Item:Dreamspitter,14,Quarterstaffs,Weapon,690590,690590,Upgradeable Item (Stormreaver),Adds Force Burst
+/page/Item:Enduring_Conviction,14,Long Swords,Weapon,645967,645967,Upgradeable Item (Black Abbot),Evil Outsider Bane to Greater
+/page/Item:Madstone_Shield,14,Tower shields,Offhand,633360,633360,Upgradeable Item (Stormreaver),Adds Improved Bashing and Shield Bashing 10%
+/page/Item:Shroud_of_the_Abbot,14,Cloth armor,Armor,708661,708661,Upgradeable Item (Black Abbot),"Light Resistance 20 to 30, adds Lesser Arcane Augmentation IX"
+/page/Item:Staff_of_the_Petitioner,14,Quarterstaffs,Weapon,690595,690595,Upgradeable Item (Black Abbot),Adds Potency 48 and Spellcasting Implement 15
+/page/Item:Tenderizer,14,Morningstars,Weapon,635265,635265,Upgradeable Item (Stormreaver),Adds Bone Breaking and Spikes
+/page/Item:Treason,14,Short Swords,Weapon,677097,677097,Upgradeable Item (Stormreaver),"Sneak Attack Bonus 3 to 4, Armor Piercing 10 to 15%"
+/page/Item:Unwavering_Ardency,14,Long Bows,Weapon,635678,635678,Upgradeable Item (Black Abbot),Adds Blinding Embers
