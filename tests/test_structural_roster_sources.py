@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8205 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 4578
+    assert sum("url" in r for r in raw) == 2157
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -343,3 +343,24 @@ def test_conditional_socket_receipts_bind_exact_variants_and_preserve_export_ord
             except ValueError:
                 continue
             raise AssertionError(f"Accepted mismatched conditional socket evidence for {item['name']}")
+
+
+def test_socket_receipt_urls_require_exact_identity_and_provenance():
+    from unittest.mock import patch
+    paths = HM.owned_socket_item_paths()
+    key, (path, owner) = next(iter(paths.items()))
+    name, ml, category, slot = key
+    row = dict(name=name, ml=ml, type=category, slot=slot, url_source=owner)
+    assert next(HM.resolve_structure([row]))["url"] == path
+    for altered, index in [
+        (row, {}), (dict(row, url=path), paths),
+        (dict(row, name=name.lower()), paths), (dict(row, ml=ml+1), paths),
+        (dict(row, type="unknown"), paths), (dict(row, slot="unknown"), paths),
+        (dict(row, url_source="wiki_socket_path:" + "0"*64), paths),
+    ]:
+        with patch.object(HM, "owned_socket_item_paths", return_value=index):
+            try:
+                next(HM.resolve_structure([altered]))
+            except ValueError:
+                continue
+            raise AssertionError("missing, mismatched or duplicate owned link accepted")

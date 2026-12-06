@@ -279,8 +279,39 @@ def fixed_host_sockets(status="owned"):
     return sockets
 
 
+def owned_socket_item_paths():
+    """Index literal links in independently owned, ordinary socket receipts."""
+    paths = {}
+    directory = os.path.dirname(SHARD_PATH)
+    with open(os.path.join(directory, "fixed_host_sockets.csv"), newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            if row["status"] != "owned":
+                continue
+            path, level = row["item_path"], row["ml"]
+            if (not path.startswith("/page/Item:") or not path[len("/page/Item:"):]
+                    or row["source_kind"] not in ("item", "category")
+                    or not re.fullmatch(r"[1-9][0-9]*", row["revision"])):
+                raise ValueError(f"{path}: invalid owned URL receipt")
+            if level == "None" and row["source_kind"] == "item":
+                ml = 1
+            elif re.fullmatch(r"[1-9][0-9]*", level):
+                ml = int(level)
+            else:
+                raise ValueError(f"{path}: unknown owned URL receipt level")
+            title = unquote(path[len("/page/Item:"):]).replace("_", " ")
+            key = (title, ml, row["category"], row["slot"])
+            if key in paths:
+                raise ValueError(f"{key}: ambiguous owned URL receipt")
+            # Pin the literal link, printed identity and its provenance on this owner.
+            fields = [path, level, row["category"], row["slot"], row["source_kind"], row["revision"]]
+            signature = hashlib.sha256(json.dumps(fields, separators=(",", ":")).encode()).hexdigest()
+            paths[key] = (path, "wiki_socket_path:" + signature)
+    return paths
+
+
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    socket_paths = None
     socket_tails = None
     for item in items:
         if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "slavers_blank_source")):
@@ -308,6 +339,15 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                     any(item[f] != metadata.get(f) for f in ("ml", "type", "slot"))):
                 raise ValueError(f"{key}: missing or duplicate revisioned item URL")
             item = dict(item, url=revision_paths[key])
+            del item["url_source"]
+        elif str(item.get("url_source", "")).startswith("wiki_socket_path:"):
+            if socket_paths is None:
+                socket_paths = owned_socket_item_paths()
+            key = (item["name"], item["ml"], item["type"], item["slot"])
+            entry = socket_paths.get(key)
+            if "url" in item or entry is None or entry[1] != item["url_source"]:
+                raise ValueError(f"{key}: missing, changed or duplicate owned URL receipt")
+            item = dict(item, url=entry[0])
             del item["url_source"]
         elif "url_source" in item:
             if paths is None:
