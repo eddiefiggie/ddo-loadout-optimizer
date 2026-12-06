@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.4 sources the final 30 pack fields and 529 ordered affix placements. Browse and the solver exclude four heroic Cataclysmic shields available only in the Lamannia Test Dojo. Their catalog IDs remain available for saved builds.
+
 Build 12062026.3 sources 322 ordered affix placements, 295 pack fields and the Legendary Renegade Champion and Archivist set definitions. The roster corrects 159 acquisition fields. The served dataset changes only the two sets’ citations and the build ID.
 
 Build 12062026.2 sources the final 48 raw item links and the remaining structural fields, including eight Night Revels level corrections and the excluded Leaves of the Forest family index. Wiki receipts also supply ordered drop menus and quarterstaff insert declarations. All served items retain their exact bytes. The minimum-level overlay correction count falls from eight to zero.
