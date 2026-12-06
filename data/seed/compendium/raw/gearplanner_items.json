@@ -33882,12 +33882,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Claw (Accessory) (artifact)",
-            "Fang (Accessory) (artifact)",
-            "Horn (Accessory) (artifact)",
-            "Scale (Accessory) (artifact)"
-        ],
+        "bone_blank_source": "e4d476bc8c4a42da72c534e21f57db6125337d36a6aec241893469b844a0bd30",
         "name": "Dinosaur Bone Belt",
         "pack": "The Isle of Dread",
         "quest_source": "wiki",
@@ -33898,12 +33893,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Claw (Accessory) (artifact)",
-            "Fang (Accessory) (artifact)",
-            "Horn (Accessory) (artifact)",
-            "Scale (Accessory) (artifact)"
-        ],
+        "bone_blank_source": "8ac4f1193d223ec9703202c3274a381f8da78a9231822f2192940d1b7b91b7f0",
         "name": "Dinosaur Bone Boots",
         "pack": "The Isle of Dread",
         "quest_source": "wiki",
@@ -33914,12 +33904,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Claw (Accessory) (artifact)",
-            "Fang (Accessory) (artifact)",
-            "Horn (Accessory) (artifact)",
-            "Scale (Accessory) (artifact)"
-        ],
+        "bone_blank_source": "c8ffdbfad0d4a22ac17be06198c59c959194d030ae90c2b53c8489c61e047639",
         "name": "Dinosaur Bone Bracers",
         "pack": "The Isle of Dread",
         "quest_source": "wiki",
@@ -33935,12 +33920,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Fang (Armor)",
-            "Fang (Weapon)",
-            "Scale (Armor)",
-            "Scale (Weapon)"
-        ],
+        "bone_blank_source": "1709b76db4fe773226f7ee2334708c8fdc6fb38b3c935d9c6cfcc9b4afaf8023",
         "name": "Dinosaur Bone Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -33950,13 +33930,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Accessory)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Accessory)"
-        ],
+        "bone_blank_source": "e4d2eff1b97e30c6aa90e8b281e5f8ee8d7cb4d0d891e93f056d9b5a422f4914",
         "name": "Dinosaur Bone Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34025,13 +33999,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Armor)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)"
-        ],
+        "bone_blank_source": "a5b22beb632db050f34f2539a2d6bdd5988c17ba257f461b16cd908eb5e0b335",
         "name": "Dinosaur Bone Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34074,12 +34042,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Claw (Accessory) (artifact)",
-            "Fang (Accessory) (artifact)",
-            "Horn (Accessory) (artifact)",
-            "Scale (Accessory) (artifact)"
-        ],
+        "bone_blank_source": "10fc3bc4baf81c5d2221961edd0df18d5afe0bea0a3db409ba8920c0116491eb",
         "name": "Dinosaur Bone Gloves",
         "pack": "The Isle of Dread",
         "quest_source": "wiki",
@@ -34233,13 +34196,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Accessory)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Accessory)"
-        ],
+        "bone_blank_source": "b3943583154bc48c8e4574fef37b5ba6e505d68ec98f1376203d36fa44897c48",
         "name": "Dinosaur Bone Helmet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34303,12 +34260,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Fang (Armor)",
-            "Fang (Weapon)",
-            "Scale (Armor)",
-            "Scale (Weapon)"
-        ],
+        "bone_blank_source": "5c8b0cb23b6162b7619627c3236a450b2cf64464905b06ba80cf1a73da0759bf",
         "name": "Dinosaur Bone Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34436,13 +34388,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Armor)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)"
-        ],
+        "bone_blank_source": "b1937260df6578951a8083742f7161051ef370d36a445c9a17bc22486fa388a1",
         "name": "Dinosaur Bone Mail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34485,12 +34431,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Claw (Accessory) (artifact)",
-            "Fang (Accessory) (artifact)",
-            "Horn (Accessory) (artifact)",
-            "Scale (Accessory) (artifact)"
-        ],
+        "bone_blank_source": "799f2b81408fc5077e07fbcdf4c7222d374aa4a8be0119974b7f3f97b668cae3",
         "name": "Dinosaur Bone Necklace",
         "pack": "The Isle of Dread",
         "quest_source": "wiki",
@@ -34506,12 +34447,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Fang (Armor)",
-            "Fang (Weapon)",
-            "Scale (Armor)",
-            "Scale (Weapon)"
-        ],
+        "bone_blank_source": "2dd90fc454af11a1d67b0f37634b33084bed438c914d467ddd80b0260908fc3d",
         "name": "Dinosaur Bone Orb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34527,13 +34463,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Armor)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)"
-        ],
+        "bone_blank_source": "b5bec4cdf3be1c92ae5a36926cb18a4e20c1c4676c2111814fc5b80fa3b3de8a",
         "name": "Dinosaur Bone Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34629,13 +34559,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Armor)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)"
-        ],
+        "bone_blank_source": "e0d53cde63ac502378eacd8ab4ecf5aacdbcf091e8b987c4a56c3e6a43f06bc9",
         "name": "Dinosaur Bone Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34645,12 +34569,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Fang (Armor)",
-            "Fang (Weapon)",
-            "Scale (Armor)",
-            "Scale (Weapon)"
-        ],
+        "bone_blank_source": "933f487689b1aa216c7f716eb1a641e6b14cee18006f5aa510963acd3cf41eea",
         "name": "Dinosaur Bone Runearm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34751,12 +34670,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Fang (Armor)",
-            "Fang (Weapon)",
-            "Scale (Armor)",
-            "Scale (Weapon)"
-        ],
+        "bone_blank_source": "5af576b2f29a0490cc495a37caa9940d781d5039699d705ecd5de395997b1e9c",
         "name": "Dinosaur Bone Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34835,12 +34749,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Fang (Armor)",
-            "Fang (Weapon)",
-            "Scale (Armor)",
-            "Scale (Weapon)"
-        ],
+        "bone_blank_source": "beff0d28a64cdc8172ea5e3e2f4e6b9bf09f6a227e15690daa54078eddd4b5bc",
         "name": "Dinosaur Bone Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34872,13 +34781,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Armor)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)"
-        ],
+        "bone_blank_source": "fbca37e2ea651c50ef84f55a62b94c297e7809a7f76802371b79a4096875cca5",
         "name": "Dinosaur Plate Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34894,13 +34797,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Accessory)",
-            "Fang (Armor)",
-            "Horn (Accessory)",
-            "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)"
-        ],
+        "bone_blank_source": "272abc5a60c4ac86b9791037336feffcd56b8403e1ff6c1a17b376995078706a",
         "name": "Dinosaur Scale Plate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",

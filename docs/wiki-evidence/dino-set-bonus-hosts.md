@@ -183,3 +183,5 @@ individually observed links to their weapon-category and item metadata
 revisions. The links, level, category and normal sockets are independently
 checked against `fixed_host_sockets.csv`. The 80 stored positions include
 both Long Bow copies for each variant. Quarterstaffs have specialized menus.
+
+The nonweapon host manifest joins 19 exact ML31 category links and individual metadata revisions to the retained crafting table’s named class members. The source capture is the `hostItems` table in `data/seed/compendium/raw/dino_crafting.json` at commit `3ee5e90`. Its ordered insert domains and set-choice flags are retained in `src/dino_native.py`. The export preserves alphabetical marker order. Six armor blanks and the cloak and helmet include a set choice. The six offhands combine Weapon and Armor insert domains. Five minor-artifact accessories require independent artifact membership. The ring already uses its Finger category receipt. [Dinosaur Bone crafting](https://ddowiki.com/?oldid=704041)

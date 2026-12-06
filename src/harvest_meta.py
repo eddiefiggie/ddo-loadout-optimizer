@@ -341,13 +341,14 @@ def ordinary_bone_weapon_hosts():
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     accessory_hosts = {}
+    blank_hosts = None
     bone_hosts = None
     finish_menus = None
     retained_paths = None
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -429,6 +430,21 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                     raise ValueError(f"{key}: missing independent artifact membership")
             item = dict(item, crafting=list(entry[1]))
             del item[source]
+        if "bone_blank_source" in item:
+            from src.bone_blank_prefixes import blank_prefixes
+            if shard is None:
+                shard = load()
+            if blank_hosts is None:
+                blank_hosts = blank_prefixes(os.path.dirname(SHARD_PATH), shard["records"])
+            key = tuple(item.get(k) for k in ("url", "name", "ml", "type", "slot"))
+            entry = blank_hosts.get(key)
+            if (entry is None or item["bone_blank_source"] != entry[0]
+                    or bool(item.get("artifact")) != entry[2]
+                    or (entry[2] and (artifact_roster is None or (key[0], key[2]) not in artifact_roster))
+                    or item.get("socket_source") != "wiki_tail" or "crafting" in item or "augmentUpgrades" in item):
+                raise ValueError(f"{key}: invalid nonweapon bone blank prefix")
+            item = dict(item, crafting=list(entry[1]))
+            del item["bone_blank_source"]
         if "bone_weapon_source" in item:
             from src.dino_native import ordinary_weapon_prefix
             if bone_hosts is None:

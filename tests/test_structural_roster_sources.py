@@ -533,3 +533,33 @@ def test_finger_category_corroborates_complete_existing_finishing_menus():
             qualifier = {"Enhancement": "", "Insight": "Insightful "}[option["bonus_type"]]
             labels.append(f"{qualifier}{option['stat']} +{option['value']}")
         assert sorted(labels) == sorted(receipt["printed_choices"].split("|"))
+
+
+def test_nonweapon_bone_blanks_require_complete_host_and_class_evidence():
+    from unittest.mock import patch
+    from src import bone_blank_prefixes
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "bone_blank_source" in r]
+    assert len(owned) == 19 and all("crafting" not in r for r in owned)
+    belt = next(r for r in owned if r["name"] == "Dinosaur Bone Belt")
+    orb = next(r for r in owned if r["name"] == "Dinosaur Bone Orb")
+    ring = next(r for r in raw if r["name"] == "Dinosaur Bone Ring")
+    assert "finger_prefix_source" in ring and "bone_blank_source" not in ring
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("invalid nonweapon blank ownership accepted")
+    rejected({k:v for k,v in belt.items() if k != "artifact_source"})
+    rejected(dict(orb, crafting=[]))
+    rejected(dict(orb, bone_blank_source=belt["bone_blank_source"]))
+    rejected(dict(orb, socket_source="wiki"))
+    with patch.object(bone_blank_prefixes, "blank_prefixes", return_value={}):
+        rejected(orb)
+    from copy import deepcopy
+    altered = deepcopy(bone_blank_prefixes.native_dino_seed())
+    shields = next(r for r in altered["crafted_hosts"] if r["host_category"] == "Shields")
+    shields["iod_slots"].pop()
+    with patch.object(bone_blank_prefixes, "native_dino_seed", return_value=altered):
+        rejected(orb)

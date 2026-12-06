@@ -1,0 +1,20 @@
+item_path,category,slot,category_revision,item_revision,host_class,class_member
+/page/Item:Dinosaur_Bone_Cloak,Back items,Cloak,206371,651328,Non-Minor Artifact Accessories,Cloak
+/page/Item:Dinosaur_Bone_Helmet,Head items,Helm,206374,629497,Non-Minor Artifact Accessories,Helmet
+/page/Item:Dinosaur_Bone_Necklace,Neck items,Necklace,206376,636047,Minor Artifact Accessories,Necklace
+/page/Item:Dinosaur_Bone_Bracers,Wrist items,Bracers,206369,636045,Minor Artifact Accessories,Bracers
+/page/Item:Dinosaur_Bone_Gloves,Hand items,Gloves,206372,636046,Minor Artifact Accessories,Gloves
+/page/Item:Dinosaur_Bone_Belt,Waist items,Belt,206367,636042,Minor Artifact Accessories,Belt
+/page/Item:Dinosaur_Bone_Boots,Feet items,Boots,206368,636044,Minor Artifact Accessories,Boots
+/page/Item:Dinosaur_Bone_Outfit,Cloth armor,Armor,512261,629513,Armors,Outfit
+/page/Item:Dinosaur_Bone_Robe,Cloth armor,Armor,512261,629519,Armors,Robe
+/page/Item:Dinosaur_Bone_Mail,Light armor,Armor,412487,629508,Armors,Light Armor
+/page/Item:Dinosaur_Bone_Docent,Docents,Armor,412496,675443,Armors,Docent
+/page/Item:Dinosaur_Plate_Armor,Heavy armor,Armor,535846,629532,Armors,Heavy Armor
+/page/Item:Dinosaur_Scale_Plate,Medium armor,Armor,412492,629533,Armors,Medium Armor
+/page/Item:Dinosaur_Bone_Orb,Orbs,Offhand,383631,629512,Shields,Orb
+/page/Item:Dinosaur_Bone_Large_Shield,Large shields,Offhand,326875,629501,Shields,Large Shield
+/page/Item:Dinosaur_Bone_Runearm,Rune Arms,Offhand,622595,629520,Shields,Runearm
+/page/Item:Dinosaur_Bone_Tower_Shield,Tower shields,Offhand,326878,629530,Shields,Tower Shield
+/page/Item:Dinosaur_Bone_Buckler,Bucklers,Offhand,326874,629479,Shields,Buckler
+/page/Item:Dinosaur_Bone_Small_Shield,Small shields,Offhand,326877,629526,Shields,Small Shield
