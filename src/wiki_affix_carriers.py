@@ -502,6 +502,69 @@ def ordered_numeric_carrier(item, receipt, row):
     return prefix + digest, output
 
 
+# Each entry identifies a separately owned effect between the activation and a
+# target grant: printed line, table, effect revision, literal, stored value/type.
+_ACTIVATED_INSERTS = {
+    "Wolf Whistle": [(1, "fixed_ranked_equipment", 527599, "Heightened Awareness 2", "Heightened Awareness", "2", "Insight")],
+    "Epic Wolf Whistle": [(1, "fixed_ranked_equipment", 527601, "Heightened Awareness 4", "Heightened Awareness", "4", "Insight")],
+    "Legendary Wolf Whistle": [(1, "fixed_ranked_equipment", 527603, "Heightened Awareness 6", "Heightened Awareness", "6", "Insight")],
+    "Twisted Talisman": [(1, "fixed_named_effect_families", 206376, "Blood Sacrifice", "Blood Sacrifice", "Blood Sacrifice", "Bool"),
+                        (2, "fixed_equipment_lore", 635639, "Void Lore +10%", "Void Lore", "10", "Equipment")],
+    "The Magic Conch": [(2, "fixed_equipment_lore", 635390, "Sonic Lore +9%", "Sonic Lore", "9", "Equipment")],
+    "Bloodrage Symbiont": [(3, "fixed_sensory_defense", 527640, "Proof Against Poison +6", "Proof Against Poison", "6", "Enhancement")],
+    "Epic Token of the Proven": [(1, "fixed_guard_procs", 697806, "Invisibility Guard", "Invisibility Guard", "Invisibility Guard", "Bool")],
+    "Epic Helm of the Red Dragon": [(2, "fixed_accessory_families", 206374, "Magma Surge Guard", "Magma Surge Guard", "Magma Surge Guard", "Bool")],
+    "Legendary Helm of the Red Dragon": [(2, "fixed_guard_immunities", 632461, "Legendary Magma Surge Guard", "Legendary Magma Surge Guard", "Legendary Magma Surge Guard", "Bool")],
+}
+
+# Retained raw occurrences also identify whether the typed item list contains them.
+_ACTIVATED_RETAINED = {
+    "Noxious Embers": (2, "Efficient Metamagic - Enlarge I", "Efficient Metamagic - Enlarge", "Enhancement", "1", False),
+    "Epic Noxious Embers": (1, "Efficient Metamagic - Enlarge II", "Efficient Metamagic - Enlarge", "Enhancement", "2", False),
+    "Thaarak Bracelet": (2, "DR 3/Lawful", "DR", "Lawful", "3", False),
+    "Bloodrage Symbiont": (2, "DR 5/-", "DR", "-", "5", False),
+    "Epic Token of the Proven": (3, "Lesser Displacement", "Lesser Displacement", "Bool", 1, True),
+    "Legendary Dusk Heart": (1, "Dusk", "Dusk", "Bool", 1, True),
+    "The Magic Conch": (1, "Soundproof", "Soundproof", "Bool", 1, True),
+    "Epic Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
+    "Legendary Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
+}
+
+
+def verified_activation_coordinates(row, grants, tail):
+    name = row["name"]
+    lines = row["lines"]
+    inserted = set()
+    for pos, table, revision, literal, effect, value, bonus in _ACTIVATED_INSERTS.get(name, ()):
+        with SHARD.with_name(table + ".csv").open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["effect"] == effect and r["catalog_name"] == name]
+        fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
+        expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
+                    str(pos), str(revision), value, bonus, "1"]
+        if (len(anchors) != 1 or [anchors[0][field] for field in fields] != expected or lines[pos:pos+1] != [literal]
+                or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed independent {effect} occurrence")
+        inserted.add(pos)
+    retained = _ACTIVATED_RETAINED.get(name)
+    coords = []
+    typed, export = 0, 1
+    for printed in range(1, len(lines)):
+        if printed in inserted:
+            continue
+        if retained and printed == retained[0]:
+            _, literal, stat, bonus, value, in_receipt = retained
+            raw = dict(name=stat, type=bonus, value=value)
+            if (lines[printed] != literal or tail[1:2] != [raw] or tail.count(raw) != 1
+                    or (in_receipt and grants[typed:typed+1] != [[stat, bonus, value]])):
+                raise ValueError(f"{name}: retained {stat} occurrence changed")
+            typed += int(in_receipt)
+        else:
+            coords.append([printed, typed, export])
+            typed += 1
+        export += 1
+    return coords
+
+
 def activated_prefix_carrier(item, receipt, row):
     """The activation occupies printed/export slot zero, outside the typed stat list."""
     name = item["name"]
@@ -510,7 +573,7 @@ def activated_prefix_carrier(item, receipt, row):
     categories = {("Trinket items", "Trinket"): 353097, ("Head items", "Helm"): 206374}
     individual = row.get("source_kind") == "individual item"
     if individual:
-        domains = {("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
+        domains = {("Trinket items", "Trinket"), ("Head items", "Helm"), ("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
                    ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
                    ("Waist items", "Belt"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
                    ("Quarterstaffs", "Weapon"), ("Clubs", "Weapon"), ("Back items", "Cloak"), ("Orbs", "Offhand")}
@@ -639,6 +702,8 @@ def activated_prefix_carrier(item, receipt, row):
         if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[printed] != effect
                 or any(a["name"] == effect for a in tail)):
             raise ValueError(f"{name}: changed independent {effect} occurrence")
+    if name in _ACTIVATED_INSERTS or name in _ACTIVATED_RETAINED:
+        expected_coords = verified_activation_coordinates(row, grants, tail)
     if not coords or coords != expected_coords or coords[-1][1] >= len(grants):
         raise ValueError(f"{name}: incorrect activation coordinates")
     output = list(tail)
@@ -652,7 +717,16 @@ def activated_prefix_carrier(item, receipt, row):
                        ("Universal Spell Lore", "Exceptional", 5, "Exceptional Universal Spell Lore +5%")
                     or name == "Perfected Helm of the Red Dragon" and (stat, bonus, value, lines[printed]) ==
                        ("Armor-Piercing", "Insight", 11, "Insightful Armor-Piercing 11%")
-                    or name == "Mindfury Symbiont" and stat in ("Constitution", "Fortitude Save")
+                    or name == "Legendary Severed Tentacle" and (stat, bonus, value, lines[printed]) ==
+                       ("Doublestrike", "Quality", 3, "Quality Doublestrike 3%")
+                    # The Spelllore template ruling (#884) explicitly resolves this base rank to 3%.
+                    or name == "Noxious Embers" and row["item_revision"] == 633792 and
+                       (stat, bonus, value, lines[printed]) == ("Spell Lore", "Equipment", 3, "Spell Lore III")
+                    or name == "Twisted Talisman" and (stat, bonus, value, lines[printed]) ==
+                       ("False Life", "Profane", 15, "Profane Lifeforce +15")
+                    or name == "Thaarak Bracelet" and (stat, bonus, value, lines[printed]) ==
+                       ("False Life", "Vitality", 20, "Vitality +20")
+                    or (name, stat) in (("Mindfury Symbiont", "Constitution"), ("Mindfury Symbiont", "Fortitude Save"), ("Bloodrage Symbiont", "Constitution"), ("Bloodrage Symbiont", "Will Save"))
                        and bonus == "Penalty" and value == -2 and lines[printed] == f"{stat} -2"
                     or name == "Legendary Ring of Baphomet" and (stat, bonus, value, lines[printed]) ==
                        ("Alignment Absorption", "Enhancement", 22, "Alignment Absorption +22%")

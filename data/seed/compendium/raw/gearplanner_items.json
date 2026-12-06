@@ -1694,16 +1694,6 @@
                 "name": "Chain Lightning clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
             }
         ],
         "name": "Amulet of the Stormreaver",
@@ -1711,7 +1701,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f",
-        "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0"
+        "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0",
+        "affix_carrier_source": "partial:item:activated:68047c3189aeedb4287726eb67650b1d8ec813fad61f9c46d95572469d90d424"
     },
     {
         "affixes": [],
@@ -6215,26 +6206,17 @@
                 "value": 1
             },
             {
-                "name": "Constitution",
-                "type": "Penalty",
-                "value": "-2"
-            },
-            {
                 "name": "DR",
                 "type": "-",
                 "value": "5"
-            },
-            {
-                "name": "Will Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Bloodrage Symbiont",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "pack_source": "wiki_quests_export:Vault of Night"
+        "pack_source": "wiki_quests_export:Vault of Night",
+        "affix_carrier_source": "partial:item:activated:a2ce1ee35aef845def46288d8a1215b90601deb6232c43ebc16ed6b5fd3c2340"
     },
     {
         "affixes": [
@@ -7675,16 +7657,6 @@
                 "value": 1
             },
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "6"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "38"
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -7699,7 +7671,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e"
+        "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e",
+        "affix_carrier_source": "partial:item:activated:c8573c1ec81884888e9c6b367759230ede4b78feeeca9edc7269b395259d0a3c"
     },
     {
         "affixes": [],
@@ -13294,23 +13267,14 @@
                 "name": "Water Breathing clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Swim",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "Corsair's Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ed49a5fc173ec6ae22a1893449641a6f2d67cfd263e3e261e3ad948e638e7849"
+        "url_source": "wiki_receipt_path:ed49a5fc173ec6ae22a1893449641a6f2d67cfd263e3e261e3ad948e638e7849",
+        "affix_carrier_source": "partial:item:activated:fa5a363938ec52ce218110ec6d543f9fd310872de7ec77a5ab7ca7fd80c35098"
     },
     {
         "affixes": [
@@ -16239,16 +16203,6 @@
                 "name": "Lesser Heighten clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Deific Diadem",
@@ -16256,7 +16210,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f",
         "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:3e5cef8a9e9d7c460bcb871e3104b75bd3844895a7b1b59ab4625fc41b473697"
     },
     {
         "affixes": [],
@@ -21817,23 +21772,14 @@
                 "name": "Symbol of Fear clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "7"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "7"
             }
         ],
         "name": "Emerald Claw Pendant",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2ff986259bceb60c974b097161bc74cde3ffff0fce0fa9d689ae131fad13fef3",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2",
+        "affix_carrier_source": "partial:item:activated:7781b425c599e427c0f4aea840d69e5fa1708f57f05722b84a816c5f7ad63a77"
     },
     {
         "affixes": [
@@ -21841,16 +21787,6 @@
                 "name": "Symbol of Fear clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "11"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "11"
             },
             {
                 "name": "Fearsome",
@@ -21862,7 +21798,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:878026fbc5a20cc85d7f54bc1f6b30e97c4b6adf1f2e89f47c4ea08e7e92b0e3",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3",
+        "affix_carrier_source": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e"
     },
     {
         "affixes": [
@@ -25732,19 +25669,9 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Improved Fire Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
             }
         ],
         "name": "Epic Helm of the Red Dragon",
@@ -25752,7 +25679,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "pack_source": "wiki_quests_export:Vault of Night"
+        "pack_source": "wiki_quests_export:Vault of Night",
+        "affix_carrier_source": "partial:item:activated:d6db185a5b740c30e5a881675e105c4429375337be865cdeaef7c7dd9a3e8001"
     },
     {
         "affixes": [],
@@ -26811,16 +26739,6 @@
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "12"
             }
         ],
         "name": "Epic Noxious Embers",
@@ -26828,7 +26746,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08",
         "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:67ca7505f34f4dbc4d623e130dc2a3bcddeff04129490c010a3a287fed8dc31a"
     },
     {
         "affixes": [
@@ -29864,26 +29783,17 @@
                 "value": 1
             },
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "150"
-            },
-            {
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Epic Token of the Proven",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:0f093c927ded94e681c551f1803959b82ac8d7c11f13330299512de606d72cbd"
     },
     {
         "affixes": [],
@@ -30153,22 +30063,13 @@
                 "name": "Summon Epic Thaarak Hound clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "9"
             }
         ],
         "name": "Epic Wolf Whistle",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:3578b3b26101b9a407a279e5a957fb6ccf56b1eb1477e909dda3498f46027286"
     },
     {
         "affixes": [
@@ -51183,22 +51084,13 @@
                 "name": "Dusk",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
             }
         ],
         "name": "Legendary Dusk Heart",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:f578b09bda09f7d363d454c7fd3ade9d1d47d07c876e1652aca8a9e4967d94cf"
     },
     {
         "affixes": [
@@ -55725,25 +55617,16 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Improved Fire Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
             }
         ],
         "name": "Legendary Helm of the Red Dragon",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:5332288feb869883313385f2e9ac4dfc5ce69f2c5e5e7d14e14eae87f6eb6ea2"
     },
     {
         "affixes": [],
@@ -61619,16 +61502,6 @@
                 "value": 1
             },
             {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "3"
@@ -61638,7 +61511,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fb01e15546653a16526b53f36717dcb20d11c2f2f41078075f97d699858e3c8f"
+        "url_source": "wiki_socket_path:fb01e15546653a16526b53f36717dcb20d11c2f2f41078075f97d699858e3c8f",
+        "affix_carrier_source": "partial:item:activated:5ccd268eb3f92e7b870db8b49c7087dbcf61564d52775f11e9939149e3b971d5"
     },
     {
         "affixes": [],
@@ -66713,16 +66587,6 @@
                 "value": 1
             },
             {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
                 "name": "Summon Legendary Werewolf",
                 "type": "Bool",
                 "value": 1
@@ -66731,7 +66595,8 @@
         "name": "Legendary Wolf Whistle",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:804d5a7fb78ec2f2bbd3099eee68c36dc0a48686e2e51085ac3e58e456b9faf6"
     },
     {
         "affixes": [],
@@ -69684,23 +69549,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ddc39fa2523a3129b416235f89b0b9dba8a4af33cbcb5f0aa7c2870021c701be"
+        "url_source": "wiki_receipt_path:ddc39fa2523a3129b416235f89b0b9dba8a4af33cbcb5f0aa7c2870021c701be",
+        "affix_carrier_source": "partial:item:activated:cabad0612e5d90dd9e4a3cb1a1d112fdb014a777abad8337ae4bee25644731c6"
     },
     {
         "affixes": [
@@ -69708,23 +69564,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:484d65e770ee2315380dd9a6e4d1f04773c7d4e97d7d576211136741d4ee8aaf"
+        "url_source": "wiki_receipt_path:484d65e770ee2315380dd9a6e4d1f04773c7d4e97d7d576211136741d4ee8aaf",
+        "affix_carrier_source": "partial:item:activated:67aa3477da74e938209f0e5492e5ae4b63a05336c9f4fdccb98af142f2051197"
     },
     {
         "affixes": [
@@ -69732,23 +69579,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:559d30ab4a32f0abaf047cfd0bb53d5f6386ad8af8ab4707ec17bb5eb7f1da00"
+        "url_source": "wiki_receipt_path:559d30ab4a32f0abaf047cfd0bb53d5f6386ad8af8ab4707ec17bb5eb7f1da00",
+        "affix_carrier_source": "partial:item:activated:1d6c19a66b0fcafe3c9f84322f40e70e14f78084d1241a0500e3315aba97beae"
     },
     {
         "affixes": [
@@ -69756,22 +69594,13 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "7"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:424df7fb1ea83146d8862045b53fbfaa50f2ed03baf27078023859b0810c2e4a"
+        "url_source": "wiki_receipt_path:424df7fb1ea83146d8862045b53fbfaa50f2ed03baf27078023859b0810c2e4a",
+        "affix_carrier_source": "partial:item:activated:2a42fc4392661639ccddbf712c3cd8c27d4eb8c6006c3bb7d44f62a6cd57c667"
     },
     {
         "affixes": [
@@ -69779,22 +69608,13 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3eba98dc3c43c9b7c7d275fa4e607cd9029b54f92824afc87e2f232bb70eea1b"
+        "url_source": "wiki_receipt_path:3eba98dc3c43c9b7c7d275fa4e607cd9029b54f92824afc87e2f232bb70eea1b",
+        "affix_carrier_source": "partial:item:activated:65c80405af4217427e4cc77ed0864b74502b340d839deeaa820dffc7f22ba7ff"
     },
     {
         "affixes": [
@@ -69802,23 +69622,14 @@
                 "name": "Remove Exhaustion clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "name": "Manacles of Ceaseless Toil (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:162285a4ba07f6c90196b7249fd7c6aa1d17118a04743a9ebe28958af0cb0538"
+        "url_source": "wiki_socket_path:162285a4ba07f6c90196b7249fd7c6aa1d17118a04743a9ebe28958af0cb0538",
+        "affix_carrier_source": "partial:item:activated:bf3bdff5c5fb49ea7ad2a972f9a607d0ec009307ec774ded2595b21c1f97aeec"
     },
     {
         "affixes": [],
@@ -73620,23 +73431,14 @@
                 "name": "Protection from Evil clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Nightforge Darkhelm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7440cdc5351c8979a1b8d944f7dc330eb150d4be185efa439e97fe31e9690690"
+        "url_source": "wiki_socket_path:7440cdc5351c8979a1b8d944f7dc330eb150d4be185efa439e97fe31e9690690",
+        "affix_carrier_source": "partial:item:activated:52ffe202ab1fff3493f94cfe648da83bc58bf41bd5cf27bdd6eb328aa75d1bd8"
     },
     {
         "affixes": [],
@@ -74370,19 +74172,9 @@
                 "value": 1
             },
             {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Noxious Embers",
@@ -74390,7 +74182,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5",
         "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:9435eb1840793e7306a79144dd2280cf9d387da3a61c801b3c513bbad06bc94a"
     },
     {
         "affixes": [],
@@ -92681,26 +92474,17 @@
                 "value": 1
             },
             {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "20"
-            },
-            {
                 "name": "DR",
                 "type": "Lawful",
                 "value": "3"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "name": "Thaarak Bracelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741"
+        "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741",
+        "affix_carrier_source": "partial:item:activated:29d6a9715f8e035a0f25cb00e7a96895f52a056c69f56f0bbde08f8c65deae77"
     },
     {
         "affixes": [],
@@ -93058,23 +92842,14 @@
                 "name": "Otto's Resistible Dance clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "The Big Top",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a"
+        "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a",
+        "affix_carrier_source": "partial:item:activated:de6a718504099d49bf66222400365fd7069f520e193e43df9ae82a8d7b9d36bf"
     },
     {
         "affixes": [],
@@ -94944,23 +94719,14 @@
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "63"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "name": "The Magic Conch",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:4a64783378f9cf8a43d331e6191a6012c453cb9c938d69b067fb1e5ece657c9d"
     },
     {
         "affixes": [],
@@ -98408,23 +98174,14 @@
                 "name": "Blood Sacrifice clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "15"
             }
         ],
         "name": "Twisted Talisman",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:5c1293105507f22b38413938eee2004f6eaba3803cf4a683be94379d5c361610"
     },
     {
         "affixes": [],
@@ -101046,23 +100803,14 @@
                 "name": "Charm Canine clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "6"
             }
         ],
         "name": "Wolf Whistle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:82637ba9e5e4b455c1adec297eea2605a64e5cd3cf384dfcdd8485dacb405b95"
     },
     {
         "affixes": [

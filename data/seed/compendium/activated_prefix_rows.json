@@ -2259,6 +2259,781 @@
           2
         ]
       ]
+    },
+    "Amulet of the Stormreaver": {
+      "name": "Amulet of the Stormreaver",
+      "url": "/page/Item:Amulet_of_the_Stormreaver",
+      "ml": 13,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 628247,
+      "source_kind": "individual item",
+      "activation": "Chain Lightning — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Chain Lightning — 3 Charges (Recharged/Day:3)",
+        "Electric Resistance +30",
+        "Protection +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Emerald Claw Pendant": {
+      "name": "Emerald Claw Pendant",
+      "url": "/page/Item:Emerald_Claw_Pendant",
+      "ml": 9,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629777,
+      "source_kind": "individual item",
+      "activation": "Symbol of Fear — 3 Charges",
+      "lines": [
+        "Symbol of Fear — 3 Charges",
+        "Diplomacy +7",
+        "Intimidate +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Emerald Claw Talisman": {
+      "name": "Emerald Claw Talisman",
+      "url": "/page/Item:Emerald_Claw_Talisman",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 629778,
+      "source_kind": "individual item",
+      "activation": "Symbol of Fear — 3 Charges",
+      "lines": [
+        "Symbol of Fear — 3 Charges",
+        "Diplomacy +11",
+        "Intimidate +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Noxious Embers": {
+      "name": "Epic Noxious Embers",
+      "url": "/page/Item:Epic_Noxious_Embers",
+      "ml": 26,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 684823,
+      "source_kind": "individual item",
+      "activation": "Lesser Maximize — 5 Charges",
+      "lines": [
+        "Lesser Maximize — 5 Charges",
+        "Efficient Metamagic - Enlarge II",
+        "Combustion +142",
+        "Spell Lore +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Epic Wolf Whistle": {
+      "name": "Epic Wolf Whistle",
+      "url": "/page/Item:Epic_Wolf_Whistle",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 630596,
+      "source_kind": "individual item",
+      "activation": "Summon Epic Thaarak Hound — 1 Charges",
+      "lines": [
+        "Summon Epic Thaarak Hound — 1 Charges",
+        "Heightened Awareness 4",
+        "Listen +17",
+        "Reflex Save +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Wolf Whistle": {
+      "name": "Legendary Wolf Whistle",
+      "url": "/page/Item:Legendary_Wolf_Whistle",
+      "ml": 30,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 633192,
+      "source_kind": "individual item",
+      "activation": "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+      "lines": [
+        "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+        "Heightened Awareness 6",
+        "Listen +20",
+        "Reflex Save +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Noxious Embers": {
+      "name": "Noxious Embers",
+      "url": "/page/Item:Noxious_Embers",
+      "ml": 13,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 633792,
+      "source_kind": "individual item",
+      "activation": "Lesser Maximize — 3 Charges",
+      "lines": [
+        "Lesser Maximize — 3 Charges",
+        "Combustion +78",
+        "Efficient Metamagic - Enlarge I",
+        "Spell Lore III"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Twisted Talisman": {
+      "name": "Twisted Talisman",
+      "url": "/page/Item:Twisted_Talisman",
+      "ml": 7,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 635639,
+      "source_kind": "individual item",
+      "activation": "Blood Sacrifice — 3 Charges (Recharged/Day:1)",
+      "lines": [
+        "Blood Sacrifice — 3 Charges (Recharged/Day:1)",
+        "Blood Sacrifice",
+        "Void Lore +10%",
+        "Nullification +66",
+        "Profane Lifeforce +15"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Wolf Whistle": {
+      "name": "Wolf Whistle",
+      "url": "/page/Item:Wolf_Whistle",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 635850,
+      "source_kind": "individual item",
+      "activation": "Charm Canine — 3 Charges",
+      "lines": [
+        "Charm Canine — 3 Charges",
+        "Heightened Awareness 2",
+        "Listen +13",
+        "Reflex Save +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Thaarak Bracelet": {
+      "name": "Thaarak Bracelet",
+      "url": "/page/Item:Thaarak_Bracelet",
+      "ml": 15,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 718196,
+      "source_kind": "individual item",
+      "activation": "Acid Breath — 3 Charges",
+      "lines": [
+        "Acid Breath — 3 Charges",
+        "Vitality +20",
+        "DR 3/Lawful",
+        "Dodge +4%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Bloodrage Symbiont": {
+      "name": "Bloodrage Symbiont",
+      "url": "/page/Item:Bloodrage_Symbiont",
+      "ml": 7,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 660777,
+      "source_kind": "individual item",
+      "activation": "Rage — 3 Charges",
+      "lines": [
+        "Rage — 3 Charges",
+        "Constitution -2",
+        "DR 5/-",
+        "Proof Against Poison +6",
+        "Will Save -2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Brawn's Spirits": {
+      "name": "Brawn's Spirits",
+      "url": "/page/Item:Brawn%27s_Spirits",
+      "ml": 4,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 628763,
+      "source_kind": "individual item",
+      "activation": "Rage — 3 Charges",
+      "lines": [
+        "Rage — 3 Charges",
+        "Intimidate +6",
+        "Incite +38"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Token of the Proven": {
+      "name": "Epic Token of the Proven",
+      "url": "/page/Item:Epic_Token_of_the_Proven",
+      "ml": 28,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630560,
+      "source_kind": "individual item",
+      "activation": "Feather Fall — 3 Charges",
+      "lines": [
+        "Feather Fall — 3 Charges",
+        "Invisibility Guard",
+        "Fortification +150%",
+        "Lesser Displacement",
+        "Insightful Fortitude Save +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Dusk Heart": {
+      "name": "Legendary Dusk Heart",
+      "url": "/page/Item:Legendary_Dusk_Heart",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632141,
+      "source_kind": "individual item",
+      "activation": "Death Ward, Mass — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Death Ward, Mass — 5 Charges (Recharged/Day:5)",
+        "Dusk",
+        "False Life +51",
+        "Dodge +13%"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Severed Tentacle": {
+      "name": "Legendary Severed Tentacle",
+      "url": "/page/Item:Legendary_Severed_Tentacle",
+      "ml": 32,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632836,
+      "source_kind": "individual item",
+      "activation": "Titan's Grip — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Titan's Grip — 5 Charges (Recharged/Day:5)",
+        "Quality Strength +3",
+        "Quality Doublestrike 3%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "The Magic Conch": {
+      "name": "The Magic Conch",
+      "url": "/page/Item:The_Magic_Conch",
+      "ml": 6,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635390,
+      "source_kind": "individual item",
+      "activation": "Horn of Thunder — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Horn of Thunder — 3 Charges (Recharged/Day:3)",
+        "Soundproof",
+        "Sonic Lore +9%",
+        "Resonance +63",
+        "Sonic Resistance +15"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Corsair's Cap": {
+      "name": "Corsair's Cap",
+      "url": "/page/Item:Corsair%27s_Cap",
+      "ml": 2,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 629172,
+      "source_kind": "individual item",
+      "activation": "Water Breathing — 3 Charges",
+      "lines": [
+        "Water Breathing — 3 Charges",
+        "Cold Resistance +12",
+        "Swim +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Deific Diadem": {
+      "name": "Deific Diadem",
+      "url": "/page/Item:Deific_Diadem",
+      "ml": 13,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 690596,
+      "source_kind": "individual item",
+      "activation": "Lesser Heighten — 3 Charges",
+      "lines": [
+        "Lesser Heighten — 3 Charges",
+        "Wisdom +6",
+        "Intelligence +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Helm of the Red Dragon": {
+      "name": "Epic Helm of the Red Dragon",
+      "url": "/page/Item:Epic_Helm_of_the_Red_Dragon",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630161,
+      "source_kind": "individual item",
+      "activation": "Fire Shield (fire version) — 1 Charges",
+      "lines": [
+        "Fire Shield (fire version) — 1 Charges",
+        "Strength +9",
+        "Magma Surge Guard",
+        "Improved Fire Augmentation IX",
+        "Fortification +111%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Legendary Helm of the Red Dragon": {
+      "name": "Legendary Helm of the Red Dragon",
+      "url": "/page/Item:Legendary_Helm_of_the_Red_Dragon",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 632461,
+      "source_kind": "individual item",
+      "activation": "Fire Shield (fire version) — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Fire Shield (fire version) — 3 Charges (Recharged/Day:3)",
+        "Strength +14",
+        "Legendary Magma Surge Guard",
+        "Improved Fire Augmentation IX",
+        "Fortification +151%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Nightforge Darkhelm": {
+      "name": "Nightforge Darkhelm",
+      "url": "/page/Item:Nightforge_Darkhelm",
+      "ml": 9,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633722,
+      "source_kind": "individual item",
+      "activation": "Protection from Evil — 3 Charges",
+      "lines": [
+        "Protection from Evil — 3 Charges",
+        "Will Save +5",
+        "Wisdom +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "The Big Top": {
+      "name": "The Big Top",
+      "url": "/page/Item:The_Big_Top",
+      "ml": 4,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 635296,
+      "source_kind": "individual item",
+      "activation": "Otto's Resistible Dance — 1 Charges",
+      "lines": [
+        "Otto's Resistible Dance — 1 Charges",
+        "Use Magic Device +1",
+        "Perform +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Manacles of Ceaseless Toil (level 12)": {
+      "name": "Manacles of Ceaseless Toil (level 12)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_12)",
+      "ml": 12,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 649530,
+      "source_kind": "individual item",
+      "activation": "Remove Exhaustion — 3 Charges",
+      "lines": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +4",
+        "Constitution +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Manacles of Ceaseless Toil (level 13)": {
+      "name": "Manacles of Ceaseless Toil (level 13)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_13)",
+      "ml": 13,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 649537,
+      "source_kind": "individual item",
+      "activation": "Remove Exhaustion — 3 Charges",
+      "lines": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +5",
+        "Constitution +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Manacles of Ceaseless Toil (level 14)": {
+      "name": "Manacles of Ceaseless Toil (level 14)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_14)",
+      "ml": 14,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 649540,
+      "source_kind": "individual item",
+      "activation": "Remove Exhaustion — 3 Charges",
+      "lines": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +5",
+        "Constitution +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Manacles of Ceaseless Toil (level 23)": {
+      "name": "Manacles of Ceaseless Toil (level 23)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_23)",
+      "ml": 23,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 649544,
+      "source_kind": "individual item",
+      "activation": "Remove Exhaustion — 3 Charges",
+      "lines": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +7",
+        "Constitution +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Manacles of Ceaseless Toil (level 24)": {
+      "name": "Manacles of Ceaseless Toil (level 24)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_24)",
+      "ml": 24,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 649539,
+      "source_kind": "individual item",
+      "activation": "Remove Exhaustion — 3 Charges",
+      "lines": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +8",
+        "Constitution +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Manacles of Ceaseless Toil (level 25)": {
+      "name": "Manacles of Ceaseless Toil (level 25)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_25)",
+      "ml": 25,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 649547,
+      "source_kind": "individual item",
+      "activation": "Remove Exhaustion — 3 Charges",
+      "lines": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +8",
+        "Constitution +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
     }
   }
 }
