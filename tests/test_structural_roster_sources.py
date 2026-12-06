@@ -1646,7 +1646,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12}
-    assert sum(len(r["affixes"]) for r in rows) == 5656
+    assert sum(len(r["affixes"]) for r in rows) == 5565
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1706,3 +1706,32 @@ def test_celestial_numeric_literal_order_and_units():
                 carriers.celestial_tail(changed, typed, item["affixes"])
         with raises(ValueError):
             carriers.celestial_tail(lines, typed, item["affixes"] + [dict(name="Sheltering")])
+
+
+def test_ordered_numeric_receipts_fail_closed():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    hosts = carriers.ordered_numeric_hosts()
+    assert len(hosts) == 31 and sum(len(row["positions"]) for row in hosts.values()) == 91
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    item = next(r for r in raw if r["name"] == "Frozen Plate")
+    name = item["name"]
+    row = hosts[name]
+    receipt = json.loads(carriers.SHARD.read_text())["records"][name]
+    raises = TestCase().assertRaises
+    for change in ({"item_revision": 0}, {"category_revision": 1}, {"positions": [2, 1]},
+                   {"positions": [1, 1]}, {"positions": [9]}, {"name": "other"}):
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(item, receipt, dict(row, **change))
+    for text in ("Cold Absorption +17", "Cold Absorption +16%", "Cold Absorption +17% (Tier 1)"):
+        lines = list(row["lines"])
+        lines[2] = text
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(item, receipt, dict(row, lines=lines))
+    with raises(ValueError):
+        carriers.ordered_numeric_carrier(dict(item, affixes=item["affixes"]+[dict(name="Cold Absorption")]),
+                                         receipt, row)
+    with raises(ValueError):
+        next(HM.resolve_structure([{k: v for k, v in item.items() if k != "affix_carrier_source"}]))
+    assert hosts["Stinkpelt's Hide"]["positions"] == [1]
+    assert hosts["Scales of Demogorgon"]["positions"] == [1, 2]

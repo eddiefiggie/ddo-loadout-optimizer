@@ -2160,21 +2160,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Constitution",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "10"
@@ -2186,7 +2171,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9c5050874a8237d22e7f5febea2cb1d177299360a8e6b3191a93d4cad6110c5e",
-        "affix_carrier_source": "partial:category:0:0:ac55e155774b455084744a43a72f7c1c9295b3511d2f284cfc5a8592cd15cbd1"
+        "affix_carrier_source": "partial:category:lines:8594c13acfaa96cc9e4fd2ec6961c704264004691ac278f76be80057304f8c3a"
     },
     {
         "affixes": [],
@@ -6167,21 +6152,6 @@
                 "value": "22"
             },
             {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "148"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Inflict Blight",
                 "type": "Bool",
                 "value": 1
@@ -6196,7 +6166,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d72b6772f8b4182805b79de98f3d70de07776d53db0b8a79429b76dd3f513844"
+        "url_source": "wiki_receipt_path:d72b6772f8b4182805b79de98f3d70de07776d53db0b8a79429b76dd3f513844",
+        "affix_carrier_source": "partial:lines:6970248a0e09d570c8e2b1551d83915f0908468d88346890ea56aeb46d780fec"
     },
     {
         "affixes": [],
@@ -13114,26 +13085,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "26"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -13144,7 +13095,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7b24b7ad279032775b26cc46f15e904041e7cd83eface17a9ba80a7507ce01c5",
-        "affix_carrier_source": "partial:category:0:0:eba5774809ca1626d9d7a11be84beb88a775a9bfee6220d7b3a9f5353d5c6adc"
+        "affix_carrier_source": "partial:category:lines:06212581a143e6f8966264ab0741e8492092e5121ab815344460201eacae51ea"
     },
     {
         "affixes": [],
@@ -18309,21 +18260,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -18334,7 +18270,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:0:0:cc17c9272c87d664d6c92b190d4af7d6a72ed51f5ddb8c01ca4a8e1a9852be69"
+        "affix_carrier_source": "partial:category:lines:8aad553af5633b49bb8fd523e30ef4768097b1660f16fd7dd42047d7830d93dc"
     },
     {
         "affixes": [
@@ -19906,16 +19842,6 @@
     {
         "affixes": [
             {
-                "name": "Power of the Dark Restoration",
-                "type": "Equipment",
-                "value": "80"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "49"
-            },
-            {
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "80"
@@ -19928,7 +19854,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "a1af6053bca78e203abe571b8e6ed9e5e6cf9c4869c743c1523016c1b9fcca73",
-        "affix_carrier_source": "partial:category:0:0:2112aa89cd1f02e0b9ae4a73986a9ce63c9bdb107a2963e8627ce1b6746db32e"
+        "affix_carrier_source": "partial:category:lines:64dfa8f3d86b6798ec89bf1b80ffcbc59c52604edb67fd4084a765b47af0543c"
     },
     {
         "affixes": [
@@ -22635,16 +22561,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "1"
@@ -22661,7 +22577,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:dd0a03ce4ae397cfde7c200b9611349dc4d20497f3185a73504508504cbef1f1",
-        "affix_carrier_source": "partial:category:0:0:4b5d1938ecc31840d20d55af50074f11f9b579fcf5267533ef46855354ac7d10"
+        "affix_carrier_source": "partial:category:lines:51e0fc2a07eaca34ee941c13fc8858787e35d5a3d9535c62cc11edf18c78710e"
     },
     {
         "affixes": [],
@@ -23068,21 +22984,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "10"
@@ -23094,7 +22995,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:eef17e0fb4429ec3f95454cd1c78f82bb8b99f9a244c3061756f9fcfdbd07a0d",
-        "affix_carrier_source": "partial:category:0:0:a811d45fc966728193be43984752c4fdd52cc489ed5b876afd93204200f8a487"
+        "affix_carrier_source": "partial:category:lines:1992ffd67101d0252a60a816137309d75cda9ba3bdb47399b96a6c207f88f2f2"
     },
     {
         "affixes": [],
@@ -25166,21 +25067,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
@@ -25195,7 +25081,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3ad92e82a668a7fc7a02251d1c2b3c274c66294176ae8ec08acfd7fe9dbc94eb",
-        "affix_carrier_source": "partial:category:0:0:110e0770f4ed0f2db13218c3984d11c925f585dab6e90d3aed5316f1762b416f"
+        "affix_carrier_source": "partial:category:lines:7f5080523b72b3d5a7a9d94e67c6235d4ea6b8b3ff02acf3c856f055a55eab51"
     },
     {
         "affixes": [
@@ -29063,21 +28949,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "4"
@@ -29089,7 +28960,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f742a11c3897028becf175a98d28926b38c8cb7b1bc3431242e56d15794c5a39",
-        "affix_carrier_source": "partial:category:0:0:d5b8330c2d56a9a2538731cd9fd1ff86d840306dc149818fc877c4880f62a60a"
+        "affix_carrier_source": "partial:category:lines:c3285c583e0a3145c54c19f269dc70283b9fe7aa7b83286a5364e1ba27765d07"
     },
     {
         "affixes": [
@@ -29938,21 +29809,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Move Silently",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "10"
@@ -29962,7 +29818,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:3628b907fa488a8003a50e12f9c5e09f4b2e523ee703149e02184ca816670377"
+        "affix_carrier_source": "partial:category:lines:5fc26eb8521074d6577ef32a6da71a667623cc29c6bfd81bbea2706cc7f61cf2"
     },
     {
         "affixes": [
@@ -31194,21 +31050,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "8"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "15"
@@ -31218,7 +31059,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:83e34986484ef875abc8fd705fe5e81e4964e8a56e60e39e96401f315dacc453"
+        "affix_carrier_source": "partial:category:lines:1f975e30392bbd85dd92e277432a1e018c206bb1af8f3dd6ed9e808e7d56ac56"
     },
     {
         "affixes": [],
@@ -33553,21 +33394,6 @@
                 "value": "14"
             },
             {
-                "name": "Power of the Firestorm",
-                "type": "Equipment",
-                "value": "94"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -33583,7 +33409,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f8fca4d27b3507c182f6cb49749de0674059996c14a708fe1e873fa70f7ca622"
+        "url_source": "wiki_receipt_path:f8fca4d27b3507c182f6cb49749de0674059996c14a708fe1e873fa70f7ca622",
+        "affix_carrier_source": "partial:lines:3be6c6fbdd65f20d8668444f0e55293e1e030c11b803289e875306b54b51e4ad"
     },
     {
         "affixes": [],
@@ -35606,21 +35433,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Cold Absorption",
-                "type": "Enhancement",
-                "value": "17"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Ice Guard",
                 "value": "2"
             }
@@ -35629,7 +35441,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3333f05d285f7a0b8e20b0d3dd8dbfbe8521e0ad38e745939e65ecff67b965f",
-        "affix_carrier_source": "partial:category:0:0:f4e7e82c0ba7e257de788d1f6d09298ad4c3af6a7b970db5e8a792768647b572"
+        "affix_carrier_source": "partial:category:lines:18c7030cbf7553261b1516ad3825efff687d38864bbed37fded32394572b54ac"
     },
     {
         "affixes": [
@@ -42147,21 +41959,6 @@
                 "value": "+6"
             },
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
                 "name": "Fire Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -42170,11 +41967,6 @@
                 "name": "Lightning Lore",
                 "type": "Equipment",
                 "value": "6"
-            },
-            {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "5"
             },
             {
                 "name": "Restoration clicky",
@@ -42186,7 +41978,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:65ab503ad9fea2d6b0d594cf3cb9c5c4519bcd43cc7b8902a48c2011564875b6",
-        "reward_pack_source": "5a241b0967450cffb38936c9be5c669c756664e4cfa72d0c76a7f0be122a4c5b"
+        "reward_pack_source": "5a241b0967450cffb38936c9be5c669c756664e4cfa72d0c76a7f0be122a4c5b",
+        "affix_carrier_source": "partial:lines:8653ba783472ba7f4e69336f818e5ed1776819a77a60a173c5791c5cfd748c1c"
     },
     {
         "affixes": [],
@@ -49717,26 +49510,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Insight",
-                "value": "26"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "8"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "Legendary Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -49747,7 +49520,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5afa0882c321c8469d58d1d9c729f8b71399ad4ec0553e42f265ee4c603f87e4",
-        "affix_carrier_source": "partial:category:0:0:2bb0741f4fe1d3efbdda1798d85782bfcc37ba9ded000a6815adb5978ad97100"
+        "affix_carrier_source": "partial:category:lines:34f40f961c65bb212ea756edc8a1bac82c886f21d8b77317a28f0680a607f6b4"
     },
     {
         "affixes": [],
@@ -51792,21 +51565,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
@@ -51821,7 +51579,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7ce10606df025c89322e2770c6fa65c37ba3620012b7c21a1707af685cede017",
-        "affix_carrier_source": "partial:category:0:0:429ae455af360d2cb7bb0b03e65e77681a2b7314f69da92b398102816764df0e"
+        "affix_carrier_source": "partial:category:lines:fc93283988f99d7e1c8589113145ef5102111a6dfae13b2569860ca575408aaf"
     },
     {
         "affixes": [],
@@ -52379,16 +52137,6 @@
     {
         "affixes": [
             {
-                "name": "Power of the Dark Restoration",
-                "type": "Equipment",
-                "value": "163"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "300"
@@ -52401,7 +52149,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "5af001f1b96551b20624e76126b61d34265232fe832e47141c1b508f20bbe25d",
-        "affix_carrier_source": "partial:category:0:0:87fadc369846bad40c02a8a79da014c96a5a3380ded59eb349a7fd7ed0995963"
+        "affix_carrier_source": "partial:category:lines:3d18ceb8173e661113f44f403c67b7b81a5243af7174dfa38d67f06d3e0ca039"
     },
     {
         "affixes": [],
@@ -53694,16 +53442,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "3"
@@ -53720,7 +53458,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:12207f8e0e1955be1433b91694c83bcc06628c0f259a44b1658d69b41c635035",
-        "affix_carrier_source": "partial:category:0:0:daca7776c61e38b1bb5804f2036e2d5ca15cb8fcb4984b3e3664f3f2d968136b"
+        "affix_carrier_source": "partial:category:lines:26a9e3004cf40b31f61cd2da337886607a333b711e7644eb255c275e5e9ba754"
     },
     {
         "affixes": [],
@@ -54699,21 +54437,6 @@
                 "value": "21"
             },
             {
-                "name": "Power of the Firestorm",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -54729,7 +54452,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ceeb74fe8e7c4615a51d4d84630639650944918b2ee8d3d85f9b6ac747f6497c"
+        "url_source": "wiki_receipt_path:ceeb74fe8e7c4615a51d4d84630639650944918b2ee8d3d85f9b6ac747f6497c",
+        "affix_carrier_source": "partial:lines:0b606adb42bd84c15d314f42ca2ff47141808a74407620219bf7e4625281da22"
     },
     {
         "affixes": [],
@@ -63979,16 +63703,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "40"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "59"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
@@ -64005,7 +63719,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e02b2650e3613d66d8e617bec752597e88a21d3b53f75859ab56127a172bbc5b"
+        "affix_carrier_source": "partial:category:lines:16142b9cb3c4afd6e104121065e0ca19cd080df9940e964469994c937d31355e"
     },
     {
         "affixes": [],
@@ -65497,21 +65211,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Nimble Skills Bonus",
-                "type": "Exceptional",
-                "value": "10"
-            },
-            {
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "10"
@@ -65521,7 +65220,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:e2ea8873cdbf6a6a5c95968812718115a77e08254af86a025727312e49eda657"
+        "affix_carrier_source": "partial:category:lines:fa6dae0848ea0964aa918893bcf37879b0feb7dd391f47b41e92db229beacd1a"
     },
     {
         "affixes": [],
@@ -73290,31 +72989,6 @@
                 "value": "+5"
             },
             {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "52"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "14"
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "12"
@@ -73329,7 +73003,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c6bdecf897c52d0dc82bbc2fb60439be93d7dbb055dba1b8022313d5703257e3"
+        "url_source": "wiki_socket_path:c6bdecf897c52d0dc82bbc2fb60439be93d7dbb055dba1b8022313d5703257e3",
+        "affix_carrier_source": "partial:lines:42d688953be992425423699d1cb98425dc737ad83e9e15ea2c6cb9a1d99418aa"
     },
     {
         "affixes": [],
@@ -75832,21 +75507,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "15"
@@ -75858,7 +75518,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:38223b75a0a5f364e24c50f83db7375d53eda4217a0a53c45f7597a152604424",
-        "affix_carrier_source": "partial:category:0:0:583af5dbe59e03cdafbdc1f2d1adfd9a102e09ad6f84cfb98a8de1a969002fb4"
+        "affix_carrier_source": "partial:category:lines:195403985908e130230f8795afcb649126ed65b11f99554d2d6448176e31bf95"
     },
     {
         "affixes": [],
@@ -84500,21 +84160,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "2"
@@ -84526,7 +84171,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d2aef0cc3946459e05d0512a44dce22bf15bdde86f515d48933e62f9402cc14c",
-        "affix_carrier_source": "partial:category:0:0:93a5540a06db6b263e78e8dfcff58aea6b505cd1f4241b38d43cd521e56e2c8d"
+        "affix_carrier_source": "partial:category:lines:730bd05c9b04f35ce535197f38725e06b11e4f90d53e42a7d80e5139f0333e7a"
     },
     {
         "affixes": [],
@@ -86351,16 +85996,6 @@
     {
         "affixes": [
             {
-                "name": "Electric Absorption",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
-                "name": "Electric Resistance",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "6"
@@ -86377,7 +86012,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:77885905709710fe2f0369fcd2840d92d148001b73c4c56f9b27235d02f63de8"
+        "affix_carrier_source": "partial:category:lines:d6287130f59b2ac071021d50cba2f18fc83afe5b14270334a392fe7e36f3fe63"
     },
     {
         "affixes": [],
@@ -86616,21 +86251,6 @@
                 "value": "+4"
             },
             {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "77"
-            },
-            {
                 "name": "Stone to Flesh clicky",
                 "type": "Bool",
                 "value": 1
@@ -86639,7 +86259,8 @@
         "name": "Scepter of the Fleshweaver",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:fdefa2da9888097dfda87d6f6021cc7ac34b20e093e3f311bb0527f7538473e8"
     },
     {
         "affixes": [
@@ -90324,21 +89945,6 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Move Silently",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "5"
@@ -90350,7 +89956,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:4f11fc7dcd963e47bdbee46caca568f60449cce93d7cb38f718654c2a9505f03"
+        "affix_carrier_source": "partial:category:lines:7309304769ca09ac6c788a1348f2df64c6306b5019ba10543dda1ffc2c6923e6"
     },
     {
         "affixes": [],
@@ -93322,21 +92928,6 @@
                 "value": "+6"
             },
             {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "68"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "102"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -93351,7 +92942,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1ce64e7008a3d367e7b81684124b612ea7786cd881a0fb0e79005d30a5dc333e"
+        "url_source": "wiki_receipt_path:1ce64e7008a3d367e7b81684124b612ea7786cd881a0fb0e79005d30a5dc333e",
+        "affix_carrier_source": "partial:lines:8e8496973c7f49ff523aaa0db6e77f36a7260f69a0329c94b9b4e3aa94e38979"
     },
     {
         "affixes": [],
@@ -93697,21 +93289,6 @@
     {
         "affixes": [
             {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
-            },
-            {
                 "name": "True Seeing clicky",
                 "type": "Bool",
                 "value": 1
@@ -93723,7 +93300,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:6abd2f3e4c5b2cf89e601cae54d4e92511252d40507e73efdcdfb9c5f4e58653",
-        "affix_carrier_source": "partial:category:0:0:2f77bb9462e60f403a1b73d121ddf682bf76e833f5a203e701a4c13a2823dc05"
+        "affix_carrier_source": "partial:category:lines:763f03dbe90336f793e128991fec1dc68c2ed4fdf7c9b353c622a9de3ff15623"
     },
     {
         "affixes": [],
@@ -93922,11 +93499,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Poison Resistance",
                 "type": "Enhancement",
                 "value": "21"
@@ -93947,7 +93519,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:8c02d01c86f08d07e8292f1004dc6a67d5eae3634dc082a9a806fc02a2067f87"
+        "affix_carrier_source": "partial:category:lines:fe6a422c64883bda582621e42ef1ccb5ef881edad8c452327aa9c1a15409cca7"
     },
     {
         "affixes": [],
@@ -102480,26 +102052,6 @@
                 "value": "+7"
             },
             {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "80"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -102519,7 +102071,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:546565482e55c232fb4ddbf6f640e0021a33e6c29b7283028676dcad3d2de3d1"
+        "url_source": "wiki_receipt_path:546565482e55c232fb4ddbf6f640e0021a33e6c29b7283028676dcad3d2de3d1",
+        "affix_carrier_source": "partial:lines:9983dc4441d6692f5c5dcf6554ce58d4b2a7bb6e77549f2ec68e9594cb9daf8c"
     },
     {
         "affixes": [],

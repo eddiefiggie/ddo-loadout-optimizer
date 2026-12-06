@@ -51,3 +51,15 @@ category_first_enhancements.csv. Blurry remains raw, including the occurrence
 before Parrying on Breastplate of the Celestial Sage. Sheltering (595036),
 Parrying (682746) and Speed (682815) each remain a single existing carrier
 grant. Their derived effects are not additional placements.
+
+The next 34 category captures yielded 91 same-ordinal numeric grants on 31
+hosts. ordered_numeric_category_rows.json records the printed lines and the
+specific owned offsets. Spidersilk Robes has a nested choice. The two raid
+armors start with a charged Nightshield line, Stinkpelt's Hide has a separate
+Proof Against Poison line, and both Demogorgon armors interpose Legendary
+Demonic Shield. Their shifted positions are held. The category receipt
+reconstructs only the established aggregate grant on compound spell powers,
+Sheltering, Parrying, elemental resistance and Exceptional Nimble Skills.
+See compound-spell-attribution.md, elemental-resistance.md and
+umbrella-adjudication-sweep.md. Wizardry, Spell Focus and Spellpen use the
+rank serialization in the pinned template harvest (enchantment-template-defaults.md).

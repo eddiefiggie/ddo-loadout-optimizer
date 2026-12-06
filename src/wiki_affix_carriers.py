@@ -11,7 +11,7 @@ from src.harvest_affixes import fmt, offhand_affixes, _OFFHAND_RECEIPTS
 SHARD = Path(__file__).resolve().parents[1] / "data/seed/compendium/wiki_item_affixes.json"
 
 
-@lru_cache(maxsize=1)
+@lru_cache(maxsize=2)
 def _records(path, timestamp):
     return json.loads(path.read_text())["records"]
 
@@ -229,6 +229,71 @@ def category_enhancement_hosts():
     return _category_rows(path, path.stat().st_mtime_ns)
 
 
+def printed_numeric_matches(line, grant):
+    """Compare the complete literal, including units, to the independently typed item grant."""
+    stat, bonus, value = grant
+    if type(value) is not int or bonus == "Bool":
+        return False
+    if (stat, bonus) == ("Elemental Resistance", "Competence"):
+        return line == f"Competence Elemental Resistance - {value}"
+    if (stat, bonus) == ("Armor Class", "Deflection"):
+        return line == f"Protection +{value}"
+    prefix = {"Insight": "Insightful ", "Quality": "Quality ", "Exceptional": "Exceptional "}.get(bonus, "")
+    if stat == "Parrying":
+        prefix = ""
+    label = {"Positive Spell Power": "Devotion", "Negative Spell Power": "Nullification",
+             "Electric Spell Power": "Magnetism", "Fire Spell Power": "Combustion",
+             "Force Spell Power": "Impulse"}.get(stat, stat)
+    if stat in ("Wizardry", "Evocation Focus", "Enchantment Focus", "Spell Penetration"):
+        rank = {2: "II", 3: "III", 5: "V", 10: "X"}.get(value)
+        if rank and line == f"{prefix}{label} {rank}":
+            return True
+    unit = "%" if stat in ("Cold Absorption", "Electric Absorption", "Fire Absorption") else ""
+    return line == f"{prefix}{label} +{value}{unit}"
+
+
+def ordered_numeric_hosts():
+    path = SHARD.with_name("ordered_numeric_category_rows.json")
+    return _records(path, path.stat().st_mtime_ns)
+
+
+def ordered_numeric_carrier(item, receipt, row):
+    name = item["name"]
+    if not row or row["name"] != name or CATEGORY_ENHANCEMENTS.get(row["type"]) != row["category_revision"]:
+        raise ValueError(f"{name}: missing numeric category receipt")
+    for field in ("url", "ml", "type", "slot"):
+        if field in item and item[field] != row[field]:
+            raise ValueError(f"{name}: numeric category identity mismatch")
+    if receipt.get("unread") or receipt.get("revid") != row["item_revision"]:
+        raise ValueError(f"{name}: invalid numeric item revision")
+    positions = row["positions"]
+    lines = row["lines"]
+    grants = receipt["affixes"]
+    tail = item["affixes"]
+    if not positions or positions != sorted(set(positions)) or not isinstance(tail, list):
+        raise ValueError(f"{name}: invalid numeric positions")
+    first = category_enhancement_hosts().get(name)
+    offset = int(first is not None)
+    output = list(tail)
+    for i in positions:
+        if type(i) is not int or not offset <= i < min(len(lines), len(grants)) or i-offset > len(output):
+            raise ValueError(f"{name}: numeric position out of range")
+        stat, bonus, value = grants[i]
+        if (lines.count(lines[i]) != 1 or sum(g[0] == stat for g in grants) != 1
+                or any(a.get("name") == stat for a in tail) or not printed_numeric_matches(lines[i], grants[i])):
+            raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
+        output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    first_token = None
+    if first:
+        if first["line"] != lines[0]:
+            raise ValueError(f"{name}: prior enhancement occurrence changed")
+        first_token, output = category_first_enhancement(dict(item, affixes=output), receipt, first)
+    payload = [row, signature(name, receipt), first_token, len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    prefix = "partial:category:lines:" if first else "partial:lines:"
+    return prefix + digest, output
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -237,7 +302,9 @@ def carrier_affixes(item):
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
     if token.startswith("partial:"):
-        if token.startswith("partial:category:"):
+        if token.startswith(("partial:lines:", "partial:category:lines:")):
+            expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith("partial:category:"):
             expected, result = category_first_enhancement(item, receipt, category_enhancement_hosts().get(name))
         else:
             expected, result = first_weapon_enhancement(item, receipt)
