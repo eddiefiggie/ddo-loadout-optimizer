@@ -64,6 +64,33 @@ def printed_carrier(name, receipt):
     return "printed:" + digest, result
 
 
+@lru_cache(maxsize=1)
+def _lore_members(path, timestamp):
+    archive = json.loads(path.read_text())["_retired"]["2026-10-19-own-item-harvest"]
+    return archive["entries"]
+
+
+def lore_rank_carrier(name, receipt, members, identity):
+    """Serialize a printed rank only for an independently matching elemental Lore."""
+    if not members or not receipt.get("affixes") or receipt.get("unread") or receipt["revid"] != identity[-1]:
+        raise ValueError(f"{name}: incomplete Lore receipts")
+    values = [list(row) for row in receipt["affixes"]]
+    ranks = "I II III IV V VI VII VIII IX X XI XII".split()
+    for member in members:
+        stat, numeral = member["stat"], member["numeral"]
+        if numeral not in ranks or member["category"] != f"Category:{stat} {numeral} items":
+            raise ValueError(f"{name}: incorrect Lore category or rank")
+        rank = ranks.index(numeral) + 1
+        label = "Cold Lore" if stat == "Ice Lore" else stat
+        target = [label, "Equipment", rank + 10]
+        if values.count(target) != 1:
+            raise ValueError(f"{name}: ambiguous or mismatched typed Lore grant")
+        values[values.index(target)][2] = rank
+    evidence = [signature(name, receipt), identity, [[m["category"], m["numeral"]] for m in members]]
+    digest = hashlib.sha256(json.dumps(evidence, separators=(",", ":")).encode()).hexdigest()
+    return "lore:" + digest, [dict(name=s, type=b, value=fmt(s, v, b)) for s, b, v in values]
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -71,6 +98,21 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if token.startswith("lore:"):
+        host_path = SHARD.with_name("rank_lore_hosts.csv")
+        host = _printed_effects(host_path, host_path.stat().st_mtime_ns).get(name)
+        member_path = SHARD.with_name("roman_element_lore.json")
+        members = _lore_members(member_path, member_path.stat().st_mtime_ns).get(name)
+        if not host or item.get("affixes") != []:
+            raise ValueError(f"{name}: missing or duplicate Lore owner")
+        identity = [host["path"], int(host["ml"]), host["type"], host["slot"], int(host["revision"])]
+        for key, expected in zip(("url", "ml", "type", "slot"), identity):
+            if key in item and item[key] != expected:
+                raise ValueError(f"{name}: incorrect Lore host {key}")
+        expected, result = lore_rank_carrier(name, receipt, members, identity)
+        if expected != token:
+            raise ValueError(f"{name}: changed Lore identity or receipt")
+        return receipt["revid"], result
     if token.startswith("printed:"):
         expected, result = printed_carrier(name, receipt)
         if item.get("affixes") != [] or expected != token:

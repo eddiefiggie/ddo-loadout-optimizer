@@ -8744,33 +8744,13 @@
         "affix_carrier_source": "numeric:c4892fd36b7f01642428f358e606f20816c9d1b6e4a251e4ad038aa4c1cc2eff"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (historic)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b1f62b1b9984a7df1ea6b88f478f07de3f18fab6b343905f2c0fd96b93593e2f"
+        "url_source": "wiki_receipt_path:b1f62b1b9984a7df1ea6b88f478f07de3f18fab6b343905f2c0fd96b93593e2f",
+        "affix_carrier_source": "lore:2b7afb370b2f1ef6fe158c6c7e0571bf647ff78a188c358dc26bc557e1fc8ae5"
     },
     {
         "affixes": [],
@@ -11556,11 +11536,11 @@
     {
         "affixes": [],
         "name": "Cinder's Dance",
-        "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:0e5039f60410e0a430e398868872bd5b404eb27a552876b244c55edc56ecd044"
+        "affix_carrier_source": "numeric:0e5039f60410e0a430e398868872bd5b404eb27a552876b244c55edc56ecd044",
+        "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
         "affixes": [],
@@ -13429,33 +13409,13 @@
         "affix_carrier_source": "numeric:048c1b96942cf2b5c37318035e6dec0cff0a92264a0ee4eb4628d65ed82bc284"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (historic)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1eab058a1f12e18e3a6170b4d429dfbadad7e8a69b660a29379d4e46cbd43937"
+        "url_source": "wiki_receipt_path:1eab058a1f12e18e3a6170b4d429dfbadad7e8a69b660a29379d4e46cbd43937",
+        "affix_carrier_source": "lore:648fd6f4c41b3e8c07f448354547e6c771840c32056fb1a47f4cb5350b9ffb53"
     },
     {
         "affixes": [],
@@ -14722,208 +14682,58 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Scepter (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2a958467942db8cfc1cee895fa16e59dad7483e7e0fcd718eb11441f6b3b7336"
+        "url_source": "wiki_receipt_path:2a958467942db8cfc1cee895fa16e59dad7483e7e0fcd718eb11441f6b3b7336",
+        "affix_carrier_source": "lore:2bbfc67520f2e4811ca11008f07c3377bf36918773c2cc491e5f06bcf316a661"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Scepter (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b034af07a9f33cb7bbc25125483f511fe6a0ef1cb8faba3f8a9869468293d915"
+        "url_source": "wiki_receipt_path:b034af07a9f33cb7bbc25125483f511fe6a0ef1cb8faba3f8a9869468293d915",
+        "affix_carrier_source": "lore:70c7d1224fe1980ffba860e65894335f78eaa6e6d60a0a63e6b7069fed3bc187"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Scepter (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c727a4183164910d9b01c498ec7639075332e4b5ff8e87ec2032ebdbdf2ffab1"
+        "url_source": "wiki_receipt_path:c727a4183164910d9b01c498ec7639075332e4b5ff8e87ec2032ebdbdf2ffab1",
+        "affix_carrier_source": "lore:628d80ec7bb021cf00096a25a4a335121faf15d4d4d9718465d70224ca8c4ebe"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Scepter (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0b1e107fbad4db5b481356b6154ec0766d8b0a221ebab6dcb573b7924c8035bc"
+        "url_source": "wiki_socket_path:0b1e107fbad4db5b481356b6154ec0766d8b0a221ebab6dcb573b7924c8035bc",
+        "affix_carrier_source": "lore:6b4cc079d9ca43552d527cd3c2788dda35ff5f84c83ce5859835918b80e25738"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Scepter (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c9836289a527d91e443d504a5174205ee156895bbbdfa0c62b63adcef61d68c8"
+        "url_source": "wiki_socket_path:c9836289a527d91e443d504a5174205ee156895bbbdfa0c62b63adcef61d68c8",
+        "affix_carrier_source": "lore:6c88a6670b8aa598b9f8a54d1a5c7dd0c78670c32d3361aab67cf8f6106f98ef"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Scepter (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f015b977abcce70849d03a5f803f02f5ff70e8a02dfedd305cbf555fa830f251"
+        "url_source": "wiki_socket_path:f015b977abcce70849d03a5f803f02f5ff70e8a02dfedd305cbf555fa830f251",
+        "affix_carrier_source": "lore:0e6451d5d0802b92b7a28a318a2988e86b4a81764d5570ce354d9cbddf595297"
     },
     {
         "affixes": [],
@@ -27288,33 +27098,13 @@
         "affix_carrier_source": "numeric:5c8a719f147b060de5f9d0385ef205cba5c4913b8e433e5b368e464189af1de1"
     },
     {
-        "affixes": [
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "150"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Heal",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Quality",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Halcyonia",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:fc4e73e432be4b6d62bcdee82a32736f1e42c5f5faf1f59ffb395a97672b2f97"
     },
     {
         "affixes": [
@@ -28155,44 +27945,14 @@
         "affix_carrier_source": "numeric:be6b9ef1c54ea7debbe412ece5db27af3bc1932f7abfa6c03d25791923cdcd6a"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "36"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Locked and Loaded",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d93ee9b7077e390bf21746a02997c2ae512eeb826fd9b4c115b0607fb2d0579f"
+        "url_source": "wiki_socket_path:d93ee9b7077e390bf21746a02997c2ae512eeb826fd9b4c115b0607fb2d0579f",
+        "affix_carrier_source": "lore:22fdf216d40e2da9a17c6a3c69b84cdfb74c5acfe6bc61cb2bebcc4472032a3e"
     },
     {
         "affixes": [
@@ -29995,44 +29755,14 @@
         "url_source": "wiki_receipt_path:04989d546c42f3ec05cdea6474005593edb1b5179bef0c72f0c7ba5feff6ae21"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "36"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "150"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "11"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Rod of Mythant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:684e85527ebe7cd046f646d0fad64113e9cfcb1f946683bd812c0a9ae47bcd1f"
+        "url_source": "wiki_socket_path:684e85527ebe7cd046f646d0fad64113e9cfcb1f946683bd812c0a9ae47bcd1f",
+        "affix_carrier_source": "lore:8490c0156bb804a112fd6e37e579aa8a3f332487eb779cb33bdfefa2dd9884ea"
     },
     {
         "affixes": [
@@ -35177,23 +34907,13 @@
         "rune_arm_essence_source": "a570ff8649645aeeb7ec98c8f44a247130f3219b3a175555e93a98fbb0d06944"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "54"
-            }
-        ],
+        "affixes": [],
         "name": "Flame's Gift",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4bff77130858d8ca80d545cfc675eb8025aa9883afde0d49282426b611bafe9f"
+        "url_source": "wiki_receipt_path:4bff77130858d8ca80d545cfc675eb8025aa9883afde0d49282426b611bafe9f",
+        "affix_carrier_source": "lore:a8a78e5edd8a4db1a52aefd782cd86847b0aaa550d370cb44dbc61f41df099e9"
     },
     {
         "affixes": [
@@ -36958,58 +36678,23 @@
         "affix_carrier_source": "numeric:3cd53bcc8e8cf08f7cc7b7f058cf027f9ae9089f031948893054d4c43b431cfb"
     },
     {
-        "affixes": [
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Gauntlets of Eternity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "fixed_raid_source": "861646602a622955cf5394d0079a091567a249e447f5f715ded28666e9cd1aa9"
+        "fixed_raid_source": "861646602a622955cf5394d0079a091567a249e447f5f715ded28666e9cd1aa9",
+        "affix_carrier_source": "lore:440954e4f607659dc50a8d4a1261a96f9151d526608fca8e675339b228b46105"
     },
     {
-        "affixes": [
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Attuned to Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gauntlets of Immortality",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:e91ed9130751af889ca22161cffdf630848fc0593c6b6488882e8224f8bba229"
     },
     {
         "affixes": [],
@@ -37699,22 +37384,12 @@
         "affix_carrier_source": "numeric:56f1a29d2d3a4a77589a8c6787058313736b910cd7ca7fb28777211576f8a488"
     },
     {
-        "affixes": [
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Girdle of Faith",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:8b3b5e3ce0deb9669589972021b1fcecbbd701194be4464b73add32840498888"
     },
     {
         "affixes": [],
@@ -38087,27 +37762,12 @@
         "affix_carrier_source": "numeric:48ca93f6cc956433991a353dc327932535ba65f641328ae525f3146697c3217c"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Gleaming Plate",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d4721cd5861a8aa3144e0a885947f0088eafabf19a0b3d0f681ed0cce3217e8e"
+        "url_source": "wiki_receipt_path:d4721cd5861a8aa3144e0a885947f0088eafabf19a0b3d0f681ed0cce3217e8e",
+        "affix_carrier_source": "lore:c8142f62ec8a3cfb0bdb29f7df0df4a84fe014b1efcd493ca677a3ba84037f93"
     },
     {
         "affixes": [],
@@ -41105,33 +40765,13 @@
         "affix_carrier_source": "numeric:743ac0c9d20a75720062f1fe58bb3fda6c6aa4612f39a185b493f681365d5254"
     },
     {
-        "affixes": [
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "11"
-            }
-        ],
+        "affixes": [],
         "name": "Halcyonia",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:b80baf6bd19b8a7594525d148f316fd394aa6d3407912a85f04963ab9d1e160c"
     },
     {
         "affixes": [
@@ -41373,104 +41013,29 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:2aeea0a047dd822a2c40d0fb5e84adc0c654c8d2c713b1e9a81a6be3bf3990e8"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:12550b7baff0291dd480c58155806d4a038950550e48e994f2b21952ea9e95ff"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:61fdfad03b6d157ce3cacc7027c4a38d1da46cb40c435f3db6e77b4053e3ce85"
     },
     {
         "affixes": [
@@ -43068,38 +42633,13 @@
         "rune_arm_essence_source": "2642b576d8671edc725811047f3a3440db231d7364867825aa29d04f86498d88"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "102"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Slicing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Icerazor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:034802428ed7cc563b8d3a66dc1a99039f2a56e5433df041af66184614d370f8"
     },
     {
         "affixes": [],
@@ -43379,32 +42919,12 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "9"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Implement of Stone Magic",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d84c96fecf0c1448efe3f35244ac391e993c2c90045f9f2a7e8d93cdb3d903ec"
+        "url_source": "wiki_receipt_path:d84c96fecf0c1448efe3f35244ac391e993c2c90045f9f2a7e8d93cdb3d903ec",
+        "affix_carrier_source": "lore:3936200a8cac183a9d8ea8b53199429ed9990b6bfbe6b4935fbb4e021bb601ad"
     },
     {
         "affixes": [
@@ -44037,121 +43557,61 @@
         "affix_carrier_source": "numeric:e915f17784eebc526c02d3b714105548e48ec7a5bdad9499c8daf8a3d1ba2986"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Beads (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:e4fca57058874323a2b60607af47768ecea8f0d4ba573e6114df502506850530"
+        "url_source": "wiki_socket_path:e4fca57058874323a2b60607af47768ecea8f0d4ba573e6114df502506850530",
+        "affix_carrier_source": "lore:3303c5a1999b8e3b459d056f9558d7e433e5dea28b4b4b98fae9ce2ad035e3bf"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Beads (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7fd7a9cb46dcacc4a022e5cb1d8b2f8613c2d681aac32fff8986d80b43a4d532"
+        "url_source": "wiki_socket_path:7fd7a9cb46dcacc4a022e5cb1d8b2f8613c2d681aac32fff8986d80b43a4d532",
+        "affix_carrier_source": "lore:9cb66db4744e631f9623b88e12f19ff8a80dd9d83d493c1a459c09801184d5d9"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Beads (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5f92d568b1a3e204432c33a63e3944ffb669e80be3b07e54e65b0b78a08edf05"
+        "url_source": "wiki_socket_path:5f92d568b1a3e204432c33a63e3944ffb669e80be3b07e54e65b0b78a08edf05",
+        "affix_carrier_source": "lore:4351e0122261b0612f6b29f124f9a539163e8d7aa42ca03486350a31b0f21cdd"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Beads (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fbd4960b805624cbf7d75f0ece29729db30f1a0919b78a905880aa5f81787c54"
+        "url_source": "wiki_socket_path:fbd4960b805624cbf7d75f0ece29729db30f1a0919b78a905880aa5f81787c54",
+        "affix_carrier_source": "lore:52cbcad399ab698a677b35288700d29c8ed7370ca813ab30b3bf3574ed4a88a0"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Beads (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1f3ab3d41244557cfb76b5e180f2082e655e1c6ae4b4304545593dda4aa1a1c3"
+        "url_source": "wiki_socket_path:1f3ab3d41244557cfb76b5e180f2082e655e1c6ae4b4304545593dda4aa1a1c3",
+        "affix_carrier_source": "lore:31ad0741f977c09f65198394302c29803bf3865241aa100d1a8254c4bc32c75b"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Beads (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:851533d88e222c7fd4649cfbe980bd675da7f47edbbe72904afff0d05c6d2ebf"
+        "url_source": "wiki_receipt_path:851533d88e222c7fd4649cfbe980bd675da7f47edbbe72904afff0d05c6d2ebf",
+        "affix_carrier_source": "lore:bef7900b7a642de2e8112f172e04e6293492f037dab4b335134d634510afaf98"
     },
     {
         "affixes": [],
@@ -72591,44 +72051,14 @@
         "affix_carrier_source": "numeric:931011475c07949e53b4466a5af3f691e83bc12f757d220f63cd295d2cf210c4"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Locked and Loaded",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3f45d75b6301d503d2bbe0d0854a5ea07765de56a80fd4531be51254367c53c8"
+        "url_source": "wiki_socket_path:3f45d75b6301d503d2bbe0d0854a5ea07765de56a80fd4531be51254367c53c8",
+        "affix_carrier_source": "lore:36c54e4e3a9c3d8d7072a3bc6f0197e417999274736cc8c72a2f51ef3d237e88"
     },
     {
         "affixes": [],
@@ -75458,11 +74888,11 @@
     {
         "affixes": [],
         "name": "Melri's Breath",
-        "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:088b237dbaf3e191b9bb780f7b015b9a16a469bbe4202c009dd202bd7e8e1cbb",
-        "affix_carrier_source": "numeric:dfc1836b23378d067848a4e30350bdeff5cd890b895dc57f4912c1611dc9c80b"
+        "affix_carrier_source": "numeric:dfc1836b23378d067848a4e30350bdeff5cd890b895dc57f4912c1611dc9c80b",
+        "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
         "affixes": [
@@ -76125,10 +75555,10 @@
             }
         ],
         "name": "Molb's Fist",
-        "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0bdf1ecbc084a4526cd54e810fbee5a6e4772843b1ae645f7e4ea7816e771851"
+        "url_source": "wiki_receipt_path:0bdf1ecbc084a4526cd54e810fbee5a6e4772843b1ae645f7e4ea7816e771851",
+        "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
         "affixes": [
@@ -79807,37 +79237,12 @@
         "affix_carrier_source": "numeric:decd0769ce373dce52cd302e53f3d0b0c324a169a81ffd231f4f35da643d0e02"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "48"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Ornamented Dagger (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:d3d06b862d0e0d46f2fab32feac31d02ddc9c23aee25dcc3999ee0d1c647a342"
     },
     {
         "affixes": [],
@@ -83865,11 +83270,11 @@
             }
         ],
         "name": "Rahl's Wrath",
-        "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:56b58f0c52f17cdde3b5068e1a9518e98adea1d68e38311320068bf3ba29883c"
+        "url_source": "wiki_socket_path:56b58f0c52f17cdde3b5068e1a9518e98adea1d68e38311320068bf3ba29883c",
+        "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
         "affixes": [],
@@ -84139,23 +83544,13 @@
         "affix_carrier_source": "numeric:2812c7a5ab250587ac2fde9bb3db208b642802f4da8edcb8b51bac8a938bb54a"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Rattle Charm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "lore:b12f27ec6098e7bc116e5371b53cf53a4abf389f039458798316c7fa76232921"
     },
     {
         "affixes": [],
@@ -87145,44 +86540,14 @@
         "url_source": "wiki_receipt_path:f0e9aa7b736e1e3739f5e39a3ef5de84a5c6b10d89ff152d00ff3ba54538e697"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Rod of Mythant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:93d76e692861a7bbd548f67014d60446fbf70f66cb465543f495d162c0484a3d"
+        "url_source": "wiki_socket_path:93d76e692861a7bbd548f67014d60446fbf70f66cb465543f495d162c0484a3d",
+        "affix_carrier_source": "lore:a0ec6b520c6a14d72289e66bab1ecc9ac8cb77f34a7773a5d80dd5676dded4da"
     },
     {
         "affixes": [
@@ -87822,75 +87187,40 @@
         "ordered_roll_source": "6449dbdfed3f56607eed12c223d9c50f1854093778fc9ec0f69984dbe235320c"
     },
     {
-        "affixes": [
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Cuffs (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0ef07d27536cecaf1555bdaa78c1c86f2a2c854fe0b3ab32cb1c9ed81e8574a3"
+        "url_source": "wiki_receipt_path:0ef07d27536cecaf1555bdaa78c1c86f2a2c854fe0b3ab32cb1c9ed81e8574a3",
+        "affix_carrier_source": "lore:62d207bbb9ce95e8f05175e896cdf6651eb13df3bd5613acb8fd6683831eb8cd"
     },
     {
-        "affixes": [
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Cuffs (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2c613fe23ecf07f1b6864bb400ab4af724980fdbf7c6584b1b304ed3aa291dd7"
+        "url_source": "wiki_receipt_path:2c613fe23ecf07f1b6864bb400ab4af724980fdbf7c6584b1b304ed3aa291dd7",
+        "affix_carrier_source": "lore:e98e3171b3b43e9cd6dd398987d50ff7b17f80979ec516afaabd66845aeb85b5"
     },
     {
-        "affixes": [
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Gloves (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c7561b8356095cdd004267242ce69ca253d9b4414a9ee34e188b542b09e7bc36"
+        "url_source": "wiki_receipt_path:c7561b8356095cdd004267242ce69ca253d9b4414a9ee34e188b542b09e7bc36",
+        "affix_carrier_source": "lore:b3cff0da577dc7c6a8c77a484fdbf84eb8236ce2e355720057f440e9b6d2b03c"
     },
     {
-        "affixes": [
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Gloves (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:abbc298940129fe3b412fa3fcf8fe781617d9098f8ef78b84c2e87f7038c4a83"
+        "url_source": "wiki_receipt_path:abbc298940129fe3b412fa3fcf8fe781617d9098f8ef78b84c2e87f7038c4a83",
+        "affix_carrier_source": "lore:f2a702457ee5304a294e642772116116f8e1a3ba2c8f2480cd20ce3ca1f104ec"
     },
     {
         "affixes": [],
@@ -87985,53 +87315,23 @@
         "affix_carrier_source": "numeric:86f00e9a9125c2a491d3967297bf61419bcb3d0a2830b2fbe2dccf505a2c1246"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "84"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Skullcap (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2b76b7555a418f6b756ee293c3ab38024a1baaaf7e2a99b56f8ba41de0f34a69"
+        "url_source": "wiki_receipt_path:2b76b7555a418f6b756ee293c3ab38024a1baaaf7e2a99b56f8ba41de0f34a69",
+        "affix_carrier_source": "lore:6a321434bb61801d7ecc8234b972e92a2c0fe9cf071fcf05a3b20c31e9f6cc11"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "110"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "132"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Skullcap (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ac18abcedb176940c7d2509bb937093f81f291533647c202b1b1cd020bd1262b"
+        "url_source": "wiki_socket_path:ac18abcedb176940c7d2509bb937093f81f291533647c202b1b1cd020bd1262b",
+        "affix_carrier_source": "lore:30cab95360b2751d3bbb22b66cc508b88402ea23618f02701e1ac5b0152e6c55"
     },
     {
         "affixes": [],
@@ -88043,29 +87343,14 @@
         "url_source": "wiki_receipt_path:eb73996413919b0d5c2158734d9d55b846d2a6db306629853635d4a920740208"
     },
     {
-        "affixes": [
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "132"
-            }
-        ],
+        "affixes": [],
         "name": "Sage's Spectacles (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:545bad26dcc34b263e24e601c9af45b24f446cc5c2e9478557b6ab57395f7b09"
+        "url_source": "wiki_socket_path:545bad26dcc34b263e24e601c9af45b24f446cc5c2e9478557b6ab57395f7b09",
+        "affix_carrier_source": "lore:7c009012b5a4d1e19aa6d24174515c10b33bc2b15a8cefff9a791e2d79cbb873"
     },
     {
         "affixes": [],
@@ -88829,33 +88114,13 @@
         "affix_carrier_source": "numeric:d18416683a9ad72780a8ea238ca8f19cc7510e1aece202ee2b22adaa51ab20aa"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            }
-        ],
+        "affixes": [],
         "name": "Scepter of Healing",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6916d14c7d81c6dc4ba03594584579d5daff03a9ffa68a2b8bfda22f472c6f78"
+        "url_source": "wiki_socket_path:6916d14c7d81c6dc4ba03594584579d5daff03a9ffa68a2b8bfda22f472c6f78",
+        "affix_carrier_source": "lore:704e6726064af76b34db08cf69c6d7923312e0b90af1e1f44d3984aa8b64697b"
     },
     {
         "affixes": [],
@@ -92792,264 +92057,64 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (historic)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bac35643731d501bebc24e8811319e89366164d728e08e44044088814f53bea1"
+        "url_source": "wiki_receipt_path:bac35643731d501bebc24e8811319e89366164d728e08e44044088814f53bea1",
+        "affix_carrier_source": "lore:ee25ac3741a8f01caafa206ff2e0fc8f7c80410baa31620d31386b399b8de769"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:634884f2acbac965a1cc9249f8b67cef7860b6b8df96b7ffb77bd6e987c71285"
+        "url_source": "wiki_receipt_path:634884f2acbac965a1cc9249f8b67cef7860b6b8df96b7ffb77bd6e987c71285",
+        "affix_carrier_source": "lore:3602fc17388cdff30c3dbb8057a67ac2128254ba89b35c169eded6928cb3ef0b"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4e9d401d2fec8ab86bbc1823a3246c6ead63a3bd30813f6fde1e3600d05cf5b5"
+        "url_source": "wiki_receipt_path:4e9d401d2fec8ab86bbc1823a3246c6ead63a3bd30813f6fde1e3600d05cf5b5",
+        "affix_carrier_source": "lore:9c512682221e43583dc64a633ba9b886763c2db99d709e0e9c4d5a5aac805645"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "48"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fff4bcf55fba0a57d72394b3df158ea1c3296adefd1637a3ec7fd1dd324a5fc6"
+        "url_source": "wiki_receipt_path:fff4bcf55fba0a57d72394b3df158ea1c3296adefd1637a3ec7fd1dd324a5fc6",
+        "affix_carrier_source": "lore:ea7d131eed048cdfcc69c9682de493ae8c273310c3e369d43c1a11d3059bad09"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "24"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "72"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e8afda40112a6544ce55313f37a052d533bee31a5a00e4ddfa6fd75bb23b0e05"
+        "url_source": "wiki_receipt_path:e8afda40112a6544ce55313f37a052d533bee31a5a00e4ddfa6fd75bb23b0e05",
+        "affix_carrier_source": "lore:a23699ed3a380c1b7384035207f48705ce27c56b91d96589fba3636e549bbe01"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "27"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+9"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "76"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:99ff6f2e2aac412e47fcbb63622a0928692439b21c6cf53c8fcd5f94582919ec"
+        "url_source": "wiki_receipt_path:99ff6f2e2aac412e47fcbb63622a0928692439b21c6cf53c8fcd5f94582919ec",
+        "affix_carrier_source": "lore:39b26f4c016732b52dd98630ed95058434107afc87aa02b0ac229aa3b0f7ec4c"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "80"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Ingot Arcanum (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ac2762edd586327bbbeef4a2d68e79bd4fdf8ebb155aa12f8388f22d64065ca9"
+        "url_source": "wiki_receipt_path:ac2762edd586327bbbeef4a2d68e79bd4fdf8ebb155aa12f8388f22d64065ca9",
+        "affix_carrier_source": "lore:478eb5cd11f12614f2ff91bc2bcdee53461149ca21f4359dfed8d0c90937ae52"
     },
     {
         "affixes": [],
@@ -103311,22 +102376,22 @@
     {
         "affixes": [],
         "name": "Threnalian War Blade",
-        "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:efb9b9836b07e8727d381d3c4593b2e936f5f4b93b467feb539866054e8b2c40",
-        "affix_carrier_source": "numeric:1140644140bc985ad88d54111aacf8c64122afdd368c9c35fc9fea5c833a3ab6"
+        "affix_carrier_source": "numeric:1140644140bc985ad88d54111aacf8c64122afdd368c9c35fc9fea5c833a3ab6",
+        "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
         "affixes": [],
         "name": "Threnalian War Dagger",
-        "pack": "The Ruins of Threnal",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8ceaf5c8ccef181f6ed65074a78548f7465d38f82aeae47579013a550cf2d568",
-        "affix_carrier_source": "numeric:3ab169742a78964b1147b847a19fe5972a345aa83eaea6dd403a5a709a1cbfdd"
+        "affix_carrier_source": "numeric:3ab169742a78964b1147b847a19fe5972a345aa83eaea6dd403a5a709a1cbfdd",
+        "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
         "affixes": [],
@@ -104269,10 +103334,10 @@
         "affix_carrier_source": "3dddb5d964134bdbeafbd25d454145745b87d352acac0996bdfba7e02da10e3d",
         "affixes": [],
         "name": "Toothpick",
-        "pack": "Reaver's Reach",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:da139e0747c0451a8b59f09bf9740b811a0fb992fc1f4b7617f6222f5649001d"
+        "url_source": "wiki_receipt_path:da139e0747c0451a8b59f09bf9740b811a0fb992fc1f4b7617f6222f5649001d",
+        "pack_source": "wiki_quests_export:The Reaver's Reach"
     },
     {
         "affixes": [
@@ -106265,43 +105330,13 @@
         "url_source": "wiki_receipt_path:50383919db66287016d550d3f6df9695386684235b0d7abe8724eee875ac9108"
     },
     {
-        "affixes": [
-            {
-                "name": "Spot",
-                "type": "Penalty",
-                "value": "-7"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Reconstruction",
-                "type": "Equipment",
-                "value": "48"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "48"
-            }
-        ],
+        "affixes": [],
         "name": "Visor of Concentration",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:193e41d57056ae806ece7dbfedf60afc351acb3fdcd5b2fd9eddeb723c9f603f"
+        "url_source": "wiki_receipt_path:193e41d57056ae806ece7dbfedf60afc351acb3fdcd5b2fd9eddeb723c9f603f",
+        "affix_carrier_source": "lore:bbc8c71500c35b50532b720babba44764d7f3cf670340a6fb45942dc320c2400"
     },
     {
         "affixes": [],

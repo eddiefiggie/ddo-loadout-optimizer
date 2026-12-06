@@ -73,9 +73,9 @@ def test_item_link_and_pack_require_both_independent_sources():
     links = [r for r in raw if r.get("url_source") == "wiki_item_revision"]
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
-    assert len(packs) == 3648 and all("pack" not in r for r in packs)
+    assert len(packs) == 3655 and all("pack" not in r for r in packs)
     assert not any("url" in r for r in raw)
-    assert sum("pack" in r for r in raw) == 202
+    assert sum("pack" in r for r in raw) == 195
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
     receipt = shard["records"][item["name"]]
@@ -1488,3 +1488,28 @@ def test_printed_lore_rough_hide_and_power_carriers_reject_source_drift():
                 except ValueError:
                     continue
                 raise AssertionError(f"accepted changed receipt for {name}")
+
+
+def test_lore_category_ranks_match_the_exact_ordered_item_receipt():
+    from src import wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = [r for r in raw if r.get("affix_carrier_source", "").startswith("lore:")]
+    resolved = list(HM.resolve_structure(hosts))
+    assert len(hosts) == 48 and sum(len(r["affixes"]) for r in resolved) == 193
+    original = hosts[0]
+    name = original["name"]
+    receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)[name]
+    sheet = carriers.SHARD.with_name("roman_element_lore.json")
+    members = carriers._lore_members(sheet, sheet.stat().st_mtime_ns)[name]
+    host = resolved[0]
+    identity = [host["url"], host["ml"], host["type"], host["slot"], receipt["revid"]]
+    for changed, group, key in [
+            (dict(receipt, affixes=receipt["affixes"][::-1]), members, identity),
+            (dict(receipt, revid=1), members, identity),
+            (receipt, [dict(members[0], numeral="XII")], identity),
+            (receipt, members, [identity[0], 1, *identity[2:]])]:
+        try:
+            signature, _ = carriers.lore_rank_carrier(name, changed, group, key)
+        except ValueError:
+            continue
+        assert signature != original["affix_carrier_source"]

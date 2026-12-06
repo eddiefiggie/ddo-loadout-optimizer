@@ -819,6 +819,7 @@
     "Hold for Reinforcements": {
       "kind": "pack-quest",
       "pack": "Ruins of Threnal",
+      "revision": 718179,
       "via": "Quest infobox `adpack` parameter"
     },
     "Horde of the Illithid Controller": {
@@ -1234,6 +1235,7 @@
     "Prey on the Hunter": {
       "kind": "pack-quest",
       "pack": "The Reaver's Reach",
+      "revision": 715957,
       "via": "Quest infobox `adpack` parameter"
     },
     "Project Nemesis": {
@@ -1899,6 +1901,7 @@
     "The Gate Chamber": {
       "kind": "pack-quest",
       "pack": "Ruins of Threnal",
+      "revision": 715820,
       "via": "Quest infobox `adpack` parameter"
     },
     "The Grey Moon's Den: Extermination": {
@@ -2249,6 +2252,7 @@
     "The Threnal Arena": {
       "kind": "pack-quest",
       "pack": "Ruins of Threnal",
+      "revision": 715847,
       "via": "Quest infobox `adpack` parameter"
     },
     "The Thrill of the Hunt": {

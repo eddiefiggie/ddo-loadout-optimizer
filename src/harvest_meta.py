@@ -707,11 +707,20 @@ def load_structural_roster(path, shard=None):
 
 # Exact historical export spellings for quest-owned pack identities.
 _PACK_EXPORT_NAMES = {
+    "Ruins of Threnal": "The Ruins of Threnal",
+    "The Reaver's Reach": "Reaver's Reach",
     "Vault of Night": "The Vault of Night",
     "The Necropolis, Part 1": "The Necropolis Part 1",
     "The Necropolis, Part 2": "The Necropolis Part 2",
     "The Necropolis, Part 3": "The Necropolis Part 3",
     "The Necropolis, Part 4": "The Necropolis Part 4",
+}
+
+
+_PACK_ACCESS_REVISIONS = {
+    "Ruins of Threnal": {"Hold for Reinforcements": 718179, "The Gate Chamber": 715820,
+                         "The Threnal Arena": 715847},
+    "The Reaver's Reach": {"Prey on the Hunter": 715957},
 }
 
 
@@ -749,6 +758,11 @@ def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
                 resolved["pack"] = pack
             elif (pack in _PACK_EXPORT_NAMES and owner == "wiki_quests_export:" + pack
                   and all(entry.get("kind") == "pack-quest" for entry in entries)):
+                if pack in _PACK_ACCESS_REVISIONS:
+                    revisions = _PACK_ACCESS_REVISIONS[pack]
+                    if any(q not in revisions or entry.get("revision") != revisions[q]
+                           for q, entry in zip(quests, entries)):
+                        raise ValueError(f"{item['name']}: missing exact pack access revision")
                 resolved["pack"] = _PACK_EXPORT_NAMES[pack]
             else:
                 raise ValueError(f"{item['name']}: invalid pack export owner for {pack}")
