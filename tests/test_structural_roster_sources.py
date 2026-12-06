@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3808
+    assert sum(len(r["affixes"]) for r in rows) == 3726
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 659
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 720
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1976,7 +1976,7 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 97
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 288
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 292
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2092,8 +2092,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 321 and len(rows) == 312
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 753
+    assert len(owners) == 324 and len(rows) == 315
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 770
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2292,3 +2292,19 @@ def test_quarterstaff_weapon_and_spell_grants_keep_order_type_and_rank():
         lines[index] = wrong
         with TestCase().assertRaises(ValueError):
             c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
+
+def test_club_receipts_reject_wrong_grip_metamagic_rank_and_burn_order():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    for name, index, wrong in (
+        ("Legendary Defiled Reliquary Blessed Sceptre", 4, "Efficient Metamagic - Maximize I"),
+        ("Legendary Defiled Reliquary Deathly Sceptre", 5, "Vile Grip of the Hidden Hand"),
+        ("Legendary Sceptre of the Oozing Hunger", 2, "Potency +49"),
+    ):
+        row = c.ordered_numeric_hosts()[name]
+        lines = list(row["lines"])
+        lines[index] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(items[name], receipts[name], dict(row, lines=lines))

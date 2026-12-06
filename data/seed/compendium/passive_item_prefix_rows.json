@@ -2582,6 +2582,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           3,
           2,
           3
@@ -2611,6 +2621,16 @@
         "Corrosion +145"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -7089,6 +7109,11 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -7112,13 +7137,19 @@
         "+16 Enhancement Bonus",
         "Corrosion +169",
         "Acid Intensity +25%",
-        "Insightful Corrosion +84"
+        "Insightful Corrosion +84",
+        "Lingering Acidic Burn"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ],
         [
           2,
@@ -7129,6 +7160,11 @@
           4,
           3,
           4
+        ],
+        [
+          5,
+          4,
+          5
         ]
       ]
     },
@@ -7356,6 +7392,11 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -7372,7 +7413,11 @@
       "lines": [
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
-        "Power of the Firestorm +158"
+        "Power of the Firestorm +158",
+        "Efficient Metamagic - Embolden II",
+        "Efficient Metamagic - Intensify II",
+        "Greater Elemental Spell Power",
+        "Planar Searing"
       ],
       "coordinates": [
         [
@@ -7381,9 +7426,19 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
+        ],
+        [
+          6,
+          3,
+          6
         ]
       ]
     },
@@ -7404,6 +7459,11 @@
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ],
         [
           2,
@@ -7558,6 +7618,11 @@
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ],
         [
           3,
@@ -9291,6 +9356,81 @@
           4,
           2,
           4
+        ]
+      ]
+    },
+    "Boneshard Flute": {
+      "name": "Boneshard Flute",
+      "url": "/page/Item:Boneshard_Flute",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "item_revision": 628657,
+      "ml": 6,
+      "category_revision": 671051,
+      "damage_bonus": 2,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Perform +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Broccoli Bashers": {
+      "name": "Broccoli Bashers",
+      "url": "/page/Item:Broccoli_Bashers",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "item_revision": 628795,
+      "ml": 25,
+      "category_revision": 671051,
+      "damage_bonus": 7,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Ooze Bane 5",
+        "Bludgeoning 5",
+        "Smashing 12"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Legendary Cruel Baton": {
+      "name": "Legendary Cruel Baton",
+      "url": "/page/Item:Legendary_Cruel_Baton",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "item_revision": 670016,
+      "ml": 34,
+      "category_revision": 671051,
+      "damage_bonus": 15,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Paralysis"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
         ]
       ]
     }

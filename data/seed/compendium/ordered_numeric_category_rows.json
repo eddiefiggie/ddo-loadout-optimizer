@@ -1255,6 +1255,8 @@
         "Light Resistance +20"
       ],
       "positions": [
+        0,
+        1,
         2,
         4
       ]
@@ -1276,6 +1278,8 @@
         "Resonance +128"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
@@ -1299,6 +1303,8 @@
         "Fragmented"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
@@ -1322,6 +1328,8 @@
         "Acid Intensity +12%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1345,6 +1353,9 @@
         "Acid Intensity +25%"
       ],
       "positions": [
+        0,
+        1,
+        2,
         3,
         4
       ]
@@ -1427,6 +1438,8 @@
         "Healing Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1447,6 +1460,8 @@
         "Sonic Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1467,6 +1482,8 @@
         "Fire Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1487,6 +1504,8 @@
         "Acid Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1507,6 +1526,8 @@
         "Void Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1527,6 +1548,8 @@
         "Ice Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1547,6 +1570,8 @@
         "Radiance Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1567,6 +1592,8 @@
         "Kinetic Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1587,6 +1614,8 @@
         "Repair Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1607,6 +1636,8 @@
         "Lightning Lore +15%"
       ],
       "positions": [
+        0,
+        1,
         2,
         3
       ]
@@ -1686,11 +1717,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Devotion +153",
-        "Healing Lore +22%"
+        "Healing Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Booming Sceptre": {
@@ -1706,11 +1743,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Resonance +153",
-        "Sonic Lore +22%"
+        "Sonic Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Burning Sceptre": {
@@ -1726,11 +1769,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Combustion +153",
-        "Fire Lore +22%"
+        "Fire Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Caustic Sceptre": {
@@ -1746,11 +1795,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Corrosion +153",
-        "Acid Lore +22%"
+        "Acid Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Deathly Sceptre": {
@@ -1766,11 +1821,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Nullification +153",
-        "Void Lore +22%"
+        "Void Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Freezing Sceptre": {
@@ -1786,11 +1847,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Glaciation +153",
-        "Ice Lore +22%"
+        "Ice Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Gleaming Sceptre": {
@@ -1806,11 +1873,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Radiance +153",
-        "Radiance Lore +22%"
+        "Radiance Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Kinetic Sceptre": {
@@ -1826,11 +1899,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Impulse +153",
-        "Kinetic Lore +22%"
+        "Kinetic Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Mending Sceptre": {
@@ -1846,11 +1925,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Reconstruction +153",
-        "Repair Lore +22%"
+        "Repair Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Defiled Reliquary Shocking Sceptre": {
@@ -1866,11 +1951,17 @@
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
         "Magnetism +153",
-        "Lightning Lore +22%"
+        "Lightning Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
+        1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Epic Phiarlan Mirror Cloak": {

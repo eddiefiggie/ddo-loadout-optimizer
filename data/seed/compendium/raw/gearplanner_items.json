@@ -6372,11 +6372,6 @@
     {
         "affixes": [
             {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "8"
-            },
-            {
                 "name": "Command Undead clicky",
                 "type": "Bool",
                 "value": 1
@@ -6388,7 +6383,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a690709af09bfb4b867cea9575b5f8a8d161b7ed49fc2d0c429616c35d300da0",
-        "affix_carrier_source": "partial:category:0:0:20480605d0b7723a8a58da08aa9caa80ce22c2af5d6a7bf5e33c1f6cfb2b21d1"
+        "affix_carrier_source": "partial:category:item:passive:28aa854b995f64c960618d2e3edb4955c76d952287e11cdbe0c3fad517fc03b7"
     },
     {
         "affixes": [],
@@ -7849,21 +7844,6 @@
     {
         "affixes": [
             {
-                "name": "Ooze Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Everbright",
                 "type": "Bool",
                 "value": 1
@@ -7874,7 +7854,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:575991e16110116170d8ec10e5712754ea8fe64c69b920e224409b456b51f7e1"
+        "affix_carrier_source": "partial:category:item:passive:020473cbaf0ec27bc5d2a72adf33dbc38b145aad41f239eefa66b4d711e46c08"
     },
     {
         "affixes": [
@@ -15052,16 +15032,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -15072,20 +15042,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fad6d3bed62073e34fc03d6a37a087399a7a06ba877b800c7031a959e77d0c82",
-        "affix_carrier_source": "partial:lines:b2e29c4237d64552bf2ce41cd052e6a1b86a85c63eaf639faf41d40f4e79ed92"
+        "affix_carrier_source": "partial:lines:9be992a89b79d761d8b8455f0fca5c325b26deca6a747b22dfa74b00d91e11cc"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
@@ -15097,20 +15057,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:dd25a17dbd249e343d5fdc6cd38bb47103adba3bd2ae6b365a52c23bfd78d9cd",
-        "affix_carrier_source": "partial:lines:2958330bb1401a81888808c6fb213ca20e60daf596cb8eaa27f9d4b1f99260d4"
+        "affix_carrier_source": "partial:lines:13ca8e36d1393a148d87b55d7b55df54d4e3331234a5e0b7980b433e6a004e8b"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
@@ -15122,20 +15072,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f1bca0dccdb6e5a6a875103f89e309c54a81d58262bd209702b76d340f268e36",
-        "affix_carrier_source": "partial:lines:8e9ef568a990e27aa098c069c2805c815a55b6ee06996cd27519737406d0243e"
+        "affix_carrier_source": "partial:lines:8e02eea3f8b0076766c3157f91fe6fb5cbd984a2bfa1d038dbd401ef21194197"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
@@ -15147,7 +15087,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b9d81816bc4263478001c857d0de81dfea289a3b5810091898acd2100b4f5999",
-        "affix_carrier_source": "partial:lines:273778851530b9035c380e9bcc6bc0614058afeb30295ae0b1be89eccac50ad1"
+        "affix_carrier_source": "partial:lines:818ea6c388a3568162493c82df603dabb90ada52d5bdf081b559f9b40d968565"
     },
     {
         "affixes": [],
@@ -15179,16 +15119,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -15199,7 +15129,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:70888e24068c0840a0e01f5e82bf0eb9b563a333bc6169682cd1e619dae5efae",
-        "affix_carrier_source": "partial:lines:d3908385617040e60fecfe87f4224efdf74499b6dfb849dde058e7b41697dde0"
+        "affix_carrier_source": "partial:lines:b0154a94dc335147e6d193593da7c87cf3073ec2bdd35ea8790543d1857ef7dc"
     },
     {
         "affixes": [],
@@ -15222,16 +15152,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -15242,20 +15162,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5412943bc3e46a75aa7e9f2e52f95e5da898631a6269505c3700b35d096fbe59",
-        "affix_carrier_source": "partial:lines:8f856142ce6236001918f1fed314575f6f61c3f17a2232b3b8d497e3f0a52943"
+        "affix_carrier_source": "partial:lines:8a507ef386c73a679f646cffce203a35782c128613551b4ce044b2f3fe2cda27"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
@@ -15267,7 +15177,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a158d9e5405f7fda8167f10d2eccd1403590f2d73a6482e28d9c4d71ee231d09",
-        "affix_carrier_source": "partial:lines:a571816c48ec46fc20e119422ca0852c8d6846cd876a7bff1662630b0ca1f550"
+        "affix_carrier_source": "partial:lines:c7ca8e98de6cfafa4bf7204026180a6b873c0011215c97c0fb43c55dbb7eaa86"
     },
     {
         "affixes": [],
@@ -15371,16 +15281,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -15391,7 +15291,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b53d101b5486b12dda0a71a39dac68c61f1f430e83290cd42f9638114b623b4f",
-        "affix_carrier_source": "partial:lines:2a2215afdf1c23ce450f13cc5eebe162fabbac370c456a521037588d33d3d1de"
+        "affix_carrier_source": "partial:lines:ccac96532891c8904f6696bc4dff688ed68c40e90cfc2e6ffff241b1d811bcc5"
     },
     {
         "affixes": [],
@@ -15477,16 +15377,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -15497,7 +15387,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1cf2b9327c2b5c6ab86869a4d6b581f7ea22c9ca6ad1469dc95c8738c44849b7",
-        "affix_carrier_source": "partial:lines:4b22c1fbee934ec463757d22e1c6f82dbcdf285cca6fa1360210531cd7fbba44"
+        "affix_carrier_source": "partial:lines:7db43423e31b8ccce398941d25e87a4e7f62620987ef33c01b38770b62fd3684"
     },
     {
         "affixes": [],
@@ -15556,16 +15446,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -15576,7 +15456,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:aa15f875b1804684e70f1b8bd7d4bb19c1e827ae6b7a1fc52aefb0c7d88610b3",
-        "affix_carrier_source": "partial:lines:bf06b238776b98c93bd79b790549f00381be38ff8f3e342750436ce5549c4f6b"
+        "affix_carrier_source": "partial:lines:7df661609a8e8b7fb2759c13828e1dbf3b6f7e7cb52e71ed9526f9fc0a92f8e6"
     },
     {
         "affixes": [],
@@ -18740,11 +18620,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
@@ -18755,7 +18630,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:368ef2a2f9672db0c7139f28a9992c91bc462ef4ba2cc29ea627df0892f7b4ab",
-        "affix_carrier_source": "partial:item:passive:c333a1b96647c4daba26f87f31cdb0746ab67ac09ffa4802392fef8624b7450a"
+        "affix_carrier_source": "partial:item:passive:2ece51f28d8480f1c6d17c83dc88270afa0cadcd949a89f4f95c6ada857eb280"
     },
     {
         "affixes": [
@@ -20098,16 +19973,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Legendary Negation",
                 "type": "Bool",
                 "value": 1
@@ -20124,7 +19989,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:fdb0fbcbf451f5e237a717e331e98f23ad4238bf586d38d52b0b82d778cd23ed"
+        "affix_carrier_source": "partial:item:passive:7a32ccb3d2c23bae3cb848f649838470473ba29ccd1ed773f600710be8a10b63"
     },
     {
         "affixes": [
@@ -21819,16 +21684,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "25"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
                 "name": "Control Undead clicky",
                 "type": "Bool",
                 "value": 1
@@ -21840,7 +21695,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b4d274e7b599f2ab4e70be54eac7f750a8d5f318eb76eb96e1e9af97dfb78688",
-        "affix_carrier_source": "partial:lines:459dae139b0fe7cfcf865984a66df607517298bfe145a8b5d4b46461a4773915"
+        "affix_carrier_source": "partial:lines:7d54dc5a4c27027323b6e1edd6d6f7c4240f396483d796986a89227420f054fb"
     },
     {
         "affixes": [],
@@ -46420,11 +46275,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Manslayer",
                 "type": "Bool",
                 "value": 1
@@ -46445,7 +46295,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bd4090461a91ac578e5ed7352be3152bf19ee542c7395293d06f7534760ba0c5",
-        "affix_carrier_source": "partial:category:0:0:51696888b8625bdbfd8cf82e62b092ef8aabf7d431c26c8e8ac7485b0b4cf275"
+        "affix_carrier_source": "partial:category:item:passive:1dc2c78eab8f6651115a9f4f8108dceb165789ca752fa18db3b60fcc2cbf40e3"
     },
     {
         "affixes": [],
@@ -46956,24 +46806,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Blessed Sceptre",
@@ -46981,29 +46816,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e1010c964e48c24bf6398c3a208135db94f1dcf214e5401787682c86241353f3",
-        "affix_carrier_source": "partial:lines:a8e2a54b9b6a091add6740a306faa61f59a684e4551a5fc1679348f1258c4bf6"
+        "affix_carrier_source": "partial:lines:9a487db33d1e87ce36bf8932f44118524e565f3bb154285540cdcbffbdf344e0"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Booming Sceptre",
@@ -47011,29 +46831,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2d1c271bbad813266d41b55201b1f63d29e94594a32f5ffa013b5cfbe18e1992",
-        "affix_carrier_source": "partial:lines:5fa623768618a9df0bb138026e73847d35e95d4ebe3683748b8d60ca965cac5c"
+        "affix_carrier_source": "partial:lines:f87150fa5414d05a1e65a8e9e7fb670cbb8bde82b6c739de872193ef94c28e87"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Burning Sceptre",
@@ -47041,29 +46846,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:291d681f3913208aab73184f7b9ac9d11f43be15740466daa977c88cc3a567fe",
-        "affix_carrier_source": "partial:lines:8258470f51f7096221671fb23a75816e681e44d21db46c8d8e75d910532b9bd8"
+        "affix_carrier_source": "partial:lines:874b18480e07ab2b0a6ae8c09111083d00c291d1784bf7982d05530e9b2b2e1b"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Caustic Sceptre",
@@ -47071,7 +46861,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a2f43e46433cd105f42005e139db7c004d7763d01536cd37204e11030316f13b",
-        "affix_carrier_source": "partial:lines:706f455ab80d65116f17703252442ffaee65c827efa70a16bbd5c49e41368d9a"
+        "affix_carrier_source": "partial:lines:8c095dbc5999ba7b41900c6bc8872e587a9c54ced3cf37a061806998e8b4de3e"
     },
     {
         "affixes": [],
@@ -47103,24 +46893,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Deathly Sceptre",
@@ -47128,7 +46903,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7611c16f35eb240f7d3fb8b09a59d76716e8f4155f3bb3512c356112118fa451",
-        "affix_carrier_source": "partial:lines:4a25f14a04260e249fa2c614e84262ae063fa6d12c65a70adef0f11d7d349b08"
+        "affix_carrier_source": "partial:lines:cc769964c7745530a3f9eea3964234096c91a9dca8ea91d9de020848e62b1b78"
     },
     {
         "affixes": [],
@@ -47151,24 +46926,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Freezing Sceptre",
@@ -47176,29 +46936,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0285e03eabb4f5f6140934f79d57589060c6cdfb08d1b4b50c6a220c9bede2d3",
-        "affix_carrier_source": "partial:lines:572e72d84aa565303921c2c3177588225b626a30d7c4379d90114ff6059d5509"
+        "affix_carrier_source": "partial:lines:693d52232ce4a00f05c44c8a374890dc060b17a56ce06dc56e13618487bdaf2e"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Gleaming Sceptre",
@@ -47206,7 +46951,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:362e5c26e455f50f38f675cb2624afc1b427696468d06126bc7415cef7054310",
-        "affix_carrier_source": "partial:lines:c5c350a3ba84b1c65588a1fca8e7a0c6dff658e7864c3cf6126c1a84f9a73cc4"
+        "affix_carrier_source": "partial:lines:4f00c5807b2b7185836f9bbe2fa71d94edb7097ceca8d331e7a6a7b5cfaa3d82"
     },
     {
         "affixes": [],
@@ -47310,24 +47055,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Kinetic Sceptre",
@@ -47335,7 +47065,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9ae4c9deb3f855e6617e70c2b6ed2d04b0d96bed5eac0bd6c3bb608fd0682010",
-        "affix_carrier_source": "partial:lines:6cf366fcf907ff5da7ab4f81f3b6a7d2fb15a14d4d0ef8abcdaa2dbf6fb3943b"
+        "affix_carrier_source": "partial:lines:30575ae839867a19f322be9e07d3467fa990ae0d3ae46e331dc7e3a511c65f9a"
     },
     {
         "affixes": [],
@@ -47421,24 +47151,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Mending Sceptre",
@@ -47446,7 +47161,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:27833a836328fe8630a956657ea866bd24fff43205ff600338a4eb825a439bea",
-        "affix_carrier_source": "partial:lines:4de39a6836b4a65912c6d192d36ee41cd122a27944b8fa878a41dfaf1c1e9803"
+        "affix_carrier_source": "partial:lines:5de7948be0e5e302802a20754d6480d1e2eee3cba72ffc01c5966dba46b65098"
     },
     {
         "affixes": [],
@@ -47505,24 +47220,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Defiled Reliquary Shocking Sceptre",
@@ -47530,7 +47230,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:792454de650c33f9e3855c6bfabcb571eb0aea06c817cc6ca6bab8cb073dd8aa",
-        "affix_carrier_source": "partial:lines:d59433d3bb037d7e0fc26f20e7b361dd971d31b991362830508516284531c20c"
+        "affix_carrier_source": "partial:lines:64bc703a3858c1f936bf1eb7ebf3bb2d52c9bc4843ad69dd782be02df2d2ec2d"
     },
     {
         "affixes": [],
@@ -56022,19 +55722,9 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Muck's Ascension",
@@ -56043,7 +55733,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b3ff46841e9775d6d134293ae73d0dc9e5f14fef61b6a59610b3126a1d3eac13",
-        "affix_carrier_source": "partial:item:passive:ac3f8172556fa1b8a80312b6e829c7a50c2b3ab4e7035836a28790890bb580b1"
+        "affix_carrier_source": "partial:item:passive:f845c2869c6719e8ab22488004b6ff21deb4f53570a88d9ea7fea848b685faeb"
     },
     {
         "affixes": [],
@@ -58820,16 +58510,6 @@
                 "name": "Stone to Flesh clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "31"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Scepter of the Fleshweaver",
@@ -58837,7 +58517,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:3926ac8d45e313aab0ea9c83ca3177f20a12574f6ccc2d378ffd3909c8a645eb"
+        "affix_carrier_source": "partial:item:activated:9f318a8229cb47c3e990ad936b9410a19a0cc4b039a9e43e252c4b857a000333"
     },
     {
         "affixes": [
@@ -58845,16 +58525,6 @@
                 "name": "Cone of Cold clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "31"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Scepter of the Ogre Magi",
@@ -58863,25 +58533,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:74f1d37a828b3756944de114f63ecb6e687e3dffdeb62751d4874c2b413002e8"
+        "affix_carrier_source": "partial:item:activated:577442c1910c6e2cad06882ad19a90289b51cd8c9c38ec79178f22101246bf5b"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
-                "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
@@ -58893,7 +58548,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:4dd302c058b9e1314d5dea80d0973cd6daafcda45980b4cab175680107d12e22"
+        "affix_carrier_source": "partial:lines:32b4f18b0e6291b8250d103f6f4522198dbcbb29b8e7137cc0f735da12c4bb30"
     },
     {
         "affixes": [],
@@ -67070,11 +66725,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Efficient Metamagic - Embolden",
                 "type": "Enhancement",
                 "value": "2"
@@ -67088,11 +66738,6 @@
                 "name": "Greater Elemental Spell Power",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Planar Searing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Marro, the Bone of Demons",
@@ -67101,7 +66746,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:e6333bc4742533ac95fa205cc390bb28a4e217063b0ec298b9fd3b8a0ac5f873"
+        "affix_carrier_source": "partial:item:passive:649eed3419f4314603093dcb8405a0cfbd3b95e7d3465db24a7c5c6b4aa4456f"
     },
     {
         "affixes": [
@@ -69275,11 +68920,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "13"
@@ -69291,7 +68931,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:777f381b663e4b436dc794b78a5079be18feaf90f07188fad7ba3a7cbbd81cc7"
+        "affix_carrier_source": "partial:item:passive:60e47c412a07314ea713e319153674857a36ce215e0f26996b37f6b38c5c02c4"
     },
     {
         "affixes": [],
@@ -72089,16 +71729,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -72109,7 +71739,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:65c51ece42d1fe690b0c11c7b477783616160082e4e5aae8fd99967007aafeb6",
-        "affix_carrier_source": "partial:lines:f889024457f3ad393d4f4b6c1df8e6bf964903c2d035350143d565695cc0b3cb"
+        "affix_carrier_source": "partial:lines:cfa3ddecca11ef776d89959f41262308e86a66399fd89096aab9f4f37c14e6ce"
     },
     {
         "affixes": [],
@@ -79410,16 +79040,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Cone of Cold clicky",
                 "type": "Bool",
                 "value": 1
@@ -79431,7 +79051,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:1ca9ac8b76dd491bbd94a860668f55d3891b61a6693bb27321bfc858541a39c4"
+        "affix_carrier_source": "partial:lines:837818def55fed4bed2feeddc186bc0a63327b0e3033b9c54bf260005594002a"
     },
     {
         "affixes": [],
@@ -79526,16 +79146,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "11"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "12"
@@ -79546,7 +79156,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:11d9c09500c2389743778be58f1f3018ea953e12b8a6aee0bb39f1be6ff1f661"
+        "affix_carrier_source": "partial:lines:00b2994a8a2cc077d78d1711bd0de8a5878bc12cbbf29e8a38f463c0f83af35c"
     },
     {
         "affixes": [],
@@ -85426,16 +85036,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Elemental Spiral",
                 "type": "Bool",
                 "value": 1
@@ -85447,7 +85047,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:407ec63ad713a13249cf2e0286138502dab44067cab49eff6d0cf3a5207c5bd4",
-        "affix_carrier_source": "partial:item:passive:a21a38c2f6d5312b4c83f1485e0939bfaaf359d4ae2745d9f06dfbdb291988fa"
+        "affix_carrier_source": "partial:item:passive:4d8338d231eca0e59c066dfe66d54a260d3c8706c5aa488ca166e1bf64015032"
     },
     {
         "affixes": [
@@ -91464,11 +91064,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Legendary Negation",
                 "type": "Bool",
                 "value": 1
@@ -91486,7 +91081,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf",
         "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e",
-        "affix_carrier_source": "partial:item:passive:6f182c33b950fbaea6c7d7dd9f70c006845676664f34da20ae92f18ebd3ae368"
+        "affix_carrier_source": "partial:item:passive:d51b5fd5cfc9de11963da34abf0c4a6058b442f3f102191e06a85f5173cb10c6"
     },
     {
         "affixes": [],
@@ -91594,11 +91189,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Revel in Blood (Magic)",
                 "type": "Bool",
                 "value": 1
@@ -91611,7 +91201,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa",
         "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c",
-        "affix_carrier_source": "partial:item:passive:caaa87b96668099b67a1e3e04eeb5d6cf2225137415d135062b89606db92fafa"
+        "affix_carrier_source": "partial:item:passive:2fe629b04879262493942828b56e70261b5c52b5c38bf85a9ff9e5c6ce8dc433"
     },
     {
         "affixes": [
