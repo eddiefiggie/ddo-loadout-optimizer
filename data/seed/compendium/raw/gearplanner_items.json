@@ -4,8 +4,8 @@
         "name": "+1 Intimidating Dagger of Acid",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Intimidating_Dagger_of_Acid",
-        "affix_carrier_source": "numeric:29a837760847b1ed883b073ce187a1b75e7d475c77a8ac63e51816d2ff0c130d"
+        "affix_carrier_source": "numeric:29a837760847b1ed883b073ce187a1b75e7d475c77a8ac63e51816d2ff0c130d",
+        "url_source": "wiki_receipt_path:69997548af9e3ed8bce757d8290d674685c5f3d87051fbcd4130a569f9b408d5"
     },
     {
         "affixes": [
@@ -41,7 +41,7 @@
         "name": "+1 Starter Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Dagger"
+        "url_source": "wiki_receipt_path:2077c12aa0d2970bb928d0641d0a15d3ab296fa9c1abcfd1c7b5bd6d5ae9cfea"
     },
     {
         "affixes": [
@@ -123,7 +123,7 @@
         "name": "+1 Starter Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Handwraps"
+        "url_source": "wiki_receipt_path:e712a3ba57a2b8ce710dff050b9817dcb40a6ae23f33d8b7ab4691b2c3eac28c"
     },
     {
         "affixes": [
@@ -277,7 +277,7 @@
         "name": "+1 Starter Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Longsword"
+        "url_source": "wiki_receipt_path:76874ac620e3fa0862c80a62c1fb7b066d81ee97f8d299646833485c5c6e4aba"
     },
     {
         "affixes": [
@@ -328,7 +328,7 @@
         "name": "+1 Starter Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Rapier"
+        "url_source": "wiki_receipt_path:dccb01319e9ce020f30137badd8768240427a55ebecf532134c3347b7c8d152e"
     },
     {
         "affixes": [
@@ -1805,14 +1805,12 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Amulet of the Stormreaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f"
+        "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f",
+        "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0"
     },
     {
         "affixes": [],
@@ -8142,16 +8140,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Breaker of Bodies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:06b35a7d837fc190293736ee667cd5b0a36a87070b3b021602900589c4f22ccf"
+        "affix_carrier_source": "numeric:06b35a7d837fc190293736ee667cd5b0a36a87070b3b021602900589c4f22ccf",
+        "slavers_set_source": "3426914dbc46487edad91e127ff824fadcec86073503fb14a408590d5f04fa10"
     },
     {
         "affixes": [],
@@ -8385,14 +8381,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Breeze",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "164fb208cb2fdd9eb884bd522164b68b41d72b7922db4929a49a882ddc06c965"
     },
     {
         "affixes": [],
@@ -11788,14 +11782,12 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Circle of Hatred",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8"
+        "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8",
+        "fixed_raid_source": "2ae7975e1adfb36bce6824aff653737f2e43c8c7b1b55ac1c7b7c6d69c8e51ca"
     },
     {
         "affixes": [
@@ -11830,24 +11822,12 @@
                 "value": "120"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Circle of Malevolence",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959"
+        "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959",
+        "upgrade_host_source": "79fc530e5b5004ce9aebe2bd843aed8698371e383bceae1c021c286dfeaf2316"
     },
     {
         "affix_carrier_source": "b4c9996dd8b9df9cca8ec6a946abcd09e2d594f26c9e776d95366d93e4eaefdf",
@@ -12885,15 +12865,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Cloudburst",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:fbba81039c9fc9a381edd259809e0a868c3df4c9458a98ab8c18f930c3f076d5"
+        "affix_carrier_source": "numeric:fbba81039c9fc9a381edd259809e0a868c3df4c9458a98ab8c18f930c3f076d5",
+        "fixed_raid_source": "ac5ef318dcba0699e7c97beae4ac0c0675d147eaabd8c721788f947b14715674"
     },
     {
         "affixes": [
@@ -17703,14 +17681,12 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Deific Diadem",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f"
+        "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f",
+        "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58"
     },
     {
         "affixes": [],
@@ -20674,15 +20650,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Dreamspitter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:d977ac1644aa78684640cc3cffb1d2d13b0435efd40801d677b26c073092f17e"
+        "affix_carrier_source": "numeric:d977ac1644aa78684640cc3cffb1d2d13b0435efd40801d677b26c073092f17e",
+        "fixed_raid_source": "055b01b3716391fbe01f22c8e85673c68e0789c7a0a36d37ec2b82ebd1cef1d4"
     },
     {
         "affixes": [],
@@ -23426,7 +23400,7 @@
         "name": "Ember Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Longsword"
+        "url_source": "wiki_receipt_path:8e72deb6e084ae9cc6a480b537d51567c4a544cdd0fe57de8a21c008e9040f95"
     },
     {
         "affixes": [
@@ -23449,7 +23423,7 @@
         "name": "Ember Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Rapier"
+        "url_source": "wiki_receipt_path:dbcfe21dede4be15e32a51837e7b04467a509dd6dcb376f8d22cabc97d2981c9"
     },
     {
         "affixes": [
@@ -23664,27 +23638,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Emerald Twilight",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:43521032fbc9947f474a1b2b86c24f227e961fa7e3160622700ad8675d817a2e"
+        "affix_carrier_source": "numeric:43521032fbc9947f474a1b2b86c24f227e961fa7e3160622700ad8675d817a2e",
+        "upgrade_host_source": "bf3488ec13f4985ff0b441e2514d9828aeab7f9114fce8844a924ecb1fbcf82f"
     },
     {
         "affixes": [
@@ -23825,15 +23784,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Enduring Conviction",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a2d73af077a460d790bae2d33b5c6d94d7b0488deca35f1968747c3009b71da2"
+        "affix_carrier_source": "numeric:a2d73af077a460d790bae2d33b5c6d94d7b0488deca35f1968747c3009b71da2",
+        "fixed_raid_source": "fb5119c9068e867a05475e34fcf25681a00ad1548978056a13be4ab2bd0116f0"
     },
     {
         "affixes": [],
@@ -24388,23 +24345,11 @@
                 "value": "11"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Belt of Thoughtful Rememberance",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "c63081978efc0ffe026b9421df3a914a8feeda3f541a5cd917c77226aa5920c1"
     },
     {
         "affixes": [],
@@ -24710,24 +24655,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Boots of the Innocent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f9ce5a39c78340609690054a2862dc2d27598c72d39951a47e4fc31db0691371"
+        "affix_carrier_source": "numeric:f9ce5a39c78340609690054a2862dc2d27598c72d39951a47e4fc31db0691371",
+        "upgrade_host_source": "75ee196958f512e549f519a2326187cfc7c0d1654c247a2d3855bd8f44c45187"
     },
     {
         "affixes": [],
@@ -25416,23 +25349,11 @@
                 "value": "2"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Chain of Conviction",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "492179aa9543563745328fb39189cec2583027dc0c436ce5ede69c927f49f7f0"
     },
     {
         "affixes": [
@@ -25533,24 +25454,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Chord of Reprisals",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50474f1dccfb08e603609387853e6929c14e557c95ed2555ff572a6ecc6359b2",
-        "affix_carrier_source": "numeric:025d403510f14e0a6462276f112b009f6195bf3de9d91640f0209d5dfe814545"
+        "affix_carrier_source": "numeric:025d403510f14e0a6462276f112b009f6195bf3de9d91640f0209d5dfe814545",
+        "upgrade_host_source": "ce8a7eccba9fbe816a1815062c0ff1ca4dff413b65a74e5d6badc49725c04a27"
     },
     {
         "affixes": [],
@@ -25581,23 +25490,11 @@
                 "value": 1
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Cloak of Ice",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "ab7045ad4d539cdcfce7453e4ca186265ff4ab74e61c1651709a675d985c82ba"
     },
     {
         "affixes": [
@@ -26152,23 +26049,11 @@
                 "value": "2"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Death's Rampart",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "31350e4dabee9c3cd91d39f65a253a4585dc92270f66314de5d626d26d445efa"
     },
     {
         "affixes": [
@@ -26198,24 +26083,12 @@
                 "value": "13"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Deific Diadem",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b"
+        "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b",
+        "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799"
     },
     {
         "affixes": [],
@@ -26941,44 +26814,20 @@
                 "value": "6"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Emerald Gaze",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "94f813d66186bfa1d7901b12c6beb3d38c27070f8c028fbf3095b8a165a1ebee"
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Emerald Guard",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:c97e43011e2d164f75af8456d91d337d3b3e6b7f50d1bd036b1d12b3bb8120cf"
+        "affix_carrier_source": "numeric:c97e43011e2d164f75af8456d91d337d3b3e6b7f50d1bd036b1d12b3bb8120cf",
+        "upgrade_host_source": "9f1c797a9895355176a72ff73e59070fbc45ef93096c9c5bb6a2cf8902c43c5e"
     },
     {
         "affixes": [
@@ -27047,24 +26896,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Ethereal Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:bad2810a74a5f704a7fb923a6688ef5a758139871d4069d981c000bf114afcbc"
+        "affix_carrier_source": "numeric:bad2810a74a5f704a7fb923a6688ef5a758139871d4069d981c000bf114afcbc",
+        "upgrade_host_source": "c8c47532ad060f4fcffcb9e6bf640a8ea65bb9e87155e6d7b0bee7475f68da6a"
     },
     {
         "affixes": [],
@@ -27477,23 +27314,11 @@
                 "value": "1"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Eye of the Beholder",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c1d9d09547a33adc3ff00cedf83a0a99b1127ab4339471d215dd08726a8336b7"
+        "url_source": "wiki_receipt_path:c1d9d09547a33adc3ff00cedf83a0a99b1127ab4339471d215dd08726a8336b7",
+        "upgrade_host_source": "e24b5cb7a595bd37b673a7329e37b1f11cab156e5b7a5a373019a6b40a8a9b98"
     },
     {
         "affixes": [
@@ -27513,23 +27338,11 @@
                 "value": "11"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Fanged Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "c5e0d1ebdde900e48eb732743be37d417625d0561adb6f696e6df9ea5c99d7a4"
     },
     {
         "affixes": [],
@@ -27676,18 +27489,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix",
-            "Random set 1 (from Epic Vault of Night or Epic Red Fens)",
-            "Random set 2 (from Epic Chronoscope or Epic Sands of Menechtarun)"
-        ],
         "name": "Epic Gem of Many Facets",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:849f0ac03de1d74bd39161f6655359468497d53f041d1aa74bdef2d1d5a546cc"
+        "url_source": "wiki_receipt_path:849f0ac03de1d74bd39161f6655359468497d53f041d1aa74bdef2d1d5a546cc",
+        "named_essence_source": "2e1c0a32c3fa9dc0d23673a311eb6c69af66d4a762852fb48d07556f549ede15",
+        "random_membership_source": "f71c0511d89534ecbb96413c250a0b7e5ec98a4d370d6515adc62dad32c182a0"
     },
     {
         "affixes": [],
@@ -27700,24 +27508,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Glimpse of the Soul",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:c1fffc00eedd61d8fc388cf13d7036ccbdb84e588a6e8c6f4f9c90079a7c881f"
+        "affix_carrier_source": "numeric:c1fffc00eedd61d8fc388cf13d7036ccbdb84e588a6e8c6f4f9c90079a7c881f",
+        "upgrade_host_source": "b41ec2f0fdae104c92b8ba1e0ad2da7e6ec90903c481af83c3171864d532029c"
     },
     {
         "affixes": [],
@@ -28342,24 +28138,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Inferno Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:42235a688d827c5b889bce7286c3bd6385d190472e6f5b57b80183543e8b618f",
-        "affix_carrier_source": "numeric:2999da187c99711697be6e23486175fd5272b58f7410a8cd3b77e31a39a8a9d2"
+        "affix_carrier_source": "numeric:2999da187c99711697be6e23486175fd5272b58f7410a8cd3b77e31a39a8a9d2",
+        "upgrade_host_source": "2f9b30af716a276fb9928f5c52fcb1d1ef2c475ec4cdd060e6b3b4b0cae6e2d6"
     },
     {
         "affixes": [
@@ -28773,24 +28557,12 @@
                 "value": "4"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Litany of the Dead",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "432be55d50e22dec839e574e913963a2a5fe0a8c333c2b58492008b4764a890f"
     },
     {
         "affixes": [],
@@ -28874,23 +28646,11 @@
                 "value": "20"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Locus of Vol",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e976c8ea19a253495c9a9c1b4af16cdf50f29c5d56ea04f7c6cc1cd14e4d0bf4"
+        "url_source": "wiki_receipt_path:e976c8ea19a253495c9a9c1b4af16cdf50f29c5d56ea04f7c6cc1cd14e4d0bf4",
+        "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb"
     },
     {
         "affixes": [],
@@ -29095,24 +28855,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Mentau's Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "affix_carrier_source": "numeric:d3f503b1cb42e8f79cfe290b8a53418f0cd8f2362fdc7247e43d362b163646b2",
-        "url_source": "wiki_receipt_path:5515d09463f279d24f0fca57896d63deb3bc982e38d1ef2db1d6d64ebb7c7f60"
+        "url_source": "wiki_receipt_path:5515d09463f279d24f0fca57896d63deb3bc982e38d1ef2db1d6d64ebb7c7f60",
+        "upgrade_host_source": "fc6a7c39a20b4edfac5bf30e8f5e95bcf8826b757d42c25718935303d72f1fab"
     },
     {
         "affixes": [
@@ -29144,24 +28892,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Minos Legens",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:d264e8b84078b71ada62c9b68dd4e5e638c09dfbdb618983e2c12214f2c085a7"
+        "affix_carrier_source": "numeric:d264e8b84078b71ada62c9b68dd4e5e638c09dfbdb618983e2c12214f2c085a7",
+        "upgrade_host_source": "3985669bdaeea6484f1db1e119065adda906afad9880d107966a09a5ce470757"
     },
     {
         "affixes": [],
@@ -29269,24 +29005,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Muffled Veneer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:4ecf0b9dd9dc4765e937721c17a35e0fe55fe336e3758bedee00adccaacbe304"
+        "affix_carrier_source": "numeric:4ecf0b9dd9dc4765e937721c17a35e0fe55fe336e3758bedee00adccaacbe304",
+        "upgrade_host_source": "a22fb7d45c70ef07ddabebe7acc07ba5a1aaccb60ad185277f385e70ef310ef7"
     },
     {
         "affixes": [],
@@ -29351,24 +29075,12 @@
                 "value": "12"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Noxious Embers",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08"
+        "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08",
+        "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d"
     },
     {
         "affixes": [
@@ -29854,25 +29566,13 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Purging the Pantheon",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:47e0496875c4b2d4787d885db53af85f126c89fc77598307e65f9b2ea75f23d5"
+        "affix_carrier_source": "numeric:47e0496875c4b2d4787d885db53af85f126c89fc77598307e65f9b2ea75f23d5",
+        "upgrade_host_source": "61becc483e4574e48b5a53f70b058df9889d526926c52853277451844651a9b9"
     },
     {
         "affixes": [
@@ -30273,23 +29973,11 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Ring of Unknown Origins",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "c996601e112f3702ac3356560395d679d4b879dd8958ad4b6beea5bb09d4bb7b"
     },
     {
         "affixes": [],
@@ -30976,24 +30664,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Scales of Surety",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:9cebe4d198dc2f732c94802b72840ecac7ac8aa8b9d4cbc69a88df360b72ea20"
+        "affix_carrier_source": "numeric:9cebe4d198dc2f732c94802b72840ecac7ac8aa8b9d4cbc69a88df360b72ea20",
+        "upgrade_host_source": "b1fda2bbdd0ea57cd91f7c53f487e7c99a6111af0d9ce35ed50d7b0f44c0774c"
     },
     {
         "affixes": [],
@@ -31183,23 +30859,11 @@
                 "value": 1
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "aa376c4d94c85235e092c63e0a14152b665d3de648e49e1dcca557a1ab94ea80"
     },
     {
         "affixes": [],
@@ -33707,42 +33371,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Executioner's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c23dcbe9c9df9b1c622f330f3a13e84fdd92b12fea032882741b398966e1402b",
-        "affix_carrier_source": "numeric:73948cbdf0a1655b1ec432e6466653b867588e3e1259351892f2bf3ddb4d86fe"
+        "affix_carrier_source": "numeric:73948cbdf0a1655b1ec432e6466653b867588e3e1259351892f2bf3ddb4d86fe",
+        "slavers_set_source": "b6e76f151fff185e41a40845d9c9a12059c85314d2b437e113d46ee9c0f3a652"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Executioner's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f035ed8da3c06798e94e9e53ac2006fbe0a86be37cafd1711159ffff0fe5e69e"
+        "affix_carrier_source": "numeric:f035ed8da3c06798e94e9e53ac2006fbe0a86be37cafd1711159ffff0fe5e69e",
+        "slavers_set_source": "44e14f518494a9322b90b3f498b203a09939d00b5547ab93b4ac0d94aa2d3514"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Executioner's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d5b4857a6116d663b2f9e1054a024432e10cf337d53daa720c362859cd113592",
-        "affix_carrier_source": "numeric:e7dd6d5c0aed8e322ae3984de9aaf54439c16bbcec0dabb122b34f750651abf7"
+        "affix_carrier_source": "numeric:e7dd6d5c0aed8e322ae3984de9aaf54439c16bbcec0dabb122b34f750651abf7",
+        "slavers_set_source": "9223af33c23b71244db90429114f61f34b1094423439b3954fc1949d73543908"
     },
     {
         "affixes": [
@@ -35112,17 +34770,13 @@
     {
         "affix_carrier_source": "5a1ea931e43082538ba5e1260e3127086ba20232452bde289300f51741fa8e19",
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Melee - Extra",
-            "Essence Crafting: Melee - Prefix",
-            "Essence Crafting: Melee - Suffix"
-        ],
         "name": "Fire Touch Heavy Mace",
         "quests": [
             "Essence Crafting Tutorial"
         ],
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:46d9d907eb23df53f19435a0a1123d7d60f892d8bc0e2850cdae89919430c1c2"
+        "url_source": "wiki_receipt_path:46d9d907eb23df53f19435a0a1123d7d60f892d8bc0e2850cdae89919430c1c2",
+        "named_essence_source": "327c1295176d4e4cbb85dd5747d796f9eab7cff23b844d53d03b84bfacd74e32"
     },
     {
         "affixes": [],
@@ -35303,8 +34957,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_14)",
-        "affix_carrier_source": "numeric:56e85d30a1f3b6150124c0653580856971283e3e7a334fc25c55c6292c121ed7"
+        "affix_carrier_source": "numeric:56e85d30a1f3b6150124c0653580856971283e3e7a334fc25c55c6292c121ed7",
+        "url_source": "wiki_receipt_path:6b867f1b898627c99d58e6d6e7e82c4827d82e1aede82c87ec477c2e9d722ea3"
     },
     {
         "affixes": [],
@@ -35312,8 +34966,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_15)",
-        "affix_carrier_source": "numeric:69db28d19e77427ce45012e5eacdc60400afd599c39d16b2419ac29fd2049f46"
+        "affix_carrier_source": "numeric:69db28d19e77427ce45012e5eacdc60400afd599c39d16b2419ac29fd2049f46",
+        "url_source": "wiki_receipt_path:89c60dd5136d25bf3b1305768026e426eae262e4866f615b5e4dbd47290b3d56"
     },
     {
         "affixes": [],
@@ -35321,8 +34975,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_16)",
-        "affix_carrier_source": "numeric:a50044a1506a75aa9710a581267339465e17f0bf70eae2df56046b073f065083"
+        "affix_carrier_source": "numeric:a50044a1506a75aa9710a581267339465e17f0bf70eae2df56046b073f065083",
+        "url_source": "wiki_receipt_path:93458543f069f91d3535e3eff216f9b9c4432e05c491d1eeebaad7558fdf6108"
     },
     {
         "affixes": [],
@@ -35330,8 +34984,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_25)",
-        "affix_carrier_source": "numeric:588bb3d53e2ab1835d4f97ecdf569f4b734dbc15186fa3dacf2e1a2ea5317b04"
+        "affix_carrier_source": "numeric:588bb3d53e2ab1835d4f97ecdf569f4b734dbc15186fa3dacf2e1a2ea5317b04",
+        "url_source": "wiki_receipt_path:cc36a090079300614508abd4439585ccf8d97d6afbaa748810559a07afa1f229"
     },
     {
         "affixes": [],
@@ -35339,8 +34993,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_26)",
-        "affix_carrier_source": "numeric:de19b275b339930baf03541c30617c6da11b4971c67fefeb9e14c5d21bdf3676"
+        "affix_carrier_source": "numeric:de19b275b339930baf03541c30617c6da11b4971c67fefeb9e14c5d21bdf3676",
+        "url_source": "wiki_receipt_path:7be1ace4fbd0513f11e06a9084766b50c05234c2f5c70cc3bb3c19fcc5e8118f"
     },
     {
         "affixes": [],
@@ -35348,8 +35002,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_27)",
-        "affix_carrier_source": "numeric:af48178f763bb742c392979a80f8297dc65d09397973458e1fd2f8586035a0e2"
+        "affix_carrier_source": "numeric:af48178f763bb742c392979a80f8297dc65d09397973458e1fd2f8586035a0e2",
+        "url_source": "wiki_receipt_path:d83f15fff17cb28ce49adcccc2c72e818afedd4fda45a30b715417105fae754f"
     },
     {
         "affixes": [
@@ -35981,7 +35635,7 @@
         "name": "Flamedagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flamedagger"
+        "url_source": "wiki_receipt_path:7721f012a5ce721e8bb5404f5eea7386b5d74e829cb06ded42be82315cdc3c13"
     },
     {
         "affixes": [],
@@ -37745,14 +37399,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Gauntlets of Eternity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "861646602a622955cf5394d0079a091567a249e447f5f715ded28666e9cd1aa9"
     },
     {
         "affixes": [
@@ -37848,19 +37500,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix",
-            "Random set 1 (from Red Fens or Vault of Night)",
-            "Random set 2 (from Chronoscope or Sands of Menechtarun)"
-        ],
         "name": "Gem of Many Facets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1893d44123a3e031d9131b8c70dca77f14764c16f2c7e4d14a28f055ba254035"
+        "url_source": "wiki_receipt_path:1893d44123a3e031d9131b8c70dca77f14764c16f2c7e4d14a28f055ba254035",
+        "named_essence_source": "a0c6801824952a28a8755124b0d88d6e61c2d06d19a0f2948e5cde777fbe5d89",
+        "random_membership_source": "d09be8ef2b654bd6e4e68fe2f751b8fdd00dfbd104086d719c9ad40ce985cbfb"
     },
     {
         "affixes": [],
@@ -42440,16 +42087,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Hardened Hide Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:771c2ca1849238d5b04fa112ee6965747cc3bcc64896a4aec5d439ee2e8c4b02",
-        "affix_carrier_source": "numeric:53bf45359e1a25ee3cfa061ce183ae88f23e5dda99816e16471f75381454a679"
+        "affix_carrier_source": "numeric:53bf45359e1a25ee3cfa061ce183ae88f23e5dda99816e16471f75381454a679",
+        "slavers_set_source": "0d2d107f5bb24d7388b3502bf89a2ebd3ef5e12673ce0e5cee23d862acde269e"
     },
     {
         "affixes": [],
@@ -42503,15 +42148,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Head of Good Fortune",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a4693c76d2fb3cddd54abb9bd34b9b197c98c0f20bd69359311e6f77a6484442"
+        "affix_carrier_source": "numeric:a4693c76d2fb3cddd54abb9bd34b9b197c98c0f20bd69359311e6f77a6484442",
+        "fixed_raid_source": "8ccf04731cd3f5bdb58a103aff4233055b5b6153328cdc434a8a0cac7f4f381e"
     },
     {
         "affixes": [
@@ -46232,24 +45875,12 @@
                 "value": 1
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Knives Eternal",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b"
+        "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
+        "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3"
     },
     {
         "affixes": [
@@ -49190,15 +48821,13 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Bottle o' Rum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "named_scale_source": 671232
     },
     {
         "affixes": [],
@@ -49583,16 +49212,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Breaker of Bodies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:33dfb073b700324d6bd37124be17db1949565922b78fe938438f19858dcc8120"
+        "affix_carrier_source": "numeric:33dfb073b700324d6bd37124be17db1949565922b78fe938438f19858dcc8120",
+        "slavers_set_source": "cada4b23e0f5d28fd5ac6ccb91df2f6106585dcac702194dc5ab5768e02362ea"
     },
     {
         "affixes": [],
@@ -56275,42 +55902,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Executioner's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:591065b7e6215aff493cbdf93d9f38e13a6366fc3c4493c37538fa2bd64c0130",
-        "affix_carrier_source": "numeric:150ff8912ac0064563c6e878a57e36da55cf510d9b57c872bfe0c4b1e57676df"
+        "affix_carrier_source": "numeric:150ff8912ac0064563c6e878a57e36da55cf510d9b57c872bfe0c4b1e57676df",
+        "slavers_set_source": "59c4a269771c7f4fd53f0c7eb61acc0a0872f60e0cc72cf2ba5b3fad574d1bd6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Executioner's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:d830351ff8e9dd9cf63ffbf55023b88f2bc00f7d244d5d4d5ce74a0743cdbb5e"
+        "affix_carrier_source": "numeric:d830351ff8e9dd9cf63ffbf55023b88f2bc00f7d244d5d4d5ce74a0743cdbb5e",
+        "slavers_set_source": "fbb05469c4ab2675e176c12768fe65b655c2f1533fcece4103de47b40f5f22b2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Executioner's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c73178027f4356df36f33cbcdc4e1b6c39b1de1c908b2a4e60c95dee343abd75",
-        "affix_carrier_source": "numeric:cec973b2e126d9dbc8c912440ea84ca041ce42db1e4cd411f25aca842e73356c"
+        "affix_carrier_source": "numeric:cec973b2e126d9dbc8c912440ea84ca041ce42db1e4cd411f25aca842e73356c",
+        "slavers_set_source": "6ca2e43e6c2be1f91050b61846f3e3b651465b0060dbdd9d61ee39070e68d051"
     },
     {
         "affixes": [],
@@ -57021,16 +56642,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Fimbric, Lost Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:9aec0ca9444a7956d4bbdebcdfb526b1474223ca61afa7c45587f0ce5976e69b"
+        "affix_carrier_source": "numeric:9aec0ca9444a7956d4bbdebcdfb526b1474223ca61afa7c45587f0ce5976e69b",
+        "named_scale_source": 635902
     },
     {
         "affixes": [],
@@ -57064,16 +56683,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Firesplitter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:fe07696e0cb7398d78cc69da3f95aa018b2fc46ead1c53e10eb1687ef0e23ace"
+        "affix_carrier_source": "numeric:fe07696e0cb7398d78cc69da3f95aa018b2fc46ead1c53e10eb1687ef0e23ace",
+        "named_scale_source": 671308
     },
     {
         "affixes": [],
@@ -58161,18 +57778,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix",
-            "Random set 1 (Legendary Vault of Night or Legendary Red Fens)",
-            "Random set 2 (Legendary Chronoscope or Legendary Sands of Menechtarun)"
-        ],
         "name": "Legendary Gem of Many Facets",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:424582513a1a1a66aa1bfe482dc76b6492e2be27bcc4b9be938f9a27246640af"
+        "url_source": "wiki_receipt_path:424582513a1a1a66aa1bfe482dc76b6492e2be27bcc4b9be938f9a27246640af",
+        "named_essence_source": "2f7d525baa21cc96cf8134c02d334c48014ffeb30fe444524a7a0b9eaeac1b25",
+        "random_membership_source": "607d186559c0e5c9c1d7c7e6a15fc3e9e8016a420d695937abd0828abed8c460"
     },
     {
         "affixes": [],
@@ -59902,16 +59514,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Hardened Hide",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9e9f9807e8fb776a43310c0ba6d1ac71c97be1d3f8ca57332512568e90e5bbd5",
-        "affix_carrier_source": "numeric:b02de242853967348530849392838b5d9605403e2ffa5e9ef5a64e98cdd97a99"
+        "affix_carrier_source": "numeric:b02de242853967348530849392838b5d9605403e2ffa5e9ef5a64e98cdd97a99",
+        "slavers_set_source": "086de034bef19b3b8033c44edd5d104806be732f357a17667e611fdb257c20ab"
     },
     {
         "affixes": [],
@@ -62843,15 +62453,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Masthead",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "named_scale_source": 666249
     },
     {
         "affixes": [],
@@ -63300,16 +62908,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Mutilator of Minds",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7e8bccf53fba9ce8d06d41c20421eacd33e9c9739e8dee57df1dcd2c0cdeb1d0",
-        "affix_carrier_source": "numeric:e402182d34282e9c0fc1f3851dc32c5a7a293b95592a0cd502d5e993c71147c3"
+        "affix_carrier_source": "numeric:e402182d34282e9c0fc1f3851dc32c5a7a293b95592a0cd502d5e993c71147c3",
+        "slavers_set_source": "5bb8e719aa08b56d2ec947334d977a12b6d7d9307458e9a7635252d15ed18dca"
     },
     {
         "affixes": [
@@ -63367,16 +62973,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Naildriver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:f34a8942cc7913949af0d803a8e7feeb2ca1003dcdf9a809701526d317197e7a"
+        "affix_carrier_source": "numeric:f34a8942cc7913949af0d803a8e7feeb2ca1003dcdf9a809701526d317197e7a",
+        "named_scale_source": 632635
     },
     {
         "affixes": [],
@@ -65426,16 +65030,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Ring of Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:09ae7508bc701732836ca67386ef606044fa3f76c45ba1a4939757bf8729dd73"
+        "affix_carrier_source": "numeric:09ae7508bc701732836ca67386ef606044fa3f76c45ba1a4939757bf8729dd73",
+        "slavers_set_source": "783fd1706882e771759f1c630cee97f6e4a114d17d35bcd1cc41924db0c49aaf"
     },
     {
         "affixes": [
@@ -67710,16 +67312,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Shipbreaker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:8bf9082f9762eb71b5a9fe851828665b8082dfbc55a9e58e7a6ceab4119c27f2"
+        "affix_carrier_source": "numeric:8bf9082f9762eb71b5a9fe851828665b8082dfbc55a9e58e7a6ceab4119c27f2",
+        "named_scale_source": 632907
     },
     {
         "affixes": [],
@@ -68230,15 +67830,13 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fb9df8f32e465d78beda97dcbfc73af483c3f565b50805bfb7b8237cc09ecb13"
+        "url_source": "wiki_receipt_path:fb9df8f32e465d78beda97dcbfc73af483c3f565b50805bfb7b8237cc09ecb13",
+        "slavers_set_source": "a830a2148dd815a3646377cb29eab865c37c3a861742f726bf2a193acb9355c4"
     },
     {
         "affixes": [
@@ -68288,28 +67886,24 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Slave Master's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:100df9f9c96af063cbe9da45d7adf88ce65e8531d6bced1aae5617a0a6a19582"
+        "url_source": "wiki_receipt_path:100df9f9c96af063cbe9da45d7adf88ce65e8531d6bced1aae5617a0a6a19582",
+        "slavers_set_source": "62f1657fe5dd838e614a58bd9f56a5ddb8ab8b67ab70760c0143855e9279f54e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Slave Rags",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cb07ba551edb8a40c40788a34792a0653265deb847c03e319d909dc3137c1b0b",
-        "affix_carrier_source": "numeric:b0f5f247aaabf1bcc01e17ac7447810001b096c1be900da0a330728e6b982be4"
+        "affix_carrier_source": "numeric:b0f5f247aaabf1bcc01e17ac7447810001b096c1be900da0a330728e6b982be4",
+        "slavers_set_source": "c44bec22fd5a5feb3656f3579aab10b90366a28a29d3a020fae9a62c49a6a883"
     },
     {
         "affixes": [
@@ -68749,16 +68343,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Spinneret",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:45d72db0ab6bda73f1a6871ff929cc1524038058723a1b7b02c1d1096a801502",
-        "affix_carrier_source": "numeric:3b7264b227c739142079dda9ef3a048d57221257d2767d0f6c23c92fa38abc9a"
+        "affix_carrier_source": "numeric:3b7264b227c739142079dda9ef3a048d57221257d2767d0f6c23c92fa38abc9a",
+        "slavers_set_source": "6569c10eb9440e8a378abc26b4f4153b67a734d7565df3f3d230062115881935"
     },
     {
         "affixes": [
@@ -69705,16 +69297,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Slaver's Set Bonus"
-        ],
         "name": "Legendary Symbol of the Slave Lords",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:97a627f4667c3190ada7d6a1eab4b5d2b740f5b0d60b7203fbc091db38e58e86"
+        "affix_carrier_source": "numeric:97a627f4667c3190ada7d6a1eab4b5d2b740f5b0d60b7203fbc091db38e58e86",
+        "slavers_set_source": "23302663873f0d21937349042dfd21c9350549864fca6bae3c2718ae177842c4"
     },
     {
         "affixes": [],
@@ -72584,7 +72174,7 @@
         "name": "Lhorne's Blade",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lhorne%27s_Blade"
+        "url_source": "wiki_receipt_path:aa4884f57d837e78219d01c48c6cfc695e196520af5924b11e0b58cb25c3971b"
     },
     {
         "affixes": [],
@@ -73205,14 +72795,12 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Litany of the Dead",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198"
+        "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198",
+        "fixed_raid_source": "4e08279f7664bc3a680afbe6399c82ddc8065de33aca38e935d9f0ef661e6ffe"
     },
     {
         "affixes": [],
@@ -74779,14 +74367,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Madstone Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "6d1f982685879d7038295b9cde08cdf6b2914e6baa03d30310cc64ea906d3e06"
     },
     {
         "affixes": [
@@ -74809,15 +74395,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Madstone Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:71ad5aab0b0e1adfd55e589c4caca77f221ae5e74ecad17aebd655cba307a15e"
+        "affix_carrier_source": "numeric:71ad5aab0b0e1adfd55e589c4caca77f221ae5e74ecad17aebd655cba307a15e",
+        "fixed_raid_source": "0c776fa5c23ac2f69b557494e624dec6ff2035742e901a243d318933523ef734"
     },
     {
         "affixes": [],
@@ -76556,7 +76140,7 @@
         "name": "Min's Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Min%27s_Handwraps"
+        "url_source": "wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38"
     },
     {
         "affixes": [],
@@ -76570,8 +76154,8 @@
         "affixes": [],
         "name": "Mindcleaver (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Mindcleaver_(level_1)",
-        "affix_carrier_source": "numeric:9e4ab9899d4ff565874b6d17950b29fb655eeff7f51868c6cd1d1e782e82fa9d"
+        "affix_carrier_source": "numeric:9e4ab9899d4ff565874b6d17950b29fb655eeff7f51868c6cd1d1e782e82fa9d",
+        "url_source": "wiki_receipt_path:79a8fdaa637148ba43a85eae38e308688432481bb7de9c9af9a48eaf51885d86"
     },
     {
         "affixes": [],
@@ -76612,8 +76196,8 @@
         "affixes": [],
         "name": "Mindcleaver (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Mindcleaver_(level_5)",
-        "affix_carrier_source": "numeric:e1ed3557061c1696871060061ddd8adec1f6ce3ae989ff1890e53d268875d227"
+        "affix_carrier_source": "numeric:e1ed3557061c1696871060061ddd8adec1f6ce3ae989ff1890e53d268875d227",
+        "url_source": "wiki_receipt_path:6cc1477cbc44a4d05a0e1dddee246888da1bf36a8e4c748b151c5234cb1b0cda"
     },
     {
         "affixes": [],
@@ -78277,16 +77861,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Mutilator of Minds",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:68b872ab6de7b0ffff44301906e754007d9221c6a06d9494e1229af6e14abecc",
-        "affix_carrier_source": "numeric:c3f01bec33b3ae3e8dcebaf15d81a5f9b6bbb2628fe49b0daa9fe4c3cf0f7cfa"
+        "affix_carrier_source": "numeric:c3f01bec33b3ae3e8dcebaf15d81a5f9b6bbb2628fe49b0daa9fe4c3cf0f7cfa",
+        "slavers_set_source": "e8d4be39ba89bcf3c642f4140968eb6a13b88dc0e76300a5b4bbe0a79fdf58a2"
     },
     {
         "affixes": [],
@@ -78423,18 +78005,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Ring - Extra",
-            "Essence Crafting: Ring - Prefix",
-            "Essence Crafting: Ring - Suffix",
-            "One of the following sets, at random"
-        ],
         "name": "Mysterious Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2015d58593e3cf51335d60310b3366c2e761668cfe420986092dce61ec477f66"
+        "url_source": "wiki_receipt_path:2015d58593e3cf51335d60310b3366c2e761668cfe420986092dce61ec477f66",
+        "named_essence_source": "9075714a1cb59332c988c8a001985ee521a26aa05d66cc7bdf7debc1dd03460a",
+        "random_membership_source": "e67758736594901ca29f5e7851f49a740f05cc4542055ec71e789d536864e79f"
     },
     {
         "affixes": [],
@@ -79251,8 +78829,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Longsword",
-        "affix_carrier_source": "numeric:e38b0f2b3ec159e7d2ebe2616c215da8d2871ab5aadccb8d55b86ed3e14c48c1"
+        "affix_carrier_source": "numeric:e38b0f2b3ec159e7d2ebe2616c215da8d2871ab5aadccb8d55b86ed3e14c48c1",
+        "url_source": "wiki_receipt_path:818f6c5dfe5f5858ff4a0b9a1c1b87fdbddc70a0837575c577a68b60d406d29b"
     },
     {
         "affixes": [],
@@ -80172,14 +79750,12 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Noxious Embers",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5"
+        "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5",
+        "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d"
     },
     {
         "affixes": [],
@@ -83678,7 +83254,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_14)"
+        "url_source": "wiki_receipt_path:d7ac8e4183cc588d31fbfef7e0cee491ff24a6284b32d3beb1751d3515a3f8db"
     },
     {
         "affixes": [
@@ -83700,7 +83276,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_15)"
+        "url_source": "wiki_receipt_path:77067e914cac498713be83b8731e9ec1ba4111caa3fe0838748c7e68fefba2cb"
     },
     {
         "affixes": [
@@ -83722,7 +83298,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_16)"
+        "url_source": "wiki_receipt_path:6b496a0933512080a489a582c368825c613224e6b5f9d6a045e21d44640533f3"
     },
     {
         "affixes": [
@@ -83744,7 +83320,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_25)"
+        "url_source": "wiki_receipt_path:3de332365f20f400d6395a1d6e22389934801ebb133d15abb8a956d2ab411f5b"
     },
     {
         "affixes": [
@@ -83766,7 +83342,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_26)"
+        "url_source": "wiki_receipt_path:179f3c1b2a3123d67c8b2d86505012450f503a3c55a51bce55ed901801b69b54"
     },
     {
         "affixes": [
@@ -84166,14 +83742,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Purging the Pantheon",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:03016c9448f3ce182ac6e71dc1ce47a2c71dd85eda0cd7a316d51ff29a25e9e0"
+        "url_source": "wiki_receipt_path:03016c9448f3ce182ac6e71dc1ce47a2c71dd85eda0cd7a316d51ff29a25e9e0",
+        "fixed_raid_source": "278d60e5381e3a86fef73774f1a999505308c1bd6fd22d85a24cb5871358cb1c"
     },
     {
         "affixes": [
@@ -84454,14 +84028,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Quiver of Alacrity",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "282a9e0d0e91cb7bdd75a7edc638f09bd7766be5092a3ae31858b4195c9a4041"
     },
     {
         "affixes": [
@@ -86298,14 +85870,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Ring of Lies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004"
+        "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004",
+        "fixed_raid_source": "535f5395f7973b2c53e9629e770ce1748165d6afda5e0a4795ac0c440d45980a"
     },
     {
         "affixes": [],
@@ -86437,16 +86007,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Ring of Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:dcd324c4d9f235f7248ccd61c40cdb65cb0710a77ad81ae58011bb5269335852"
+        "affix_carrier_source": "numeric:dcd324c4d9f235f7248ccd61c40cdb65cb0710a77ad81ae58011bb5269335852",
+        "slavers_set_source": "9856a54e19e4468a95c29e265548edac285781285bb26bcfe041f29e5d7cc64a"
     },
     {
         "affixes": [
@@ -88915,7 +88483,7 @@
         "name": "Rusty Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Longsword"
+        "url_source": "wiki_receipt_path:0241a043bdcefd4c997e7a70ef1a8840280cf09565e4a7ef0a99e9e7cb832ed6"
     },
     {
         "affixes": [
@@ -88928,7 +88496,7 @@
         "name": "Rusty Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Rapier"
+        "url_source": "wiki_receipt_path:0c7b3705d86eba899086302216e1b1b8f6634f5e221e8330503c5289612f8124"
     },
     {
         "affixes": [],
@@ -89008,7 +88576,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sacrificial_Dagger"
+        "url_source": "wiki_receipt_path:a1216f84bab70a24c777b4c33e74a228292c5c0b9289cef9f9ec639c77558417"
     },
     {
         "affixes": [
@@ -89385,24 +88953,12 @@
                 "value": "5"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Sanctified Gages",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "60ba5359859cf69e36e5f7ba3f720147c1d293bfa3d1a54ae7b67d838e880b59"
     },
     {
         "affixes": [
@@ -93421,25 +92977,13 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Shroud of Ardent",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a476cab5a3aeceec89bd324e3140f0f492a101c71deb66a2738cd48fa14cf050"
+        "affix_carrier_source": "numeric:a476cab5a3aeceec89bd324e3140f0f492a101c71deb66a2738cd48fa14cf050",
+        "upgrade_host_source": "c9598d0547f2b70740bc4a940134ea14d2a8bc3d185496a9936116585935c07e"
     },
     {
         "affixes": [
@@ -93464,14 +93008,12 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Shroud of the Abbot",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "8e92ef647fe6dac626e58bb6ea1e680ca7b87a04075e2e41c01bf3cf4f426b48"
     },
     {
         "affixes": [],
@@ -94287,27 +93829,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Silver Lining",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:cc8116038c45065b601049b51752e2c53647fa43fae437b383a27b67ad592d66"
+        "affix_carrier_source": "numeric:cc8116038c45065b601049b51752e2c53647fa43fae437b383a27b67ad592d66",
+        "upgrade_host_source": "ec8bd4552d426a64817d3450ee23dbf8d10e791cf63dac72ea3dd3af9e4e0814"
     },
     {
         "affixes": [],
@@ -95152,15 +94679,13 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aa8a301297c15cfa1375350e137e2dee8772a33c4640eaaaa19a29120313ceb6"
+        "url_source": "wiki_receipt_path:aa8a301297c15cfa1375350e137e2dee8772a33c4640eaaaa19a29120313ceb6",
+        "slavers_set_source": "702be2243b61b4edf99b549b8b670c5c0d239664381b7e7f5afd435e5be0159a"
     },
     {
         "affixes": [
@@ -95210,28 +94735,24 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Slave Master's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7"
+        "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7",
+        "slavers_set_source": "365662ff00c95ae8d27cf25cce0de14dc6a2da59d90141a6af06865ad7a0d9ac"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Slave Rags",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f494259074dc0a1c07ee4e33a01fb28594e7cbc3e04d9532649b498fda83cbed",
-        "affix_carrier_source": "numeric:3991f2541ec4262abcfd2b7a77d36977008435ba19594bb88874c8d8949c031a"
+        "affix_carrier_source": "numeric:3991f2541ec4262abcfd2b7a77d36977008435ba19594bb88874c8d8949c031a",
+        "slavers_set_source": "fd5a5b4682e0790605e8b90c03e2714fc6df6f360c21bbc91d0785bda89ddadf"
     },
     {
         "affixes": [
@@ -95923,8 +95444,8 @@
         "name": "Spectral Dagger (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Dagger_(level_4)",
-        "affix_carrier_source": "numeric:98b726a012590ee69fbd986d021d8ce184291effb352e601e133a9293b2b4e3f"
+        "affix_carrier_source": "numeric:98b726a012590ee69fbd986d021d8ce184291effb352e601e133a9293b2b4e3f",
+        "url_source": "wiki_receipt_path:87425c19138ae57987873803021c6df8309799252972b8d371347a72b8edda2b"
     },
     {
         "affixes": [],
@@ -96724,16 +96245,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Spinneret",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2d077275bf350d65eec665342afdb94dee8697dbe5a03b5d4dbd9dbe15f4162f",
-        "affix_carrier_source": "numeric:be58145063b7f91fc15a2121d8035fe66eaf15cb4c1d92f05eb5edd24a243a05"
+        "affix_carrier_source": "numeric:be58145063b7f91fc15a2121d8035fe66eaf15cb4c1d92f05eb5edd24a243a05",
+        "slavers_set_source": "a780ef171ecdfd404618d9ff02a689817985cda564ba268ec6359a93e126c4a0"
     },
     {
         "affixes": [
@@ -97173,15 +96692,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Staff of the Petitioner",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:659cdf56d8b1da197b60d0fd3fe40e54d0bf880574d557eb482f8c862968a995",
-        "affix_carrier_source": "numeric:f081535bc9face9bca62e4ffb491148bc3eed83dcc925f0f8d45542404d948ec"
+        "affix_carrier_source": "numeric:f081535bc9face9bca62e4ffb491148bc3eed83dcc925f0f8d45542404d948ec",
+        "fixed_raid_source": "287748cf0aef60d6e6728f103a78d9fb6eea4292a007dafe6ea0b5cd5e23024d"
     },
     {
         "affixes": [],
@@ -98282,15 +97799,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Stormreaver's Napkin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4a8cdafefc8a5f90e2719e81e1e9ead8c6728d2a3c4bfd94841820376e5f7a3b",
-        "affix_carrier_source": "numeric:9f81d6b50befc0d9d3879aa4766fa7f33b04239bdb725e01c8004423f5230e9e"
+        "affix_carrier_source": "numeric:9f81d6b50befc0d9d3879aa4766fa7f33b04239bdb725e01c8004423f5230e9e",
+        "fixed_raid_source": "7b232dfb938770999edfcb76522d3c6838ba5df7e97d850d83e91cf54d3f92b5"
     },
     {
         "affixes": [],
@@ -99599,16 +99114,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Slaver's Set Bonus"
-        ],
         "name": "Symbol of the Slave Lords",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5a67b7755dddb29214eaae1a591db755a584f5e18bbf0861689d514ce24302b3"
+        "affix_carrier_source": "numeric:5a67b7755dddb29214eaae1a591db755a584f5e18bbf0861689d514ce24302b3",
+        "slavers_set_source": "c29cbd7cdd010efd035f0edd6055f082d0a303ad305a9d9b9b9bed1ed75238d7"
     },
     {
         "affixes": [],
@@ -100416,14 +99929,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Tenderizer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "f9e6333969150cbf5353bc48b639b170e34430540a22a5c0b8e4ac1fe2036eac"
     },
     {
         "affixes": [],
@@ -101885,26 +101396,11 @@
                 "value": "7"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "The Falling Darkness",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:280065aeda667bc34b4c174c7ff53d4d115b59f9834fe2359e620b0a84c589cb"
+        "url_source": "wiki_receipt_path:280065aeda667bc34b4c174c7ff53d4d115b59f9834fe2359e620b0a84c589cb",
+        "upgrade_host_source": "3abe202c1090b15ab50633b1b0cf5cd3ae012e022217dc5dad9ce690aac31db6"
     },
     {
         "affixes": [],
@@ -102579,16 +102075,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "The Legendary Compass Rose",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:8ce02b60e0c7cdd819b1611e622172e7754ab5565c7433d19f00d7cae880b295"
+        "affix_carrier_source": "numeric:8ce02b60e0c7cdd819b1611e622172e7754ab5565c7433d19f00d7cae880b295",
+        "named_scale_source": 668746
     },
     {
         "affixes": [
@@ -103498,27 +102992,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "The Rising Light",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:19b5edcb1cf30d18149362b649a566777d005d6bbd77bcb8736c87be72bce20d",
-        "affix_carrier_source": "numeric:e77b7efc0c25427897e34b79b005a06475ffd3371c544c7352e0e2cbc0cfa2bf"
+        "affix_carrier_source": "numeric:e77b7efc0c25427897e34b79b005a06475ffd3371c544c7352e0e2cbc0cfa2bf",
+        "upgrade_host_source": "65fc93c77dd459f88062617e783b2223b58efba669ea848dc8d3fd932f7a75b7"
     },
     {
         "affixes": [],
@@ -104289,7 +103768,7 @@
         "name": "Thera's Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Thera%27s_Rapier"
+        "url_source": "wiki_receipt_path:e4b1fce687294e792359fa26bb3adfbffa58f3eab7614940294145f428590b27"
     },
     {
         "affixes": [],
@@ -105599,7 +105078,7 @@
         "pack": "Reaver's Reach",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Toothpick"
+        "url_source": "wiki_receipt_path:da139e0747c0451a8b59f09bf9740b811a0fb992fc1f4b7617f6222f5649001d"
     },
     {
         "affixes": [
@@ -106260,14 +105739,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Treason",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "fixed_raid_source": "043c16cb463aba14dff10fa06d4dc855fa74c7b39592f2ddd8c249250bd262b0"
     },
     {
         "affixes": [],
@@ -106376,15 +105853,11 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix"
-        ],
         "name": "Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fe9a964af891aa62cec108dcb341499012ec38f3d0faf89668fd75223cd24a98"
+        "url_source": "wiki_receipt_path:fe9a964af891aa62cec108dcb341499012ec38f3d0faf89668fd75223cd24a98",
+        "named_essence_source": "035040a2d9281bdacb3ea76adeb56f6e70ca24e5d5f3bcd085275557b9e02a78"
     },
     {
         "affixes": [],
@@ -107051,27 +106524,23 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Unwavering Ardency",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825"
+        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825",
+        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Unwavering Ardency",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825"
+        "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825",
+        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e"
     },
     {
         "affixes": [],
@@ -107347,15 +106816,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Ventilated Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:bebf8ddf43b47630cb83d6d831543450557707f39616ee763c95ac521748844f"
+        "affix_carrier_source": "numeric:bebf8ddf43b47630cb83d6d831543450557707f39616ee763c95ac521748844f",
+        "fixed_raid_source": "5603d32108068db8f75a35286ca22d41d8e15ea704a1dad72091ac8313be3e67"
     },
     {
         "affixes": [
@@ -107519,14 +106986,12 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Vile Blasphemy",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee"
+        "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
+        "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c"
     },
     {
         "affixes": [
@@ -109608,16 +109073,16 @@
         "name": "Wraps of Endless Light (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wraps_of_Endless_Light_(level_12)",
-        "affix_carrier_source": "numeric:fd78c0118e40aefd98122c3226a13d40b461c676409a1db503084267388abcc3"
+        "affix_carrier_source": "numeric:fd78c0118e40aefd98122c3226a13d40b461c676409a1db503084267388abcc3",
+        "url_source": "wiki_receipt_path:9a209be7b06b7e77dae194f903bb415033cdc0257374c3d3a70749fd72c98c44"
     },
     {
         "affixes": [],
         "name": "Wraps of Endless Light (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wraps_of_Endless_Light_(level_16)",
-        "affix_carrier_source": "numeric:cfe760d049b6cb036b516f94cac305649a4a716b8636c68dec81e23d683f467b"
+        "affix_carrier_source": "numeric:cfe760d049b6cb036b516f94cac305649a4a716b8636c68dec81e23d683f467b",
+        "url_source": "wiki_receipt_path:cf25f7685899c2622d86c785b7b4a16e00bbed4dd917f6b7ea80f2d73e1c82fd"
     },
     {
         "affixes": [],
@@ -109722,14 +109187,12 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Upgradeable Item"
-        ],
         "name": "Wretched Twilight",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2b8ff1baa2db5b0649e59b2ae10d374f1ff7dc207505bb319a4d2fd600a07d0b"
+        "url_source": "wiki_receipt_path:2b8ff1baa2db5b0649e59b2ae10d374f1ff7dc207505bb319a4d2fd600a07d0b",
+        "fixed_raid_source": "a1876cf77b0e423d39746fbb83379930b82fe229a0b62cb05cdb4d790cdbaecb"
     },
     {
         "affixes": [],

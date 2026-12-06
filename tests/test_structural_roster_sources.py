@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 + 33 + 17 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 + 33 + 17 + 32 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 80
+    assert sum("url" in r for r in raw) == 48
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 2077 and all("url" not in r for r in owners)
+    assert len(owners) == 2109 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -1052,8 +1052,9 @@ def test_orb_crafting_requires_matching_host_and_keeps_slavers_choice():
         except ValueError:
             continue
         raise AssertionError("incorrect orb prefix accepted")
-    held = [r for r in raw if r["name"] in ("Mutilator of Minds", "Legendary Mutilator of Minds")]
-    assert len(held) == 2 and all("Slaver's Set Bonus" in r["crafting"][0] for r in held)
+    named = [r for r in raw if r["name"] in ("Mutilator of Minds", "Legendary Mutilator of Minds")]
+    assert len(named) == 2 and all("slavers_set_source" in r and "crafting" not in r for r in named)
+    assert {r["crafting"][0] for r in HM.resolve_structure(named)} == {"Slaver's Set Bonus", "Legendary Slaver's Set Bonus"}
 
 
 def test_shield_category_menus_are_bound_to_exact_host_and_wiki_tail():
@@ -1149,3 +1150,164 @@ def test_lost_purpose_requires_exact_station_host_and_tier():
         except ValueError:
             continue
         raise AssertionError(f"unexpected Lost Purpose receipt match for {change}")
+
+
+def test_upgrade_host_evidence_rejects_wrong_revision_domain_order_and_duplicate_input():
+    from src.upgrade_hosts import receipts, restore
+    from collections import Counter
+
+    directory = Path(HM.SHARD_PATH).parent
+    hosts = receipts(directory)
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "upgrade_host_source" in r]
+    resolved = list(HM.resolve_structure(owned))
+    assert len(hosts) == 32 and {i["url"] for i in resolved} == set(hosts)
+    assert Counter(tuple(tuple(v) for v in i["augmentUpgrades"].values()) for i in resolved) == {
+        (("Yellow", "Blue"), ("Green",)): 28,
+        (("Yellow", "Blue", "Red"), ("Green", "Orange", "Purple")): 4}
+    assert all(i["crafting"] == ["Upgradeable - Primary Augment", "Upgradeable - Secondary Augment"]
+               for i in resolved)
+    item = dict(resolved[0], upgrade_host_source=owned[0]["upgrade_host_source"])
+    del item["crafting"], item["augmentUpgrades"]
+    metadata = HM.load()["records"][item["name"]]
+    for change, meta in (({"ml": 1}, metadata), ({"slot": "Weapon"}, metadata),
+                         ({"url": "/page/Item:Other"}, metadata), ({"augmentUpgrades": {}}, metadata),
+                         ({"crafting": []}, metadata), ({"upgrade_host_source": owned[1]["upgrade_host_source"]}, metadata),
+                         ({}, dict(metadata, revid=1))):
+        try:
+            restore(dict(item, **change), hosts, meta)
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected upgradeable host receipt match for {change}")
+    import tempfile
+    source = directory / "upgradeable_augment_hosts.csv"
+    original = source.read_text()
+    with tempfile.TemporaryDirectory() as temporary:
+        copy = Path(temporary) / source.name
+        circle = next(i for i in resolved if i["name"] == "Circle of Malevolence")
+        owner = next(i for i in owned if i["name"] == circle["name"])
+        candidate = dict(circle, upgrade_host_source=owner["upgrade_host_source"])
+        del candidate["crafting"], candidate["augmentUpgrades"]
+        for old, new in (("731239", "731238"), ("Yellow|Blue", "Blue|Yellow")):
+            copy.write_text(original.replace(old, new, 1))
+            try:
+                restore(candidate, receipts(temporary), HM.load()["records"][circle["name"]])
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted altered upgrade evidence: {new}")
+
+
+def test_named_slave_lords_set_precedes_socket_tail_and_requires_exact_evidence():
+    from collections import Counter
+    from src.slavers_set_hosts import host_receipts, restore_set_marker
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [row for row in raw if "slavers_set_source" in row]
+    hosts = host_receipts(Path(HM.SHARD_PATH).parent)
+    assert len(owned) == 24 and all("crafting" not in row for row in owned)
+    restored = list(HM.resolve_structure(owned))
+    assert {i["url"] for i in restored} == set(hosts)
+    assert Counter((i["ml"], i["crafting"][0]) for i in restored) == {
+        (8, "Slaver's Set Bonus"): 12, (28, "Legendary Slaver's Set Bonus"): 12}
+    item = dict(restored[0], slavers_set_source=owned[0]["slavers_set_source"], socket_source="wiki_tail")
+    del item["crafting"]
+    meta = HM.load()["records"][item["name"]]
+    for change, metadata in (({"ml": 28}, meta), ({"url": "/page/Item:Other"}, meta),
+                             ({"socket_source": "wiki"}, meta), ({"crafting": []}, meta),
+                             ({"slavers_set_source": owned[1]["slavers_set_source"]}, meta),
+                             ({}, dict(meta, revid=0))):
+        try:
+            restore_set_marker(dict(item, **change), hosts, metadata)
+        except ValueError:
+            continue
+        raise AssertionError(f"accepted changed Slave Lords set receipt: {change}")
+
+
+def test_named_essence_host_receipts_preserve_raw_tails_and_match_typed_revision():
+    from src.named_essence_hosts import host_receipts, restore_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "named_essence_source" in r]
+    hosts = host_receipts()
+    assert len(owned) == len(hosts) == 6
+    for r, i in zip(owned, HM.resolve_structure(owned)):
+        key, menus, token = hosts[i["url"]]
+        tail = r.get("crafting", [])
+        assert all(not label.startswith("Essence Crafting:") for label in tail)
+        assert i["crafting"][:3 + len(tail)] == [*menus, *tail]
+        item = dict(i, crafting=tail, named_essence_source=token)
+        meta = HM.load()["records"][i["name"]]
+        for change, m in (({"url": "/page/Item:Other"}, meta), ({"slot": "Other"}, meta),
+                          ({"ml": 0}, meta), ({"crafting": [menus[0], *tail]}, meta),
+                          ({"named_essence_source": ""}, meta), ({}, dict(meta, revid=0))):
+            try:
+                restore_menus(dict(item, **change), hosts, m)
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted invalid named Essence host: {key}, {change}")
+
+
+def test_named_scale_ownership_excludes_quarterstaff_layouts():
+    from src.named_dino_scales import restore_scale
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "named_scale_source" in r]
+    assert len(owned) == 7 and all("crafting" not in r for r in owned)
+    for item in HM.resolve_structure(owned):
+        assert item["crafting"][0] == "Scale (Weapon)"
+    item = next(HM.resolve_structure(owned))
+    meta = HM.load()["records"][item["name"]]
+    del item["crafting"]
+    item.update(named_scale_source=owned[0]["named_scale_source"], socket_source="wiki_tail")
+    for change in ({"type": "Quarterstaffs"}, {"ml": 30}, {"socket_source": "wiki"},
+                   {"named_scale_source": 0}, {"crafting": []}):
+        try:
+            restore_scale(dict(item, **change), meta)
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected named Scale receipt match for {change}")
+
+
+def test_fixed_raid_markers_bind_both_revisions_and_preserve_duplicate_and_litany():
+    from collections import Counter
+    from src.upgraded_items import host_receipts, restore_marker
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = host_receipts(Path(HM.SHARD_PATH).parent)
+    owned = [r for r in raw if "fixed_raid_source" in r]
+    assert len(owned) == 26 and all("crafting" not in r for r in owned)
+    restored = list(HM.resolve_structure(owned))
+    assert len(hosts) == 25 and set(hosts) == {i["url"] for i in restored}
+    assert all(i["crafting"] == ["Upgradeable Item"] for i in restored)
+    counts = Counter(i["name"] for i in restored)
+    assert counts["Unwavering Ardency"] == 2 and counts["Litany of the Dead"] == 1
+    item = dict(restored[0], fixed_raid_source=owned[0]["fixed_raid_source"])
+    del item["crafting"]
+    meta = HM.load()["records"][item["name"]]
+    for change, m in (({"ml": 2}, meta), ({"type": "Orbs"}, meta), ({"url": "/page/Item:Other"}, meta),
+                      ({"fixed_raid_source": owned[1]["fixed_raid_source"]}, meta), ({"crafting": []}, meta),
+                      ({}, dict(meta, revid=0))):
+        try:
+            restore_marker(dict(item, **change), hosts, m)
+        except ValueError:
+            continue
+        raise AssertionError(f"incorrect fixed raid marker accepted for {change}")
+
+
+def test_membership_receipts_preserve_order_and_reject_stale_or_duplicate_carriers():
+    from src.random_membership_hosts import host_receipts, restore_markers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "random_membership_source" in r]
+    assert len(owned) == 4 and all("crafting" not in r for r in owned)
+    hosts = host_receipts()
+    for r, item in zip(owned, HM.resolve_structure(owned)):
+        entry = hosts[item["url"]]
+        labels = item["crafting"]
+        assert labels[3:3 + len(entry[1])] == list(entry[1])
+        meta = HM.load()["records"][item["name"]]
+        probe = dict(item, random_membership_source=r["random_membership_source"])
+        del probe["crafting"]
+        for change, m in (({"random_membership_source": ""}, meta), ({"crafting": []}, meta),
+                          ({"slot": "other"}, meta), ({}, dict(meta, revid=0))):
+            try:
+                restore_markers(dict(probe, **change), hosts, m)
+            except ValueError:
+                continue
+            raise AssertionError(f"invalid random membership receipt accepted for {change}")

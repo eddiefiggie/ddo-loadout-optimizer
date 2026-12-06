@@ -25,6 +25,10 @@ inputs themselves are reconstructed exclusively from the transcription.
 from __future__ import annotations
 
 import copy
+import csv
+import hashlib
+from pathlib import Path
+from urllib.parse import unquote
 import json
 import os
 
@@ -33,6 +37,35 @@ SHARD_PATH = os.path.join(ROOT, "data", "seed", "compendium", "upgradeable_items
 
 POOL_KEY = "Upgradeable Item"
 SUFFIX = " [Upgraded]"
+
+
+def host_receipts(directory):
+    hosts = {}
+    with (Path(directory) / "fixed_raid_upgrade_hosts.csv").open(encoding="utf-8", newline="") as stream:
+        rows = csv.reader(stream)
+        if next(rows) != ["item_path", "printed_ml", "type", "slot", "item_revision", "metadata_revision",
+                          "printed_marker", "stage_summary"]:
+            raise ValueError("Invalid fixed raid upgrade host table")
+        for path, level, category, slot, rev, meta_rev, marker, stage in rows:
+            if (path in hosts or not path.startswith("/page/Item:") or not stage or not category or not slot
+                    or min(int(rev), int(meta_rev)) <= 0 or level not in ("None", "13", "14")
+                    or marker not in ("Upgradeable Item (Black Abbot)", "Upgradeable Item (Stormreaver)")):
+                raise ValueError(f"{path}: invalid fixed raid upgrade receipt")
+            ml = 1 if level == "None" else int(level)
+            key = (unquote(path[11:]).replace("_", " "), ml, category, slot, int(meta_rev))
+            payload = json.dumps([path, level, key, int(rev), marker, stage], separators=(",", ":"))
+            hosts[path] = key, hashlib.sha256(payload.encode()).hexdigest()
+    return hosts
+
+
+def restore_marker(item, hosts, metadata):
+    entry = hosts.get(item.get("url"))
+    identity = tuple(item.get(k) for k in ("name", "ml", "type", "slot")) + (metadata.get("revid"),)
+    if (not entry or entry != (identity, item.get("fixed_raid_source"))
+            or any(item.get(k) != metadata.get(k) for k in ("ml", "slot", "type"))
+            or "crafting" in item or "augmentUpgrades" in item):
+        raise ValueError(f"{identity}: missing, changed or duplicate fixed raid upgrade receipt")
+    return [POOL_KEY]
 
 
 def load_shard(path=SHARD_PATH):

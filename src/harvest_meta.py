@@ -345,13 +345,18 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     blank_hosts = None
     bone_hosts = None
     finish_menus = None
+    fixed_raids = None
+    upgrade_hosts = None
+    random_memberships = None
+    named_essence = None
+    named_slavers = None
     purpose_hosts = None
     lgs_blanks = None
     retained_paths = None
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -441,6 +446,48 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        if "random_membership_source" in item:
+            from src.random_membership_hosts import host_receipts, restore_markers
+            if random_memberships is None:
+                random_memberships = host_receipts()
+            if shard is None:
+                shard = load()
+            item = dict(item, crafting=restore_markers(item, random_memberships, shard["records"].get(item["name"], {})))
+            del item["random_membership_source"]
+        if "named_essence_source" in item:
+            from src.named_essence_hosts import host_receipts, restore_menus
+            if named_essence is None:
+                named_essence = host_receipts()
+            if shard is None:
+                shard = load()
+            menus = restore_menus(item, named_essence, shard["records"].get(item["name"], {}))
+            item = dict(item, crafting=menus)
+            del item["named_essence_source"]
+        if "slavers_set_source" in item:
+            from src.slavers_set_hosts import host_receipts, restore_set_marker
+            if named_slavers is None:
+                named_slavers = host_receipts(os.path.dirname(SHARD_PATH))
+            if shard is None:
+                shard = load()
+            item = dict(item, crafting=restore_set_marker(item, named_slavers, shard["records"].get(item["name"], {})))
+            del item["slavers_set_source"]
+        if "fixed_raid_source" in item:
+            from src.upgraded_items import host_receipts, restore_marker
+            if fixed_raids is None:
+                fixed_raids = host_receipts(os.path.dirname(SHARD_PATH))
+            if shard is None:
+                shard = load()
+            item = dict(item, crafting=restore_marker(item, fixed_raids, shard["records"].get(item["name"], {})))
+            del item["fixed_raid_source"]
+        if "upgrade_host_source" in item:
+            from src.upgrade_hosts import receipts, restore
+            if upgrade_hosts is None:
+                upgrade_hosts = receipts(os.path.dirname(SHARD_PATH))
+            if shard is None:
+                shard = load()
+            menus = restore(item, upgrade_hosts, shard["records"].get(item["name"], {}))
+            item = dict(item, crafting=list(menus), augmentUpgrades=menus)
+            del item["upgrade_host_source"]
         if "lost_purpose_source" in item:
             from src.lost_purpose_hosts import host_receipts, restore_host
             if purpose_hosts is None:
@@ -508,6 +555,12 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{key}: invalid nonweapon bone blank prefix")
             item = dict(item, crafting=list(entry[1]))
             del item["bone_blank_source"]
+        if "named_scale_source" in item:
+            from src.named_dino_scales import restore_scale
+            if shard is None:
+                shard = load()
+            item = dict(item, crafting=restore_scale(item, shard["records"].get(item["name"], {})))
+            del item["named_scale_source"]
         if "bone_weapon_source" in item:
             from src.dino_native import ordinary_weapon_prefix
             if bone_hosts is None:

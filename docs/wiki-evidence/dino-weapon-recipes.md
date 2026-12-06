@@ -42,3 +42,7 @@ to build 11302026.2 in their original order. Fossilized Amber remains the only
 Dinosaur Bone insert with fallback affix data. Its two raw accessory Horn
 rows retain the previously recorded unconscious-range bonus type pending
 direct evidence.
+
+On December 6 the coordinator inspected seven individual ML31 named weapons, each showing one empty Scale Slot (Weapon). Their exact paths, categories and item-page revisions are in `src/named_dino_scales.py`.
+
+[Attuned Bone Quarterstaff](https://ddowiki.com/?oldid=628368) and [Dinosaur Bone Quarterstaff](https://ddowiki.com/?oldid=691395) both print Scale, Fang, Claw, Horn. Their frozen crafting declarations are ordered Claw, quarterstaff Fang, Horn, quarterstaff Scale. The station and insert receipts support the specialty pools. The order difference leaves these eight declarations pending.

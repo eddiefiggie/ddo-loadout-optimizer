@@ -12,7 +12,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import planner_items  # noqa: E402
+from src import harvest_meta, planner_items  # noqa: E402
 
 DATASET = os.path.join(ROOT, "web", "data", "items.json")
 
@@ -73,7 +73,9 @@ def test_every_upgrade_host_has_one_slot_per_upgrade():
         return
     with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
         raw = json.load(fh)
-    hosts = {r["name"]: r["augmentUpgrades"] for r in raw if r.get("augmentUpgrades")}
+    owned = [r for r in raw if "upgrade_host_source" in r]
+    assert len(owned) == 32 and all("augmentUpgrades" not in r and "crafting" not in r for r in owned)
+    hosts = {r["name"]: r["augmentUpgrades"] for r in harvest_meta.resolve_structure(owned)}
     assert len(hosts) == 32, len(hosts)
     by = _by_source(data)
     for name, upgrades in hosts.items():
