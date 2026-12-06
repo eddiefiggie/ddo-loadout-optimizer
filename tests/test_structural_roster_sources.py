@@ -73,9 +73,9 @@ def test_item_link_and_pack_require_both_independent_sources():
     links = [r for r in raw if r.get("url_source") == "wiki_item_revision"]
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
-    assert len(packs) == 3525 and all("pack" not in r for r in packs)
+    assert len(packs) == 3648 and all("pack" not in r for r in packs)
     assert not any("url" in r for r in raw)
-    assert sum("pack" in r for r in raw) == 325
+    assert sum("pack" in r for r in raw) == 202
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
     receipt = shard["records"][item["name"]]
@@ -1452,3 +1452,18 @@ def test_category_exceptions_require_exact_host_revision_and_excluded_index():
         except ValueError:
             continue
         raise AssertionError("accepted conflicting armor or family index evidence")
+
+def test_pack_export_spelling_requires_matching_quest_pack():
+    row = {"name": "Host", "quest_source": "wiki", "pack_source": "wiki_quests_export:Vault of Night"}
+    shard = {"records": {"Host": {"quests": ["Quest"], "revid": 1}}}
+    evidence = {"kind": "pack-quest", "pack": "Vault of Night", "via": "quest infobox"}
+    def resolve(entry):
+        return next(HM.resolve_quest_sources([row], shard, pack_mapping={"Quest": entry}))
+    assert resolve(evidence)["pack"] == "The Vault of Night"
+    for entry in (dict(evidence, pack="The Necropolis, Part 4"), dict(evidence, kind="unknown"),
+                  dict(evidence, pack="Lamordia"), dict(evidence, via="")):
+        try:
+            resolve(entry)
+        except ValueError:
+            continue
+        raise AssertionError("accepted conflicting pack source")

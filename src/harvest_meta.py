@@ -705,12 +705,22 @@ def load_structural_roster(path, shard=None):
     return list(resolve_structure(items, shard))
 
 
+# Exact historical export spellings for quest-owned pack identities.
+_PACK_EXPORT_NAMES = {
+    "Vault of Night": "The Vault of Night",
+    "The Necropolis, Part 1": "The Necropolis Part 1",
+    "The Necropolis, Part 2": "The Necropolis Part 2",
+    "The Necropolis, Part 3": "The Necropolis Part 3",
+    "The Necropolis, Part 4": "The Necropolis Part 4",
+}
+
+
 def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
     """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
     records = None if shard is None else shard["records"]
     for item in items:
         if "pack_source" in item and (item.get("quest_source") != "wiki" or
-                                      item["pack_source"] != "wiki_quests" or "pack" in item):
+                                      "pack" in item):
             raise ValueError(f"{item['name']}: missing or duplicate Wiki pack owner")
         if "quest_source" not in item:
             yield item
@@ -733,8 +743,15 @@ def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
             packs = {entry.get("pack") for entry in entries}
             if len(packs) != 1 or not all(entry.get("via") and entry.get("pack") for entry in entries):
                 raise ValueError(f"{item['name']}: incomplete or conflicting quest-to-pack evidence")
-            resolved["pack"] = packs.pop()
-            del resolved["pack_source"]
+            pack = packs.pop()
+            owner = resolved.pop("pack_source")
+            if owner == "wiki_quests":
+                resolved["pack"] = pack
+            elif (pack in _PACK_EXPORT_NAMES and owner == "wiki_quests_export:" + pack
+                  and all(entry.get("kind") == "pack-quest" for entry in entries)):
+                resolved["pack"] = _PACK_EXPORT_NAMES[pack]
+            else:
+                raise ValueError(f"{item['name']}: invalid pack export owner for {pack}")
         del resolved["quest_source"]
         yield dict(sorted(resolved.items()))
 

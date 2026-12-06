@@ -1,0 +1,40 @@
+# December 6 set and pack receipts
+
+Renegade Champion (Legendary) at three pieces gives +1 Artifact critical multiplier on 19–20, +3 Artifact Rune Arm DCs and +30 Artifact Repair Amplification, in that order. The set name and tier, threshold, grant order, types and values match the previous output. Five item variants now cite the independent source. [Named item sets, revision 739434](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434)
+
+For 123 historical pack fields, the item receipt supplies the quest list and each quest has a sourced pack identity in `quest_adventure_packs.json`. Every quest on a host must identify the same pack. The compatibility spellings have four comma differences (The Necropolis Parts 1–4, respectively 9, 8, 8 and 65 positions) and one leading article difference (The Vault of Night, 33 positions). The raw-roster export preserves these five historical spellings. Acquisition filtering still uses the canonical pack names. Lamordia and The Chill of Ravenloft require separate evidence of regional and pack scope.
+
+## Separate mechanics questions
+
+Anger's Wrath and Pathfinders print untyped stacking attack while their stored grants use Competence. Nimble Hand prints +1 attack and +2 sneak damage while its stored attack is +2. Legendary Slave Lord's Sorcery prints +4 spell power at three pieces while its stored grant is +5. Confirm these on the individual equipped items or the tier-specific Slave Lords crafting station before changing gameplay. For Sorcery, establish which spell powers are affected. Heroic and legendary tiers must be checked separately.
+
+Direct capture targets are Anger's Gift and Anger's Step, Pathfinder's Necklace and Pathfinder's Boots, and Nimble Brooch and Nimble Grasp. For Legendary Slave Lord's Sorcery, capture the three-piece description on a Sorcery-assigned legendary host and the station's tier-specific description. [Slave Lords Crafting, revision 715666](https://ddowiki.com/?oldid=715666)
+
+## Nearly Finished capture targets
+
+All 22 have a declaration and no served per-host option list. Each needs an exact upgrade row establishing whether effects are alternatives or components of one finished state, the full list and order, and each effect's type, value and conditions. The item metadata revision IDs below identify capture targets.
+
+| ML | Exact item path suffix and revision |
+|---|---|
+| 18 | `Alchemist%27s_Crown` · [revision 628226](https://ddowiki.com/?oldid=628226) |
+| 18 | `Alchemist%27s_Pendant` · [revision 628227](https://ddowiki.com/?oldid=628227) |
+| 29 | `Baz%27Morath,_the_Curator_of_Decay` · [revision 628502](https://ddowiki.com/?oldid=628502) |
+| 29 | `Constellation,_Cursed_Blade` · [revision 681149](https://ddowiki.com/?oldid=681149) |
+| 18 | `Fabricator%27s_Bracers` · [revision 630710](https://ddowiki.com/?oldid=630710) |
+| 18 | `Fabricator%27s_Gauntlets` · [revision 630711](https://ddowiki.com/?oldid=630711) |
+| 29 | `Fetters_of_the_Forgewraith` · [revision 672355](https://ddowiki.com/?oldid=672355) |
+| 29 | `Hoarfrost,_Herald_of_the_Bitter_Ice` · [revision 631460](https://ddowiki.com/?oldid=631460) |
+| 18 | `Magewright%27s_Cloak` · [revision 633371](https://ddowiki.com/?oldid=633371) |
+| 18 | `Magewright%27s_Spectacles` · [revision 633372](https://ddowiki.com/?oldid=633372) |
+| 29 | `Stickerclick,_the_Bitter_Hail_of_Bolts` · [revision 691392](https://ddowiki.com/?oldid=691392) |
+| 29 | `The_Broken_Blade_of_Constellation` · [revision 681147](https://ddowiki.com/?oldid=681147) |
+| 29 | `The_Eclipse_Itself` · [revision 690680](https://ddowiki.com/?oldid=690680) |
+| 29 | `The_Everstorm,_Maelstrom_Courser` · [revision 635338](https://ddowiki.com/?oldid=635338) |
+| 29 | `The_Fractured_Elegance` · [revision 710069](https://ddowiki.com/?oldid=710069) |
+| 29 | `The_Hallowed_Splinters` · [revision 667157](https://ddowiki.com/?oldid=667157) |
+| 29 | `The_Labrythine_Edge` · [revision 722370](https://ddowiki.com/?oldid=722370) |
+| 29 | `The_Shattered_Hilt_of_Constellation` · [revision 681148](https://ddowiki.com/?oldid=681148) |
+| 29 | `The_Wide_Open_Sky` · [revision 667680](https://ddowiki.com/?oldid=667680) |
+| 18 | `Tinker%27s_Gloves` · [revision 635548](https://ddowiki.com/?oldid=635548) |
+| 18 | `Tinker%27s_Goggles` · [revision 635549](https://ddowiki.com/?oldid=635549) |
+| 29 | `Untold,_Crack_in_the_Sky` · [revision 635677](https://ddowiki.com/?oldid=635677) |

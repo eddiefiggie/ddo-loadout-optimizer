@@ -6,7 +6,7 @@ See docs/wiki-evidence/renegade-champion-paragraphs.md.
 """
 import copy
 
-from test_wiki_sets import D, S, _comparison_catalog
+from test_wiki_sets import D, S
 from src.affix_parser import BONUS_TYPES
 
 
@@ -20,15 +20,15 @@ def fixture(entries=ENTRIES, page=''):
     template = '<onlyinclude>{{#switch:{{lc:{{{1|unknown}}}}}\n' + entries + '\n| #default = Undefined set\n}}</onlyinclude>'
     pages = {D.PAGE: {'title': D.PAGE, 'revid': 720202, 'wikitext': page},
              D.TEMPLATE: {'title': D.TEMPLATE, 'revid': 723530, 'wikitext': template}}
-    catalog = _comparison_catalog()
-    # Historical planner-side input for the comparison parser; the heroic
-    # production definition is now owned by the Wiki catalog.
-    heroic = [{'threshold': 3, 'affixes': [
-        {'name': CRITICAL, 'type': 'Artifact', 'value': '1'},
-        {'name': 'Rune Arm DCs', 'type': 'Artifact', 'value': '2'},
-        {'name': 'Repair Amplification', 'type': 'Artifact', 'value': '10'},
-    ]}]
-    return pages, {NAMES[0]: heroic, NAMES[1]: catalog[NAMES[1]]}
+    # Historical planner-side comparison fixtures for both migrated definitions.
+    catalog = {}
+    for name, rune, repair in zip(NAMES, ('2', '3'), ('10', '30')):
+        catalog[name] = [{'threshold': 3, 'affixes': [
+            {'name': CRITICAL, 'type': 'Artifact', 'value': '1'},
+            {'name': 'Rune Arm DCs', 'type': 'Artifact', 'value': rune},
+            {'name': 'Repair Amplification', 'type': 'Artifact', 'value': repair},
+        ]}]
+    return pages, catalog
 
 
 def test_both_retained_paragraphs_compare_exactly_at_three_pieces():

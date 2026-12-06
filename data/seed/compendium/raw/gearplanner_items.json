@@ -1674,12 +1674,12 @@
     {
         "affixes": [],
         "name": "Alveo",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:291af593d1ea857179ee39b17650e82ce7050260c2544c8990905c6a066efbbb",
-        "affix_carrier_source": "numeric:1ec8a0d7d67644d953a436059401dd4d6d8303167a3edc2687686b86d3b47894"
+        "affix_carrier_source": "numeric:1ec8a0d7d67644d953a436059401dd4d6d8303167a3edc2687686b86d3b47894",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [],
@@ -1825,12 +1825,12 @@
     {
         "affixes": [],
         "name": "Anathema",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:2dbe458bce1d7a0431c50f4c312f097ef4e2833fde7e2ea168255fc0be2d6162"
+        "affix_carrier_source": "numeric:2dbe458bce1d7a0431c50f4c312f097ef4e2833fde7e2ea168255fc0be2d6162",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [],
@@ -2097,11 +2097,11 @@
             }
         ],
         "name": "Antithesis",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -2434,12 +2434,12 @@
     {
         "affixes": [],
         "name": "Argenti's Armor",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:54fc079064d87308a4fdd40433e2523983860829bfe704088c27f0967dd27011",
-        "affix_carrier_source": "numeric:8ea82de1cae93d667b552b35057169b822a45a2e5100c88fec4bb9f7fdb0cb7f"
+        "affix_carrier_source": "numeric:8ea82de1cae93d667b552b35057169b822a45a2e5100c88fec4bb9f7fdb0cb7f",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -2790,11 +2790,11 @@
     {
         "affixes": [],
         "name": "Ash Boots",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -2909,12 +2909,12 @@
     {
         "affixes": [],
         "name": "Atonement",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:ecd125c5cd81a7b5e29400b8002dad907c3af4933572a4744a663d4b03353efb"
+        "affix_carrier_source": "numeric:ecd125c5cd81a7b5e29400b8002dad907c3af4933572a4744a663d4b03353efb",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -3617,11 +3617,11 @@
             }
         ],
         "name": "Axe of the Unseen Blow",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b600cdddf2d16f3eb931caea9786757c11073abd4e9bdc572dd47a29a5a73fea"
+        "url_source": "wiki_socket_path:b600cdddf2d16f3eb931caea9786757c11073abd4e9bdc572dd47a29a5a73fea",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -3646,11 +3646,11 @@
     {
         "affixes": [],
         "name": "Azure Necklace of Prophecy",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:2a482d3f4d6b836128e2e674e5fd715b2e886971d1b08742f9719992897494c1"
+        "affix_carrier_source": "numeric:2a482d3f4d6b836128e2e674e5fd715b2e886971d1b08742f9719992897494c1",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -4040,12 +4040,12 @@
     {
         "affixes": [],
         "name": "Banner Cloak",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c25dbe212099105201691fe845ba3ded97e7c57bc5f8957102dcefdec27c3e12",
-        "affix_carrier_source": "numeric:a5addb6e5dd40a20558abd49915bc7efba888cafc36197fb48d6f861e23e8828"
+        "affix_carrier_source": "numeric:a5addb6e5dd40a20558abd49915bc7efba888cafc36197fb48d6f861e23e8828",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -5450,20 +5450,20 @@
             }
         ],
         "name": "Belt of Thoughtful Rememberance",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3bf79c50a8089ceac1745c3a0bd3b715421282f5c139d19ad9f2c057ef9573bf"
+        "url_source": "wiki_socket_path:3bf79c50a8089ceac1745c3a0bd3b715421282f5c139d19ad9f2c057ef9573bf",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
         "name": "Belt of Tongue",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c226c6f95a09a6f5deef5bae0ce91302ec866129e8fe90623ad3e84cd2df8c03",
-        "affix_carrier_source": "numeric:ebc10152696a80f149c7bb6bef911a1d01685bf75b2ff2ad1b89af3dda9db0fc"
+        "affix_carrier_source": "numeric:ebc10152696a80f149c7bb6bef911a1d01685bf75b2ff2ad1b89af3dda9db0fc",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -5575,11 +5575,11 @@
     {
         "affixes": [],
         "name": "Belt of the Mroranon",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:e62c9184a4f8eaf876b1076cdbcf7123ce948cdb53ba77772a4e14f7648282c6"
+        "affix_carrier_source": "numeric:e62c9184a4f8eaf876b1076cdbcf7123ce948cdb53ba77772a4e14f7648282c6",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -5781,11 +5781,11 @@
             }
         ],
         "name": "Bete Noir",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [],
@@ -6509,10 +6509,10 @@
             }
         ],
         "name": "Bloodrage Symbiont",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -6732,11 +6732,11 @@
             }
         ],
         "name": "Bluefire Necklace",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fa1919c51ea737b110ac5b29e038068dd073fdbfab6f649c88c9378697627a39"
+        "url_source": "wiki_socket_path:fa1919c51ea737b110ac5b29e038068dd073fdbfab6f649c88c9378697627a39",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -7140,12 +7140,12 @@
     {
         "affixes": [],
         "name": "Boots of the Innocent",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4027c6dca84ea95ace9a877ac86ae6c781d7cb6d5760cdb5a5b6d0a9fe476ef5",
-        "affix_carrier_source": "numeric:d4f0418a6dff15a4e13b7872335bc93f70885b7a50bb38155fc3127915cbb2e7"
+        "affix_carrier_source": "numeric:d4f0418a6dff15a4e13b7872335bc93f70885b7a50bb38155fc3127915cbb2e7",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -7391,22 +7391,22 @@
     {
         "affixes": [],
         "name": "Bow of the Elements (Ice)",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:c3a374b6bac486ff53c046336052cb5e70e3cd4cf7ad43c7c0969918a9dc51fd"
+        "affix_carrier_source": "numeric:c3a374b6bac486ff53c046336052cb5e70e3cd4cf7ad43c7c0969918a9dc51fd",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
         "name": "Bow of the Elements (Ice)",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:c3a374b6bac486ff53c046336052cb5e70e3cd4cf7ad43c7c0969918a9dc51fd"
+        "affix_carrier_source": "numeric:c3a374b6bac486ff53c046336052cb5e70e3cd4cf7ad43c7c0969918a9dc51fd",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -8173,12 +8173,12 @@
     {
         "affixes": [],
         "name": "Breastplate of Vol",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:9d530275ebb39c9dc245dff6c00a2dde148817217f5679cd6847b0e9ce3d23c8"
+        "affix_carrier_source": "numeric:9d530275ebb39c9dc245dff6c00a2dde148817217f5679cd6847b0e9ce3d23c8",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -8375,11 +8375,11 @@
             }
         ],
         "name": "Breeze",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "fixed_raid_source": "164fb208cb2fdd9eb884bd522164b68b41d72b7922db4929a49a882ddc06c965"
+        "fixed_raid_source": "164fb208cb2fdd9eb884bd522164b68b41d72b7922db4929a49a882ddc06c965",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -10414,11 +10414,11 @@
             }
         ],
         "name": "Carved Bone Shield",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -11706,12 +11706,12 @@
     {
         "affixes": [],
         "name": "Chord of Reprisals",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:959ff5e634119aba3a9e568b974e4c695d0e67c8be9ee311f52abb0072e68475"
+        "affix_carrier_source": "numeric:959ff5e634119aba3a9e568b974e4c695d0e67c8be9ee311f52abb0072e68475",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -11776,11 +11776,11 @@
             }
         ],
         "name": "Circle of Hatred",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8",
-        "fixed_raid_source": "2ae7975e1adfb36bce6824aff653737f2e43c8c7b1b55ac1c7b7c6d69c8e51ca"
+        "fixed_raid_source": "2ae7975e1adfb36bce6824aff653737f2e43c8c7b1b55ac1c7b7c6d69c8e51ca",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -11816,11 +11816,11 @@
             }
         ],
         "name": "Circle of Malevolence",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959",
-        "upgrade_host_source": "79fc530e5b5004ce9aebe2bd843aed8698371e383bceae1c021c286dfeaf2316"
+        "upgrade_host_source": "79fc530e5b5004ce9aebe2bd843aed8698371e383bceae1c021c286dfeaf2316",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affix_carrier_source": "b4c9996dd8b9df9cca8ec6a946abcd09e2d594f26c9e776d95366d93e4eaefdf",
@@ -12077,12 +12077,12 @@
     {
         "affixes": [],
         "name": "Cloak of Curses",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:135ae1ddada2fd0470339e7d60c307b75e7573f52df28ab31b3fe006afec6b38"
+        "affix_carrier_source": "numeric:135ae1ddada2fd0470339e7d60c307b75e7573f52df28ab31b3fe006afec6b38",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [
@@ -12129,11 +12129,11 @@
     {
         "affixes": [],
         "name": "Cloak of Ice",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -12240,12 +12240,12 @@
     {
         "affixes": [],
         "name": "Cloak of Protection",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:749bdf4ab58807c0b7c5624f62d2722bf64c9365110c5ee7e1950c0d03530fc3",
-        "affix_carrier_source": "numeric:d80f31b0366ad70c69206960e00e9356ac6e253d9a1bc30fc7273be834ad60b3"
+        "affix_carrier_source": "numeric:d80f31b0366ad70c69206960e00e9356ac6e253d9a1bc30fc7273be834ad60b3",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [],
@@ -12796,11 +12796,11 @@
     {
         "affixes": [],
         "name": "Cloak of the Silver Concord",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:c753ffaed2ece7a66ff9b81a23f7c63a3af9444445b030cff5958aca8b507c3f"
+        "affix_carrier_source": "numeric:c753ffaed2ece7a66ff9b81a23f7c63a3af9444445b030cff5958aca8b507c3f",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -14707,11 +14707,11 @@
     {
         "affixes": [],
         "name": "Crimson Necklace of Prophecy",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:e81831fd9cead07f1f86699258fbcd97a514cbb56e4d6b764d77958bd6b79913"
+        "affix_carrier_source": "numeric:e81831fd9cead07f1f86699258fbcd97a514cbb56e4d6b764d77958bd6b79913",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -17667,11 +17667,11 @@
             }
         ],
         "name": "Deific Diadem",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f",
-        "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58"
+        "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -17894,12 +17894,12 @@
     {
         "affixes": [],
         "name": "Desecrated Leathers",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a6900ca1b5043e38ef150d9aa648ff15f0c2eb75e9ffa4b4337f7ae9f9d54e1d"
+        "affix_carrier_source": "numeric:a6900ca1b5043e38ef150d9aa648ff15f0c2eb75e9ffa4b4337f7ae9f9d54e1d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -18073,12 +18073,12 @@
     {
         "affixes": [],
         "name": "Devout Handwraps",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5d417d74ed6a2c0cfcb6aa4e9e5657a31e8ff0d449288d582bd464ec55751b4d"
+        "affix_carrier_source": "numeric:5d417d74ed6a2c0cfcb6aa4e9e5657a31e8ff0d449288d582bd464ec55751b4d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [],
@@ -18933,11 +18933,11 @@
     {
         "affixes": [],
         "name": "Dirge's Bulwark",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:360b780b785ce0f8188f571d2172ae1aad0c6c2e4f31e07d3b8443715db4ded0",
-        "affix_carrier_source": "numeric:cb3998f8f12989973a377402999e936932ff9b8776b80e81a287113bc5aee562"
+        "affix_carrier_source": "numeric:cb3998f8f12989973a377402999e936932ff9b8776b80e81a287113bc5aee562",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -19141,21 +19141,21 @@
             }
         ],
         "name": "Docent of Blood",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:34d847aa90f1fb1270b274ccd3759d045bce26c32172df591169137dfcb35ef8"
+        "url_source": "wiki_socket_path:34d847aa90f1fb1270b274ccd3759d045bce26c32172df591169137dfcb35ef8",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [],
         "name": "Docent of Corpsecraft",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b63d05d374d7f8308fc5b3a78c029cf508df7b4093907a14e693e1d158055880",
-        "affix_carrier_source": "numeric:15d4dc75caddd2058f8dfa972aebe9cc660d8829d8130b701b9b8e1ffd444d0d"
+        "affix_carrier_source": "numeric:15d4dc75caddd2058f8dfa972aebe9cc660d8829d8130b701b9b8e1ffd444d0d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -19169,11 +19169,11 @@
     {
         "affixes": [],
         "name": "Docent of Defiance",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:e231b75dca8526bbb097a7146fd1fc9d1b55374b4eeec7eba85fa1cfd04a64a9"
+        "affix_carrier_source": "numeric:e231b75dca8526bbb097a7146fd1fc9d1b55374b4eeec7eba85fa1cfd04a64a9",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [
@@ -19204,10 +19204,10 @@
             }
         ],
         "name": "Docent of Grace",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -19257,12 +19257,12 @@
     {
         "affixes": [],
         "name": "Docent of Quickening",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:fa0c97ec12da27b5d8f0f7c8a0819a2cc71076672d001169286bddefbee75627"
+        "affix_carrier_source": "numeric:fa0c97ec12da27b5d8f0f7c8a0819a2cc71076672d001169286bddefbee75627",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -20030,21 +20030,21 @@
     {
         "affixes": [],
         "name": "Dragon Sword of Acid",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:044c25f367a6e162fb73bb8c0769b304c8f6d6ac6760505f74bc57c3f2818bdd"
+        "affix_carrier_source": "numeric:044c25f367a6e162fb73bb8c0769b304c8f6d6ac6760505f74bc57c3f2818bdd",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
         "name": "Dragon's Eye",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:a26f331108acb2c7d0f1ddd0d1aa7a1eb29ad5b014f0419ffcc4f14678fb3209"
+        "affix_carrier_source": "numeric:a26f331108acb2c7d0f1ddd0d1aa7a1eb29ad5b014f0419ffcc4f14678fb3209",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -21997,12 +21997,12 @@
     {
         "affixes": [],
         "name": "Dusk",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b8dbb76e771b1e263b67c38a90467ddf0fd3416c9d848018501087c3e36f08cb",
-        "affix_carrier_source": "numeric:bfe5eed20e36ce85d8f3c3f93c06fd07f296274a3ccf3c8b469c946730727d0c"
+        "affix_carrier_source": "numeric:bfe5eed20e36ce85d8f3c3f93c06fd07f296274a3ccf3c8b469c946730727d0c",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [],
@@ -22730,11 +22730,11 @@
             }
         ],
         "name": "Electric Haze",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a4ce7710d572d96c62552d0f6b526a0953b3b81d8d26b3758c329a64dfeea16d"
+        "url_source": "wiki_socket_path:a4ce7710d572d96c62552d0f6b526a0953b3b81d8d26b3758c329a64dfeea16d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -23513,10 +23513,10 @@
             }
         ],
         "name": "Emerald Claw Amulet",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c7a52699f8ffd0c8f94ad277bc74ca6425624ef06ac9180ff6f5efbca11bdc16"
+        "url_source": "wiki_receipt_path:c7a52699f8ffd0c8f94ad277bc74ca6425624ef06ac9180ff6f5efbca11bdc16",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [
@@ -23537,10 +23537,10 @@
             }
         ],
         "name": "Emerald Claw Pendant",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2ff986259bceb60c974b097161bc74cde3ffff0fce0fa9d689ae131fad13fef3"
+        "url_source": "wiki_receipt_path:2ff986259bceb60c974b097161bc74cde3ffff0fce0fa9d689ae131fad13fef3",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [
@@ -23566,10 +23566,10 @@
             }
         ],
         "name": "Emerald Claw Talisman",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:878026fbc5a20cc85d7f54bc1f6b30e97c4b6adf1f2e89f47c4ea08e7e92b0e3"
+        "url_source": "wiki_receipt_path:878026fbc5a20cc85d7f54bc1f6b30e97c4b6adf1f2e89f47c4ea08e7e92b0e3",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [
@@ -23739,12 +23739,12 @@
     {
         "affixes": [],
         "name": "Enduring Conviction",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "numeric:a2d73af077a460d790bae2d33b5c6d94d7b0488deca35f1968747c3009b71da2",
-        "fixed_raid_source": "fb5119c9068e867a05475e34fcf25681a00ad1548978056a13be4ab2bd0116f0"
+        "fixed_raid_source": "fb5119c9068e867a05475e34fcf25681a00ad1548978056a13be4ab2bd0116f0",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -25557,12 +25557,12 @@
     {
         "affixes": [],
         "name": "Epic Cloak of the Silver Concord",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:74faf68148258ed814c67193d163a2d56939ffb422cf595eb7d716afba6c3a8a"
+        "affix_carrier_source": "numeric:74faf68148258ed814c67193d163a2d56939ffb422cf595eb7d716afba6c3a8a",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -26030,11 +26030,11 @@
             }
         ],
         "name": "Epic Deific Diadem",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b",
-        "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799"
+        "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -27850,11 +27850,11 @@
             }
         ],
         "name": "Epic Helm of the Red Dragon",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -28311,12 +28311,12 @@
     {
         "affixes": [],
         "name": "Epic Kundarak Delving Suit",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:af3c2cc6f7fad19fad6ae567642216850ddb97460f15befabc1d8808dde4989f"
+        "affix_carrier_source": "numeric:af3c2cc6f7fad19fad6ae567642216850ddb97460f15befabc1d8808dde4989f",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -28329,12 +28329,12 @@
     {
         "affixes": [],
         "name": "Epic Kundarak Warding Shield",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:5acf1c5eeb2d3de8abc5e90a546123786d08ca68e11b8b55a4c458a1a2a6c0f1"
+        "affix_carrier_source": "numeric:5acf1c5eeb2d3de8abc5e90a546123786d08ca68e11b8b55a4c458a1a2a6c0f1",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -28504,11 +28504,11 @@
             }
         ],
         "name": "Epic Litany of the Dead",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "upgrade_host_source": "432be55d50e22dec839e574e913963a2a5fe0a8c333c2b58492008b4764a890f"
+        "upgrade_host_source": "432be55d50e22dec839e574e913963a2a5fe0a8c333c2b58492008b4764a890f",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -29022,11 +29022,11 @@
             }
         ],
         "name": "Epic Noxious Embers",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08",
-        "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d"
+        "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -29513,12 +29513,12 @@
     {
         "affixes": [],
         "name": "Epic Purging the Pantheon",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "numeric:47e0496875c4b2d4787d885db53af85f126c89fc77598307e65f9b2ea75f23d5",
-        "upgrade_host_source": "61becc483e4574e48b5a53f70b058df9889d526926c52853277451844651a9b9"
+        "upgrade_host_source": "61becc483e4574e48b5a53f70b058df9889d526926c52853277451844651a9b9",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -29558,10 +29558,10 @@
             }
         ],
         "name": "Epic Quiver of Alacrity",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -29705,32 +29705,32 @@
     {
         "affixes": [],
         "name": "Epic Red Dragonhide Armor",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:e1bf216bd1c957befb4dfb43a75159ca03b76d928001fe01a89807ce7afaca41"
+        "affix_carrier_source": "numeric:e1bf216bd1c957befb4dfb43a75159ca03b76d928001fe01a89807ce7afaca41",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
         "name": "Epic Red Dragonplate Armor",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:baf8e18780f60710ff50692275c5b873406d767b724cf2ec5e89e4d9a52c9547"
+        "affix_carrier_source": "numeric:baf8e18780f60710ff50692275c5b873406d767b724cf2ec5e89e4d9a52c9547",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
         "name": "Epic Red Dragonscale Armor",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:5451802f1fd741ef44df4e620f64f302d986e1a92487928358bb30f8a4c809e1"
+        "affix_carrier_source": "numeric:5451802f1fd741ef44df4e620f64f302d986e1a92487928358bb30f8a4c809e1",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -29766,21 +29766,21 @@
             }
         ],
         "name": "Epic Red Dragonscale Docent",
-        "pack": "The Vault of Night",
-        "quest_source": "wiki",
-        "socket_source": "wiki",
-        "structure_source": "wiki",
-        "url_source": "wiki"
-    },
-    {
-        "affixes": [],
-        "name": "Epic Red Dragonscale Robe",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:948817c595e9542855e3f9c56a83ae2c645c75782bf79f688e6105c2d8ce1c53"
+        "pack_source": "wiki_quests_export:Vault of Night"
+    },
+    {
+        "affixes": [],
+        "name": "Epic Red Dragonscale Robe",
+        "quest_source": "wiki",
+        "socket_source": "wiki",
+        "structure_source": "wiki",
+        "url_source": "wiki",
+        "affix_carrier_source": "numeric:948817c595e9542855e3f9c56a83ae2c645c75782bf79f688e6105c2d8ce1c53",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -30114,12 +30114,12 @@
     {
         "affixes": [],
         "name": "Epic Ring of the Silver Concord",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:057a5e1cbab34d632f89e304182aff8968d09c43273055177abef2b659f86adf"
+        "affix_carrier_source": "numeric:057a5e1cbab34d632f89e304182aff8968d09c43273055177abef2b659f86adf",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -32928,12 +32928,12 @@
     {
         "affixes": [],
         "name": "Ethereal Bracers",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:69f9011c6c5842aea43a344809bc3f0b02f7f683de17185c6bc08ddb187ccef3",
-        "affix_carrier_source": "numeric:aa4267e80475f9d4a48dbc99a04ee5fdeb9a55f0046bad0eb01e1da949f26129"
+        "affix_carrier_source": "numeric:aa4267e80475f9d4a48dbc99a04ee5fdeb9a55f0046bad0eb01e1da949f26129",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -33419,10 +33419,10 @@
             }
         ],
         "name": "Eye of the Beholder",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -33718,11 +33718,11 @@
             }
         ],
         "name": "Fanged Gloves",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:37e6e8b0c55a7d08f9f730e37367dc7ce56dbcd4add55557e7d863c599875782"
+        "url_source": "wiki_socket_path:37e6e8b0c55a7d08f9f730e37367dc7ce56dbcd4add55557e7d863c599875782",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -33889,12 +33889,12 @@
     {
         "affixes": [],
         "name": "Fell Rapier of Ice",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:83bcfd0f5e06185c09af22238d326065278ffd91474f45089e42e915f6cdf6dc"
+        "affix_carrier_source": "numeric:83bcfd0f5e06185c09af22238d326065278ffd91474f45089e42e915f6cdf6dc",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -34680,11 +34680,11 @@
     {
         "affixes": [],
         "name": "Finger Necklace",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -38485,12 +38485,12 @@
     {
         "affixes": [],
         "name": "Glimpse of the Soul",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:007ab777034aec3e2997cbe0d59854a2bda80c7ea41a289725531b33da04d6d9",
-        "affix_carrier_source": "numeric:28753bab00059bdf7e6a5a6277dba137ecd31ea016c4f99986ee0cd787c4df32"
+        "affix_carrier_source": "numeric:28753bab00059bdf7e6a5a6277dba137ecd31ea016c4f99986ee0cd787c4df32",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -38870,12 +38870,12 @@
     {
         "affixes": [],
         "name": "Gloves of Gnoll Hide",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:50baee35ce781c920926031cf1d19db5ac295c08e37b9aef5339316b47a9327e",
-        "affix_carrier_source": "numeric:a062b42030eee8308073b53b257bf21f4afedb1126c6e0c839e0b9fb9ec76034"
+        "affix_carrier_source": "numeric:a062b42030eee8308073b53b257bf21f4afedb1126c6e0c839e0b9fb9ec76034",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -39251,11 +39251,11 @@
             }
         ],
         "name": "Goggles of Intuition",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:512b3e4bf78b8d9706e3bc1bb6911fc01ffff44cbeb49eebf76a524fadb26d2c"
+        "url_source": "wiki_socket_path:512b3e4bf78b8d9706e3bc1bb6911fc01ffff44cbeb49eebf76a524fadb26d2c",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [
@@ -39290,11 +39290,11 @@
             }
         ],
         "name": "Goggles of Shielding",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [],
@@ -41108,12 +41108,12 @@
     {
         "affixes": [],
         "name": "Guardian of the Liturgy",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b47c61687157ac2caecfbedacaea587c816961f11306be25beef5fe55dcaac87",
-        "affix_carrier_source": "numeric:fe93cca7bde2ff27e4ea0458d76e470e9fcf17484e021114a80d69eb4b5275e1"
+        "affix_carrier_source": "numeric:fe93cca7bde2ff27e4ea0458d76e470e9fcf17484e021114a80d69eb4b5275e1",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -41630,10 +41630,10 @@
             }
         ],
         "name": "Hammer of Life",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -42778,11 +42778,11 @@
     {
         "affixes": [],
         "name": "Helm of the Mroranon",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:5df13ca512cc5e578371c5d0d289f7174f32c32500de729ffe39c3e77db8edcf"
+        "affix_carrier_source": "numeric:5df13ca512cc5e578371c5d0d289f7174f32c32500de729ffe39c3e77db8edcf",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -44050,12 +44050,12 @@
     {
         "affixes": [],
         "name": "Inferno Bracers",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:423011c19ff6f48109f87b16d34a0554ad9ce4c804e7d3a5c955c86e2c5fc893",
-        "affix_carrier_source": "numeric:02e61692b37479e0d9eb3780021f511cc6d007533688f18267eb9e334aafad4e"
+        "affix_carrier_source": "numeric:02e61692b37479e0d9eb3780021f511cc6d007533688f18267eb9e334aafad4e",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -44248,12 +44248,12 @@
     {
         "affixes": [],
         "name": "Insurrection",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:162b6ab66617b5f9d891e360a2090543c8516e6ed97650d80496f79b7557561e"
+        "affix_carrier_source": "numeric:162b6ab66617b5f9d891e360a2090543c8516e6ed97650d80496f79b7557561e",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -44620,11 +44620,11 @@
     {
         "affixes": [],
         "name": "Ironweave Robe",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fdb1310b09285a4bd98370bd2b69c56d66a4976097221c0f69669df37e7bc931",
-        "affix_carrier_source": "numeric:8f9bf9e215f8386bced7dd452634cf09965be4269323388b0711afc07621abcc"
+        "affix_carrier_source": "numeric:8f9bf9e215f8386bced7dd452634cf09965be4269323388b0711afc07621abcc",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -45138,11 +45138,11 @@
             }
         ],
         "name": "Jinx's Vexation",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [
@@ -45419,11 +45419,11 @@
             }
         ],
         "name": "Keeper of the Crimson Covenant",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fcd05a4f75ae28e1392fd50c5b05d428fe3dbb921f613d52f7d8f62fec00b8a7"
+        "url_source": "wiki_receipt_path:fcd05a4f75ae28e1392fd50c5b05d428fe3dbb921f613d52f7d8f62fec00b8a7",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -45789,11 +45789,11 @@
             }
         ],
         "name": "Knives Eternal",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
-        "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3"
+        "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -46025,29 +46025,29 @@
     {
         "affixes": [],
         "name": "Kundarak Delving Boots",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:d4c5734aedd343f185fb706bedd5b55ba0427ae681eea2a42f0aff5b60552db8"
+        "affix_carrier_source": "numeric:d4c5734aedd343f185fb706bedd5b55ba0427ae681eea2a42f0aff5b60552db8",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
         "name": "Kundarak Delving Goggles",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:2eb2c35f30162e6fbc4561cbcf868f3eed481087fdbd9b1b1fada0f83390e223"
+        "affix_carrier_source": "numeric:2eb2c35f30162e6fbc4561cbcf868f3eed481087fdbd9b1b1fada0f83390e223",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
         "name": "Kundarak Delving Suit",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:bebf7807c9ab6e2fd7429c1b1c1e8786cf2d1fd83f58fff4373bd5a964722625"
+        "affix_carrier_source": "numeric:bebf7807c9ab6e2fd7429c1b1c1e8786cf2d1fd83f58fff4373bd5a964722625",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -46061,20 +46061,20 @@
     {
         "affixes": [],
         "name": "Kundarak Warding Bracers",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:2dd987d4ed07b1a8035474afe84d1506ba89c4e1f726f4dc28b77cf1c77a1e10"
+        "affix_carrier_source": "numeric:2dd987d4ed07b1a8035474afe84d1506ba89c4e1f726f4dc28b77cf1c77a1e10",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
         "name": "Kundarak Warding Shield",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:e49f80607cc9ddd45cf97c6df934472c5cd7b445c5ed20ca55029f11fb4c1725"
+        "affix_carrier_source": "numeric:e49f80607cc9ddd45cf97c6df934472c5cd7b445c5ed20ca55029f11fb4c1725",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -46114,12 +46114,12 @@
     {
         "affixes": [],
         "name": "Lacerator",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d8beffe24723dd9307e51141cf0df318bb6dd7012919cf48fab4be3406813df1",
-        "affix_carrier_source": "numeric:b6e5deb551262e315e40af9df68bca790c5e5e1ae54627e32b946760e6328b5e"
+        "affix_carrier_source": "numeric:b6e5deb551262e315e40af9df68bca790c5e5e1ae54627e32b946760e6328b5e",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [],
@@ -71815,10 +71815,10 @@
             }
         ],
         "name": "Lenses of Doom",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dc1b6df048ce58684aa957ee2cb11930c08922e4c9e22c09ca5feb62e9de190d"
+        "url_source": "wiki_receipt_path:dc1b6df048ce58684aa957ee2cb11930c08922e4c9e22c09ca5feb62e9de190d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -72516,12 +72516,12 @@
     {
         "affixes": [],
         "name": "Lightning Rod",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8225f5f85d8061d583fad0222f93442069f33f917fa43b7dc31d106080449076",
-        "affix_carrier_source": "numeric:84272617d28ee2143ae93e5bff986991b99af8d05615693692322ebd98d1b4d9"
+        "affix_carrier_source": "numeric:84272617d28ee2143ae93e5bff986991b99af8d05615693692322ebd98d1b4d9",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -72707,11 +72707,11 @@
             }
         ],
         "name": "Litany of the Dead",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198",
-        "fixed_raid_source": "4e08279f7664bc3a680afbe6399c82ddc8065de33aca38e935d9f0ef661e6ffe"
+        "fixed_raid_source": "4e08279f7664bc3a680afbe6399c82ddc8065de33aca38e935d9f0ef661e6ffe",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -73014,12 +73014,12 @@
     {
         "affixes": [],
         "name": "Locus of Vol",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:374432b34f304f2c052234f19aaa7df0b1ef70912d87986ca4743b1a74a4a8f9",
-        "affix_carrier_source": "numeric:8113f76fab5240e39207105af7caa925b0acf205ce7c73e0aa392e19e3f3dfb4"
+        "affix_carrier_source": "numeric:8113f76fab5240e39207105af7caa925b0acf205ce7c73e0aa392e19e3f3dfb4",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -74999,11 +74999,11 @@
             }
         ],
         "name": "Mantle of Stria",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:79331d31c9c03bfecdb631807ed6d26960d973b64a419166d05f6b8cbfc174ce"
+        "url_source": "wiki_socket_path:79331d31c9c03bfecdb631807ed6d26960d973b64a419166d05f6b8cbfc174ce",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [
@@ -75592,12 +75592,12 @@
     {
         "affixes": [],
         "name": "Maul of Malice",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a4df6f589d988f465f2da375e26a83fa7ac824861e0a934686646062ebca47e0",
-        "affix_carrier_source": "numeric:8fa2d58d0d1b20748a77553f5e1a781776d4d98b31a5417e229527c3fc64af3b"
+        "affix_carrier_source": "numeric:8fa2d58d0d1b20748a77553f5e1a781776d4d98b31a5417e229527c3fc64af3b",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -75995,12 +75995,12 @@
     {
         "affixes": [],
         "name": "Mentau's Goggles",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8ffe01bdae522b415811d1eaa4ed21a898a0bdda61e03acc733f94dbec150dbd",
-        "affix_carrier_source": "numeric:9a24ccf9ec8b582d4feb73e25cbfc11bfecd1e2dbd2bef525cdaf10a1104534d"
+        "affix_carrier_source": "numeric:9a24ccf9ec8b582d4feb73e25cbfc11bfecd1e2dbd2bef525cdaf10a1104534d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -79662,11 +79662,11 @@
             }
         ],
         "name": "Noxious Embers",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bb112954d9335574109158340a927fcc79d11bd73d8cc874e96a8066e89f54d5",
-        "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d"
+        "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -80835,12 +80835,12 @@
     {
         "affixes": [],
         "name": "Pall of Blood",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7f1bc25a12862814d65daa2a3250170e177d026fc89f8d26bcac49ab02f8fac4",
-        "affix_carrier_source": "numeric:f3948960911312f1e2b26e0d717548ed65eebfa7da236670c5662ff692c9a4cb"
+        "affix_carrier_source": "numeric:f3948960911312f1e2b26e0d717548ed65eebfa7da236670c5662ff692c9a4cb",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [],
@@ -81943,12 +81943,12 @@
     {
         "affixes": [],
         "name": "Phase Hammer",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:25ca46661860a2fe96f000ac3e6c27cbb6230cdc3ec04e289ada5978f738ae10",
-        "affix_carrier_source": "numeric:72db5488e914845007d7b0645b33d1da098c150adb8d345f5acc598f9472d615"
+        "affix_carrier_source": "numeric:72db5488e914845007d7b0645b33d1da098c150adb8d345f5acc598f9472d615",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [],
@@ -83630,11 +83630,11 @@
             }
         ],
         "name": "Purging the Pantheon",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:03016c9448f3ce182ac6e71dc1ce47a2c71dd85eda0cd7a316d51ff29a25e9e0",
-        "fixed_raid_source": "278d60e5381e3a86fef73774f1a999505308c1bd6fd22d85a24cb5871358cb1c"
+        "fixed_raid_source": "278d60e5381e3a86fef73774f1a999505308c1bd6fd22d85a24cb5871358cb1c",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -83916,11 +83916,11 @@
     {
         "affixes": [],
         "name": "Quiver of Alacrity",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "fixed_raid_source": "282a9e0d0e91cb7bdd75a7edc638f09bd7766be5092a3ae31858b4195c9a4041"
+        "fixed_raid_source": "282a9e0d0e91cb7bdd75a7edc638f09bd7766be5092a3ae31858b4195c9a4041",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -84766,12 +84766,12 @@
     {
         "affixes": [],
         "name": "Redemption",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2c425274e8e006515e1399ad84ac450b300948eaf7392675de0ef233e06743ef",
-        "affix_carrier_source": "numeric:3e887a0e14b37b7e0d76c7f1170cdfe8875c9052fdc084df2f9947884f86a608"
+        "affix_carrier_source": "numeric:3e887a0e14b37b7e0d76c7f1170cdfe8875c9052fdc084df2f9947884f86a608",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -86107,12 +86107,12 @@
     {
         "affixes": [],
         "name": "Ring of Unknown Origins",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:fc126084034379f81c47593b813e2a570f63ab9729c94b5c29ff0c70ef80743b"
+        "affix_carrier_source": "numeric:fc126084034379f81c47593b813e2a570f63ab9729c94b5c29ff0c70ef80743b",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -86493,11 +86493,11 @@
             }
         ],
         "name": "Ring of the High Priest",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:55bb613a36f3ab1447bbc0417d79392b480daba05f13b486861ef04d381ce645"
+        "url_source": "wiki_socket_path:55bb613a36f3ab1447bbc0417d79392b480daba05f13b486861ef04d381ce645",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -86584,11 +86584,11 @@
     {
         "affixes": [],
         "name": "Ring of the Silver Concord",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:a1f40785b69041813d6602d87e212a6fd21b399b91c81031b954917672f7b21a"
+        "affix_carrier_source": "numeric:a1f40785b69041813d6602d87e212a6fd21b399b91c81031b954917672f7b21a",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -87522,11 +87522,11 @@
             }
         ],
         "name": "Robe of the Magi",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2d3c34c43dc497fd555318e27b9121c19432cbe6883445ccd41c0a550a0c4f22"
+        "url_source": "wiki_socket_path:2d3c34c43dc497fd555318e27b9121c19432cbe6883445ccd41c0a550a0c4f22",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -88066,10 +88066,10 @@
             }
         ],
         "name": "Ruby Encrusted Gauntlets",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -88255,11 +88255,11 @@
             }
         ],
         "name": "Runed Ogre Femur",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7063103a5722e7f5e10b39de1f1238ec5d11f1f88f37e7ade933e1fe306d2c88"
+        "url_source": "wiki_socket_path:7063103a5722e7f5e10b39de1f1238ec5d11f1f88f37e7ade933e1fe306d2c88",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -88837,11 +88837,11 @@
             }
         ],
         "name": "Sanctified Gages",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "upgrade_host_source": "60ba5359859cf69e36e5f7ba3f720147c1d293bfa3d1a54ae7b67d838e880b59"
+        "upgrade_host_source": "60ba5359859cf69e36e5f7ba3f720147c1d293bfa3d1a54ae7b67d838e880b59",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -89945,10 +89945,10 @@
             }
         ],
         "name": "Scourge Choker",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [],
@@ -91946,12 +91946,12 @@
     {
         "affixes": [],
         "name": "Shining Devastation",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f34055cae42b71f8d9999cdb365b5222c90bcbb2801eaf88681bab11cefe8d4d"
+        "affix_carrier_source": "numeric:f34055cae42b71f8d9999cdb365b5222c90bcbb2801eaf88681bab11cefe8d4d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -92842,12 +92842,12 @@
     {
         "affixes": [],
         "name": "Shroud of Ardent",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "numeric:a476cab5a3aeceec89bd324e3140f0f492a101c71deb66a2738cd48fa14cf050",
-        "upgrade_host_source": "c9598d0547f2b70740bc4a940134ea14d2a8bc3d185496a9936116585935c07e"
+        "upgrade_host_source": "c9598d0547f2b70740bc4a940134ea14d2a8bc3d185496a9936116585935c07e",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -92873,11 +92873,11 @@
             }
         ],
         "name": "Shroud of the Abbot",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "fixed_raid_source": "8e92ef647fe6dac626e58bb6ea1e680ca7b87a04075e2e41c01bf3cf4f426b48"
+        "fixed_raid_source": "8e92ef647fe6dac626e58bb6ea1e680ca7b87a04075e2e41c01bf3cf4f426b48",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -93378,10 +93378,10 @@
             }
         ],
         "name": "Silver Flame Amulet",
-        "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e86c29616e72920f0644d1e01cad77a5afd21568716a7af6852c2cbc9755cae8"
+        "url_source": "wiki_receipt_path:e86c29616e72920f0644d1e01cad77a5afd21568716a7af6852c2cbc9755cae8",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
         "affixes": [
@@ -93412,10 +93412,10 @@
             }
         ],
         "name": "Silver Flame Pendant",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [
@@ -93426,10 +93426,10 @@
             }
         ],
         "name": "Silver Flame Talisman",
-        "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
         "affixes": [
@@ -93721,11 +93721,11 @@
     {
         "affixes": [],
         "name": "Silver Necklace of Prophecy",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:d0fb3273d5bace9a28cd29e8174b34f193eedb11ae8dddf640c9ce6c7df09ae1"
+        "affix_carrier_source": "numeric:d0fb3273d5bace9a28cd29e8174b34f193eedb11ae8dddf640c9ce6c7df09ae1",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -96539,12 +96539,12 @@
     {
         "affixes": [],
         "name": "Staff of the Petitioner",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:659cdf56d8b1da197b60d0fd3fe40e54d0bf880574d557eb482f8c862968a995",
         "affix_carrier_source": "numeric:f081535bc9face9bca62e4ffb491148bc3eed83dcc925f0f8d45542404d948ec",
-        "fixed_raid_source": "287748cf0aef60d6e6728f103a78d9fb6eea4292a007dafe6ea0b5cd5e23024d"
+        "fixed_raid_source": "287748cf0aef60d6e6728f103a78d9fb6eea4292a007dafe6ea0b5cd5e23024d",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -97442,10 +97442,10 @@
             }
         ],
         "name": "Stonemeld Plate Armor",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -98483,11 +98483,11 @@
     {
         "affixes": [],
         "name": "Sword of Shadow",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c8324bc75118cee00e9d03a2efb68d28df6dba827ef46360f93f5fc7fc6db5e3",
-        "affix_carrier_source": "numeric:4145a96159d18899767d857493200e75cc322a32766ff1bd45b3359befeafed6"
+        "affix_carrier_source": "numeric:4145a96159d18899767d857493200e75cc322a32766ff1bd45b3359befeafed6",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [],
@@ -99780,12 +99780,12 @@
     {
         "affixes": [],
         "name": "Tenebrous Stiletto",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e81d936d51712f9b9ea4feae0da2e7f136cae5bb34cd92056b77228ecea37d17",
-        "affix_carrier_source": "numeric:9bd8b6453fdbbd796d1c12bfd505f5ac9c02cf2b0285f76863cb40af69545c98"
+        "affix_carrier_source": "numeric:9bd8b6453fdbbd796d1c12bfd505f5ac9c02cf2b0285f76863cb40af69545c98",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [],
@@ -100899,11 +100899,11 @@
             "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Disciplinator",
-        "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b245c7adcd5dde7f53c8974cc169dd92f6cd34f5c2fb044384fe3aa4046daba",
-        "rune_arm_essence_source": "912e7ac479d5a2f30f583bca8d636eda4bed4250b2732d350a19bd054bc9adfd"
+        "rune_arm_essence_source": "912e7ac479d5a2f30f583bca8d636eda4bed4250b2732d350a19bd054bc9adfd",
+        "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
         "affixes": [
@@ -106359,22 +106359,22 @@
     {
         "affixes": [],
         "name": "Unwavering Ardency",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825",
-        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e"
+        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
         "name": "Unwavering Ardency",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "numeric:a2f27df363309977ed8c0e9ac922fee1be9f0630c6056e7bb96920756a9c6825",
-        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e"
+        "fixed_raid_source": "48fe9c36aa28171f6de4d67fcf3db635a3d83e3038fcff02267b20f303ac3f3e",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],
@@ -106821,11 +106821,11 @@
             }
         ],
         "name": "Vile Blasphemy",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
-        "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c"
+        "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [
@@ -108685,12 +108685,12 @@
     {
         "affixes": [],
         "name": "Witching Hour",
-        "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:dacb898a49acbac526a10ff2baf597e2f14013b60df16839a8d93c7d96a9200f",
-        "affix_carrier_source": "numeric:3e4801b26f20ddc9efcd6f2c4170780f1760fc1ae9632fed5f5070c76bb72179"
+        "affix_carrier_source": "numeric:3e4801b26f20ddc9efcd6f2c4170780f1760fc1ae9632fed5f5070c76bb72179",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
         "affixes": [
@@ -109022,11 +109022,11 @@
             }
         ],
         "name": "Wretched Twilight",
-        "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2b8ff1baa2db5b0649e59b2ae10d374f1ff7dc207505bb319a4d2fd600a07d0b",
-        "fixed_raid_source": "a1876cf77b0e423d39746fbb83379930b82fe229a0b62cb05cdb4d790cdbaecb"
+        "fixed_raid_source": "a1876cf77b0e423d39746fbb83379930b82fe229a0b62cb05cdb4d790cdbaecb",
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
         "affixes": [],

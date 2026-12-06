@@ -1452,5 +1452,12 @@
         "text": "Set Bonus: Your 8th level spells and spells lower than 8th level gain a +2 bonus to the die roll to penetrate the target's Spell resistance. (Non-stacking)"
       }
     ]
+  },
+  "Renegade Champion (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Critical Multiplier on a 19-20; +3 Artifact bonus to Rune Arm DCs; +30 Artifact bonus to Repair Amplification"
+    }
   }
 }
