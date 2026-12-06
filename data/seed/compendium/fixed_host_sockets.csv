@@ -5359,7 +5359,7 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Syranian_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
 /page/Item:Legendary_Flamesalt_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
 /page/Item:Legendary_Ferrocrystal_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
-/page/Item:Legendary_Alchemical_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,hold identity
+/page/Item:Legendary_Alchemical_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,corroborates
 /page/Item:Legendary_Unkor%27s_Cleaver,30,Battle Axes,Weapon,Red,category,671059,owned
 /page/Item:Dinosaur_Bone_Battle_Axe,31,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
 /page/Item:Attuned_Bone_Battle_Axe,31,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
@@ -6167,3 +6167,4 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Throwing_Hammer,35,Throwing Hammers,Weapon,Orange|Purple,category,671068,owned
 /page/Item:Legendary_Throwing_Hammer_of_the_Oozing_Hunger,35,Throwing Hammers,Weapon,Orange|Purple,category,671068,owned
 /page/Item:Legendary_Sight_of_the_Sleepwalker,29,Eye items,Goggles,Blue,item,632919,owned
+/page/Item:Legendary_Alchemical_Battleaxe,29,Battle Axes,Weapon,Red,item,729284,owned

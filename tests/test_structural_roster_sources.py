@@ -106,9 +106,11 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 5297 and all("crafting" not in r for r in owned)
+    assert len(owned) == 5298 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 5202
+    assert len(lists) == 5203
+    alias = ("/page/Item:Legendary_Alchemical_Battleaxe", "Legendary Alchemical Battleaxe", 29, "Battle Axes", "Weapon")
+    assert lists[alias] == ["Red Augment Slot"]
     assert next(v for k, v in lists.items() if k[1] == "Legendary Sight of the Sleepwalker") == ["Blue Augment Slot"]
     assert next(v for k, v in lists.items() if k[1] == "Black Wolfskin Cloak") == [
         "Green Augment Slot", "Yellow Augment Slot"]

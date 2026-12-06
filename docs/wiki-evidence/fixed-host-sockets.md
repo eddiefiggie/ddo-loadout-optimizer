@@ -2,7 +2,7 @@
 
 The [receipt ledger](../../data/seed/compendium/fixed_host_sockets.csv) preserves the 297 supplied rows from the rendered [Back items equipment table](https://ddowiki.com/page/Category:Back_items) observed 2026-12-05 10:45 UTC. Revision 206371 belongs to the category page; its dynamic contents are dated by observation. Only the signed-off subset of rows is represented. Original literal links and ordered colors are retained even on holds. Six individual item revisions in the ledger come from the retained [bottles](chaos-in-a-bottle.md), [Dissonance robes](dissonance-robes.md), [Ironweave robe](ironweave-and-phoenix-robes.md) and [Golden Guile](epic-golden-guile.md) receipts.
 
-The Wiki supplies 9,225 sockets across 6,150 distinct hosts. Of these, 5,202 have only sockets and 948 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,360 raw socket declarations across 6,252 catalog records (5,297 socket-only and 955 mixed).
+The Wiki supplies 9,226 sockets across 6,151 distinct hosts. Of these, 5,203 have only sockets and 948 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,361 raw socket declarations across 6,253 catalog records (5,298 socket-only and 955 mixed).
 
 Build 12052026.5 adds 703 receipts to the ledger. They transfer ownership for 630 distinct hosts, leave 71 on the catalog, and corroborate two existing item receipts. The Hand, Waist, Feet and Eye cohorts add 711 receipts, bringing the ledger to 2,565.
 
@@ -139,3 +139,5 @@ The [Throwing Hammers table](https://ddowiki.com/index.php?title=Category:Throwi
 The [remaining socket worksheet](remaining-host-sockets-12052026.10.csv) identifies 60 raw declarations across 56 roster positions for individual verification. Colors in that worksheet describe the frozen catalog.
 
 On 2026-12-06 at 00:14 UTC the [Legendary Sight of the Sleepwalker item page](https://ddowiki.com/index.php?title=Item:Legendary_Sight_of_the_Sleepwalker&oldid=632919) identified ML 29 Jewelry / Goggles, slot Eye, with one Blue Augment Slot. The item page supplies the socket. The earlier Eye category receipt retains its conflicting Green observation as a hold. This leaves 59 catalog socket declarations.
+
+On 2026-12-06 at 00:17 UTC, Chrome followed the exact catalog path `/page/Item:Legendary_Alchemical_Battleaxe` to `/page/Item:Legendary_Alchemical_Battle_Axe`. The [canonical item revision](https://ddowiki.com/index.php?title=Item:Legendary_Alchemical_Battle_Axe&oldid=729284) identifies a minimum-level 29 Battle Axe with one Red Augment Slot and lists Legendary Alchemical Crafting (Prototype). The Battle Axes category receipt corroborates that socket. The exported catalog identity has a single Red socket marker and an empty crafting prefix. This transfer leaves 58 raw socket declarations.
