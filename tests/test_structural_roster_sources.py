@@ -605,7 +605,12 @@ def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift()
     from src import vocabulary as vocab, wiki_affix_carriers as carriers
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if "affix_carrier_source" in r]
-    assert len(owners) == 23 and all(r["affixes"] == [] for r in owners)
+    assert all(r["affixes"] == [] for r in owners)
+    numeric = [r for r in owners if r["affix_carrier_source"].startswith("numeric:")]
+    assert len(numeric) == 6103
+    assert sum(len(r["affixes"]) for r in HM.resolve_structure(numeric)) == 20066
+    owners = [r for r in owners if not r["affix_carrier_source"].startswith("numeric:")]
+    assert len(owners) == 23
     resolved = list(HM.resolve_structure(owners))
     assert sum(len(r["affixes"]) for r in resolved) == 25
     # Digests measured on sealed .12 before deleting the placements.
@@ -624,6 +629,13 @@ def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift()
             return
         raise AssertionError("invalid affix carrier accepted")
 
+    staff = next(r for r in numeric if r["name"] == "Combustible Devoted Quarterstaff")
+    amounts = next(HM.resolve_structure([staff]))["affixes"]
+    assert [(a["name"], a["value"]) for a in amounts[:3]] == [
+        ("Universal Spell Power", "12"), ("Enhancement Bonus (Weapon)", "+6"), ("Fire Lore", "12")]
+    rejected(dict(staff, affix_carrier_source=staff["affix_carrier_source"].removeprefix("numeric:")))
+    rejected(dict(staff, affixes=amounts))
+    rejected(dict(staff, affix_carrier_source=numeric[0]["affix_carrier_source"]))
     rejected(dict(host, affixes=[{"name": "Keen", "type": "Bool", "value": 1}]))
     rejected(dict(host, affix_carrier_source=owners[0]["affix_carrier_source"]))
     receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)["Toothpick"]

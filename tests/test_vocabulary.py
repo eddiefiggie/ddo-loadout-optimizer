@@ -1161,6 +1161,13 @@ def test_229_no_affix_shape_is_invisible_to_the_registry_walk():
         gate.update(a["name"] for a in V.iter_affixes(src) if isinstance(a.get("name"), str))
         everything.update(a["name"] for a in loose(src) if isinstance(a.get("name"), str))
 
+    # Independently inspect the source tuples behind removed raw placements.
+    from src.wiki_affix_carriers import SHARD
+    receipts = V._load(SHARD)["records"]
+    for item in items:
+        if "affix_carrier_source" in item:
+            everything.update(row[0] for row in receipts[item["name"]]["affixes"])
+
     assert len(everything) > 1000, "premise: the walk inspects a real population"
     missing = sorted(everything - gate)
     assert not missing, (
