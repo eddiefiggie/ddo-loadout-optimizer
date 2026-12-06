@@ -17297,26 +17297,17 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "name": "Docent of the Flames",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0dc72bf02bab368d1a7aef88aff49f926fdfca5804c29ec29b1dd04cdb04c2b2"
     },
     {
         "affixes": [],
@@ -25942,11 +25933,6 @@
     {
         "affixes": [
             {
-                "name": "Roar",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "15"
@@ -25961,7 +25947,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8d3809a7350061f461ba813c2aa8731b1efff676c44221a35170e7ab0ce85304"
+        "affix_carrier_source": "partial:category:item:passive:e952503fa440a4208a2a439b2c94efbe6f2711b271184fad633dcff4842a9498"
     },
     {
         "affixes": [
@@ -27356,21 +27342,6 @@
     {
         "affixes": [
             {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Seeker",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
                 "name": "Epic Slice 'n Dice Set",
                 "type": "Bool",
                 "value": 1
@@ -27381,7 +27352,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:52875cc42947620e766217bfb39b242b5a547920307f72eab88897e53565bce3"
     },
     {
         "affixes": [],
@@ -41337,16 +41309,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Leaves of the Forest (level 15)",
@@ -41354,7 +41316,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c14b013c4a340f3b79880cfebfeaf777e9bdc388523eabbbe01363c39476fe66",
-        "affix_carrier_source": "partial:category:0:0:e7c2b7ed7b0da5f52bebc27db8d96c4b17b784cbe8ae9d97b7bd64cc41de3507"
+        "affix_carrier_source": "partial:category:item:passive:61591de5d8b88680a7933fd9842cef840aeb997be4369565e8f85c42278f1856"
     },
     {
         "affixes": [
@@ -41362,16 +41324,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Leaves of the Forest (level 16)",
@@ -41379,7 +41331,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:64f2b00e3ea10bfc72d93859e4b555237a8f96da795eebd5d70479a39fa3c323",
-        "affix_carrier_source": "partial:category:0:0:3f0661b4b47ee18d1a541143e0f4c4365fc88ff0c3d257d60287fc16c9292c66"
+        "affix_carrier_source": "partial:category:item:passive:45c42848d2b92b92c3295499d98be1281bb152c07997e476081ea8ec3d8370f0"
     },
     {
         "affixes": [
@@ -41387,16 +41339,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "4"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
             }
         ],
         "name": "Leaves of the Forest (level 17)",
@@ -41404,7 +41346,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ea60b89e535ffba0bdc735acb601743923946d322a044f7b3e3e3355d09c2c01",
-        "affix_carrier_source": "partial:category:0:0:a5869327c153754e45468e96114f4fe1fba4da3500738a9fdc91f2f0c0c22095"
+        "affix_carrier_source": "partial:category:item:passive:3d9bedec8630ab8484ceead4c9d8e434bcb57c1e9b741c4b09d8d13e9c89348c"
     },
     {
         "affixes": [
@@ -57111,11 +57053,6 @@
     {
         "affixes": [
             {
-                "name": "Roar",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "21"
@@ -57131,7 +57068,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:3574a11ed22fd5d1c11a58cbff05e7245a30b6884fd401ef1476f2dfa0f608ed"
+        "affix_carrier_source": "partial:category:item:passive:dfea28d3da0f1ba8a1c3b700948088d55d16855d2901ffb8f688f668d6a0b12a"
     },
     {
         "affixes": [],
@@ -64453,16 +64390,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Livewood Core (level 15)",
@@ -64470,7 +64397,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:98fbe99378c5cb0fa00d537989ffbd2b70288ef63ab8b5174d6fd91896ce609c",
-        "affix_carrier_source": "partial:category:0:0:2d36f43b556b96157565e632b6d37cdaafc63becc5634272fffe107189aa852a"
+        "affix_carrier_source": "partial:category:item:passive:507b1361633c7947d5db726da4634f8544159791e622df54eec545ab6f4a1d23"
     },
     {
         "affixes": [
@@ -64478,16 +64405,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Livewood Core (level 16)",
@@ -64495,7 +64412,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7a10a845c4229778e9198fd53ad55bc27e399a2c59ad013fae3078b8c4ba3698",
-        "affix_carrier_source": "partial:category:0:0:f39dcc2c8ea55456ea930fe34981b2e74c0d8bc70ca41fcfac2fbf4024820822"
+        "affix_carrier_source": "partial:category:item:passive:0a99317b9624815a5423a4ec13f05db59ea06b85feb414ba5a4fdf11b36ad4ba"
     },
     {
         "affixes": [
@@ -64503,16 +64420,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "4"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
             }
         ],
         "name": "Livewood Core (level 17)",
@@ -64520,7 +64427,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:81c6aa835c3562673cd282c25b44f48cb0dc1962d485d76ab439bacf1148e813",
-        "affix_carrier_source": "partial:category:0:0:3af926029083a91b13d67129289d0eacd1dd52f5a4592af35fcb71b6c2133275"
+        "affix_carrier_source": "partial:category:item:passive:e0d113af47297884f2ba7da2e0c9d51a0b1b0d96109660d381936df7dd21d4e3"
     },
     {
         "affixes": [
@@ -73328,11 +73235,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
@@ -73347,7 +73249,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:506c1846da5bc7bbd6b336085e55fd187ac940898d77b51a73ef238b252fb25a"
     },
     {
         "affixes": [],
@@ -83621,16 +83524,6 @@
     {
         "affixes": [
             {
-                "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "3"
@@ -83651,7 +83544,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3e0596bbad0302632f8b29301e37d79f43e9cbf18b16c291adbe9b7ced116e44"
+        "url_source": "wiki_socket_path:3e0596bbad0302632f8b29301e37d79f43e9cbf18b16c291adbe9b7ced116e44",
+        "affix_carrier_source": "partial:item:passive:f5a3e19e49932740a50d6d7510e9a157ac7f90beeab4bef85d5fd110ba11824f"
     },
     {
         "affixes": [],
@@ -90889,24 +90783,9 @@
     {
         "affixes": [
             {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "6"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Well Rounded",
-                "type": "Profane",
-                "value": "3"
             }
         ],
         "name": "The Prince of Demons",
@@ -90916,7 +90795,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2d0a7b5699ba931013678dff39ff0b6b478547e9515b8f2b589ff4cbb01b086a",
         "medium_prefix_source": "1695b2973d77c842f7b12048d1339d2ec51faa487db7e546f3b2f2b57c36abab",
-        "affix_carrier_source": "partial:category:0:0:3c0f2e5948884560f1d464e04dcf3ec153bc2611f7fde3d4668a7364158d73ae"
+        "affix_carrier_source": "partial:category:item:passive:8db58fd3f19d400251a70e6343af14b356d97493165d16e0e973983e828d34b5"
     },
     {
         "affixes": [],
@@ -95630,16 +95509,6 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
@@ -95655,20 +95524,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:541561be4d794f92a8690e289606632dc42cca6856b65a96ef490e94f93b1ed9"
+        "affix_carrier_source": "partial:category:item:passive:0c54fbc908fb5e8fb3aa8916f5734142c49bac50b8aa2ba8d05dd131394fd0c4"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95685,20 +95544,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:a8f5044177dca1f6711dd37516936c684fe90414ff7b608bdd2df3ab701124eb"
+        "affix_carrier_source": "partial:category:item:passive:66b39f9ac41604cf38bf546e9ca1eb89c2c075a1e3b294f50b0f49b223b174f4"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95715,20 +95564,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:66ef1dd6ebad9687272e38f1c22871b7143f78f5d622d7acb0d695fca11273a2"
+        "affix_carrier_source": "partial:category:item:passive:4f1fe2ebd2a1c2a03862f2ef5dc525210bb81dba278b8a558acf88e1122b9437"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95745,20 +95584,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:91b873ebde05a593665235f5afa4aee65bd667998ddd6c57a8ab6913e3fe747f"
+        "affix_carrier_source": "partial:category:item:passive:234ce2c21f874d00414e6ca4a14124df19c6a2d93a8718035ce74b233745fbe2"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95775,20 +95604,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8e9da9bc10169089fd7ddc6276b0c41718efbe2c7093f57c59d50ed17f5d6bd0"
+        "affix_carrier_source": "partial:category:item:passive:dc45a22f0418f665271f66e2c9091c4188e58ead2009c4803c319dee91f4cb26"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95805,7 +95624,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:9b974307e183374a3ad70b77870bbd575c31149ac451ab0f68a8055e1e64a86b"
+        "affix_carrier_source": "partial:category:item:passive:217eaafd9b9e1ca35fb92f89a33ddc0cbbd618c4aff0b3660a8f6c0d726edc1d"
     },
     {
         "affixes": [

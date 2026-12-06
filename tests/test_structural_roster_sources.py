@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3726
+    assert sum(len(r["affixes"]) for r in rows) == 3689
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2092,8 +2092,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 324 and len(rows) == 315
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 770
+    assert len(owners) == 343 and len(rows) == 334
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 807
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2308,3 +2308,23 @@ def test_club_receipts_reject_wrong_grip_metamagic_rank_and_burn_order():
         lines[index] = wrong
         with TestCase().assertRaises(ValueError):
             c.ordered_numeric_carrier(items[name], receipts[name], dict(row, lines=lines))
+
+
+def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    for name, index, changed in (
+        ("Livewood Core (level 17)", 3, "Insightful Fortification +25%"),
+        ("Leaves of the Forest (level 15)", 2, "Fortification +10%"),
+        ("Docent of the Flames", 0, "Nightshield — 2 Charges"),
+        ("Epic Slice", 3, "Destruction"),
+        ("Slice", 1, "Heartseeker VI"),
+    ):
+        row = rows[name]
+        lines = list(row["lines"])
+        lines[index] = changed
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))

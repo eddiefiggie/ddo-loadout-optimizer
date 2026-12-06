@@ -9433,6 +9433,497 @@
           1
         ]
       ]
+    },
+    "Epic Rakshasa Hide": {
+      "name": "Epic Rakshasa Hide",
+      "url": "/page/Item:Epic_Rakshasa_Hide",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708466,
+      "ml": 20,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Roar"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Epic Slice": {
+      "name": "Epic Slice",
+      "url": "/page/Item:Epic_Slice",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "item_revision": 671208,
+      "ml": 28,
+      "lines": [
+        "Greater Bleeding",
+        "Heartseeker VI",
+        "Insightful Seeker +6",
+        "Improved Destruction",
+        "+12 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 15)": {
+      "name": "Leaves of the Forest (level 15)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_15)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708481,
+      "ml": 15,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Leaves of the Forest (level 16)": {
+      "name": "Leaves of the Forest (level 16)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_16)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708482,
+      "ml": 16,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Leaves of the Forest (level 17)": {
+      "name": "Leaves of the Forest (level 17)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_17)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708484,
+      "ml": 17,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +4",
+        "Fortification +100%",
+        "Exceptional Fortification (+25%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Legendary Rakshasa Hide": {
+      "name": "Legendary Rakshasa Hide",
+      "url": "/page/Item:Legendary_Rakshasa_Hide",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 632722,
+      "ml": 30,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Roar"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Livewood Core (level 15)": {
+      "name": "Livewood Core (level 15)",
+      "url": "/page/Item:Livewood_Core_(level_15)",
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 653714,
+      "ml": 15,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Livewood Core (level 16)": {
+      "name": "Livewood Core (level 16)",
+      "url": "/page/Item:Livewood_Core_(level_16)",
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 653715,
+      "ml": 16,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Livewood Core (level 17)": {
+      "name": "Livewood Core (level 17)",
+      "url": "/page/Item:Livewood_Core_(level_17)",
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 653716,
+      "ml": 17,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +4",
+        "Fortification +100%",
+        "Exceptional Fortification (+25%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Polycurse Dagger": {
+      "name": "Polycurse Dagger",
+      "url": "/page/Item:Polycurse_Dagger",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "item_revision": 713098,
+      "ml": 14,
+      "lines": [
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Slice": {
+      "name": "Slice",
+      "url": "/page/Item:Slice",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "item_revision": 671155,
+      "ml": 14,
+      "lines": [
+        "Phlebotomizing",
+        "Heartseeker IV"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "The Prince of Demons": {
+      "name": "The Prince of Demons",
+      "url": "/page/Item:The_Prince_of_Demons",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 718818,
+      "ml": 35,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Legendary Armor-Piercing 6%",
+        "Legendary Conditioning +10%",
+        "Seeker +15",
+        "Profane Well Rounded +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Whisperchain (level 16)": {
+      "name": "Whisperchain (level 16)",
+      "url": "/page/Item:Whisperchain_(level_16)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708310,
+      "ml": 16,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Blurry",
+        "Ethereal"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Whisperchain (level 17)": {
+      "name": "Whisperchain (level 17)",
+      "url": "/page/Item:Whisperchain_(level_17)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708309,
+      "ml": 17,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Blurry",
+        "Ethereal"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Whisperchain (level 18)": {
+      "name": "Whisperchain (level 18)",
+      "url": "/page/Item:Whisperchain_(level_18)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708308,
+      "ml": 18,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Blurry",
+        "Ethereal"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Whisperchain (level 23)": {
+      "name": "Whisperchain (level 23)",
+      "url": "/page/Item:Whisperchain_(level_23)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708300,
+      "ml": 23,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Blurry",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Whisperchain (level 24)": {
+      "name": "Whisperchain (level 24)",
+      "url": "/page/Item:Whisperchain_(level_24)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708298,
+      "ml": 24,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Blurry",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Whisperchain (level 25)": {
+      "name": "Whisperchain (level 25)",
+      "url": "/page/Item:Whisperchain_(level_25)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708297,
+      "ml": 25,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Blurry",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Docent of the Flames": {
+      "name": "Docent of the Flames",
+      "url": "/page/Item:Docent_of_the_Flames",
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 629576,
+      "ml": 16,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)",
+        "Spell Resistance +30"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
     }
   }
 }

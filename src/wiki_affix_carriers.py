@@ -1173,6 +1173,36 @@ def passive_item_carrier(item, receipt, row):
     retained = dict(_PASSIVE_RETAINED)
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
+    revision = row["item_revision"]
+    forest_fortification = {
+        653714: (3, 10), 653715: (3, 10), 653716: (4, 25),
+        708481: (3, 10), 708482: (3, 10), 708484: (4, 25),
+    }.get(revision)
+    if forest_fortification:
+        rough, insight = forest_fortification
+        if row["lines"][1:] != [f"Rough Hide +{rough}", "Fortification +100%", f"Exceptional Fortification (+{insight}%)"]:
+            raise ValueError(f"{name}: changed fortification qualifier or position")
+        retained[f"Rough Hide +{rough}"] = ("Armor Class", "Primal Natural", str(rough))
+        ranked[f"Exceptional Fortification (+{insight}%)"] = ["Fortification", "Insight", insight]
+    if revision in (708310, 708309, 708308, 708300, 708298, 708297):
+        presence = "Ethereal" if row["ml"] <= 18 else "Ghostly"
+        ranked.update({label: [label, "Bool", 1] for label in ("Blurry", presence)})
+    if revision == 629576:
+        ranked["+5 Enhancement Bonus"] = ["Enhancement Bonus (Armor)", "Enhancement", 5]
+        retained["Construct Fortification (10%)"] = ("Fortification", "Insight", "10")
+    if revision == 718818:
+        retained["Legendary Conditioning +10%"] = ("False Life (%)", "Legendary", "10")
+    if revision in (708466, 632722):
+        ranked["Roar"] = ["Roar", "Bool", 1]
+    if revision in (671155, 671208):
+        rank = "IV" if revision == 671155 else "VI"
+        ranked[f"Heartseeker {rank}"] = ["Heartseeker", "Bool", 1]
+        if revision == 671208:
+            ranked["+12 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", 12]
+        if revision == 671155:
+            ranked["Phlebotomizing"] = ["Phlebotomizing", "Bool", 1]
+    if revision == 713098:
+        ranked["+5 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", 5]
     bow = row["type"] == "Long Bows"
     if bow:
         revision = row["item_revision"]
@@ -1269,7 +1299,7 @@ def passive_item_carrier(item, receipt, row):
     if name in ("Tattered Scrolls of the Broken One", "Legendary Storna's Pendant", "Storna's Pendant") and row.get("effect_revision") != 682735:
         raise ValueError(f"{name}: missing Sacred source")
     cloth_bonus = row["item_revision"] in (708653, 708657, 708661, 686684)
-    shadow = not cloth_bonus and row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
+    shadow = not cloth_bonus and row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row and revision != 629576
     if shadow:
         retained.update(shadow_retained_prefix(row, grants))
         rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
@@ -1401,6 +1431,15 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: duplicate passive item line")
         if category_row and printed == 0:
             continue
+        if revision == 629576 and printed == 0:
+            with SHARD.with_name("fixed_activated_effects.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            fields = ("catalog_name", "ml", "category", "slot", "item_revision", "effect", "printed", "uses_per_day", "position", "copies")
+            expected = [name, "16", "Docents", "Armor", "629576", "Nightshield clicky", "Nightshield", "1", "0", "1"]
+            if (line != "Nightshield — 1 Charges" or len(anchors) != 1
+                    or [anchors[0][k] for k in fields] != expected or any(a["name"] == expected[5] for a in tail)):
+                raise ValueError(f"{name}: changed Nightshield activation")
+            continue
         if shadow and printed == 0:
             if any(a["name"] == "Nightshield clicky" for a in tail):
                 raise ValueError(f"{name}: duplicate activation owner")
@@ -1482,6 +1521,17 @@ def passive_item_carrier(item, receipt, row):
             continue
         if shield and line == "Superior Stability":
             fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
+        if revision == 671208 and printed == 3:
+            with SHARD.with_name("fixed_destruction.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            fields = ("category", "ml", "effect", "catalog_name", "position", "copies")
+            if (line != "Improved Destruction" or len(anchors) != 1
+                    or [anchors[0][k] for k in fields] != ["Daggers", "28", line, name, "3", "1"]
+                    or any(a["name"] == line for a in tail)):
+                raise ValueError(f"{name}: changed Improved Destruction position")
+            continue
+        if revision == 671208 and line == "Greater Bleeding":
+            fixed = ("fixed_weapon_effect_labels", 671053, line, line, "Bool")
         if category_weapon and line in ("Disruption", "Greater Disruption Guard"):
             fixed = ("fixed_weapon_effect_labels", row["category_revision"], line, line, "Bool")
         if category_weapon and line in ("Rockslide", "Shockwave"):
@@ -1597,7 +1647,7 @@ def passive_item_carrier(item, receipt, row):
         # Shield receipts can print the same stat twice with distinct explicit bonus types.
         if pack and (stat, bonus) == ("Dodge", "Insight"):
             special_literal = f"Insightful Dodge +{value}%"
-        if shield or name == "Perfected Jidz-Tet'ka" or row["item_revision"] in _TYPED_ACCESSORY_REVISIONS:
+        if forest_fortification or shield or name == "Perfected Jidz-Tet'ka" or row["item_revision"] in _TYPED_ACCESSORY_REVISIONS:
             ambiguous = sum(g[:2] == [stat, bonus] for g in grants) != 1
             collision = any((a["name"], a.get("type")) == (stat, bonus) for a in tail)
         else:
