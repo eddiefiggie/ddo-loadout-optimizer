@@ -60,6 +60,7 @@ from src import affix_tooltip as affix_tooltip_mod
 from src import tier_rename as tier_rename_mod
 from src import absorption_split as absorption_split_mod
 from src import elemental_resistance_split as er_split_mod
+from src.wiki_affix_carriers import ordered_numeric_hosts
 from src import enchantment_split as enchantment_split_mod
 from src import umbrella as umbrella_mod
 from src import spell_focus as spell_focus_mod
@@ -1133,6 +1134,7 @@ def build() -> dict:
         raise SystemExit("elemental resistance snapshot guard failed:\n  " +
                          "\n  ".join(_er_guard["problems"]))
     _er_coverage = er_split_mod.apply(planner_records, _er_shard)
+    er_split_mod.apply_raid_armor_competence(planner_records, ordered_numeric_hosts())
 
     # U5 (#162) — stamp wiki-sourced material onto shields + body armor. The
     # gear-planner snapshot has no such field (its full item-field union is
