@@ -7,6 +7,9 @@ from urllib.parse import unquote
 
 
 def host_prefixes(directory, table="trinket"):
+    if table == "viktranium_weapon":
+        from src.viktranium_weapon_hosts import weapon_prefixes
+        return weapon_prefixes(directory)
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
         "hand": ("Hand items", 206372, "Gloves"),

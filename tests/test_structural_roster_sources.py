@@ -973,3 +973,27 @@ def test_eye_and_cloth_categories_bind_complete_prefix_to_each_host():
             raise AssertionError("incorrect Eye or Cloth crafting receipt accepted")
     held = {r["name"]: r.get("crafting") for r in raw if r["name"] in ("Tinker's Goggles", "Magewright's Spectacles")}
     assert held == {"Tinker's Goggles": ["Nearly Finished"], "Magewright's Spectacles": ["Nearly Finished"]}
+
+
+def test_viktranium_station_requires_exact_weapon_membership_and_complete_receipt():
+    from src.viktranium_weapon_hosts import weapon_prefixes
+    receipts = weapon_prefixes(Path(HM.SHARD_PATH).parent)
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    marker = "viktranium_weapon_prefix_source"
+    owners = [r for r in raw if marker in r]
+    assert len(receipts) == 123 and len(owners) == 105
+    assert all("crafting" not in r for r in owners)
+    assert sum(len(labels) for digest, labels in receipts.values()
+               if digest in {r[marker] for r in owners}) == 385
+    assert all(key[-1] == "Weapon" for key in receipts)
+    holds = [r for r in raw if r["name"] in {
+        "Legendary Cataclysmic Buckler", "Legendary Cataclysmic Large Shield",
+        "Legendary Cataclysmic Small Shield", "Legendary Cataclysmic Tower Shield"}]
+    assert len(holds) == 4 and all(marker not in r for r in holds)
+    for invalid in (dict(owners[0], crafting=[]), {**owners[0], marker: owners[1][marker]},
+                    {**holds[0], marker: owners[0][marker]}):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified or duplicate Viktranium prefix accepted")

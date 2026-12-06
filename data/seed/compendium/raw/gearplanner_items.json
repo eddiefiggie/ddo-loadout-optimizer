@@ -9518,33 +9518,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Bastard Sword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9a5416eef5ff557c2d4e6e46a92f35f81107c2f96a0b9788b4bf738b2ccdf235",
-        "affix_carrier_source": "numeric:098909583c74de21f46cf3e85769c70207226cae560316763a1136683d997d4e"
+        "affix_carrier_source": "numeric:098909583c74de21f46cf3e85769c70207226cae560316763a1136683d997d4e",
+        "viktranium_weapon_prefix_source": "c7cc92b3e49564291d8ad1ae2d317f55af33bd78cefb4735a41414fd53aec193"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Battle Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:730d47221e8a892d53de5e77d51a358a931d9dac6b99aca496e0dc7bb0a9b7f8",
-        "affix_carrier_source": "numeric:8323b3ee4d0e48eff16c9dd5d7984132e72b5c9a99661f286e860ea647eb575c"
+        "affix_carrier_source": "numeric:8323b3ee4d0e48eff16c9dd5d7984132e72b5c9a99661f286e860ea647eb575c",
+        "viktranium_weapon_prefix_source": "22dc26807ba21adf546cf77cd9f23acbbfe2cd3d420c4fa652e867a636301eee"
     },
     {
         "affixes": [],
@@ -9559,303 +9551,223 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Dagger",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2f502d87f20b1b7cb0afb26ac492203f7f03a4ddcc1811057e8a88739441b958",
-        "affix_carrier_source": "numeric:46bf0ad6e1e7551b8a0f3ca1d7ed2f7c3025baeb3c0a12e01f9fb51678c02dae"
+        "affix_carrier_source": "numeric:46bf0ad6e1e7551b8a0f3ca1d7ed2f7c3025baeb3c0a12e01f9fb51678c02dae",
+        "viktranium_weapon_prefix_source": "8aa3add073341f6dedc93327ea5c36968a8e586b631ac914798318e4f99c35e9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Dart",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7bca39a4ff167f0e54a404e0ba1451359570d0f2aa237e03c98f00abef8ee856",
-        "affix_carrier_source": "numeric:7088972f643f90d164621799287dbb4ebe9ea219ad06964eae15eea0aa88ed99"
+        "affix_carrier_source": "numeric:7088972f643f90d164621799287dbb4ebe9ea219ad06964eae15eea0aa88ed99",
+        "viktranium_weapon_prefix_source": "fa716142f80fe61a8898a8a6588b32b826b2b6992dcc87916563551c58512d92"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Dwarven Waraxe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2d2cd183bf68b9925964f64da145728e8f67bac84f2a6b6f1fe17a4519c24c11",
-        "affix_carrier_source": "numeric:9ce665ad56e2c648424cfc456c68bb9ec69ab727fcb184345e1479e34d44585f"
+        "affix_carrier_source": "numeric:9ce665ad56e2c648424cfc456c68bb9ec69ab727fcb184345e1479e34d44585f",
+        "viktranium_weapon_prefix_source": "b807f08ae67b282af969d0c5dd6996f91ee0db1ffdf1bfd9114427b8748cb1d5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Falchion",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2677626fa47a61f26914be4677a0bc39d935f1aa72027998b45c8e386f4ae025",
-        "affix_carrier_source": "numeric:53a4288bba5859bd4707c890fb66eab0af49fbcce292907f530417fc53eceaa1"
+        "affix_carrier_source": "numeric:53a4288bba5859bd4707c890fb66eab0af49fbcce292907f530417fc53eceaa1",
+        "viktranium_weapon_prefix_source": "dc7c1f8b7fd67c68e0eec4cd5955bfaaba632dd8b91c935be423924d8e41ba7f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Great Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ba7223d5896b823b15823011227082d3026adc5632b29fd04233becba0bec525",
-        "affix_carrier_source": "numeric:545af0a69a7a78f165e4eda487c409b42e7131ba10c7213b21c232e15ed7aae9"
+        "affix_carrier_source": "numeric:545af0a69a7a78f165e4eda487c409b42e7131ba10c7213b21c232e15ed7aae9",
+        "viktranium_weapon_prefix_source": "67b07a6898bbc0342dac89d9a4e93dc9c5c1609c0a6f2c480d0f0e5355bf64b0"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Greataxe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d29c57a6725520783ad9eaae80c7d16ccd2fc12168020ef176fd1ff29e159617",
-        "affix_carrier_source": "numeric:b23dbd76a489ecb2277671455120718b355fa7344f9653ec686df14c26a941dc"
+        "affix_carrier_source": "numeric:b23dbd76a489ecb2277671455120718b355fa7344f9653ec686df14c26a941dc",
+        "viktranium_weapon_prefix_source": "43ad0011d70d91a4887be14502f0216c08be911b511b1fd4795ff7309eca2df9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Greatclub",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8b477cba31abda131b7d26e7ad5c4e30e5db34ac0755c3ac5d50268c47fc18b1",
-        "affix_carrier_source": "numeric:b60a959a671db6ef596b85c11b1c41ad02226ca6157e9ecfb445a5a8c3922890"
+        "affix_carrier_source": "numeric:b60a959a671db6ef596b85c11b1c41ad02226ca6157e9ecfb445a5a8c3922890",
+        "viktranium_weapon_prefix_source": "3fa23d1b7f10cd82c28d91b2282e2396eb8905ccf94c711ef66965f9687fc5d6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Greatsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c8235d5f8efef569f00753e5c2baa10515a0c3568c1d60a4fc957dcccf9faf0a",
-        "affix_carrier_source": "numeric:48f1b816abec0303a0cf1865cdaece843c97370fc3ccd73a40c0c591132e8892"
+        "affix_carrier_source": "numeric:48f1b816abec0303a0cf1865cdaece843c97370fc3ccd73a40c0c591132e8892",
+        "viktranium_weapon_prefix_source": "bf8fe5a320c87b3dfc27e4cff150ae72a47dfad13d611bd0ca8baa8e1e4cff3a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Hand Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c10f413f6b052e3041e869928e61176a66b8fbe5732e087552bcaeec95b8400c",
-        "affix_carrier_source": "numeric:37216bbc69ead483775ea47fce1c3c10b2045ddfdd7473eb20110e12e9b8dd00"
+        "affix_carrier_source": "numeric:37216bbc69ead483775ea47fce1c3c10b2045ddfdd7473eb20110e12e9b8dd00",
+        "viktranium_weapon_prefix_source": "4223f60624b60aa6ff0369925609c7264b8eca7ddb08f35047894c19766e95f1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Handwraps",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:59a46c5d6309b0567fc9fb3cf86d608fe531a0c0f6d35be1fb0b4da8f38bb4dd",
-        "affix_carrier_source": "numeric:32026ac9142c2dd7ef59cf5875941c64de5fd3427f152c4c1f07863a8c96614d"
+        "affix_carrier_source": "numeric:32026ac9142c2dd7ef59cf5875941c64de5fd3427f152c4c1f07863a8c96614d",
+        "viktranium_weapon_prefix_source": "7f090bb9d312cf35ec1c4f0618c36a4c0d12189e5c29f9b993a1e8e4676368cd"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Heavy Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e75dd509952dfd2c7ad5cdd664ee803347e0981665f478bf96135795c2ab8b15",
-        "affix_carrier_source": "numeric:1f05073785bb5ac11deda18cb6b9df0c5c24cd71e656004103ca3b8ad81fa61a"
+        "affix_carrier_source": "numeric:1f05073785bb5ac11deda18cb6b9df0c5c24cd71e656004103ca3b8ad81fa61a",
+        "viktranium_weapon_prefix_source": "08c10dde93aa822558352fd7b259ada84d355ba5609017b687b60fe90315f062"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Heavy Mace",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a84f76a7d23db95a0b703f5cc709fc20b49ab35222de1e9032a7409a79993c77",
-        "affix_carrier_source": "numeric:8a1dd4dc8aab9bbd1db1849953a750d057357f8db99f6c988a44beddd0c34ea0"
+        "affix_carrier_source": "numeric:8a1dd4dc8aab9bbd1db1849953a750d057357f8db99f6c988a44beddd0c34ea0",
+        "viktranium_weapon_prefix_source": "7c9e9777c60f72ba3c0f848dd7f473a4de1ab72a3f29ce560c833383c1e90d51"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Heavy Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3fd77a6348adb5fb4748fc59f1391ccb2f1b5a3c92d28655d601d50b4f611592",
-        "affix_carrier_source": "numeric:29d54d793273874afa9a9df8e134e307e47e36ed92c27e3ee199693a928a7396"
+        "affix_carrier_source": "numeric:29d54d793273874afa9a9df8e134e307e47e36ed92c27e3ee199693a928a7396",
+        "viktranium_weapon_prefix_source": "8fb46429ccff14c4d223381d47c360cde090880510400b6f02d74ed6e28e05dd"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Kama",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e518b1f92aeb42406c9ab8aa5c30b7b6f51b0388a1799580c38b2ea3fdff8cc8",
-        "affix_carrier_source": "numeric:9cb3b702ccdc7eadb7127a7836b1e8a7a79500ecafecf19b125abf2e62bfe19d"
+        "affix_carrier_source": "numeric:9cb3b702ccdc7eadb7127a7836b1e8a7a79500ecafecf19b125abf2e62bfe19d",
+        "viktranium_weapon_prefix_source": "5087339f84bf1bc529aa817b2d18fa030cb0312ff304ce76000b07e38ab7d288"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Khopesh",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6e43a7425a48821898dbf70fdd708de9af7c13db5b630ec8d49b726d4d1e6a63",
-        "affix_carrier_source": "numeric:55b5efe3c07b4453f0bc8916ab907a295a74de81d9137d890683ad2bf3dccee3"
+        "affix_carrier_source": "numeric:55b5efe3c07b4453f0bc8916ab907a295a74de81d9137d890683ad2bf3dccee3",
+        "viktranium_weapon_prefix_source": "119405d0aefdcf781d9b736145d9ef3525b0ec8c99de2b202795da0a3cbd61b4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Kukri",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b0ee49379ce2577c2e3435319ab9b1cfad385be09ceb707d5f49c40acab81991",
-        "affix_carrier_source": "numeric:dfc8e26e8eb4a21abe8b942b566783de2ce8b983ae50ec42d4d9480ac549d280"
+        "affix_carrier_source": "numeric:dfc8e26e8eb4a21abe8b942b566783de2ce8b983ae50ec42d4d9480ac549d280",
+        "viktranium_weapon_prefix_source": "6dde719afa47896744ff3af95e0030cbfcfc36a3baf0de2972d8bb13363ac475"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Light Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:758817b435da6ca08797a0bded464e91ab3065bfd38b9d6179a9b6da468af7a0",
-        "affix_carrier_source": "numeric:ade75ddd13182b4ecfa26210db759b085c9aea9fc8aa8c40bc190c9c835eda75"
+        "affix_carrier_source": "numeric:ade75ddd13182b4ecfa26210db759b085c9aea9fc8aa8c40bc190c9c835eda75",
+        "viktranium_weapon_prefix_source": "175a5c306b44a40a035600c6413d2aec99277cca09115a739537401acb2ae22e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Light Hammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8ae40cf94a1c00f7fd794f822f474de9effca09cb273a96fb5ad2cc5637f78a0",
-        "affix_carrier_source": "numeric:f64a36d52e03399259879f44be755d73b4a169a0f280bcf722a1dc2acce5da72"
+        "affix_carrier_source": "numeric:f64a36d52e03399259879f44be755d73b4a169a0f280bcf722a1dc2acce5da72",
+        "viktranium_weapon_prefix_source": "184e5035deebfa368ec684324ffbc600ab4a1e3063b47c15e1bba16e60a25eff"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Light Mace",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a762f34a05bf18ed25813bfcee2e010a1300d90aae3daca107de0ff35b5c08e0",
-        "affix_carrier_source": "numeric:e1c841a5261016d9d48da95bec04cdaf17da9d62123cab6720788ad16ea56b45"
+        "affix_carrier_source": "numeric:e1c841a5261016d9d48da95bec04cdaf17da9d62123cab6720788ad16ea56b45",
+        "viktranium_weapon_prefix_source": "3edf133fc96ce472a47f20a3be3ca9f054e4c3eb197412fc328422b3edf6243b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Light Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c9713555bd912fddee23ecac2da5bd2ae14881ec603e6a2535a3c2933154c1b2",
-        "affix_carrier_source": "numeric:669d985869c7ca5f277b555a01e799005cfa4c3d0649b5fc1f0ec6546131325b"
+        "affix_carrier_source": "numeric:669d985869c7ca5f277b555a01e799005cfa4c3d0649b5fc1f0ec6546131325b",
+        "viktranium_weapon_prefix_source": "237c12199659d33cc90d4674de9b3e111651d0b244dbb87d1c9fdd7960c932e8"
     },
     {
         "affixes": [],
@@ -9881,48 +9793,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Longsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a090cdeba27443dc627d2acebc4a131b673ff2e70705f593b69cd6ff6e9492cf",
-        "affix_carrier_source": "numeric:e59734076d33b97217a0dcc2afa858dc410e06a6257b2399bfc97ec086c5d974"
+        "affix_carrier_source": "numeric:e59734076d33b97217a0dcc2afa858dc410e06a6257b2399bfc97ec086c5d974",
+        "viktranium_weapon_prefix_source": "bcd67973008f959ed82f99916a31b57d67844bc224242ce2aa9a973e9eed4ab0"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Maul",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1f877fe563ee01c3eb2797d5c4c85ae28c485ebbaa340cae084246a7b096bb54",
-        "affix_carrier_source": "numeric:f0795bfbfc14f8e4ea3cce7735f515baddcba8af30f98c22158fe0f00b3a5d64"
+        "affix_carrier_source": "numeric:f0795bfbfc14f8e4ea3cce7735f515baddcba8af30f98c22158fe0f00b3a5d64",
+        "viktranium_weapon_prefix_source": "d93a4db635512fe65325c006e1544a04d5ee9b70a4911cdf567841c4b85dbe31"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Morningstar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b8dc6eb4ef6119e93a6b8c0721fb13ca61f3d345a51393be99c6cd9c9a43f683",
-        "affix_carrier_source": "numeric:504c1e77bf77ddad30351232f5995e9da5a1a7ae44b3af3e19a64aa31a91efc6"
+        "affix_carrier_source": "numeric:504c1e77bf77ddad30351232f5995e9da5a1a7ae44b3af3e19a64aa31a91efc6",
+        "viktranium_weapon_prefix_source": "4653caa057ce9b99de9432c18e204df536f1d9af530258b7974f34d297c7868e"
     },
     {
         "affixes": [],
@@ -9937,48 +9837,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Rapier",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b6ba85474c1c7ea2a4bd822aac41ca24f2c54ec27d9d06df947201df8623053c",
-        "affix_carrier_source": "numeric:a8991f27b199e74ba014a75bb9594e588172953a2f18bfa48d0a1e01679a482f"
+        "affix_carrier_source": "numeric:a8991f27b199e74ba014a75bb9594e588172953a2f18bfa48d0a1e01679a482f",
+        "viktranium_weapon_prefix_source": "8cea6887e1c82bad6bca58b6e9a409ca2730a9652072dc654ba375ea05b53f66"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Repeating Heavy Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:38b2632dd11badc7947af153458a7459cd426714b08ea7c3898a1590a282fe85",
-        "affix_carrier_source": "numeric:d70b645c80f1a94fc697e4bc27af4d2d2e5fa399bf8143c1384094a29a5d50a9"
+        "affix_carrier_source": "numeric:d70b645c80f1a94fc697e4bc27af4d2d2e5fa399bf8143c1384094a29a5d50a9",
+        "viktranium_weapon_prefix_source": "642bd532285a62b217d8753cd150fb20d75d692d8176b8af0682c7e20dba41a1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Repeating Light Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5fcee05ab6fc7a78072c33ceca897272b346d11d3cd533940d0868409bce923a",
-        "affix_carrier_source": "numeric:4297bfa587d249380ac1ff7398190c5cca568e0051ae47be10118b8ee103320f"
+        "affix_carrier_source": "numeric:4297bfa587d249380ac1ff7398190c5cca568e0051ae47be10118b8ee103320f",
+        "viktranium_weapon_prefix_source": "ad13d1af529184f7f37abd31f6f9e589855da882b6f46b8c007eff7c7d2ac139"
     },
     {
         "affixes": [],
@@ -10004,18 +9892,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Shortbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7886f3aead13ca4ea5e986b03dcc0d52b5d6bdabbfb907dab39248bdd385c6d3",
-        "affix_carrier_source": "numeric:e15a258f07f7596ed65f5a2bc8aaca6322c97575582ce072678aa349e79150ee"
+        "affix_carrier_source": "numeric:e15a258f07f7596ed65f5a2bc8aaca6322c97575582ce072678aa349e79150ee",
+        "viktranium_weapon_prefix_source": "5a5c39ff27b1eb82c5e7757fefe394543e3d67d8c6580a339fd21c48eb03ce59"
     },
     {
         "affixes": [],
@@ -10030,93 +9914,69 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Shuriken",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:101a7145689581beeb8a5d3c263ffcc4ed4135dac3b671ca1b8cfc685f368598",
-        "affix_carrier_source": "numeric:4f02a65961d25277b03233169255fb973b26ff45e13b8b9b08f4cd2e2496d6f0"
+        "affix_carrier_source": "numeric:4f02a65961d25277b03233169255fb973b26ff45e13b8b9b08f4cd2e2496d6f0",
+        "viktranium_weapon_prefix_source": "a9953054fc3b61d5b1a22f9662695980904356601288e3e92e0548094c5f565c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Sickle",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dcca38c5180e002ac765e2c844ba65696fc505ef21f95f6fc07c1edcd39e58e9",
-        "affix_carrier_source": "numeric:602094af37848ac666498db2df6649c27a5dbda0e521196a7789e8d4612edda8"
+        "affix_carrier_source": "numeric:602094af37848ac666498db2df6649c27a5dbda0e521196a7789e8d4612edda8",
+        "viktranium_weapon_prefix_source": "80216727a9084b4c3fcae5cf8ab6ce9cd075b9be5eefe9f8eef800ccaea19d43"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Throwing Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1354a97286241324adc6f29a76d30800c1533e96521992943117d6ffd8befda1",
-        "affix_carrier_source": "numeric:4c75aee3929ca3e505b6422d531e26d2b3c906d0b367c4ca1abdf7fdc09d283f"
+        "affix_carrier_source": "numeric:4c75aee3929ca3e505b6422d531e26d2b3c906d0b367c4ca1abdf7fdc09d283f",
+        "viktranium_weapon_prefix_source": "51a84c91978c6023b3c2c44bc5186b99784a19f34eee97f2431b513686eb7cc7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Throwing Dagger",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0a114bd2d9257aa44129ac3cf1c1d15cff83c4e0ddb751530b64589d42281d49",
-        "affix_carrier_source": "numeric:672ddfdbb0761ec9415fa2dce2b12e4349354b072d1a8e6e122697d05e2f3cb2"
+        "affix_carrier_source": "numeric:672ddfdbb0761ec9415fa2dce2b12e4349354b072d1a8e6e122697d05e2f3cb2",
+        "viktranium_weapon_prefix_source": "7b75a47a1e73c3a9867f44179db018cd6320ee12b2e3da7fad3773da3e6bea35"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Throwing Hammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7ecd237391417578f9874010cf54739121240983879bbb30c016aa9bf7f78f30",
-        "affix_carrier_source": "numeric:fd7ec2b960342b3ea2c31e68e473016f5ce28bda4eddb080c7747956cad2321d"
+        "affix_carrier_source": "numeric:fd7ec2b960342b3ea2c31e68e473016f5ce28bda4eddb080c7747956cad2321d",
+        "viktranium_weapon_prefix_source": "2dd914a89777d9c9520fa817478b5b52793a137ec8a3e607fcd56b2a3a3188b4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Warhammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dc359c98554a9f2965c1e1fd699f58be46e2c7597caaf979cdccebb62191c676",
-        "affix_carrier_source": "numeric:8be1a26271c4f4e761270d8c6dc629da11bf7467eb910025477520abd0219969"
+        "affix_carrier_source": "numeric:8be1a26271c4f4e761270d8c6dc629da11bf7467eb910025477520abd0219969",
+        "viktranium_weapon_prefix_source": "577a8269c14921005c64afb9ba2764cfd9d97e21c8f722cf5a952e726ffd9e8c"
     },
     {
         "affixes": [],
@@ -50196,35 +50056,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Bastard Sword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3812b4e227f85d204dc4d572014b35f1dda6309d44e986c6c7a5eb05330b0484",
-        "affix_carrier_source": "numeric:675ec57d55438b21ffb4e3c5b5dd0a2e8571900ddaea45cc313d8b7803727aa0"
+        "affix_carrier_source": "numeric:675ec57d55438b21ffb4e3c5b5dd0a2e8571900ddaea45cc313d8b7803727aa0",
+        "viktranium_weapon_prefix_source": "699a07c59884a3e2863cdc0a1bf829fcffddbc1f9afeed86ea872c4f72421bb9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Battle Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:21599dce92ff8790270cff74721c067eb05f6493d8f0d8fac0c6ab233d84523c",
-        "affix_carrier_source": "numeric:a617de00dcfaea4756b82959cc1d86bd0ac6267d48b148c2c4aa4f6b08de1135"
+        "affix_carrier_source": "numeric:a617de00dcfaea4756b82959cc1d86bd0ac6267d48b148c2c4aa4f6b08de1135",
+        "viktranium_weapon_prefix_source": "886db240f344ff255694302c6b02c24238071cf5159de8694d04f4f3b00e5f7f"
     },
     {
         "affixes": [],
@@ -50239,323 +50089,223 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Dagger",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0dc1a22c7f05a204a3183bbbc1513203ab80bf28cfb5609ac0183da19d3e147e",
-        "affix_carrier_source": "numeric:1d709bfc9271bacc98a2fcc6664cdf492e2b468c91e0c9dc45def1d6159dbd4d"
+        "affix_carrier_source": "numeric:1d709bfc9271bacc98a2fcc6664cdf492e2b468c91e0c9dc45def1d6159dbd4d",
+        "viktranium_weapon_prefix_source": "9c3c833b705d99c739b6d83f4cc216aab75a06dcbe3603187128f7395144859b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Dart",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:844a5892bd18de6ce0087cdf1236aaca6e89c2cd0d886a909afec1f17657aa84",
-        "affix_carrier_source": "numeric:0e1cc6639f0ad0286ffc91d304e6045dda1fe47691a4284b503b208be874aa9c"
+        "affix_carrier_source": "numeric:0e1cc6639f0ad0286ffc91d304e6045dda1fe47691a4284b503b208be874aa9c",
+        "viktranium_weapon_prefix_source": "ac60f4bad88045b1683b2d5846ee0b72bf09e0c079a4cf2a4f8e4d064d89d646"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Dwarven Waraxe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5a05175d48d20285d0578c658a16572cb66c34017f786143a5bd25491558f0dd",
-        "affix_carrier_source": "numeric:b5a2714a12156933d2ab3279b36aa604d2169f53b44ab59f6a0cd8d98bf31b9d"
+        "affix_carrier_source": "numeric:b5a2714a12156933d2ab3279b36aa604d2169f53b44ab59f6a0cd8d98bf31b9d",
+        "viktranium_weapon_prefix_source": "0691318009a480e501a09288f1a7fb4d131d26de65a80aae5d2ecd68e42608a5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Falchion",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:27d09b0e96f9d0224770e723999ce82ec4542e835d7b2739a70e392f675f2ceb",
-        "affix_carrier_source": "numeric:0ee5ead81fb1509e63f6505f925f56bcee7787527cf6f0c610a56a113104736d"
+        "affix_carrier_source": "numeric:0ee5ead81fb1509e63f6505f925f56bcee7787527cf6f0c610a56a113104736d",
+        "viktranium_weapon_prefix_source": "08f81bbf452618c52d3be05b818b408ac72a1042384bd0fde1cb99271980c0ed"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Great Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9fc967a79d9a2c9846f49c29de8fad4bd7e58bc2f9c1b744f268e3ebc2c9d67d",
-        "affix_carrier_source": "numeric:2a0647f125a598554ed9d900aa1340d401ade5733ffaa68dbd93b66291b0b4c8"
+        "affix_carrier_source": "numeric:2a0647f125a598554ed9d900aa1340d401ade5733ffaa68dbd93b66291b0b4c8",
+        "viktranium_weapon_prefix_source": "10f54171fb07b617c781011bab89ca206d5ee7d39435f7a38dfb21d575a1df3e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Greataxe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:049d8500c1feeed459f79d85a2b3dc86dcb552d03eef08aec46ccc9a1553458b",
-        "affix_carrier_source": "numeric:5eb3b5dcac0204c66c1e74b8450a5930fe7371e91722f9bbaf1bfc454fb03c82"
+        "affix_carrier_source": "numeric:5eb3b5dcac0204c66c1e74b8450a5930fe7371e91722f9bbaf1bfc454fb03c82",
+        "viktranium_weapon_prefix_source": "d24838e71195d7ece67a4e03f8f11c9837637f4ec3dc20dc0e87a713fcf6e8d1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Greatclub",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:97235c988d041d3c44a139f3d875931ef2c0725e2bef7bdfda9ca7ab57c4d9ed",
-        "affix_carrier_source": "numeric:77a6ca4d53ef16193c9687311d204096a37b2f5e7498fcce61872fd0c7836336"
+        "affix_carrier_source": "numeric:77a6ca4d53ef16193c9687311d204096a37b2f5e7498fcce61872fd0c7836336",
+        "viktranium_weapon_prefix_source": "8162abf5118e2d80da4f0b941ef8a4c2dddd736b0f3ad2bde13afe26f94bd5f2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Greatsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5657599e5f58cc6c28d3b8e9de216b024ea3927ea646f60d30ad6108e0404855",
-        "affix_carrier_source": "numeric:e67c051a14117604f1c86171c5443f7c0413e7e5519186770b78f5783b4b96b7"
+        "affix_carrier_source": "numeric:e67c051a14117604f1c86171c5443f7c0413e7e5519186770b78f5783b4b96b7",
+        "viktranium_weapon_prefix_source": "2d0015f2cd1bce301b9a0827fe9205eec704058e0ca5477aa4d13f3c48a0156f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Hand Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c004061b797e24c7875b58afd23b67df34367578c6eb18d6c1fd5311c476aada",
-        "affix_carrier_source": "numeric:da30ff1d9d00235b36a75d506c5d5043cbf0d55dc23ffa164252e7808efa197a"
+        "affix_carrier_source": "numeric:da30ff1d9d00235b36a75d506c5d5043cbf0d55dc23ffa164252e7808efa197a",
+        "viktranium_weapon_prefix_source": "6e60830642b77ba8c6f24c0fe92991d4d3a1e0effa132a374ac541ea13892c4f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Handwraps",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2dd4e3534707ebb404c158b4cf5a3f7f72a041868f6ba0b2446ab0e5e68fb611",
-        "affix_carrier_source": "numeric:be256cf27891d2bdbbf96f59e9827ed353951c6caa833c596a6054c4431e296c"
+        "affix_carrier_source": "numeric:be256cf27891d2bdbbf96f59e9827ed353951c6caa833c596a6054c4431e296c",
+        "viktranium_weapon_prefix_source": "5ff1b10e078679564a003254776aee98084cfc45570dc4ec94b1fe49f8ecd5d6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Heavy Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:59280cff8a1719dfe5dfdfc7b32a10134bf6680fa03cb5f8865559628ddd2ac3",
-        "affix_carrier_source": "numeric:940aaee5e7b692cb6d6febed36e79b0f68f43bf1ac50f3c23dee5ddc97f74abf"
+        "affix_carrier_source": "numeric:940aaee5e7b692cb6d6febed36e79b0f68f43bf1ac50f3c23dee5ddc97f74abf",
+        "viktranium_weapon_prefix_source": "2f9224a423989f9f5d19df11d52c5a1e173be5261b61965e947b3d1e9c375416"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Heavy Mace",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a8cc8fecf491cabe4f82ddc837ae1abc4ab4c80b6240f2de2a1048ba1ef889a0",
-        "affix_carrier_source": "numeric:fac7b05e3c301c5075861ecd76e6a1592e95cd28514bc53ebcd8c934e031ed5b"
+        "affix_carrier_source": "numeric:fac7b05e3c301c5075861ecd76e6a1592e95cd28514bc53ebcd8c934e031ed5b",
+        "viktranium_weapon_prefix_source": "0a73acebeac0b7abfded3c17c934ba3447380ca38dc75ad9413f1017bfa9854a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Heavy Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2faf6bf5b0711fec6fae59e2e45912f1f655df6fa3cbe5c9148a50458799869e",
-        "affix_carrier_source": "numeric:76f03b717f9d2a67dcc9f458b1ce4927187464febd8c1aff1c9b2288a8047d13"
+        "affix_carrier_source": "numeric:76f03b717f9d2a67dcc9f458b1ce4927187464febd8c1aff1c9b2288a8047d13",
+        "viktranium_weapon_prefix_source": "0288996c3b1174fc69d0e635fcc2f383b0ea472465437374e09b3413e02da3e1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Kama",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f99cb0844b2d3f709dfbc75850c527fbfcf817eaeafe20508c9ac12cb46c94b0",
-        "affix_carrier_source": "numeric:844011fa400ee79c26f24853408f229678802b1a5accefe9613d50a5517f2924"
+        "affix_carrier_source": "numeric:844011fa400ee79c26f24853408f229678802b1a5accefe9613d50a5517f2924",
+        "viktranium_weapon_prefix_source": "69eb9709ca13ed282c2ae664dbe13c9f81fe3e616dd6eb49104f4ebe59c36cea"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Khopesh",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:07e4bb70e80eb75422d110c0f212924142e69e6106d0a99d6f49481193908c76",
-        "affix_carrier_source": "numeric:319f4bdb0af8ca22a67ff341567b6139ce51d49521a921efa0a30eafa8e133d2"
+        "affix_carrier_source": "numeric:319f4bdb0af8ca22a67ff341567b6139ce51d49521a921efa0a30eafa8e133d2",
+        "viktranium_weapon_prefix_source": "1d94897db11954ac090628400f1fa1487d8714807006af57da1efeb89c6464ee"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Kukri",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0545c342fecdd5dc7f543dfc335f2b2c5e8629f75ddda47ce4112278d4231dd1",
-        "affix_carrier_source": "numeric:8af13379029d119511615b452559e0b8b8603fac6a0303a6dd5f63e70ecc28ff"
+        "affix_carrier_source": "numeric:8af13379029d119511615b452559e0b8b8603fac6a0303a6dd5f63e70ecc28ff",
+        "viktranium_weapon_prefix_source": "0af3c8ffec69dce968fb84b5b0b42225578e85e68644cb204c763585d876f7dd"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Light Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:17888e8a40fd00a534b58b4a669ee1e9588eb64f2496c1bef5180e725e18d62d",
-        "affix_carrier_source": "numeric:c99c246759959f0e9fca32a2d42d1248efd55ffa086ec1adaec1d7e6af9b7dee"
+        "affix_carrier_source": "numeric:c99c246759959f0e9fca32a2d42d1248efd55ffa086ec1adaec1d7e6af9b7dee",
+        "viktranium_weapon_prefix_source": "577d7747994fb88d775e112a180af163042e07282817b7b828eff1a3dd0c52d1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Light Hammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b0447a725a0da8b41493d18a61bba7734b4cd114e9ab247952eded2dad5720be",
-        "affix_carrier_source": "numeric:00dc854c32a658fbc9dcaed209d74dbbc15776a8d3e6ac190e10bae17f3f01c1"
+        "affix_carrier_source": "numeric:00dc854c32a658fbc9dcaed209d74dbbc15776a8d3e6ac190e10bae17f3f01c1",
+        "viktranium_weapon_prefix_source": "879c7bb2e1d31dafbd56fb4e0cf7165e99eb77e91f83787324f41dba7419b25d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Light Mace",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4d00b60c1304517d3dd73bc10c9f4d9c9b622ef1504026393c566e6cdf5b21db",
-        "affix_carrier_source": "numeric:4d846f637e4aff5fcac1f899c5a38c8096bf954a8e877d08ab9725ef040923f3"
+        "affix_carrier_source": "numeric:4d846f637e4aff5fcac1f899c5a38c8096bf954a8e877d08ab9725ef040923f3",
+        "viktranium_weapon_prefix_source": "a28a1a9338d8a3778f6b75f1f69d0e1890edcc9d460f0c67249a87217b9d036c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Light Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d88ea80bebfe3b5a9919545ac32d98bd7c9ef5ed1653d6c2df88f43e03903a7f",
-        "affix_carrier_source": "numeric:69d89355184e8228154a13c8a64c9c027f61b31071c248f6f850d06564db1527"
+        "affix_carrier_source": "numeric:69d89355184e8228154a13c8a64c9c027f61b31071c248f6f850d06564db1527",
+        "viktranium_weapon_prefix_source": "d578f2bcceff27bf46e4a392f14a37f5944d76623a1b0ad28ba44f3e10df1cfb"
     },
     {
         "affixes": [],
@@ -50581,51 +50331,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Longsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:295ee4fb98b9c909213c9c82f574a5a2db47bbf393ce16156904948ae9ec7738",
-        "affix_carrier_source": "numeric:b0a366bcdbf04a0de5ab426cfa4d9a92bb561d21f16d0d9e76ea2c9da4a9101d"
+        "affix_carrier_source": "numeric:b0a366bcdbf04a0de5ab426cfa4d9a92bb561d21f16d0d9e76ea2c9da4a9101d",
+        "viktranium_weapon_prefix_source": "6efccc4877cf5d926ed6cd27c634e34a23b9026db589cb6d870b210049501d85"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Maul",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eb9941fdadb076a51a16d77d8434dd41de061fc9a74a05d2af151413058c8b6c",
-        "affix_carrier_source": "numeric:d1cbe2f4bec6cb46fa3ccf11d60bec9bd90eb4612c059ae6233cdb43b79a5675"
+        "affix_carrier_source": "numeric:d1cbe2f4bec6cb46fa3ccf11d60bec9bd90eb4612c059ae6233cdb43b79a5675",
+        "viktranium_weapon_prefix_source": "668adc8d1fae96d8c9fd5d7d0a772f4a9169c63e173aa9fffb127ee9c844bf3b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Morningstar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7564832af353d1c6d58f612759d2933b8b26ef16390767cc4b4bae0d516c5f78",
-        "affix_carrier_source": "numeric:8c4256cca6b2cf614508f33777eb360da9b6a9cd65fbdb33940522ccdd44dbd9"
+        "affix_carrier_source": "numeric:8c4256cca6b2cf614508f33777eb360da9b6a9cd65fbdb33940522ccdd44dbd9",
+        "viktranium_weapon_prefix_source": "1350a57a40cbbc4f81201157dec9946689dff94421635fa9357250772701c791"
     },
     {
         "affixes": [],
@@ -50640,51 +50375,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Rapier",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:85fb7a8d7c9b96a97076bec60ca63069d4098c7f4759a3dbb996269b8d97ed93",
-        "affix_carrier_source": "numeric:62d73153ee82aac3db980e54d4ef4e5e8b3e2d3c34504f4455623995f7593a07"
+        "affix_carrier_source": "numeric:62d73153ee82aac3db980e54d4ef4e5e8b3e2d3c34504f4455623995f7593a07",
+        "viktranium_weapon_prefix_source": "e3f55ee78fa1ce133b0ac9145db21a3a91e9d2f9373d30edcffa0a6fdd01a6f2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Repeating Heavy Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:189839d7fd206b352c5298d939fa3bc3e9841aefd815100b466effc84e9afca7",
-        "affix_carrier_source": "numeric:a9173b3b06be78c4d0489366a0ed4f8d63b75a04298259c123ff0d578416883f"
+        "affix_carrier_source": "numeric:a9173b3b06be78c4d0489366a0ed4f8d63b75a04298259c123ff0d578416883f",
+        "viktranium_weapon_prefix_source": "8001f156220292ccdf7710122e586c1843ea1d08d5105ed63fe5e220c900a1de"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Repeating Light Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e8a69c1b193964339373721c24322627af3dd3d7e3648673c71531ffea407770",
-        "affix_carrier_source": "numeric:1b7b4716c776f634cde1907915eb3304059c3b1f1254d09c12cff368075fa366"
+        "affix_carrier_source": "numeric:1b7b4716c776f634cde1907915eb3304059c3b1f1254d09c12cff368075fa366",
+        "viktranium_weapon_prefix_source": "539c3731e46045911ffc3f29a5cecaf2c5bdc466429e4dad060fec85b070da0e"
     },
     {
         "affixes": [],
@@ -50710,19 +50430,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Shortbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:92deaa171ea00c9f838ef9e5ae68e6c414f7bbba6fc533e7483b542888cd7d6e",
-        "affix_carrier_source": "numeric:017cdfcad7795086d8b00c35c1d1a8764f79510f5832f060a013fa344960e657"
+        "affix_carrier_source": "numeric:017cdfcad7795086d8b00c35c1d1a8764f79510f5832f060a013fa344960e657",
+        "viktranium_weapon_prefix_source": "9cd0ee49bd3d03907340f5124c9b2d4aa736aeecb15e1a63d950314f950eb517"
     },
     {
         "affixes": [],
@@ -50737,99 +50452,69 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Shuriken",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2b9d907e8c8c257a212a3d44df04b85ecc5a5eb24ec6831437ba0477c23b1090",
-        "affix_carrier_source": "numeric:754d18e1a57afb2dd1a82b7442f0bb2ff2fc4a395c301e6d709e8ff82090bcd1"
+        "affix_carrier_source": "numeric:754d18e1a57afb2dd1a82b7442f0bb2ff2fc4a395c301e6d709e8ff82090bcd1",
+        "viktranium_weapon_prefix_source": "3262da7fd5fd965d3d5357d5dc12d7f358a531c8c4d47be7685fdbd565941024"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Sickle",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4277a7976994d7b9dce29ab17f5baf4d9c607d83b69a455af50e0bb0a098b62c",
-        "affix_carrier_source": "numeric:0257afb0e8aeb1bcaf32a19b11d609414106e6dbda41263ef79385c9f2454a70"
+        "affix_carrier_source": "numeric:0257afb0e8aeb1bcaf32a19b11d609414106e6dbda41263ef79385c9f2454a70",
+        "viktranium_weapon_prefix_source": "d5a27e0dba51f3dec6f815f29773fcc2e04646b7a3434824ea75dc5a487fd9b4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Throwing Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ef3c39dc5caa7503c1b5c76a05f0dbd4ffbd9bbdd973a18b83548769c47da502",
-        "affix_carrier_source": "numeric:803d333a9a3c5d58136e18c5b87f7273e5397859487b18c4ec6f2ce21f0c5eda"
+        "affix_carrier_source": "numeric:803d333a9a3c5d58136e18c5b87f7273e5397859487b18c4ec6f2ce21f0c5eda",
+        "viktranium_weapon_prefix_source": "11645090c5ce37a5b657d729c90a8f74bfd5cf7af178ab1ef458a5a70da918bb"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Throwing Dagger",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9d90412b0461b0428e0fdf3af544f9b3fc659a446726433e537473680404489e",
-        "affix_carrier_source": "numeric:2a3ae6f6eda54b2b2f59788555162967eab1f20f1a6e90346babdedd8de17df2"
+        "affix_carrier_source": "numeric:2a3ae6f6eda54b2b2f59788555162967eab1f20f1a6e90346babdedd8de17df2",
+        "viktranium_weapon_prefix_source": "6e27b66413e051a17c9352f00ae7ceee07b8d854fa2e768ac164676db2aa6a44"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Throwing Hammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0a4a3bdef00f7e86b6095a504661062faf2aa9425860a3335ace790a31e5872f",
-        "affix_carrier_source": "numeric:87818754a45471cd17ceeafefabe6a89ef59e5ea0e2b4eab1cf136a8c6e1fde6"
+        "affix_carrier_source": "numeric:87818754a45471cd17ceeafefabe6a89ef59e5ea0e2b4eab1cf136a8c6e1fde6",
+        "viktranium_weapon_prefix_source": "543e236cfdfa8d860e2b723ac3f9086693b445d3c19b0ba6d208ae77fb668131"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Warhammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1e5ad593b85ea78b06bf865c8d736ac2b9f17fcd605a5351863a2ab8ea890743",
-        "affix_carrier_source": "numeric:88e6a729a3e1835fdb3ae62a233a56c72a03f978dabcec4b23ad9fc3d132e299"
+        "affix_carrier_source": "numeric:88e6a729a3e1835fdb3ae62a233a56c72a03f978dabcec4b23ad9fc3d132e299",
+        "viktranium_weapon_prefix_source": "efd7439d74f4d7fab6ac756fe4f959bb5805d56dec40a58267ce0700525d9958"
     },
     {
         "affixes": [
@@ -50924,35 +50609,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Bastard Sword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9a708b8e47d128d22f986655493bbe6a27a60ab3d2363969c581b62c5d872c54",
-        "affix_carrier_source": "numeric:fb32579a849a11a97cc9eb82c0265ea0782b60e608308c136d5260599de83c29"
+        "affix_carrier_source": "numeric:fb32579a849a11a97cc9eb82c0265ea0782b60e608308c136d5260599de83c29",
+        "viktranium_weapon_prefix_source": "370dd4c2d3d22f047f97a2b78fb6f6e4f6b7d213a9b079edc10f1e074c08c7c1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Battle Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a8aaf0add675339e1b734c6527f87d2247ba5c77e95ab02bfa04e8a41c1f0c3e",
-        "affix_carrier_source": "numeric:9237e076518f3081b3bef84075c1f94497cb27f13d3c7c7ad0c1aaa1ba68b472"
+        "affix_carrier_source": "numeric:9237e076518f3081b3bef84075c1f94497cb27f13d3c7c7ad0c1aaa1ba68b472",
+        "viktranium_weapon_prefix_source": "684921f1c369893e9859a24e1a10f367666594ae0e63020bc84498a7d5dbfb5e"
     },
     {
         "affixes": [],
@@ -50994,259 +50669,179 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Dagger",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d5896154b89d7acdd8ba25a2ffc9608cf210e4fd4389470623aa60e029c43fd0",
-        "affix_carrier_source": "numeric:fee74f4107d0d528e7163dc6073608ddb6f0c4b571e83344bbd8e014bee139b2"
+        "affix_carrier_source": "numeric:fee74f4107d0d528e7163dc6073608ddb6f0c4b571e83344bbd8e014bee139b2",
+        "viktranium_weapon_prefix_source": "b4d45d85a79b889175b8d8bc11f851cd0c2dabe24eaeedaaa164e6d61976878a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Dart",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9aa520a562bb110842f78088a25df9af814787b1af827ee994af744a32a2096f",
-        "affix_carrier_source": "numeric:8a6dca3cfbd7e07e36bc8a6bbc6bb55c0c73545ab2385272ca156726620b82c9"
+        "affix_carrier_source": "numeric:8a6dca3cfbd7e07e36bc8a6bbc6bb55c0c73545ab2385272ca156726620b82c9",
+        "viktranium_weapon_prefix_source": "bf5665388ab579d5904733f91745c057228e4d9312cb6cbddc177f951bee523d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Dwarven Waraxe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:61333c83a923656750abc48d4097bdb6dd64d6cca0449ad1a636237a0d1a2571",
-        "affix_carrier_source": "numeric:d7e4795c1c6000e9ae639a80df95e6b270f58777fb109fb4d1dd8055d14854fc"
+        "affix_carrier_source": "numeric:d7e4795c1c6000e9ae639a80df95e6b270f58777fb109fb4d1dd8055d14854fc",
+        "viktranium_weapon_prefix_source": "34abe5ef2d7e2a10ccbedf5be08986e700303599a0972ac6f53a932a5e22c7dc"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Falchion",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5f0d9c6c29459bf9664e5866e031b1123f00743bffecafc86a40a1ea4113f507",
-        "affix_carrier_source": "numeric:d3b4fac7fe67bb610165418e7bf555143bf6f65dbff79efc401e9d76bd59b7ee"
+        "affix_carrier_source": "numeric:d3b4fac7fe67bb610165418e7bf555143bf6f65dbff79efc401e9d76bd59b7ee",
+        "viktranium_weapon_prefix_source": "2ccf44ddbb63532139eb825b6bf928d6a58178cefc28dfdbc2409a5713b5f8d9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Great Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3c1b6155a639cde0f3ed40a88c36bd3d963e699e1e66fd73cc39b3dc4370ca0",
-        "affix_carrier_source": "numeric:ac57cbbff4a2be991a779882d56b39ad872c44a3c7c078da0151ecb16e2a3209"
+        "affix_carrier_source": "numeric:ac57cbbff4a2be991a779882d56b39ad872c44a3c7c078da0151ecb16e2a3209",
+        "viktranium_weapon_prefix_source": "a3743d6e100a6b528ccc71f3b83d6d6639568d8c636929486bf8ec03b9723aa2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Greataxe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eb346848d8e8ddba29189e7432404860ea7bbbd0cecc897b8a4fbd41b763938e",
-        "affix_carrier_source": "numeric:2679937ac76685e84fedcf25dde9752c1d1ce9d987c4d9debe8a881ad97b52fe"
+        "affix_carrier_source": "numeric:2679937ac76685e84fedcf25dde9752c1d1ce9d987c4d9debe8a881ad97b52fe",
+        "viktranium_weapon_prefix_source": "3bf117229a90191ef5e53f0947ec16c2238d66cacbd3094053f5fa2ecea13f7a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Greatclub",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:123554a6b454f644f952501bcf760b85bb2ba023a8e4fdb77219d606a6e97a46",
-        "affix_carrier_source": "numeric:b2694bd2fc68f10d25917a4d284b5a7f3d083df1b65805c0226f215317046433"
+        "affix_carrier_source": "numeric:b2694bd2fc68f10d25917a4d284b5a7f3d083df1b65805c0226f215317046433",
+        "viktranium_weapon_prefix_source": "6f8e007bbe9af472f0efbcb6a0b4fa796b96dad7fd6f2373d47b45785d6c6da2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Greatsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bce3c9c91193e334bcdc8952ae949097bb1b396ead889dbaf4444e2dc9f1a284",
-        "affix_carrier_source": "numeric:d5b082e86d645e683c4900d6a2ef5bc717a1ff2f9bd173843a723a4a6c75500b"
+        "affix_carrier_source": "numeric:d5b082e86d645e683c4900d6a2ef5bc717a1ff2f9bd173843a723a4a6c75500b",
+        "viktranium_weapon_prefix_source": "fe16b43744c71aedef67cd503a4fca24130992c72a94eae77140b11d0129e61d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Hand Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2e4102a1b012b05ac00cdc7e02194c629a051ddf4c88b519adbfdb2f4348f6f6",
-        "affix_carrier_source": "numeric:326a497a238e234d8adadab344748173181510dfba5e9b988957dbfc8499dcea"
+        "affix_carrier_source": "numeric:326a497a238e234d8adadab344748173181510dfba5e9b988957dbfc8499dcea",
+        "viktranium_weapon_prefix_source": "c46e7493536087e2e60c3684de085f1c307b2081a9061aa1d9f7fb7dadb19689"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Handwraps",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0553a461d5cd17c67a0e27c6c5352090aa6adf3fe23ea4cb4b1afda400184ffb",
-        "affix_carrier_source": "numeric:8fd8c3c8cedcb15ab1afb649a3a51db81355d311469feea7b8d801c851890ca3"
+        "affix_carrier_source": "numeric:8fd8c3c8cedcb15ab1afb649a3a51db81355d311469feea7b8d801c851890ca3",
+        "viktranium_weapon_prefix_source": "94dc4e8e90e921785c938219fe3b25a6b6dc65c6c150653842ed05df51f832b4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Heavy Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b13d79693225a63d9cc3cc50741b34a9224e1ab52066c8b8c7ce92fa09c26902",
-        "affix_carrier_source": "numeric:5a0c9c16e6a819c8e8228eaab59395854801a46363f74ef98fb2cb369a6eb3e3"
+        "affix_carrier_source": "numeric:5a0c9c16e6a819c8e8228eaab59395854801a46363f74ef98fb2cb369a6eb3e3",
+        "viktranium_weapon_prefix_source": "00359a86eda1c3214523aabb1adec09bd947ac627685cd2eb032187e01c90f4a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Heavy Mace",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9d266c9ae948c0bc2ab44a2a517a8cdc886573a3cc997749d9d9524eea33c291",
-        "affix_carrier_source": "numeric:582a931248dd2cf6d8156d393dccb7292f9a2b2834227aefbd56d05f52c1f073"
+        "affix_carrier_source": "numeric:582a931248dd2cf6d8156d393dccb7292f9a2b2834227aefbd56d05f52c1f073",
+        "viktranium_weapon_prefix_source": "32bb7d8a3cccd86fc564dff922357f8925e0bcd871bba505ccb5e605d79dc4d7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Heavy Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d8a4a0ae1ed489ccd7a263e8f64646041ce07e806c1fb5770d60e0e11d74f834",
-        "affix_carrier_source": "numeric:25594b7dc2f238ac573d4a5422ad0f06a4e7f7fa007a6d06872546e3cd4de045"
+        "affix_carrier_source": "numeric:25594b7dc2f238ac573d4a5422ad0f06a4e7f7fa007a6d06872546e3cd4de045",
+        "viktranium_weapon_prefix_source": "d100d8449d8e41bf64c97b4481aa26786f611a43a60e3e2225f1b36ec35921c9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Kama",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bd94d1dd0edb90df0920a7c41fa4c93861a715de3e277acab625f954a6116074",
-        "affix_carrier_source": "numeric:e865142428f4b03c33951ddbf662d1291ef2917be6cd37b271af018b27e25745"
+        "affix_carrier_source": "numeric:e865142428f4b03c33951ddbf662d1291ef2917be6cd37b271af018b27e25745",
+        "viktranium_weapon_prefix_source": "514276e4798ade3c13cf647bed63617b1d51ce07f34b8b50ad634d1cf3f23072"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Khopesh",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b7363af4ac85cd046e40ef649db242310c7a54750c7869a6aa055e2fa641815e",
-        "affix_carrier_source": "numeric:9b8acd5c8553a329ecef50484c77d720fc4f1fff9c25e627bf544f88a92afc8a"
+        "affix_carrier_source": "numeric:9b8acd5c8553a329ecef50484c77d720fc4f1fff9c25e627bf544f88a92afc8a",
+        "viktranium_weapon_prefix_source": "8529b96d0dce4e9971ab271b3bcf96bc3bff2990f795408a991210896b0c2089"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Kukri",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bac136c9455f1fabeec136f816299abf4efbd794c7e87ec472c67d5d7ab991fa",
-        "affix_carrier_source": "numeric:e4eafb0d9e0f0b6ba9c56d7aa1472546311aad15f6db44c9fb93b6d4272789f3"
+        "affix_carrier_source": "numeric:e4eafb0d9e0f0b6ba9c56d7aa1472546311aad15f6db44c9fb93b6d4272789f3",
+        "viktranium_weapon_prefix_source": "d9691a2d9778ac17ea9f96fcdd9e81bff4c38c8ff047eb04b44a8eee275420ee"
     },
     {
         "affixes": [],
@@ -51266,67 +50861,47 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Light Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c7a27ccd72fa86004c44ce284e633011450ca99e4f14244de8f9b39fe8fabf2b",
-        "affix_carrier_source": "numeric:db7c8c8e371c80f31f576b6738021c71f8e5af7e18e04659915cd828e4f6b1b2"
+        "affix_carrier_source": "numeric:db7c8c8e371c80f31f576b6738021c71f8e5af7e18e04659915cd828e4f6b1b2",
+        "viktranium_weapon_prefix_source": "99be8f0ed81289d78798216b64554356b82544807c29a6489b933792ddfb2ab9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Light Hammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:652883f0524489e3438242f4edfdfcbe309d41b2f51cfa2a5069f275c7b0cfda",
-        "affix_carrier_source": "numeric:308f7f238ab5666056539fd7ba8b43e5131c61fbd75f5368fd8953a69dbe1f35"
+        "affix_carrier_source": "numeric:308f7f238ab5666056539fd7ba8b43e5131c61fbd75f5368fd8953a69dbe1f35",
+        "viktranium_weapon_prefix_source": "4c75390e2167ae7aad0d66bff260a1388e8b3402f4d429ebfa28f6e6385e153b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Light Mace",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c60ce0b8424349419bd5170c46856b4e9190ee7fc67e1df202437086a20a1c4b",
-        "affix_carrier_source": "numeric:75a902688947cb0bf0e09c7c06a78216600d29390567e6757f1f39bf996511a3"
+        "affix_carrier_source": "numeric:75a902688947cb0bf0e09c7c06a78216600d29390567e6757f1f39bf996511a3",
+        "viktranium_weapon_prefix_source": "062fee77c137888ef7ee24c08af3324062ae32c1c8363ee14735e3cde53c6d18"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Light Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:52151ccc14ae30f438f723a56f7676a355c1e41d9f30b175ff397beb9e4775af",
-        "affix_carrier_source": "numeric:e8cc1cfa53e0fe67d68507cbfea8f5806ecac3068cba8eb172c8d08ceb745529"
+        "affix_carrier_source": "numeric:e8cc1cfa53e0fe67d68507cbfea8f5806ecac3068cba8eb172c8d08ceb745529",
+        "viktranium_weapon_prefix_source": "821a650164f0654f2f7fd8336b25431b0b44b93745a169c8f11cdaba30bf2dcd"
     },
     {
         "affixes": [],
@@ -51352,51 +50927,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Longsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7fc62f6249779205a84c3b56a572b4fb4b911460b46ffd4c676e667418fb9b0f",
-        "affix_carrier_source": "numeric:fdb2e4d5cb29015a27aaea7461d52f110df2fef1671651a1578ebddc7665ca07"
+        "affix_carrier_source": "numeric:fdb2e4d5cb29015a27aaea7461d52f110df2fef1671651a1578ebddc7665ca07",
+        "viktranium_weapon_prefix_source": "0f737ac08f0409f186e1cf1ed3570f5c747e46420b7c3efde4734bb41a008a15"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Maul",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:38043156ff9c4f00ba474eda3a3f34b7967d75822c3672108c5ff4a18e901d1b",
-        "affix_carrier_source": "numeric:359ebca3bafaf7e34406301eda2140167d918d4f280c2754e9722e5f3c535767"
+        "affix_carrier_source": "numeric:359ebca3bafaf7e34406301eda2140167d918d4f280c2754e9722e5f3c535767",
+        "viktranium_weapon_prefix_source": "335e32193f2f05cbcc4ed8386f28b08e6d2630b479faf0151a754101a14325f2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Morningstar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:155360fc31bdf7cab1b2c2d35a75293b99e4875a0fea5762209919ae8e4b0b6f",
-        "affix_carrier_source": "numeric:c34b592e9fe5615fb6de3d21fed4a95e385f09c05548375aeb7497cea0406461"
+        "affix_carrier_source": "numeric:c34b592e9fe5615fb6de3d21fed4a95e385f09c05548375aeb7497cea0406461",
+        "viktranium_weapon_prefix_source": "e224fec023f1e64912bc3bc2e9cbaeb3cae088df0d00b4786232a0f7d7422443"
     },
     {
         "affixes": [],
@@ -51411,51 +50971,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Rapier",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8bf5d2c15375aef5f807d749295d67c077da03a67a8174701f13f79033947cbf",
-        "affix_carrier_source": "numeric:88f3cd2a322f82af1f2d9430fba87f36814dac56f68f6008eec8c457ef45d77f"
+        "affix_carrier_source": "numeric:88f3cd2a322f82af1f2d9430fba87f36814dac56f68f6008eec8c457ef45d77f",
+        "viktranium_weapon_prefix_source": "0ec33bb2fb0043433a5b8e9de25d7be8e31f1e884fe311bffde12564128b5baa"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Repeating Heavy Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f028374ce5a76f81c95301f6b5d169b16e00bcb81e1d5ced8e1c44802030ea40",
-        "affix_carrier_source": "numeric:d5bcbd3dda1cc2c916ae50b0fd4c21a442a014d88d80904de12bb9bcae25b63c"
+        "affix_carrier_source": "numeric:d5bcbd3dda1cc2c916ae50b0fd4c21a442a014d88d80904de12bb9bcae25b63c",
+        "viktranium_weapon_prefix_source": "2a9a1775c2ac12244f6795eba22db75f596c5cd4be4da25b7ac3fcdf80d2fb92"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Repeating Light Crossbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:542ded2a3ef57bd9f891494bb97a4280776edd212e15f1abd05d22f395e4bbf2",
-        "affix_carrier_source": "numeric:6756c21199bd43bf6800fa7bdca7dc4f4b7bfda3a9ec76de00289ba75ca63237"
+        "affix_carrier_source": "numeric:6756c21199bd43bf6800fa7bdca7dc4f4b7bfda3a9ec76de00289ba75ca63237",
+        "viktranium_weapon_prefix_source": "023764f7daa63ac470e1bc16f89691d4c79e4f5dae82afef93f63e775c3b4bc0"
     },
     {
         "affixes": [],
@@ -51470,19 +51015,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Shortbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f7d620b25ecde006f92afb2310cec5f584f6ca03f2c65e6eb3ff867b00194d66",
-        "affix_carrier_source": "numeric:954d7e47ee233cb5090f0cd21e76e2c1c19e4901d2aab499d8d590cc03dac895"
+        "affix_carrier_source": "numeric:954d7e47ee233cb5090f0cd21e76e2c1c19e4901d2aab499d8d590cc03dac895",
+        "viktranium_weapon_prefix_source": "40315bf6b0f19be7ee1ee4c67517ff85c09f01fbbd70af164bfc8e8d86d3293c"
     },
     {
         "affixes": [],
@@ -51497,35 +51037,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Shuriken",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7bd5607051894da30c13de2236fd615982553fbe35dcd0ef6259154ba7168c88",
-        "affix_carrier_source": "numeric:31e9cc3c8f2c96b2397950b3e13ca90bca535d41b2e2d5cb51f6498507346e4d"
+        "affix_carrier_source": "numeric:31e9cc3c8f2c96b2397950b3e13ca90bca535d41b2e2d5cb51f6498507346e4d",
+        "viktranium_weapon_prefix_source": "87fe89d8b8415231924cfe688252337d730075c60bc18c03165d8f1f7554135b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Sickle",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2c997e6fe7f900d41e879160fa0e6fc9ac38b0197c982d01777e65902c24846c",
-        "affix_carrier_source": "numeric:3c944215d7427dfd797d5299f101cb116adb6b031604308a1b67e9f33aacbad0"
+        "affix_carrier_source": "numeric:3c944215d7427dfd797d5299f101cb116adb6b031604308a1b67e9f33aacbad0",
+        "viktranium_weapon_prefix_source": "afc38a6554105fd2b4884cedc92217e56a14f1e2a1bb1f860b748599f6f4d18f"
     },
     {
         "affixes": [],
@@ -51545,51 +51075,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Throwing Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ac43ca5f0b4fd002d846b53f2ce0f92d18223e4db274e84dbf045a89da1d7686",
-        "affix_carrier_source": "numeric:f4cf7d195e5884dc46a188181b79be3122d1df5b9d7994c17ec9e39e984292b0"
+        "affix_carrier_source": "numeric:f4cf7d195e5884dc46a188181b79be3122d1df5b9d7994c17ec9e39e984292b0",
+        "viktranium_weapon_prefix_source": "496c800c195ed352829feef701e31a1a6bd857bc13b2c80d3270d5f16ba5d994"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Throwing Dagger",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:02774b7532168ea17873eb5cde6f9e2e57ef029715b18e50fceeb65eddb5f8fa",
-        "affix_carrier_source": "numeric:3ff004030326d386f18ad1150e08668d54330572a0f565274421131f4fcfb8bf"
+        "affix_carrier_source": "numeric:3ff004030326d386f18ad1150e08668d54330572a0f565274421131f4fcfb8bf",
+        "viktranium_weapon_prefix_source": "97089a795733c497b1879778f42ab952b01b78a37d0ed2452490b8483f058e95"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Throwing Hammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6aba5e6d54f381e0e4f969f194d2e6a628ce8c849a93899e1ae8407b5d6dafda",
-        "affix_carrier_source": "numeric:bd03927b616fdd1101eb3de527e5698bb2686d5b1c91aa1c5ab1592345a07ebb"
+        "affix_carrier_source": "numeric:bd03927b616fdd1101eb3de527e5698bb2686d5b1c91aa1c5ab1592345a07ebb",
+        "viktranium_weapon_prefix_source": "89adb636dd31dc181341b1ff663d8e5d6eef3e662a56b9fe642844c90f213516"
     },
     {
         "affixes": [],
@@ -51609,19 +51124,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Warhammer",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9713f2bedffc2f6ad9a4074f67413bc1969255e2a94f792a894a7fba21df6b7f",
-        "affix_carrier_source": "numeric:8438e165c245c9ae661a7f064b2f091d21878787d22a3b59e94ea7c13c1eb903"
+        "affix_carrier_source": "numeric:8438e165c245c9ae661a7f064b2f091d21878787d22a3b59e94ea7c13c1eb903",
+        "viktranium_weapon_prefix_source": "60afd4cccd45c2f5136bbfa152434bf037dc57993bb2aa15ac01338954253b97"
     },
     {
         "affixes": [],
