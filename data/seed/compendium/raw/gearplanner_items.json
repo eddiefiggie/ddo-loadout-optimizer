@@ -77,7 +77,7 @@
         "name": "+1 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Great_Axe"
+        "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8"
     },
     {
         "affixes": [
@@ -431,7 +431,7 @@
         "name": "+2 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B2_Starter_Great_Axe"
+        "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a"
     },
     {
         "affixes": [
@@ -464,7 +464,7 @@
         "name": "+5 Heirloom Spelltouched Dart",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B5_Heirloom_Spelltouched_Dart"
+        "url_source": "wiki_receipt_path:3748461dd3e868caa9b667ab0afc309a21518e97a81feacb4672b87e8d723d2f"
     },
     {
         "affixes": [
@@ -23334,7 +23334,7 @@
         "name": "Ember Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Great_Axe"
+        "url_source": "wiki_receipt_path:d18947de99ac0bca8e2830026b69216ba23870ec3df66d7f057d26c8622fc934"
     },
     {
         "affixes": [
@@ -29230,7 +29230,7 @@
         "name": "Epic Mournlode Greataxe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Mournlode_Greataxe"
+        "url_source": "wiki_receipt_path:e75bb582e3dfb706fee759ca49f43600da39a6ff8acecc24491bfc9a9383ef21"
     },
     {
         "affixes": [],
@@ -29891,7 +29891,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Purifying_Quiver"
+        "url_source": "wiki_receipt_path:ad63b925d8849d5bc4fb0e7c7b0ce49d737f63dd54ffc0476dd1e2843a7c6c46"
     },
     {
         "affixes": [
@@ -36402,7 +36402,7 @@
         "name": "Flametouched Fiddle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flametouched_Fiddle"
+        "url_source": "wiki_receipt_path:f064722d0f931795c2fd9725ca2a93ff88205b0bee9132bdb49288710b40b3e0"
     },
     {
         "affixes": [],
@@ -38945,7 +38945,7 @@
         "name": "Gloaming Philter",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gloaming_Philter"
+        "url_source": "wiki_receipt_path:a9302c6fc34250594c62b5d0d6f0045c2ff8511463cdf1bb25c6711b14f865b6"
     },
     {
         "affixes": [],
@@ -40860,7 +40860,7 @@
         "name": "Greater Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Greater_Vial_of_Seafog"
+        "url_source": "wiki_receipt_path:a7e9a9738b88238b580c578bc6051721f916fc95a9a196a83630230840bb821b"
     },
     {
         "affixes": [],
@@ -45599,7 +45599,7 @@
         "name": "Jolly Roger Bomb",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Jolly_Roger_Bomb"
+        "url_source": "wiki_receipt_path:3f699c075e0afae3d85418878714cfc680d199e5c65e57775682eeb8e8763a5e"
     },
     {
         "affixes": [],
@@ -71267,16 +71267,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Twinchopper",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:22b38669559034fd1fbe20f77aa22a659f53b4b9148e58fddbdfa0800df73506"
+        "affix_carrier_source": "numeric:22b38669559034fd1fbe20f77aa22a659f53b4b9148e58fddbdfa0800df73506",
+        "greataxe_prefix_source": "7e9fdbd433f5093b54c342c93667bb07fffab53a8951ee3d80e847a085f2f2c4"
     },
     {
         "affixes": [
@@ -72747,7 +72745,7 @@
         "name": "Lesser Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lesser_Vial_of_Seafog"
+        "url_source": "wiki_receipt_path:c90b2d5a63ca088755485b12ea7bbc772a6d444d58b655567cb686781290ac22"
     },
     {
         "affixes": [],
@@ -74155,7 +74153,7 @@
         "name": "Lump of Coal",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lump_of_Coal"
+        "url_source": "wiki_receipt_path:b095904b01961cf7f053f5cd0162326602049e86cc91fe011af1c6a3fae43d11"
     },
     {
         "affixes": [],
@@ -77298,7 +77296,7 @@
         "name": "Molin's Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Molin%27s_Great_Axe"
+        "url_source": "wiki_receipt_path:c987d7470ea78d3516d6592d1ce7f0ae2112e41ef3e675c92a9ea0ca06122f0b"
     },
     {
         "affixes": [
@@ -78198,29 +78196,29 @@
         "name": "Mournlode Greataxe (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_12)"
+        "url_source": "wiki_receipt_path:d47704bfe28c63dc0cf1ca8c1cd373cf11c32972c19b6603fdc083be6dbec57a"
     },
     {
         "affixes": [],
         "name": "Mournlode Greataxe (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_16)"
+        "url_source": "wiki_receipt_path:eaf9a77bc407bb8761b30fae335a67f34219de489f186b06da5c69db2dbcb1a4"
     },
     {
         "affixes": [],
         "name": "Mournlode Greataxe (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_4)",
-        "affix_carrier_source": "numeric:25d101ea5811d3f70d07b00f13682102c3555bc41786c1d3966b257315b7d624"
+        "affix_carrier_source": "numeric:25d101ea5811d3f70d07b00f13682102c3555bc41786c1d3966b257315b7d624",
+        "url_source": "wiki_receipt_path:81faf09ef9704cf12c00def2a7bd2da4e20de547d05401ed87ce4469034c8547"
     },
     {
         "affixes": [],
         "name": "Mournlode Greataxe (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_8)"
+        "url_source": "wiki_receipt_path:c44f62c7b1c295e8c2a0b0ed787a4514b3fe7184c83cb47495599e0dd09d3e4f"
     },
     {
         "affixes": [],
@@ -84394,7 +84392,7 @@
         "name": "Pumpkin Head",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pumpkin_Head"
+        "url_source": "wiki_receipt_path:baeb492c4cdcc1ef7cff71e0ddc3e076d5597ccb62398102c0fe3fbb919eac3b"
     },
     {
         "affixes": [
@@ -84435,7 +84433,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Purifying_Quiver"
+        "url_source": "wiki_receipt_path:520d666752843419072a7a662f90b6f70b7e4bf5172e9271bc2899a10607f60c"
     },
     {
         "affixes": [
@@ -84723,7 +84721,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_12)"
+        "url_source": "wiki_receipt_path:265a050722029174b75e325a0df7bc36c9c86d500ca614b67da786489f2d3cb0"
     },
     {
         "affixes": [
@@ -84737,7 +84735,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_13)"
+        "url_source": "wiki_receipt_path:ff733ef359fbd58c944a9ea93753212440a438e247739533d9c7952fd2d59ba3"
     },
     {
         "affixes": [
@@ -84751,7 +84749,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_14)"
+        "url_source": "wiki_receipt_path:98d0fd5871449a73f6ad98c429567a15f8bbdeed702ef04ae49591c9d53fa597"
     },
     {
         "affixes": [
@@ -84765,7 +84763,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_23)"
+        "url_source": "wiki_receipt_path:59ee93fa1194a99a7db1a3348891eba502bbef9cb6766411c4b97a928696df6a"
     },
     {
         "affixes": [
@@ -84779,7 +84777,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_24)"
+        "url_source": "wiki_receipt_path:59e056dfd6887a72018cc9a9c4afb29234f0cfb9c3e15f823db5f1e6128c2270"
     },
     {
         "affixes": [
@@ -84793,7 +84791,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_25)"
+        "url_source": "wiki_receipt_path:69c6988bc26be94f3ee3d8ad2ec2a53595ea7d9f6abb4592f0448bd10eb585d6"
     },
     {
         "affixes": [
@@ -84807,7 +84805,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quivering_Quiver"
+        "url_source": "wiki_receipt_path:8d3980fa82c971cf052be7da2e0b57c28df770b31768b86bd44abe40f87416ed"
     },
     {
         "affixes": [
@@ -89137,7 +89135,7 @@
         "name": "Rusty Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Great_Axe"
+        "url_source": "wiki_receipt_path:c485eaf2070abf399cbfa0cfebb7cf70a38568645dbaa8b9c7e635a62a163e80"
     },
     {
         "affixes": [
@@ -90921,7 +90919,7 @@
         "name": "Seeker Tap of Spellsight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Seeker_Tap_of_Spellsight"
+        "url_source": "wiki_receipt_path:9ee8104197340f85a9081143e6707dd19341320117930a59f2b89246e1e9a9f2"
     },
     {
         "affixes": [],
@@ -95080,7 +95078,7 @@
         "name": "Skull Head",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skull_Head"
+        "url_source": "wiki_receipt_path:eb58aea85f2db67203a657c9aab1c944c30d090bfd6b9ec6daaf166641ea27dd"
     },
     {
         "affixes": [],
@@ -96236,8 +96234,8 @@
         "name": "Spectral Great Axe (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Great_Axe_(level_4)",
-        "affix_carrier_source": "numeric:f29732d0404d605f0a99d3180de940458e4813f3671b8a2d227c896a13bced66"
+        "affix_carrier_source": "numeric:f29732d0404d605f0a99d3180de940458e4813f3671b8a2d227c896a13bced66",
+        "url_source": "wiki_receipt_path:487cc6e0ba55ceecdfae39c6725c4502ef13345ec2a5c24ee6777939454f6f24"
     },
     {
         "affixes": [],
@@ -96723,7 +96721,7 @@
         "name": "Sphere of Silver Flame Essence",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sphere_of_Silver_Flame_Essence"
+        "url_source": "wiki_receipt_path:48960cd3427460adde6fd3b3dd7880a80b57dd77cdbaa51e5459f15d4a1e68c9"
     },
     {
         "affixes": [],
@@ -98808,7 +98806,7 @@
         "affixes": [],
         "name": "Sun Flask",
         "structure_source": "wiki",
-        "url": "/page/Item:Sun_Flask"
+        "url_source": "wiki_receipt_path:bbce2f6c984437b49a17cb4a0a5128077f5768541f98c238abd8fbb4f39fd522"
     },
     {
         "affixes": [
@@ -107741,7 +107739,7 @@
         "name": "Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vial_of_Seafog"
+        "url_source": "wiki_receipt_path:dcc9e8d4c3b0fe1bc43727ee5d8c9f8feddc3e5be9ec8b76d01770691af47f12"
     },
     {
         "affixes": [
