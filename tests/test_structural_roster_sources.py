@@ -106,9 +106,12 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 5296 and all("crafting" not in r for r in owned)
+    assert len(owned) == 5336 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 5201
+    assert len(lists) == 5241
+    alias = ("/page/Item:Legendary_Alchemical_Battleaxe", "Legendary Alchemical Battleaxe", 29, "Battle Axes", "Weapon")
+    assert lists[alias] == ["Red Augment Slot"]
+    assert next(v for k, v in lists.items() if k[1] == "Legendary Sight of the Sleepwalker") == ["Blue Augment Slot"]
     assert next(v for k, v in lists.items() if k[1] == "Black Wolfskin Cloak") == [
         "Green Augment Slot", "Yellow Augment Slot"]
     host = next(r for r in owned if r["name"] == "Cloak of Ice")
@@ -184,12 +187,14 @@ def test_long_bow_socket_receipts_preserve_both_catalog_copies_and_positions():
 
 
 def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
-    from src.slavers import BLANK_REVISIONS
+    from unittest.mock import patch
+    from src.slavers import BLANK_REVISIONS, STATION_SOCKET_CHOICES
 
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     blanks = [x for x in raw if "slavers_blank_source" in x]
     assert len(blanks) == 12
-    assert all(x["crafting"] == ["Green Augment Slot"] for x in blanks)
+    assert all("crafting" not in x for x in blanks)
+    assert STATION_SOCKET_CHOICES == ("Colorless", "Blue", "Yellow", "Green")
     records = HM.load()["records"]
     restored = list(HM.resolve_structure(blanks))
     for name in BLANK_REVISIONS:
@@ -197,8 +202,18 @@ def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
         assert len(pair) == 2 and {x["slot"] for x in pair} == set(records[name]["worn_slots"])
         assert pair[0]["crafting"] == pair[1]["crafting"] and len(pair[0]["crafting"]) == 6
 
+        assert pair[0]["crafting"][-1:] == ["Green Augment Slot"]
+
     host = next(x for x in blanks if x.get("slot") == "Belt")
-    for changes in ({"ml": 9}, {"url": "/page/Item:Shackles"}, {"slot": "Boots"},
+    with patch("src.slavers.STATION_SOCKET_CHOICES", ("Colorless", "Blue", "Yellow")):
+        try:
+            list(HM.resolve_structure([host]))
+        except ValueError as exc:
+            assert "missing from station menu" in str(exc)
+        else:
+            raise AssertionError("Unsupported finished configuration accepted")
+    for changes in ({"name": "Unsupported blank"}, {"crafting": ["Green Augment Slot"]},
+                    {"augmentUpgrades": {}}, {"ml": 9}, {"url": "/page/Item:Shackles"}, {"slot": "Boots"},
                     {"type": "Feet items"}, {"crafting": ["Slaver's Extra Slot"]}):
         try:
             list(HM.resolve_structure([dict(host, **changes)]))
@@ -220,8 +235,18 @@ def test_socket_export_policy_requires_original_receipt_and_valid_positions():
         def load(source, order):
             (Path(tmp) / "fixed_host_sockets.csv").write_text(
                 "item_path,ml,category,slot,ordered_colors,source_kind,revision,status\n" + source + "\n")
-            (Path(tmp) / "socket_export_order.csv").write_text("item_path,receipt_sha256,positions\n" + order + "\n")
+            (Path(tmp) / "socket_export_order.csv").write_text("item_path,receipt_sha256,positions\n" + (order + "\n" if order else ""))
             return HM.fixed_host_sockets()
+        item = receipt.replace(",category,", ",item,").replace("owned export", "owned")
+        none_key = (path, key[1], 1, key[3], key[4])
+        assert load(item.replace(",5,", ",None,"), "")[none_key] == ["Yellow Augment Slot", "Green Augment Slot"]
+        for invalid_ml in ("", "???", "unknown", "null"):
+            try:
+                load(item.replace(",5,", f",{invalid_ml},"), "")
+            except ValueError as exc:
+                assert "minimum level" in str(exc)
+            else:
+                raise AssertionError(f"Accepted unverified minimum level {invalid_ml!r}")
         assert load(receipt, policy)[key] == ["Green Augment Slot", "Yellow Augment Slot"]
         for source, order in [
             ("", policy), (receipt, ""), (receipt, policy + "\n" + policy),
@@ -282,3 +307,39 @@ def test_socket_export_policy_rejects_malformed_data_rows():
             except ValueError:
                 continue
             raise AssertionError(f"Accepted malformed socket export row: {row!r}")
+
+
+def test_conditional_socket_receipts_bind_exact_variants_and_preserve_export_order():
+    from src.acquisition_origins import SOCKET_RECEIPTS, serialized_socket_labels
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    assert not any(label.endswith(" Augment Slot") for row in raw for label in row.get("crafting", []))
+    records = HM.load()["records"]
+    hosts = [r for r in raw if r.get("socket_source") in ("wiki_mythic", "wiki_origin_union")]
+    assert len(hosts) == len(SOCKET_RECEIPTS) == 4
+    for source in hosts:
+        item = next(HM.resolve_structure([source]))
+        expected = item.pop("crafting")
+        item["socket_source"] = source["socket_source"]
+        receipt = SOCKET_RECEIPTS[item["name"]]
+        metadata = records[item["name"]]
+        assert serialized_socket_labels(item, metadata) == expected
+        if receipt.condition == "mythic":
+            assert receipt.colors_for("ordinary") == ("Green",)
+            extra = "Colorless" if item["ml"] == 24 else "Yellow"
+            assert receipt.colors_for("mythic") == ("Green", extra)
+        else:
+            common = ("Yellow",) if item["ml"] == 23 else ()
+            assert receipt.colors_for("End chest") == common
+            assert receipt.colors_for("Chain end reward") == common + ("Colorless",)
+        other = "wiki_origin_union" if source["socket_source"] == "wiki_mythic" else "wiki_mythic"
+        for change, evidence in [({}, {}), ({}, dict(metadata, revid=1)),
+                                 ({"socket_source": other}, metadata), ({"ml": 1}, metadata),
+                                 ({"slot": "Ring"}, metadata), ({"type": "Hand items"}, metadata),
+                                 ({"url": item["url"] + "_other"}, metadata),
+                                 ({"name": "Unverified"}, metadata), ({"crafting": expected}, metadata)]:
+            try:
+                serialized_socket_labels(dict(item, **change), evidence)
+            except ValueError:
+                continue
+            raise AssertionError(f"Accepted mismatched conditional socket evidence for {item['name']}")

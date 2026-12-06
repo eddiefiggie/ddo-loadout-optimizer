@@ -5359,7 +5359,7 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Syranian_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
 /page/Item:Legendary_Flamesalt_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
 /page/Item:Legendary_Ferrocrystal_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
-/page/Item:Legendary_Alchemical_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,hold identity
+/page/Item:Legendary_Alchemical_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,corroborates
 /page/Item:Legendary_Unkor%27s_Cleaver,30,Battle Axes,Weapon,Red,category,671059,owned
 /page/Item:Dinosaur_Bone_Battle_Axe,31,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
 /page/Item:Attuned_Bone_Battle_Axe,31,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
@@ -6166,3 +6166,43 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Throwing_Hammer,34,Throwing Hammers,Weapon,Orange|Purple,category,671068,owned socket tail
 /page/Item:Legendary_Duergarcraft_Throwing_Hammer,35,Throwing Hammers,Weapon,Orange|Purple,category,671068,owned
 /page/Item:Legendary_Throwing_Hammer_of_the_Oozing_Hunger,35,Throwing Hammers,Weapon,Orange|Purple,category,671068,owned
+/page/Item:Legendary_Sight_of_the_Sleepwalker,29,Eye items,Goggles,Blue,item,632919,owned
+/page/Item:Legendary_Alchemical_Battleaxe,29,Battle Axes,Weapon,Red,item,729284,owned
+/page/Item:The_Astral_Projector,7,Rune Arms,Offhand,Green,item,720636,owned
+/page/Item:The_Epic_Astral_Projector,21,Rune Arms,Offhand,Green,item,720635,owned
+/page/Item:Spectre_Deflector_(level_4),4,Bucklers,Offhand,Blue,item,722692,owned
+/page/Item:Spectre_Deflector_(level_8),8,Bucklers,Offhand,Blue,item,722693,owned
+/page/Item:Spectre_Deflector_(level_12),12,Bucklers,Offhand,Blue,item,722694,owned
+/page/Item:Spectre_Deflector_(level_16),16,Bucklers,Offhand,Blue,item,722695,owned
+/page/Item:Epic_Spectre_Deflector_(level_20),20,Bucklers,Offhand,Blue,item,722696,owned
+/page/Item:Epic_Spectre_Deflector_(level_24),24,Bucklers,Offhand,Blue,item,722697,owned
+/page/Item:Epic_Spectre_Deflector_(level_28),28,Bucklers,Offhand,Blue,item,722698,owned
+/page/Item:Legendary_Spectre_Deflector_(level_32),32,Bucklers,Offhand,Blue,item,722690,owned
+/page/Item:Legendary_Spectre_Deflector_(level_36),36,Bucklers,Offhand,Blue,item,722691,owned
+/page/Item:Cloak_of_Troll%27s_Resistance,5,Back items,Cloak,Green|Yellow,item,719232,owned
+/page/Item:Rusted_Shirt,6,Light armor,Armor,Blue,item,708292,owned
+/page/Item:Wighthide_Armor,6,Light armor,Armor,Blue,item,708550,owned
+/page/Item:Bloodknuckle%27s_Loincloth_Waistband,None,Waist items,Belt,Yellow,item,671471,owned
+/page/Item:Bronkarz%27s_Cloak,None,Back items,Cloak,Yellow,item,628801,owned
+/page/Item:Bulwark_Helm,None,Head items,Helm,Yellow,item,628828,owned
+/page/Item:Chillring,None,Finger items,Ring,Yellow,item,628970,owned
+/page/Item:Cloak_of_Attraction,None,Back items,Cloak,Yellow,item,629007,owned
+/page/Item:Duskpalm,None,Hand items,Gloves,Yellow,item,629683,owned
+/page/Item:Flamering,None,Finger items,Ring,Blue,item,630888,owned
+/page/Item:Gloves_of_the_Scoundrel,None,Hand items,Gloves,Green,item,631158,owned
+/page/Item:Goggles_of_Unbroken_Sight,None,Eye items,Goggles,Yellow,item,631185,owned
+/page/Item:Granite_Grippers,None,Hand items,Gloves,Blue,item,631207,owned
+/page/Item:Grundok%27s_Boots,None,Feet items,Boots,Yellow,item,631310,owned
+/page/Item:Hardy_Boots,None,Feet items,Boots,Green,item,631373,owned
+/page/Item:Helm_of_Clarity,None,Head items,Helm,Green,item,631409,owned
+/page/Item:Jade_Ring,None,Finger items,Ring,Colorless,item,631610,owned
+/page/Item:Lenses_of_Peering,None,Eye items,Goggles,Blue,item,633203,owned
+/page/Item:Mantle_of_Gentle_Descent,None,Back items,Cloak,Blue,item,633412,owned
+/page/Item:Rider%27s_Chapeau,None,Head items,Helm,Blue,item,634222,owned
+/page/Item:Ring_of_Magical_Attunement,None,Finger items,Ring,Yellow,item,634240,owned
+/page/Item:Ring_of_Spellcasting,None,Finger items,Ring,Green,item,634264,owned
+/page/Item:Sparkring,None,Finger items,Ring,Green,item,634913,owned
+/page/Item:Stonering,None,Finger items,Ring,Blue,item,635074,owned
+/page/Item:The_High_Steps,None,Feet items,Boots,Blue,item,635354,owned
+/page/Item:Thin_Black_Cloak,None,Back items,Cloak,Green,item,640705,owned
+/page/Item:Traveler%27s_Bracers,None,Wrist items,Bracers,Blue,item,635601,owned

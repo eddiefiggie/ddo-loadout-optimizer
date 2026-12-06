@@ -60,6 +60,12 @@ BLANK_CATEGORIES = {
 }
 
 
+# Slave Lords Crafting revision 715666, Augment Slot addition table.
+STATION_SOCKET_CHOICES = ("Colorless", "Blue", "Yellow", "Green")
+# Existing optimizer exports represent the finished Green configuration.
+EXPORTED_SOCKET_CHOICE = "Green"
+
+
 def blank_crafting_labels(item, metadata):
     name = item["name"]
     tier = PREFIX_HOSTS.get(name)
@@ -70,13 +76,13 @@ def blank_crafting_labels(item, metadata):
             or item.get("ml") != metadata.get("ml")
             or item["ml"] != (8 if tier == "heroic" else 28)):
         raise ValueError(f"{name}: missing Slave Lords blank identity")
-    sockets = item.get("crafting")
-    if not isinstance(sockets, list) or not sockets or any(
-            not isinstance(slot, str) or not slot.endswith(" Augment Slot") for slot in sockets):
-        raise ValueError(f"{name}: invalid residual Slave Lords crafting list")
+    if "crafting" in item or "augmentUpgrades" in item:
+        raise ValueError(f"{name}: duplicate Slave Lords crafting source")
+    if EXPORTED_SOCKET_CHOICE not in STATION_SOCKET_CHOICES:
+        raise ValueError(f"{name}: exported socket choice missing from station menu")
     # The picker historically displays these five labels alphabetically before sockets.
     labels = [pool_key(slot, tier) for slot in SLOTS] + [SET_BONUS_KEYS[tier]]
-    return sorted(labels) + sockets
+    return sorted(labels) + [f"{EXPORTED_SOCKET_CHOICE} Augment Slot"]
 
 
 def prefix_options(tier):

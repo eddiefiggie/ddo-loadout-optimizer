@@ -261,7 +261,16 @@ def fixed_host_sockets(status="owned"):
                     raise ValueError(f"{path}: invalid {first_color} ordering receipt")
                 colors = colors[-1:] + colors[:-1]
             title = unquote(path[len("/page/Item:"):]).replace("_", " ")
-            key = (path, title, int(row["ml"]), row["category"], row["slot"])
+            # The rendered item infobox spells no level requirement "None".
+            # Like infobox zero in wiki_item_meta, this means usable at level 1.
+            printed_ml = row["ml"]
+            if printed_ml == "None" and row["source_kind"] == "item":
+                ml = 1
+            elif printed_ml and printed_ml.isascii() and printed_ml.isdecimal() and int(printed_ml) > 0:
+                ml = int(printed_ml)
+            else:
+                raise ValueError(f"{path}: missing or unknown fixed socket minimum level")
+            key = (path, title, ml, row["category"], row["slot"])
             if key in sockets:
                 raise ValueError(f"{key}: duplicate fixed socket receipt")
             sockets[key] = [color + " Augment Slot" for color in colors]
@@ -319,7 +328,13 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             del item["artifact_source"]
         if "socket_source" in item:
             key = (item["url"], item["name"], item["ml"], item["type"], item["slot"])
-            if item["socket_source"] == "wiki_tail":
+            if item["socket_source"] in ("wiki_mythic", "wiki_origin_union"):
+                from src.acquisition_origins import serialized_socket_labels
+                if shard is None:
+                    shard = load()
+                labels = serialized_socket_labels(item, shard["records"].get(item["name"], {}))
+                item = dict(item, crafting=labels)
+            elif item["socket_source"] == "wiki_tail":
                 if socket_tails is None:
                     socket_tails = fixed_host_sockets("owned socket tail")
                 prefix = item.get("crafting")

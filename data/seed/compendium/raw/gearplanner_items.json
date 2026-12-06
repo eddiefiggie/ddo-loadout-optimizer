@@ -11811,11 +11811,9 @@
                 "value": "25"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bloodknuckle's Loincloth Waistband",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bloodknuckle%27s_Loincloth_Waistband"
     },
@@ -15905,11 +15903,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bronkarz's Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bronkarz%27s_Cloak"
     },
@@ -16745,11 +16741,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bulwark Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_Helm"
     },
@@ -20312,9 +20306,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 8,
         "name": "Chains",
         "pack_source": "wiki_quests",
@@ -20326,9 +20317,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -21345,11 +21333,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Chillring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chillring"
     },
@@ -22295,11 +22281,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Cloak of Attraction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Attraction"
     },
@@ -22936,12 +22920,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Cloak of Troll's Resistance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Troll%27s_Resistance"
     },
@@ -30013,13 +29994,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_mythic",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_24)"
     },
@@ -30031,13 +30009,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_mythic",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_25)"
     },
@@ -41381,11 +41356,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Duskpalm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duskpalm"
     },
@@ -58376,11 +58349,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Spectre Deflector (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58407,11 +58378,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Spectre Deflector (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58438,11 +58407,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Spectre Deflector (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -66061,9 +66028,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -66073,9 +66037,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 8,
         "name": "Five Rings",
         "pack_source": "wiki_quests",
@@ -66533,11 +66494,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flamering",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamering"
     },
@@ -73682,11 +73641,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Gloves of the Scoundrel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Gloves_of_the_Scoundrel"
     },
@@ -74099,11 +74056,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of Unbroken Sight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74852,11 +74807,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Granite Grippers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Granite_Grippers"
     },
@@ -77509,11 +77462,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Grundok's Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Grundok%27s_Boots"
     },
@@ -79062,11 +79013,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Hardy Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hardy_Boots"
     },
@@ -80084,11 +80033,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Helm of Clarity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_Clarity"
     },
@@ -84496,11 +84443,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Jade Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Jade_Ring"
     },
@@ -84691,12 +84636,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Jeweled Cloak (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweled_Cloak_(level_12)"
     },
@@ -84767,13 +84710,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Jeweled Cloak (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweled_Cloak_(level_23)"
     },
@@ -88460,11 +88400,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Battleaxe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96267,9 +96205,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 28,
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
@@ -96281,9 +96216,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -109142,9 +109074,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -109154,9 +109083,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 28,
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
@@ -130955,9 +130881,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 28,
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
@@ -130969,9 +130892,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -134021,11 +133941,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Sight of the Sleepwalker",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Sight_of_the_Sleepwalker"
     },
@@ -135627,11 +135545,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Spectre Deflector (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -135663,11 +135579,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Spectre Deflector (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -143879,11 +143793,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Lenses of Peering",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lenses_of_Peering"
     },
@@ -150232,11 +150144,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Mantle of Gentle Descent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_Gentle_Descent"
     },
@@ -170395,11 +170305,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rider's Chapeau",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rider%27s_Chapeau"
     },
@@ -170846,11 +170754,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Magical Attunement",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Magical_Attunement"
     },
@@ -171379,11 +171285,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Spellcasting",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Spellcasting"
     },
@@ -174950,12 +174854,10 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rusted Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rusted_Shirt"
     },
@@ -178563,9 +178465,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "ml": 8,
         "name": "Shackles",
         "pack_source": "wiki_quests",
@@ -178577,9 +178476,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -187688,11 +187584,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Sparkring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sparkring"
     },
@@ -189593,11 +189487,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Spectre Deflector (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -189624,11 +189516,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Spectre Deflector (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -189650,11 +189540,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Spectre Deflector (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -189676,11 +189564,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Spectre Deflector (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -192348,11 +192234,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Stonering",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stonering"
     },
@@ -197431,11 +197315,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Astral Projector",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -199135,11 +199017,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Epic Astral Projector",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -199904,11 +199784,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The High Steps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_High_Steps"
     },
@@ -203739,11 +203617,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thin Black Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thin_Black_Cloak"
     },
@@ -206977,11 +206853,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Traveler's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Traveler%27s_Bracers"
     },
@@ -211918,12 +211792,10 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Wighthide Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Wighthide_Armor"
     },
