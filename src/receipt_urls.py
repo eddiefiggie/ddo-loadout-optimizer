@@ -29,7 +29,7 @@ def receipt_paths(directory, metadata):
         level = row.get("ml", row.get("minimum_level"))
         if not path.startswith("/page/Item:") or not re.fullmatch(r"[1-9][0-9]*", revision or ""):
             return
-        if level == "None" and (kind == "item" or table in ("trinket_identity_rows", "finger_identity_rows", "back_identity_rows")):
+        if level == "None" and (kind == "item" or table in ("trinket_identity_rows", "finger_identity_rows", "back_identity_rows", "head_identity_rows", "neck_identity_rows", "wrist_identity_rows", "hand_identity_rows", "feet_identity_rows", "waist_identity_rows")):
             ml = 1
         elif re.fullmatch(r"[1-9][0-9]*", level or ""):
             ml = int(level)
@@ -77,6 +77,27 @@ def receipt_paths(directory, metadata):
     for table in ("back_identity_rows", "back_crafting_rows"):
         for row in rows(table):
             add(table, row, "Back items", "Cloak", "category", "206371")
+    for table in ("head_identity_rows", "head_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Head items", "Helm", "category", "206374")
+    for table in ("neck_identity_rows", "neck_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Neck items", "Necklace", "category", "206376")
+    for table in ("wrist_identity_rows", "wrist_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Wrist items", "Bracers", "category", "206369")
+    for table in ("waist_identity_rows", "waist_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Waist items", "Belt", "category", "206367")
+    for table in ("quarterstaff_identity_rows", "quarterstaff_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Quarterstaffs", "Weapon", "category", "671052")
+    for table in ("hand_identity_rows", "hand_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Hand items", "Gloves", "category", "206372")
+    for table in ("feet_identity_rows", "feet_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Feet items", "Boots", "category", "206368")
     for row in rows("armor_ac"):
         category = row["armor_type"]
         add("armor_ac", row, category, "Armor", "category", ARMOR_REVISIONS[category])

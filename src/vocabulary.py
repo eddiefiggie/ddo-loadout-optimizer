@@ -98,6 +98,9 @@ def iter_affixes(obj):
     instead of recursing past it.
     """
     if isinstance(obj, dict):
+        if "affix_carrier_source" in obj:
+            from src.wiki_affix_carriers import carrier_affixes
+            yield from carrier_affixes(obj)[1]
         if "name" in obj and "value" in obj:
             yield obj
         else:

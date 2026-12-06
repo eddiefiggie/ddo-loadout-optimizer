@@ -11,8 +11,8 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
-    assert len(owned) == 8205 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 and all("url" not in r for r in linked)
+    assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 538
+    assert sum("url" in r for r in raw) == 272
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -206,7 +206,15 @@ def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
 
         assert pair[0]["crafting"][-1:] == ["Green Augment Slot"]
 
-    host = next(x for x in blanks if x.get("slot") == "Belt")
+    host = next(x for x in blanks if x["name"] == "Chains" and x["structure_source"] == "wiki_slavers_alternate")
+    for changes in ({"worn_slots": ["Necklace"]}, {"worn_slots": ["Necklace", "Boots"]},
+                    {"revid": 1}, {"ml": 28}, {"slot": "Belt"}):
+        bad = {"records": {"Chains": dict(records["Chains"], **changes)}}
+        try:
+            next(HM.resolve_structure([host], bad))
+        except ValueError:
+            continue
+        raise AssertionError(f"Changed alternate-slot receipt accepted: {changes}")
     with patch("src.slavers.STATION_SOCKET_CHOICES", ("Colorless", "Blue", "Yellow")):
         try:
             list(HM.resolve_structure([host]))
@@ -398,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 1619 and all("url" not in r for r in owners)
+    assert len(owners) == 1885 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -590,3 +598,172 @@ def test_back_category_receipts_and_level_holds():
             qualifier = {"Enhancement": "", "Insight": "Insightful ", "Quality": "Quality "}[option["bonus_type"]]
             labels.append(f"{qualifier}{option['stat']} +{option['value']}")
         assert sorted(labels) == sorted(receipt["printed_choices"].split("|"))
+
+
+def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift():
+    from unittest.mock import patch
+    from src import vocabulary as vocab, wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if "affix_carrier_source" in r]
+    assert len(owners) == 23 and all(r["affixes"] == [] for r in owners)
+    resolved = list(HM.resolve_structure(owners))
+    assert sum(len(r["affixes"]) for r in resolved) == 25
+    # Digests measured on sealed .12 before deleting the placements.
+    population = vocab.generate_registries()
+    for field, expected in {
+        "affix_names": "c3bcad1932bfe010f749363cc48d7315595699150a8f2d91bccedcefe874a80f",
+        "bonus_types": "f0de7fa23d3e66c718ab8480cd4ef3ab79f3eded6215ae3d0bfb4cbe30fdc19f",
+    }.items():
+        assert hashlib.sha256(json.dumps(population[field]).encode()).hexdigest() == expected
+    host = next(r for r in owners if r["name"] == "Toothpick")
+
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("invalid affix carrier accepted")
+
+    rejected(dict(host, affixes=[{"name": "Keen", "type": "Bool", "value": 1}]))
+    rejected(dict(host, affix_carrier_source=owners[0]["affix_carrier_source"]))
+    receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)["Toothpick"]
+    for change in ({"revid": 1}, {"unread": ["conditional"]}, {"affixes": receipt["affixes"][::-1]}):
+        with patch.object(carriers, "_records", return_value={"Toothpick": dict(receipt, **change)}):
+            rejected(host)
+
+
+def test_head_category_owned_prefixes_and_held_incomplete_menu():
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [row for row in raw if "head_prefix_source" in row]
+    assert len(owners) == 54 and all("crafting" not in row for row in owners)
+    for row in owners:
+        assert row["socket_source"] == "wiki_tail"
+    copied = dict(owners[0], head_prefix_source=owners[1]["head_prefix_source"])
+    try:
+        list(HM.resolve_structure([copied]))
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("another Head receipt was accepted")
+    menus = host_menus()
+    for name, expected in [
+        ("Silver Dragonscale Helmet", {("Strength", "Insight", 6), ("Dexterity", "Insight", 6), ("Intelligence", "Insight", 6)}),
+        ("Legendary Alchemist's Crown", {("Wisdom", "Enhancement", 13), ("Wisdom", "Insight", 6), ("Wisdom", "Quality", 3)}),
+    ]:
+        assert len(menus[name]) == 3
+        assert {(r["stat"], r["bonus_type"], r["value"]) for r in menus[name]} == expected
+    crown = next(row for row in raw if row["name"] == "Alchemist's Crown")
+    assert "head_prefix_source" not in crown
+
+
+def test_neck_category_prefixes_require_exact_host_and_preserve_finished_menu():
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [row for row in raw if "neck_prefix_source" in row]
+    assert len(owners) == 24 and all("crafting" not in row for row in owners)
+    for changed in [dict(owners[0], neck_prefix_source=owners[1]["neck_prefix_source"]),
+                    dict(owners[0], crafting=["Fang (Accessory)"])]:
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("incorrect or duplicate Neck crafting source accepted")
+    name = "Legendary Alchemist's Pendant"
+    menu = host_menus()[name]
+    assert len(menu) == 3
+    assert {(r["stat"], r["bonus_type"], r["value"]) for r in menu} == {
+        ("Constitution", "Enhancement", 13), ("Constitution", "Insight", 6),
+        ("Constitution", "Quality", 3)}
+    ordinary = next(row for row in raw if row["name"] == "Alchemist's Pendant")
+    assert "neck_prefix_source" not in ordinary
+
+
+def test_wrist_receipts_preserve_scale_domain_and_incomplete_menu():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [row for row in raw if "wrist_prefix_source" in row]
+    assert len(owners) == 23 and all("crafting" not in row for row in owners)
+    scale = next(row for row in owners if row["name"] == "Legendary Kopru Bracers")
+    assert next(HM.resolve_structure([scale]))["crafting"][0] == "Scale (Accessory)"
+    for changed in [dict(scale, wrist_prefix_source=owners[0]["wrist_prefix_source"]),
+                    dict(scale, crafting=["Scale (Weapon)"])]:
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("incorrect or duplicated Wrist prefix accepted")
+    ordinary = next(row for row in raw if row["name"] == "Fabricator's Bracers")
+    assert ordinary["crafting"] == ["Nearly Finished"]
+    assert "wrist_prefix_source" not in ordinary
+
+
+def test_waist_prefix_ownership_and_corroborating_finished_choices():
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [row for row in raw if "waist_prefix_source" in row]
+    assert len(owners) == 24 and all("crafting" not in row for row in owners)
+    claw = next(row for row in owners if row["name"] == "Legendary Seaweed-woven Belt")
+    assert next(HM.resolve_structure([claw]))["crafting"][0] == "Claw (Accessory)"
+    other = next(row for row in owners if row["name"] == "The Unbreakable Cord")
+    for changed in [dict(claw, waist_prefix_source=other["waist_prefix_source"]),
+                    dict(claw, crafting=["Claw (Accessory)"])]:
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("incorrect or duplicated Waist receipt accepted")
+    menus = host_menus()
+    for name, value, stats in [
+        ("Black Satin Waist", 1, ("Intelligence", "Wisdom", "Charisma")),
+        ("Legendary Black Satin Waist", 3, ("Intelligence", "Wisdom", "Charisma")),
+        ("The Cornerstone Champion", 3, ("Strength", "Dexterity", "Wisdom")),
+    ]:
+        assert len(menus[name]) == 3
+        assert {(r["stat"], r["bonus_type"], r["value"]) for r in menus[name]} == {
+            (stat, "Quality", value) for stat in stats}
+
+
+def test_quarterstaff_prefix_domain_and_specialty_holds():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    by_name = {row["name"]: row for row in raw}
+    owners = [row for row in raw if "quarterstaff_prefix_source" in row]
+    assert len(owners) == 4 and all("crafting" not in row for row in owners)
+    spear = by_name["Legendary Spearfisher"]
+    assert next(HM.resolve_structure([spear]))["crafting"][0] == "Scale (Weapon)"
+    for name in ("Attuned Bone Quarterstaff", "Dinosaur Bone Quarterstaff"):
+        host = by_name[name]
+        assert "Fang (Weapon) (quarterstaff)" in host["crafting"]
+        assert "Scale (Weapon) (quarterstaff)" in host["crafting"]
+        assert "quarterstaff_prefix_source" not in host
+    assert by_name["The Eclipse Itself"]["crafting"] == ["Nearly Finished"]
+    for changed in [dict(spear, crafting=["Scale (Weapon)"]),
+                    dict(spear, quarterstaff_prefix_source=by_name["Calamitous Quarterstaff"]["quarterstaff_prefix_source"])]:
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("incorrect or duplicate quarterstaff source accepted")
+
+
+def test_hand_and_feet_prefixes_reject_cross_host_ownership():
+    from src.nearly_finished import host_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    by_name = {row["name"]: row for row in raw}
+    for table, count in (("hand", 23), ("feet", 22)):
+        key = table + "_prefix_source"
+        hosts = [row for row in raw if key in row]
+        assert len(hosts) == count and all("crafting" not in row for row in hosts)
+        try:
+            list(HM.resolve_structure([dict(hosts[0], **{key: hosts[1][key]})]))
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("another host's crafting prefix was accepted")
+    for name in ("Tinker's Gloves", "Fabricator's Gauntlets"):
+        assert by_name[name]["crafting"] == ["Nearly Finished"]
+    for name, stat in (("Legendary Tinkerer's Gloves", "Dexterity"), ("Legendary Fabricator's Gauntlets", "Strength")):
+        assert {(r["stat"], r["bonus_type"], r["value"]) for r in host_menus()[name]} == {
+            (stat, "Enhancement", 13), (stat, "Insight", 6), (stat, "Quality", 3)}
+    for name, value in (("Legendary Sunken Slippers", 3), ("Sunken Slippers", 1)):
+        assert {(r["stat"], r["bonus_type"], r["value"]) for r in host_menus()[name]} == {
+            (stat, "Quality", value) for stat in ("Intelligence", "Wisdom", "Charisma")}

@@ -9,6 +9,13 @@ from urllib.parse import unquote
 def host_prefixes(directory, table="trinket"):
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
+        "hand": ("Hand items", 206372, "Gloves"),
+        "feet": ("Feet items", 206368, "Boots"),
+        "quarterstaff": ("Quarterstaffs", 671052, "Weapon"),
+        "waist": ("Waist items", 206367, "Belt"),
+        "wrist": ("Wrist items", 206369, "Bracers"),
+        "neck": ("Neck items", 206376, "Necklace"),
+        "head": ("Head items", 206374, "Helm"),
         "back": ("Back items", 206371, "Cloak"),
         "finger": ("Finger items", 650636, "Ring"),
     }[table]
@@ -18,6 +25,8 @@ def host_prefixes(directory, table="trinket"):
         printed = tuple(f"Lamordia: {mood} Slot (Accessory)" for mood in melancholy[:size])
         # The serialized prefix places Dolorous first on these verified hosts.
         menus[printed] = tuple(f"{mood} (Accessory)" for mood in sorted(melancholy[:size]))
+    if table in ("wrist", "hand", "feet"):
+        menus[("Isle of Dread: Scale Slot (Accessory): Empty",)] = ("Scale (Accessory)",)
     menus[("Isle of Dread: Fang Slot (Accessory): Empty",)] = ("Fang (Accessory)",)
     menus[("Isle of Dread: Claw Slot (Accessory): Empty",)] = ("Claw (Accessory)",)
     artifact_slots = ("Scale", "Fang", "Claw", "Horn")
@@ -26,6 +35,14 @@ def host_prefixes(directory, table="trinket"):
     for pool in ("Ability Score", "Spell Focus", "Insightful Ability Score", "Healing Amplification", "Quality Ability Score"):
         labels = (f"Nearly Complete: {pool}",)
         menus[labels] = labels
+
+    if table == "feet":
+        menus[("Nearly Complete: Skill",)] = ("Nearly Complete: Skill",)
+    if table == "quarterstaff":
+        menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
+        for size in (3, 4):
+            printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
+            menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
 
     hosts = {}
     with (Path(directory) / f"{table}_crafting_rows.csv").open(newline="", encoding="utf-8") as stream:

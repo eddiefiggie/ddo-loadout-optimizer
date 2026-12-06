@@ -66,6 +66,21 @@ STATION_SOCKET_CHOICES = ("Colorless", "Blue", "Yellow", "Green")
 EXPORTED_SOCKET_CHOICE = "Green"
 
 
+def alternate_blank_structure(name, metadata):
+    """Second wearable position printed by the six revisioned Slave Lords blank pages."""
+    tier = PREFIX_HOSTS.get(name)
+    positions = {
+        "Chains": ["Necklace", "Belt"], "Five Rings": ["Ring", "Trinket"],
+        "Shackles": ["Bracers", "Boots"],
+    }.get(name.removeprefix("Legendary "))
+    if (not positions or not tier or metadata.get("revid") != BLANK_REVISIONS[name]
+            or metadata.get("worn_slots") != positions or metadata.get("slot") != positions[0]
+            or metadata.get("type") != BLANK_CATEGORIES[positions[0]]
+            or metadata.get("ml") != (8 if tier == "heroic" else 28)):
+        raise ValueError(f"{name}: missing exact alternate wearable position")
+    return {"ml": metadata["ml"], "slot": positions[1], "type": BLANK_CATEGORIES[positions[1]]}
+
+
 def blank_crafting_labels(item, metadata):
     name = item["name"]
     tier = PREFIX_HOSTS.get(name)

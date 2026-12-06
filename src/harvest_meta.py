@@ -340,7 +340,7 @@ def ordinary_bone_weapon_hosts():
 
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
-    accessory_hosts = {}
+    prefix_hosts = {}
     blank_hosts = None
     bone_hosts = None
     finish_menus = None
@@ -348,7 +348,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -356,7 +356,13 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 shard = load()
             receipt = shard["records"].get(item["name"], {})
             fields = ("ml", "slot", "type")
-            if (item["structure_source"] != "wiki" or any(k in item for k in fields)
+            owner = item["structure_source"]
+            if owner == "wiki_slavers_alternate":
+                from src.slavers import alternate_blank_structure
+                if item.get("slavers_blank_source") != "wiki":
+                    raise ValueError(f"{item['name']}: missing Slave Lords blank receipt")
+                receipt = dict(receipt, **alternate_blank_structure(item["name"], receipt))
+            if (owner not in ("wiki", "wiki_slavers_alternate") or any(k in item for k in fields)
                     or not receipt.get("revid") or type(receipt.get("ml")) is not int
                     or not all(isinstance(receipt.get(k), str) and receipt[k] for k in ("slot", "type"))):
                 raise ValueError(f"{item['name']}: invalid or duplicate structural source")
@@ -403,6 +409,19 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{key}: missing or duplicate category URL source")
             item = dict(item, url=paths[key])
             del item["url_source"]
+        if "affix_carrier_source" in item:
+            from src.wiki_affix_carriers import carrier_affixes
+            if shard is None:
+                shard = load()
+            meta = shard["records"].get(item["name"], {})
+            revision, affixes = carrier_affixes(item)
+            path = item.get("url", "")
+            if (meta.get("revid") != revision or not path.startswith("/page/Item:")
+                    or unquote(path[11:]).replace("_", " ") != item["name"]
+                    or any(meta.get(k) != item.get(k) for k in ("ml", "slot", "type"))):
+                raise ValueError(f"{item['name']}: incorrect affix carrier identity")
+            item = dict(item, affixes=affixes)
+            del item["affix_carrier_source"]
         if "artifact_source" in item:
             if artifact_roster is None:
                 from src.harvest_affixes import _artifact_capacities
@@ -412,19 +431,20 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
-        for table in ("trinket", "finger", "back"):
+        for table in ("trinket", "finger", "back", "head", "neck", "wrist", "waist", "hand", "feet", "quarterstaff"):
             source = table + "_prefix_source"
             if source not in item:
                 continue
             from src.trinket_crafting import host_prefixes
-            if table not in accessory_hosts:
-                accessory_hosts[table] = host_prefixes(os.path.dirname(SHARD_PATH), table)
+            if table not in prefix_hosts:
+                prefix_hosts[table] = host_prefixes(os.path.dirname(SHARD_PATH), table)
             key = (item.get("url"), item["name"], item.get("ml"), item.get("type"), item.get("slot"))
-            entry = accessory_hosts[table].get(key)
+            entry = prefix_hosts[table].get(key)
             if (entry is None or entry[0] != item[source]
                     or item.get("socket_source") != "wiki_tail"
                     or "crafting" in item or "augmentUpgrades" in item):
-                raise ValueError(f"{key}: invalid or duplicate accessory crafting prefix")
+                domain = "weapon" if table == "quarterstaff" else "accessory"
+                raise ValueError(f"{key}: invalid or duplicate {domain} crafting prefix")
             if any("(artifact)" in label for label in entry[1]):
                 if item.get("artifact") is not True or artifact_roster is None or (key[0], key[2]) not in artifact_roster:
                     raise ValueError(f"{key}: missing independent artifact membership")

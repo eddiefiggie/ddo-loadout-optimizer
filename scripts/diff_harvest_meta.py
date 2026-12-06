@@ -68,11 +68,21 @@ def diff(raw_items, pages_by_title, pin_date, corrected, ruled=None, owned_shard
         m = W.meta(page)
         for f in FIELDS:
             if ((f == "quests" and r.get("quest_source") == "wiki") or
-                    (f in ("ml", "slot", "type") and r.get("structure_source") == "wiki")):
+                    (f in ("ml", "slot", "type") and r.get("structure_source") in ("wiki", "wiki_slavers_alternate"))):
                 if owned_shard is None:
                     owned_shard = harvest_meta.load()
                 prior = owned_shard["records"][r["name"]][f]
                 current = m.get(f)
+                if f in ("ml", "slot", "type") and r.get("structure_source") == "wiki_slavers_alternate":
+                    from src.slavers import BLANK_CATEGORIES, alternate_blank_structure
+                    metadata = owned_shard["records"][r["name"]]
+                    prior = alternate_blank_structure(r["name"], metadata)[f]
+                    if f != "ml":
+                        slots = m.get("worn_slots") or []
+                        if slots == metadata["worn_slots"]:
+                            current = slots[1] if f == "slot" else BLANK_CATEGORIES[slots[1]]
+                        else:
+                            current = None
                 if current == prior:
                     counts[f + ":owned-wiki"] += 1
                 else:
