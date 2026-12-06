@@ -275,8 +275,19 @@ def test_wiki_quest_owners_have_no_raw_payload_and_resolve_exact_order():
         quests = shard["records"][row["name"]]["quests"]
         expected["quests"] = quests
         if "pack_source" in expected:
-            assert expected.pop("pack_source") == "wiki_quests"
-            expected["pack"], = {mapping[q]["pack"] for q in quests}
+            owner = expected.pop("pack_source")
+            if owner == "wiki_dread_accessory:704041":
+                assert quests == ["The Isle of Dread"]
+                expected["pack"] = quests[0]
+            else:
+                pack, = {mapping[q]["pack"] for q in quests}
+                if owner.startswith("wiki_quests_export:"):
+                    assert owner == "wiki_quests_export:" + pack
+                    expected["pack"] = HM._PACK_EXPORT_NAMES[pack]
+                else:
+                    assert owner == "wiki_quests" or owner == HM.reviewed_pack_owner(
+                        row["name"], shard["records"][row["name"]], quests, [mapping[q] for q in quests])
+                    expected["pack"] = pack
         assert result == expected
 
 
