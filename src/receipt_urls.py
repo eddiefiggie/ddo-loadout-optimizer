@@ -89,6 +89,13 @@ def receipt_paths(directory, metadata):
     for table in ("waist_identity_rows", "waist_crafting_rows"):
         for row in rows(table):
             add(table, row, "Waist items", "Belt", "category", "206367")
+    for table, category, revision in (
+        ("longbow_identity_rows", "Long Bows", "671066"),
+        ("shortsword_identity_rows", "Short Swords", "706056"),
+        ("scimitar_identity_rows", "Scimitars", "671063"),
+    ):
+        for row in rows(table):
+            add(table, row, category, "Weapon", "category", revision)
     for table in ("docent_identity_rows", "club_identity_rows"):
         category, slot, revision = ("Docents", "Armor", "412496") if table == "docent_identity_rows" else ("Clubs", "Weapon", "671051")
         for row in rows(table):

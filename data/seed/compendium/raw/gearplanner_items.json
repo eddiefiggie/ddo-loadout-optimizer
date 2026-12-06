@@ -231,7 +231,7 @@
         "name": "+1 Starter Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Longbow"
+        "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974"
     },
     {
         "affixes": [
@@ -254,7 +254,7 @@
         "name": "+1 Starter Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Longbow"
+        "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974"
     },
     {
         "affixes": [
@@ -351,7 +351,7 @@
         "name": "+1 Starter Scimitar",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Scimitar"
+        "url_source": "wiki_receipt_path:cc07c6d047ec61ceee98ea1c0c3e4948b026f96809f771e25eb80d7c7e573e5d"
     },
     {
         "affixes": [
@@ -392,7 +392,7 @@
         "name": "+1 Starter Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Shortsword"
+        "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50"
     },
     {
         "affixes": [],
@@ -8041,7 +8041,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bravo%27s_Sword"
+        "url_source": "wiki_receipt_path:4eb940fafee70f9d797ac095d91cd5a7a0bcce367c297a5fb271a220195da10b"
     },
     {
         "affixes": [],
@@ -9862,33 +9862,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b4f04cd13d7565cc1939899e2d270a7eb7ecf645b9884c775df2df2fe40762b5",
-        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75"
+        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75",
+        "longbow_prefix_source": "753e6af9cd360ebe1a3e3c02bd5be4d55afac9889819b39b5d4718de481f3b1b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b4f04cd13d7565cc1939899e2d270a7eb7ecf645b9884c775df2df2fe40762b5",
-        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75"
+        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75",
+        "longbow_prefix_source": "753e6af9cd360ebe1a3e3c02bd5be4d55afac9889819b39b5d4718de481f3b1b"
     },
     {
         "affixes": [],
@@ -10004,18 +9996,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Scimitar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:58a73acdb615a7e40c0ffaf6d893184e8fecf721aee7e739a2a8ad301bbb9a9d",
-        "affix_carrier_source": "numeric:895e430c5fed88dd330530133a5348fce6cf6da74068827f3d5a0e85277df372"
+        "affix_carrier_source": "numeric:895e430c5fed88dd330530133a5348fce6cf6da74068827f3d5a0e85277df372",
+        "scimitar_prefix_source": "749dc37a0b00af0a043a955bafa5df9e7eaa7687f0a2bbd68f6bdbc17ba0c56b"
     },
     {
         "affixes": [],
@@ -10034,18 +10022,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:403b5af0466dbca937f068ea37d0ef799608174d2972da8a4cd15196113bf3e7",
-        "affix_carrier_source": "numeric:a6740d9193f0ff2d0d62f845b3ec80b8c3f0539f9c1138cbe03df917558360eb"
+        "affix_carrier_source": "numeric:a6740d9193f0ff2d0d62f845b3ec80b8c3f0539f9c1138cbe03df917558360eb",
+        "shortsword_prefix_source": "3b1e398286aee56b843df3474d013133469d654401ea4c6071e123c013aad395"
     },
     {
         "affixes": [],
@@ -16312,7 +16296,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dampened_Shatterbow"
+        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f"
     },
     {
         "affixes": [
@@ -16346,7 +16330,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dampened_Shatterbow"
+        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f"
     },
     {
         "affixes": [],
@@ -23060,8 +23044,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_17)",
-        "affix_carrier_source": "numeric:f0c9119451e439f372052e64579f8e2233ad9a1e3dbd99f4190fcc51351854b8"
+        "affix_carrier_source": "numeric:f0c9119451e439f372052e64579f8e2233ad9a1e3dbd99f4190fcc51351854b8",
+        "url_source": "wiki_receipt_path:83d4b2f2c0c1577e7a0d9a2dc3a717e4e1fd39aa817e78d3e43b1cac0b5c133f"
     },
     {
         "affixes": [],
@@ -23069,8 +23053,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_18)",
-        "affix_carrier_source": "numeric:ca5903c79da6f62c40fb0cc22bbe94adc2b93544dca437a46890700e2a67cb93"
+        "affix_carrier_source": "numeric:ca5903c79da6f62c40fb0cc22bbe94adc2b93544dca437a46890700e2a67cb93",
+        "url_source": "wiki_receipt_path:b68f8d4d3c85d349723493a25eab9548746922f16b7addfbff232f8fac40bcd3"
     },
     {
         "affixes": [],
@@ -23078,8 +23062,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_19)",
-        "affix_carrier_source": "numeric:b9064767a801fda635dd2386222192317810b6a484effe59f6e8578b9383e547"
+        "affix_carrier_source": "numeric:b9064767a801fda635dd2386222192317810b6a484effe59f6e8578b9383e547",
+        "url_source": "wiki_receipt_path:9d624bab584bc9f8c7e7ec6b2ee8734bcddadc0fda00a2e2ef554e1e72fe5c83"
     },
     {
         "affixes": [],
@@ -23087,8 +23071,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_26)",
-        "affix_carrier_source": "numeric:42ddaf882caec9500d85eb551290284a102d3c5b644b3431f952f1f1a8c19344"
+        "affix_carrier_source": "numeric:42ddaf882caec9500d85eb551290284a102d3c5b644b3431f952f1f1a8c19344",
+        "url_source": "wiki_receipt_path:1f75b663cf4ced5c7ef0bb2c896d87ee5420093bf7687ebd41e3575b7e361a0b"
     },
     {
         "affixes": [],
@@ -23096,8 +23080,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_27)",
-        "affix_carrier_source": "numeric:b57498cb474f2f30a51c477bff200d43afd0b203747f8801a39631656cdab73f"
+        "affix_carrier_source": "numeric:b57498cb474f2f30a51c477bff200d43afd0b203747f8801a39631656cdab73f",
+        "url_source": "wiki_receipt_path:fb756e9ef3b6c8328881322cdaa203ca7f0abb8bdf6272d0fc61e5dc2b849c6e"
     },
     {
         "affixes": [],
@@ -23105,8 +23089,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_28)",
-        "affix_carrier_source": "numeric:fbd65d60c6b0402dd3da76aa03f20a6596378e99d21e3d56282337bbf6998f79"
+        "affix_carrier_source": "numeric:fbd65d60c6b0402dd3da76aa03f20a6596378e99d21e3d56282337bbf6998f79",
+        "url_source": "wiki_receipt_path:81673ca87a070af556fb8a94ad6c78a6ee24603b1dd6ade26bdafed115cf6f39"
     },
     {
         "affixes": [],
@@ -23606,7 +23590,7 @@
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Longbow"
+        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04"
     },
     {
         "affixes": [
@@ -23629,7 +23613,7 @@
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Longbow"
+        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04"
     },
     {
         "affixes": [
@@ -35321,8 +35305,8 @@
         "name": "Fintan's Bite",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Fintan%27s_Bite",
-        "affix_carrier_source": "numeric:12d5aac27963aaeaeb0aca7a647488edd0bd79d41ef62d8cd91eef96dc46b5ae"
+        "affix_carrier_source": "numeric:12d5aac27963aaeaeb0aca7a647488edd0bd79d41ef62d8cd91eef96dc46b5ae",
+        "url_source": "wiki_receipt_path:47b3475ba8889459702658eaf043570c21ceafba5afdc904254841ca6730f39c"
     },
     {
         "affixes": [],
@@ -35917,8 +35901,8 @@
         "affixes": [],
         "name": "Flame Blade (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_1)",
-        "affix_carrier_source": "numeric:288f0e32dd06208cd2ffb82d9f64f90bb8b3fff772f0dcd2c3bfca7a96c56e26"
+        "affix_carrier_source": "numeric:288f0e32dd06208cd2ffb82d9f64f90bb8b3fff772f0dcd2c3bfca7a96c56e26",
+        "url_source": "wiki_receipt_path:ec5f78dcaea95be8c87fc31272dd09730c35f015949a7db5c8999063105ab5af"
     },
     {
         "affixes": [
@@ -35950,7 +35934,7 @@
         ],
         "name": "Flame Blade (level 10)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_10)"
+        "url_source": "wiki_receipt_path:359bc1237d9898cbd0a0d5348d3a1416d3aed2f563009e1e613eefa3d6bc7509"
     },
     {
         "affixes": [
@@ -35987,7 +35971,7 @@
         ],
         "name": "Flame Blade (level 15)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_15)"
+        "url_source": "wiki_receipt_path:c11bb40da27227cc1304e60111ea673d0707014d57da7b92f2f89ef5c4c36581"
     },
     {
         "affixes": [
@@ -36024,7 +36008,7 @@
         ],
         "name": "Flame Blade (level 20)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_20)"
+        "url_source": "wiki_receipt_path:3c91364b7fa05721b4f694a077c421a4c68619373c6ec6906b466f36638e45b3"
     },
     {
         "affixes": [
@@ -36061,7 +36045,7 @@
         ],
         "name": "Flame Blade (level 25)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_25)"
+        "url_source": "wiki_receipt_path:9b35f7a274bedf71d8570093fc538cce427555e60574bb9f4520fd1be7144912"
     },
     {
         "affixes": [
@@ -36098,14 +36082,14 @@
         ],
         "name": "Flame Blade (level 30)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_30)"
+        "url_source": "wiki_receipt_path:fafede536583a0aa6d9c37106efb6a3ec57525f7fd1429daa0593112cfbc6948"
     },
     {
         "affixes": [],
         "name": "Flame Blade (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_5)",
-        "affix_carrier_source": "numeric:732c3114dc86407796798ae00c5a2f81e94566b3ce812df215d0523b3e111246"
+        "affix_carrier_source": "numeric:732c3114dc86407796798ae00c5a2f81e94566b3ce812df215d0523b3e111246",
+        "url_source": "wiki_receipt_path:2c21cf05649b294027531a3be193e43b386e2b36984a8df7ccb16621719369d6"
     },
     {
         "affixes": [
@@ -50624,35 +50608,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ad61bd0da6721ec2ae628e6773e354361a710bfc783ed963b8e721836ea4a2b9",
-        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013"
+        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013",
+        "longbow_prefix_source": "32892b6e99995661f58dc5bde4d512a4c5d8d0257b4cce325bf1e10fb487cca7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ad61bd0da6721ec2ae628e6773e354361a710bfc783ed963b8e721836ea4a2b9",
-        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013"
+        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013",
+        "longbow_prefix_source": "32892b6e99995661f58dc5bde4d512a4c5d8d0257b4cce325bf1e10fb487cca7"
     },
     {
         "affixes": [],
@@ -50774,19 +50748,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Scimitar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:81df7d4ded6209e34d2b9297cc4c3dd2d054377798db2c008f4ced7944338d8f",
-        "affix_carrier_source": "numeric:e47b42cedcbd211aeb0cbccb658fbf58181793094ab11c1a61d2b6981254397a"
+        "affix_carrier_source": "numeric:e47b42cedcbd211aeb0cbccb658fbf58181793094ab11c1a61d2b6981254397a",
+        "scimitar_prefix_source": "c939925dc3d5d018b474844b38d4812cda6ba6834d217ff837071a5b372ec44a"
     },
     {
         "affixes": [],
@@ -50806,19 +50775,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:efbd829c97b2559a8461e88786b510e9f2b1a4c2bf35993983e1f17e253846d1",
-        "affix_carrier_source": "numeric:3c985acb5e8c776d91ee443e3ab5a4b72127f7af419f48ce11fea19e1e2ce31c"
+        "affix_carrier_source": "numeric:3c985acb5e8c776d91ee443e3ab5a4b72127f7af419f48ce11fea19e1e2ce31c",
+        "shortsword_prefix_source": "9b921401f73aac473bf837d042aa3e9127c0da91ba4e21976899b2100a9b4bcb"
     },
     {
         "affixes": [],
@@ -51415,35 +51379,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:04dcc86cfa3a26006886af61241babebfcd47fe13bdc617f80c82be7d3a916f6",
-        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb"
+        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb",
+        "longbow_prefix_source": "431c241670c88769539b8ac23fed2c6aafb4420b01d2324436957e88a068762b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:04dcc86cfa3a26006886af61241babebfcd47fe13bdc617f80c82be7d3a916f6",
-        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb"
+        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb",
+        "longbow_prefix_source": "431c241670c88769539b8ac23fed2c6aafb4420b01d2324436957e88a068762b"
     },
     {
         "affixes": [],
@@ -51554,19 +51508,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Scimitar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:db4676b5014e3ad74139eefc85b5f9227d51476778e7369683fd8be740813691",
-        "affix_carrier_source": "numeric:8fe4a903a940e928035facdc59d56c838fbb71bc59e3f0cbd82d71414e3afaca"
+        "affix_carrier_source": "numeric:8fe4a903a940e928035facdc59d56c838fbb71bc59e3f0cbd82d71414e3afaca",
+        "scimitar_prefix_source": "ef64bf37201ad5fd7701e00dfbc8ebbc3123a22874a089f4a2117f6999ad8bba"
     },
     {
         "affixes": [],
@@ -51586,19 +51535,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:de6d5c059463ae3b93a30ce89d9392cdd3c9da221383c0697a0d60c277b22209",
-        "affix_carrier_source": "numeric:ee982e9f493885555c83b032b20100acb6f64171e7467444dfbc45e136168a1f"
+        "affix_carrier_source": "numeric:ee982e9f493885555c83b032b20100acb6f64171e7467444dfbc45e136168a1f",
+        "shortsword_prefix_source": "b64ba163dde46eb6d456fdd8f564c5a1402e8e142a9d2fea09635aa8b54764b6"
     },
     {
         "affixes": [],
@@ -52628,16 +52572,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Commodore Alaina's Cutlass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:ebb5d673e875721c6d8fb1d758edddc1192f239f769945c094045fdb63cc2c08"
+        "affix_carrier_source": "numeric:ebb5d673e875721c6d8fb1d758edddc1192f239f769945c094045fdb63cc2c08",
+        "scimitar_prefix_source": "a7a58a7ea1331907fa5ecbb1bd727ddaf8983723153cacd4ad73fbc028c6b2db"
     },
     {
         "affixes": [],
@@ -78113,7 +78055,7 @@
         "name": "Moldy Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moldy_Longbow"
+        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
     },
     {
         "affixes": [
@@ -78126,7 +78068,7 @@
         "name": "Moldy Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moldy_Longbow"
+        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
     },
     {
         "affixes": [
@@ -80322,8 +80264,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Longbow",
-        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114"
+        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114",
+        "url_source": "wiki_receipt_path:b7c5d00db855f7efef201a25873974e13c7a7a85a634497684d83b4c5afbda2d"
     },
     {
         "affixes": [],
@@ -80331,8 +80273,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Longbow",
-        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114"
+        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114",
+        "url_source": "wiki_receipt_path:b7c5d00db855f7efef201a25873974e13c7a7a85a634497684d83b4c5afbda2d"
     },
     {
         "affixes": [],
@@ -80376,8 +80318,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Scimitar",
-        "affix_carrier_source": "numeric:c0fcc36f611b66f455abed99332e31d6f375df6189a96b62047ed229b797d341"
+        "affix_carrier_source": "numeric:c0fcc36f611b66f455abed99332e31d6f375df6189a96b62047ed229b797d341",
+        "url_source": "wiki_receipt_path:98e357f2d2180bd36401e87464c45dda9aa2dcf67c64f5616258492237f135e9"
     },
     {
         "affixes": [],
@@ -80385,8 +80327,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Shortsword",
-        "affix_carrier_source": "numeric:e6bb06428720817af1d235eccfa99812671540e18005213667030fcd4ae2ff58"
+        "affix_carrier_source": "numeric:e6bb06428720817af1d235eccfa99812671540e18005213667030fcd4ae2ff58",
+        "url_source": "wiki_receipt_path:089bd099c869b06ba738e6cec40344f7a1911eac16ce213121eb4ac71457bd70"
     },
     {
         "affixes": [],
@@ -88405,8 +88347,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_16)",
-        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6"
+        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6",
+        "url_source": "wiki_receipt_path:4f466f77a1698b1c65d63ac54ea15f5ddbe77864988abd4a3f11fc39a47b8519"
     },
     {
         "affixes": [],
@@ -88414,8 +88356,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_16)",
-        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6"
+        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6",
+        "url_source": "wiki_receipt_path:4f466f77a1698b1c65d63ac54ea15f5ddbe77864988abd4a3f11fc39a47b8519"
     },
     {
         "affixes": [],
@@ -88423,8 +88365,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_17)",
-        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f"
+        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f",
+        "url_source": "wiki_receipt_path:febf16c83edac182d3c05173cb43a67fcf6e9ce12323bd5ddf28824b9bc1e72e"
     },
     {
         "affixes": [],
@@ -88432,8 +88374,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_17)",
-        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f"
+        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f",
+        "url_source": "wiki_receipt_path:febf16c83edac182d3c05173cb43a67fcf6e9ce12323bd5ddf28824b9bc1e72e"
     },
     {
         "affixes": [],
@@ -92393,8 +92335,8 @@
         "affixes": [],
         "name": "Shadowblade (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_1)",
-        "affix_carrier_source": "numeric:abc2bdf32dc711a19ee79d3f859b8e90e29ce6f1ad487b4b2c25f3e4153fed63"
+        "affix_carrier_source": "numeric:abc2bdf32dc711a19ee79d3f859b8e90e29ce6f1ad487b4b2c25f3e4153fed63",
+        "url_source": "wiki_receipt_path:07d632b3eb81a73ec37858594d86c414f67aed9d62a578f0c6803ef837a7be74"
     },
     {
         "affixes": [
@@ -92426,7 +92368,7 @@
         ],
         "name": "Shadowblade (level 10)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_10)"
+        "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790"
     },
     {
         "affixes": [
@@ -92458,7 +92400,7 @@
         ],
         "name": "Shadowblade (level 15)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_15)"
+        "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922"
     },
     {
         "affixes": [
@@ -92490,7 +92432,7 @@
         ],
         "name": "Shadowblade (level 20)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_20)"
+        "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88"
     },
     {
         "affixes": [
@@ -92522,7 +92464,7 @@
         ],
         "name": "Shadowblade (level 25)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_25)"
+        "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598"
     },
     {
         "affixes": [
@@ -92554,14 +92496,14 @@
         ],
         "name": "Shadowblade (level 30)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_30)"
+        "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d"
     },
     {
         "affixes": [],
         "name": "Shadowblade (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_5)",
-        "affix_carrier_source": "numeric:ffa83a52d98b08a74611334ebe0be9dea4243a1f1412f0083f685b7e9b84ca23"
+        "affix_carrier_source": "numeric:ffa83a52d98b08a74611334ebe0be9dea4243a1f1412f0083f685b7e9b84ca23",
+        "url_source": "wiki_receipt_path:0339f120d615dad8f739a9f0559908ac0fcec93404f09cde45359240ebb9b66b"
     },
     {
         "affixes": [],
@@ -93268,16 +93210,16 @@
         "name": "Shatterbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shatterbow",
-        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd"
+        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd",
+        "url_source": "wiki_receipt_path:966252922876aa8cce68e8ce0b02b9de3f36649401bead79250c366cbabf255f"
     },
     {
         "affixes": [],
         "name": "Shatterbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shatterbow",
-        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd"
+        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd",
+        "url_source": "wiki_receipt_path:966252922876aa8cce68e8ce0b02b9de3f36649401bead79250c366cbabf255f"
     },
     {
         "affixes": [
@@ -97272,16 +97214,16 @@
         "name": "Spectral Longbow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Longbow_(level_4)",
-        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58"
+        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58",
+        "url_source": "wiki_receipt_path:63546d9a62096b599ef11f45b3e43c31f354a123ae7110877d58185cfcef5ce2"
     },
     {
         "affixes": [],
         "name": "Spectral Longbow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Longbow_(level_4)",
-        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58"
+        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58",
+        "url_source": "wiki_receipt_path:63546d9a62096b599ef11f45b3e43c31f354a123ae7110877d58185cfcef5ce2"
     },
     {
         "affixes": [],
@@ -98461,8 +98403,8 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Day",
-        "affix_carrier_source": "numeric:133db587f162aed2997810213954225c96aa61850bf0f27f61eb389a275ee592"
+        "affix_carrier_source": "numeric:133db587f162aed2997810213954225c96aa61850bf0f27f61eb389a275ee592",
+        "url_source": "wiki_receipt_path:394b19a63fe63d5524b81306ee73651628231245ba9ccea8f28f5b62fa6743ec"
     },
     {
         "affixes": [],
@@ -100224,7 +100166,7 @@
         "name": "Sword of Pain",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sword_of_Pain"
+        "url_source": "wiki_receipt_path:6bb4d5446ee46ba63547c48e373939339e60c86e06b300450db54dd3039b8590"
     },
     {
         "affixes": [],
@@ -105551,8 +105493,8 @@
         "affixes": [],
         "name": "Thorn Blade (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_1)",
-        "affix_carrier_source": "numeric:541537bbac5a9d8f6205e825bb67e5b6d3314fa15da558bee5c85dd14f3f372d"
+        "affix_carrier_source": "numeric:541537bbac5a9d8f6205e825bb67e5b6d3314fa15da558bee5c85dd14f3f372d",
+        "url_source": "wiki_receipt_path:6ba45b19282c98f8105149f33200182f7b0af07d4adc137bc9e63ca7fa5783d7"
     },
     {
         "affixes": [
@@ -105584,7 +105526,7 @@
         ],
         "name": "Thorn Blade (level 10)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_10)"
+        "url_source": "wiki_receipt_path:dbed43c4a7a14dd930ccfb558b9a022b492ea9cc51e5f9cb8818fc291d156378"
     },
     {
         "affixes": [
@@ -105621,7 +105563,7 @@
         ],
         "name": "Thorn Blade (level 15)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_15)"
+        "url_source": "wiki_receipt_path:3c08da157cb5716c886da570cab7d3b7ec78a1bdfa849a22b97d2616458a9024"
     },
     {
         "affixes": [
@@ -105653,7 +105595,7 @@
         ],
         "name": "Thorn Blade (level 20)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_20)"
+        "url_source": "wiki_receipt_path:c930339fbc3329a11f04a1e7d05f8cb27af4c9d688935228776b61392fbf1b9d"
     },
     {
         "affixes": [
@@ -105690,7 +105632,7 @@
         ],
         "name": "Thorn Blade (level 25)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_25)"
+        "url_source": "wiki_receipt_path:9115a5ac4191406e07be03cb2827d0c7c6302619f9d5e073ba1eda60d3b8c745"
     },
     {
         "affixes": [
@@ -105727,14 +105669,14 @@
         ],
         "name": "Thorn Blade (level 30)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_30)"
+        "url_source": "wiki_receipt_path:0ad40dc65e068c6a0da65a0be52e4ee1f252a62e580408cb6b510718de94d7c2"
     },
     {
         "affixes": [],
         "name": "Thorn Blade (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_5)",
-        "affix_carrier_source": "numeric:d41dc83be28b188b8d6193171a3790d6b69efd91e8258d78826af1e7e85df29c"
+        "affix_carrier_source": "numeric:d41dc83be28b188b8d6193171a3790d6b69efd91e8258d78826af1e7e85df29c",
+        "url_source": "wiki_receipt_path:6e436ebb40b0280a718a472819842cd261dc9d41437051fe3dbfe5c9d320fe23"
     },
     {
         "affixes": [

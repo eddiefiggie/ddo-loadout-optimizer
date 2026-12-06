@@ -11,6 +11,9 @@ def host_prefixes(directory, table="trinket"):
         "trinket": ("Trinket items", 353097, "Trinket"),
         "hand": ("Hand items", 206372, "Gloves"),
         "feet": ("Feet items", 206368, "Boots"),
+        "longbow": ("Long Bows", 671066, "Weapon"),
+        "shortsword": ("Short Swords", 706056, "Weapon"),
+        "scimitar": ("Scimitars", 671063, "Weapon"),
         "club": ("Clubs", 671051, "Weapon"),
         "docent": ("Docents", 412496, "Armor"),
         "runearm": ("Rune Arms", 622595, "Offhand"),
@@ -41,8 +44,10 @@ def host_prefixes(directory, table="trinket"):
 
     if table == "feet":
         menus[("Nearly Complete: Skill",)] = ("Nearly Complete: Skill",)
-    if table in ("quarterstaff", "club"):
+    if table in ("quarterstaff", "club", "longbow", "shortsword", "scimitar"):
         menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
+        if table in ("longbow", "shortsword"):
+            menus = {}
         for size in (3, 4):
             printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
             menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
