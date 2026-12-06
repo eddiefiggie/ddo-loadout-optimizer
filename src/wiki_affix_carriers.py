@@ -985,6 +985,7 @@ _ITEM_PREFIXES = {
 
 # Unconditional first-line implements observed on these individual item pages.
 _FIRST_IMPLEMENT = {
+    640343: ("Long Bows", 20), 720054: ("Long Bows", 30),
     649948: ("War Hammers", 15), 649254: ("War Hammers", 21),
     629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
     714344: ("Clubs", 35), 627668: ("Heavy Maces", 3), 627676: ("Quarterstaffs", 3),
@@ -1048,7 +1049,7 @@ def passive_item_carrier(item, receipt, row):
     implement_domain = first_implement and (row["type"], row["slot"]) == (
         first_implement[0], "Offhand" if first_implement[0] == "Orbs" else "Weapon")
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or not implement_domain and (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
+            or not implement_domain and (row["type"], row["slot"]) not in (("Long Bows", "Weapon"), ("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -1058,6 +1059,29 @@ def passive_item_carrier(item, receipt, row):
     retained = dict(_PASSIVE_RETAINED)
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
+    bow = row["type"] == "Long Bows"
+    if bow:
+        revision = row["item_revision"]
+        bow_labels = {
+            627674: ("Flaming",), 679657: ("Masterwork", "Fire Touch"),
+            629307: ("Screaming", "Construct Bane"),
+            660423: ("Elasticity", "Corrosive Salt", "Fiery 4", "Animal Bane 4"),
+            632248: ("Elasticity", "Concentrated Corrosive Salt", "Fiery 6", "Animal Bane 6"),
+            640343: ("Shocking Blast 4",), 720054: ("Shocking Blast 6",),
+            718141: ("Elasticity", "Disintegrate 7"), 635734: ("Chilling 6",),
+        }
+        if revision not in bow_labels:
+            raise ValueError(f"{name}: missing exact bow receipt")
+        for label in bow_labels[revision]:
+            ranked[label] = [re.sub(r" [0-9]+$", "", label), "Bool", 1]
+        if revision in (629307, 640343, 720054):
+            enhancement = {629307: 1, 640343: 6, 720054: 15}[revision]
+            ranked[f"+{enhancement} Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", enhancement]
+        if revision == 629307:
+            retained["Dampened"] = ("Dampened", "Bool", 1)
+            ranked["Move Silently -5"] = ["Move Silently", "Penalty", -5]
+        if revision == 718141:
+            retained["Legendary Slime"] = ("Legendary Slime", "Bool", 1)
     category_row = category_enhancement_hosts().get(name)
     category_token = None
     shield = row["type"] in ("Small shields", "Large shields", "Tower shields", "Bucklers")
@@ -1202,6 +1226,15 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed separately sourced cloth armor bonus")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if bow:
+            bow_fixed = {
+                (640343, "Lightning Strike"): "fixed_category_procs",
+                (720054, "Sovereign Lightning Strike"): "fixed_weapon_effect_labels",
+                (718141, "Revel in Blood (Piercing)"): "fixed_named_effect_families",
+                (635734, "Frozen Aether"): "fixed_named_effect_families",
+            }.get((row["item_revision"], line))
+            if bow_fixed:
+                fixed = (bow_fixed, 671066, line, line, "Bool")
         if dream and line == "Nullmagic Guard":
             fixed = ("fixed_guard_immunities", row["item_revision"], line, line, "Bool")
         if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
@@ -1269,7 +1302,7 @@ def passive_item_carrier(item, receipt, row):
                 anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
             fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
             expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
-                        str(printed), str(rev), value, bonus, "1"]
+                        str(printed), str(rev), value, bonus, "2" if bow else "1"]
             if (len(anchors) != 1 or [anchors[0].get(key) for key in fields] != expected
                     or any(a["name"] == effect for a in tail
                            if not (name == "Legendary Corroded Iron Figurine" and line == "Stunning +15"

@@ -7871,6 +7871,298 @@
           2
         ]
       ]
+    },
+    "+1 Starter Longbow": {
+      "name": "+1 Starter Longbow",
+      "url": "/page/Item:%2B1_Starter_Longbow",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 627674,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Ember Longbow": {
+      "name": "Ember Longbow",
+      "url": "/page/Item:Ember_Longbow",
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 679657,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Dampened Shatterbow": {
+      "name": "Dampened Shatterbow",
+      "url": "/page/Item:Dampened_Shatterbow",
+      "ml": 7,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 629307,
+      "lines": [
+        "Dampened",
+        "+1 Enhancement Bonus",
+        "Screaming",
+        "Construct Bane",
+        "Move Silently -5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Course Finder": {
+      "name": "First Course Finder",
+      "url": "/page/Item:First_Course_Finder",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 660423,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Elasticity",
+        "Corrosive Salt",
+        "Fiery 4",
+        "Animal Bane 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Legendary First Course Finder": {
+      "name": "Legendary First Course Finder",
+      "url": "/page/Item:Legendary_First_Course_Finder",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 632248,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Elasticity",
+        "Concentrated Corrosive Salt",
+        "Fiery 6",
+        "Animal Bane 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Epic Bow of the Elements (Air)": {
+      "name": "Epic Bow of the Elements (Air)",
+      "url": "/page/Item:Epic_Bow_of_the_Elements_(Air)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 640343,
+      "lines": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Lightning Strike",
+        "Shocking Blast 4",
+        "Lightning Lore +16%",
+        "Magnetism +111"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ]
+      ]
+    },
+    "Legendary Bow of the Elements (Air)": {
+      "name": "Legendary Bow of the Elements (Air)",
+      "url": "/page/Item:Legendary_Bow_of_the_Elements_(Air)",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 720054,
+      "lines": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Sovereign Lightning Strike",
+        "Shocking Blast 6",
+        "Lightning Lore +21%",
+        "Magnetism +146"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ]
+      ]
+    },
+    "The Faceless Lord's Reach": {
+      "name": "The Faceless Lord's Reach",
+      "url": "/page/Item:The_Faceless_Lord%27s_Reach",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 718141,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Legendary Slime",
+        "Revel in Blood (Piercing)",
+        "Elasticity",
+        "Disintegrate 7"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Void, the Endless Cold": {
+      "name": "Void, the Endless Cold",
+      "url": "/page/Item:Void,_the_Endless_Cold",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 635734,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Frozen Aether",
+        "Chilling 6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671066
     }
   }
 }

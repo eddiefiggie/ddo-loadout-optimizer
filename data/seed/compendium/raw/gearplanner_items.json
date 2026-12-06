@@ -172,11 +172,6 @@
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -186,16 +181,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974",
-        "affix_carrier_source": "partial:category:0:0:3e6e7329e0e72a1fed14ffa120334e9f05ba498279b5d973635ae3a13d9540a4"
+        "affix_carrier_source": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76"
     },
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -205,7 +195,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974",
-        "affix_carrier_source": "partial:category:0:0:3e6e7329e0e72a1fed14ffa120334e9f05ba498279b5d973635ae3a13d9540a4"
+        "affix_carrier_source": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76"
     },
     {
         "affixes": [
@@ -14358,33 +14348,14 @@
                 "name": "Dampened",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
-                "name": "Screaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Move Silently",
-                "type": "Penalty",
-                "value": "-5"
             }
         ],
         "name": "Dampened Shatterbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f"
+        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f",
+        "affix_carrier_source": "partial:item:passive:ff18af64338e4265e3fbffb6d5ca8019cb117cf6025264e1d4a96b5edea7d6e1"
     },
     {
         "affixes": [
@@ -14392,33 +14363,14 @@
                 "name": "Dampened",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
-                "name": "Screaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Move Silently",
-                "type": "Penalty",
-                "value": "-5"
             }
         ],
         "name": "Dampened Shatterbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f"
+        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f",
+        "affix_carrier_source": "partial:item:passive:ff18af64338e4265e3fbffb6d5ca8019cb117cf6025264e1d4a96b5edea7d6e1"
     },
     {
         "affixes": [],
@@ -20989,16 +20941,6 @@
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -21007,21 +20949,12 @@
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04"
+        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04",
+        "affix_carrier_source": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae"
     },
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -21030,7 +20963,8 @@
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04"
+        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04",
+        "affix_carrier_source": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae"
     },
     {
         "affixes": [
@@ -22137,31 +22071,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "20"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
                 "name": "Whirlwind Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -22171,36 +22080,12 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:3028292ea4a21d63316b17968aba57b311fc72cb287e41c618f4623b9cdcf197"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "20"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
                 "name": "Whirlwind Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -22210,7 +22095,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:3028292ea4a21d63316b17968aba57b311fc72cb287e41c618f4623b9cdcf197"
     },
     {
         "affixes": [],
@@ -31219,26 +31105,6 @@
     {
         "affixes": [
             {
-                "name": "Elasticity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -31249,31 +31115,11 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e1446f510ca755b1f4f22d74f939580998f6b0b2c01475d088a29a03765de6b3",
-        "affix_carrier_source": "partial:category:0:0:2e64d3ec4bf6ad7f6db1b0fe4ed7ce251fbaf190797797745c432e1907e7b472"
+        "affix_carrier_source": "partial:category:item:passive:cc9b3741bd3eaa4a093ae362c010f4c71c07fb42c6ac115f46b5141816c765be"
     },
     {
         "affixes": [
             {
-                "name": "Elasticity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -31284,7 +31130,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e1446f510ca755b1f4f22d74f939580998f6b0b2c01475d088a29a03765de6b3",
-        "affix_carrier_source": "partial:category:0:0:2e64d3ec4bf6ad7f6db1b0fe4ed7ce251fbaf190797797745c432e1907e7b472"
+        "affix_carrier_source": "partial:category:item:passive:cc9b3741bd3eaa4a093ae362c010f4c71c07fb42c6ac115f46b5141816c765be"
     },
     {
         "affixes": [
@@ -43894,31 +43740,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
                 "name": "Whirlwind Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -43928,36 +43749,12 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:7ff3bdf936211843f79111ec0c5b104f91910ac16c9204375d329dec95df61f4"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
                 "name": "Whirlwind Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -43967,7 +43764,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:7ff3bdf936211843f79111ec0c5b104f91910ac16c9204375d329dec95df61f4"
     },
     {
         "affixes": [],
@@ -51101,26 +50899,6 @@
     {
         "affixes": [
             {
-                "name": "Elasticity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Concentrated Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -51131,31 +50909,11 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:029bb44d2f02913b8a19a4609a60edc6f9ff8d06e636a9e54760da66722eeafb",
-        "affix_carrier_source": "partial:category:0:0:b70e8f9936ffc0677388a95dd4da3f34f14f87dcf8579f714fbf37c7bd7881d3"
+        "affix_carrier_source": "partial:category:item:passive:d4dc4bf34e985d9b5572a41f9a68f04a5275b83cb70a9582fe64b4d2994fa375"
     },
     {
         "affixes": [
             {
-                "name": "Elasticity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Concentrated Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -51166,7 +50924,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:029bb44d2f02913b8a19a4609a60edc6f9ff8d06e636a9e54760da66722eeafb",
-        "affix_carrier_source": "partial:category:0:0:b70e8f9936ffc0677388a95dd4da3f34f14f87dcf8579f714fbf37c7bd7881d3"
+        "affix_carrier_source": "partial:category:item:passive:d4dc4bf34e985d9b5572a41f9a68f04a5275b83cb70a9582fe64b4d2994fa375"
     },
     {
         "affixes": [],
@@ -90978,16 +90736,6 @@
                 "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elasticity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Faceless Lord's Reach",
@@ -90996,7 +90744,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:cd5e87e4b6b6b5e91f02485a257b8adc7cc6c43eb52bb97d0efca5a188a54d80"
+        "affix_carrier_source": "partial:category:item:passive:58c069f85af8bc6b56be240ea0899621243a0f2e246cb2eb7cf4c4dbea7cb9d1"
     },
     {
         "affixes": [
@@ -91004,16 +90752,6 @@
                 "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elasticity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Faceless Lord's Reach",
@@ -91022,7 +90760,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:cd5e87e4b6b6b5e91f02485a257b8adc7cc6c43eb52bb97d0efca5a188a54d80"
+        "affix_carrier_source": "partial:category:item:passive:58c069f85af8bc6b56be240ea0899621243a0f2e246cb2eb7cf4c4dbea7cb9d1"
     },
     {
         "affixes": [
@@ -96358,11 +96096,6 @@
     {
         "affixes": [
             {
-                "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Conjure Ice Arrow clicky",
                 "type": "Bool",
                 "value": 1
@@ -96374,16 +96107,11 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e5b66480797d68db213ca6cd7b7f141243aedcea00bfbdfe4f870e1a83c2fa10"
+        "affix_carrier_source": "partial:category:item:passive:b92f475948c6f535f08a7bd711cf7a2a9f1c6463805ee6b2f58617c6136a68df"
     },
     {
         "affixes": [
             {
-                "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Conjure Ice Arrow clicky",
                 "type": "Bool",
                 "value": 1
@@ -96395,7 +96123,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e5b66480797d68db213ca6cd7b7f141243aedcea00bfbdfe4f870e1a83c2fa10"
+        "affix_carrier_source": "partial:category:item:passive:b92f475948c6f535f08a7bd711cf7a2a9f1c6463805ee6b2f58617c6136a68df"
     },
     {
         "affixes": [
