@@ -556,11 +556,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -581,7 +576,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a2b290c18834992734b02fafbf29e99eebac26a4b9a8d879d2191ccc4f5802ba"
+        "url_source": "wiki_socket_path:a2b290c18834992734b02fafbf29e99eebac26a4b9a8d879d2191ccc4f5802ba",
+        "affix_carrier_source": "partial:lines:5f0d0f016ea370786fc46091f1eb2baea2e5cba5093e95ee8cd85f80512e3e6e"
     },
     {
         "affixes": [],
@@ -6562,11 +6558,6 @@
     {
         "affixes": [
             {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -6587,7 +6578,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a721ecba4ec8d610b4da7bbe084c782c542d68a5459141206f555e61bd4bdc36"
+        "url_source": "wiki_socket_path:a721ecba4ec8d610b4da7bbe084c782c542d68a5459141206f555e61bd4bdc36",
+        "affix_carrier_source": "partial:lines:590749893ab1bfd4ab66ec0ad33bd2393dc2fb2d460fb3a892a0c3999f660156"
     },
     {
         "affixes": [],
@@ -33104,11 +33096,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -33129,7 +33116,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8c7f3a4f62ae132241a12ae49c27c08af6fc1c42de8cd4b96479a34ac8ca1e0e"
+        "url_source": "wiki_socket_path:8c7f3a4f62ae132241a12ae49c27c08af6fc1c42de8cd4b96479a34ac8ca1e0e",
+        "affix_carrier_source": "partial:lines:e1d9a5d2e656280e2a491184e7704817409badb56745615ffb87d8a97f3fb1eb"
     },
     {
         "affixes": [],
@@ -35648,11 +35636,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -35673,7 +35656,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3f85584015a14d99f43a43bb4f634c8fb12fca6ffa46a772caf1226b4af87cb3"
+        "url_source": "wiki_socket_path:3f85584015a14d99f43a43bb4f634c8fb12fca6ffa46a772caf1226b4af87cb3",
+        "affix_carrier_source": "partial:lines:6cb460c6a4f1d10f0773da450ecdb6a70ba4a8e7cff061280bc3fb2a7c0fbb5f"
     },
     {
         "affixes": [],

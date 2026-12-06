@@ -5582,6 +5582,90 @@
         5,
         6
       ]
+    },
+    "Acidic Insignia": {
+      "name": "Acidic Insignia",
+      "url": "/page/Item:Acidic_Insignia",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 628144,
+      "lines": [
+        "Acid Lore +21%",
+        "Efficient Metamagic - Intensify II",
+        "Insightful Wizardry +133",
+        "Quality Corrosion +34",
+        "Green Augment Slot",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Bolt Insignia": {
+      "name": "Bolt Insignia",
+      "url": "/page/Item:Bolt_Insignia",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 628652,
+      "lines": [
+        "Lightning Lore +21%",
+        "Efficient Metamagic - Intensify II",
+        "Insightful Wizardry +133",
+        "Quality Magnetism +34",
+        "Green Augment Slot",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Flame Insignia": {
+      "name": "Flame Insignia",
+      "url": "/page/Item:Flame_Insignia",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 630877,
+      "lines": [
+        "Fire Lore +21%",
+        "Efficient Metamagic - Intensify II",
+        "Insightful Wizardry +133",
+        "Quality Combustion +34",
+        "Green Augment Slot",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Glacial Insignia": {
+      "name": "Glacial Insignia",
+      "url": "/page/Item:Glacial_Insignia",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 631097,
+      "lines": [
+        "Ice Lore +21%",
+        "Efficient Metamagic - Intensify II",
+        "Insightful Wizardry +133",
+        "Quality Glaciation +34",
+        "Green Augment Slot",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        0
+      ]
     }
   }
 }
