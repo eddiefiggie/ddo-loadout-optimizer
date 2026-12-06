@@ -1244,3 +1244,23 @@ def test_named_essence_host_receipts_preserve_raw_tails_and_match_typed_revision
             except ValueError:
                 continue
             raise AssertionError(f"accepted invalid named Essence host: {key}, {change}")
+
+
+def test_named_scale_ownership_excludes_quarterstaff_layouts():
+    from src.named_dino_scales import restore_scale
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "named_scale_source" in r]
+    assert len(owned) == 7 and all("crafting" not in r for r in owned)
+    for item in HM.resolve_structure(owned):
+        assert item["crafting"][0] == "Scale (Weapon)"
+    item = next(HM.resolve_structure(owned))
+    meta = HM.load()["records"][item["name"]]
+    del item["crafting"]
+    item.update(named_scale_source=owned[0]["named_scale_source"], socket_source="wiki_tail")
+    for change in ({"type": "Quarterstaffs"}, {"ml": 30}, {"socket_source": "wiki"},
+                   {"named_scale_source": 0}, {"crafting": []}):
+        try:
+            restore_scale(dict(item, **change), meta)
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected named Scale receipt match for {change}")

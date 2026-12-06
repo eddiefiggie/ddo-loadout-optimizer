@@ -48845,15 +48845,13 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Bottle o' Rum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "named_scale_source": 671232
     },
     {
         "affixes": [],
@@ -56668,16 +56666,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Fimbric, Lost Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:9aec0ca9444a7956d4bbdebcdfb526b1474223ca61afa7c45587f0ce5976e69b"
+        "affix_carrier_source": "numeric:9aec0ca9444a7956d4bbdebcdfb526b1474223ca61afa7c45587f0ce5976e69b",
+        "named_scale_source": 635902
     },
     {
         "affixes": [],
@@ -56711,16 +56707,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Firesplitter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:fe07696e0cb7398d78cc69da3f95aa018b2fc46ead1c53e10eb1687ef0e23ace"
+        "affix_carrier_source": "numeric:fe07696e0cb7398d78cc69da3f95aa018b2fc46ead1c53e10eb1687ef0e23ace",
+        "named_scale_source": 671308
     },
     {
         "affixes": [],
@@ -62486,15 +62480,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Masthead",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "named_scale_source": 666249
     },
     {
         "affixes": [],
@@ -63008,16 +63000,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Naildriver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:f34a8942cc7913949af0d803a8e7feeb2ca1003dcdf9a809701526d317197e7a"
+        "affix_carrier_source": "numeric:f34a8942cc7913949af0d803a8e7feeb2ca1003dcdf9a809701526d317197e7a",
+        "named_scale_source": 632635
     },
     {
         "affixes": [],
@@ -67349,16 +67339,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Shipbreaker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:8bf9082f9762eb71b5a9fe851828665b8082dfbc55a9e58e7a6ceab4119c27f2"
+        "affix_carrier_source": "numeric:8bf9082f9762eb71b5a9fe851828665b8082dfbc55a9e58e7a6ceab4119c27f2",
+        "named_scale_source": 632907
     },
     {
         "affixes": [],
@@ -102138,16 +102126,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "The Legendary Compass Rose",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:8ce02b60e0c7cdd819b1611e622172e7754ab5565c7433d19f00d7cae880b295"
+        "affix_carrier_source": "numeric:8ce02b60e0c7cdd819b1611e622172e7754ab5565c7433d19f00d7cae880b295",
+        "named_scale_source": 668746
     },
     {
         "affixes": [
