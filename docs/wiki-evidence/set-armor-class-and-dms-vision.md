@@ -18,4 +18,4 @@ The [Named item sets table, revision 730838](https://ddowiki.com/index.php?title
 
 DM’s Vision requires [Mantle of the Worldshaper](https://ddowiki.com/page/Item:Mantle_of_the_Worldshaper) and either [Voice of the Master](https://ddowiki.com/page/Item:Voice_of_the_Master) or [Epic Voice of the Master](https://ddowiki.com/page/Item:Epic_Voice_of_the_Master). The two-piece grant is a single True Seeing presence. Set-augment suppression still applies to both required pieces. The explicit Bool grant is limited to this named tier.
 
-Siren’s separate shield AC, Firemouth’s threat scope, Sorcery’s unspecific spell power and conflicting legendary three-piece amount, and acquisition-specific affixes remain open.
+Siren’s separate +3 shield AC was resolved in [#1171](https://github.com/eddiefiggie/ddo-loadout-optimizer/pull/1171). Firemouth’s threat scope, Sorcery’s unspecific spell power and conflicting legendary three-piece amount, and acquisition-specific affixes remain open.

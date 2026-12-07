@@ -1531,5 +1531,33 @@
         "text": "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows"
       }
     ]
+  },
+  "Epic Siren's Ward": {
+    "source": "DDO Wiki: Named item sets revision 739434; member revisions 667962 and 630430",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "2 Pieces": "+10% Artifact bonus to Armor Class; +3 Artifact bonus to all Saving Throws"
+    }
+  },
+  "Epic Vulkoor's Cunning": {
+    "source": "DDO Wiki: Named item sets revision 739434; member revisions 630256 and 630327",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Melee Diversion; +10 Artifact bonus to Melee Power; +10 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Siren's Ward": {
+    "source": "DDO Wiki: Named item sets revision 739434; member revisions 632938 and 632939",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "2 Pieces": "+15% Artifact bonus to Armor Class; +3 Artifact bonus to all Saving Throws"
+    }
+  },
+  "Legendary Vulkoor's Cunning": {
+    "source": "DDO Wiki: Named item sets revision 739434; member revisions 632637 and 632764",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Melee Diversion; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
   }
 }

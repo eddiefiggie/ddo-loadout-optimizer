@@ -354,28 +354,6 @@
             "threshold": 2
         }
     ],
-    "Epic Siren's Ward": [
-        {
-            "affixes": [
-                {
-                    "name": "Armor Class (%)",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "all Saving Throws",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "Armor Class",
-                    "type": "Artifact Shield",
-                    "value": "3"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Epic Slice 'n Dice": [
         {
             "affixes": [
@@ -388,33 +366,6 @@
                     "name": "Deception",
                     "type": "Quality",
                     "value": "2"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Epic Vulkoor's Cunning": [
-        {
-            "affixes": [
-                {
-                    "name": "Melee Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Melee Power",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "You gain On Vorpal: You apply a Vulkoorim Constitution Poison",
-                    "type": "Bool",
-                    "value": 1
                 }
             ],
             "threshold": 2
@@ -557,28 +508,6 @@
             "threshold": 2
         }
     ],
-    "Legendary Siren's Ward": [
-        {
-            "affixes": [
-                {
-                    "name": "Armor Class (%)",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "all Saving Throws",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "Armor Class",
-                    "type": "Artifact Shield",
-                    "value": "3"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Legendary Slave Lord's Sorcery": [
         {
             "affixes": [
@@ -624,33 +553,6 @@
                 }
             ],
             "threshold": 5
-        }
-    ],
-    "Legendary Vulkoor's Cunning": [
-        {
-            "affixes": [
-                {
-                    "name": "Melee Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Melee Power",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "You gain On Vorpal: You apply a Vulkoorim Constitution Poison",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
         }
     ],
     "Legendary Vulkoor's Might": [
