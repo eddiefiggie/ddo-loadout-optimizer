@@ -3929,12 +3929,9 @@ ${(() => {
       };
       if (!pins.length) { box.innerHTML = augRows; bindAugUnpin(); return; }
       const query = buildQuery(state, vocab, poolItems());
-      // Aggregate guard: a character equips at most ONE Artifact, but each pin is
-      // honored, so pinning 2+ Artifacts with the opt-in on would force an illegal
-      // multi-Artifact build. Warn (don't block — the pins are the player's choice).
       const artCount = pins.map((p) => itemByPinId(p.id)).filter((it) => it && it.artifact).length;
-      const artWarn = (query.includeArtifact && artCount > 1)
-        ? `<p class="wz-pin-artwarn">⚠ You've pinned ${artCount} Artifacts, but a character can equip only one — the solver honors every pin, so this forces an illegal build. Remove all but one.</p>`
+      const artWarn = (artCount > 1)
+        ? `<p class="wz-pin-artwarn">⚠ You've pinned ${artCount} Artifacts, but a character can equip only one. Remove all but one to solve.</p>`
         : "";
       // R12 — dual-pin hand-mutex guard. Detection is the exported dualPinMutexConflict
       // core (unit-tested); renderPinList only renders the warning.

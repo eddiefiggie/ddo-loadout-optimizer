@@ -2348,7 +2348,7 @@ test("#364: every Wiki-owned Minor Artifact reaches its built identity", () => {
   const owners = rawItems.filter(it => it.artifact_source === "wiki").map(it => it.name).sort();
   assert.strictEqual(owners.length, 101, "revision 704408 lists 101 artifact identities");
   const built = realData.items.filter(it => it.artifact === true).map(it => it.source_item).sort();
-  assert.deepStrictEqual(built, owners, "including synthesized bodies that replace native records");
+  assert.deepStrictEqual(built, owners.concat("Hyrsam's Fiddle").sort(), "including synthesized bodies that replace native records");
 });
 
 test("#364: the six Dinosaur Bone accessory blanks are flagged Artifacts", () => {

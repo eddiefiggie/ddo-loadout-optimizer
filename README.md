@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Pending review — Hyrsam's Fiddle counts toward the one-Minor-Artifact limit, including when items are pinned. Thanks to galvarian and peng for reporting and correcting the classification. [#1261](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1261)
+
 Build 12062026.14 sources 293 affix placements, five Belashyrra crafting combinations and four two-piece Red Fens set definitions from DDO Wiki. All 9,232 variants retain their order and gameplay values.
 
 Build 12062026.13 sources 300 ordered accessory, armor and weapon affix placements from DDO Wiki. All 9,232 variants retain their order and gameplay values.

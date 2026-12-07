@@ -3860,10 +3860,7 @@ async function withCrossAdd(map, fn) {
     assert.strictEqual(r.chosen.filter((c) => c.variant.artifact).length, 1);
   });
 
-  await test("U3: TWO Artifacts force-pinned in different slots -> feasible, not infeasible", async () => {
-    // The pins assert two Artifacts (the user's explicit choice); adding
-    // sum(artifacts)=1 would be infeasible (2=1). The guard drops the constraint
-    // so the pins stand and the solve does not collapse to the generic error.
+  await test("U3: two pinned artifacts exceed the character limit", async () => {
     const model = {
       targets: ["Accuracy", "Deadly"], mlCap: 34,
       worn: [slot("Trinket", [artItem("artT", "Trinket", [["Accuracy", "Enhancement", 10]])]),
@@ -3872,9 +3869,7 @@ async function withCrossAdd(map, fn) {
         slotConstraints: { Trinket: { type: "pin", variant_id: "artT" }, Necklace: { type: "pin", variant_id: "artN" } } },
     };
     const r = await S.solveLexicographic(model, highs);
-    assert.strictEqual(r.status, "optimal", "two pinned Artifacts must not make the solve infeasible");
-    const ids = r.chosen.map((c) => c.variant.variant_id);
-    assert.ok(ids.includes("artT") && ids.includes("artN"), "both explicitly-pinned Artifacts stand");
+    assert.strictEqual(r.status, "infeasible");
   });
 
   await test("U3: a STALE pin in the sole Artifact's slot does not suppress exactly-one", async () => {
