@@ -69,6 +69,19 @@ RAID_SOURCES = {
 }
 
 
+# Each finished recipe requires the same raid-exclusive Sigil of the Warblade.
+# Keep the station and acquisition alternatives independent of this dependency.
+WARBLADE_SIGIL_RECIPES = {
+    "Docent of the Warblade's Reflection": 685123,
+    "Heavy Armor of the Warblade's Reflection": 685226,
+    "Light Armor of the Warblade's Reflection": 685449,
+    "Medium Armor of the Warblade's Reflection": 685466,
+    "Outfit of the Warblade's Reflection": 685488,
+    "Robe of the Warblade's Reflection": 685527,
+    "Reflection of the Warblade": 634179,
+}
+
+
 def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None):
     quest_corrections = quest_corrections or {}
     upgraded_states = []
@@ -104,6 +117,19 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
                     # A vendor, unclassified location or other route may be accessible.
                     routes.clear()
                     break
+        elif (name == "Dinosaur Bone Armor" and v.get("source") == "dino_crafting_blank"
+              and v.get("slot") == "Armor" and v.get("minimum_level") == 31):
+            # Synthetic armor family. All represented blanks drop from the raid chests.
+            routes.add("raid")
+        elif name in WARBLADE_SIGIL_RECIPES:
+            # Structural refresh can legitimately update the item URL and its revision
+            # together. Require review of this independent recipe before publishing.
+            meta = item_meta.get(name) or {}
+            if (meta.get("revid") != WARBLADE_SIGIL_RECIPES[name]
+                    or meta.get("quests") != ["Ritual Table"]
+                    or v.get("location_quest") != "Ritual Table"):
+                raise ValueError(f"{name}: review the required Warblade Sigil acquisition receipt")
+            routes.add("raid")
         elif (name in ("The Admiral of Bling", "Green Steel Greatclub") and v.get("location_quest") == "Special event items"):
             # Reviewed Cove hat recipe and explicitly uncraftable Festivult blank (#262).
             routes.add("event")

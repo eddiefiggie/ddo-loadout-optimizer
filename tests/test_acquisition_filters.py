@@ -61,3 +61,25 @@ def test_fixed_state_inherits_only_established_base_routes():
     apply(states + bases, {}, {"The Night Revels": {"kind": "event"}}, {})
     assert states[0]["acquisition_routes"] == ["event", "raid"]
     assert all("acquisition_routes" not in v for v in states[1:])
+
+
+def test_warblade_sigil_receipt_requires_matching_recipe_and_sole_source():
+    from src.acquisition_filters import WARBLADE_SIGIL_RECIPES
+
+    for name, revision in WARBLADE_SIGIL_RECIPES.items():
+        row = {"variant_id": name, "location_quest": "Ritual Table"}
+        receipt = {"quests": ["Ritual Table"], "revid": revision}
+        apply([row], {name: receipt}, {}, {})
+        assert row["acquisition_routes"] == ["raid"]
+        for meta in ({}, {name: {"quests": ["Ritual Table"]}},
+                     {name: dict(receipt, revid=revision + 1)},
+                     {name: dict(receipt, quests=["Ritual Table", "Other quest"])}):
+            try:
+                apply([row.copy()], meta, {}, {})
+            except ValueError as exc:
+                assert name in str(exc) and "Warblade Sigil" in str(exc)
+            else:
+                raise AssertionError(f"{name}: accepted stale or missing recipe evidence")
+    other = {"variant_id": "Other recipe", "location_quest": "Ritual Table"}
+    apply([other], {}, {}, {})
+    assert "acquisition_routes" not in other
