@@ -495,11 +495,6 @@
     {
         "affixes": [
             {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "53"
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
@@ -510,7 +505,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:3275cb29347bccf77c37ec6d5c6f61271bf66b4817a2d295352c26bcdb3416d2"
     },
     {
         "affixes": [],
@@ -619,11 +615,6 @@
                 "name": "DR",
                 "type": "-",
                 "value": "5"
-            },
-            {
-                "name": "Enchantment Save",
-                "type": "Resistance",
-                "value": "6"
             }
         ],
         "name": "Adherence",
@@ -631,7 +622,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f8b0a9123148bc465f783e99b6f922b5875e0bd26f089e0fdadfd860f966c2e0",
-        "affix_carrier_source": "partial:category:0:0:d1597fb8115ff2dcd41e7e2a55f7fd334534631e6cae8c8526b5d554dcedfbe6"
+        "affix_carrier_source": "partial:category:item:passive:15d1cc72cb1632fbe598867e3bca9c73efed5a275808d0a3f5451ee2c606156a"
     },
     {
         "affixes": [
@@ -4484,11 +4475,6 @@
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -4497,7 +4483,8 @@
         "name": "Battleworn Shield",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e8a115ccc7cef540365849ec2e5adcf9f187c4b0b9f95807ffc17c0b84eb6dac"
+        "url_source": "wiki_receipt_path:e8a115ccc7cef540365849ec2e5adcf9f187c4b0b9f95807ffc17c0b84eb6dac",
+        "affix_carrier_source": "partial:item:passive:3f068524d3c658e3d52f114828844f6134c49727e69637115ef7c6c5fed74b8b"
     },
     {
         "affixes": [
@@ -5750,11 +5737,6 @@
     {
         "affixes": [
             {
-                "name": "Piercing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Rapier",
                 "type": "Bool",
                 "value": 1
@@ -5764,7 +5746,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:63b456bce6468f5173862ec86d2576d8551953a3b76ce40c0aa5aa46291109ca"
+        "affix_carrier_source": "partial:category:item:passive:978d970e913908042381348d81275da3b799a25946f76b654ad8f127cd6d76d4"
     },
     {
         "affixes": [],
@@ -12362,11 +12344,6 @@
     {
         "affixes": [
             {
-                "name": "Haggle",
-                "type": "Competence",
-                "value": "5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "1"
@@ -12375,7 +12352,8 @@
         "name": "Corsair's Cufflinks",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f1abd836ed445b8960637d85668f4c7adcc1f06d5cad6f3f3a8ce4ccb3221d90"
     },
     {
         "affixes": [],
@@ -13281,18 +13259,14 @@
                 "name": "Power",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Crystallized Widow's Eye",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7188a26902e5d1ee2571d41ba21c3c106f26bc772cece36c019c9ac326bb2f6e"
+        "url_source": "wiki_socket_path:7188a26902e5d1ee2571d41ba21c3c106f26bc772cece36c019c9ac326bb2f6e",
+        "affix_carrier_source": "partial:item:passive:79cdd4d749cc4a0c5455de794c09837dc9825b91a9231af9bc79f7ddd8d028f6"
     },
     {
         "affixes": [],
@@ -23855,11 +23829,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Epic Freezing Ice",
                 "type": "Bool",
                 "value": 1
@@ -23870,7 +23839,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:83a2794855635fb19949bc6b18f936dd16f8cbafbf469075dfa0a5e5fb7799c3",
-        "affix_carrier_source": "partial:category:0:0:5c44a8079a808cae9d463d65828f71be43aad5efa59af69d1283ae10c9e2397a"
+        "affix_carrier_source": "partial:category:item:passive:993ecbd238732edcb4a675e3d651a6dffa8b4829c4a01ae9193cdb62e9e44392"
     },
     {
         "affixes": [
@@ -28178,11 +28147,6 @@
                 "name": "Peals of Thunder",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cloudburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Fang of Siberys",
@@ -28190,7 +28154,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:24c21dc8e1ee0a698a34e0a074fa0248fd782bd4651d77ef8a2aae9b0e53d580"
+        "affix_carrier_source": "partial:category:item:passive:611968febc5a824cd8e789ee583c39c31e187ac2b753aab6de2050c0f3bc6d7f"
     },
     {
         "affixes": [
@@ -29029,11 +28993,6 @@
     {
         "affixes": [
             {
-                "name": "Flamescale",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Negation",
                 "type": "Bool",
                 "value": 1
@@ -29046,7 +29005,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:d436e64b31e236334cee7b87526be9773422649547d8afe05d0926127ca0fe77"
+        "affix_carrier_source": "partial:category:item:passive:2d44356e2dad20ee3e6855aec3a21d0e57c4c12999fdd502767a4fead6385d55"
     },
     {
         "affixes": [],
@@ -37976,11 +37935,6 @@
                 "name": "Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "4"
             }
         ],
         "name": "Jidz-Tet'ka",
@@ -37988,7 +37942,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:1e1f771b7ef26ce11e897ce63a3f13e6639cac2c6e9d3869794173906f401419"
     },
     {
         "affixes": [
@@ -51246,11 +51201,6 @@
                 "name": "Repair Intensity",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Equipment",
-                "value": "13"
             }
         ],
         "name": "Legendary Karazikar's Cube",
@@ -51259,7 +51209,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "872c124f2e832ee761ba41d89fc1e06de74d6e25f6e76669af24a36ceb28f012",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a659e4ed3b8083d2c4ffdae793c5f6a2aeb42269ad5cc679a67957a8a865ce5c"
     },
     {
         "affixes": [
@@ -62722,11 +62673,6 @@
                 "name": "Radiance Intensity",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "3"
             }
         ],
         "name": "Mad Angels' Manacles",
@@ -62735,7 +62681,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "wrist_prefix_source": "ed86784e3b0a1ea666c46137de7e32ad3f57c4d5f986a266b1f97583ca65d542"
+        "wrist_prefix_source": "ed86784e3b0a1ea666c46137de7e32ad3f57c4d5f986a266b1f97583ca65d542",
+        "affix_carrier_source": "partial:item:passive:685154a3d0ff486c395d046f919031170e0be6dbb8adab2959527c70d1accae4"
     },
     {
         "affixes": [
@@ -64546,11 +64493,6 @@
                 "name": "Sonic Intensity",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "23"
             }
         ],
         "name": "Minotaur Calling Horn",
@@ -64559,7 +64501,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "89ae56881287636126ea838d364bd1a78ecc9d24fc64616159f1d6014d2ca5e0",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8ccfc6f4f948dd16ea5dfa21424eca3b0b644df871de82bc8b439a09e803ead2"
     },
     {
         "affixes": [],
@@ -75478,11 +75421,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Scarab of Protection Ward , No Recharges clicky",
                 "type": "Bool",
                 "value": 1
@@ -75491,7 +75429,8 @@
         "name": "Scarab of Protection",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bb5e546e6e48723d25d709be018abc121e947068c54f5a797a8c4a9fe700f308"
+        "url_source": "wiki_receipt_path:bb5e546e6e48723d25d709be018abc121e947068c54f5a797a8c4a9fe700f308",
+        "affix_carrier_source": "partial:item:passive:4bd8c4d8e32fae0cca0bde772c2d3e2cd0c4c3a4c5d996a4fe850f8d4668b77c"
     },
     {
         "affixes": [
@@ -84606,11 +84545,6 @@
     {
         "affixes": [
             {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "162"
-            },
-            {
                 "name": "Power in Pact",
                 "type": "Enhancement",
                 "value": "3"
@@ -84622,7 +84556,8 @@
         "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7f780e3941fef0d583350d720d61dc6274ee830c19bb47cfd65b825e0918c371"
     },
     {
         "affixes": [
@@ -87069,11 +87004,6 @@
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Quality",
-                "value": "3"
             }
         ],
         "name": "The Sixth Toe of the Shadow King",
@@ -87082,7 +87012,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "184150a59e483097500924f34d22853cc9b3b14eb69d3299ced2582f6c35d98e",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a60cd3b17b4d421e16a91b52aab17251d7b9a938856ccc4c3db55a53390e7d1c"
     },
     {
         "affixes": [
@@ -87558,11 +87489,6 @@
                 "name": "Shattermantle",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Bewildering",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Willbreaker",
@@ -87570,7 +87496,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:59ec9e4a8351081c23e3ad12e3c512af527dc9293ea5352785cfedb0197f698f",
-        "affix_carrier_source": "partial:category:0:0:f2ab2106fdc0ab50617e19bfeed2aeb8f7895211026a69e20d1e946e19e43ef6"
+        "affix_carrier_source": "partial:category:item:passive:4fc44f720c98bec2ce2e7d66c0fb993dcc975624845726ae41832e50166a591a"
     },
     {
         "affixes": [],
@@ -89514,11 +89440,6 @@
                 "name": "Treason",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Turbulent Epee",
@@ -89526,7 +89447,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:456f8a0dd36b08d8faf1126b88ff4b8bcf07c3b2a2437f4f3f6155f5dabb2b9e"
+        "affix_carrier_source": "partial:category:item:passive:38702bcd8d1ff997fafd57cb80a5d46e3e8a95743419f519f6c4f4e63c9474a8"
     },
     {
         "affixes": [],
@@ -89669,11 +89590,6 @@
             {
                 "name": "Improved Bashing",
                 "value": "10"
-            },
-            {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Ultimatum",
@@ -89682,7 +89598,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:24039921591ec2e344620a6bcd821efe88b65f4433574d641538c685abcae64d"
+        "affix_carrier_source": "partial:category:item:passive:21652fc097db0ed1b83d72a9fcf917bd695dec7da0b2b87d83817d79ccaf5a4d"
     },
     {
         "affixes": [],

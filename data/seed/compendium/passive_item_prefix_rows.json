@@ -5458,22 +5458,29 @@
       "name": "Ultimatum",
       "url": "/page/Item:Ultimatum",
       "ml": 26,
-      "type": "Tower shields",
       "slot": "Offhand",
+      "type": "Tower shields",
       "item_revision": 713836,
       "category_revision": 326878,
+      "shield_bonus": 25,
       "lines": [
         "+13 Enhancement Bonus",
-        "Physical Sheltering +33"
+        "Physical Sheltering +33",
+        "Improved Bashing X",
+        "Holy 6"
       ],
       "coordinates": [
         [
           1,
           1,
           1
+        ],
+        [
+          3,
+          2,
+          3
         ]
-      ],
-      "shield_bonus": 25
+      ]
     },
     "Kobold Admiral's Tiller": {
       "name": "Kobold Admiral's Tiller",
@@ -19345,6 +19352,366 @@
           3,
           1,
           3
+        ]
+      ]
+    },
+    "Thayan Pactmage's Bangle": {
+      "name": "Thayan Pactmage's Bangle",
+      "url": "/page/Item:Thayan_Pactmage%27s_Bangle",
+      "ml": 33,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 685540,
+      "lines": [
+        "Impulse +162"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Corsair's Cufflinks": {
+      "name": "Corsair's Cufflinks",
+      "url": "/page/Item:Corsair%27s_Cufflinks",
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 629173,
+      "lines": [
+        "Armor Bonus +5",
+        "Haggle +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Mad Angels' Manacles": {
+      "name": "Mad Angels' Manacles",
+      "url": "/page/Item:Mad_Angels%27_Manacles",
+      "ml": 11,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 707448,
+      "lines": [
+        "Radiance Intensity +12%",
+        "Radiance Lore +12%",
+        "Quality Magical Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Adamantine Bracers": {
+      "name": "Adamantine Bracers",
+      "url": "/page/Item:Adamantine_Bracers",
+      "ml": 29,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 705984,
+      "lines": [
+        "Repair Amplification +53"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Jidz-Tet'ka": {
+      "name": "Jidz-Tet'ka",
+      "url": "/page/Item:Jidz-Tet%27ka",
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 696586,
+      "lines": [
+        "Tet-zik, The Enlightened Change",
+        "Armor Bonus +4",
+        "Will Save +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "The Sixth Toe of the Shadow King": {
+      "name": "The Sixth Toe of the Shadow King",
+      "url": "/page/Item:The_Sixth_Toe_of_the_Shadow_King",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 715901,
+      "lines": [
+        "Shielded by Moonlight",
+        "Smoke Screen +40%",
+        "Quality Enchantment Focus +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Karazikar's Cube": {
+      "name": "Legendary Karazikar's Cube",
+      "url": "/page/Item:Legendary_Karazikar%27s_Cube",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 711509,
+      "lines": [
+        "Repair Intensity +24%",
+        "Repair Lore +24%",
+        "Rune Arm Focus +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Minotaur Calling Horn": {
+      "name": "Minotaur Calling Horn",
+      "url": "/page/Item:Minotaur_Calling_Horn",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 707453,
+      "lines": [
+        "Sonic Intensity +12%",
+        "Sonic Lore +12%",
+        "Sonic Resistance +23"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Scarab of Protection": {
+      "name": "Scarab of Protection",
+      "url": "/page/Item:Scarab_of_Protection",
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 634478,
+      "printed_ml": "None",
+      "lines": [
+        "Spell Resistance +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Crystallized Widow's Eye": {
+      "name": "Crystallized Widow's Eye",
+      "url": "/page/Item:Crystallized_Widow%27s_Eye",
+      "ml": 9,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 629265,
+      "lines": [
+        "Power X",
+        "Spot +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Adherence": {
+      "name": "Adherence",
+      "url": "/page/Item:Adherence",
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "item_revision": 628160,
+      "category_revision": 326878,
+      "shield_bonus": 14,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "DR 5/-",
+        "Enchantment Save +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Turbulent Epee": {
+      "name": "Turbulent Epee",
+      "url": "/page/Item:Turbulent_Epee",
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "item_revision": 672709,
+      "category_revision": 670919,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Turbulent Burst",
+        "Treason",
+        "Metalline",
+        "Aligned"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Bloody Bite": {
+      "name": "Bloody Bite",
+      "url": "/page/Item:Bloody_Bite",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "item_revision": 672640,
+      "category_revision": 670919,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Piercing 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Fang of Siberys": {
+      "name": "Fang of Siberys",
+      "url": "/page/Item:Fang_of_Siberys",
+      "ml": 16,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "item_revision": 672748,
+      "category_revision": 671063,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Peals of Thunder",
+        "Cloudburst"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Leopard's Chill": {
+      "name": "Epic Leopard's Chill",
+      "url": "/page/Item:Epic_Leopard%27s_Chill",
+      "ml": 26,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "item_revision": 700638,
+      "category_revision": 671063,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Greater Evil Outsider Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "The Willbreaker": {
+      "name": "The Willbreaker",
+      "url": "/page/Item:The_Willbreaker",
+      "ml": 3,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "item_revision": 713487,
+      "category_revision": 706056,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Shattermantle",
+        "Bewildering 1"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Finality, the Fall of the Sun": {
+      "name": "Finality, the Fall of the Sun",
+      "url": "/page/Item:Finality,_the_Fall_of_the_Sun",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "item_revision": 672851,
+      "category_revision": 706056,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flamescale"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Battleworn Shield": {
+      "name": "Battleworn Shield",
+      "url": "/page/Item:Battleworn_Shield",
+      "ml": 1,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "item_revision": 628498,
+      "shield_bonus": 2,
+      "printed_ml": "None",
+      "lines": [
+        "Masterwork"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
         ]
       ]
     }

@@ -88,6 +88,29 @@ def menus():
     yield GENERAL, "The Changestone", [speed, option("Accuracy", "Insight", 10), option("Deadly", "Insight", 5)]
 
 
+def belashyrra_combinations(catalog, receipt):
+    """One draw from five bundles, Item:Belashyrra%27s_Cleansed_Scepter revision 690948."""
+    host = "Belashyrra's Cleansed Scepter"
+    pool = catalog["One of the following combinations"]
+    if (receipt.get("revid"), receipt.get("ml"), receipt.get("type"), receipt.get("slot")) != (
+            690948, 16, "Light Hammers", "Weapon") or host in pool or "*" in pool:
+        raise ValueError("Changed Belashyrra host receipt or duplicate combination pool")
+
+    def grant(name, kind, value):
+        return {"name": name, "type": kind, "value": value}
+
+    implement = grant("Universal Spell Power", "Implement", "15")
+    printed = [
+        [implement.copy(), grant("Radiance", "Equipment", "84"), grant("Greater Regeneration", "Bool", 1)],
+        [implement.copy(), grant("Fire Spell Power", "Equipment", "84"), grant("Fire Lore", "Equipment", "15")],
+        [implement.copy(), grant("Cold Spell Power", "Equipment", "84"), grant("Cold Lore", "Equipment", "15")],
+        [grant("Evocation Focus", "Equipment", "2"), grant("Kinetic Lore", "Equipment", "15")],
+        [grant("Necromancy Focus", "Equipment", "2"), grant("Negative Lore", "Equipment", "15")],
+    ]
+    # Persisted choice indices put the two school-focus bundles first.
+    pool[host] = [{"affixes": printed[i]} for i in (3, 4, 0, 1, 2)]
+
+
 def apply(catalog):
     for label, host, options in menus():
         pool = catalog[label]

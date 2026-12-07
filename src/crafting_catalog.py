@@ -79,6 +79,8 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
     ability_defense_tactics_rolls.apply(data)
     shadowfell_gianthold_rolls.apply(data)
     shadowfell_weapon_rolls.apply(data)
+    from src import harvest_meta
+    named_item_rolls.belashyrra_combinations(data, harvest_meta.load()["records"]["Belashyrra's Cleansed Scepter"])
     named_item_rolls.apply(data)
     data[upgraded_items.POOL_KEY] = upgraded_items.fixed_pools(upgraded_items.load_shard())
     crafting_set_names.apply(data, crafting_set_names.load())

@@ -1396,6 +1396,12 @@ _BUG_KILLER_RANKS = {
 }
 
 _SERIES_WEAPON_LINES = {
+    672709: ("Rapiers", 14, "Turbulent Burst", "Treason", "Metalline", "Aligned"),
+    672640: ("Rapiers", 15, "Piercing 3"),
+    672748: ("Scimitars", 16, "Peals of Thunder", "Cloudburst"),
+    700638: ("Scimitars", 26, "Greater Evil Outsider Bane"),
+    713487: ("Short Swords", 3, "Shattermantle", "Bewildering 1"),
+    672851: ("Short Swords", 33, "Flamescale"),
     699487: ("Great Swords", 11, "Wild Frenzy 50", "Bleeding 3", "Unbalancing"),
     629814: ("Short Swords", 16, "Poison Blast 4"),
     640352: ("Short Swords", 20, "Poison Blast 4"),
@@ -1701,6 +1707,25 @@ def passive_item_carrier(item, receipt, row):
         retained["Shadow Walk — 3 Charges"] = ("Shadow Walk clicky", "Bool", 1)
     if revision == 677096:
         retained["Sneak Attack Bonus +5"] = ("Deception", "Sneak Attack", "5")
+    if revision in (672709, 672748, 713487):
+        prefix = {672709: "Treason", 672748: "Peals of Thunder", 713487: "Shattermantle"}[revision]
+        retained[prefix] = (prefix, "Bool", 1)
+    if revision in (707448, 711509, 707453):
+        element, value = {707448: ("Radiance", 12), 711509: ("Repair", 24), 707453: ("Sonic", 12)}[revision]
+        retained[f"{element} Intensity +{value}%"] = (element + " Intensity", "Enhancement", str(value))
+    if revision == 715901:
+        retained["Smoke Screen +40%"] = ("Smoke Screen", "Enhancement", "40")
+    if revision == 696586:
+        retained["Tet-zik, The Enlightened Change"] = ("Tet-zik, The Enlightened Change", "Bool", 1)
+    if revision == 629265:
+        retained["Power X"] = ("Power", "Enhancement", "10")
+    if revision == 628160:
+        retained["DR 5/-"] = ("DR", "-", "5")
+    if revision == 713836:
+        retained["Improved Bashing X"] = ("Improved Bashing", None, "10")
+        ranked["Holy 6"] = ["Holy", "Bool", 1]
+    if revision == 634478 and (row["ml"], row.get("printed_ml"), row["lines"]) != (1, "None", ["Spell Resistance +20"]):
+        raise ValueError(f"{name}: changed printed level or Spell Resistance")
     if revision == 634184:
         ranked["Feather Falling"] = ["Feather Falling", "Bool", 1]
     if revision == 634872:
@@ -2099,6 +2124,12 @@ def passive_item_carrier(item, receipt, row):
                 output.append(armor)
                 raw_index = 1
             ranked[label] = ["Enhancement Bonus (Armor)", "Enhancement", enhancement]
+        elif revision == 628498:
+            if (name != "Battleworn Shield" or row["url"] != "/page/Item:Battleworn_Shield" or row["ml"] != 1
+                    or row.get("printed_ml") != "None" or row.get("shield_bonus") != 2
+                    or row["lines"] != ["Masterwork"] or row["type"] != "Small shields"):
+                raise ValueError(f"{name}: changed masterwork shield receipt")
+            ranked["Masterwork"] = ["Masterwork", "Bool", 1]
         elif revision == 628620:
             if (name != "Blood's Bellows" or row["url"] != "/page/Item:Blood%27s_Bellows"
                     or row["type"] != "Large shields" or row["ml"] != 16 or row.get("shield_bonus") != 10
@@ -2418,6 +2449,16 @@ def passive_item_carrier(item, receipt, row):
             if printed == 3 and line == ("Lifesealed +22" if revision == 699691 else "Lifesealed +40"):
                 fixed_position = 2
                 fixed = ("fixed_ranked_equipment", 719036 if revision == 699691 else 719048, "Lifesealed", "22" if revision == 699691 else "40", "Enhancement")
+        if revision in (629173, 696586) and line == ("Armor Bonus +5" if revision == 629173 else "Armor Bonus +4"):
+            fixed = ("fixed_ac_and_tier_labels", revision, "Armor Class", "5" if revision == 629173 else "4", "Armor")
+        if revision in (707448, 711509, 707453) and printed == 1 and line == f"{element} Lore +{value}%":
+            fixed = ("fixed_equipment_lore", revision, element + " Lore", str(value), "Equipment")
+        if revision == 715901 and printed == 0 and line == "Shielded by Moonlight":
+            fixed = ("fixed_named_effect_families", 353097, line, line, "Bool")
+        if revision == 672709 and printed == 1 and line == "Turbulent Burst":
+            fixed = ("fixed_category_procs", 670919, line, line, "Bool")
+        if revision == 672709 and printed == 3 and line == "Metalline":
+            fixed = ("fear_metalline", 535847, line, "14", None)
         if revision == 628698 and printed == 0 and line == "Quenched":
             fixed = ("fixed_named_effect_families", 353097, line, line, "Bool")
         if revision == 672353 and printed == 1 and line == "Flaming Burst":
