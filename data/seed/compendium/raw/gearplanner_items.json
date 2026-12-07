@@ -483,16 +483,6 @@
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "133"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Quality",
-                "value": "34"
             }
         ],
         "name": "Acidic Insignia",
@@ -501,7 +491,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a2b290c18834992734b02fafbf29e99eebac26a4b9a8d879d2191ccc4f5802ba",
-        "affix_carrier_source": "partial:lines:5f0d0f016ea370786fc46091f1eb2baea2e5cba5093e95ee8cd85f80512e3e6e"
+        "affix_carrier_source": "partial:lines:7313b124fc7e05305fe51241379eb30e6b777e1258e3746a76bbb5333c4a069d"
     },
     {
         "affixes": [],
@@ -3321,11 +3311,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
-            },
-            {
-                "name": "Deception",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Backstabber's Gloves (level 12)",
@@ -3333,7 +3318,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:446cc94de4dc1e799bb7acbdad87ed7cf7e6491de583c8c7adc97e558990aeaf",
-        "affix_carrier_source": "partial:item:passive:ef75d79a9ffa8e7c41129de56663b1023bfdfa7f84e1656acbcc393ae4770809"
+        "affix_carrier_source": "partial:item:passive:3790eb4bbeac562cfe726964e9e0931c925542496c3fa4d7d259b697f246acb8"
     },
     {
         "affixes": [
@@ -3341,11 +3326,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "4"
-            },
-            {
-                "name": "Deception",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Backstabber's Gloves (level 13)",
@@ -3353,7 +3333,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4d4d287f4127536afe1bf31cf857e1920320558dcd0395969cf999496499f92c",
-        "affix_carrier_source": "partial:item:passive:f0964c5b3d88929f44872f6d0db76f623e323ad2e3c3773ecc1a26c927be79e0"
+        "affix_carrier_source": "partial:item:passive:45595657760dbba8794301f2eacd898232179ad9c6d46898117422c1241740b4"
     },
     {
         "affixes": [
@@ -3361,11 +3341,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "4"
-            },
-            {
-                "name": "Deception",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Backstabber's Gloves (level 14)",
@@ -3374,7 +3349,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a69f4cf09be5e5842cb86d197acb61541aef922aa92b548dcd4bb53fd6fdae3c",
-        "affix_carrier_source": "partial:item:passive:1340132543ce14115bb8c84d8b3776a81dd6b17709e582c8658b1cd896272469"
+        "affix_carrier_source": "partial:item:passive:14f6d213ce0cb509cd8a59bfaa49bfd199475fb67f39b872243194bacef7f033"
     },
     {
         "affixes": [
@@ -6204,16 +6179,6 @@
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "133"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Quality",
-                "value": "34"
             }
         ],
         "name": "Bolt Insignia",
@@ -6222,7 +6187,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a721ecba4ec8d610b4da7bbe084c782c542d68a5459141206f555e61bd4bdc36",
-        "affix_carrier_source": "partial:lines:590749893ab1bfd4ab66ec0ad33bd2393dc2fb2d460fb3a892a0c3999f660156"
+        "affix_carrier_source": "partial:lines:5c02044c1c219471fb2661b65588de68da85030a2bd931e4e5a9351cc0ace785"
     },
     {
         "affixes": [],
@@ -19297,11 +19262,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Extra damage vs Giants",
                 "type": "Bool",
                 "value": 1
@@ -19320,7 +19280,8 @@
         "name": "Dwarven Thrower",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:215e1fd295ef8b437e0eff6705cba5c819b97e811dc52de983e43672d8187799"
+        "url_source": "wiki_receipt_path:215e1fd295ef8b437e0eff6705cba5c819b97e811dc52de983e43672d8187799",
+        "affix_carrier_source": "partial:item:passive:d057bf0f54cf2ce699d71292ef7541191dfef89b965934baccdf2a9651ffa049"
     },
     {
         "affixes": [],
@@ -20262,16 +20223,6 @@
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -20280,20 +20231,11 @@
         "name": "Ember Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dbcfe21dede4be15e32a51837e7b04467a509dd6dcb376f8d22cabc97d2981c9"
+        "url_source": "wiki_receipt_path:dbcfe21dede4be15e32a51837e7b04467a509dd6dcb376f8d22cabc97d2981c9",
+        "affix_carrier_source": "partial:item:passive:83297a18ba4dba63cda7db9b946a29f6ef8c65be4e1ac46cef9da56077e2e289"
     },
     {
         "affixes": [
-            {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -20303,20 +20245,11 @@
         "name": "Ember Repeating Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:607f2abdaf6458d900a6982c02eb645f34b2977ca36584feccaec3954ba83831"
+        "url_source": "wiki_receipt_path:607f2abdaf6458d900a6982c02eb645f34b2977ca36584feccaec3954ba83831",
+        "affix_carrier_source": "partial:item:passive:2935a2efb44aeeee904bfea9fe4c8bc894c2fb2cdbee3d4a16e6a06455818be0"
     },
     {
         "affixes": [
-            {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -20326,20 +20259,11 @@
         "name": "Ember Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0aade9230271ad4d40c0fd2bf086726737a684c4e7c9b09cdef9c72ebc830511"
+        "url_source": "wiki_receipt_path:0aade9230271ad4d40c0fd2bf086726737a684c4e7c9b09cdef9c72ebc830511",
+        "affix_carrier_source": "partial:item:passive:725213c66ae832b43ef2e259219d162e6ee92ea51510242139a16a00c3c41f43"
     },
     {
         "affixes": [
-            {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -20349,7 +20273,8 @@
         "name": "Ember Sickle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c6d651c00632f731eb76b211264bed441a9b6be1b176699fe223f8d4b6c7105f"
+        "url_source": "wiki_receipt_path:c6d651c00632f731eb76b211264bed441a9b6be1b176699fe223f8d4b6c7105f",
+        "affix_carrier_source": "partial:item:passive:9ed76fa2c39c038224a9d79609b448a6353e6d0dc206f69bb59e8a56c0cb59f7"
     },
     {
         "affixes": [],
@@ -30118,16 +30043,6 @@
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "133"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Quality",
-                "value": "34"
             }
         ],
         "name": "Flame Insignia",
@@ -30136,7 +30051,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8c7f3a4f62ae132241a12ae49c27c08af6fc1c42de8cd4b96479a34ac8ca1e0e",
-        "affix_carrier_source": "partial:lines:e1d9a5d2e656280e2a491184e7704817409badb56745615ffb87d8a97f3fb1eb"
+        "affix_carrier_source": "partial:lines:938c4cf671b1c337a81ee9d14e3e9791c8dca6125f16e6a93bda0319d505ae3b"
     },
     {
         "affixes": [],
@@ -32574,16 +32489,6 @@
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "133"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Quality",
-                "value": "34"
             }
         ],
         "name": "Glacial Insignia",
@@ -32592,7 +32497,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3f85584015a14d99f43a43bb4f634c8fb12fca6ffa46a772caf1226b4af87cb3",
-        "affix_carrier_source": "partial:lines:6cb460c6a4f1d10f0773da450ecdb6a70ba4a8e7cff061280bc3fb2a7c0fbb5f"
+        "affix_carrier_source": "partial:lines:b4f9d210f115ec877501234cb92ba7ee87e4f9aa1b1a7c0297bf560efcfd717a"
     },
     {
         "affixes": [],
@@ -36398,16 +36303,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Scorching Ray clicky",
                 "type": "Bool",
                 "value": 1
@@ -36418,7 +36313,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7f4aa87b9ab64d83fe542d317f7a01a15ede0836c5bac3c6ac73bb47603b760d"
     },
     {
         "affixes": [],
@@ -39847,11 +39743,6 @@
     {
         "affixes": [
             {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flaming Blast",
                 "type": "Bool",
                 "value": 1
@@ -39867,7 +39758,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:67fefbc5993eb6a9dd7ccda78b72a6f39d7d013a1a5573d6065161d35a6bbe4b"
+        "affix_carrier_source": "partial:category:item:passive:7d175ea02535c50cafa111a235df8be5f01dfb420b871d7fccd2d17bcd2ad0bc"
     },
     {
         "affixes": [
@@ -39954,11 +39845,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Lightning Lash",
                 "type": "Bool",
                 "value": 1
@@ -39979,7 +39865,8 @@
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5f0ae2288ad981f479acf05fb4a4df8d139a79deae386dad67836f7c53cc3d64"
+        "url_source": "wiki_receipt_path:5f0ae2288ad981f479acf05fb4a4df8d139a79deae386dad67836f7c53cc3d64",
+        "affix_carrier_source": "partial:item:passive:a3679f02b018f21aa3293018149adddfd7672824115f97fd78595268d7ccb8a7"
     },
     {
         "affixes": [],
@@ -55714,11 +55601,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Radiance",
                 "type": "Insight",
                 "value": "71"
@@ -55736,7 +55618,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:9713f83a9349bc3439502ac4a416a817ed33e6d58d59650e17f995759d8e5c14"
+        "affix_carrier_source": "partial:lines:757877cbc14c5ab14fdb023d0e38302179ed0d8b4b10abb07b8cbfce9dec1c59"
     },
     {
         "affixes": [
@@ -68499,16 +68381,6 @@
     {
         "affixes": [
             {
-                "name": "Identity Crisis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Byeshk",
                 "type": "Bool",
                 "value": 1
@@ -68520,7 +68392,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:057d95dab72572ea54e82c1f89139690805082b5e72b9cd8aae1f57b7b9517de"
+        "affix_carrier_source": "partial:category:item:passive:a84b05883043d9ff8287c60dc0beb522801ee242a14d05c2887b464961890219"
     },
     {
         "affixes": [],
@@ -69026,18 +68898,14 @@
                 "name": "Resistance +2 (Reflex)",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
             }
         ],
         "name": "Omniscience",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9439088b199c1d1344a7bc1947169e21e8bd51ce328905b2b0013948584fabad"
     },
     {
         "affixes": [
@@ -72855,16 +72723,6 @@
     {
         "affixes": [
             {
-                "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "10"
@@ -72875,7 +72733,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fe066deab32671c2b8cc878a6d4d3f7c8648a78ca4008b0fe31b6a8932e72330",
-        "affix_carrier_source": "partial:category:0:0:13f0656783beabbc29ca33fcb6e92ebc31869c7ca8eb034a5b10cd8ae29dc96a"
+        "affix_carrier_source": "partial:category:item:passive:130bbc75734080132d077d95a24d1a463173926dc587b4781b19e4f89dfa7ddb"
     },
     {
         "affixes": [],
@@ -73300,16 +73158,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sovereign Vorpal",
                 "type": "Bool",
                 "value": 1
@@ -73320,7 +73168,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:34e1072875891fa130c379f3bf989ff56249465698f5dc8051b33a333ffe6d6e"
+        "url_source": "wiki_receipt_path:34e1072875891fa130c379f3bf989ff56249465698f5dc8051b33a333ffe6d6e",
+        "affix_carrier_source": "partial:item:passive:e4d0f61a9baa1b1bbee8ee059a8f3c959b848b023854e18f57dac4a6e3d28db3"
     },
     {
         "affixes": [],
@@ -73363,11 +73212,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
                 "name": "Radiance",
                 "type": "Insight",
                 "value": "47"
@@ -73385,7 +73229,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:828b208470489913982d071b60d67f2ca40629ad1aba798c2f23b2f29721a640"
+        "affix_carrier_source": "partial:lines:a9f568cd512ea6ed0edc2162cee10e1e3392a00640019222ab7653ac03270ead"
     },
     {
         "affixes": [
@@ -78837,16 +78681,6 @@
     {
         "affixes": [
             {
-                "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -78856,7 +78690,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bf706f0c174384ee4f6e3757574883e87a3c0c448c9b0d0d264c6aa76437b1ee"
+        "url_source": "wiki_receipt_path:bf706f0c174384ee4f6e3757574883e87a3c0c448c9b0d0d264c6aa76437b1ee",
+        "affix_carrier_source": "partial:item:passive:eb563da6e873abba28aa5730229f7430402e7c2a1176ee46656506df14fe434d"
     },
     {
         "affixes": [],
@@ -85861,16 +85696,6 @@
                 "name": "Phantasmal Killer clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Acid Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acid Resistance",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Thaarak Wraps",
@@ -85878,7 +85703,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:396739b15f9b0ee96f7af123f6d419b9fc832412bf0e4015f5cec2cd22b15efe"
+        "affix_carrier_source": "partial:category:item:passive:91986c886a3248c4c5d4c71a46d52be0b8290e94de1cf065a35c62f01d24ef23"
     },
     {
         "affixes": [
@@ -92300,16 +92125,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "DR",
                 "type": "Slashing",
                 "value": "5"
@@ -92320,20 +92135,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:47fb56edb2bf3cd0513e926744de0666263b3e7a53e3d8b4908db9c6a4ef6a97",
-        "affix_carrier_source": "partial:lines:97fa29b3bf9ccfe7f5c2a8e846531bdb2bc2441d3b93d06668250822c86f72b3"
+        "affix_carrier_source": "partial:lines:0c025f81ec9e9c51f4c41e57c0c34040677ed6fc014ca68b45690a763e94c397"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "DR",
                 "type": "Slashing",
@@ -92345,20 +92150,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:16404099489a329a682465a8b70071638052b82677662059f4cd3dfadb0187a3",
-        "affix_carrier_source": "partial:lines:da54f99ff5c1d18ec9402742b1f214ab6a15f961b61c011d29196a8997195721"
+        "affix_carrier_source": "partial:lines:3026cc68738692c849ba0d9753257faacfe7bf2b5818011086ee2e8d43becc5b"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "DR",
                 "type": "Slashing",
@@ -92370,20 +92165,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:53af574dab409dd7ea663bdaeab38a58c74c370f3425da321ad0fc4bf157a1fd",
-        "affix_carrier_source": "partial:lines:2a667c01d0c770ad04381585e362e49879fc24c937bad642df232df35e2e4043"
+        "affix_carrier_source": "partial:lines:5cfc5085640964e66c02900d365549da380499d3684a99f2c9311d25ef5d6892"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
             {
                 "name": "DR",
                 "type": "Slashing",
@@ -92395,20 +92180,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eba60624beb5b66f64d3aceeaaa3eec33903515662a6a93e0f38bf1b230cf0b1",
-        "affix_carrier_source": "partial:lines:e37b340fbc6d79932cf975c46d7cb338f3de72113dbe92b1b4dff4ea6ef2d701"
+        "affix_carrier_source": "partial:lines:c6876a8e2c0134e71d34c367b79babf33deb1502240f51650c614b76463fe927"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
             {
                 "name": "DR",
                 "type": "Slashing",
@@ -92420,20 +92195,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1481792ef4073fa064174b99c31fdee1855bdf8cfc65772319af12e57189ca97",
-        "affix_carrier_source": "partial:lines:2f333e952dbb7661f830193550e3a6cd744904a99856a8424d4471c43d1ddc10"
+        "affix_carrier_source": "partial:lines:fd0cb3a1f421bb77d1f6132dc192bb6f0bc0a6f29097691a508cd9d460620d49"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
             {
                 "name": "DR",
                 "type": "Slashing",
@@ -92445,7 +92210,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e2ad966ac7bc5d399dc14f52f02452acd21b0497dc55ede980a2b2a95f9c77da",
-        "affix_carrier_source": "partial:lines:94824d81e3d363d34cea880ae51759c0b108820c6e2fa173a47d92b965706b82"
+        "affix_carrier_source": "partial:lines:01e37ef691e34d5ee7a2e2ea110cae4af3a6130a9a360dbf522117aaf2a342ad"
     },
     {
         "affixes": [
@@ -92681,11 +92446,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Grip of Venom",
                 "type": "Bool",
                 "value": 1
@@ -92706,7 +92466,8 @@
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7365877245ff75ca9a7272d3eacfcdffdb4dbde3fefb5b4cf8b57ef235257df8"
+        "url_source": "wiki_receipt_path:7365877245ff75ca9a7272d3eacfcdffdb4dbde3fefb5b4cf8b57ef235257df8",
+        "affix_carrier_source": "partial:item:passive:584fbe4b6d46374a80fde9d64cfff4c3dd63f816e2d732e64f54514eb31fbf1b"
     },
     {
         "affixes": [],

@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3136
+    assert sum(len(r["affixes"]) for r in rows) == 3086
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 756
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 778
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1845,7 +1845,7 @@ def test_direct_siren_and_st_muray_receipts_preserve_channel_and_rank():
 def test_orb_and_accessory_literal_positions_and_qualifiers():
     from src import wiki_affix_carriers as carriers
     rows = carriers.ordered_numeric_hosts()
-    assert rows["Resplendant Fury"]["positions"] == [1]
+    assert rows["Resplendant Fury"]["positions"] == [0, 1]
     assert 3 not in rows["Legendary Hat of the Head Chef"]["positions"]
     assert 1 not in rows["The Two-Headed Platinum Piece"]["positions"]
     assert not carriers.printed_numeric_matches("+5 Orb Bonus", ["Orb Bonus", "Enhancement", 5])
@@ -1968,7 +1968,7 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
             c.individual_first_grant(dict(row, affixes=[{"name": "Enhancement Bonus (Weapon)"}]), receipt)
 
 
-def test_insignia_only_owns_the_first_lore_before_the_unresolved_metamagic_rank():
+def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
     hosts = c.ordered_numeric_hosts()
@@ -1978,7 +1978,7 @@ def test_insignia_only_owns_the_first_lore_before_the_unresolved_metamagic_rank(
         name = f"{prefix} Insignia"
         row = hosts[name]
         item = next(r for r in raw if r["name"] == name)
-        assert row["positions"] == [0]
+        assert row["positions"] == [0, 1, 2]
         assert item["affixes"][0]["name"] == "Efficient Metamagic - Intensify"
         for change in ({"positions": [0, 1]}, {"positions": [0, 2]}, {"item_revision": 0},
                        {"lines": [row["lines"][0].replace("21%", "21"), *row["lines"][1:]]}):
@@ -2111,8 +2111,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 548 and len(rows) == 539
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1284
+    assert len(owners) == 563 and len(rows) == 554
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1312
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2351,6 +2351,10 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         ("Tailara's Wraps", 1, "Chilling 7"),
         ("Sunken Blasphemy", 1, "Keen"),
         ("Epic Fanged Gloves", 1, "Lesser Displacement"),
+        ("Omniscience", 2, "Insightful Fortification +25%"),
+        ("Backstabber's Gloves (level 12)", 1, "Sneak Attack Bonus +4"),
+        ("Ember Sickle", 1, "Flaming"),
+        ("Thaarak Wraps", 6, "Insightful Acid Resistance +10"),
         ("Flame Blade (level 30)", 3, "Flaming Blast 6"),
         ("First Light (level 10)", 3, "Coruscating 7"),
         ("Shadowblade (level 20)", 3, "Impactful 4"),

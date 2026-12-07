@@ -15059,13 +15059,20 @@
       "slot": "Gloves",
       "item_revision": 677087,
       "lines": [
-        "Bluff +10"
+        "Bluff +10",
+        "Sneak Attack Bonus +3",
+        "Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
         ]
       ]
     },
@@ -15077,13 +15084,20 @@
       "slot": "Gloves",
       "item_revision": 677088,
       "lines": [
-        "Bluff +11"
+        "Bluff +11",
+        "Sneak Attack Bonus +4",
+        "Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
         ]
       ]
     },
@@ -15095,13 +15109,20 @@
       "slot": "Gloves",
       "item_revision": 677089,
       "lines": [
-        "Bluff +13"
+        "Bluff +13",
+        "Sneak Attack Bonus +4",
+        "Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
         ]
       ]
     },
@@ -15610,6 +15631,350 @@
           3,
           1,
           2
+        ]
+      ]
+    },
+    "Lamplighter": {
+      "name": "Lamplighter",
+      "url": "/page/Item:Lamplighter",
+      "ml": 29,
+      "type": "Morningstars",
+      "slot": "Weapon",
+      "item_revision": 641211,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Impact"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671055
+    },
+    "Ember Rapier": {
+      "name": "Ember Rapier",
+      "url": "/page/Item:Ember_Rapier",
+      "ml": 1,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "item_revision": 672659,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Lash, the Arbalest of Arcs": {
+      "name": "Lash, the Arbalest of Arcs",
+      "url": "/page/Item:Lash,_the_Arbalest_of_Arcs",
+      "ml": 33,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666426,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Ember Repeating Light Crossbow": {
+      "name": "Ember Repeating Light Crossbow",
+      "url": "/page/Item:Ember_Repeating_Light_Crossbow",
+      "ml": 1,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666433,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Hellfire Crossbow": {
+      "name": "Hellfire Crossbow",
+      "url": "/page/Item:Hellfire_Crossbow",
+      "ml": 4,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "item_revision": 668705,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Flaming Blast 2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Repeating Light Crossbow of the Undying Age": {
+      "name": "Repeating Light Crossbow of the Undying Age",
+      "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age",
+      "ml": 33,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666478,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Nightshard": {
+      "name": "Nightshard",
+      "url": "/page/Item:Nightshard",
+      "ml": 28,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 687382,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Identity Crisis",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671063
+    },
+    "Ember Shortbow": {
+      "name": "Ember Shortbow",
+      "url": "/page/Item:Ember_Shortbow",
+      "ml": 1,
+      "type": "Short Bows",
+      "slot": "Weapon",
+      "item_revision": 629772,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Razorend": {
+      "name": "Razorend",
+      "url": "/page/Item:Razorend",
+      "ml": 14,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 678009,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Hemorrhaging",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "Ember Sickle": {
+      "name": "Ember Sickle",
+      "url": "/page/Item:Ember_Sickle",
+      "ml": 1,
+      "type": "Sickles",
+      "slot": "Weapon",
+      "item_revision": 672919,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Waste, the Weak's End": {
+      "name": "Waste, the Weak's End",
+      "url": "/page/Item:Waste,_the_Weak%27s_End",
+      "ml": 33,
+      "type": "Sickles",
+      "slot": "Weapon",
+      "item_revision": 672981,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Dwarven Thrower": {
+      "name": "Dwarven Thrower",
+      "url": "/page/Item:Dwarven_Thrower",
+      "ml": 6,
+      "type": "Throwing Axes",
+      "slot": "Weapon",
+      "item_revision": 672657,
+      "lines": [
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Omniscience": {
+      "name": "Omniscience",
+      "url": "/page/Item:Omniscience",
+      "ml": 20,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 633814,
+      "lines": [
+        "Heightened Awareness 4",
+        "Exceptional Resistance +2 (Reflex)",
+        "Exceptional Fortification (+25%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Shimmering Arrowhead": {
+      "name": "Shimmering Arrowhead",
+      "url": "/page/Item:Shimmering_Arrowhead",
+      "ml": 18,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 634645,
+      "lines": [
+        "Crippling",
+        "Seeker +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Thaarak Wraps": {
+      "name": "Thaarak Wraps",
+      "url": "/page/Item:Thaarak_Wraps",
+      "ml": 18,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672417,
+      "category_revision": 670930,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Phantasmal Killer — 3 Charges",
+        "Acid Burst",
+        "Acid Blast",
+        "Thaarak Corrosion",
+        "Nightmares",
+        "Inherent Acid Resistance - 10"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          6,
+          2,
+          3
         ]
       ]
     }

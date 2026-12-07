@@ -4243,6 +4243,7 @@
         "Insightful Radiance Lore +9%"
       ],
       "positions": [
+        0,
         1
       ]
     },
@@ -4436,6 +4437,7 @@
         "Insightful Radiance Lore +13%"
       ],
       "positions": [
+        0,
         1
       ]
     },
@@ -5379,15 +5381,20 @@
         "Devotion +78"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 10
     },
     "Wall of Wood (level 16)": {
       "name": "Wall of Wood (level 16)",
@@ -5407,15 +5414,20 @@
         "Devotion +78"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 11
     },
     "Wall of Wood (level 17)": {
       "name": "Wall of Wood (level 17)",
@@ -5435,15 +5447,20 @@
         "Devotion +84"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 11
     },
     "Wall of Wood (level 22)": {
       "name": "Wall of Wood (level 22)",
@@ -5463,15 +5480,20 @@
         "Devotion +102"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 14
     },
     "Wall of Wood (level 23)": {
       "name": "Wall of Wood (level 23)",
@@ -5491,15 +5513,20 @@
         "Devotion +108"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 14
     },
     "Wall of Wood (level 24)": {
       "name": "Wall of Wood (level 24)",
@@ -5519,15 +5546,20 @@
         "Devotion +114"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 15
     },
     "Epic Docent of Shadow (level 28)": {
       "name": "Epic Docent of Shadow (level 28)",
@@ -5771,7 +5803,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Bolt Insignia": {
@@ -5792,7 +5826,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Flame Insignia": {
@@ -5813,7 +5849,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Glacial Insignia": {
@@ -5834,7 +5872,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Legendary Tinder": {
