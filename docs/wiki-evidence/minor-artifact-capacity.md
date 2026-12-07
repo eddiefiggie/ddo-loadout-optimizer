@@ -21,9 +21,8 @@ records ML33, Eye, and a five-slot Minor Artifact. The guard uses the explicit
 classification independently of capacity and compares the exact catalog name,
 URL, ML, slot, type and metadata revision. The previous Imperial Resonance receipt
 at that revision covers the effect only. The list-membership guard separately checks the 95 ordinary linked item rows.
-Five overlap the direct and set-row checks. Together the guards cover 96 distinct
-positive variants, including the Fiddle. The remaining six positives are the
-synthetic Dinosaur Bone accessories.
+Five overlap the direct and set-row checks. The six synthetic Dinosaur Bone accessories have a separate crafting-host join.
+Together the guards cover all 102 positive variants in this export.
 
 The retained CSV preserves only the linked item path, printed minimum level and
 maximum filigree slots. It does not preserve a per-row slot, item revision or the
@@ -32,6 +31,11 @@ List of artifacts, recorded for containing revision 704408. Capacity is never re
 by the classification check. The guard joins exact URL and ML to a unique export
 variant and independently pins the item metadata slot, type and revision. A
 change to either reviewed identity projection requires review. An absent list row
-is insufficient evidence for a negative claim. The six synthetic hosts need an
-explicit mapping from individual item pages to crafting variants before this
-guard can cover them.
+is insufficient evidence for a negative claim. For the six synthetic hosts, the retained [crafting table, revision 704041](https://ddowiki.com/?oldid=704041)
+lists Belt, Boots, Bracers, Gloves, Necklace and Ring under Minor Artifact
+Accessories. The verbatim hostItems row is retained at commit 3ee5e90. Each
+linked ML31 item page independently supplies its slot, type and revision.
+The native blank builder maps each of those six members to a single variant ID,
+worn slot, minimum level and crafting URL with source dino_crafting_blank.
+The exported artifact flag is checked only after this identity join.
+The guard makes no negative claims about the other 9,130 variants.

@@ -115,18 +115,50 @@ def check_list_members(items, records, rows):
     pairs = [(row["path"], int(row["minimum_level"])) for row in rows]
     if digest(pairs) != "316a6a864942db1aa2c4240b15b78a0d5306dee92424e7b49ce6b161e86071b1":
         raise ValueError("List of artifacts linked rows differ from reviewed revision 704408")
+    by_id = defaultdict(list)
     by_url = defaultdict(list)
     for item in items:
         by_url[item.get("wiki_url")].append(item)
+        by_id[item.get("variant_id")].append(item)
     identities = []
-    held = {"Dinosaur Bone " + slot for slot in ("Belt", "Boots", "Bracers", "Gloves", "Necklace", "Ring")}
+    # Crafting revision 704041, hostItems / Minor Artifact Accessories, joined
+    # to the individual pages by slot, exact item path and minimum level.
+    synthetic = {
+        "Belt": ("Waist items", 636042), "Boots": ("Feet items", 636044),
+        "Bracers": ("Wrist items", 636045), "Gloves": ("Hand items", 636046),
+        "Necklace": ("Neck items", 636047), "Ring": ("Finger items", 636048),
+    }
+    from src.dino_native import native_dino_seed
+    layouts = native_dino_seed()["crafted_hosts"]
+    classes = [r["items"] for r in layouts
+               if r["host_category"] == "Minor Artifact Accessories"]
+    other_members = {member for r in layouts if r["host_category"] != "Minor Artifact Accessories"
+                     for member in r["items"]}
+    if classes != [list(synthetic)] or other_members.intersection(synthetic):
+        raise ValueError("Dinosaur Bone artifact crafting family changed")
+    verified_blanks = 0
     for path, ml in pairs:
         name = unquote(path.removeprefix("/page/Item:")).replace("_", " ")
-        if name in held:
+        member = name.removeprefix("Dinosaur Bone ")
+        if name == "Dinosaur Bone " + member and member in synthetic:
+            kind, revision = synthetic[member]
+            meta = records.get(name, {})
+            variants = by_id[name]
+            if (path != "/page/Item:Dinosaur_Bone_" + member or ml != 31 or len(variants) != 1
+                    or tuple(meta.get(k) for k in ("ml", "slot", "type", "revid"))
+                    != (31, member, kind, revision)):
+                raise ValueError(f"Unreviewed Dinosaur Bone source identity: {name}")
+            blank = variants[0]
+            if (blank.get("source_item") != name or blank.get("source") != "dino_crafting_blank"
+                    or blank.get("slot") != member or blank.get("minimum_level") != ml
+                    or blank.get("wiki_url") != "https://ddowiki.com/page/Dinosaur_Bone_crafting"
+                    or blank.get("artifact") is not True):
+                raise ValueError(f"Unreviewed Dinosaur Bone crafted variant: {name}")
+            verified_blanks += 1
             continue
         meta = records.get(name, {})
         matches = by_url["https://ddowiki.com" + path]
-        if len(matches) != 1:
+        if len(matches) != 1 or len(by_id[name]) != 1:
             raise ValueError(f"Missing or ambiguous linked artifact: {name}")
         item = matches[0]
         slot = meta.get("slot")
@@ -138,4 +170,4 @@ def check_list_members(items, records, rows):
         identities.append((path, ml, slot, meta.get("type"), meta.get("revid")))
     if digest(identities) != "266c226c24fad6b78743a2712ba52ad85534eadb366df5c7de095619aecb4a1a":
         raise ValueError("Linked artifact item-page identity or revision changed")
-    return len(identities)
+    return len(identities) + verified_blanks

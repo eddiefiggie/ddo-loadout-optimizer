@@ -135,7 +135,7 @@ def test_artifact_list_requires_exact_links_ml_metadata_revision_and_positive_fl
         rows = list(csv.DictReader(stream))
     records = json.loads((compendium / "wiki_item_meta.json").read_text())["records"]
     items = json.loads((root / "web/data/items.json").read_text())["items"]
-    assert check_list_members(items, records, rows) == 95
+    assert check_list_members(items, records, rows) == 101
     row = rows[0]
     name = "Epic Voice of the Master"
     item = next(i for i in items if i["source_item"] == name)
@@ -150,4 +150,15 @@ def test_artifact_list_requires_exact_links_ml_metadata_revision_and_positive_fl
         check_list_members(items + [item], records, rows)
     with TestCase().assertRaises(ValueError):
         check_list_members(items, dict(records, **{name: dict(records[name], revid=0)}), rows)
-    assert check_list_members(items, records, [dict(r, maximum_filigree_slots="unread") for r in rows]) == 95
+    assert check_list_members(items, records, [dict(r, maximum_filigree_slots="unread") for r in rows]) == 101
+
+    ring = next(i for i in items if i.get("variant_id") == "Dinosaur Bone Ring")
+    for key, wrong in (("source", "item"), ("slot", "Belt"), ("minimum_level", 30),
+                       ("artifact", False), ("wiki_url", item["wiki_url"]), ("source_item", "Other")):
+        with TestCase().assertRaises(ValueError):
+            check_list_members([dict(i, **{key: wrong}) if i is ring else i for i in items], records, rows)
+    with TestCase().assertRaises(ValueError):
+        check_list_members(items + [dict(item, wiki_url="unrelated")], records, rows)
+    with TestCase().assertRaises(ValueError):
+        check_list_members(items, dict(records, **{"Dinosaur Bone Ring": dict(records["Dinosaur Bone Ring"],
+                                                                             revid=636042)}), rows)
