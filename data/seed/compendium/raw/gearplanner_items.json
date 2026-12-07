@@ -2978,16 +2978,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Focus Mastery",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Efficient Metamagic - Embolden",
                 "type": "Enhancement",
                 "value": "2"
@@ -3003,7 +2993,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:334901322ef93c89597d0ca19de8bd274cfbc37de6ce44b25f8fbf4c62e41e0c"
     },
     {
         "affixes": [],
@@ -8812,16 +8803,6 @@
                 "name": "Roc's Strength clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "21"
             }
         ],
         "name": "Cape of the Roc",
@@ -8830,7 +8811,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:b040629177eda2467e45e21b8e924cd5d6923db7fa968eacb9db8567fe8b38b0"
+        "affix_carrier_source": "partial:item:passive:c8931118fd0cf9c73d295789be51da577a65c2a7ea5b652019db810bb16bea0b"
     },
     {
         "affixes": [
@@ -10055,16 +10036,6 @@
                 "name": "Lesser Dragonmark Charges",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "4"
             }
         ],
         "name": "Chimera's Crown",
@@ -10072,7 +10043,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ef7d05078d8b93b4c5b92e24b37468d248d06149c33e7bd1643d4e8af29dd678"
+        "url_source": "wiki_socket_path:ef7d05078d8b93b4c5b92e24b37468d248d06149c33e7bd1643d4e8af29dd678",
+        "affix_carrier_source": "partial:item:passive:c3b56866ad508ac4f28a390e551227e1ee8196140876bee6db8e8aa0ff069d0a"
     },
     {
         "affixes": [
@@ -10990,16 +10962,6 @@
     {
         "affixes": [
             {
-                "name": "Doublestrike",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "6"
@@ -11010,7 +10972,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:962c36a475f84d4dfd947c2df5cdd3f29b0b8910d95b061f613b1272d7976dcc"
     },
     {
         "affixes": [],
@@ -14252,41 +14215,22 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Negative Energy Spike",
                 "type": "Bool",
                 "value": 1
             },
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Death's Touch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fd8aa8f30e3f01e87daac4ce689ac76fdf33dc05820ba30be9fc991767513cac"
     },
     {
         "affixes": [],
@@ -15197,29 +15141,9 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "17"
-            },
-            {
-                "name": "Jet Propulsion",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Demonic Rush",
@@ -15227,7 +15151,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:15e99cd49c36a3f1f3c128d5d92a61347fb3e38569c7ef1ea5aeba4d9bdc0e53"
+        "url_source": "wiki_receipt_path:15e99cd49c36a3f1f3c128d5d92a61347fb3e38569c7ef1ea5aeba4d9bdc0e53",
+        "affix_carrier_source": "partial:item:passive:cf61f4d5a9fb4617cbe66013a149123e14b1245f5ca4a0cc8eff8314208bf3db"
     },
     {
         "affixes": [],
@@ -18033,16 +17958,6 @@
     {
         "affixes": [
             {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
                 "value": "1"
@@ -18054,7 +17969,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:859f5345857f986668e66acb428d2c9f000e87e2d5789cf666eaddaf50aab96b"
+        "url_source": "wiki_receipt_path:859f5345857f986668e66acb428d2c9f000e87e2d5789cf666eaddaf50aab96b",
+        "affix_carrier_source": "partial:item:passive:bbb34494d0e28d66ecd32d36608a22664a63e76b3792d7b755c67f37967633d8"
     },
     {
         "affixes": [],
@@ -18916,16 +18832,6 @@
     {
         "affixes": [
             {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "30"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -18941,7 +18847,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:74c71514238d57ae077a72a84f8e52935c86b343d3357c6d488a25d624ee01be"
     },
     {
         "affixes": [],
@@ -19187,21 +19094,6 @@
                 "name": "Dark Discorporation clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Echo of The Tome of Strahd",
@@ -19210,7 +19102,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9a051ac667f63acad79a2135b285f85aac9753b4d89f874f9fcc3f4f284ee8f6",
-        "affix_carrier_source": "partial:item:activated:a33ccc0224732a9a37dea97b682f4d459e0067b505474994321d39161e9312fd"
+        "affix_carrier_source": "partial:item:activated:df6ece0e8d23de999300ce94358e4043ee4b078b58ba28eade8a6d28ef4645c1"
     },
     {
         "affixes": [
@@ -21485,22 +21377,13 @@
                 "name": "Greater Dragonmark Charges",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "9"
             }
         ],
         "name": "Epic Chimera's Crown",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3d11057954ad311f8288a18e490348db9f100162c3ef67e70c3e5124ad707735"
     },
     {
         "affixes": [
@@ -23326,21 +23209,6 @@
                 "name": "Rage Charges",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "18"
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "101"
             }
         ],
         "name": "Epic Goggles of the Inquisition",
@@ -23348,7 +23216,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a79c65a148bd743021fb4f0c375639ca7e2e2821d06c808e011168b418e4d680"
+        "url_source": "wiki_socket_path:a79c65a148bd743021fb4f0c375639ca7e2e2821d06c808e011168b418e4d680",
+        "affix_carrier_source": "partial:item:passive:5d8eba557ebc75b3de0b01afd028df83113fb990baef3553a87c436abd0c9483"
     },
     {
         "affixes": [],
@@ -33235,16 +33104,6 @@
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Energy Siphon",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Golden Orb of Death (level 26)",
@@ -33252,7 +33111,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5",
-        "affix_carrier_source": "partial:item:passive:d651ffa8d90a541cbf5f4e110452566935c6865edcaf24d11aec66fc924118bf"
+        "affix_carrier_source": "partial:item:passive:61b1c3b3c7ea1f816ab7c7b1b25f7610879951d54cbb9400d71bbf2377225694"
     },
     {
         "affixes": [
@@ -33260,16 +33119,6 @@
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Energy Siphon",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Golden Orb of Death (level 7)",
@@ -33277,7 +33126,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb",
-        "affix_carrier_source": "partial:item:passive:01474cf80930f40ac6afdf99f0bb15149fcea1815a300451565db9e438536f31"
+        "affix_carrier_source": "partial:item:passive:131d206663ff7b6258d53b1b56deb8d792da9d91319d25d738ef3c1c954cd21a"
     },
     {
         "affixes": [
@@ -35204,28 +35053,8 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "5"
-            },
-            {
                 "name": "Illusory Death",
                 "value": "1"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "29"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Hallowsphere",
@@ -35234,7 +35063,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:a6ae495be565910f11939ef6a41e61fd620b9da2a8e26abd9e433b54b8ebfa80"
+        "affix_carrier_source": "partial:lines:af723a2f6ffca4fbc286277d5c59a716dd6f1d7ecc91381aaa60f470aabad10b"
     },
     {
         "affixes": [
@@ -36503,16 +36332,6 @@
                 "name": "Shadow Walk clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "17"
             }
         ],
         "name": "Hooves of Orcus",
@@ -36520,7 +36339,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:df852a560cd7fa8d084f55fcba90886ab2d52fda38842f35cd80bbd972792f0b"
     },
     {
         "affixes": [],
@@ -36770,21 +36590,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Insight",
-                "value": "77"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Quality",
-                "value": "38"
-            },
-            {
                 "name": "Inspiration of the Inferno",
                 "type": "Bool",
                 "value": 1
@@ -36796,7 +36601,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4a010385a370116d64d2b2d99e254462dcaa8038c6ff466afd31e0a7ea5eec0d"
+        "affix_carrier_source": "partial:item:passive:4d42f4d97285f6fef33f14a018b7cd5ca16223ea1d6e8a31d578d06f646e6fd5"
     },
     {
         "affixes": [],
@@ -38481,11 +38286,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Virulent Poison Guard",
                 "type": "Bool",
                 "value": 1
@@ -38506,7 +38306,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:d4ce7173811c5acc8447e631dde7f99bb2db9333157024821629068c97a85774"
     },
     {
         "affixes": [
@@ -42394,23 +42195,13 @@
                 "name": "Roc's Strength clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "name": "Legendary Cape of the Roc",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:31a292d01e9088187fb9f9aeda4fa12f3d5f7fe6adc6b7c5ef78bc694cf0c30d"
+        "affix_carrier_source": "partial:item:passive:de688176a19eadb037e4041249e6557a3fcb12086e39b3653bff4a6b509bc32b"
     },
     {
         "affixes": [
@@ -43274,22 +43065,13 @@
                 "name": "Greater Dragonmark Charges",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "39"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
             }
         ],
         "name": "Legendary Chimera's Crown",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7e6602657d7df4c0f9436c7dbd4240297246403849c18f7cbe08d641d1e5e039"
     },
     {
         "affixes": [
@@ -43576,16 +43358,6 @@
     {
         "affixes": [
             {
-                "name": "Doublestrike",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "12"
@@ -43596,7 +43368,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e7a5f7cb9c78105b260b9b6265735fbc0057b99441a7bdb8d8b7226b1cb65ed7"
     },
     {
         "affixes": [],
@@ -45359,29 +45132,9 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "41"
-            },
-            {
-                "name": "Jet Propulsion",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Demonic Rush",
@@ -45389,7 +45142,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:475e7c390fbdbf1446892311d3d1ceb129b75d20aee1752a90d3762a6794a66e"
+        "url_source": "wiki_receipt_path:475e7c390fbdbf1446892311d3d1ceb129b75d20aee1752a90d3762a6794a66e",
+        "affix_carrier_source": "partial:item:passive:236d5f5cbbe96b0dc83cd40c3efbb60f95f1fe593e85ec2041b827fa2d436746"
     },
     {
         "affixes": [],
@@ -46078,16 +45832,6 @@
     {
         "affixes": [
             {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "13"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Enlarge",
                 "type": "Enhancement",
                 "value": "2"
@@ -46099,7 +45843,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:718e26580f9a0c8811d9cb84f14c047074493b1a1db14836955c1806d71900a8"
+        "url_source": "wiki_receipt_path:718e26580f9a0c8811d9cb84f14c047074493b1a1db14836955c1806d71900a8",
+        "affix_carrier_source": "partial:item:passive:832feb71759db0a49d66e2f017ea0b16c97864da98315dbdb2f56b0a963a97b9"
     },
     {
         "affixes": [],
@@ -46789,16 +46534,6 @@
     {
         "affixes": [
             {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "98"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "49"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -46814,7 +46549,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:9ca5a9567005f233ec4fdcbd96082ce8f9ff3abdac313b5302868546ec1a0742"
     },
     {
         "affixes": [
@@ -50423,28 +50159,8 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
                 "name": "Illusory Death",
                 "value": "3"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Hallowsphere",
@@ -50453,7 +50169,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:8ec9026b40ae33d7f59cdfabece69ebb00939f5dc0324bf62fadf330b4e9b35d"
+        "affix_carrier_source": "partial:lines:aab5ed89226fe9dba107dff6fcf8811c6cf32a1b2f8472e51bf21c5cb9a7162c"
     },
     {
         "affixes": [
@@ -51023,16 +50739,6 @@
                 "name": "Shadow Walk clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Save",
-                "type": "Resistance",
-                "value": "13"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Hooves of Orcus",
@@ -51040,7 +50746,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a98061c60ad9d03c881276a75c891ccf72b99326ab4d179a439a4076045ae44a"
     },
     {
         "affixes": [],
@@ -58453,21 +58160,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Insight",
-                "value": "13"
-            },
-            {
                 "name": "Sinister Chill",
                 "type": "Bool",
                 "value": 1
@@ -58480,7 +58172,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f8fdbdf27bf59f1804e88162ac086ac7562987767453470770510dcb8b71eff0",
-        "affix_carrier_source": "partial:lines:d704220783a3487658fc559fad5951c390ac5683562854fd6061c8b96bcc0f82"
+        "affix_carrier_source": "partial:lines:1621380cef77ea0cdc841315539af47933356edd87815ebee4217edeff6b2199"
     },
     {
         "affixes": [],
@@ -59418,22 +59110,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Rupturing Echo",
                 "type": "Bool",
                 "value": 1
             },
@@ -59441,11 +59118,6 @@
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "169"
             }
         ],
         "name": "Legendary The Wicked Pull",
@@ -59454,7 +59126,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:620a337be280c2dcb2b887d278775507431b492afef632f4c4f57a6482c9fdcd"
+        "affix_carrier_source": "partial:item:passive:ea9d75434a16521d9da3005455591d422311598433c5cc728c2f4ad542622f94"
     },
     {
         "affixes": [],
@@ -76887,26 +76559,6 @@
                 "value": 1
             },
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "130"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "From The Shadows",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flawed Shadowscale Armor",
                 "type": "Bool",
                 "value": 1
@@ -76916,32 +76568,13 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:2395e57b5fb73dddb2d486592346bfe741e3f0c3d590c2d777c69443b79ce26b"
     },
     {
         "affixes": [
             {
                 "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "130"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "From The Shadows",
                 "type": "Bool",
                 "value": 1
             },
@@ -76955,32 +76588,13 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:072832d62a7df9383eb05b56ff8aa3d0b9198ff4f6e3e9252b537b29fe07e324"
     },
     {
         "affixes": [
             {
                 "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "130"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "From The Shadows",
                 "type": "Bool",
                 "value": 1
             },
@@ -76994,7 +76608,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:8a1e47152c423143be86990351cee0c988efcb512816f3d148d5640cb12170ac"
     },
     {
         "affixes": [],
@@ -77304,26 +76919,6 @@
                 "value": 1
             },
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "130"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "From The Shadows",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flawed Shadowscale Armor",
                 "type": "Bool",
                 "value": 1
@@ -77333,32 +76928,13 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:531db82fe07a4ebc6b6eeaf9bb3efc2653794a142be469144db8fd30b736fb81"
     },
     {
         "affixes": [
             {
                 "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "130"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "From The Shadows",
                 "type": "Bool",
                 "value": 1
             },
@@ -77372,32 +76948,13 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:25c001c69d29c6173574b6b0196918dae3207a36d9f48f2fb0c10bc5f2abb26c"
     },
     {
         "affixes": [
             {
                 "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "130"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "From The Shadows",
                 "type": "Bool",
                 "value": 1
             },
@@ -77411,7 +76968,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:b0c8e80ee6e785200100280ef0f61c2adcde0054bbfa5fafa3903d34842e28e0"
     },
     {
         "affixes": [],
@@ -79407,16 +78965,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "18"
-            },
-            {
                 "name": "Shining Silver Scales",
                 "type": "Enhancement",
                 "value": "35"
@@ -79428,7 +78976,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5e6db248664fb49d7646b001238bfffb4be13cc0af5eeb9478679e56f50f0b43"
+        "url_source": "wiki_receipt_path:5e6db248664fb49d7646b001238bfffb4be13cc0af5eeb9478679e56f50f0b43",
+        "affix_carrier_source": "partial:item:passive:3433d1459cf48da4757f24f973c938cb9f721665d329ceb2339208e63b0a1c91"
     },
     {
         "affixes": [],
@@ -83114,21 +82663,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "47"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Insight",
-                "value": "9"
-            },
-            {
                 "name": "Sinister Chill",
                 "type": "Bool",
                 "value": 1
@@ -83141,7 +82675,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6771b1c266aba6e7d83e31d5df26f77207c793b4cc98be092f3185b5f94164dc",
-        "affix_carrier_source": "partial:lines:b0a210c0b7b274997ac5b7f1c5667fe05bf354bb89fc62a2fae60f347349a04e"
+        "affix_carrier_source": "partial:lines:93da7159fd8bfa6814ad832fd504f354eed8abb361ecf42c9858f99f771f62b4"
     },
     {
         "affixes": [],
@@ -85060,23 +84594,14 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "5"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "15"
             }
         ],
         "name": "Tharne's Goggles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:6b74370d0b4a194ce96522d0103d0258b9d77284094d1e1fa75181a3a3bc0424"
     },
     {
         "affixes": [
@@ -86351,22 +85876,7 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
                 "name": "Lifeblood of the Undead Prince",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Energy Siphon",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
             }
@@ -86377,7 +85887,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:05a38bbe95865cd1012b54064ec2725a6d2bbaa74e0d516215697e9ad8f40397"
+        "affix_carrier_source": "partial:item:passive:a094a747a29fa7658affd61a97ebb9fe08c5c12bae9469a6e7f784533b643b02"
     },
     {
         "affixes": [
@@ -86925,29 +86435,9 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Thunderclap",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "2"
             },
             {
                 "name": "Sonic Lore",
@@ -86966,7 +86456,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:555db81f46d4e75dc6aa163d2f1a1d9d5ad8ebe209ee1ef5914cb11c482a8141"
+        "affix_carrier_source": "partial:item:passive:bf56dd2daf5ff52511bf1fe52c656e03c21c4f27baafe16fa22ed498ae65c525"
     },
     {
         "affixes": [
@@ -88000,22 +87490,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Screeching",
                 "type": "Bool",
                 "value": 1
             },
@@ -88023,11 +87498,6 @@
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "86"
             }
         ],
         "name": "The Wicked Pull",
@@ -88036,7 +87506,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c49dbb4f9f15a5d11fbf0e66357d03650333ea2b326235002517461d72708699"
+        "affix_carrier_source": "partial:item:passive:0a3d8a4d600b1394d150ee378d1e0117dede8dc75d5e80f2680d1ff5676f862e"
     },
     {
         "affixes": [],
@@ -89013,60 +88483,32 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Voltaic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "84"
             }
         ],
         "name": "Thunderstorm Crescent (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:26d04710518e895f4d462ea1dde175195d0a001bc02c4d95d75d0a687cfc631a"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Voltaic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "102"
             }
         ],
         "name": "Thunderstorm Crescent (level 22)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:04ecb659b735f1d0fd1d7a6381a0c3294c1b81c512af7a3e5fcc1340ee39e1dc"
     },
     {
         "affixes": [],
@@ -92397,24 +91839,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "33"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Grip of Venom",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Wither, the Venomous Voice",
@@ -92422,7 +91849,8 @@
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a6335f0522e7322e03b8b5848704d7c58864e339c8c7cddcb98355cf273a80ef"
     },
     {
         "affixes": [],

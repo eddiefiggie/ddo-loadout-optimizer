@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2902
+    assert sum(len(r["affixes"]) for r in rows) == 2782
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 804
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 818
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -2012,8 +2012,8 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     receipts = json.loads(c.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
-    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 99
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 310
+    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 105
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 337
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2129,8 +2129,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 691 and len(rows) == 682
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1451
+    assert len(owners) == 713 and len(rows) == 704
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1530
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2408,6 +2408,21 @@ def test_item_prefix_receipts_reject_rank_changes_and_displaced_occurrences():
     hosts = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
     receipts = json.loads(c.SHARD.read_text())["records"]
     items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name in ("Dusk Lenses", "Legendary Drow Wizard's Greaves", "Cloak of the Forest's Blade"):
+        receipt = receipts[name]
+        wrong = [list(grant) for grant in receipt["affixes"]]
+        wrong[0][1] = "Untyped"
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(items[name], dict(receipt, affixes=wrong), hosts[name])
+    for name in ("Stygian Wrath", "Legendary Stygian Wrath"):
+        row = c.ordered_numeric_hosts()[name]
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(items[name], receipts[name], dict(row, printed_choices=row["printed_choices"][::-1]))
+    activated = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    for name in ("Shadowscale Docent", "Shadowscale Robe", "Shadow Dragonhide Armor"):
+        for changed in ({"caster_level": 29}, {"body_ac": 10}):
+            with TestCase().assertRaises(ValueError):
+                c.activated_prefix_carrier(items[name], receipts[name], dict(activated[name], **changed))
     for name, pos, replacement in (
         ("Envenomed Blade", 1, "Poison Blast 5"),
         ("Divine Artillery", 3, "Sovereign Vorpal"),
