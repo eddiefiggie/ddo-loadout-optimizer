@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2986
+    assert sum(len(r["affixes"]) for r in rows) == 2935
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 787
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 803
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1847,7 +1847,7 @@ def test_orb_and_accessory_literal_positions_and_qualifiers():
     rows = carriers.ordered_numeric_hosts()
     assert rows["Resplendant Fury"]["positions"] == [0, 1]
     assert 3 in rows["Legendary Hat of the Head Chef"]["positions"]
-    assert 1 not in rows["The Two-Headed Platinum Piece"]["positions"]
+    assert 1 in rows["The Two-Headed Platinum Piece"]["positions"]
     assert not carriers.printed_numeric_matches("+5 Orb Bonus", ["Orb Bonus", "Enhancement", 5])
     assert not carriers.printed_numeric_matches("Competence Healing Amplification +18",
                                                ["Healing Amplification", "Equipment", 18])
@@ -1995,7 +1995,7 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 99
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 305
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 307
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2111,8 +2111,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 635 and len(rows) == 626
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1388
+    assert len(owners) == 665 and len(rows) == 656
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1421
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2356,6 +2356,9 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         ("Omniscience", 2, "Insightful Fortification +25%"),
         ("Backstabber's Gloves (level 12)", 1, "Sneak Attack Bonus +4"),
         ("Ember Sickle", 1, "Flaming"),
+        ("Forgeblade", 2, "Bloodletter VII"),
+        ("Legendary Planar Lariat", 1, "Chaos Absorption +16%"),
+        ("Backstabber's Gloves (level 24)", 2, "Insightful Sneak Attack Bonus +1"),
         ("Lynnabel's Bug Killer (level 10)", 2, "Vermin Bane 4"),
         ("Trapsmith's Crossbow (level 15)", 0, "Poison IV"),
         ("+1 Starter Rapier", 1, "Flaming 2"),

@@ -77,13 +77,21 @@
       "type": "Hand items",
       "item_revision": 677128,
       "lines": [
-        "Bluff +17"
+        "Bluff +17",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +1",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          3
         ]
       ]
     },
@@ -95,13 +103,21 @@
       "type": "Hand items",
       "item_revision": 677124,
       "lines": [
-        "Bluff +20"
+        "Bluff +20",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +2",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          3
         ]
       ]
     },
@@ -113,13 +129,21 @@
       "type": "Hand items",
       "item_revision": 677121,
       "lines": [
-        "Bluff +20"
+        "Bluff +20",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +3",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          3
         ]
       ]
     },
@@ -17420,6 +17444,562 @@
         ]
       ],
       "category_revision": 670936
+    },
+    "Protector's Gloves": {
+      "name": "Protector's Gloves",
+      "url": "/page/Item:Protector%27s_Gloves",
+      "ml": 1,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 634057,
+      "lines": [
+        "Intimidate +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Headman's Hood": {
+      "name": "Headman's Hood",
+      "url": "/page/Item:Headman%27s_Hood",
+      "ml": 7,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 631378,
+      "lines": [
+        "Fear — 1 Charges",
+        "Intimidate +9"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Undying Gaze": {
+      "name": "Undying Gaze",
+      "url": "/page/Item:Undying_Gaze",
+      "ml": 11,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 635652,
+      "lines": [
+        "Fear — 1 Charges",
+        "Intimidate +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Berserker Bracers": {
+      "name": "Berserker Bracers",
+      "url": "/page/Item:Berserker_Bracers",
+      "ml": 1,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 628556,
+      "lines": [
+        "DR 1/-",
+        "Intimidate +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Dawn's Herald-Charm": {
+      "name": "Dawn's Herald-Charm",
+      "url": "/page/Item:Dawn%27s_Herald-Charm",
+      "ml": 10,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 629324,
+      "lines": [
+        "Wisdom +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Dawn's Herald-Charm": {
+      "name": "Legendary Dawn's Herald-Charm",
+      "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+      "ml": 29,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 632037,
+      "lines": [
+        "Wisdom +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Mystic Belt": {
+      "name": "Mystic Belt",
+      "url": "/page/Item:Mystic_Belt",
+      "ml": 9,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 633650,
+      "lines": [
+        "Shield — 2 Charges",
+        "Wisdom +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Necklace of Contemplation": {
+      "name": "Necklace of Contemplation",
+      "url": "/page/Item:Necklace_of_Contemplation",
+      "ml": 1,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 633665,
+      "lines": [
+        "Concentration +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gloves of Forgotten Craft (level 12)": {
+      "name": "Gloves of Forgotten Craft (level 12)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_12)",
+      "ml": 12,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 649349,
+      "lines": [
+        "Disable Device +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gloves of Forgotten Craft (level 13)": {
+      "name": "Gloves of Forgotten Craft (level 13)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_13)",
+      "ml": 13,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 649353,
+      "lines": [
+        "Disable Device +15"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gloves of Forgotten Craft (level 14)": {
+      "name": "Gloves of Forgotten Craft (level 14)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_14)",
+      "ml": 14,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 649355,
+      "lines": [
+        "Disable Device +15"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Shard of the Shadowfell": {
+      "name": "Shard of the Shadowfell",
+      "url": "/page/Item:Shard_of_the_Shadowfell",
+      "ml": 15,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 634626,
+      "lines": [
+        "Sneak Attack Bonus +4",
+        "Dodge +4%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Book of Amaunator": {
+      "name": "Book of Amaunator",
+      "url": "/page/Item:Book_of_Amaunator",
+      "ml": 15,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 628659,
+      "lines": [
+        "Efficient Metamagic - Empower Healing II",
+        "Exceptional Healing Amplification +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Wooden Prayer Beads": {
+      "name": "Wooden Prayer Beads",
+      "url": "/page/Item:Wooden_Prayer_Beads",
+      "ml": 3,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 635853,
+      "lines": [
+        "Bless — 3 Charges",
+        "Competence Healing Amplification +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Epic Icon of Mielikki": {
+      "name": "Epic Icon of Mielikki",
+      "url": "/page/Item:Epic_Icon_of_Mielikki",
+      "ml": 27,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 685172,
+      "lines": [
+        "Devotion +135"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Icon of Mielikki": {
+      "name": "Icon of Mielikki",
+      "url": "/page/Item:Icon_of_Mielikki",
+      "ml": 5,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 685236,
+      "lines": [
+        "Devotion +59"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Chainmail Coif": {
+      "name": "Chainmail Coif",
+      "url": "/page/Item:Chainmail_Coif",
+      "ml": 11,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 628931,
+      "lines": [
+        "Potency +49"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Chainmail Coif": {
+      "name": "Epic Chainmail Coif",
+      "url": "/page/Item:Epic_Chainmail_Coif",
+      "ml": 20,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 629923,
+      "lines": [
+        "Potency +73"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Chainmail Coif": {
+      "name": "Legendary Chainmail Coif",
+      "url": "/page/Item:Legendary_Chainmail_Coif",
+      "ml": 30,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 631924,
+      "lines": [
+        "Potency +100"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Baron Aubrecker's Family Amulet": {
+      "name": "Baron Aubrecker's Family Amulet",
+      "url": "/page/Item:Baron_Aubrecker%27s_Family_Amulet",
+      "ml": 8,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 691087,
+      "lines": [
+        "Power in Pact +1",
+        "Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Baron Aubrecker's Family Amulet": {
+      "name": "Legendary Baron Aubrecker's Family Amulet",
+      "url": "/page/Item:Legendary_Baron_Aubrecker%27s_Family_Amulet",
+      "ml": 34,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 689834,
+      "lines": [
+        "Power in Pact +3",
+        "Spell Focus Mastery +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bodysnatcher's Bracers": {
+      "name": "Bodysnatcher's Bracers",
+      "url": "/page/Item:Bodysnatcher%27s_Bracers",
+      "ml": 8,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 685041,
+      "lines": [
+        "Legendary Accuracy +1"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Bodysnatcher's Bracers": {
+      "name": "Legendary Bodysnatcher's Bracers",
+      "url": "/page/Item:Legendary_Bodysnatcher%27s_Bracers",
+      "ml": 34,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 685274,
+      "lines": [
+        "Legendary Accuracy +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Skull Fetish Mask": {
+      "name": "Skull Fetish Mask",
+      "url": "/page/Item:Skull_Fetish_Mask",
+      "ml": 9,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 718598,
+      "lines": [
+        "Charisma +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Wind Howler Mask": {
+      "name": "Wind Howler Mask",
+      "url": "/page/Item:Wind_Howler_Mask",
+      "ml": 28,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 635824,
+      "lines": [
+        "Insightful Dexterity +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Steady Handed Armbands (level 12)": {
+      "name": "Steady Handed Armbands (level 12)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_12)",
+      "ml": 12,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 649807,
+      "lines": [
+        "Attack Bonus +1",
+        "Dexterity +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bluefire Necklace": {
+      "name": "Bluefire Necklace",
+      "url": "/page/Item:Bluefire_Necklace",
+      "ml": 13,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 628647,
+      "lines": [
+        "Fire Shield — 3 Charges",
+        "Fire Resistance +30"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Forgeblade": {
+      "name": "Forgeblade",
+      "url": "/page/Item:Forgeblade",
+      "ml": 15,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "item_revision": 630979,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "True Law",
+        "Bloodletter IV"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671062
+    },
+    "Legendary Planar Lariat": {
+      "name": "Legendary Planar Lariat",
+      "url": "/page/Item:Legendary_Planar_Lariat",
+      "ml": 35,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 707218,
+      "lines": [
+        "Greater Heroism — 3 Charges",
+        "Chaos Absorption +25%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Planar Lariat": {
+      "name": "Planar Lariat",
+      "url": "/page/Item:Planar_Lariat",
+      "ml": 11,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 707284,
+      "lines": [
+        "Greater Heroism — 3 Charges",
+        "Chaos Absorption +16%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
     }
   }
 }

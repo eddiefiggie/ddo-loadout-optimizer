@@ -438,8 +438,13 @@ def _verify_rune_fields(row, observed):
 def _verify_rune_coordinates(row):
     _verify_rune_fields(row, row["lines"][:3])
     printed = row.get("printed_positions")
+    expected = [3 + i for i in row["positions"]]
+    if row["item_revision"] in (664488, 664492, 629170) and 2 in row["positions"]:
+        if row["positions"] != [0, 1, 2]:
+            raise ValueError("Changed Corruption of Nature coordinates")
+        expected = [3, 4, 6]
     if (not isinstance(printed, list) or any(type(i) is not int for i in printed)
-            or printed != [3 + i for i in row["positions"]]):
+            or printed != expected):
         raise ValueError("Changed printed or exported rune-arm coordinate")
     return printed
 
@@ -636,6 +641,13 @@ def ordered_numeric_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed incapacitation range or hit points")
             source += 1
             export_index += 1
+        if row["item_revision"] in (664488, 664492, 629170) and i == 2:
+            hide = {664488: 4, 664492: 5, 629170: 6}[row["item_revision"]]
+            anchor = dict(name="Armor Class", type="Primal Natural", value=str(hide))
+            if (lines[5:] != [f"Rough Hide +{hide}", "Insightful Intelligence +3"] or output[2:3] != [anchor]
+                    or output.count(anchor) != 1 or grants[i] != ["Intelligence", "Insight", 3]):
+                raise ValueError(f"{name}: changed intervening Rough Hide or Intelligence")
+            export_index += 1
         if staff_gap and i >= staff_gap[0]:
             pos, label, stat, bonus, value = staff_gap
             anchor = dict(name=stat, type=bonus, value=value)
@@ -648,6 +660,9 @@ def ordered_numeric_carrier(item, receipt, row):
         # The Cloak's Spearblock and the Vestments' Stunning occupy export
         # slots without a typed carrier grant. The raw occurrence stays owned.
         gap = {
+            690671: (2, "Divine Augmentation IX", "Divine Augmentation", "Untyped", "9"),
+            632564: (2, "Efficient Metamagic - Empower Healing II", "Efficient Metamagic - Empower Healing", "Enhancement", "2"),
+            635684: (2, "Extra Smites 2", "Smite Evil Charges", "Untyped", "2"),
             634866: (2, "Spearblock II", "Spearblock", "Untyped", "2"),
             632948: (2, "Spearblock VIII", "Spearblock", "Untyped", "8"),
             708648: (3, "Quality Stunning +1", "Stunning", "Quality", "1"),
@@ -729,6 +744,10 @@ def ordered_numeric_carrier(item, receipt, row):
                         or (row["item_revision"] in (632743, 634196, 691080, 691081, 633070) and row["type"] == "Orbs" and i == source == 0
                             and (lines[0], grants[0]) == (f"Spellcasting Implement +{row['ml']}", ["Universal Spell Power", "Implement", row["ml"]]))
                         or (row["item_revision"] in (689433, 689444) and source == 3 and i == 2)
+                        or (row["item_revision"] in (648909, 648911, 648910, 648913, 691071, 691072, 629763, 631119, 632337)
+                            and lines[source] in ("Blurry", "Soundproof", "Anthem") and grants[i] == [lines[source], "Bool", 1])
+                        or (row["item_revision"] == 635447 and i == source == 1 and lines[source] == "Improved Deception"
+                            and grants[i] == ["Improved Deception", "Enhancement", 5])
                         or dagger_presence or grace or eclipse_spell_lore or staff_roman or staff_prefix or staff_lore or staff_holy or raid_armor_enhancement or wall_prefix or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(export_index, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
@@ -766,7 +785,7 @@ _ACTIVATED_RETAINED = {
     "Bloodrage Symbiont": (2, "DR 5/-", "DR", "-", "5", False),
     "Epic Token of the Proven": (3, "Lesser Displacement", "Lesser Displacement", "Bool", 1, True),
     "Legendary Dusk Heart": (1, "Dusk", "Dusk", "Bool", 1, True),
-    "The Magic Conch": (1, "Soundproof", "Soundproof", "Bool", 1, True),
+
     "Epic Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
     "Legendary Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
 }
@@ -834,7 +853,7 @@ def activated_prefix_carrier(item, receipt, row):
         raise ValueError(f"{name}: invalid retained activation")
     grants = receipt["affixes"]
     coords = row["coordinates"]
-    retained = {"Epic Dusk Heart": "Dusk", "The Legendary Magic Conch": "Soundproof"}.get(name)
+    retained = {"Epic Dusk Heart": "Dusk"}.get(name)
     start = int(retained is not None)
     if retained and (lines[1:2] != [retained] or grants[:1] != [[retained, "Bool", 1]]
                      or tail[1:2] != [dict(name=retained, type="Bool", value=1)]):
@@ -980,6 +999,8 @@ def activated_prefix_carrier(item, receipt, row):
                     (armor_prefix and (printed, typed, exported) == (1, 0, 1)) or (lines[printed], grants[typed]) in activated_staff
                     or (row["item_revision"] == 720046 and (printed, typed, exported) == (4, 3, 4)
                         and (lines[printed], grants[typed]) == _item_speed(row))
+                    or (row["item_revision"] in (635380, 635390) and (printed, typed, exported) == (1, 0, 1)
+                        and lines[printed] == "Soundproof" and grants[typed] == ["Soundproof", "Bool", 1])
                     or printed_numeric_matches(lines[printed], grants[typed])
                     or stat == "Dodge" and bonus == "Enhancement" and lines[printed] == f"Dodge +{value}%"
                     or name in eye_positions and (stat, bonus, value, lines[printed]) ==
@@ -1318,6 +1339,7 @@ _BUG_KILLER_RANKS = {
 }
 
 _SERIES_WEAPON_LINES = {
+    630979: ("Great Swords", 15, "True Law", "Bloodletter IV"),
     **{revision: ("Throwing Daggers", ml, *((f"Vermin Bane {rank}",) * 4), "Returning")
        for revision, (ml, rank) in _BUG_KILLER_RANKS.items()},
     678012: ('Short Swords', 4, 'Keen'),
@@ -1582,6 +1604,38 @@ def passive_item_carrier(item, receipt, row):
     trapsmith = revision in (666384, 666386, 666391, 666402, 666403, 666404)
     if trapsmith:
         retained[row["lines"][0]] = ("Poison", "Bool", 1)
+    preceding = {
+        631378: ("Fear — 1 Charges", "Fear clicky", "Bool", 1),
+        635652: ("Fear — 1 Charges", "Fear clicky", "Bool", 1),
+        628556: ("DR 1/-", "DR", "-", "1"),
+        633650: ("Shield — 2 Charges", "Shield clicky", "Bool", 1),
+        635853: ("Bless — 3 Charges", "Bless clicky", "Bool", 1),
+        628659: ("Efficient Metamagic - Empower Healing II", "Efficient Metamagic - Empower Healing", "Enhancement", "2"),
+        634626: ("Sneak Attack Bonus +4", "Deception", "Sneak Attack", "4"),
+        691087: ("Power in Pact +1", "Power in Pact", "Enhancement", "1"),
+        689834: ("Power in Pact +3", "Power in Pact", "Enhancement", "3"),
+        707218: ("Greater Heroism — 3 Charges", "Greater Heroism clicky", "Bool", 1),
+        707284: ("Greater Heroism — 3 Charges", "Greater Heroism clicky", "Bool", 1),
+        649807: ("Attack Bonus +1", "Accuracy", "Competence", "1"),
+        628647: ("Fire Shield — 3 Charges", "Fire Shield (fire version) clicky", "Bool", 1),
+    }.get(revision)
+    if preceding:
+        literal, effect, bonus, value = preceding
+        retained[literal] = (effect, bonus, value)
+    if revision in (677128, 677124, 677121):
+        rank = {677128: 1, 677124: 2, 677121: 3}[revision]
+        retained["Sneak Attack Bonus +5"] = ("Deception", "Sneak Attack", "5")
+        retained[f"Insightful Sneak Attack Bonus +{rank}"] = ("Deception", "Insight", str(rank))
+        ranked["Improved Deception"] = ["Improved Deception", "Enhancement", 5]
+    if revision in (685041, 685274):
+        value = 1 if revision == 685041 else 5
+        ranked[f"Legendary Accuracy +{value}"] = ["Accuracy", "Legendary", value]
+    if revision in (707218, 707284):
+        magnitude = 25 if revision == 707218 else 16
+        ranked[f"Chaos Absorption +{magnitude}%"] = ["Chaos Absorption", "Enhancement", magnitude]
+    if revision == 630979:
+        retained["True Law"] = ("True Law", "Bool", 1)
+        ranked["Bloodletter IV"] = ["Bloodletter", "Bool", 1]
     if revision == 649947:
         ranked["Hit Points +50"] = ["False Life", "Enhancement", 50]
     if revision == 635129:

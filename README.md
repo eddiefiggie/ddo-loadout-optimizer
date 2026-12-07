@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12062026.13 sources 50 ordered accessory, armor and weapon affix placements from DDO Wiki. All 9,232 variants retain their order and gameplay values.
+Build 12062026.13 sources 300 ordered accessory, armor and weapon affix placements from DDO Wiki. All 9,232 variants retain their order and gameplay values.
 
 Build 12062026.12 excludes the Dinosaur Bone Armor crafting blank and seven Warblade recipes that require a raid drop when raid gear is disabled. Thanks to Elwedta for reporting the armor cases in forum post #446 ([#1256](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1256)).
 

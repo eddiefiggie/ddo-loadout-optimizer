@@ -2234,11 +2234,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         3,
-        4
+        4,
+        6
       ]
     },
     "Corruption of Nature (level 23)": {
@@ -2266,11 +2268,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         3,
-        4
+        4,
+        6
       ]
     },
     "Corruption of Nature (level 24)": {
@@ -2298,11 +2302,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         3,
-        4
+        4,
+        6
       ]
     },
     "Echoes of Night": {
@@ -3424,6 +3430,7 @@
         "Insightful Devotion +72"
       ],
       "positions": [
+        0,
         1,
         2
       ]
@@ -3445,7 +3452,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Adherent's Pendant": {
@@ -3721,7 +3729,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Goristro-Hide Bracers": {
@@ -3779,6 +3788,7 @@
         "Resistance +5"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3801,6 +3811,7 @@
         "Resistance +6"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3823,6 +3834,7 @@
         "Resistance +7"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3845,6 +3857,7 @@
         "Resistance +7"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3976,7 +3989,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Gloves of the Glacier": {
@@ -4075,7 +4089,8 @@
         "Good Luck +5"
       ],
       "positions": [
-        0
+        0,
+        1
       ]
     },
     "Legendary Night Hag's Heartstone": {
@@ -4352,6 +4367,7 @@
       ],
       "positions": [
         0,
+        1,
         2,
         3
       ]
@@ -4549,6 +4565,7 @@
       ],
       "positions": [
         0,
+        1,
         2,
         3
       ]
@@ -5085,7 +5102,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Official Kobold Union Buckle": {
@@ -5202,7 +5220,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Official Kobold Union Buckle": {
