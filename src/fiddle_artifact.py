@@ -100,3 +100,42 @@ def check_exported_claims(items, records, evidence):
     if seen != required:
         raise ValueError(f"Missing audited equipment: {sorted(required - seen)}")
     return {"positive": len(seen), "negative": 0, "unknown_to_this_audit": len(items) - len(seen)}
+
+
+def check_list_members(items, records, rows):
+    """Positive linked rows from List of artifacts, containing revision 704408."""
+    import hashlib
+    from collections import defaultdict
+    from urllib.parse import unquote
+    from src.planner_items import _SLOT_MAP
+
+    def digest(values):
+        return hashlib.sha256(json.dumps(sorted(values), ensure_ascii=True).encode()).hexdigest()
+
+    pairs = [(row["path"], int(row["minimum_level"])) for row in rows]
+    if digest(pairs) != "316a6a864942db1aa2c4240b15b78a0d5306dee92424e7b49ce6b161e86071b1":
+        raise ValueError("List of artifacts linked rows differ from reviewed revision 704408")
+    by_url = defaultdict(list)
+    for item in items:
+        by_url[item.get("wiki_url")].append(item)
+    identities = []
+    held = {"Dinosaur Bone " + slot for slot in ("Belt", "Boots", "Bracers", "Gloves", "Necklace", "Ring")}
+    for path, ml in pairs:
+        name = unquote(path.removeprefix("/page/Item:")).replace("_", " ")
+        if name in held:
+            continue
+        meta = records.get(name, {})
+        matches = by_url["https://ddowiki.com" + path]
+        if len(matches) != 1:
+            raise ValueError(f"Missing or ambiguous linked artifact: {name}")
+        item = matches[0]
+        slot = meta.get("slot")
+        if (item.get("source_item") != name or item.get("variant_id") != name
+                or item.get("ml") != ml or meta.get("ml") != ml
+                or item.get("type") != meta.get("type") or item.get("slot") != _SLOT_MAP.get(slot, slot)
+                or item.get("artifact") is not True):
+            raise ValueError(f"Unreviewed identity or status for linked artifact: {name}")
+        identities.append((path, ml, slot, meta.get("type"), meta.get("revid")))
+    if digest(identities) != "266c226c24fad6b78743a2712ba52ad85534eadb366df5c7de095619aecb4a1a":
+        raise ValueError("Linked artifact item-page identity or revision changed")
+    return len(identities)

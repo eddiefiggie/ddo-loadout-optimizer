@@ -20,5 +20,18 @@ receipt for [Syne, revision 691393](https://ddowiki.com/index.php?title=Item:Syn
 records ML33, Eye, and a five-slot Minor Artifact. The guard uses the explicit
 classification independently of capacity and compares the exact catalog name,
 URL, ML, slot, type and metadata revision. The previous Imperial Resonance receipt
-at that revision covers the effect only. The other 96 positive flags are outside
-this six-item guard. No explicit negative claim was added.
+at that revision covers the effect only. The list-membership guard separately checks the 95 ordinary linked item rows.
+Five overlap the direct and set-row checks. Together the guards cover 96 distinct
+positive variants, including the Fiddle. The remaining six positives are the
+synthetic Dinosaur Bone accessories.
+
+The retained CSV preserves only the linked item path, printed minimum level and
+maximum filigree slots. It does not preserve a per-row slot, item revision or the
+full rendered HTML. Membership evidence is the item's linked row in the rendered
+List of artifacts, recorded for containing revision 704408. Capacity is never read
+by the classification check. The guard joins exact URL and ML to a unique export
+variant and independently pins the item metadata slot, type and revision. A
+change to either reviewed identity projection requires review. An absent list row
+is insufficient evidence for a negative claim. The six synthetic hosts need an
+explicit mapping from individual item pages to crafting variants before this
+guard can cover them.

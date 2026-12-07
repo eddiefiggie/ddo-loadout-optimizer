@@ -121,3 +121,33 @@ def test_direct_page_claim_rejects_capacity_alone_wrong_scope_or_drift():
     records[SYNE]["revid"] += 1
     with TestCase().assertRaises(ValueError):
         check_exported_claims(items, records, evidence)
+
+
+def test_artifact_list_requires_exact_links_ml_metadata_revision_and_positive_flag():
+    import csv
+    import json
+    from pathlib import Path
+    from src.fiddle_artifact import check_list_members
+
+    root = Path(__file__).resolve().parents[1]
+    compendium = root / "data/seed/compendium"
+    with (compendium / "minor_artifact_capacity.csv").open() as stream:
+        rows = list(csv.DictReader(stream))
+    records = json.loads((compendium / "wiki_item_meta.json").read_text())["records"]
+    items = json.loads((root / "web/data/items.json").read_text())["items"]
+    assert check_list_members(items, records, rows) == 95
+    row = rows[0]
+    name = "Epic Voice of the Master"
+    item = next(i for i in items if i["source_item"] == name)
+    for key, bad in (("artifact", False), ("ml", 1), ("wiki_url", None), ("slot", "Ring"),
+                     ("variant_id", "unreviewed")):
+        with TestCase().assertRaises(ValueError):
+            check_list_members([dict(i, **{key: bad}) if i is item else i for i in items], records, rows)
+    for changed in (rows[1:], rows + [row], [dict(row, minimum_level="21")] + rows[1:]):
+        with TestCase().assertRaises(ValueError):
+            check_list_members(items, records, changed)
+    with TestCase().assertRaises(ValueError):
+        check_list_members(items + [item], records, rows)
+    with TestCase().assertRaises(ValueError):
+        check_list_members(items, dict(records, **{name: dict(records[name], revid=0)}), rows)
+    assert check_list_members(items, records, [dict(r, maximum_filigree_slots="unread") for r in rows]) == 95
