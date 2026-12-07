@@ -1789,7 +1789,7 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
     rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
-    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 95
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 98
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     assert 1 not in hosts["The Unspeakable Maw"]["positions"]
     name = "Glass Cannon"
@@ -1810,6 +1810,13 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
             carriers.ordered_numeric_carrier(item, receipt, dict(row, **change))
     with raises(ValueError):
         carriers.ordered_numeric_carrier(dict(item, affixes=[{"name": "Intelligence"}]), receipt, row)
+    for ml in (22, 23, 24):
+        nature = f"Corruption of Nature (level {ml})"
+        record = hosts[nature]
+        grants = json.loads(carriers.SHARD.read_text())["records"][nature]
+        assert record["printed_positions"] == [3, 4, 6]
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(raw[nature], grants, dict(record, printed_positions=[3, 4, 5]))
     with patch.object(carriers, "_rune_rows", return_value={}), raises(ValueError):
         carriers.ordered_numeric_carrier(item, receipt, row)
 
