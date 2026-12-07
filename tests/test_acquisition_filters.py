@@ -61,3 +61,16 @@ def test_fixed_state_inherits_only_established_base_routes():
     apply(states + bases, {}, {"The Night Revels": {"kind": "event"}}, {})
     assert states[0]["acquisition_routes"] == ["event", "raid"]
     assert all("acquisition_routes" not in v for v in states[1:])
+
+
+def test_warblade_sigil_receipt_requires_matching_recipe_and_sole_source():
+    name = "Reflection of the Warblade"
+    def classify(title, revision, quests):
+        row = {"variant_id": title, "location_quest": "Ritual Table"}
+        apply([row], {title: {"quests": quests, "revid": revision}}, {}, {})
+        return row.get("acquisition_routes")
+
+    assert classify(name, 634179, ["Ritual Table"]) == ["raid"]
+    assert classify(name, 634179, ["Ritual Table", "Other quest"]) is None
+    assert classify(name, 1, ["Ritual Table"]) is None
+    assert classify("Other recipe", 634179, ["Ritual Table"]) is None

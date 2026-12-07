@@ -99,7 +99,7 @@ test("reviewed event reward and augment census survives normalization", () => {
 
 test("raid census includes Von, Dryad and Legendary Vision rewards", () => {
   const raidOnly = { ...q, excludeRaidGear: true };
-  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 820);
+  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 828);
   for (const name of ["Dirge's Bulwark", "Azure Necklace of Prophecy", "Blightstaff", "Aerania, the Boltbow"]) {
     assert.match(M.pinConflict(item(name), raidOnly), /raid/, name);
   }
@@ -229,4 +229,22 @@ test("#1137 filtered cloak and helmet pins respect the reviewed raid source", as
       if (row) assert.equal(row.source, host.location_quest);
     }
   }
+});
+
+test("#1256 exact raid-dependent armor and sword pins obey the no-raid filter", async () => {
+  const highs = await require("../web/vendor/highs")({ locateFile: f => path.join(__dirname, "../web/vendor", f) });
+  const names = ["Dinosaur Bone Armor", "Reflection of the Warblade",
+    ...["Docent", "Heavy Armor", "Light Armor", "Medium Armor", "Outfit", "Robe"]
+      .map(kind => kind + " of the Warblade's Reflection")];
+  for (const name of names) {
+    const host = item(name);
+    for (const excludeRaidGear of [false, true]) {
+      const slot = host.category === "weapon" ? "Main Hand" : host.slot;
+      const query = {...q, excludeRaidGear, slotConstraints: {[slot]: {type: "pin", variant_id: name}}};
+      const r = await S.solveLexicographic(M.buildModel([host], query, [], []), highs);
+      assert.equal(r.status, excludeRaidGear ? "infeasible" : "optimal", name);
+      if (!excludeRaidGear) assert.ok(r.chosen.some(c => c.variant.variant_id === name), name);
+    }
+  }
+  assert.equal(M.acquisitionConflict(item("Dinosaur Bone Belt"), {...q, excludeRaidGear: true}), null);
 });

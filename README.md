@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.12 excludes the Dinosaur Bone Armor crafting blank and seven Warblade recipes that require a raid drop when raid gear is disabled. Thanks to Elwedta for reporting the armor cases in forum post #446 ([#1256](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1256)).
+
 Build 12062026.11 sources 491 ordered affix placements from DDO Wiki. All 9,232 exported variants retain their IDs, order and mechanics.
 
 Build 12062026.9 sources 147 ordered affix placements from DDO Wiki. The 9,232 exported variants retain their IDs, order and mechanics.
@@ -138,7 +140,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12062026.11 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12062026.12 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
