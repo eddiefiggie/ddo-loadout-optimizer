@@ -59,6 +59,11 @@ def export_fixture():
                           slot="Off Hand" if slot == "Offhand" else slot,
                           wiki_url="https://ddowiki.com/page/Item:" + quote(name.replace(" ", "_")),
                           artifact=True))
+    from src.fiddle_artifact import SYNE
+    records[SYNE] = dict(ml=33, slot="Goggles", type="Eye items", revid=691393)
+    items.append(dict(source_item=SYNE, variant_id=SYNE, artifact=True, ml=33,
+                      slot="Goggles", type="Eye items",
+                      wiki_url="https://ddowiki.com/page/Item:Syne,_the_Way_of_the_Melody"))
     return items, records, load_evidence()
 
 
@@ -68,7 +73,7 @@ def test_unmarked_orbs_and_legacy_flags_have_unknown_evidence_status():
     items.extend(dict(source_item=f"other {flag}", type="Orbs", artifact=flag)
                  for flag in (True, False, None))
     assert check_exported_claims(items, records, evidence) == {
-        "positive": 5, "negative": 0, "unknown_to_this_audit": 3}
+        "positive": 6, "negative": 0, "unknown_to_this_audit": 3}
 
 
 def test_positive_marker_requires_exact_export_and_item_identity():
@@ -99,5 +104,20 @@ def test_table_marker_scope_conflicts_and_missing_hosts_fail_closed():
         with TestCase().assertRaises(ValueError):
             check_exported_claims(malformed, records, evidence)
     evidence["rows"][1][1] += "\nRosethorn Necklace - Not a Minor Artifact"
+    with TestCase().assertRaises(ValueError):
+        check_exported_claims(items, records, evidence)
+
+def test_direct_page_claim_rejects_capacity_alone_wrong_scope_or_drift():
+    from src.fiddle_artifact import SYNE, check_exported_claims
+    for key, value in (("classification", "5 slots"), ("classification", "Non-Minor Artifact"),
+                       ("classification", None), ("scope", "set member"), ("slot", "Orb"),
+                       ("ml", 29), ("source", "https://ddowiki.com/page/Item:Syne"),
+                       ("name", "Syne")):
+        items, records, evidence = export_fixture()
+        evidence["item_pages"][0][key] = value
+        with TestCase().assertRaises(ValueError):
+            check_exported_claims(items, records, evidence)
+    items, records, evidence = export_fixture()
+    records[SYNE]["revid"] += 1
     with TestCase().assertRaises(ValueError):
         check_exported_claims(items, records, evidence)

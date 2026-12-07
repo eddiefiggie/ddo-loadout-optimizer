@@ -45,16 +45,38 @@ AUDITED = {
 }
 
 
+SYNE = "Syne, the Way of the Melody"
+SYNE_PAGE = "https://ddowiki.com/index.php?title=Item:Syne,_the_Way_of_the_Melody&oldid=691393"
+
+
 def check_exported_claims(items, records, evidence):
-    """Verify the five marked members, leaving all other export flags unaudited."""
+    """Verify five set-table members and one directly classified item page."""
     from urllib.parse import quote
 
     rows = evidence.get("rows", [])
     if evidence.get("source") != SOURCE or [heading for heading, _ in rows] != HEADINGS:
         raise ValueError("Unreviewed set membership source or headings")
+    pages = evidence.get("item_pages")
+    if not isinstance(pages, list) or len(pages) != 1:
+        raise ValueError("Missing or conflicting direct item-page classification")
+    page = pages[0]
+    if (page.get("name"), page.get("source"), page.get("scope"), page.get("classification"),
+            page.get("ml"), page.get("slot")) != (SYNE, SYNE_PAGE, "item classification",
+                                                   "Minor Artifact", 33, "Eye"):
+        raise ValueError("Unreviewed direct item-page classification")
     seen = set()
     for item in items:
         name = item.get("source_item")
+        if name == SYNE:
+            meta = records.get(name, {})
+            if (name in seen or item.get("variant_id") != name or item.get("artifact") is not True
+                    or item.get("wiki_url") != "https://ddowiki.com/page/Item:Syne,_the_Way_of_the_Melody"
+                    or tuple(item.get(k) for k in ("ml", "slot", "type")) != (33, "Goggles", "Eye items")
+                    or tuple(meta.get(k) for k in ("ml", "slot", "type", "revid"))
+                    != (33, "Goggles", "Eye items", 691393)):
+                raise ValueError("Unreviewed Syne item identity or artifact claim")
+            seen.add(name)
+            continue
         if name not in AUDITED:
             continue
         revid, slot, kind, markers = AUDITED[name]
@@ -74,6 +96,7 @@ def check_exported_claims(items, records, evidence):
         if item.get("artifact") is not True:
             raise ValueError(f"Export disagrees with explicit Minor Artifact evidence for {name}")
         seen.add(name)
-    if seen != AUDITED.keys():
-        raise ValueError(f"Missing audited equipment: {sorted(AUDITED.keys() - seen)}")
+    required = set(AUDITED) | {SYNE}
+    if seen != required:
+        raise ValueError(f"Missing audited equipment: {sorted(required - seen)}")
     return {"positive": len(seen), "negative": 0, "unknown_to_this_audit": len(items) - len(seen)}
