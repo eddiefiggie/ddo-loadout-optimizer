@@ -2832,6 +2832,518 @@
           2
         ]
       ]
+    },
+    "Gorgon Armor": {
+      "name": "Gorgon Armor",
+      "url": "/page/Item:Gorgon_Armor",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708380,
+      "armor_bonus": 17,
+      "prefix": [
+        "Gorgon Breath — 3 Charges",
+        "+5 Enhancement Bonus"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Gorgon Armor": {
+      "name": "Legendary Gorgon Armor",
+      "url": "/page/Item:Legendary_Gorgon_Armor",
+      "ml": 31,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708430,
+      "armor_bonus": 40,
+      "prefix": [
+        "Gorgon Breath — 3 Charges",
+        "+15 Enhancement Bonus"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Scales of Demogorgon": {
+      "name": "Scales of Demogorgon",
+      "url": "/page/Item:Scales_of_Demogorgon",
+      "ml": 11,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 699161,
+      "armor_bonus": 25,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Electric Absorption +22%",
+        "Electric Resistance +23",
+        "Legendary Demonic Shield",
+        "Natural Armor +6"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ]
+    },
+    "Legendary Scales of Demogorgon": {
+      "name": "Legendary Scales of Demogorgon",
+      "url": "/page/Item:Legendary_Scales_of_Demogorgon",
+      "ml": 35,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 699722,
+      "armor_bonus": 58,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Electric Absorption +40%",
+        "Electric Resistance +59",
+        "Legendary Demonic Shield",
+        "Natural Armor +15"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ]
+    },
+    "Adamantine Cloak of the Wolf": {
+      "name": "Adamantine Cloak of the Wolf",
+      "url": "/page/Item:Adamantine_Cloak_of_the_Wolf",
+      "ml": 24,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 628152,
+      "prefix": [
+        "Exceptional Seeker +5",
+        "Dodge +8%"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Iron Cloak of the Wolf": {
+      "name": "Iron Cloak of the Wolf",
+      "url": "/page/Item:Iron_Cloak_of_the_Wolf",
+      "ml": 16,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 631587,
+      "prefix": [
+        "Exceptional Seeker +3",
+        "Dodge +4%"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Jeweled Cloak (level 24)": {
+      "name": "Jeweled Cloak (level 24)",
+      "url": "/page/Item:Jeweled_Cloak_(level_24)",
+      "ml": 24,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 650021,
+      "prefix": [
+        "Competence Elemental Resistance - 10",
+        "Magnetism +114"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Souvenir Coin": {
+      "name": "Legendary Souvenir Coin",
+      "url": "/page/Item:Legendary_Souvenir_Coin",
+      "ml": 34,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 685432,
+      "prefix": [
+        "Exceptional Seeker +5",
+        "Exceptional Alluring Skills +10"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Souvenir Coin": {
+      "name": "Souvenir Coin",
+      "url": "/page/Item:Souvenir_Coin",
+      "ml": 8,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 685534,
+      "prefix": [
+        "Exceptional Seeker +3",
+        "Exceptional Alluring Skills +5"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Giant's Fist (level 17)": {
+      "name": "Giant's Fist (level 17)",
+      "url": "/page/Item:Giant%27s_Fist_(level_17)",
+      "ml": 17,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "revision": 649148,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Dazing V",
+        "Sundering V",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Giant's Fist (level 18)": {
+      "name": "Giant's Fist (level 18)",
+      "url": "/page/Item:Giant%27s_Fist_(level_18)",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "revision": 649170,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Dazing V",
+        "Sundering V",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Giant's Fist (level 19)": {
+      "name": "Giant's Fist (level 19)",
+      "url": "/page/Item:Giant%27s_Fist_(level_19)",
+      "ml": 19,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "revision": 649193,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Dazing VI",
+        "Sundering VI",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "The Turmoil Within (level 13)": {
+      "name": "The Turmoil Within (level 13)",
+      "url": "/page/Item:The_Turmoil_Within_(level_13)",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 699740,
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Acid Shot",
+        "Attack Bonus +2",
+        "Inherent Acid Resistance 5"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "The Turmoil Within (level 23)": {
+      "name": "The Turmoil Within (level 23)",
+      "url": "/page/Item:The_Turmoil_Within_(level_23)",
+      "ml": 23,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 699743,
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Attack Bonus +4",
+        "Inherent Acid Resistance 5"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "The Turmoil Within (level 24)": {
+      "name": "The Turmoil Within (level 24)",
+      "url": "/page/Item:The_Turmoil_Within_(level_24)",
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 699744,
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Attack Bonus +4",
+        "Inherent Acid Resistance 10"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Epic Hammer of Life": {
+      "name": "Epic Hammer of Life",
+      "url": "/page/Item:Epic_Hammer_of_Life",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "revision": 640358,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Greater Disruption",
+        "Greater Disruption Guard",
+        "Heal +17",
+        "Repair +17"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    "Legendary Hammer of Life": {
+      "name": "Legendary Hammer of Life",
+      "url": "/page/Item:Legendary_Hammer_of_Life",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "revision": 632426,
+      "prefix": [
+        "Heal, Mass — 3 Charges (Recharged/Day:1)",
+        "+15 Enhancement Bonus",
+        "Greater Disruption",
+        "Greater Disruption Guard",
+        "Heal +21",
+        "Repair +21"
+      ],
+      "positions": [
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Docent of Shadow (level 28)": {
+      "name": "Epic Docent of Shadow (level 28)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_28)",
+      "ml": 28,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 722202,
+      "prefix": [
+        "Nightshield — 5 Charges",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    "Legendary Docent of Shadow (level 32)": {
+      "name": "Legendary Docent of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_32)",
+      "ml": 32,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 722714,
+      "prefix": [
+        "Nightshield — 5 Charges",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    "Legendary Docent of Shadow (level 36)": {
+      "name": "Legendary Docent of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_36)",
+      "ml": 36,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 722204,
+      "prefix": [
+        "Nightshield — 5 Charges",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    "Visions of Precision": {
+      "name": "Visions of Precision",
+      "url": "/page/Item:Visions_of_Precision",
+      "ml": 26,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 635728,
+      "prefix": [
+        "Wisdom +13",
+        "Enhanced Ki +3",
+        "Dazing X",
+        "Insightful Wisdom +6"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Watcher's Blade": {
+      "name": "Watcher's Blade",
+      "url": "/page/Item:Watcher%27s_Blade",
+      "ml": 16,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 663193,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Heightened Awareness 4",
+        "Improved Cursespewing",
+        "Exceptional Wisdom +1"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    "Epic Chain of Conviction": {
+      "name": "Epic Chain of Conviction",
+      "url": "/page/Item:Epic_Chain_of_Conviction",
+      "ml": 27,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 684804,
+      "prefix": [
+        "Nightshield — 1 Charges",
+        "+11 Enhancement Bonus",
+        "Insightful Spell Save +1",
+        "Elemental Resistance +30"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ]
+      ]
+    },
+    "Epic Death's Rampart": {
+      "name": "Epic Death's Rampart",
+      "url": "/page/Item:Epic_Death%27s_Rampart",
+      "ml": 27,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 684797,
+      "prefix": [
+        "Nightshield — 1 Charges",
+        "+11 Enhancement Bonus",
+        "Insightful Spell Save +1",
+        "Elemental Resistance +30"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ]
+      ]
     }
   }
 }

@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2496
+    assert sum(len(r["affixes"]) for r in rows) == 2470
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2460,8 +2460,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 103
-    assert sum(len(row["positions"]) for row in records.values()) == 217
+    assert len(owners) == len(records) == 127
+    assert sum(len(row["positions"]) for row in records.values()) == 243
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2537,3 +2537,64 @@ def test_wizardry_presence_and_rank_occurrences_keep_distinct_units():
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(raw[name], dict(receipt, affixes=changed), row)
     assert (flags, ranks) == (8, 2)
+
+
+def test_four_heavy_armor_occurrences_match_individual_and_typed_receipts():
+    from src import wiki_affix_carriers as c
+
+    def records(filename):
+        return json.loads(c.SHARD.with_name(filename).read_text())["records"]
+
+    typed = records(c.SHARD.name)
+    occurrences = c.item_occurrence_hosts()
+    activated = records("activated_prefix_rows.json")
+    numeric = records("ordered_numeric_category_rows.json")
+    for name, revision, body_ac, printed, typed_pos, residual, label, grant in (
+        ("Gorgon Armor", 708380, 17, 1, 0, 1, "+5 Enhancement Bonus", ["Enhancement Bonus (Armor)", "Enhancement", 5]),
+        ("Legendary Gorgon Armor", 708430, 40, 1, 0, 1, "+15 Enhancement Bonus", ["Enhancement Bonus (Armor)", "Enhancement", 15]),
+        ("Scales of Demogorgon", 699161, 25, 4, 3, 0, "Natural Armor +6", ["Armor Class", "Natural", 6]),
+        ("Legendary Scales of Demogorgon", 699722, 58, 4, 3, 0, "Natural Armor +15", ["Armor Class", "Natural", 15]),
+    ):
+        row = occurrences[name]
+        source = activated[name] if name in activated else numeric[name]
+        assert row["revision"] == typed[name]["revid"] == source["item_revision"] == revision
+        assert all(row[k] == source[k] for k in ("name", "url", "ml", "slot", "type"))
+        assert row["armor_bonus"] == body_ac
+        assert row["positions"] == [[printed, typed_pos, residual]]
+        assert row["prefix"] == source["lines"][:printed + 1]
+        assert row["prefix"][printed] == label and typed[name]["affixes"][typed_pos] == grant
+
+
+def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    rows = c.item_occurrence_hosts()
+    for name, revision, seeker, dodge in (("Adamantine Cloak of the Wolf", 628152, 5, 8),
+                                         ("Iron Cloak of the Wolf", 631587, 3, 4)):
+        row, receipt, item = rows[name], receipts[name], raw[name]
+        assert row["revision"] == receipt["revid"] == revision
+        assert row["prefix"] == [f"Exceptional Seeker +{seeker}", f"Dodge +{dodge}%"]
+        assert row["positions"] == [[1, 1, 1]]
+        assert receipt["affixes"][:2] == [["Seeker", "Insight", seeker], ["Dodge", "Enhancement", dodge]]
+        assert item["affixes"][0] == {"name": "Seeker", "type": "Exceptional", "value": str(seeker)}
+        assert c.restore_item_occurrences(item, receipt, row)[1] == {
+            "name": "Dodge", "type": "Enhancement", "value": str(dodge)}
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(item, receipt, dict(row, positions=[[0, 0, 0], [1, 1, 1]]))
+
+
+def test_elemental_resistance_occurrences_leave_the_disputed_four_element_row_raw():
+    from src import wiki_affix_carriers as c
+    scope = json.loads(c.SHARD.with_name("elemental_resistance.json").read_text())["harvested"]
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    rows = c.item_occurrence_hosts()
+    for name, revision in (("Epic Chain of Conviction", 684804), ("Epic Death's Rampart", 684797)):
+        row = rows[name]
+        assert row["positions"] == [[3, 2, 0]] and row["revision"] == revision
+        assert row["prefix"][3] == "Elemental Resistance +30"
+        assert raw[name]["affixes"] == [{"name": "Elemental Resistance", "type": "Competence", "value": "10"}]
+        enhancement, insight = scope[name]["affixes"]
+        assert (enhancement["type"], enhancement["value"], enhancement["sonic"]) == ("Enhancement", 30, True)
+        assert (insight["type"], insight["value"], insight["sonic"]) == ("Insight", 10, False)
