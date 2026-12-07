@@ -2832,6 +2832,92 @@
           2
         ]
       ]
+    },
+    "Gorgon Armor": {
+      "name": "Gorgon Armor",
+      "url": "/page/Item:Gorgon_Armor",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708380,
+      "armor_bonus": 17,
+      "prefix": [
+        "Gorgon Breath — 3 Charges",
+        "+5 Enhancement Bonus"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Gorgon Armor": {
+      "name": "Legendary Gorgon Armor",
+      "url": "/page/Item:Legendary_Gorgon_Armor",
+      "ml": 31,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708430,
+      "armor_bonus": 40,
+      "prefix": [
+        "Gorgon Breath — 3 Charges",
+        "+15 Enhancement Bonus"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Scales of Demogorgon": {
+      "name": "Scales of Demogorgon",
+      "url": "/page/Item:Scales_of_Demogorgon",
+      "ml": 11,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 699161,
+      "armor_bonus": 25,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Electric Absorption +22%",
+        "Electric Resistance +23",
+        "Legendary Demonic Shield",
+        "Natural Armor +6"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ]
+    },
+    "Legendary Scales of Demogorgon": {
+      "name": "Legendary Scales of Demogorgon",
+      "url": "/page/Item:Legendary_Scales_of_Demogorgon",
+      "ml": 35,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 699722,
+      "armor_bonus": 58,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Electric Absorption +40%",
+        "Electric Resistance +59",
+        "Legendary Demonic Shield",
+        "Natural Armor +15"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ]
     }
   }
 }

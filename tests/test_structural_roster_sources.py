@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2496
+    assert sum(len(r["affixes"]) for r in rows) == 2492
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2460,8 +2460,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 103
-    assert sum(len(row["positions"]) for row in records.values()) == 217
+    assert len(owners) == len(records) == 107
+    assert sum(len(row["positions"]) for row in records.values()) == 221
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2537,3 +2537,29 @@ def test_wizardry_presence_and_rank_occurrences_keep_distinct_units():
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(raw[name], dict(receipt, affixes=changed), row)
     assert (flags, ranks) == (8, 2)
+
+
+def test_four_heavy_armor_occurrences_match_individual_and_typed_receipts():
+    from src import wiki_affix_carriers as c
+
+    def records(filename):
+        return json.loads(c.SHARD.with_name(filename).read_text())["records"]
+
+    typed = records(c.SHARD.name)
+    occurrences = c.item_occurrence_hosts()
+    activated = records("activated_prefix_rows.json")
+    numeric = records("ordered_numeric_category_rows.json")
+    for name, revision, body_ac, printed, typed_pos, residual, label, grant in (
+        ("Gorgon Armor", 708380, 17, 1, 0, 1, "+5 Enhancement Bonus", ["Enhancement Bonus (Armor)", "Enhancement", 5]),
+        ("Legendary Gorgon Armor", 708430, 40, 1, 0, 1, "+15 Enhancement Bonus", ["Enhancement Bonus (Armor)", "Enhancement", 15]),
+        ("Scales of Demogorgon", 699161, 25, 4, 3, 0, "Natural Armor +6", ["Armor Class", "Natural", 6]),
+        ("Legendary Scales of Demogorgon", 699722, 58, 4, 3, 0, "Natural Armor +15", ["Armor Class", "Natural", 15]),
+    ):
+        row = occurrences[name]
+        source = activated[name] if name in activated else numeric[name]
+        assert row["revision"] == typed[name]["revid"] == source["item_revision"] == revision
+        assert all(row[k] == source[k] for k in ("name", "url", "ml", "slot", "type"))
+        assert row["armor_bonus"] == body_ac
+        assert row["positions"] == [[printed, typed_pos, residual]]
+        assert row["prefix"] == source["lines"][:printed + 1]
+        assert row["prefix"][printed] == label and typed[name]["affixes"][typed_pos] == grant

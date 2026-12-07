@@ -32770,11 +32770,6 @@
                 "name": "Gorgon Breath clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
             }
         ],
         "name": "Gorgon Armor",
@@ -32782,7 +32777,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:266e4ba900363863bf8aafe6ea49703db45aa1284c4171c6e3a30699aba56f2e"
+        "affix_carrier_source": "partial:item:activated:266e4ba900363863bf8aafe6ea49703db45aa1284c4171c6e3a30699aba56f2e",
+        "occurrence_source": "ba51644d32fe6fa8f6c79146bfe8dca712d5eca7c446dd5600d860c76aa32e55"
     },
     {
         "affixes": [
@@ -48525,11 +48521,6 @@
                 "name": "Gorgon Breath clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Gorgon Armor",
@@ -48537,7 +48528,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:053ed9196b0ac8a9fc106a053ec34115b7d4afd4f6972ebb6220b1f3aed2fb25"
+        "affix_carrier_source": "partial:item:activated:053ed9196b0ac8a9fc106a053ec34115b7d4afd4f6972ebb6220b1f3aed2fb25",
+        "occurrence_source": "f5e685f4f3c2e9d0afdd561afab3301c712fd9a3e6faafc99af452fced46c108"
     },
     {
         "affixes": [
@@ -55084,11 +55076,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "15"
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "39"
@@ -55100,7 +55087,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:lines:16142b9cb3c4afd6e104121065e0ca19cd080df9940e964469994c937d31355e"
+        "affix_carrier_source": "partial:category:lines:16142b9cb3c4afd6e104121065e0ca19cd080df9940e964469994c937d31355e",
+        "occurrence_source": "8644d20a43f2a1e530384ff71d5c5aa0575a6ff3f0348eb4c09f525cceee731d"
     },
     {
         "affixes": [],
@@ -74499,11 +74487,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "21"
@@ -74515,7 +74498,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:lines:d6287130f59b2ac071021d50cba2f18fc83afe5b14270334a392fe7e36f3fe63"
+        "affix_carrier_source": "partial:category:lines:d6287130f59b2ac071021d50cba2f18fc83afe5b14270334a392fe7e36f3fe63",
+        "occurrence_source": "deafc300fc9e3d661499ce7ed4561c570ebf7227338c8987329f07667bdd52ae"
     },
     {
         "affixes": [],
