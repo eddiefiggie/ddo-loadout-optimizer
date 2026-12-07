@@ -2718,6 +2718,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           4,
           2,
           3
@@ -15002,6 +15012,604 @@
           3,
           0,
           1
+        ]
+      ]
+    },
+    "Legendary Ludendorf Class Ring": {
+      "name": "Legendary Ludendorf Class Ring",
+      "url": "/page/Item:Legendary_Ludendorf_Class_Ring",
+      "ml": 34,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 659071,
+      "lines": [
+        "Insightful Doublestrike 8%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Ludendorf Class Ring": {
+      "name": "Ludendorf Class Ring",
+      "url": "/page/Item:Ludendorf_Class_Ring",
+      "ml": 8,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 658183,
+      "lines": [
+        "Insightful Doublestrike 2%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 12)": {
+      "name": "Backstabber's Gloves (level 12)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_12)",
+      "ml": 12,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 677087,
+      "lines": [
+        "Bluff +10"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 13)": {
+      "name": "Backstabber's Gloves (level 13)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_13)",
+      "ml": 13,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 677088,
+      "lines": [
+        "Bluff +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 14)": {
+      "name": "Backstabber's Gloves (level 14)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_14)",
+      "ml": 14,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 677089,
+      "lines": [
+        "Bluff +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Crocodile Maw": {
+      "name": "Epic Crocodile Maw",
+      "url": "/page/Item:Epic_Crocodile_Maw",
+      "ml": 20,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672344,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Animal Bane 4",
+        "Feeding 20"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Legendary Crocodile Maw": {
+      "name": "Legendary Crocodile Maw",
+      "url": "/page/Item:Legendary_Crocodile_Maw",
+      "ml": 30,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672375,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Animal Bane 6",
+        "Feeding 30"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Legendary Tailara's Wraps": {
+      "name": "Legendary Tailara's Wraps",
+      "url": "/page/Item:Legendary_Tailara%27s_Wraps",
+      "ml": 34,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 683276,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Chilling 7",
+        "Freezing 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Tailara's Wraps": {
+      "name": "Tailara's Wraps",
+      "url": "/page/Item:Tailara%27s_Wraps",
+      "ml": 10,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 683275,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Chilling 3",
+        "Freezing 7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Ember Heavy Mace": {
+      "name": "Ember Heavy Mace",
+      "url": "/page/Item:Ember_Heavy_Mace",
+      "ml": 1,
+      "type": "Heavy Maces",
+      "slot": "Weapon",
+      "item_revision": 629766,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Maiming Rocksplitter": {
+      "name": "Legendary Maiming Rocksplitter",
+      "url": "/page/Item:Legendary_Maiming_Rocksplitter",
+      "ml": 31,
+      "type": "Heavy Picks",
+      "slot": "Weapon",
+      "item_revision": 632583,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Overwhelming Shockwave",
+        "Reverberating 6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Sunken Blasphemy": {
+      "name": "Legendary Sunken Blasphemy",
+      "url": "/page/Item:Legendary_Sunken_Blasphemy",
+      "ml": 29,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672469,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Unholy 6",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Legendary Sunken Radiance": {
+      "name": "Legendary Sunken Radiance",
+      "url": "/page/Item:Legendary_Sunken_Radiance",
+      "ml": 29,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672471,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Coruscating 6",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Nicked Kama": {
+      "name": "Nicked Kama",
+      "url": "/page/Item:Nicked_Kama",
+      "ml": 2,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672476,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Sunken Blasphemy": {
+      "name": "Sunken Blasphemy",
+      "url": "/page/Item:Sunken_Blasphemy",
+      "ml": 15,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672482,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Unholy 4",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Sunken Radiance": {
+      "name": "Sunken Radiance",
+      "url": "/page/Item:Sunken_Radiance",
+      "ml": 15,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672484,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Coruscating 4",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Calamity, a Brush with Death": {
+      "name": "Calamity, a Brush with Death",
+      "url": "/page/Item:Calamity,_a_Brush_with_Death",
+      "ml": 28,
+      "type": "Khopeshes",
+      "slot": "Weapon",
+      "item_revision": 654107,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fetters of Unreality",
+        "Crippling Flames",
+        "Hemorrhaging"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Midnight Greetings": {
+      "name": "Epic Midnight Greetings",
+      "url": "/page/Item:Epic_Midnight_Greetings",
+      "ml": 20,
+      "type": "Kukris",
+      "slot": "Weapon",
+      "item_revision": 672501,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Improved Deception +17"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Filthy Kukri": {
+      "name": "Filthy Kukri",
+      "url": "/page/Item:Filthy_Kukri",
+      "ml": 5,
+      "type": "Kukris",
+      "slot": "Weapon",
+      "item_revision": 672505,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Fanged Gloves": {
+      "name": "Epic Fanged Gloves",
+      "url": "/page/Item:Epic_Fanged_Gloves",
+      "ml": 27,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 684801,
+      "lines": [
+        "Arcane Casting Dexterity",
+        "Blurry",
+        "Intelligence +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Ik'thanor's Signet Ring": {
+      "name": "Ik'thanor's Signet Ring",
+      "url": "/page/Item:Ik%27thanor%27s_Signet_Ring",
+      "ml": 12,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 664079,
+      "lines": [
+        "Lesser Arcane Augmentation IX",
+        "Lesser Divine Augmentation IX",
+        "Alchemical Conservation",
+        "Use Magic Device +2"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Lantern of the Abyss": {
+      "name": "Lantern of the Abyss",
+      "url": "/page/Item:Lantern_of_the_Abyss",
+      "ml": 11,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 699720,
+      "lines": [
+        "Power of the Firestorm +86"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Ik'thanor's Signet Ring": {
+      "name": "Legendary Ik'thanor's Signet Ring",
+      "url": "/page/Item:Legendary_Ik%27thanor%27s_Signet_Ring",
+      "ml": 29,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 664078,
+      "lines": [
+        "Arcane Augmentation IX",
+        "Divine Augmentation IX",
+        "Alchemical Conservation",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Ruler of Ruin": {
+      "name": "Ruler of Ruin",
+      "url": "/page/Item:Ruler_of_Ruin",
+      "ml": 11,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 707445,
+      "lines": [
+        "Kinetic Intensity +12%",
+        "Kinetic Lore +12%",
+        "Force Absorption +12%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Blurfingered Gloves": {
+      "name": "Blurfingered Gloves",
+      "url": "/page/Item:Blurfingered_Gloves",
+      "ml": 10,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 628649,
+      "lines": [
+        "Quick Draw",
+        "Lesser Displacement",
+        "Efficient Metamagic - Maximize I",
+        "Mystic Diversion +9%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Blurfingered Gloves": {
+      "name": "Legendary Blurfingered Gloves",
+      "url": "/page/Item:Legendary_Blurfingered_Gloves",
+      "ml": 29,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 631849,
+      "lines": [
+        "Quick Draw",
+        "Lesser Displacement",
+        "Efficient Metamagic - Maximize II",
+        "Mystic Diversion +20%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
         ]
       ]
     }

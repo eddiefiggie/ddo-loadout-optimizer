@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3185
+    assert sum(len(r["affixes"]) for r in rows) == 3136
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 755
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 756
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1755,7 +1755,7 @@ def test_finger_numeric_positions_require_printed_level_unit_and_revision():
     from src import wiki_affix_carriers as carriers
     rows = carriers.ordered_numeric_hosts()
     owned = [row for row in rows.values() if row["type"] == "Finger items"]
-    assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 50
+    assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 51
     assert all(name not in rows for name in ("Deathwarden", "Clouded Dreams"))
     items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     grants = json.loads(carriers.SHARD.read_text())["records"]
@@ -2111,8 +2111,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 522 and len(rows) == 513
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1240
+    assert len(owners) == 548 and len(rows) == 539
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1284
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2348,6 +2348,9 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         ("Docent of the Flames", 0, "Nightshield — 2 Charges"),
         ("Epic Slice", 3, "Destruction"),
         ("Slice", 1, "Heartseeker VI"),
+        ("Tailara's Wraps", 1, "Chilling 7"),
+        ("Sunken Blasphemy", 1, "Keen"),
+        ("Epic Fanged Gloves", 1, "Lesser Displacement"),
         ("Flame Blade (level 30)", 3, "Flaming Blast 6"),
         ("First Light (level 10)", 3, "Coruscating 7"),
         ("Shadowblade (level 20)", 3, "Impactful 4"),

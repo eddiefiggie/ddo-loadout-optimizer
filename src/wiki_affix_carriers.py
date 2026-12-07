@@ -258,6 +258,7 @@ def category_first_enhancement(item, receipt, row):
         # These individual pages corroborate the Blurry occurrence and the following
         # Deathblock IX, represented by two existing export entries.
         individual = {
+            633989: ("Angelic Grace", "Bool", 1), 633990: ("Angelic Grace", "Bool", 1),
             633847: None, 631721: None, 631722: None, 634470: None, 634471: None,
             689822: ("Spell Focus Mastery", "Insight", 2),
             694882: ("Spell Focus Mastery", "Quality", 2),
@@ -674,6 +675,8 @@ def ordered_numeric_carrier(item, receipt, row):
                             and lines[source] == "Dodge +14%" and grants[i] == ["Dodge", "Enhancement", 14])
                         or (row["item_revision"] in (635049, 632980) and i == source == 2
                             and (lines[source], grants[i]) == _footwear_speed(row))
+                        or (row["item_revision"] == 722364 and i == source == 5 and lines[i] == "Deception"
+                            and grants[i] == ["Deception", "Bool", 1])
                         or dagger_presence or grace or eclipse_spell_lore or staff_roman or staff_prefix or staff_lore or staff_holy or raid_armor_enhancement or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(export_index, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
@@ -1256,6 +1259,15 @@ def _dazing_rank_receipt():
 # Direct item tooltips establish the rank of each hit or critical-hit proc.
 # The legacy Bool grant records its presence. Rank and trigger stay in the receipt.
 _SERIES_WEAPON_LINES = {
+    672344: ("Handwraps", 20, "Animal Bane 4", "Feeding 20"),
+    672375: ("Handwraps", 30, "Animal Bane 6", "Feeding 30"),
+    683275: ("Handwraps", 10, "Chilling 3", "Freezing 7"),
+    683276: ("Handwraps", 34, "Chilling 7", "Freezing 16"),
+    672469: ("Kamas", 29, "Unholy 6", "Keen"),
+    672482: ("Kamas", 15, "Unholy 4", "Keen"),
+    672471: ("Kamas", 29, "Coruscating 6", "Keen"),
+    672484: ("Kamas", 15, "Coruscating 4", "Keen"),
+    672476: ("Kamas", 2, "Electrifying 2"),
     668179: ('Darts', 4, 'Slowburst', 'Entangling Yarn', 'Impactful 2', 'Bludgeoning 2', 'Returning'),
     668225: ('Darts', 32, 'Legendary Slowburst', 'Legendary Entangling Yarn', 'Impactful 6', 'Bludgeoning 6', 'Returning'),
     713315: ('Darts', 30, 'Brilliance of the Shattered Sun', 'Ghostbane 6', 'Flaming Blast 6', 'Good Blast 6', 'Returning'),
@@ -1324,6 +1336,11 @@ _SPECTRE_BUCKLERS = {
 
 
 _INDIVIDUAL_WEAPON_PREFIXES = {
+    629766: ("Heavy Maces", 1, "Masterwork", "Fire Touch"),
+    632583: ("Heavy Picks", 31, "+15 Enhancement Bonus", "Overwhelming Shockwave", "Reverberating 6"),
+    654107: ("Khopeshes", 28, "+15 Enhancement Bonus", "Fetters of Unreality", "Crippling Flames", "Hemorrhaging"),
+    672501: ("Kukris", 20, "+6 Enhancement Bonus", "Improved Deception +17"),
+    672505: ("Kukris", 5, "+1 Enhancement Bonus", "Deception"),
     700102: ('Repeating Heavy Crossbows', 11, '+5 Enhancement Bonus', 'Fiery 3', 'Toxic 7', 'Disintegrate 2'),
     683315: ('Throwing Axes', 10, '+5 Enhancement Bonus', 'Electrifying 3', 'Jolting 7', 'Limb Chopper', "Dragon's Edge 3", 'Returning'),
     672542: ('Light Hammers', 25, '+7 Enhancement Bonus', 'Ooze Bane 5', 'Bludgeoning 5', 'Smashing 12'),
@@ -1446,14 +1463,36 @@ def passive_item_carrier(item, receipt, row):
                 retained[line] = ("Stunning", "Enhancement", line.split("+")[1])
             elif line.startswith("Armor-Piercing ") or line == "Doublestrike 15%":
                 ranked[line] = [line.split()[0], "Enhancement", int(line.split()[1][:-1])]
-            elif line == "Improved Deception +20":
-                ranked[line] = ["Improved Deception", "Enhancement", 20]
+            elif line in ("Improved Deception +17", "Improved Deception +20"):
+                ranked[line] = ["Improved Deception", "Enhancement", int(line.split("+")[1])]
             elif line in ("Holy VI", "Solar VI", "Heartseeker VI", "Heartseeker III"):
                 ranked[line] = [line.split()[0], "Bool", 1]
             elif line == "Jerky — 3 Charges":
                 retained[line] = ("Jerky clicky", "Bool", 1)
             else:
                 ranked[line] = [re.sub(r" [0-9]+$", "", line), "Bool", 1]
+    if revision in (664078, 664079):
+        prefix = "Lesser " if revision == 664079 else ""
+        for school in ("Arcane", "Divine"):
+            effect = f"{prefix}{school} Augmentation"
+            retained[effect + " IX"] = (effect, None if revision == 664079 and school == "Divine" else "Untyped", "9")
+    if revision == 707445:
+        retained["Kinetic Intensity +12%"] = ("Kinetic Intensity", "Enhancement", "12")
+        ranked["Force Absorption +12%"] = ["Force Absorption", "Enhancement", 12]
+    if revision == 699720:
+        ranked["Power of the Firestorm +86"] = ["Power of the Firestorm", "Equipment", 86]
+    if revision == 654107:
+        retained["Crippling Flames"] = ("Crippling Flames", "Bool", 1)
+    if revision in (628649, 631849):
+        rank = 1 if revision == 628649 else 2
+        label = "Efficient Metamagic - Maximize " + ("I" if rank == 1 else "II")
+        retained[label] = ("Efficient Metamagic - Maximize", "Enhancement", str(rank))
+        retained.pop("Lesser Displacement", None)
+        ranked["Lesser Displacement"] = ["Lesser Displacement", "Bool", 1]
+    if revision == 684801:
+        retained["Arcane Casting Dexterity"] = ("Arcane Casting Dexterity", "Untyped", "10")
+        retained.pop("Blurry", None)
+        ranked["Blurry"] = ["Blurry", "Bool", 1]
     if revision in (629682, 632143):
         line = "Ethereal" if revision == 629682 else "Ghostly"
         ranked[line] = [line, "Bool", 1]
@@ -1756,7 +1795,7 @@ def passive_item_carrier(item, receipt, row):
     if negative_staff:
         ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
         ranked["Lesser Halfling Bane"] = ["Lesser Halfling Bane", "Bool", 1]
-    if not direct_weapon and not category_weapon and not first_implement and not holy_starter and not negative_staff and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+    if not direct_weapon and not series and not category_weapon and not first_implement and not holy_starter and not negative_staff and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
         implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], _STAFF_PREFIX_GRANTS.get(row["item_revision"], (None, None)))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
@@ -1765,6 +1804,9 @@ def passive_item_carrier(item, receipt, row):
         retained[row["lines"][0]] = ("Universal Spell Power", "Implement", str(implement))
         retained[literal] = ("Enhancement Bonus (Weapon)", "Enhancement", f"+{enhancement}")
     staff = _casting_weapon_prefix(row)
+    if revision == 672490:
+        staff = {"Spellcasting Implement +29": ["Universal Spell Power", "Implement", 29],
+                 "+15 Enhancement Bonus": ["Enhancement Bonus (Weapon)", "Enhancement", 15]}
     if staff:
         if row["lines"][:2] != list(staff):
             raise ValueError(f"{name}: changed casting implement or weapon bonus")
@@ -2026,6 +2068,16 @@ def passive_item_carrier(item, receipt, row):
         if category_weapon and line in ("Rockslide", "Shockwave"):
             table = "fixed_named_effect_families" if line == "Rockslide" else "fixed_category_procs"
             fixed = (table, row["category_revision"], line, line, "Bool")
+        if revision in (664078, 664079) and printed == 2 and line == "Alchemical Conservation":
+            fixed = ("fixed_named_effect_families", 650636, line, line, "Bool")
+        if revision == 707445 and printed == 1 and line == "Kinetic Lore +12%":
+            fixed = ("fixed_equipment_lore", revision, "Kinetic Lore", "12", "Equipment")
+        if revision in (628649, 631849) and printed == 0 and line == "Quick Draw":
+            fixed = ("fixed_item_feats", revision, "Feat: Quick Draw", "Feat: Quick Draw", "Bool")
+        if (revision, printed, line) == (632583, 1, "Overwhelming Shockwave"):
+            fixed = ("fixed_weapon_effect_labels", 670920, line, line, "Bool")
+        if (revision, printed, line) == (654107, 1, "Fetters of Unreality"):
+            fixed = ("fixed_category_procs", 670929, line, line, "Bool")
         if category_row and line in ("Legendary Disease Guard", "Greater Disease Guard", "Disease Guard"):
             fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
         if category_row and line == "Life Shield":
@@ -2045,6 +2097,9 @@ def passive_item_carrier(item, receipt, row):
             fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
             expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
                         str(fixed_position), str(rev), value, bonus, "2" if bow else "1"]
+            if table == "fixed_item_feats":
+                # Individual feat receipts use revision for the item page itself.
+                fields = tuple("revision" if key == "item_revision" else key for key in fields)
             if (len(anchors) != 1 or [anchors[0].get(key) for key in fields] != expected
                     or any(a["name"] == effect for a in tail
                            if not (name == "Legendary Corroded Iron Figurine" and line == "Stunning +15"
