@@ -121,9 +121,14 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
               and v.get("slot") == "Armor" and v.get("minimum_level") == 31):
             # Synthetic armor family. All represented blanks drop from the raid chests.
             routes.add("raid")
-        elif (name in WARBLADE_SIGIL_RECIPES and v.get("location_quest") == "Ritual Table"
-              and item_meta.get(name, {}).get("quests") == ["Ritual Table"]
-              and item_meta[name].get("revid") == WARBLADE_SIGIL_RECIPES[name]):
+        elif name in WARBLADE_SIGIL_RECIPES:
+            # Structural refresh can legitimately update the item URL and its revision
+            # together. Require review of this independent recipe before publishing.
+            meta = item_meta.get(name) or {}
+            if (meta.get("revid") != WARBLADE_SIGIL_RECIPES[name]
+                    or meta.get("quests") != ["Ritual Table"]
+                    or v.get("location_quest") != "Ritual Table"):
+                raise ValueError(f"{name}: review the required Warblade Sigil acquisition receipt")
             routes.add("raid")
         elif (name in ("The Admiral of Bling", "Green Steel Greatclub") and v.get("location_quest") == "Special event items"):
             # Reviewed Cove hat recipe and explicitly uncraftable Festivult blank (#262).

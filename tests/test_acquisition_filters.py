@@ -64,13 +64,22 @@ def test_fixed_state_inherits_only_established_base_routes():
 
 
 def test_warblade_sigil_receipt_requires_matching_recipe_and_sole_source():
-    name = "Reflection of the Warblade"
-    def classify(title, revision, quests):
-        row = {"variant_id": title, "location_quest": "Ritual Table"}
-        apply([row], {title: {"quests": quests, "revid": revision}}, {}, {})
-        return row.get("acquisition_routes")
+    from src.acquisition_filters import WARBLADE_SIGIL_RECIPES
 
-    assert classify(name, 634179, ["Ritual Table"]) == ["raid"]
-    assert classify(name, 634179, ["Ritual Table", "Other quest"]) is None
-    assert classify(name, 1, ["Ritual Table"]) is None
-    assert classify("Other recipe", 634179, ["Ritual Table"]) is None
+    for name, revision in WARBLADE_SIGIL_RECIPES.items():
+        row = {"variant_id": name, "location_quest": "Ritual Table"}
+        receipt = {"quests": ["Ritual Table"], "revid": revision}
+        apply([row], {name: receipt}, {}, {})
+        assert row["acquisition_routes"] == ["raid"]
+        for meta in ({}, {name: {"quests": ["Ritual Table"]}},
+                     {name: dict(receipt, revid=revision + 1)},
+                     {name: dict(receipt, quests=["Ritual Table", "Other quest"])}):
+            try:
+                apply([row.copy()], meta, {}, {})
+            except ValueError as exc:
+                assert name in str(exc) and "Warblade Sigil" in str(exc)
+            else:
+                raise AssertionError(f"{name}: accepted stale or missing recipe evidence")
+    other = {"variant_id": "Other recipe", "location_quest": "Ritual Table"}
+    apply([other], {}, {}, {})
+    assert "acquisition_routes" not in other
