@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Pending review — Hyrsam's Fiddle counts toward the one-Minor-Artifact limit, including when items are pinned. Thanks to galvarian and peng for reporting and correcting the classification. [#1261](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1261)
+Build 12072026.1 counts Hyrsam's Fiddle toward the one-Minor-Artifact limit. Two pinned Minor Artifacts make a build infeasible whether automatic artifact selection is on or off. Either artifact can be pinned individually, and Syne can still pair with an ordinary orb. Thanks to galvarian and peng for reporting and correcting the classification. [#1261](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1261)
 
 Build 12062026.14 sources 293 affix placements, five Belashyrra crafting combinations and four two-piece Red Fens set definitions from DDO Wiki. All 9,232 variants retain their order and gameplay values.
 

@@ -28,11 +28,11 @@ test("#1261: Syne and Hyrsam's Fiddle each equip individually and consume the sa
     }
     return result.status;
   }
-  assert.strictEqual(await pinned([syne]), "optimal");
-  assert.strictEqual(await pinned([fiddle]), "optimal");
-  assert.strictEqual(await pinned([syne, ordinaryOrb]), "optimal");
-  assert.strictEqual(await pinned([syne, fiddle]), "infeasible");
-  assert.strictEqual(await pinned([syne, fiddle], false), "infeasible");
-  assert.strictEqual(await pinned([fiddle], false), "optimal");
+  for (const automatic of [true, false]) {
+    assert.strictEqual(await pinned([syne], automatic), "optimal");
+    assert.strictEqual(await pinned([fiddle], automatic), "optimal");
+    assert.strictEqual(await pinned([syne, ordinaryOrb], automatic), "optimal");
+    assert.strictEqual(await pinned([syne, fiddle], automatic), "infeasible");
+  }
   assert(pinConflict(fiddle, {mlCap: 36, includeArtifact: false}));
 });
