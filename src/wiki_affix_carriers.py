@@ -2785,6 +2785,14 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if "armor_effect_source" in item:
+        from src import harvest_meta, wiki_armor_effects
+        meta_path = Path(harvest_meta.SHARD_PATH)
+        metadata = _records(meta_path, meta_path.stat().st_mtime_ns).get(name, {})
+        row = wiki_armor_effects.armor_effect_hosts().get(name)
+        item = dict(item, affixes=wiki_armor_effects.restore(item, row, metadata))
+        if token == "partial:item:armor":
+            return row["revision"], item["affixes"]
     row = item_occurrence_hosts().get(name)
     if row is not None or "occurrence_source" in item:
         item = dict(item, affixes=restore_item_occurrences(item, receipt, row))

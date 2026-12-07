@@ -266,6 +266,7 @@ def test_red_fens_conditional_tiers_use_verified_member_receipts_without_planner
     catalog = SC.catalog_from_raw({})
     for name, revisions in {
         "Epic Siren's Ward": (667962, 630430), "Legendary Siren's Ward": (632938, 632939),
+        "Vulkoor's Cunning": (633676, 634272, 684173),
         "Epic Vulkoor's Cunning": (630256, 630327), "Legendary Vulkoor's Cunning": (632637, 632764),
     }.items():
         assert name not in SC.load_raw()

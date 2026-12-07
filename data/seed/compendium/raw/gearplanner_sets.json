@@ -1071,33 +1071,6 @@
             "threshold": 2
         }
     ],
-    "Vulkoor's Cunning": [
-        {
-            "affixes": [
-                {
-                    "name": "Melee Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Melee Power",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "You gain On Vorpal: You apply a Vulkoorim Constitution Poison",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Warchanter": [
         {
             "affixes": [

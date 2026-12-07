@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2642
+    assert sum(len(r["affixes"]) for r in rows) == 2496
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1674,7 +1674,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
     restored = next(HM.resolve_structure([shield]))
     assert restored["slot"] == "Offhand"
     assert restored["affixes"][0] == {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+5"}
-    sample = owners[0]
+    sample = next(r for r in owners if "armor_effect_source" not in r and r["affixes"])
     name = sample["name"]
     evidence = hosts[name]
     typed = json.loads(carriers.SHARD.read_text())["records"][name]
@@ -2460,10 +2460,15 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 51
-    assert sum(len(row["positions"]) for row in records.values()) == 121
+    assert len(owners) == len(records) == 103
+    assert sum(len(row["positions"]) for row in records.values()) == 217
+    from src import wiki_armor_effects
+    meta = HM.load()["records"]
     for item in owners:
         name = item["name"]
+        if "armor_effect_source" in item:
+            item = dict(item, affixes=wiki_armor_effects.restore(
+                item, wiki_armor_effects.armor_effect_hosts()[name], meta[name]))
         row = records[name]
         receipt = receipts[name]
         restored = carriers.restore_item_occurrences(item, receipt, row)
@@ -2476,3 +2481,59 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
                         dict(item, affixes=[*item["affixes"], restored[residual]])):
             with TestCase().assertRaises(ValueError):
                 carriers.restore_item_occurrences(changed, receipt, row)
+
+
+def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
+    records = effects.armor_effect_hosts()
+    assert len(records) == 39 and owners.keys() == records.keys()
+    meta = HM.load()["records"]
+    count = 0
+    for name, row in records.items():
+        item = dict(owners[name], **{k: row[k] for k in ("ml", "type", "url", "slot")})
+        restored = effects.restore(item, row, meta[name])
+        count += len(restored) - len(item["affixes"])
+        for changed in (dict(row, prefix=row["prefix"][1:]), dict(row, positions=[]),
+                        dict(row, revision=row["revision"] + 1)):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(item, changed, meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.restore(dict(item, name="Other"), row, meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.restore(dict(item, affixes=[*restored]), row, meta[name])
+    assert count == 50
+    for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
+        with TestCase().assertRaises(ValueError):
+            effects.printed_grants(label)
+
+def test_wizardry_presence_and_rank_occurrences_keep_distinct_units():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    records = c.item_occurrence_hosts()
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    flags = ranks = 0
+    for name, row in records.items():
+        if "wizardry_template_revision" in row:
+            assert row["wizardry_template_revision"] == 700755
+            labels = {"Magi", "Archmagi"}
+            flags += 1
+        elif "wizardry_revision" in row:
+            assert row["wizardry_revision"] == 617801
+            labels = {"Wizardry X"}
+            ranks += 1
+        else:
+            continue
+        (printed, typed, residual), = [pos for pos in row["positions"] if row["prefix"][pos[0]] in labels]
+        label = row["prefix"][printed]
+        receipt = receipts[name]
+        expected = ["Wizardry", "Enhancement", 10] if label == "Wizardry X" else [label, "Bool", 1]
+        assert receipt["affixes"][typed] == expected
+        changed = list(receipt["affixes"])
+        changed[typed] = ["Wizardry", "Enhancement", 250 if label == "Wizardry X" else 200]
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(raw[name], dict(receipt, affixes=changed), row)
+    assert (flags, ranks) == (8, 2)

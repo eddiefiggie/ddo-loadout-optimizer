@@ -537,15 +537,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "6"
                     }
@@ -590,15 +581,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "6"
                     }
@@ -637,15 +619,6 @@
                     {
                         "name": "Draining",
                         "value": "6"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -930,185 +903,11 @@
                     }
                 ]
             }
-        ],
-        "Prison Break (level 25)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Prison Break (level 26)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Prison Break (level 27)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Rahl's Might": [
-            {
-                "affixes": [
-                    {
-                        "name": "Impact",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Shield of Morning (level 17)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Bashing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Shield of Morning (level 18)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Bashing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Shield of Morning (level 19)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Bashing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Shield of Morning (level 26)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Bashing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Shield of Morning (level 27)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Bashing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Shield of Morning (level 28)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Bashing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
         ]
     },
     "One of the following combinations": {},
     "One of the following effects": {
-        "Master's Riposte (level 17)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Master's Riposte (level 18)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Master's Riposte (level 19)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Master's Riposte (level 26)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Master's Riposte (level 27)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
         "Master's Riposte (level 28)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
             {
                 "affixes": [
                     {

@@ -219,3 +219,24 @@ def test_belashyrra_bundles_preserve_single_draw_order_and_host():
                       ({}, dict(receipt, ml=15)), ({}, dict(receipt, type="Clubs"))):
         with TestCase().assertRaises(ValueError):
             named_item_rolls.belashyrra_combinations({label: pool}, rec)
+
+
+def test_item_receipted_presence_choices_preserve_one_draw_and_reject_drift():
+    from unittest import TestCase
+    from src import harvest_meta, named_item_rolls as rolls
+    receipts = harvest_meta.load()["records"]
+    choices = list(rolls.reviewed_presence_choices())
+    assert len(choices) == 19
+    catalog = CC.load_catalog()
+    for pool, host, _, _, _, _, label in choices:
+        assert catalog[pool][host].count(rolls.presences([label])[0]) == 1
+    pool, host, *_ = choices[0]
+    empty = lambda: {key: {} for key in {choice[0] for choice in choices}}
+    for change in ({"ml": 99}, {"revid": 1}, {"slot": "Armor"}, {"type": "Orbs"}):
+        with TestCase().assertRaises(ValueError):
+            rolls.apply_reviewed_presence_choices(empty(), receipts | {host: receipts[host] | change})
+    for entry in ({host: rolls.presences(["Ghostbane"])}, {"*": []}):
+        candidate = empty()
+        candidate[pool].update(entry)
+        with TestCase().assertRaises(ValueError):
+            rolls.apply_reviewed_presence_choices(candidate, receipts)
