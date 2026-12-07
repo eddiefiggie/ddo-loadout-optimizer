@@ -505,6 +505,11 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             item = dict(item, affixes=affixes)
             del item["affix_carrier_source"]
             item.pop("occurrence_source", None)
+        if item["name"] == "Hyrsam's Fiddle":
+            from src.fiddle_artifact import validate_artifact, load_evidence
+            meta = (shard or load())["records"].get(item["name"], {})
+            validate_artifact(item, meta, load_evidence(), item.get("artifact", True))
+            item = dict(item, artifact=True)
         if "artifact_source" in item:
             if artifact_roster is None:
                 from src.harvest_affixes import _artifact_capacities

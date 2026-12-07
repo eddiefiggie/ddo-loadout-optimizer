@@ -518,8 +518,8 @@ function buildProgram(model) {
   // there are none), a blanket `= 1` would be infeasible — so we add nothing and
   // let R6 fire (best non-Artifact build + disclosure). This keeps the model
   // feasible for both the empty-data case (AE3) and the locked/pinned-slot case.
+  const arts = xVars.filter((xv) => xv.variant && xv.variant.artifact);
   if (model.query && model.query.includeArtifact) {
-    const arts = xVars.filter((xv) => xv.variant && xv.variant.artifact);
     const sc = model.query.slotConstraints || {};
     const idOf = (xv) => xv.variant.variant_id || xv.variant.source_item;
     // Resolve a pin against the actual pick vars in its slot: a pin whose id
@@ -544,19 +544,12 @@ function buildProgram(model) {
       }
       return false;
     };
-    // Artifacts the user force-pinned ON (a resolving pin to the Artifact itself).
-    // `slotConstraintBodies` already emits `x=1` for each. If TWO or more are
-    // pinned on, the pins themselves assert >1 Artifact (the user's explicit
-    // choice), so adding `sum(artifacts)=1` would make the model infeasible
-    // (e.g. xA=1 AND xB=1 AND xA+xB=1). Skip the constraint in that case — let
-    // the pins stand rather than wiping the build with a generic 'no set' error.
-    const pinnedOnArtifacts = arts.filter((xv) => {
-      const c = sc[xv.slot];
-      return c && c.type === "pin" && _pinnedVariantIds(c).includes(idOf(xv)) && pinResolves(xv.slot, idOf(xv));
-    }).length;
-    if (pinnedOnArtifacts <= 1 && arts.some((xv) => !forcedToZero(xv))) {
+    if (arts.some((xv) => !forcedToZero(xv))) {
       extraConstraints.push(`${arts.map((xv) => xv.name).join(" + ")} = 1`);
     }
+  } else if (arts.length > 1) {
+    // Explicit pins can admit artifacts even when automatic selection is off.
+    extraConstraints.push(`${arts.map((xv) => xv.name).join(" + ")} <= 1`);
   }
   const augMeta = new Map(); // color-placement var -> {variant_id, color, slot_color, affixes, wiki_url}
   const placeMeta = new Map(); // augment place indicator (pu) -> {variant_id, color, wiki_url}
@@ -857,7 +850,7 @@ function buildProgram(model) {
   // second weapons, which is correct: a 2H main also excludes a TWF off-hand weapon.
   // Classifier shared with dominanceFilter (KTD2).
   //
-  // Feasibility guard (mirrors the Artifact `pinnedOnArtifacts <= 1` guard above): the
+  // Feasibility guard for augment sets: the
   // inequality is satisfiable at zero for the SOLVER's free picks, but a user who
   // force-pins BOTH a two-handed main AND an off-hand gets `x = 1` on each from
   // slotConstraintBodies, so the mutex would read `2 <= 1` and bail the ENTIRE solve to
