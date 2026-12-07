@@ -16423,66 +16423,36 @@
         "affix_carrier_source": "numeric:cda9c8b2fb2444e204c7b78553f0b202d79ffe6899c8b4053a4beab780775040"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Celestial Avenger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c0619cbffcb4cf44edecff02ca429aea1a381fa8a42fe3d1bb4baad72eb1e454",
         "pack_source": "wiki_access:2f96b023deb349520668ee6ae1a9356713ea42966e4297440d2b05f66097a164",
-        "affix_carrier_source": "partial:category:0:0:f499aa2fc67be999d889da82a6c7d9ac549a9d8375854384ef4c2ad48a2cdd98"
+        "affix_carrier_source": "partial:category:0:0:f499aa2fc67be999d889da82a6c7d9ac549a9d8375854384ef4c2ad48a2cdd98",
+        "armor_effect_source": "62d633764e3d25eac5d80a3b0cd60f8056f2af572373e2aa234fe62f85ea25d1"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Celestial Sage",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:26939b1736228f5f0fa33757b8a2852783edfcd708167bd9f96a86dbcc8647ec",
         "pack_source": "wiki_access:7e81f76cbfab02cc88cce575f20fd3ce655ee895403c5fec525c00ce6ce861f5",
-        "affix_carrier_source": "partial:category:0:0:77163640c53a8275e9a68094d23f3fa2a8feade3d0022456b1ed5c0cbe08f7a0"
+        "affix_carrier_source": "partial:category:0:0:77163640c53a8275e9a68094d23f3fa2a8feade3d0022456b1ed5c0cbe08f7a0",
+        "armor_effect_source": "b6d9d298992fae63184e5cba37f4794ba97a294e31ff823485eff5396fcd7fc7"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Claw",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:e155c8b9527b513f1c6ebb2edf17bafed963624c3f56b87879d5f166f115cf4e"
+        "affix_carrier_source": "partial:item:passive:e155c8b9527b513f1c6ebb2edf17bafed963624c3f56b87879d5f166f115cf4e",
+        "armor_effect_source": "113117ccb0891eb39b6789f9960593edea5c25a1ee17819bc9152df0c7a3f1b9"
     },
     {
         "affixes": [],
@@ -20443,23 +20413,13 @@
         "affix_carrier_source": "numeric:514bdebc83fddec0624bc711635f3a72090aa1d778164d509c96ed8ec1b31a1a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Epic",
-                "value": "15"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Blademark's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0359681bc8b7475ff537b8fbe119989dcb98bf731631236eb54a9c3f8bf393cc"
+        "affix_carrier_source": "partial:category:item:passive:0359681bc8b7475ff537b8fbe119989dcb98bf731631236eb54a9c3f8bf393cc",
+        "armor_effect_source": "78ba11bcac4e349100ff68cb76788eeed8e7f5f25a18a00cbbcfeddd54965eec"
     },
     {
         "affixes": [],
@@ -40144,18 +40104,13 @@
         "affix_carrier_source": "numeric:daa9cc0c26ed3e3aa924335e470be0e4380fbffe3871b1ffca3d07bccd099d54"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Blademark's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:f003d51a86911875a4653cbeadc8d40b5bb312a17f00fe9f64f72aedf8572083"
+        "affix_carrier_source": "partial:category:item:passive:f003d51a86911875a4653cbeadc8d40b5bb312a17f00fe9f64f72aedf8572083",
+        "armor_effect_source": "2493c3cfcefeeceb980e161673cb05aaacda503ca6155d836d93614e6457e802"
     },
     {
         "affixes": [],
@@ -69063,46 +69018,26 @@
         "affix_carrier_source": "numeric:4ccdc9869b48561c371c403cf88ef9bf502199bf677287d192306d23ad845f3c"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Platemail of the Celestial Avenger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b5c2ccb9e72fd3c2703d4848d87ab68f18f01d79790b8fb71115b110793c13b",
         "pack_source": "wiki_access:119d597c8fdbf397d4e7050aa9e246153620f3b31d18f12e47b2583206fe42d9",
-        "affix_carrier_source": "partial:category:0:0:71d5e2e6beed6cabd8a3cc3581745d075a78520ada24b89a1d0ae6588ab024d3"
+        "affix_carrier_source": "partial:category:0:0:71d5e2e6beed6cabd8a3cc3581745d075a78520ada24b89a1d0ae6588ab024d3",
+        "armor_effect_source": "1800753b64e60190b83166b5105399c257c8fa3629bb3ec598e027cd83859dc0"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Platemail of the Celestial Sage",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:76138497314c34700c813d7fd4e04c04bdd4c4fa757bb5490ba9e7cd5b0deb97",
         "pack_source": "wiki_access:6d837d33c50b540eae9417bfac008ac4cb54cfb38ddb9322b720de6efda39ebd",
-        "affix_carrier_source": "partial:category:0:0:54c19eeadcfe94671112a29e8c9513ffb0e34f738914d4df624395f3b38c9b56"
+        "affix_carrier_source": "partial:category:0:0:54c19eeadcfe94671112a29e8c9513ffb0e34f738914d4df624395f3b38c9b56",
+        "armor_effect_source": "ecc0143294c1ebdb2a79ed4115fb841afedcf65bfa30fb4760058c204b55e546"
     },
     {
         "affixes": [],

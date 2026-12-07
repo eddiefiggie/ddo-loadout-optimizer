@@ -868,6 +868,196 @@
           0
         ]
       ]
+    },
+    "Docent of the Celestial Avenger": {
+      "name": "Docent of the Celestial Avenger",
+      "url": "/page/Item:Docent_of_the_Celestial_Avenger",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 647833,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Speed XV",
+        "Doublestrike 14%",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Docent of the Celestial Sage": {
+      "name": "Docent of the Celestial Sage",
+      "url": "/page/Item:Docent_of_the_Celestial_Sage",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 694882,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Dodge +13%",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Platemail of the Celestial Avenger": {
+      "name": "Platemail of the Celestial Avenger",
+      "url": "/page/Item:Platemail_of_the_Celestial_Avenger",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 633989,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Doublestrike 3%",
+        "Parrying +6",
+        "Sheltering +33",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Platemail of the Celestial Sage": {
+      "name": "Platemail of the Celestial Sage",
+      "url": "/page/Item:Platemail_of_the_Celestial_Sage",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 633990,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Reflex Save +3",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Docent of the Claw": {
+      "name": "Docent of the Claw",
+      "url": "/page/Item:Docent_of_the_Claw",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629571,
+      "prefix": [
+        "Nightshield — 1 Charges",
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification.",
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Epic Blademark's Docent": {
+      "name": "Epic Blademark's Docent",
+      "url": "/page/Item:Epic_Blademark%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 629841,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "DR 15/Epic",
+        "Life Shield",
+        "False Life +36",
+        "Vertigo +11",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Epic": "Damage Reduction 15/Epic: Reduces physical damage by 15, except from Epic attacks.",
+        "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification."
+      }
+    },
+    "Legendary Blademark's Docent": {
+      "name": "Legendary Blademark's Docent",
+      "url": "/page/Item:Legendary_Blademark%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 631834,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Sheltering +34",
+        "Angelic Grace",
+        "False Life +51",
+        "Vertigo +15",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification."
+      }
     }
   }
 }

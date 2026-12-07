@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2470
+    assert sum(len(r["affixes"]) for r in rows) == 2457
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2489,7 +2489,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 39 and owners.keys() == records.keys()
+    assert len(records) == 46 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2504,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 50
+    assert count == 63
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2598,3 +2598,32 @@ def test_elemental_resistance_occurrences_leave_the_disputed_four_element_row_ra
         enhancement, insight = scope[name]["affixes"]
         assert (enhancement["type"], enhancement["value"], enhancement["sonic"]) == ("Enhancement", 30, True)
         assert (insight["type"], insight["value"], insight["sonic"]) == ("Insight", 10, False)
+
+
+def test_docent_and_platemail_effects_keep_scoped_tooltips_and_printed_order():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    hosts = effects.armor_effect_hosts()
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    expected = {
+        "Docent of the Celestial Avenger": [[7, 0]],
+        "Docent of the Celestial Sage": [[7, 0]],
+        "Platemail of the Celestial Avenger": [[6, 0]],
+        "Platemail of the Celestial Sage": [[7, 0]],
+        "Docent of the Claw": [[2, 0], [3, 1]],
+        "Epic Blademark's Docent": [[1, 0], [5, 1]],
+        "Legendary Blademark's Docent": [[5, 0]],
+    }
+    for name, positions in expected.items():
+        row = hosts[name]
+        assert row["positions"] == positions
+        for printed, _ in positions:
+            label = row["prefix"][printed]
+            altered = dict(row["tooltips"], **{label: "untyped"})
+            with TestCase().assertRaises(ValueError):
+                effects.restore(items[name], dict(row, tooltips=altered), meta[name])
+    for unsupported in ("Construct Fortification (25%)", "Exceptional Fortification (10%)",
+                        "DR 15/-", "Deathblock VIII"):
+        with TestCase().assertRaises(ValueError):
+            effects.printed_grants(unsupported)
