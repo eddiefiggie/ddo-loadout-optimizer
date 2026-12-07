@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12072026.2 sources 146 fixed affix placements, 19 crafting options and the heroic Vulkoor’s Cunning set definition from DDO Wiki. All 9,232 variants retain their order and gameplay values.
+
 Build 12072026.1 counts Hyrsam's Fiddle toward the one-Minor-Artifact limit. Two pinned Minor Artifacts make a build infeasible whether automatic artifact selection is on or off. Either artifact can be pinned individually, and Syne can still pair with an ordinary orb. Thanks to galvarian and peng for reporting and correcting the classification. [#1261](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1261)
 
 Build 12062026.14 sources 293 affix placements, five Belashyrra crafting combinations and four two-piece Red Fens set definitions from DDO Wiki. All 9,232 variants retain their order and gameplay values.
@@ -146,7 +148,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12072026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12072026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

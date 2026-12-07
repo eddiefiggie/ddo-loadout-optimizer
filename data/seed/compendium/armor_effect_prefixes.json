@@ -1,0 +1,873 @@
+{
+  "records": {
+    "Battleworn Chainshirt": {
+      "name": "Battleworn Chainshirt",
+      "url": "/page/Item:Battleworn_Chainshirt",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 708287,
+      "armor_bonus": 4,
+      "prefix": [
+        "Masterwork",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Starter Leather Armor": {
+      "name": "Starter Leather Armor",
+      "url": "/page/Item:Starter_Leather_Armor",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 708472,
+      "armor_bonus": 3,
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "+1 Starter Breastplate": {
+      "name": "+1 Starter Breastplate",
+      "url": "/page/Item:%2B1_Starter_Breastplate",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 708280,
+      "armor_bonus": 6,
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Battleworn Breastplate": {
+      "name": "Battleworn Breastplate",
+      "url": "/page/Item:Battleworn_Breastplate",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 708281,
+      "armor_bonus": 6,
+      "prefix": [
+        "Masterwork",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Battleworn Chainmail": {
+      "name": "Battleworn Chainmail",
+      "url": "/page/Item:Battleworn_Chainmail",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 708329,
+      "armor_bonus": 5,
+      "prefix": [
+        "Masterwork",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Duelist's Leathers (legacy) (level 12)": {
+      "name": "Duelist's Leathers (legacy) (level 12)",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_12)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 12,
+      "revision": 708561,
+      "armor_bonus": 7,
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+3 Enhancement Bonus",
+        "Mobility",
+        "Balance +11",
+        "Superior Nimbleness",
+        "Dodge +4%",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    "Duelist's Leathers (legacy) (level 16)": {
+      "name": "Duelist's Leathers (legacy) (level 16)",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_16)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 708573,
+      "armor_bonus": 9,
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+4 Enhancement Bonus",
+        "Mobility",
+        "Balance +13",
+        "Superior Nimbleness",
+        "Dodge +6%",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    "Epic Duelist's Leathers (legacy) (level 20)": {
+      "name": "Epic Duelist's Leathers (legacy) (level 20)",
+      "url": "/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_20)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708579,
+      "armor_bonus": 13,
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+6 Enhancement Bonus",
+        "Mobility",
+        "Balance +15",
+        "Superior Nimbleness",
+        "Dodge +6%",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    "Epic Duelist's Leathers (legacy) (level 24)": {
+      "name": "Epic Duelist's Leathers (legacy) (level 24)",
+      "url": "/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_24)",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 24,
+      "revision": 708597,
+      "armor_bonus": 14,
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+6 Enhancement Bonus",
+        "Mobility",
+        "Balance +15",
+        "Epic Nimbleness",
+        "Dodge +8%",
+        "Attack Bonus +3"
+      ],
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    "Epic Marilith Chain": {
+      "name": "Epic Marilith Chain",
+      "url": "/page/Item:Epic_Marilith_Chain",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708302,
+      "armor_bonus": 15,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Seeker +9",
+        "Shatter +11",
+        "Sheltering +24",
+        "DR 15/Good",
+        "DR 15/Lawful"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "Legendary Marilith Chain": {
+      "name": "Legendary Marilith Chain",
+      "url": "/page/Item:Legendary_Marilith_Chain",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632596,
+      "armor_bonus": 30,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Seeker +14",
+        "Shatter +16",
+        "Sheltering +36",
+        "DR 30/Lawful",
+        "DR 30/Good"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "Epic Rakshasa Hide": {
+      "name": "Epic Rakshasa Hide",
+      "url": "/page/Item:Epic_Rakshasa_Hide",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708466,
+      "armor_bonus": 13,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Roar",
+        "Heightened Awareness 4",
+        "Superior Nimbleness",
+        "Accuracy +15",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "Legendary Rakshasa Hide": {
+      "name": "Legendary Rakshasa Hide",
+      "url": "/page/Item:Legendary_Rakshasa_Hide",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632722,
+      "armor_bonus": 22,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Roar",
+        "Heightened Awareness 6",
+        "Superior Nimbleness",
+        "Accuracy +21",
+        "Rough Hide +6"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "Hide of the Goristro": {
+      "name": "Hide of the Goristro",
+      "url": "/page/Item:Hide_of_the_Goristro",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 22,
+      "revision": 708590,
+      "armor_bonus": 14,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "One of STR/DEX/CON +8 or Insightful +3",
+        "Vitality +20",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "Leathers of the Celestial Archer": {
+      "name": "Leathers of the Celestial Archer",
+      "url": "/page/Item:Leathers_of_the_Celestial_Archer",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 631721,
+      "armor_bonus": 22,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Distant Diversion +22%",
+        "Speed XV",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Leathers of the Celestial Avenger": {
+      "name": "Leathers of the Celestial Avenger",
+      "url": "/page/Item:Leathers_of_the_Celestial_Avenger",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 631722,
+      "armor_bonus": 22,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Diversion +20%",
+        "Quality Deadly +3",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Leathers of the Celestial Sage": {
+      "name": "Leathers of the Celestial Sage",
+      "url": "/page/Item:Leathers_of_the_Celestial_Sage",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 689822,
+      "armor_bonus": 22,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Dodge +13%",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Breastplate of the Celestial Avenger": {
+      "name": "Breastplate of the Celestial Avenger",
+      "url": "/page/Item:Breastplate_of_the_Celestial_Avenger",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 628772,
+      "armor_bonus": 29,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Speed XV",
+        "Doublestrike 14%",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Breastplate of the Celestial Sage": {
+      "name": "Breastplate of the Celestial Sage",
+      "url": "/page/Item:Breastplate_of_the_Celestial_Sage",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 687029,
+      "armor_bonus": 29,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Reflex Save +3",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Blurry",
+        "Parrying +6",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Scalemail of the Celestial Avenger": {
+      "name": "Scalemail of the Celestial Avenger",
+      "url": "/page/Item:Scalemail_of_the_Celestial_Avenger",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 634470,
+      "armor_bonus": 33,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Speed XV",
+        "Doublestrike 14%",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Scalemail of the Celestial Sage": {
+      "name": "Scalemail of the Celestial Sage",
+      "url": "/page/Item:Scalemail_of_the_Celestial_Sage",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 634471,
+      "armor_bonus": 33,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Reflex Save +3",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Blurry",
+        "Parrying +6",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "Legendary Infested Chainmail": {
+      "name": "Legendary Infested Chainmail",
+      "url": "/page/Item:Legendary_Infested_Chainmail",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 644166,
+      "armor_bonus": 25,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "Legendary Infested Scalemail": {
+      "name": "Legendary Infested Scalemail",
+      "url": "/page/Item:Legendary_Infested_Scalemail",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 644167,
+      "armor_bonus": 33,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "Parasitic Breastplate": {
+      "name": "Parasitic Breastplate",
+      "url": "/page/Item:Parasitic_Breastplate",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 14,
+      "revision": 633874,
+      "armor_bonus": 16,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Symbiotic Flexibility",
+        "Diehard",
+        "Trace of Madness",
+        "Symbiotic Backlash",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "Rakshasa Hide": {
+      "name": "Rakshasa Hide",
+      "url": "/page/Item:Rakshasa_Hide",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 708467,
+      "armor_bonus": 9,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Scales of Surety": {
+      "name": "Scales of Surety",
+      "url": "/page/Item:Scales_of_Surety",
+      "type": "Light armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 708313,
+      "armor_bonus": 13,
+      "prefix": [
+        "Nightshield (1 charge)",
+        "+5 Enhancement Bonus",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "Emerald Guard": {
+      "name": "Emerald Guard",
+      "url": "/page/Item:Emerald_Guard",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629779,
+      "armor_bonus": 22,
+      "prefix": [
+        "Nightshield (1 charge)",
+        "+5 Enhancement Bonus",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "Cavalry Plate (legacy) (level 16)": {
+      "name": "Cavalry Plate (legacy) (level 16)",
+      "url": "/page/Item:Cavalry_Plate_(legacy)_(level_16)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 708410,
+      "armor_bonus": 20,
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+4 Enhancement Bonus",
+        "Demonic Shield",
+        "Greater False Life",
+        "DR 2/Chaotic"
+      ],
+      "positions": [
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    "Epic Cavalry Plate (legacy) (level 20)": {
+      "name": "Epic Cavalry Plate (legacy) (level 20)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(legacy)_(level_20)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708416,
+      "armor_bonus": 26,
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+6 Enhancement Bonus",
+        "Demonic Shield",
+        "Greater False Life",
+        "DR 3/Chaotic"
+      ],
+      "positions": [
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    "Elocator's Habiliment": {
+      "name": "Elocator's Habiliment",
+      "url": "/page/Item:Elocator%27s_Habiliment",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 18,
+      "revision": 708498,
+      "armor_bonus": 22,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Displacement (5 charges, 2/day)",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "Full Plate of the Defender": {
+      "name": "Full Plate of the Defender",
+      "url": "/page/Item:Full_Plate_of_the_Defender",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 14,
+      "revision": 708403,
+      "armor_bonus": 25,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Mithral",
+        "Fortification +100%",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "Infested Scalemail": {
+      "name": "Infested Scalemail",
+      "url": "/page/Item:Infested_Scalemail",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 4,
+      "revision": 631554,
+      "armor_bonus": 8,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8",
+        "DR 5/Good"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 15)": {
+      "name": "Leaves of the Forest (level 15)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_15)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 15,
+      "revision": 708481,
+      "armor_bonus": 12,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 16)": {
+      "name": "Leaves of the Forest (level 16)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_16)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 708482,
+      "armor_bonus": 13,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 17)": {
+      "name": "Leaves of the Forest (level 17)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_17)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 17,
+      "revision": 708484,
+      "armor_bonus": 13,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 22)": {
+      "name": "Leaves of the Forest (level 22)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_22)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 22,
+      "revision": 708488,
+      "armor_bonus": 17,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 23)": {
+      "name": "Leaves of the Forest (level 23)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_23)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 23,
+      "revision": 708489,
+      "armor_bonus": 17,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +5"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "Leaves of the Forest (level 24)": {
+      "name": "Leaves of the Forest (level 24)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_24)",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 24,
+      "revision": 708493,
+      "armor_bonus": 18,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +6"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "The Prince of Demons": {
+      "name": "The Prince of Demons",
+      "url": "/page/Item:The_Prince_of_Demons",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "ml": 35,
+      "revision": 718818,
+      "armor_bonus": 55,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Armor-Piercing 6%",
+        "Legendary Conditioning +10%"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  }
+}

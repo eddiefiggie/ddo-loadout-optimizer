@@ -204,11 +204,11 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
         if "piece_bonuses" in definition:
             scoring = {k: v for k, v in definition.items() if k != "non_scoring_effects"}
             entry = {"set": name, "type": "set", **scoring}
-            # Preserve the published entry and diagnostics for these four existing
+            # Preserve the published entry and diagnostics for these existing
             # tiers. The pinned source receipts live in the Wiki definition; the
             # parser exposes the shield condition and on-vorpal detail separately.
             if name in ("Epic Siren's Ward", "Legendary Siren's Ward",
-                        "Epic Vulkoor's Cunning", "Legendary Vulkoor's Cunning"):
+                        "Vulkoor's Cunning", "Epic Vulkoor's Cunning", "Legendary Vulkoor's Cunning"):
                 entry = {"set": name, "type": "set", "source": "gear-planner sets.json (ddowiki-derived)",
                          "piece_bonuses": definition["piece_bonuses"], "wiki_url": WIKI_URL}
                 if name.endswith("Siren's Ward"):

@@ -1559,5 +1559,12 @@
     "piece_bonuses": {
       "2 Pieces": "+20 Artifact bonus to Melee Diversion; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
     }
+  },
+  "Vulkoor's Cunning": {
+    "source": "DDO Wiki: Named item sets revision 739434; Necklace of Venom 633676, Ring of Venom 634272 and Gem of Many Facets 684173 (random set 1)",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Melee Diversion; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
   }
 }

@@ -1,0 +1,62 @@
+"""Restore fixed armor effects from individually reviewed item-page prefixes."""
+import hashlib
+import json
+from functools import lru_cache
+
+from src.wiki_affix_carriers import SHARD
+
+
+@lru_cache(maxsize=1)
+def armor_effect_hosts():
+    return json.loads(SHARD.with_name("armor_effect_prefixes.json").read_text())["records"]
+
+
+def printed_grants(label):
+    if label == "Deathblock IX":
+        return [("Negative Energy Absorption", "Enhancement", "27"), ("Deathblock", "Bool", 1)]
+    if label == "Starter":
+        return [("Starter", "Bool", 1)]
+    if label.startswith("DR "):
+        amount, bypass = label[3:].split("/")
+        if amount.isdecimal() and bypass in {"Good", "Lawful", "Chaotic"}:
+            return [("DR", bypass, amount)]
+    for prefix, name, bonus in (
+        ("Attack Bonus +", "Accuracy", "Competence"),
+        ("Accuracy +", "Accuracy", "Competence"),
+        ("Rough Hide +", "Armor Class", "Primal Natural"),
+        ("Legendary Conditioning +", "False Life (%)", "Legendary"),
+    ):
+        if label.startswith(prefix):
+            amount = label[len(prefix):]
+            if prefix.startswith("Legendary") and amount.endswith("%"):
+                amount = amount[:-1]
+            if amount.isdecimal():
+                return [(name, bonus, amount)]
+    raise ValueError(f"Unsupported reviewed armor effect {label!r}")
+
+
+def signature(row, residual, carrier):
+    payload = json.dumps([row, residual, carrier], sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def restore(item, row, metadata):
+    tail = list(item["affixes"])
+    if (not row or row["revision"] != metadata.get("revid")
+            or any(key in item and row[key] != item[key] for key in ("name", "url", "ml", "slot", "type"))
+            or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
+            or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
+        raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    last_printed = last_raw = -1
+    for printed, raw in row["positions"]:
+        if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
+            raise ValueError(f"{item['name']}: displaced armor effect")
+        last_printed = printed
+        for name, bonus, value in printed_grants(row["prefix"][printed]):
+            affix = dict(name=name, type=bonus, value=value)
+            if affix in tail:
+                raise ValueError(f"{item['name']}: duplicate armor effect")
+            tail.insert(raw, affix)
+            last_raw = raw
+            raw += 1
+    return tail

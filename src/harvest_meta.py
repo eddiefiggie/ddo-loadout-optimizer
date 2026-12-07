@@ -389,6 +389,8 @@ def _reward_pack(item, record, receipts):
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     from src.wiki_affix_carriers import category_enhancement_hosts, ordered_numeric_hosts
+    from src import wiki_armor_effects
+    armor_hosts = wiki_armor_effects.armor_effect_hosts()
     numeric_hosts = ordered_numeric_hosts()
     first_enhancement_hosts = category_enhancement_hosts()
     rune_arm_hosts = None
@@ -410,7 +412,9 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if "occurrence_source" in item and "affix_carrier_source" not in item:
+        if "structure_source" in item and item["name"] in armor_hosts and "armor_effect_source" not in item:
+            raise ValueError(f"{item['name']}: missing reviewed armor effect source")
+        if ("occurrence_source" in item or "armor_effect_source" in item) and "affix_carrier_source" not in item:
             raise ValueError(f"{item['name']}: missing occurrence carrier")
         if not any(k in item for k in ("reward_pack_source", "structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "ordered_roll_source", "staff_insert_source", "ability_roll_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
@@ -505,6 +509,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             item = dict(item, affixes=affixes)
             del item["affix_carrier_source"]
             item.pop("occurrence_source", None)
+            item.pop("armor_effect_source", None)
         if item["name"] == "Hyrsam's Fiddle":
             from src.fiddle_artifact import validate_artifact, load_evidence
             meta = (shard or load())["records"].get(item["name"], {})

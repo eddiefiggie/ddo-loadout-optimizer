@@ -36,3 +36,18 @@ Shield of Morning’s Axeblock, Hammerblock and Spearblock options retain their 
 The twelve Weapon Master items and Seal of House Dun’Robar grant a 10% chance to Hamstring on damaging attacks. Hide of the Goristro prints “Tendon Slice +10” and links the same effect. Its exact percentage is unconfirmed. All fourteen roll options keep the source name Tendon Slice and use the “Tendon Slice (on hit)” presence priority. Multiple such rolls add no predicted probability. The duration and Slaver chance priorities retain their prior meanings. [Goristro](https://ddowiki.com/?oldid=708590), [Tendon Slice](https://ddowiki.com/?oldid=673271)
 
 At two pieces Epic and Legendary Siren’s Ward grant +3 Artifact shield AC when wearing a buckler or small, large or tower shield. Their AC percentage and saves apply independently. Vulkoor’s Cunning at two pieces applies Vulkoorim Constitution Poison on vorpal at all three tiers. The active-set summary describes the proc. [Named item sets](https://ddowiki.com/?oldid=730838), [Epic Siren’s Charm](https://ddowiki.com/?oldid=630430), [Legendary Siren’s Charm](https://ddowiki.com/?oldid=632939), [Necklace of Venom](https://ddowiki.com/?oldid=633676)
+
+## December 6 individual item receipts
+
+Nineteen single-draw choices retain their existing Boolean representation. Each applies only to the specified item revision, level and menu. The named output preserves presence for the entire effect.
+
+| Host and revisions | Printed alternative (one-based) | Scope |
+|---|---|---|
+| Fell Shiv 671200, 671202, 671205 | First menu, 6 of 14, Ghostbane VI | 6d4 Bane against undead on hit and incorporeal miss bypass. The separate tactics roll follows the fixed Debilitating effects. |
+| Master's Riposte 649562, 649563, 649559 | Heroic menu, 16 of 16, Vorpal | Passive +0.5[W]. A vorpal hit kills below 1,000 HP or deals 100 above it. |
+| Master's Riposte 649571, 649573, 650045 | Epic menu, 8 of 14, Greater Vorpal | Same passive, with a 2,000 HP threshold and 200 damage. The ML28 Solar VI tooltip still needs a readable rank-specific receipt. |
+| Shield of Morning 649744, 649742, 649753, 649754, 649756, 649757 | Second alternative, Bashing IV heroic or VII epic | A bash deals 2d4 or 4d4 bludgeoning respectively. A melee hit has +4% or +6% auto-bash chance. The choice supplies one named presence; neither number is a permanent typed grant. |
+| Prison Break 649591, 649597, 649592 | Epic menu, 9 of 14, Improved Vorpal | Passive +0.5[W], vorpal kill below 1,500 HP or 150 damage above it. Fixed Sundering follows the menu. |
+| Rahl's Might 678008 | Fourth of five, Impact | Doubled base threat range, nonstacking with Improved Critical, and fortification bypass on vorpal. The Suppressed Power upgrade separately replaces Impact with Maiming. |
+
+The three Fell Shiv menus retain five raw alternatives each. Dazing, Stumbling and Sundering VI combine a timed stacking target debuff with an untyped-in-text passive DC bonus. Deception VI combines +6 qualifying attack, +12 qualifying damage and a 5% Bluff proc. Draining VI supplies 12 temporary SP on vorpal. Their stored numerical rows do not establish those complete outcomes.

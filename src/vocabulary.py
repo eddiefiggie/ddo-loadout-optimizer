@@ -138,6 +138,8 @@ def generate_registries(items=None, crafting=None, sets=None):
     if use_shipped_menus:
         from src import named_socket_stones, standard_stones
         standard_stones.apply(crafting, named_socket_stones.named_hub_choices())
+        from src.named_item_rolls import reviewed_presence_choices
+        names.update(choice[-1] for choice in reviewed_presence_choices())
     for src in (items, crafting, sets):
         for a in iter_affixes(src):
             if isinstance(a.get("name"), str):
@@ -159,6 +161,7 @@ def generate_registries(items=None, crafting=None, sets=None):
                 if clause.endswith(" bonus to all Saving Throws"):
                     names.add("all Saving Throws")
             types.update(flag["affix"]["type"] for flag in entry["flagged"])
+        names.update(flag["affix"]["name"] for flag in wiki_catalog["Vulkoor's Cunning"]["flagged"])
         # The conditional Mountainskin flag is part of the legacy name inventory.
         for set_name in ("Mountainskin", "Henshin Mystic"):
             names.update(effect["text"] for effect in definitions[set_name]["non_scoring_effects"])

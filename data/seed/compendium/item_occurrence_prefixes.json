@@ -1464,6 +1464,1374 @@
           1
         ]
       ]
+    },
+    "Spidersilk Robes": {
+      "name": "Spidersilk Robes",
+      "url": "/page/Item:Spidersilk_Robes",
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 713833,
+      "prefix": [
+        "One of the following ability scores",
+        "Armor Bonus +9",
+        "Potency +72",
+        "Wizardry IX",
+        "Resistance +6",
+        "Concentration +15",
+        "Vitality +20"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          4
+        ]
+      ],
+      "armor_bonus": 9
+    },
+    "The Repulsor Boots": {
+      "name": "The Repulsor Boots",
+      "url": "/page/Item:The_Repulsor_Boots",
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "revision": 647685,
+      "prefix": [
+        "Enhanced Jet Propulsion",
+        "Speed +30%",
+        "Insightful Mighty Skills Bonus +10",
+        "Quality Mighty Skills Bonus +5",
+        "Feather Falling"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Page Regalia: Divinity's Hand": {
+      "name": "Page Regalia: Divinity's Hand",
+      "url": "/page/Item:Page_Regalia:_Divinity%27s_Hand",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 691073,
+      "prefix": [
+        "Sacred Spell Focus Mastery II",
+        "Purifying Flame Lore +23%",
+        "Power of the Flames of Purity +158",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Wretched Twilight": {
+      "name": "Wretched Twilight",
+      "url": "/page/Item:Wretched_Twilight",
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 677098,
+      "prefix": [
+        "Ghostly",
+        "Nullification +72",
+        "Stealth Strike"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Spider-spun Caparison": {
+      "name": "Spider-spun Caparison",
+      "url": "/page/Item:Spider-spun_Caparison",
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708531,
+      "prefix": [
+        "One of the following ability scores",
+        "Armor Bonus +9",
+        "Resistance +6",
+        "Enhanced Ki +1",
+        "Reinforced Fists",
+        "Concentration +15",
+        "Vitality +20"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          6,
+          2,
+          3
+        ]
+      ],
+      "armor_bonus": 9
+    },
+    "The Masque": {
+      "name": "The Masque",
+      "url": "/page/Item:The_Masque",
+      "ml": 28,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 681135,
+      "prefix": [
+        "Howl of Terror — 3 Charges",
+        "Strength of Purpose",
+        "Insightful Deadly +5",
+        "Soundproof"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Eye of the Beholder": {
+      "name": "Epic Eye of the Beholder",
+      "url": "/page/Item:Epic_Eye_of_the_Beholder",
+      "ml": 27,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 684811,
+      "prefix": [
+        "Absorb Doomsphere Spells - 8 Charges",
+        "Deathblock VII",
+        "Intelligence +11",
+        "Wizardry X",
+        "Spell Save +1"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "wizardry_revision": 617801
+    },
+    "Terrorweb Chitin Breastplate": {
+      "name": "Terrorweb Chitin Breastplate",
+      "url": "/page/Item:Terrorweb_Chitin_Breastplate",
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708257,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "One of the following ability scores",
+        "Vitality +20",
+        "Superior Nimbleness",
+        "Resistance +6",
+        "Competence Elemental Resistance +5"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          3
+        ]
+      ],
+      "armor_bonus": 21
+    },
+    "Spear of the Mournlands": {
+      "name": "Spear of the Mournlands",
+      "url": "/page/Item:Spear_of_the_Mournlands",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 690183,
+      "prefix": [
+        "Favored Weapon: Lord of Blades",
+        "+15 Enhancement Bonus",
+        "Touch of the Mournlands",
+        "Fetters of Unreality",
+        "Keen",
+        "Improved Destruction"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "Statica, the Concentrated Charge": {
+      "name": "Statica, the Concentrated Charge",
+      "url": "/page/Item:Statica,_the_Concentrated_Charge",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "revision": 691105,
+      "prefix": [
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Lightning Lash",
+        "Lightning Lore +24%",
+        "Quality Spell Focus Mastery +2",
+        "Sealed in Mist",
+        "Exceptional Spell Focus Mastery +2"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          3
+        ]
+      ]
+    },
+    "Dream of the Worldshaper": {
+      "name": "Dream of the Worldshaper",
+      "url": "/page/Item:Dream_of_the_Worldshaper",
+      "ml": 11,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 715859,
+      "prefix": [
+        "Heroic Inspiration",
+        "Spell Absorption - 5 Charges",
+        "Nullmagic Guard",
+        "Spell Save +5",
+        "Strength of Purpose"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Dream of the Worldshaper": {
+      "name": "Legendary Dream of the Worldshaper",
+      "url": "/page/Item:Legendary_Dream_of_the_Worldshaper",
+      "ml": 35,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 715860,
+      "prefix": [
+        "Heroic Inspiration",
+        "Spell Absorption - 20 Charges",
+        "Nullmagic Guard",
+        "Spell Save +13",
+        "Strength of Purpose"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Webs of the Drow Penitent": {
+      "name": "Legendary Webs of the Drow Penitent",
+      "url": "/page/Item:Legendary_Webs_of_the_Drow_Penitent",
+      "ml": 35,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 718242,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Superior Reinforced Fists",
+        "Enhanced Ki +5",
+        "Crippling",
+        "Physical Sheltering +39"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 16
+    },
+    "War Wizard's Robes": {
+      "name": "War Wizard's Robes",
+      "url": "/page/Item:War_Wizard%27s_Robes",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708669,
+      "prefix": [
+        "Resistance +6",
+        "Archmagi",
+        "Elemental Absorption +5%"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "armor_bonus": 0,
+      "wizardry_template_revision": 700755
+    },
+    "Webs of the Drow Penitent": {
+      "name": "Webs of the Drow Penitent",
+      "url": "/page/Item:Webs_of_the_Drow_Penitent",
+      "ml": 11,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708330,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Reinforced Fists",
+        "Enhanced Ki +1",
+        "Crippling",
+        "Physical Sheltering +15"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 5
+    },
+    "Legendary Cruel Baton": {
+      "name": "Legendary Cruel Baton",
+      "url": "/page/Item:Legendary_Cruel_Baton",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 670016,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Legendary Paralysis",
+        "Legendary Manslayer",
+        "Bonesplitter",
+        "Bludgeoning 7"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "Brilliant Docent of the Dawn": {
+      "name": "Brilliant Docent of the Dawn",
+      "url": "/page/Item:Brilliant_Docent_of_the_Dawn",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 628790,
+      "prefix": [
+        "Aid — 3 Charges",
+        "+4 Enhancement Bonus",
+        "Magi"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "body_armor_bonus": {
+        "Adamantine": 8,
+        "Mithral": 4
+      },
+      "wizardry_template_revision": 700755
+    },
+    "Glasses of the Meditative Mind": {
+      "name": "Glasses of the Meditative Mind",
+      "url": "/page/Item:Glasses_of_the_Meditative_Mind",
+      "ml": 13,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 685179,
+      "prefix": [
+        "Reinforced Fists",
+        "Improved Deception +15",
+        "Enhanced Ki +1",
+        "Ghostly"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Glasses of the Meditative Mind": {
+      "name": "Legendary Glasses of the Meditative Mind",
+      "url": "/page/Item:Legendary_Glasses_of_the_Meditative_Mind",
+      "ml": 33,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 685329,
+      "prefix": [
+        "Superior Reinforced Fists",
+        "Improved Deception +21",
+        "Enhanced Ki +5",
+        "Ghostly"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Precision Lenses": {
+      "name": "Legendary Precision Lenses",
+      "url": "/page/Item:Legendary_Precision_Lenses",
+      "ml": 29,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 632709,
+      "prefix": [
+        "Manslayer",
+        "Insightful Strength +6"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Precision Lenses": {
+      "name": "Precision Lenses",
+      "url": "/page/Item:Precision_Lenses",
+      "ml": 9,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 634008,
+      "prefix": [
+        "Manslayer",
+        "Insightful Strength +2"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Warded Sewer Waders": {
+      "name": "Legendary Warded Sewer Waders",
+      "url": "/page/Item:Legendary_Warded_Sewer_Waders",
+      "ml": 31,
+      "slot": "Boots",
+      "type": "Feet items",
+      "revision": 633170,
+      "prefix": [
+        "Longstrider — 0 Charges",
+        "Proof Against Poison +11",
+        "Proof Against Disease +11",
+        "Quality Fortitude Save +3",
+        "Speed +30%"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Lionheart Ring": {
+      "name": "Legendary Lionheart Ring",
+      "url": "/page/Item:Legendary_Lionheart_Ring",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 632554,
+      "prefix": [
+        "Stunning +15",
+        "Action Boost Enhancement",
+        "Insightful Armor-Piercing 9%",
+        "Insightful Constitution +6"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Ring of the Dread Seas": {
+      "name": "Legendary Ring of the Dread Seas",
+      "url": "/page/Item:Legendary_Ring_of_the_Dread_Seas",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 632771,
+      "prefix": [
+        "Solid Fog — 3 Charges",
+        "Deathblock",
+        "Frozen Depths Lore +21%",
+        "Power of the Frozen Depths +142"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Lionheart Ring": {
+      "name": "Lionheart Ring",
+      "url": "/page/Item:Lionheart_Ring",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 633263,
+      "prefix": [
+        "Stunning +4",
+        "Minor Action Boost Enhancement",
+        "Insightful Armor-Piercing 2%",
+        "Insightful Constitution +1"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Ring of the Dread Seas": {
+      "name": "Ring of the Dread Seas",
+      "url": "/page/Item:Ring_of_the_Dread_Seas",
+      "ml": 6,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 634294,
+      "prefix": [
+        "Solid Fog — 3 Charges",
+        "Deathblock",
+        "Frozen Depths Lore +9%",
+        "Power of the Frozen Depths +63"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Antipode, Fist of the Horizon": {
+      "name": "Antipode, Fist of the Horizon",
+      "url": "/page/Item:Antipode,_Fist_of_the_Horizon",
+      "ml": 23,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "revision": 672325,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Antipodal",
+        "Doublestrike 6%",
+        "Reinforced Fists",
+        "Stunning +10",
+        "Attuned to Heroism"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Dwarven Brawler's Wraps": {
+      "name": "Legendary Dwarven Brawler's Wraps",
+      "url": "/page/Item:Legendary_Dwarven_Brawler%27s_Wraps",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "revision": 672377,
+      "prefix": [
+        "+13 Enhancement Bonus",
+        "Greater Reinforced Fists",
+        "Evil Outsider Bane 6",
+        "Sovereign Banishing",
+        "Glass Jaw Strike"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Beacon of Night": {
+      "name": "Legendary Beacon of Night",
+      "url": "/page/Item:Legendary_Beacon_of_Night",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "revision": 631808,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Reverberating 6",
+        "Sovereign Disruption",
+        "Armor-Piercing 20%",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "Rakshasa Hide": {
+      "name": "Rakshasa Hide",
+      "url": "/page/Item:Rakshasa_Hide",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 708467,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3",
+        "Heightened Awareness 3",
+        "Greater Nimbleness",
+        "Roar",
+        "Accuracy +12"
+      ],
+      "positions": [
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 9
+    },
+    "Smuggler's Gear": {
+      "name": "Smuggler's Gear",
+      "url": "/page/Item:Smuggler%27s_Gear",
+      "ml": 3,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 634892,
+      "prefix": [
+        "Blur — 3 Charges",
+        "+2 Enhancement Bonus",
+        "Physical Sheltering +7"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "armor_bonus": 9
+    },
+    "Stinkpelt's Hide": {
+      "name": "Stinkpelt's Hide",
+      "url": "/page/Item:Stinkpelt%27s_Hide",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 635054,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Constitution +6",
+        "Proof Against Poison +5",
+        "Poison Resistance +21",
+        "Reflex Save +6"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "armor_bonus": 10
+    },
+    "Shadowmail (level 16)": {
+      "name": "Shadowmail (level 16)",
+      "url": "/page/Item:Shadowmail_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708483,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Twilight",
+        "One of the following spell powers",
+        "Wizardry VII",
+        "Spell Lore III"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 12
+    },
+    "Shadowmail (level 17)": {
+      "name": "Shadowmail (level 17)",
+      "url": "/page/Item:Shadowmail_(level_17)",
+      "ml": 17,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708485,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Twilight",
+        "One of the following spell powers",
+        "Archmagi",
+        "Spell Lore III"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 13,
+      "wizardry_template_revision": 700755
+    },
+    "Shadowmail (level 18)": {
+      "name": "Shadowmail (level 18)",
+      "url": "/page/Item:Shadowmail_(level_18)",
+      "ml": 18,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708486,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Twilight",
+        "One of the following spell powers",
+        "Archmagi",
+        "Spell Lore III"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 13,
+      "wizardry_template_revision": 700755
+    },
+    "Shadowmail (level 23)": {
+      "name": "Shadowmail (level 23)",
+      "url": "/page/Item:Shadowmail_(level_23)",
+      "ml": 23,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708492,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Greater Twilight",
+        "One of the following spell powers",
+        "Wizardry IX",
+        "Spell Lore III"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 17
+    },
+    "Shadowmail (level 24)": {
+      "name": "Shadowmail (level 24)",
+      "url": "/page/Item:Shadowmail_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708494,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Twilight",
+        "One of the following spell powers",
+        "Wizardry IX",
+        "Spell Lore VI"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 18
+    },
+    "Shadowmail (level 25)": {
+      "name": "Shadowmail (level 25)",
+      "url": "/page/Item:Shadowmail_(level_25)",
+      "ml": 25,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708495,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Twilight",
+        "One of the following spell powers",
+        "Wizardry X",
+        "Spell Lore VI"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "armor_bonus": 18,
+      "wizardry_revision": 617801
+    },
+    "Needle, Quill-slinger": {
+      "name": "Needle, Quill-slinger",
+      "url": "/page/Item:Needle,_Quill-slinger",
+      "ml": 23,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "revision": 668706,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Ranged Alacrity 20%",
+        "Hemorrhaging",
+        "Attack Bonus +4",
+        "Attuned to Heroism"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ]
+    },
+    "Rebellion": {
+      "name": "Rebellion",
+      "url": "/page/Item:Rebellion",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "revision": 677095,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Rebellion",
+        "Sneak Attack Bonus +5",
+        "Armor-Piercing 15%",
+        "Improved Deception",
+        "Attuned to Heroism"
+      ],
+      "positions": [
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "The Legendary Willbreaker": {
+      "name": "The Legendary Willbreaker",
+      "url": "/page/Item:The_Legendary_Willbreaker",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "revision": 713490,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Shattermantle",
+        "Keen",
+        "Critical Bewildering 3",
+        "Bewildering 3"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Eerie Belt": {
+      "name": "Eerie Belt",
+      "url": "/page/Item:Eerie_Belt",
+      "ml": 18,
+      "type": "Waist items",
+      "slot": "Belt",
+      "revision": 629711,
+      "prefix": [
+        "Greater Efficacy — 2 Charges",
+        "Archmagi"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "wizardry_template_revision": 700755
+    },
+    "Fanion": {
+      "name": "Fanion",
+      "url": "/page/Item:Fanion",
+      "ml": 14,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "revision": 630732,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Twilight",
+        "Mithral",
+        "Archmagi"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "wizardry_template_revision": 700755
+    },
+    "Kormor's Belt": {
+      "name": "Kormor's Belt",
+      "url": "/page/Item:Kormor%27s_Belt",
+      "ml": 18,
+      "type": "Waist items",
+      "slot": "Belt",
+      "revision": 631689,
+      "prefix": [
+        "Wild Mage Surge — 3 Charges",
+        "Archmagi"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "wizardry_template_revision": 700755
+    },
+    "Rahkir's Sash": {
+      "name": "Rahkir's Sash",
+      "url": "/page/Item:Rahkir%27s_Sash",
+      "ml": 18,
+      "type": "Waist items",
+      "slot": "Belt",
+      "revision": 668589,
+      "prefix": [
+        "Greater Efficacy — 3 Charges",
+        "Archmagi"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "wizardry_template_revision": 700755
+    },
+    "Clouded Dreams": {
+      "name": "Clouded Dreams",
+      "url": "/page/Item:Clouded_Dreams",
+      "ml": 28,
+      "type": "Finger items",
+      "slot": "Ring",
+      "revision": 690597,
+      "prefix": [
+        "Exceptional Universal Spell Lore +5%",
+        "Exceptional Potency +15",
+        "Insightful Spell Focus Mastery +3",
+        "Nightmare Guard",
+        "Mind Drain",
+        "Will Save -2"
+      ],
+      "positions": [
+        [
+          5,
+          2,
+          1
+        ]
+      ]
+    },
+    "Epic Seraphim": {
+      "name": "Epic Seraphim",
+      "url": "/page/Item:Epic_Seraphim",
+      "ml": 27,
+      "type": "Head items",
+      "slot": "Helm",
+      "revision": 694000,
+      "prefix": [
+        "Sacred",
+        "Hallowed +2",
+        "Insightful Faith",
+        "Devotion +144"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Nimble Trinket": {
+      "name": "Nimble Trinket",
+      "url": "/page/Item:Nimble_Trinket",
+      "ml": 4,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "revision": 633780,
+      "prefix": [
+        "Upgradeable Item (Tier 2)",
+        "Attack Bonus +1",
+        "Dodge +2%"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Chaosgarde": {
+      "name": "Chaosgarde",
+      "url": "/page/Item:Chaosgarde",
+      "ml": 9,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "revision": 628940,
+      "prefix": [
+        "Required Trait: Lawful (UMD: 20)",
+        "Heroism",
+        "Chaosguard",
+        "Dodge +4%"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Moonrise Bracers": {
+      "name": "Legendary Moonrise Bracers",
+      "url": "/page/Item:Legendary_Moonrise_Bracers",
+      "ml": 29,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "revision": 632625,
+      "prefix": [
+        "Balanced Ki Strike",
+        "Enhanced Ki +3",
+        "Greater Reinforced Fists",
+        "Concentration +20"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Moonrise Bracers": {
+      "name": "Moonrise Bracers",
+      "url": "/page/Item:Moonrise_Bracers",
+      "ml": 15,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "revision": 633525,
+      "prefix": [
+        "Balanced Ki Strike",
+        "Enhanced Ki +1",
+        "Reinforced Fists",
+        "Concentration +16"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Shroud of the Abbot": {
+      "name": "Shroud of the Abbot",
+      "url": "/page/Item:Shroud_of_the_Abbot",
+      "ml": 14,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "revision": 708661,
+      "prefix": [
+        "Armor Bonus +4",
+        "Natural Armor +4",
+        "Boon of Undeath",
+        "Void Lore V",
+        "Lightning Lore V",
+        "Light Resistance +20"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          2
+        ]
+      ]
     }
   }
 }

@@ -117,3 +117,35 @@ def apply(catalog):
         pool[host] = sorted(pool.get(host, []) + options,
                             key=lambda row: (row.get("roll_name") or row["affixes"][0]["name"], row["affixes"][0].get("type", "")))
     catalog[GENERAL] = dict(sorted(catalog[GENERAL].items()))
+
+def reviewed_presence_choices():
+    """Exact item revisions for one selectable named effect in each base menu."""
+    for family, pool, kind, slot, choices in (
+        ("Fell Shiv", GENERAL, "Daggers", "Weapon",
+         ((25, 671200, "Ghostbane"), (26, 671202, "Ghostbane"), (27, 671205, "Ghostbane"))),
+        ("Master's Riposte", "One of the following effects", "Long Swords", "Weapon",
+         ((17, 649562, "Vorpal"), (18, 649563, "Vorpal"), (19, 649559, "Vorpal"),
+          (26, 649571, "Greater Vorpal"), (27, 649573, "Greater Vorpal"), (28, 650045, "Greater Vorpal"))),
+        ("Shield of Morning", GENERAL, "Small shields", "Offhand",
+         ((17, 649744, "Bashing"), (18, 649742, "Bashing"), (19, 649753, "Bashing"),
+          (26, 649754, "Bashing"), (27, 649756, "Bashing"), (28, 649757, "Bashing"))),
+        ("Prison Break", GENERAL, "Dwarven War Axes", "Weapon",
+         ((25, 649591, "Improved Vorpal"), (26, 649597, "Improved Vorpal"), (27, 649592, "Improved Vorpal"))),
+    ):
+        for ml, revision, label in choices:
+            yield pool, f"{family} (level {ml})", ml, kind, slot, revision, label
+    yield GENERAL, "Rahl's Might", 18, "Quarterstaffs", "Weapon", 678008, "Impact"
+
+
+def apply_reviewed_presence_choices(catalog, items):
+    for pool, host, ml, kind, slot, revision, label in reviewed_presence_choices():
+        receipt = items.get(host, {})
+        if tuple(receipt.get(k) for k in ("ml", "type", "slot", "revid")) != (ml, kind, slot, revision):
+            raise ValueError(f"{host}: changed item receipt for {label}")
+        if "*" in catalog[pool]:
+            raise ValueError(f"{host}: wildcard conflicts with the verified item menu")
+        options = catalog[pool].setdefault(host, [])
+        if any(row.get("roll_name") == label or any(a.get("name") == label for a in row["affixes"])
+               for row in options):
+            raise ValueError(f"{host}: duplicate {label} choice")
+        options.extend(presences([label]))
