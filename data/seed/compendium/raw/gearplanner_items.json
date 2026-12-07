@@ -51,11 +51,6 @@
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -65,15 +60,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8",
-        "affix_carrier_source": "partial:item:first:15b22b5ada71973b1aae4fd60314e5b29d910c1bb02b7243c888885be56871df"
+        "affix_carrier_source": "partial:item:passive:1588c59ad59e5b9edf6a71c274adfe16bee8acd6bc322d910dc90e6020be8a8b"
     },
     {
         "affixes": [
-            {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -84,15 +74,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d70ad73a5d688c76ef40f791861c8e2c5ac6d6c09cecd905038e92993abac5ec",
-        "affix_carrier_source": "partial:category:0:0:ba2433ae920e6c44e9125c2bb53e36995e0b2c04692a620f1cbc73a7b4bcb121"
+        "affix_carrier_source": "partial:category:item:passive:21738689293e74f4201d2ff3f16e42e3d4f0f9d66e9c6a1ff3126acb8078b534"
     },
     {
         "affixes": [
-            {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -103,7 +88,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e712a3ba57a2b8ce710dff050b9817dcb40a6ae23f33d8b7ab4691b2c3eac28c",
-        "affix_carrier_source": "partial:category:0:0:d2f0ce2b7274715a94e80df92e6024cec6e99d0c236db64e8e337a2b5da361f0"
+        "affix_carrier_source": "partial:category:item:passive:77c2f4f1fa736b00aca4966e52f6a1aef1157b3a762a05a7daa672effaf4cf2f"
     },
     {
         "affixes": [
@@ -153,11 +138,6 @@
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -167,7 +147,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c07517b0e710ac7cdffe58fc8a0cbe1338d365ae080bbf625dafd31dd25ec2fa",
-        "affix_carrier_source": "partial:category:0:0:f0f67ae2e699e910a5ca12e1914ac34cdd44d0022a5b8552fb0814140592c244"
+        "affix_carrier_source": "partial:category:item:passive:ad34a702b5374a3dfcb8f275a41c30dc88958f25c3771287a44b4c8b9c34edee"
     },
     {
         "affixes": [
@@ -228,11 +208,6 @@
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -242,15 +217,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dccb01319e9ce020f30137badd8768240427a55ebecf532134c3347b7c8d152e",
-        "affix_carrier_source": "partial:category:0:0:30923683f98409654ba338bc90b033b89d405eff18c606b5a32b64eca4ef6f0b"
+        "affix_carrier_source": "partial:category:item:passive:195d59098744bd1864fed587433b578d3b0fb4d9e4fb72e88f01914dce56fecc"
     },
     {
         "affixes": [
-            {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -261,7 +231,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cc07c6d047ec61ceee98ea1c0c3e4948b026f96809f771e25eb80d7c7e573e5d",
-        "affix_carrier_source": "partial:category:0:0:70b725d1e66a84d1096ee2e605f8417ed94bfe55729413e9a9cfc36dda6d29b1"
+        "affix_carrier_source": "partial:category:item:passive:57a5d44dd9ecfcd13f890dd1a878f0cc8db5ccbc4cd887708ee6e4d918384456"
     },
     {
         "affixes": [
@@ -280,11 +250,6 @@
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -294,7 +259,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50",
-        "affix_carrier_source": "partial:category:0:0:fe3166c95c306b07a0f4154a2ef00b24c16c9f0e63c3ff5739fdf4d64c329901"
+        "affix_carrier_source": "partial:category:item:passive:8c8b395cb3ff30be9f08b08ae418adb0aecd28151e9066d1912f5f0ce1b75e14"
     },
     {
         "affixes": [],
@@ -4215,11 +4180,6 @@
                 "name": "DR",
                 "type": "Piercing",
                 "value": "5"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "name": "Bastion (level 16)",
@@ -4227,7 +4187,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:93a30d8f01b17095c79706953e598a973db1398843e7015b9229ff58931fa352"
+        "affix_carrier_source": "partial:category:item:passive:37b19de2ecdd6eb111b3a00d60eb43d788d572cddbb3308071e778b4858a5fe5"
     },
     {
         "affixes": [
@@ -4235,11 +4195,6 @@
                 "name": "DR",
                 "type": "Piercing",
                 "value": "5"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "name": "Bastion (level 17)",
@@ -4247,7 +4202,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:1e1192d3a79544d639843bcef2c31cd217baf35f84f077604b36ac78de80eaa2"
+        "affix_carrier_source": "partial:category:item:passive:a0859878ab3d3db7567a26aae306d591704b445db659677116ba94c0fd22a808"
     },
     {
         "affixes": [
@@ -4255,11 +4210,6 @@
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Bastion (level 18)",
@@ -4267,7 +4217,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:961de1aa9824da8ac1ad73b9954edf97055cfeed33e2a13c36b7a9059a4ec899"
+        "affix_carrier_source": "partial:category:item:passive:9feeefd6ce877f86f973967f77e3a8ff1640eba212f33327b0b660621ed581e8"
     },
     {
         "affixes": [
@@ -4275,11 +4225,6 @@
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "name": "Bastion (level 23)",
@@ -4287,7 +4232,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:fe9b364aeb1ad708df6530630990e2686f95ffe2fc0f6cc20268591a1773e6a6"
+        "affix_carrier_source": "partial:category:item:passive:b7aeb992c19079eb44dc972a7e26f3146dc674df87149081d92bbfe95cc9705c"
     },
     {
         "affixes": [
@@ -4295,11 +4240,6 @@
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "name": "Bastion (level 24)",
@@ -4307,7 +4247,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:cc61e3216f830960a09d10b762481de3e143e774f238541673c8e84e43f7edcf"
+        "affix_carrier_source": "partial:category:item:passive:e2c7ad467cb469c2fcd673a391789f50d0f2d38d24222a7f9c99be5e69b10af0"
     },
     {
         "affixes": [
@@ -4315,11 +4255,6 @@
                 "name": "DR",
                 "type": "Piercing",
                 "value": "15"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "name": "Bastion (level 25)",
@@ -4327,7 +4262,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:aac77099403eecfd9e985d49ee56962bf314d1ab4ab815b2a7bd3dc6aaba5657"
+        "affix_carrier_source": "partial:category:item:passive:7eafc3f841dbde79144e89e4b5fefae4cfc57e622798d4a5f1317e8a14f133b5"
     },
     {
         "affixes": [],
@@ -5205,11 +5140,6 @@
                 "name": "Unholy Blight clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Bete Noir",
@@ -5217,7 +5147,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 3"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 3",
+        "affix_carrier_source": "partial:item:passive:f72813ed3b186e7ec27d0a8a3929c1002755df2de1bb446f8e6a3499a25e2479"
     },
     {
         "affixes": [],
@@ -5973,11 +5904,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "12"
             }
         ],
         "name": "Blooming Gauntlets",
@@ -5985,7 +5911,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00f09ea6b69219152f22a98a1bc0fb2925e203690464a9ebee687521dd7a350c",
-        "affix_carrier_source": "partial:lines:8aab76b85d19f39687aac9d1f9f6fece27aeae7f0e213df375669af52d32a47f"
+        "affix_carrier_source": "partial:lines:a705f7ec6b75063055cd96163a3b05da54301b1c405c9339846d534dc206e3b5"
     },
     {
         "affixes": [],
@@ -7508,11 +7434,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
@@ -7524,7 +7445,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:2f043a4142b2a0b00966ead86f91cb120f8312e50e5a1485ccaf0ecb99bc9852"
+        "affix_carrier_source": "partial:lines:0ab669f7f17d8d90381a8f308780599ab10e9d187e873b085859ea1135df3768"
     },
     {
         "affixes": [],
@@ -14311,11 +14232,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "3"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
             }
         ],
         "name": "Death's Handiwork",
@@ -14324,7 +14240,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2110a7b131903b972c5ade2ed3cbed9e82d78f8ffaf7da323de1accec4eeb949",
-        "affix_carrier_source": "partial:item:passive:0739a8fccf15558efd76a8c2d8e00a7854b1b400891222af3940ce2738cce7c9"
+        "affix_carrier_source": "partial:item:passive:837b0202eb70d6c11cb14a13dee31679aaa2d4332b4466a5ef0dac047b4bdeae"
     },
     {
         "affixes": [
@@ -17069,11 +16985,6 @@
                 "value": 1
             },
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Spell: Summon Raptor",
                 "type": "Bool",
                 "value": 1
@@ -17085,7 +16996,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:ce8dde0b2f412f5439dbaa49dfe95aec8c4fe918d99e1ac04c65c84ba9cb2727"
+        "affix_carrier_source": "partial:item:activated:84bf353ce968c1fbf5b8ba59ca7ed37935507ff5afc11d9459c28b6679a54f61"
     },
     {
         "affixes": [],
@@ -19631,11 +19542,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -19646,7 +19552,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a4ce7710d572d96c62552d0f6b526a0953b3b81d8d26b3758c329a64dfeea16d",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:0165b215f855e182573db42ee8dcbcba83eaaea17477e7761ec317a7a4c97f7f"
     },
     {
         "affixes": [
@@ -20524,11 +20431,6 @@
                 "value": "6"
             },
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Absorb Enchantment Spells clicky",
                 "type": "Bool",
                 "value": 1
@@ -20537,7 +20439,8 @@
         "name": "Enhanced Phiarlan Veil Shield (angular)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:873451f163b28f3de4587893262186cc5a6d3601cb5e32187a5dc46f97c25fb2"
     },
     {
         "affixes": [
@@ -20545,11 +20448,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
             },
             {
                 "name": "Absorb Enchantment Spells clicky",
@@ -20560,7 +20458,8 @@
         "name": "Enhanced Phiarlan Veil Shield (round)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9737eb0c5c786272bc9d0dcaac4c371f349f087fe626714cbacb7d2beb71298c"
     },
     {
         "affixes": [],
@@ -21056,11 +20955,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "195"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "41"
             }
         ],
         "name": "Epic Blooming Gauntlets",
@@ -21068,7 +20962,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dff7aa6ad5c48c933a5a608c260069269876cb96a49ae4f783850ea360d0db57",
-        "affix_carrier_source": "partial:lines:cbe406b9f11e82a8ed494f5a4af648049ce3613d0651c0784a8ffc9e95657541"
+        "affix_carrier_source": "partial:lines:79ac1caa4c59457d631565d211661ef12e0b169af92519f95c0183738a41fc31"
     },
     {
         "affixes": [],
@@ -24337,11 +24231,6 @@
                 "value": 1
             },
             {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Litany of the Dead II - Ability Bonus",
                 "type": "Profane",
                 "value": "2"
@@ -24357,7 +24246,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "upgrade_host_source": "432be55d50e22dec839e574e913963a2a5fe0a8c333c2b58492008b4764a890f",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:f9287d015b3686d7713d4d7d90804d4e8ce1fea68a9289a582af3366c3f36cd2"
     },
     {
         "affixes": [],
@@ -28688,11 +28578,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
                 "name": "Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -28703,7 +28588,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2c540ae9b3d6330276ade60faf9ae91bd099a16c97dfd36da5e088e71896f61d",
-        "affix_carrier_source": "partial:lines:25f181a47f185fc20e6413fe55390ce8523f969e15b9f371f727eff68591be3c"
+        "affix_carrier_source": "partial:lines:a3b1cab62d3e0e02ed02efd18d863651c52a4504e06338b91584577222c7a6c3"
     },
     {
         "affixes": [
@@ -35252,11 +35137,6 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "50"
-            },
-            {
                 "name": "Lightning Guard",
                 "value": "7"
             }
@@ -35265,7 +35145,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5845a409505ccad2dbdb555fcd11eee73ac7e137de60fefb92448b069a0dfbfa"
+        "url_source": "wiki_receipt_path:5845a409505ccad2dbdb555fcd11eee73ac7e137de60fefb92448b069a0dfbfa",
+        "affix_carrier_source": "partial:item:passive:a983974c079c717f12156c14993e137575168b712b2ac42738af9d18a00a5803"
     },
     {
         "affixes": [],
@@ -35290,11 +35171,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
                 "name": "Hammerblock",
                 "type": "Untyped",
                 "value": "5"
@@ -35304,15 +35180,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:227407a9d0431b16b48626c8487278f83c3c8d535e3d20d287f42ad9e8abc0d2"
+        "url_source": "wiki_receipt_path:227407a9d0431b16b48626c8487278f83c3c8d535e3d20d287f42ad9e8abc0d2",
+        "affix_carrier_source": "partial:item:passive:400864bcf532322aaceb3abbc937b936c3b63d9b24b121c2d878f815a8770aed"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "120"
-            },
             {
                 "name": "Hammerblock",
                 "type": "Untyped",
@@ -35324,7 +35196,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9cc6f9fad0f745ffc526765e2b3d71f8a3bd8667edd85d990412ed4c1dde87a8"
+        "url_source": "wiki_socket_path:9cc6f9fad0f745ffc526765e2b3d71f8a3bd8667edd85d990412ed4c1dde87a8",
+        "affix_carrier_source": "partial:item:passive:3e77ce588af72927e0b884638fdb812f99368687debf6921a71811856f734bd4"
     },
     {
         "affixes": [],
@@ -35895,11 +35768,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
                 "name": "Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -35910,7 +35778,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ad0ada58da2b33297e484b69ee6454144124a77c2d771e23405ba75ceaf8f2f3",
-        "affix_carrier_source": "partial:lines:edd5a7a6302e84367240b0a76b948a9a63a558b68b96c0abbc71b5c957c48304"
+        "affix_carrier_source": "partial:lines:9c01ae68f94740a38b52956d95bc0d11df8b13d29c65c923c6b39d7e8e60a73f"
     },
     {
         "affixes": [],
@@ -44979,11 +44847,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "6"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
             }
         ],
         "name": "Legendary Death's Handiwork",
@@ -44992,7 +44855,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:49c52351764c8f0e3345133d48fd9ebe781ac99602778352e8d20fc5d6923d6f",
-        "affix_carrier_source": "partial:item:passive:a03825f8c5e096d80e7ab5c38d3d45af35b1c9c6d1dd7184b7f97a39d7bc191b"
+        "affix_carrier_source": "partial:item:passive:ce0cdb995e6958076292a66899ad1b00a909911655ebdbb5ed0348c8254e8292"
     },
     {
         "affixes": [],
@@ -47832,11 +47695,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
                 "name": "Legendary Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -47847,7 +47705,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:10d86a6a65bb1a902e107cc697ad3f8d5b39c0bf7e1f207597d8c3a6dfdc0d0a",
-        "affix_carrier_source": "partial:lines:939bc368cb6b45385fd8c4559aa9c0e1b332913562ee32960cfe4c173a29ca67"
+        "affix_carrier_source": "partial:lines:2229cab22d3c89076262eb224712d2c412032fd8ffeb954b20cc1e0d0039cc03"
     },
     {
         "affixes": [],
@@ -50974,11 +50832,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Legendary Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -50989,7 +50842,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0c0e3691829bb1c487063593e63ed31716ec5bae2d3bd5e69b0fd0921de96a47",
-        "affix_carrier_source": "partial:lines:1b38b7a96c91365838c528801cfa18561a4fd4acaadad9e09f996dca899cd8bf"
+        "affix_carrier_source": "partial:lines:300cd5714802a0df40aed8616d9e63699d45e640f00b46f26adee6011787cc8d"
     },
     {
         "affixes": [
@@ -54145,11 +53998,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "15"
@@ -54160,7 +54008,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:393ba498f223e174149f1fa78df185a8cf703e124697851eaf8e54429b7296a5",
-        "affix_carrier_source": "partial:lines:a3c6e5098753222a9f726acdb5994f9a2dedc1e24613aa0ea0b989991d119d82"
+        "affix_carrier_source": "partial:lines:3ef68e1353e26702451c68c4cccace43626b69e942707d8b821abf1b7f181924"
     },
     {
         "affixes": [],
@@ -59665,11 +59513,6 @@
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "57"
             }
         ],
         "name": "Legendary The Baron's Bandolier",
@@ -59678,7 +59521,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:03b6c881db2e6d610f39ccf7405ce859c85c3d0346d441d650c965c871a3282b",
-        "waist_prefix_source": "2202f20936eddb3460e337c8c0cb4267f12813ff3fd14ab2e9985bbb5f64e03c"
+        "waist_prefix_source": "2202f20936eddb3460e337c8c0cb4267f12813ff3fd14ab2e9985bbb5f64e03c",
+        "affix_carrier_source": "partial:item:passive:8126b3e55fb7e19df9cbe63b51c0267f8dbddef704af5c32e92652a02e31e87b"
     },
     {
         "affixes": [],
@@ -59692,11 +59536,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Bloodrage",
                 "type": "Bool",
@@ -59713,7 +59552,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:adb93e24c7333e359ec4906d6e9d648a6a10e072683f253cf67f9b047fdafe2f"
     },
     {
         "affixes": [],
@@ -59728,11 +59568,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "33"
-            },
-            {
                 "name": "Improved Cold Augmentation",
                 "value": "9"
             }
@@ -59742,7 +59577,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:b869e35f14d366a0ceb15e02d841f61933f7ac8f5595ca400c5318c0a2bc2747"
+        "affix_carrier_source": "partial:lines:6647e59a808fbf1d35889440dc26e89c13ff818a0f1a267c4677ff754656b768"
     },
     {
         "affixes": [
@@ -62249,11 +62084,6 @@
                 "value": "1"
             },
             {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Litany of the Dead - Combat Bonus",
                 "type": "Profane",
                 "value": "1"
@@ -62264,7 +62094,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:935dccc381917f446cb4e547e61d0026a47ff530b07bad2584c01fa055904198",
         "fixed_raid_source": "4e08279f7664bc3a680afbe6399c82ddc8065de33aca38e935d9f0ef661e6ffe",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:a7a62e920a0b4b9efd25fcddab879e149bc5563884ff0231ecab717ace476a7f"
     },
     {
         "affixes": [],
@@ -62853,11 +62684,6 @@
                 "name": "Vermin Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Lynnabel's Bug Killer (level 10)",
@@ -62865,7 +62691,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:dc4047a8a1837f957e28f566e9bc5da3d71834a337eb9af9eecc761d45659cce",
-        "affix_carrier_source": "partial:category:0:0:d6c14ae028b0ad952519f8131a4a3b79d53750505388f9ec0fe448ad02ffae06"
+        "affix_carrier_source": "partial:category:item:passive:589ccd66ea20511e92d7ecf4dd6703921d39be7c7db2af277275007389ec77bc"
     },
     {
         "affixes": [
@@ -62886,11 +62712,6 @@
             },
             {
                 "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
                 "type": "Bool",
                 "value": 1
             }
@@ -62900,7 +62721,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b05c9ce3f38a84e9266b4c7b1911229bab8dbfa92c08ade909d86989f33bae0b",
-        "affix_carrier_source": "partial:category:0:0:dac6a4720a2f49b76003f5a8ded54cb10b319acb7496314e43ed43e6824566d2"
+        "affix_carrier_source": "partial:category:item:passive:fcfa7fee0fe5cb3b5872181e0f08ce4dd1b0b3a57ff9e944bea461c841ef48b1"
     },
     {
         "affixes": [
@@ -62921,11 +62742,6 @@
             },
             {
                 "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
                 "type": "Bool",
                 "value": 1
             }
@@ -62935,7 +62751,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:80a1a2446967a0c35ad1afde308fc3c5daf8e5c62db3f3630deb39f32a98094b",
-        "affix_carrier_source": "partial:category:0:0:a4bc3205ef56b871cf1617590e6cc66f852a93969410fe8992e195c49ff8f31e"
+        "affix_carrier_source": "partial:category:item:passive:aef74e6f5f9bd08702b94e48f02da589f2c68bfb08464c32b6c27ddb01168936"
     },
     {
         "affixes": [
@@ -62956,11 +62772,6 @@
             },
             {
                 "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
                 "type": "Bool",
                 "value": 1
             }
@@ -62970,7 +62781,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3c121ab91f374bf3a9b6d50cff3d0fe50c7a9a5f5a3b80a635b7bee24b31b8dc",
-        "affix_carrier_source": "partial:category:0:0:8695173002d4b183323ab7aa98d9e9535702caff1fa06d290f2fa8d284193df6"
+        "affix_carrier_source": "partial:category:item:passive:6bf6a9b557d1fa729937c4a168aa490e2faf7733fef36f6f32693b140219c94e"
     },
     {
         "affixes": [
@@ -62991,11 +62802,6 @@
             },
             {
                 "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
                 "type": "Bool",
                 "value": 1
             }
@@ -63005,7 +62811,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2f0f0efca8083f0b4689ad924a8591507f8e4f6a1c6f4a8c1aa4ca25ed88ccb4",
-        "affix_carrier_source": "partial:category:0:0:63af4af63144b623384062f7edff6a88b1d269aadf494978dcb13be3b0ea3939"
+        "affix_carrier_source": "partial:category:item:passive:89fb86ce278b3610fc2661acf1e5d8ab0a5d29683b522332495023c089c1263c"
     },
     {
         "affixes": [
@@ -63028,11 +62834,6 @@
                 "name": "Vermin Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Lynnabel's Bug Killer (level 5)",
@@ -63040,7 +62841,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b476ba71b0ed94362a295cf654de4b72e0998dd53e0e8fa97220653d7f8dc5f4",
-        "affix_carrier_source": "partial:category:0:0:9611d589183bdd6cda3052db9608d8fd7959dc13067a3b41046ee540ad86e5bb"
+        "affix_carrier_source": "partial:category:item:passive:febc7345baeada0064480731194b2c634b362e914d8661f01c3f977e1962ba39"
     },
     {
         "affixes": [],
@@ -78351,11 +78152,6 @@
                 "name": "Shield of Lesser Sunburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
             }
         ],
         "crafting": [
@@ -78366,7 +78162,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:57e4a500117166004304935ac4bd62f85489ced505b89346e5b2f3a40f8d9cf8"
     },
     {
         "affixes": [
@@ -78374,11 +78171,6 @@
                 "name": "Shield of Lesser Sunburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
             }
         ],
         "crafting": [
@@ -78389,7 +78181,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:05232b4032726c46ead4297d7a6aa6323addc36dcd2a769d1cc10a7b8d7196ab"
     },
     {
         "affixes": [
@@ -78397,11 +78190,6 @@
                 "name": "Shield of Lesser Sunburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
             }
         ],
         "crafting": [
@@ -78412,7 +78200,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0ca67fa330d422a1a5ffca14705be33d2f341fa8a74d936d6c4c33b676c408b6"
     },
     {
         "affixes": [
@@ -78420,11 +78209,6 @@
                 "name": "Shield of Greater Sunburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
             }
         ],
         "crafting": [
@@ -78435,7 +78219,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5b18ba7a945fe70690aed85c085bb76f38ecd7f8c98713a5367ab88f84720a34"
     },
     {
         "affixes": [
@@ -78443,11 +78228,6 @@
                 "name": "Shield of Greater Sunburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+7"
             }
         ],
         "crafting": [
@@ -78458,7 +78238,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ad1753e87a6564c3592a57f899e8fe90019370d84895239a16205a4105ca4399"
     },
     {
         "affixes": [
@@ -78466,11 +78247,6 @@
                 "name": "Shield of Greater Sunburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+8"
             }
         ],
         "crafting": [
@@ -78481,7 +78257,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:59880fbcb72a06a4354eebc60c962ba2b7411b99b51d679e4d58765ab6e65959"
     },
     {
         "affixes": [
@@ -84012,11 +83789,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Sustaining Symbiont",
@@ -84024,7 +83796,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:0f0676dbd82ec1bbca752c8f0213ec4f065188847e1d75e5b21c49f25a26c9d1"
+        "affix_carrier_source": "partial:item:passive:a4883d36f2ab62e8d16bd78649ddbaf039d7f1b2f58c0f399e6a2a1276e972aa"
     },
     {
         "affixes": [
@@ -85158,11 +84930,6 @@
     {
         "affixes": [
             {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "A Mysterious Effect",
                 "type": "Bool",
                 "value": 1
@@ -85171,7 +84938,8 @@
         "name": "Tainted Helm of Mystery",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e5d90f45565454061d4fe322d4195d7e6eabe46f6bbc88dbc40976e66a23a708"
+        "url_source": "wiki_receipt_path:e5d90f45565454061d4fe322d4195d7e6eabe46f6bbc88dbc40976e66a23a708",
+        "affix_carrier_source": "partial:item:passive:cf3749c7f58d26320dfffd94b7b0960dd2905be9fa93db3d5649b70ef4709c2c"
     },
     {
         "affixes": [],
@@ -85852,11 +85620,6 @@
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "18"
             }
         ],
         "name": "The Baron's Bandolier",
@@ -85865,7 +85628,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a8e65a4cfc9e17c6cfbebf7f9858a446ec9e920e7ad257f279918c645f1bed7b",
-        "waist_prefix_source": "d360025d5fda62764ca5b36a8b3efc4b1cd9826bac4eadb8ec9c7c2c42ba7413"
+        "waist_prefix_source": "d360025d5fda62764ca5b36a8b3efc4b1cd9826bac4eadb8ec9c7c2c42ba7413",
+        "affix_carrier_source": "partial:item:passive:e0128bb4591916ba01709d4ffc80b2840027a48c167ef154c179a69547e64791"
     },
     {
         "affixes": [],
@@ -85953,11 +85717,6 @@
     {
         "affixes": [
             {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
@@ -85973,7 +85732,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fe682918b41ecf85d4050568d27c51c0e82ecd0c8632d73fc90eb6c12c2f33cb"
     },
     {
         "affixes": [],
@@ -86316,11 +86076,6 @@
     {
         "affixes": [
             {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Darkwood",
                 "type": "Bool",
                 "value": 1
@@ -86331,7 +86086,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:5df066f7f9ae09a159ae793b9379001cf15ae23dd26d62bfdf96fb5f69256557"
+        "affix_carrier_source": "partial:category:item:passive:75affa3cf68dfdf861fce79c5bf8ee766e9f7a008102ad4b25cf4ea9062277c8"
     },
     {
         "affixes": [],
@@ -89727,11 +89482,6 @@
     {
         "affixes": [
             {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
@@ -89742,7 +89492,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:d59f720bba59f4a7f6d7379738ad1500e11c26e4d0a428bb6af7b9dd56a04486"
+        "affix_carrier_source": "partial:category:item:passive:8868b087e87bc43f3a960bc2d7c3a3c8d1064e577a6a1d8005ec52a33e0ec47c"
     },
     {
         "affixes": [],
@@ -90354,28 +90104,19 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Trapsmith's Crossbow (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5a1831901d35f527920d27023db1d29a8150469b7992ba9effe6e32474e77151"
     },
     {
         "affixes": [
             {
                 "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
                 "type": "Bool",
                 "value": 1
             }
@@ -90384,17 +90125,13 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:59c83b2bd94bb7641a6ab5e0763ee0dd99d794db77d6ddfa2d1af4ea10fe4d67"
     },
     {
         "affixes": [
             {
                 "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
                 "type": "Bool",
                 "value": 1
             }
@@ -90403,17 +90140,13 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:2e4cdb3950427c57beccec31697cbe6445195cb83de49548c915129f660a80b9"
     },
     {
         "affixes": [
             {
                 "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
                 "type": "Bool",
                 "value": 1
             }
@@ -90422,17 +90155,13 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9dcc53593f8cb5cdd771bb89f0297dfcd6c1a7b9c6606558912fc1935c1a9a18"
     },
     {
         "affixes": [
             {
                 "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
                 "type": "Bool",
                 "value": 1
             }
@@ -90441,17 +90170,13 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4435d235cead8f7d92c4fe9ba7f3dfdf1442dddb209b4b8ce5ba49e5bedd7868"
     },
     {
         "affixes": [
             {
                 "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
                 "type": "Bool",
                 "value": 1
             }
@@ -90460,7 +90185,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c09fafa2b8357bc1a4fc0f35559c407f8a5fe0696131400cf0559c02ca89e827"
     },
     {
         "affixes": [],

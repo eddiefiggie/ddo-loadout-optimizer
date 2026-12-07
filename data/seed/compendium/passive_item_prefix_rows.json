@@ -293,6 +293,11 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          1
+        ],
+        [
           1,
           1,
           2
@@ -336,6 +341,11 @@
         "False Life +50"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
         [
           1,
           1,
@@ -2372,13 +2382,19 @@
       "lines": [
         "Greater False Life",
         "Suppress Madness",
-        "Exceptional Constitution +1"
+        "Exceptional Constitution +1",
+        "Exceptional Fortification (+10%)"
       ],
       "coordinates": [
         [
           2,
           0,
           1
+        ],
+        [
+          3,
+          1,
+          2
         ]
       ],
       "effect_revision": 718160
@@ -16431,6 +16447,979 @@
           1
         ]
       ]
+    },
+    "Enhanced Phiarlan Veil Shield (angular)": {
+      "name": "Enhanced Phiarlan Veil Shield (angular)",
+      "url": "/page/Item:Enhanced_Phiarlan_Veil_Shield_(angular)",
+      "ml": 4,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 675788,
+      "lines": [
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 6
+    },
+    "Enhanced Phiarlan Veil Shield (round)": {
+      "name": "Enhanced Phiarlan Veil Shield (round)",
+      "url": "/page/Item:Enhanced_Phiarlan_Veil_Shield_(round)",
+      "ml": 4,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 675793,
+      "lines": [
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 6
+    },
+    "Shield of Morning (level 17)": {
+      "name": "Shield of Morning (level 17)",
+      "url": "/page/Item:Shield_of_Morning_(level_17)",
+      "ml": 17,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649744,
+      "lines": [
+        "Shield of Lesser Sunburst",
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 8
+    },
+    "Shield of Morning (level 18)": {
+      "name": "Shield of Morning (level 18)",
+      "url": "/page/Item:Shield_of_Morning_(level_18)",
+      "ml": 18,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649742,
+      "lines": [
+        "Shield of Lesser Sunburst",
+        "+4 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 9
+    },
+    "Shield of Morning (level 19)": {
+      "name": "Shield of Morning (level 19)",
+      "url": "/page/Item:Shield_of_Morning_(level_19)",
+      "ml": 19,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649753,
+      "lines": [
+        "Shield of Lesser Sunburst",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 10
+    },
+    "Shield of Morning (level 26)": {
+      "name": "Shield of Morning (level 26)",
+      "url": "/page/Item:Shield_of_Morning_(level_26)",
+      "ml": 26,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649754,
+      "lines": [
+        "Shield of Greater Sunburst",
+        "+6 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 11
+    },
+    "Shield of Morning (level 27)": {
+      "name": "Shield of Morning (level 27)",
+      "url": "/page/Item:Shield_of_Morning_(level_27)",
+      "ml": 27,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649756,
+      "lines": [
+        "Shield of Greater Sunburst",
+        "+7 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 12
+    },
+    "Shield of Morning (level 28)": {
+      "name": "Shield of Morning (level 28)",
+      "url": "/page/Item:Shield_of_Morning_(level_28)",
+      "ml": 28,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649757,
+      "lines": [
+        "Shield of Greater Sunburst",
+        "+8 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 13
+    },
+    "+1 Starter Great Axe": {
+      "name": "+1 Starter Great Axe",
+      "url": "/page/Item:%2B1_Starter_Great_Axe",
+      "ml": 2,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 627665,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "+1 Starter Greatsword": {
+      "name": "+1 Starter Greatsword",
+      "url": "/page/Item:%2B1_Starter_Greatsword",
+      "ml": 2,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "item_revision": 627666,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671062
+    },
+    "+1 Starter Handwraps": {
+      "name": "+1 Starter Handwraps",
+      "url": "/page/Item:%2B1_Starter_Handwraps",
+      "ml": 2,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672410,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "+1 Starter Kama": {
+      "name": "+1 Starter Kama",
+      "url": "/page/Item:%2B1_Starter_Kama",
+      "ml": 2,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672436,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "+1 Starter Rapier": {
+      "name": "+1 Starter Rapier",
+      "url": "/page/Item:%2B1_Starter_Rapier",
+      "ml": 2,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "item_revision": 672635,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670919
+    },
+    "+1 Starter Scimitar": {
+      "name": "+1 Starter Scimitar",
+      "url": "/page/Item:%2B1_Starter_Scimitar",
+      "ml": 2,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 672713,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671063
+    },
+    "+1 Starter Shortsword": {
+      "name": "+1 Starter Shortsword",
+      "url": "/page/Item:%2B1_Starter_Shortsword",
+      "ml": 2,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 672812,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "Tiefling Assassin's Blade": {
+      "name": "Tiefling Assassin's Blade",
+      "url": "/page/Item:Tiefling_Assassin%27s_Blade",
+      "ml": 4,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 678012,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "The Darkwood Skull": {
+      "name": "The Darkwood Skull",
+      "url": "/page/Item:The_Darkwood_Skull",
+      "ml": 4,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 716593,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 12,
+      "category_revision": 326878
+    },
+    "Tainted Helm of Mystery": {
+      "name": "Tainted Helm of Mystery",
+      "url": "/page/Item:Tainted_Helm_of_Mystery",
+      "ml": 5,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 635245,
+      "lines": [
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary The Blood of Demons": {
+      "name": "Legendary The Blood of Demons",
+      "url": "/page/Item:Legendary_The_Blood_of_Demons",
+      "ml": 35,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 699724,
+      "lines": [
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Blood of Demons": {
+      "name": "The Blood of Demons",
+      "url": "/page/Item:The_Blood_of_Demons",
+      "ml": 11,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 699723,
+      "lines": [
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Litany of the Dead": {
+      "name": "Epic Litany of the Dead",
+      "url": "/page/Item:Epic_Litany_of_the_Dead",
+      "ml": 26,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 684826,
+      "lines": [
+        "Turn the Page — 5 Charges",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Litany of the Dead": {
+      "name": "Litany of the Dead",
+      "url": "/page/Item:Litany_of_the_Dead",
+      "ml": 13,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 633265,
+      "lines": [
+        "Turn the Page — 3 Charges",
+        "Litany of the Dead - Ability Bonus",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    "Bete Noir": {
+      "name": "Bete Noir",
+      "url": "/page/Item:Bete_Noir",
+      "ml": 11,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 628559,
+      "lines": [
+        "Unholy Blight — 3 Charges",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Guardian's Girdle (level 26)": {
+      "name": "Guardian's Girdle (level 26)",
+      "url": "/page/Item:Guardian%27s_Girdle_(level_26)",
+      "ml": 26,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 649947,
+      "lines": [
+        "Hit Points +50"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary The Baron's Bandolier": {
+      "name": "Legendary The Baron's Bandolier",
+      "url": "/page/Item:Legendary_The_Baron%27s_Bandolier",
+      "ml": 34,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 685437,
+      "lines": [
+        "Enhanced Bloodrage",
+        "False Life +57"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "The Baron's Bandolier": {
+      "name": "The Baron's Bandolier",
+      "url": "/page/Item:The_Baron%27s_Bandolier",
+      "ml": 8,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 685541,
+      "lines": [
+        "Blood Rage",
+        "False Life +18"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Guardian's Helmet (level 19)": {
+      "name": "Guardian's Helmet (level 19)",
+      "url": "/page/Item:Guardian%27s_Helmet_(level_19)",
+      "ml": 19,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 649921,
+      "lines": [
+        "Fortification +100%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Guardian's Helmet (level 27)": {
+      "name": "Guardian's Helmet (level 27)",
+      "url": "/page/Item:Guardian%27s_Helmet_(level_27)",
+      "ml": 27,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 649924,
+      "lines": [
+        "Fortification +120%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Electric Haze": {
+      "name": "Electric Haze",
+      "url": "/page/Item:Electric_Haze",
+      "ml": 13,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 629717,
+      "lines": [
+        "Fortification +100%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 14)": {
+      "name": "Trapsmith's Crossbow (level 14)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_14)",
+      "ml": 14,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666384,
+      "lines": [
+        "Poison IV",
+        "Doubleshot 5%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 15)": {
+      "name": "Trapsmith's Crossbow (level 15)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_15)",
+      "ml": 15,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666386,
+      "lines": [
+        "Poison V",
+        "Doubleshot 5%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 16)": {
+      "name": "Trapsmith's Crossbow (level 16)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_16)",
+      "ml": 16,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666391,
+      "lines": [
+        "Poison V",
+        "Doubleshot 6%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 25)": {
+      "name": "Trapsmith's Crossbow (level 25)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_25)",
+      "ml": 25,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666402,
+      "lines": [
+        "Poison VII",
+        "Doubleshot 8%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 26)": {
+      "name": "Trapsmith's Crossbow (level 26)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_26)",
+      "ml": 26,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666403,
+      "lines": [
+        "Poison VIII",
+        "Doubleshot 8%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 27)": {
+      "name": "Trapsmith's Crossbow (level 27)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_27)",
+      "ml": 27,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666404,
+      "lines": [
+        "Poison VIII",
+        "Doubleshot 9%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bastion (level 16)": {
+      "name": "Bastion (level 16)",
+      "url": "/page/Item:Bastion_(level_16)",
+      "ml": 16,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648860,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 5/Piercing",
+        "Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 14,
+      "category_revision": 326878
+    },
+    "Bastion (level 17)": {
+      "name": "Bastion (level 17)",
+      "url": "/page/Item:Bastion_(level_17)",
+      "ml": 17,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648863,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 5/Piercing",
+        "Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 15,
+      "category_revision": 326878
+    },
+    "Bastion (level 18)": {
+      "name": "Bastion (level 18)",
+      "url": "/page/Item:Bastion_(level_18)",
+      "ml": 18,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648865,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 10/Piercing",
+        "Sheltering +6"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 15,
+      "category_revision": 326878
+    },
+    "Bastion (level 23)": {
+      "name": "Bastion (level 23)",
+      "url": "/page/Item:Bastion_(level_23)",
+      "ml": 23,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648867,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 10/Piercing",
+        "Sheltering +9"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 18,
+      "category_revision": 326878
+    },
+    "Bastion (level 24)": {
+      "name": "Bastion (level 24)",
+      "url": "/page/Item:Bastion_(level_24)",
+      "ml": 24,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648895,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +20%",
+        "DR 10/Piercing",
+        "Sheltering +9"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 19,
+      "category_revision": 326878
+    },
+    "Bastion (level 25)": {
+      "name": "Bastion (level 25)",
+      "url": "/page/Item:Bastion_(level_25)",
+      "ml": 25,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648892,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +20%",
+        "DR 15/Piercing",
+        "Sheltering +12"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 19,
+      "category_revision": 326878
+    },
+    "Lynnabel's Bug Killer (level 10)": {
+      "name": "Lynnabel's Bug Killer (level 10)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_10)",
+      "ml": 10,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667654,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Vermin Bane 3",
+        "Vermin Bane 3",
+        "Vermin Bane 3",
+        "Vermin Bane 3",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 15)": {
+      "name": "Lynnabel's Bug Killer (level 15)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_15)",
+      "ml": 15,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667663,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 20)": {
+      "name": "Lynnabel's Bug Killer (level 20)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_20)",
+      "ml": 20,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667669,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 25)": {
+      "name": "Lynnabel's Bug Killer (level 25)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_25)",
+      "ml": 25,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667675,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Vermin Bane 5",
+        "Vermin Bane 5",
+        "Vermin Bane 5",
+        "Vermin Bane 5",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 30)": {
+      "name": "Lynnabel's Bug Killer (level 30)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_30)",
+      "ml": 30,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667687,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Vermin Bane 6",
+        "Vermin Bane 6",
+        "Vermin Bane 6",
+        "Vermin Bane 6",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 5)": {
+      "name": "Lynnabel's Bug Killer (level 5)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_5)",
+      "ml": 5,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667648,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Vermin Bane 2",
+        "Vermin Bane 2",
+        "Vermin Bane 2",
+        "Vermin Bane 2",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
     }
   }
 }

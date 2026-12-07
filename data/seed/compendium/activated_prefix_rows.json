@@ -436,7 +436,8 @@
         "Summon Legendary Dinosaur — 1 Charges (Recharged/Day:1)",
         "Constitution +14",
         "Sheltering +37",
-        "Deception +12"
+        "Deception +12",
+        "Speed +30%"
       ],
       "coordinates": [
         [
@@ -453,6 +454,11 @@
           3,
           2,
           3
+        ],
+        [
+          4,
+          3,
+          4
         ]
       ]
     },
