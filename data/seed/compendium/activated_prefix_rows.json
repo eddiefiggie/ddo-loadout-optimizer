@@ -620,6 +620,11 @@
           1
         ],
         [
+          2,
+          1,
+          2
+        ],
+        [
           3,
           2,
           3
@@ -1803,6 +1808,11 @@
           2
         ],
         [
+          3,
+          2,
+          3
+        ],
+        [
           4,
           3,
           4
@@ -2159,9 +2169,15 @@
         "+15 Orb Bonus",
         "Intelligence +13",
         "Insightful Spell Lore V",
-        "Spellcraft +20"
+        "Spellcraft +20",
+        "Taint of Evil"
       ],
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
         [
           2,
           1,
@@ -2173,9 +2189,19 @@
           3
         ],
         [
+          4,
+          3,
+          4
+        ],
+        [
           5,
           4,
           5
+        ],
+        [
+          6,
+          5,
+          6
         ]
       ]
     },
@@ -2701,6 +2727,11 @@
           2,
           0,
           1
+        ],
+        [
+          3,
+          1,
+          2
         ],
         [
           4,
@@ -3364,6 +3395,264 @@
           1,
           0,
           1
+        ]
+      ]
+    },
+    "Shadowscale Outfit": {
+      "name": "Shadowscale Outfit",
+      "url": "/page/Item:Shadowscale_Outfit",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708532,
+      "source_kind": "individual item",
+      "activation": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+      "caster_level": 30,
+      "body_ac": 11,
+      "lines": [
+        "Shadow Phase — 3 Charges (Recharged/Day:3)",
+        "Armor Bonus +10",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ]
+    },
+    "Shadowscale Robe": {
+      "name": "Shadowscale Robe",
+      "url": "/page/Item:Shadowscale_Robe",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708683,
+      "source_kind": "individual item",
+      "activation": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+      "caster_level": 30,
+      "body_ac": 11,
+      "lines": [
+        "Shadow Phase — 3 Charges (Recharged/Day:3)",
+        "Armor Bonus +10",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ]
+    },
+    "Shadow Dragonscale Armor": {
+      "name": "Shadow Dragonscale Armor",
+      "url": "/page/Item:Shadow_Dragonscale_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708496,
+      "source_kind": "individual item",
+      "activation": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+      "caster_level": 30,
+      "body_ac": 30,
+      "lines": [
+        "Shadow Phase — 3 Charges (Recharged/Day:3)",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Shadow Dragonhide Armor": {
+      "name": "Shadow Dragonhide Armor",
+      "url": "/page/Item:Shadow_Dragonhide_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708602,
+      "source_kind": "individual item",
+      "activation": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+      "caster_level": 30,
+      "body_ac": 21,
+      "lines": [
+        "Shadow Phase — 3 Charges (Recharged/Day:3)",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Shadow Dragonplate Armor": {
+      "name": "Shadow Dragonplate Armor",
+      "url": "/page/Item:Shadow_Dragonplate_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "item_revision": 708437,
+      "source_kind": "individual item",
+      "activation": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+      "caster_level": 30,
+      "body_ac": 36,
+      "lines": [
+        "Shadow Phase — 3 Charges (Recharged/Day:3)",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Shadowscale Docent": {
+      "name": "Shadowscale Docent",
+      "url": "/page/Item:Shadowscale_Docent",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 687524,
+      "source_kind": "individual item",
+      "activation": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+      "caster_level": 30,
+      "body_ac": [
+        25,
+        13,
+        5
+      ],
+      "lines": [
+        "Shadow Phase — 3 Charges (Recharged/Day:3)",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
         ]
       ]
     }

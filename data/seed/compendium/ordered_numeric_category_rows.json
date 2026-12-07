@@ -3254,10 +3254,12 @@
       ],
       "positions": [
         0,
+        1,
         2
       ],
       "printed_positions": [
         3,
+        4,
         5
       ]
     },
@@ -4237,11 +4239,16 @@
         "Intelligence +4",
         "Illusory Death 1",
         "Insightful Nullification +29",
-        "Insightful Impulse +29"
+        "Insightful Impulse +29",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
         1,
-        2
+        2,
+        3,
+        4,
+        5
       ]
     },
     "Resplendant Fury": {
@@ -4282,7 +4289,15 @@
         "Insightful Void Lore +9%"
       ],
       "positions": [
-        1
+        0,
+        1,
+        2,
+        3
+      ],
+      "printed_choices": [
+        "Insightful Charisma +3",
+        "Insightful Intelligence +3",
+        "Insightful Wisdom +3"
       ]
     },
     "The Mistfallen": {
@@ -4435,11 +4450,16 @@
         "Intelligence +13",
         "Illusory Death 3",
         "Insightful Nullification +71",
-        "Insightful Impulse +71"
+        "Insightful Impulse +71",
+        "Taint of Evil"
       ],
       "positions": [
+        0,
         1,
-        2
+        2,
+        3,
+        4,
+        5
       ]
     },
     "Legendary Resplendant Fury": {
@@ -4480,7 +4500,15 @@
         "Insightful Void Lore +13%"
       ],
       "positions": [
-        1
+        0,
+        1,
+        2,
+        3
+      ],
+      "printed_choices": [
+        "Insightful Intelligence +6",
+        "Insightful Wisdom +6",
+        "Insightful Charisma +6"
       ]
     },
     "The Legendary Mistfallen": {

@@ -149,6 +149,16 @@ def generate_registries(items=None, crafting=None, sets=None):
         # after the source of the three-piece definition moves to the Wiki.
         from src.set_catalog import load_wiki_definitions
         definitions = load_wiki_definitions()
+        # Retain the exact inventory labels from the two migrated shield tiers.
+        # Artifact Shield describes the gated flat AC grant in the source inventory.
+        from src.set_catalog import catalog_from_raw
+        wiki_catalog = catalog_from_raw({})
+        for name in ("Epic Siren's Ward", "Legendary Siren's Ward"):
+            entry = wiki_catalog[name]
+            for clause in entry["set_bonus"]["piece_bonuses"]["2 Pieces"].split("; "):
+                if clause.endswith(" bonus to all Saving Throws"):
+                    names.add("all Saving Throws")
+            types.update(flag["affix"]["type"] for flag in entry["flagged"])
         # The conditional Mountainskin flag is part of the legacy name inventory.
         for set_name in ("Mountainskin", "Henshin Mystic"):
             names.update(effect["text"] for effect in definitions[set_name]["non_scoring_effects"])

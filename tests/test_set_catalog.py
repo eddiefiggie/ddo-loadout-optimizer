@@ -259,3 +259,19 @@ def test_henshin_two_piece_damage_remains_a_non_scoring_flag():
     assert flags == [(2, {"type": "Bool", "value": 1, "name":
                           "1d6 Fire Damage per Attack, extra damage is also applied to glancing blows"})]
     assert "Henshin Mystic" not in SC.load_raw()
+
+
+def test_red_fens_conditional_tiers_use_verified_member_receipts_without_planner():
+    wiki = SC.load_wiki_definitions()
+    catalog = SC.catalog_from_raw({})
+    for name, revisions in {
+        "Epic Siren's Ward": (667962, 630430), "Legendary Siren's Ward": (632938, 632939),
+        "Epic Vulkoor's Cunning": (630256, 630327), "Legendary Vulkoor's Cunning": (632637, 632764),
+    }.items():
+        assert name not in SC.load_raw()
+        assert wiki[name]["wiki_url"].endswith("oldid=739434")
+        assert all(str(rev) in wiki[name]["source"] for rev in revisions)
+        entry = catalog[name]
+        assert list(entry["set_bonus"]["piece_bonuses"]) == ["2 Pieces"]
+        assert [flag["threshold"] for flag in entry["flagged"]] == [2]
+        assert SC.catalog_from_raw({name: [{"threshold": 1, "affixes": []}]})[name] == entry

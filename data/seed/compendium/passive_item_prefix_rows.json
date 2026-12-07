@@ -13,9 +13,16 @@
         "Competence Healing Amplification +53",
         "Repair Amplification +53",
         "Profane Negative Amplification +53",
-        "Constitution +13"
+        "Constitution +13",
+        "Energy Siphon X",
+        "Ghostly"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
         [
           2,
           1,
@@ -35,8 +42,19 @@
           5,
           4,
           5
+        ],
+        [
+          6,
+          5,
+          6
+        ],
+        [
+          7,
+          6,
+          7
         ]
-      ]
+      ],
+      "shield_bonus": "+0"
     },
     "Gauntlets of the Arcane Soldier": {
       "name": "Gauntlets of the Arcane Soldier",
@@ -838,13 +856,20 @@
       "type": "Neck items",
       "item_revision": 700046,
       "lines": [
-        "Quality Accuracy +5"
+        "Quality Accuracy +5",
+        "Enhanced Bloodrage",
+        "Incite +140%"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
         ]
       ]
     },
@@ -2171,13 +2196,26 @@
       "type": "Orbs",
       "item_revision": 700643,
       "lines": [
-        "+3 Orb Bonus"
+        "+3 Orb Bonus",
+        "Elemental Absorption +10%",
+        "Insightful Spell Lore II",
+        "Energy Siphon IV"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
         ]
       ],
       "shield_bonus": "+0"
@@ -2190,13 +2228,26 @@
       "type": "Orbs",
       "item_revision": 700642,
       "lines": [
-        "+10 Orb Bonus"
+        "+10 Orb Bonus",
+        "Elemental Absorption +20%",
+        "Insightful Spell Lore V",
+        "Energy Siphon XII"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
         ]
       ],
       "shield_bonus": "+0"
@@ -2513,6 +2564,11 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
           2,
           1,
           2
@@ -2550,6 +2606,11 @@
         "Profane Lifeforce +44"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
         [
           2,
           1,
@@ -5397,22 +5458,29 @@
       "name": "Ultimatum",
       "url": "/page/Item:Ultimatum",
       "ml": 26,
-      "type": "Tower shields",
       "slot": "Offhand",
+      "type": "Tower shields",
       "item_revision": 713836,
       "category_revision": 326878,
+      "shield_bonus": 25,
       "lines": [
         "+13 Enhancement Bonus",
-        "Physical Sheltering +33"
+        "Physical Sheltering +33",
+        "Improved Bashing X",
+        "Holy 6"
       ],
       "coordinates": [
         [
           1,
           1,
           1
+        ],
+        [
+          3,
+          2,
+          3
         ]
-      ],
-      "shield_bonus": 25
+      ]
     },
     "Kobold Admiral's Tiller": {
       "name": "Kobold Admiral's Tiller",
@@ -7136,14 +7204,41 @@
       "slot": "Weapon",
       "type": "Great Clubs",
       "item_revision": 693680,
+      "damage_bonus": 5,
       "lines": [
-        "Spellcasting Implement +15"
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Metalline",
+        "Shrieking",
+        "Thunderclap",
+        "Resonance +84",
+        "Spell Penetration II"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
         ]
       ]
     },
@@ -7226,14 +7321,35 @@
       "slot": "Offhand",
       "type": "Orbs",
       "item_revision": 631504,
+      "shield_bonus": "+0",
       "lines": [
-        "Spellcasting Implement +29"
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Sounding",
+        "Good Luck +5",
+        "Insightful Resonance +77",
+        "Quality Resonance +38"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          3
         ]
       ]
     },
@@ -7384,9 +7500,15 @@
         "Roc's Strength — 3 Charges",
         "Feather Falling",
         "Strength +6",
-        "Insightful Strength +2"
+        "Insightful Strength +2",
+        "Speed +21%"
       ],
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
         [
           2,
           1,
@@ -7396,6 +7518,11 @@
           3,
           2,
           3
+        ],
+        [
+          4,
+          3,
+          4
         ]
       ]
     },
@@ -7410,9 +7537,15 @@
         "Roc's Strength — 5 Charges",
         "Feather Falling",
         "Strength +13",
-        "Insightful Strength +6"
+        "Insightful Strength +6",
+        "Speed +30%"
       ],
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
         [
           2,
           1,
@@ -7422,6 +7555,11 @@
           3,
           2,
           3
+        ],
+        [
+          4,
+          3,
+          4
         ]
       ]
     },
@@ -7683,14 +7821,43 @@
       "slot": "Weapon",
       "type": "Great Clubs",
       "item_revision": 699661,
+      "damage_bonus": 5,
       "lines": [
-        "Spellcasting Implement +11"
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Sirocco 50",
+        "Reverberating 3",
+        "Screeching 8",
+        "Sonic Lore +13%",
+        "Metalline",
+        "Proficiency: Greatclub",
+        "Resonance +86"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          8,
+          4,
+          6
         ]
       ]
     },
@@ -7701,14 +7868,43 @@
       "slot": "Weapon",
       "type": "Great Clubs",
       "item_revision": 700286,
+      "damage_bonus": 16,
       "lines": [
-        "Spellcasting Implement +35"
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Sirocco 122",
+        "Reverberating 7",
+        "Rupturing Echo",
+        "Sonic Lore +25%",
+        "Metalline",
+        "Proficiency: Greatclub",
+        "Resonance +169"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          8,
+          4,
+          6
         ]
       ]
     },
@@ -17998,6 +18194,1524 @@
           1,
           0,
           1
+        ]
+      ]
+    },
+    "Bottled Rainstorm": {
+      "name": "Bottled Rainstorm",
+      "url": "/page/Item:Bottled_Rainstorm",
+      "ml": 29,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 628698,
+      "lines": [
+        "Quenched",
+        "Insightful Power of the Frozen Storm +74",
+        "Quality Power of the Frozen Storm +36",
+        "Fire Resistance +52"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Envenomed Blade": {
+      "name": "Envenomed Blade",
+      "url": "/page/Item:Envenomed_Blade",
+      "ml": 16,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 629814,
+      "category_revision": 706056,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Envenomed Blade": {
+      "name": "Epic Envenomed Blade",
+      "url": "/page/Item:Epic_Envenomed_Blade",
+      "ml": 20,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 640352,
+      "category_revision": 706056,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Poison Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Small Shield of the Fallen Age": {
+      "name": "Legendary Small Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Small_Shield_of_the_Fallen_Age",
+      "ml": 33,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 632951,
+      "category_revision": 326877,
+      "shield_bonus": 34,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Small Shield of the Fallen Age": {
+      "name": "Small Shield of the Fallen Age",
+      "url": "/page/Item:Small_Shield_of_the_Fallen_Age",
+      "ml": 13,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 634874,
+      "category_revision": 326877,
+      "shield_bonus": 13,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Divine Artillery": {
+      "name": "Divine Artillery",
+      "url": "/page/Item:Divine_Artillery",
+      "ml": 13,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666220,
+      "category_revision": 670931,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Deception III",
+        "Eldritch III",
+        "Vorpal",
+        "Stealth Strike"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Epic Divine Artillery": {
+      "name": "Epic Divine Artillery",
+      "url": "/page/Item:Epic_Divine_Artillery",
+      "ml": 28,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666232,
+      "category_revision": 670931,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Deception IX",
+        "Eldritch VI",
+        "Sovereign Vorpal",
+        "Stealth Strike"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Festival Luck Charms": {
+      "name": "Festival Luck Charms",
+      "url": "/page/Item:Festival_Luck_Charms",
+      "ml": 1,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 665219,
+      "lines": [
+        "Good Luck - Reflex +1",
+        "Swim +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Morningstar of the Heretic": {
+      "name": "Morningstar of the Heretic",
+      "url": "/page/Item:Morningstar_of_the_Heretic",
+      "ml": 2,
+      "type": "Morningstars",
+      "slot": "Weapon",
+      "item_revision": 633584,
+      "category_revision": 671055,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Bodyfeeder"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Rahl's Wrath": {
+      "name": "Rahl's Wrath",
+      "url": "/page/Item:Rahl%27s_Wrath",
+      "ml": 8,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672478,
+      "category_revision": 670928,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Absolute Law",
+        "Cold Resistance +30"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Storm's Harness": {
+      "name": "Storm's Harness",
+      "url": "/page/Item:Storm%27s_Harness",
+      "ml": 27,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 699528,
+      "category_revision": 670930,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Deadly +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Emerald Claw Amulet": {
+      "name": "Emerald Claw Amulet",
+      "url": "/page/Item:Emerald_Claw_Amulet",
+      "ml": 5,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 629776,
+      "lines": [
+        "Cause Fear — 3 Charges",
+        "Diplomacy +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Sly Gloves": {
+      "name": "Sly Gloves",
+      "url": "/page/Item:Sly_Gloves",
+      "ml": 15,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 634872,
+      "lines": [
+        "Doublestrike 3%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Renard's Elegant Hat": {
+      "name": "Renard's Elegant Hat",
+      "url": "/page/Item:Renard%27s_Elegant_Hat",
+      "ml": 18,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 634184,
+      "lines": [
+        "Feather Falling"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Acrida, the Caustic Arbalest": {
+      "name": "Acrida, the Caustic Arbalest",
+      "url": "/page/Item:Acrida,_the_Caustic_Arbalest",
+      "ml": 33,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666239,
+      "category_revision": 670931,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Meltscale",
+        "Lingering Acidic Burn"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Fernian Wraps": {
+      "name": "Fernian Wraps",
+      "url": "/page/Item:Fernian_Wraps",
+      "ml": 8,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672353,
+      "category_revision": 670930,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Flaming Burst",
+        "Reflex Save +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Fanged Wraps": {
+      "name": "Fanged Wraps",
+      "url": "/page/Item:Fanged_Wraps",
+      "ml": 6,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672352,
+      "category_revision": 670930,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Vicious",
+        "Ribcracker III"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Moonhowl Axe": {
+      "name": "Moonhowl Axe",
+      "url": "/page/Item:Moonhowl_Axe",
+      "ml": 4,
+      "type": "Great Clubs",
+      "slot": "Weapon",
+      "item_revision": 633523,
+      "category_revision": 670925,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Proficiency: Greatclub",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "+2 Starter Great Axe": {
+      "name": "+2 Starter Great Axe",
+      "url": "/page/Item:%2B2_Starter_Great_Axe",
+      "ml": 4,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 627686,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Shock"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Shrieking Star": {
+      "name": "Shrieking Star",
+      "url": "/page/Item:Shrieking_Star",
+      "ml": 8,
+      "type": "Morningstars",
+      "slot": "Weapon",
+      "item_revision": 634732,
+      "category_revision": 671055,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Shrieking"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Bold Trinket": {
+      "name": "Bold Trinket",
+      "url": "/page/Item:Bold_Trinket",
+      "ml": 4,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 628650,
+      "lines": [
+        "Upgradeable - Tier 2",
+        "Damage Bonus +1",
+        "Insightful Seeker +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Greater Bold Trinket": {
+      "name": "Greater Bold Trinket",
+      "url": "/page/Item:Greater_Bold_Trinket",
+      "ml": 4,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 631232,
+      "lines": [
+        "Upgradeable - Tier 3",
+        "Damage Bonus +1",
+        "Insightful Seeker +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bubble Belt": {
+      "name": "Bubble Belt",
+      "url": "/page/Item:Bubble_Belt",
+      "ml": 9,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 628819,
+      "lines": [
+        "Water Breathing — 3 Charges",
+        "Underwater Action",
+        "Swim +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Fiendish Requisition": {
+      "name": "Fiendish Requisition",
+      "url": "/page/Item:Fiendish_Requisition",
+      "ml": 11,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 699485,
+      "category_revision": 326878,
+      "shield_bonus": 17,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Bleeding 3",
+        "Legendary Conditioning +20%",
+        "Shield Bashing +10%",
+        "Unholy 3"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Fiendish Requisition": {
+      "name": "Legendary Fiendish Requisition",
+      "url": "/page/Item:Legendary_Fiendish_Requisition",
+      "ml": 35,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 700227,
+      "category_revision": 326878,
+      "shield_bonus": 41,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Revel in Blood (Piercing)",
+        "Legendary Conditioning +20%",
+        "Shield Bashing +25%",
+        "Unholy 7"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Madness of the Demon Lords": {
+      "name": "Madness of the Demon Lords",
+      "url": "/page/Item:Madness_of_the_Demon_Lords",
+      "ml": 11,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "item_revision": 699487,
+      "category_revision": 671062,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Wild Frenzy 50",
+        "Bleeding 3",
+        "Unbalancing"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Cloak of the Forest's Blade": {
+      "name": "Cloak of the Forest's Blade",
+      "url": "/page/Item:Cloak_of_the_Forest%27s_Blade",
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 685090,
+      "lines": [
+        "Quality Doublestrike 1%",
+        "Insightful Doublestrike 3%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Cloak of the Forest's Blade": {
+      "name": "Legendary Cloak of the Forest's Blade",
+      "url": "/page/Item:Legendary_Cloak_of_the_Forest%27s_Blade",
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 685294,
+      "lines": [
+        "Quality Doublestrike 3%",
+        "Insightful Doublestrike 7%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Silver Dragonscale Capelet": {
+      "name": "Silver Dragonscale Capelet",
+      "url": "/page/Item:Silver_Dragonscale_Capelet",
+      "ml": 29,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 634771,
+      "lines": [
+        "Nearly Finished",
+        "Dodge +13%",
+        "Insightful Sheltering +18"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Kelas' Volatile Mixture": {
+      "name": "Kelas' Volatile Mixture",
+      "url": "/page/Item:Kelas%27_Volatile_Mixture",
+      "ml": 31,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 681162,
+      "shield_bonus": "+0",
+      "lines": [
+        "+15 Orb Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Goggles of the Inquisition": {
+      "name": "Epic Goggles of the Inquisition",
+      "url": "/page/Item:Epic_Goggles_of_the_Inquisition",
+      "ml": 23,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 630142,
+      "lines": [
+        "Anger",
+        "Intimidate +18",
+        "Strength +11",
+        "Incite +101%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Attunement's Gaze": {
+      "name": "Attunement's Gaze",
+      "url": "/page/Item:Attunement%27s_Gaze",
+      "ml": 29,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 691213,
+      "lines": [
+        "Spell Focus Mastery +7",
+        "Insightful Spell Focus Mastery +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Dusk Lenses": {
+      "name": "Dusk Lenses",
+      "url": "/page/Item:Dusk_Lenses",
+      "ml": 15,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 629680,
+      "lines": [
+        "Potency +60",
+        "Insightful Potency +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Dusk Lenses": {
+      "name": "Legendary Dusk Lenses",
+      "url": "/page/Item:Legendary_Dusk_Lenses",
+      "ml": 29,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 632142,
+      "lines": [
+        "Potency +98",
+        "Insightful Potency +49"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Tharne's Goggles": {
+      "name": "Tharne's Goggles",
+      "url": "/page/Item:Tharne%27s_Goggles",
+      "ml": 13,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 677096,
+      "lines": [
+        "Tharne's Wrath",
+        "Sneak Attack Bonus +5",
+        "True Seeing",
+        "Search +15",
+        "Spot +15"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Death's Touch": {
+      "name": "Death's Touch",
+      "url": "/page/Item:Death%27s_Touch",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "item_revision": 690585,
+      "damage_bonus": 5,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Negative Energy Spike",
+        "Lesser Vampirism",
+        "Nullification +84",
+        "Void Lore IV",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Thunderstorm Crescent (level 17)": {
+      "name": "Thunderstorm Crescent (level 17)",
+      "url": "/page/Item:Thunderstorm_Crescent_(level_17)",
+      "ml": 17,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "item_revision": 672977,
+      "damage_bonus": 5,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Voltaic",
+        "Lightning Strike",
+        "Magnetism +84"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Thunderstorm Crescent (level 22)": {
+      "name": "Thunderstorm Crescent (level 22)",
+      "url": "/page/Item:Thunderstorm_Crescent_(level_22)",
+      "ml": 22,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "item_revision": 672978,
+      "damage_bonus": 6,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Voltaic",
+        "Lightning Strike",
+        "Magnetism +102"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Wither, the Venomous Voice": {
+      "name": "Wither, the Venomous Voice",
+      "url": "/page/Item:Wither,_the_Venomous_Voice",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "item_revision": 691106,
+      "damage_bonus": 15,
+      "lines": [
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Grip of Venom",
+        "Void Lore +24%",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Demonic Rush": {
+      "name": "Demonic Rush",
+      "url": "/page/Item:Demonic_Rush",
+      "ml": 11,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 699667,
+      "lines": [
+        "Speed +22%",
+        "Minor Action Boost Enhancement",
+        "Dodge +7%",
+        "Physical Sheltering +17",
+        "Jet Propulsion"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Demonic Rush": {
+      "name": "Legendary Demonic Rush",
+      "url": "/page/Item:Legendary_Demonic_Rush",
+      "ml": 35,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 699150,
+      "lines": [
+        "Speed +30%",
+        "Action Boost Enhancement",
+        "Dodge +16%",
+        "Physical Sheltering +41",
+        "Jet Propulsion"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Drow Wizard's Greaves": {
+      "name": "Drow Wizard's Greaves",
+      "url": "/page/Item:Drow_Wizard%27s_Greaves",
+      "ml": 11,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 707238,
+      "lines": [
+        "Transmutation Focus +4",
+        "Insightful Transmutation Focus +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Hooves of Orcus": {
+      "name": "Hooves of Orcus",
+      "url": "/page/Item:Hooves_of_Orcus",
+      "ml": 11,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 699691,
+      "lines": [
+        "Shadow Walk — 3 Charges",
+        "Immunity to Fear",
+        "Spell Save +5",
+        "Lifesealed +22",
+        "Magical Sheltering +17"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Drow Wizard's Greaves": {
+      "name": "Legendary Drow Wizard's Greaves",
+      "url": "/page/Item:Legendary_Drow_Wizard%27s_Greaves",
+      "ml": 35,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 707240,
+      "lines": [
+        "Transmutation Focus +13",
+        "Insightful Transmutation Focus +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Hooves of Orcus": {
+      "name": "Legendary Hooves of Orcus",
+      "url": "/page/Item:Legendary_Hooves_of_Orcus",
+      "ml": 35,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 699693,
+      "lines": [
+        "Shadow Walk — 3 Charges",
+        "Immunity to Fear",
+        "Spell Save +13",
+        "Lifesealed +40",
+        "Magical Sheltering +41"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Chimera's Crown": {
+      "name": "Chimera's Crown",
+      "url": "/page/Item:Chimera%27s_Crown",
+      "ml": 5,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 628972,
+      "lines": [
+        "Minor Lesser Dragonmark Enhancement",
+        "Spell Resistance +15",
+        "Natural Armor +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Chimera's Crown": {
+      "name": "Epic Chimera's Crown",
+      "url": "/page/Item:Epic_Chimera%27s_Crown",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 629926,
+      "lines": [
+        "Lesser Dragonmark Enhancement",
+        "Minor Greater Dragonmark Enhancement",
+        "Spell Resistance +28",
+        "Natural Armor +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Legendary Chimera's Crown": {
+      "name": "Legendary Chimera's Crown",
+      "url": "/page/Item:Legendary_Chimera%27s_Crown",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 631934,
+      "lines": [
+        "Major Lesser Dragonmark Enhancement",
+        "Greater Dragonmark Enhancement",
+        "Spell Resistance +39",
+        "Natural Armor +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Thayan Pactmage's Bangle": {
+      "name": "Thayan Pactmage's Bangle",
+      "url": "/page/Item:Thayan_Pactmage%27s_Bangle",
+      "ml": 33,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 685540,
+      "lines": [
+        "Impulse +162"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Corsair's Cufflinks": {
+      "name": "Corsair's Cufflinks",
+      "url": "/page/Item:Corsair%27s_Cufflinks",
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 629173,
+      "lines": [
+        "Armor Bonus +5",
+        "Haggle +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Mad Angels' Manacles": {
+      "name": "Mad Angels' Manacles",
+      "url": "/page/Item:Mad_Angels%27_Manacles",
+      "ml": 11,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 707448,
+      "lines": [
+        "Radiance Intensity +12%",
+        "Radiance Lore +12%",
+        "Quality Magical Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Adamantine Bracers": {
+      "name": "Adamantine Bracers",
+      "url": "/page/Item:Adamantine_Bracers",
+      "ml": 29,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 705984,
+      "lines": [
+        "Repair Amplification +53"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Jidz-Tet'ka": {
+      "name": "Jidz-Tet'ka",
+      "url": "/page/Item:Jidz-Tet%27ka",
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 696586,
+      "lines": [
+        "Tet-zik, The Enlightened Change",
+        "Armor Bonus +4",
+        "Will Save +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "The Sixth Toe of the Shadow King": {
+      "name": "The Sixth Toe of the Shadow King",
+      "url": "/page/Item:The_Sixth_Toe_of_the_Shadow_King",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 715901,
+      "lines": [
+        "Shielded by Moonlight",
+        "Smoke Screen +40%",
+        "Quality Enchantment Focus +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Karazikar's Cube": {
+      "name": "Legendary Karazikar's Cube",
+      "url": "/page/Item:Legendary_Karazikar%27s_Cube",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 711509,
+      "lines": [
+        "Repair Intensity +24%",
+        "Repair Lore +24%",
+        "Rune Arm Focus +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Minotaur Calling Horn": {
+      "name": "Minotaur Calling Horn",
+      "url": "/page/Item:Minotaur_Calling_Horn",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 707453,
+      "lines": [
+        "Sonic Intensity +12%",
+        "Sonic Lore +12%",
+        "Sonic Resistance +23"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Scarab of Protection": {
+      "name": "Scarab of Protection",
+      "url": "/page/Item:Scarab_of_Protection",
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 634478,
+      "printed_ml": "None",
+      "lines": [
+        "Spell Resistance +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Crystallized Widow's Eye": {
+      "name": "Crystallized Widow's Eye",
+      "url": "/page/Item:Crystallized_Widow%27s_Eye",
+      "ml": 9,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 629265,
+      "lines": [
+        "Power X",
+        "Spot +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Adherence": {
+      "name": "Adherence",
+      "url": "/page/Item:Adherence",
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "item_revision": 628160,
+      "category_revision": 326878,
+      "shield_bonus": 14,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "DR 5/-",
+        "Enchantment Save +6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Turbulent Epee": {
+      "name": "Turbulent Epee",
+      "url": "/page/Item:Turbulent_Epee",
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "item_revision": 672709,
+      "category_revision": 670919,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Turbulent Burst",
+        "Treason",
+        "Metalline",
+        "Aligned"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Bloody Bite": {
+      "name": "Bloody Bite",
+      "url": "/page/Item:Bloody_Bite",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "item_revision": 672640,
+      "category_revision": 670919,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Piercing 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Fang of Siberys": {
+      "name": "Fang of Siberys",
+      "url": "/page/Item:Fang_of_Siberys",
+      "ml": 16,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "item_revision": 672748,
+      "category_revision": 671063,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Peals of Thunder",
+        "Cloudburst"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Leopard's Chill": {
+      "name": "Epic Leopard's Chill",
+      "url": "/page/Item:Epic_Leopard%27s_Chill",
+      "ml": 26,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "item_revision": 700638,
+      "category_revision": 671063,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Greater Evil Outsider Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "The Willbreaker": {
+      "name": "The Willbreaker",
+      "url": "/page/Item:The_Willbreaker",
+      "ml": 3,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "item_revision": 713487,
+      "category_revision": 706056,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Shattermantle",
+        "Bewildering 1"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Finality, the Fall of the Sun": {
+      "name": "Finality, the Fall of the Sun",
+      "url": "/page/Item:Finality,_the_Fall_of_the_Sun",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "item_revision": 672851,
+      "category_revision": 706056,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flamescale"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Battleworn Shield": {
+      "name": "Battleworn Shield",
+      "url": "/page/Item:Battleworn_Shield",
+      "ml": 1,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "item_revision": 628498,
+      "shield_bonus": 2,
+      "printed_ml": "None",
+      "lines": [
+        "Masterwork"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
         ]
       ]
     }

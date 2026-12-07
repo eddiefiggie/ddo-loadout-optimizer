@@ -197,3 +197,25 @@ def test_essence_lore_recipes_keep_their_placements_after_pomura_unit_correction
             assert len(parts[0]["values_by_ml"]) == 36
             seen.add(key)
     assert seen == expected
+
+
+def test_belashyrra_bundles_preserve_single_draw_order_and_host():
+    from unittest import TestCase
+    from src import named_item_rolls
+    host = "Belashyrra's Cleansed Scepter"
+    label = "One of the following combinations"
+    receipt = dict(revid=690948, ml=16, type="Light Hammers", slot="Weapon")
+    catalog = {label: {}}
+    named_item_rolls.belashyrra_combinations(catalog, receipt)
+    groups = [[(a["name"], a["type"], a["value"]) for a in option["affixes"]] for option in catalog[label][host]]
+    assert groups[:2] == [[("Evocation Focus", "Equipment", "2"), ("Kinetic Lore", "Equipment", "15")],
+                          [("Necromancy Focus", "Equipment", "2"), ("Negative Lore", "Equipment", "15")]]
+    assert all(g[0] == ("Universal Spell Power", "Implement", "15") for g in groups[2:])
+    assert [g[1:] for g in groups[2:]] == [
+        [("Radiance", "Equipment", "84"), ("Greater Regeneration", "Bool", 1)],
+        [("Fire Spell Power", "Equipment", "84"), ("Fire Lore", "Equipment", "15")],
+        [("Cold Spell Power", "Equipment", "84"), ("Cold Lore", "Equipment", "15")]]
+    for pool, rec in ((catalog[label], receipt), ({"*": []}, receipt), ({}, dict(receipt, revid=0)),
+                      ({}, dict(receipt, ml=15)), ({}, dict(receipt, type="Clubs"))):
+        with TestCase().assertRaises(ValueError):
+            named_item_rolls.belashyrra_combinations({label: pool}, rec)
