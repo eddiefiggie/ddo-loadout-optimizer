@@ -506,7 +506,8 @@
       ],
       "positions": [
         1,
-        2
+        2,
+        3
       ]
     },
     "Epic Robe of Insight": {
@@ -573,7 +574,8 @@
       ],
       "positions": [
         1,
-        2
+        2,
+        3
       ]
     },
     "Robe of Insight": {
@@ -783,7 +785,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ]
     },
     "Ring of Alertness": {
@@ -1379,7 +1382,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Cloak of the Crownblade": {
@@ -1421,7 +1425,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Defiled Reliquary Blessed Sceptre": {
@@ -1661,7 +1666,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Cloak of the Crownblade": {
@@ -1703,7 +1709,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Defiled Reliquary Blessed Sceptre": {
@@ -2027,7 +2034,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Ghost-Waking Cloak (level 24)": {
@@ -2047,7 +2055,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Ghost-Waking Cloak (level 25)": {
@@ -2067,7 +2076,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Jeweled Cloak (level 13)": {
@@ -2224,11 +2234,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         3,
-        4
+        4,
+        6
       ]
     },
     "Corruption of Nature (level 23)": {
@@ -2256,11 +2268,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         3,
-        4
+        4,
+        6
       ]
     },
     "Corruption of Nature (level 24)": {
@@ -2288,11 +2302,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         3,
-        4
+        4,
+        6
       ]
     },
     "Echoes of Night": {
@@ -3414,6 +3430,7 @@
         "Insightful Devotion +72"
       ],
       "positions": [
+        0,
         1,
         2
       ]
@@ -3435,7 +3452,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Adherent's Pendant": {
@@ -3690,7 +3708,8 @@
         "Extra Smites 3"
       ],
       "positions": [
-        0
+        0,
+        1
       ]
     },
     "Vambrace of the Summer Court": {
@@ -3710,7 +3729,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Goristro-Hide Bracers": {
@@ -3768,6 +3788,7 @@
         "Resistance +5"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3790,6 +3811,7 @@
         "Resistance +6"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3812,6 +3834,7 @@
         "Resistance +7"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3834,6 +3857,7 @@
         "Resistance +7"
       ],
       "positions": [
+        0,
         1,
         2,
         4
@@ -3857,6 +3881,7 @@
         "Deathblock"
       ],
       "positions": [
+        0,
         1,
         2,
         3
@@ -3964,7 +3989,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Gloves of the Glacier": {
@@ -4063,7 +4089,8 @@
         "Good Luck +5"
       ],
       "positions": [
-        0
+        0,
+        1
       ]
     },
     "Legendary Night Hag's Heartstone": {
@@ -4187,6 +4214,7 @@
         "Equipped Healing Amplification +18"
       ],
       "positions": [
+        0,
         1,
         2,
         3,
@@ -4233,6 +4261,7 @@
         "Insightful Radiance Lore +9%"
       ],
       "positions": [
+        0,
         1
       ]
     },
@@ -4294,7 +4323,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Epic Shard of Vollun": {
@@ -4337,6 +4367,7 @@
       ],
       "positions": [
         0,
+        1,
         2,
         3
       ]
@@ -4359,7 +4390,8 @@
       "positions": [
         0,
         1,
-        2
+        2,
+        3
       ]
     },
     "Legendary Feast of the Four Fighters Commemorative Cookbook": {
@@ -4380,6 +4412,7 @@
         "Equipped Healing Amplification +29"
       ],
       "positions": [
+        0,
         1,
         2,
         3,
@@ -4426,6 +4459,7 @@
         "Insightful Radiance Lore +13%"
       ],
       "positions": [
+        0,
         1
       ]
     },
@@ -4487,7 +4521,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Shard of Vollun": {
@@ -4530,6 +4565,7 @@
       ],
       "positions": [
         0,
+        1,
         2,
         3
       ]
@@ -4552,7 +4588,8 @@
       "positions": [
         0,
         1,
-        2
+        2,
+        3
       ]
     },
     "Gloves of Forgotten Craft (level 23)": {
@@ -4967,6 +5004,7 @@
       ],
       "positions": [
         0,
+        1,
         2
       ]
     },
@@ -5064,7 +5102,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Official Kobold Union Buckle": {
@@ -5104,7 +5143,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Bejeweled Letter Opener": {
@@ -5180,7 +5220,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Official Kobold Union Buckle": {
@@ -5199,6 +5240,7 @@
         "Carrying Capacity +15"
       ],
       "positions": [
+        0,
         1,
         2
       ]
@@ -5220,7 +5262,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Epic Ornamented Dagger (level 20)": {
@@ -5366,15 +5409,20 @@
         "Devotion +78"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 10
     },
     "Wall of Wood (level 16)": {
       "name": "Wall of Wood (level 16)",
@@ -5394,15 +5442,20 @@
         "Devotion +78"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 11
     },
     "Wall of Wood (level 17)": {
       "name": "Wall of Wood (level 17)",
@@ -5422,15 +5475,20 @@
         "Devotion +84"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 11
     },
     "Wall of Wood (level 22)": {
       "name": "Wall of Wood (level 22)",
@@ -5450,15 +5508,20 @@
         "Devotion +102"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 14
     },
     "Wall of Wood (level 23)": {
       "name": "Wall of Wood (level 23)",
@@ -5478,15 +5541,20 @@
         "Devotion +108"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 14
     },
     "Wall of Wood (level 24)": {
       "name": "Wall of Wood (level 24)",
@@ -5506,15 +5574,20 @@
         "Devotion +114"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
       ],
       "printed_positions": [
+        0,
+        1,
         3,
         4,
         5
-      ]
+      ],
+      "shield_bonus": 15
     },
     "Epic Docent of Shadow (level 28)": {
       "name": "Epic Docent of Shadow (level 28)",
@@ -5613,11 +5686,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         1,
-        2
+        2,
+        4
       ]
     },
     "Legendary Robe of Shadow (level 32)": {
@@ -5639,11 +5714,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         1,
-        2
+        2,
+        4
       ]
     },
     "Legendary Robe of Shadow (level 36)": {
@@ -5665,11 +5742,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         1,
-        2
+        2,
+        4
       ]
     },
     "Epic Death's Rampart": {
@@ -5752,7 +5831,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Bolt Insignia": {
@@ -5773,7 +5854,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Flame Insignia": {
@@ -5794,7 +5877,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Glacial Insignia": {
@@ -5815,7 +5900,9 @@
         "Yellow Augment Slot"
       ],
       "positions": [
-        0
+        0,
+        1,
+        2
       ]
     },
     "Legendary Tinder": {

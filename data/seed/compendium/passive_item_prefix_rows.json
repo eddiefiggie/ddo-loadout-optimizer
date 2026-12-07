@@ -77,13 +77,21 @@
       "type": "Hand items",
       "item_revision": 677128,
       "lines": [
-        "Bluff +17"
+        "Bluff +17",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +1",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          3
         ]
       ]
     },
@@ -95,13 +103,21 @@
       "type": "Hand items",
       "item_revision": 677124,
       "lines": [
-        "Bluff +20"
+        "Bluff +20",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +2",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          3
         ]
       ]
     },
@@ -113,13 +129,21 @@
       "type": "Hand items",
       "item_revision": 677121,
       "lines": [
-        "Bluff +20"
+        "Bluff +20",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +3",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          3
         ]
       ]
     },
@@ -293,6 +317,11 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          1
+        ],
+        [
           1,
           1,
           2
@@ -336,6 +365,11 @@
         "False Life +50"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
         [
           1,
           1,
@@ -1414,8 +1448,8 @@
       "name": "Boots of Blessed Travels",
       "url": "/page/Item:Boots_of_Blessed_Travels",
       "ml": 26,
-      "slot": "Boots",
       "type": "Feet items",
+      "slot": "Boots",
       "item_revision": 628666,
       "lines": [
         "Dodge +13%",
@@ -1434,6 +1468,11 @@
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
         ],
         [
           4,
@@ -2367,13 +2406,19 @@
       "lines": [
         "Greater False Life",
         "Suppress Madness",
-        "Exceptional Constitution +1"
+        "Exceptional Constitution +1",
+        "Exceptional Fortification (+10%)"
       ],
       "coordinates": [
         [
           2,
           0,
           1
+        ],
+        [
+          3,
+          1,
+          2
         ]
       ],
       "effect_revision": 718160
@@ -2712,6 +2757,16 @@
         "Combustion +148"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           4,
           2,
@@ -5366,19 +5421,27 @@
       "type": "Bucklers",
       "slot": "Offhand",
       "item_revision": 631680,
-      "category_revision": 326874,
       "lines": [
         "+7 Enhancement Bonus",
-        "Dodge +10%"
+        "Dodge +10%",
+        "Axeblock VII",
+        "Hammerblock VII",
+        "Guardbreaking"
       ],
       "coordinates": [
         [
           1,
           1,
           1
+        ],
+        [
+          4,
+          2,
+          4
         ]
       ],
-      "shield_bonus": 9
+      "shield_bonus": 9,
+      "category_revision": 326874
     },
     "Light and Darkness": {
       "name": "Light and Darkness",
@@ -14443,6 +14506,3500 @@
         ]
       ],
       "category_revision": 670928
+    },
+    "Mantle of the Worldshaper": {
+      "name": "Mantle of the Worldshaper",
+      "url": "/page/Item:Mantle_of_the_Worldshaper",
+      "ml": 5,
+      "type": "Back items",
+      "slot": "Cloak",
+      "item_revision": 700356,
+      "lines": [
+        "Heroic Inspiration"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Chimera's Fang": {
+      "name": "Chimera's Fang",
+      "url": "/page/Item:Chimera%27s_Fang",
+      "ml": 5,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 628973,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "Epic Spinal Tap": {
+      "name": "Epic Spinal Tap",
+      "url": "/page/Item:Epic_Spinal_Tap",
+      "ml": 26,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 700640,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Greater Human Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "Buckler of the Fallen Age": {
+      "name": "Buckler of the Fallen Age",
+      "url": "/page/Item:Buckler_of_the_Fallen_Age",
+      "ml": 13,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 628824,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 13,
+      "category_revision": 326874
+    },
+    "Duergarcraft Buckler": {
+      "name": "Duergarcraft Buckler",
+      "url": "/page/Item:Duergarcraft_Buckler",
+      "ml": 11,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 719252,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +5%",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 13,
+      "category_revision": 326874
+    },
+    "Legendary Buckler of the Fallen Age": {
+      "name": "Legendary Buckler of the Fallen Age",
+      "url": "/page/Item:Legendary_Buckler_of_the_Fallen_Age",
+      "ml": 33,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 631900,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 34,
+      "category_revision": 326874
+    },
+    "Legendary Duergarcraft Buckler": {
+      "name": "Legendary Duergarcraft Buckler",
+      "url": "/page/Item:Legendary_Duergarcraft_Buckler",
+      "ml": 35,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 719248,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning +5%",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 35,
+      "category_revision": 326874
+    },
+    "Epic Robe of Duality": {
+      "name": "Epic Robe of Duality",
+      "url": "/page/Item:Epic_Robe_of_Duality",
+      "ml": 23,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 708677,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Lesser Arcane Augmentation IX",
+        "False Life +41"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 512261
+    },
+    "Robe of Duality": {
+      "name": "Robe of Duality",
+      "url": "/page/Item:Robe_of_Duality",
+      "ml": 2,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 708624,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Arcane Augmentation I",
+        "False Life +7"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 512261
+    },
+    "Claws of Phinorae": {
+      "name": "Claws of Phinorae",
+      "url": "/page/Item:Claws_of_Phinorae",
+      "ml": 10,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 683319,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Acidic 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Legendary Claws of Phinorae": {
+      "name": "Legendary Claws of Phinorae",
+      "url": "/page/Item:Legendary_Claws_of_Phinorae",
+      "ml": 34,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 683321,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Acidic 7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Nightblade": {
+      "name": "Nightblade",
+      "url": "/page/Item:Nightblade",
+      "ml": 8,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 633717,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 12)": {
+      "name": "Windlasher (level 12)",
+      "url": "/page/Item:Windlasher_(level_12)",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649867,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 13)": {
+      "name": "Windlasher (level 13)",
+      "url": "/page/Item:Windlasher_(level_13)",
+      "ml": 13,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649866,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 14)": {
+      "name": "Windlasher (level 14)",
+      "url": "/page/Item:Windlasher_(level_14)",
+      "ml": 14,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649870,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shrieking 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 25)": {
+      "name": "Windlasher (level 25)",
+      "url": "/page/Item:Windlasher_(level_25)",
+      "ml": 25,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649883,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Wailing",
+        "Cacophony"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Gloaming Philter": {
+      "name": "Gloaming Philter",
+      "url": "/page/Item:Gloaming_Philter",
+      "ml": 27,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 668211,
+      "lines": [
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Axe of Famine": {
+      "name": "Axe of Famine",
+      "url": "/page/Item:Axe_of_Famine",
+      "ml": 14,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 628396,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Life-Devouring",
+        "Strength Sapping",
+        "Weakening",
+        "Incite +15%"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          3
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Jellysight": {
+      "name": "Jellysight",
+      "url": "/page/Item:Jellysight",
+      "ml": 11,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 707455,
+      "lines": [
+        "Acid Intensity +12%",
+        "Acid Lore +12%",
+        "Eversight"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Jellysight": {
+      "name": "Legendary Jellysight",
+      "url": "/page/Item:Legendary_Jellysight",
+      "ml": 35,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 707452,
+      "lines": [
+        "Acid Intensity +24%",
+        "Acid Lore +24%",
+        "Eversight"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Epic Golden Greaves": {
+      "name": "Epic Golden Greaves",
+      "url": "/page/Item:Epic_Golden_Greaves",
+      "ml": 20,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 630145,
+      "lines": [
+        "Speed +30%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Golden Greaves": {
+      "name": "Golden Greaves",
+      "url": "/page/Item:Golden_Greaves",
+      "ml": 11,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 631196,
+      "lines": [
+        "Speed +21%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Golden Greaves": {
+      "name": "Legendary Golden Greaves",
+      "url": "/page/Item:Legendary_Golden_Greaves",
+      "ml": 30,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 632353,
+      "lines": [
+        "Speed +30%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Lightning Soles": {
+      "name": "Lightning Soles",
+      "url": "/page/Item:Lightning_Soles",
+      "ml": 11,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 707450,
+      "lines": [
+        "Lightning Intensity +12%",
+        "Lightning Lore +12%",
+        "Speed +21%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Anger's Step": {
+      "name": "Anger's Step",
+      "url": "/page/Item:Anger%27s_Step",
+      "ml": 1,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 628265,
+      "lines": [
+        "Expeditious Retreat — 2 Charges",
+        "Anger's Wrath",
+        "Jump +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Goggles of the Berserker": {
+      "name": "Goggles of the Berserker",
+      "url": "/page/Item:Goggles_of_the_Berserker",
+      "ml": 13,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 685187,
+      "lines": [
+        "Blood Rage",
+        "Relentless Fury",
+        "Lifesealed +22",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Goggles of the Berserker": {
+      "name": "Legendary Goggles of the Berserker",
+      "url": "/page/Item:Legendary_Goggles_of_the_Berserker",
+      "ml": 33,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 685337,
+      "lines": [
+        "Enhanced Bloodrage",
+        "Relentless Fury",
+        "Lifesealed +37",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Ludendorf Class Ring": {
+      "name": "Legendary Ludendorf Class Ring",
+      "url": "/page/Item:Legendary_Ludendorf_Class_Ring",
+      "ml": 34,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 659071,
+      "lines": [
+        "Insightful Doublestrike 8%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Ludendorf Class Ring": {
+      "name": "Ludendorf Class Ring",
+      "url": "/page/Item:Ludendorf_Class_Ring",
+      "ml": 8,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 658183,
+      "lines": [
+        "Insightful Doublestrike 2%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 12)": {
+      "name": "Backstabber's Gloves (level 12)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_12)",
+      "ml": 12,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 677087,
+      "lines": [
+        "Bluff +10",
+        "Sneak Attack Bonus +3",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 13)": {
+      "name": "Backstabber's Gloves (level 13)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_13)",
+      "ml": 13,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 677088,
+      "lines": [
+        "Bluff +11",
+        "Sneak Attack Bonus +4",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 14)": {
+      "name": "Backstabber's Gloves (level 14)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_14)",
+      "ml": 14,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 677089,
+      "lines": [
+        "Bluff +13",
+        "Sneak Attack Bonus +4",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Crocodile Maw": {
+      "name": "Epic Crocodile Maw",
+      "url": "/page/Item:Epic_Crocodile_Maw",
+      "ml": 20,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672344,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Animal Bane 4",
+        "Feeding 20"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Legendary Crocodile Maw": {
+      "name": "Legendary Crocodile Maw",
+      "url": "/page/Item:Legendary_Crocodile_Maw",
+      "ml": 30,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672375,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Animal Bane 6",
+        "Feeding 30"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Legendary Tailara's Wraps": {
+      "name": "Legendary Tailara's Wraps",
+      "url": "/page/Item:Legendary_Tailara%27s_Wraps",
+      "ml": 34,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 683276,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Chilling 7",
+        "Freezing 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Tailara's Wraps": {
+      "name": "Tailara's Wraps",
+      "url": "/page/Item:Tailara%27s_Wraps",
+      "ml": 10,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 683275,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Chilling 3",
+        "Freezing 7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "Ember Heavy Mace": {
+      "name": "Ember Heavy Mace",
+      "url": "/page/Item:Ember_Heavy_Mace",
+      "ml": 1,
+      "type": "Heavy Maces",
+      "slot": "Weapon",
+      "item_revision": 629766,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Maiming Rocksplitter": {
+      "name": "Legendary Maiming Rocksplitter",
+      "url": "/page/Item:Legendary_Maiming_Rocksplitter",
+      "ml": 31,
+      "type": "Heavy Picks",
+      "slot": "Weapon",
+      "item_revision": 632583,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Overwhelming Shockwave",
+        "Reverberating 6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Sunken Blasphemy": {
+      "name": "Legendary Sunken Blasphemy",
+      "url": "/page/Item:Legendary_Sunken_Blasphemy",
+      "ml": 29,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672469,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Unholy 6",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Legendary Sunken Radiance": {
+      "name": "Legendary Sunken Radiance",
+      "url": "/page/Item:Legendary_Sunken_Radiance",
+      "ml": 29,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672471,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Coruscating 6",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Nicked Kama": {
+      "name": "Nicked Kama",
+      "url": "/page/Item:Nicked_Kama",
+      "ml": 2,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672476,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Sunken Blasphemy": {
+      "name": "Sunken Blasphemy",
+      "url": "/page/Item:Sunken_Blasphemy",
+      "ml": 15,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672482,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Unholy 4",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Sunken Radiance": {
+      "name": "Sunken Radiance",
+      "url": "/page/Item:Sunken_Radiance",
+      "ml": 15,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672484,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Coruscating 4",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "Calamity, a Brush with Death": {
+      "name": "Calamity, a Brush with Death",
+      "url": "/page/Item:Calamity,_a_Brush_with_Death",
+      "ml": 28,
+      "type": "Khopeshes",
+      "slot": "Weapon",
+      "item_revision": 654107,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fetters of Unreality",
+        "Crippling Flames",
+        "Hemorrhaging"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Midnight Greetings": {
+      "name": "Epic Midnight Greetings",
+      "url": "/page/Item:Epic_Midnight_Greetings",
+      "ml": 20,
+      "type": "Kukris",
+      "slot": "Weapon",
+      "item_revision": 672501,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Improved Deception +17"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Filthy Kukri": {
+      "name": "Filthy Kukri",
+      "url": "/page/Item:Filthy_Kukri",
+      "ml": 5,
+      "type": "Kukris",
+      "slot": "Weapon",
+      "item_revision": 672505,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Deception"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Fanged Gloves": {
+      "name": "Epic Fanged Gloves",
+      "url": "/page/Item:Epic_Fanged_Gloves",
+      "ml": 27,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 684801,
+      "lines": [
+        "Arcane Casting Dexterity",
+        "Blurry",
+        "Intelligence +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Ik'thanor's Signet Ring": {
+      "name": "Ik'thanor's Signet Ring",
+      "url": "/page/Item:Ik%27thanor%27s_Signet_Ring",
+      "ml": 12,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 664079,
+      "lines": [
+        "Lesser Arcane Augmentation IX",
+        "Lesser Divine Augmentation IX",
+        "Alchemical Conservation",
+        "Use Magic Device +2"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Lantern of the Abyss": {
+      "name": "Lantern of the Abyss",
+      "url": "/page/Item:Lantern_of_the_Abyss",
+      "ml": 11,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 699720,
+      "lines": [
+        "Power of the Firestorm +86"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Ik'thanor's Signet Ring": {
+      "name": "Legendary Ik'thanor's Signet Ring",
+      "url": "/page/Item:Legendary_Ik%27thanor%27s_Signet_Ring",
+      "ml": 29,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 664078,
+      "lines": [
+        "Arcane Augmentation IX",
+        "Divine Augmentation IX",
+        "Alchemical Conservation",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Ruler of Ruin": {
+      "name": "Ruler of Ruin",
+      "url": "/page/Item:Ruler_of_Ruin",
+      "ml": 11,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 707445,
+      "lines": [
+        "Kinetic Intensity +12%",
+        "Kinetic Lore +12%",
+        "Force Absorption +12%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Blurfingered Gloves": {
+      "name": "Blurfingered Gloves",
+      "url": "/page/Item:Blurfingered_Gloves",
+      "ml": 10,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 628649,
+      "lines": [
+        "Quick Draw",
+        "Lesser Displacement",
+        "Efficient Metamagic - Maximize I",
+        "Mystic Diversion +9%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Blurfingered Gloves": {
+      "name": "Legendary Blurfingered Gloves",
+      "url": "/page/Item:Legendary_Blurfingered_Gloves",
+      "ml": 29,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 631849,
+      "lines": [
+        "Quick Draw",
+        "Lesser Displacement",
+        "Efficient Metamagic - Maximize II",
+        "Mystic Diversion +20%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Lamplighter": {
+      "name": "Lamplighter",
+      "url": "/page/Item:Lamplighter",
+      "ml": 29,
+      "type": "Morningstars",
+      "slot": "Weapon",
+      "item_revision": 641211,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Impact"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671055
+    },
+    "Ember Rapier": {
+      "name": "Ember Rapier",
+      "url": "/page/Item:Ember_Rapier",
+      "ml": 1,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "item_revision": 672659,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Lash, the Arbalest of Arcs": {
+      "name": "Lash, the Arbalest of Arcs",
+      "url": "/page/Item:Lash,_the_Arbalest_of_Arcs",
+      "ml": 33,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666426,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Ember Repeating Light Crossbow": {
+      "name": "Ember Repeating Light Crossbow",
+      "url": "/page/Item:Ember_Repeating_Light_Crossbow",
+      "ml": 1,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666433,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Hellfire Crossbow": {
+      "name": "Hellfire Crossbow",
+      "url": "/page/Item:Hellfire_Crossbow",
+      "ml": 4,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "item_revision": 668705,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Flaming Blast 2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Repeating Light Crossbow of the Undying Age": {
+      "name": "Repeating Light Crossbow of the Undying Age",
+      "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age",
+      "ml": 33,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666478,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Nightshard": {
+      "name": "Nightshard",
+      "url": "/page/Item:Nightshard",
+      "ml": 28,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 687382,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Identity Crisis",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671063
+    },
+    "Ember Shortbow": {
+      "name": "Ember Shortbow",
+      "url": "/page/Item:Ember_Shortbow",
+      "ml": 1,
+      "type": "Short Bows",
+      "slot": "Weapon",
+      "item_revision": 629772,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Razorend": {
+      "name": "Razorend",
+      "url": "/page/Item:Razorend",
+      "ml": 14,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 678009,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Hemorrhaging",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "Ember Sickle": {
+      "name": "Ember Sickle",
+      "url": "/page/Item:Ember_Sickle",
+      "ml": 1,
+      "type": "Sickles",
+      "slot": "Weapon",
+      "item_revision": 672919,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Waste, the Weak's End": {
+      "name": "Waste, the Weak's End",
+      "url": "/page/Item:Waste,_the_Weak%27s_End",
+      "ml": 33,
+      "type": "Sickles",
+      "slot": "Weapon",
+      "item_revision": 672981,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Dwarven Thrower": {
+      "name": "Dwarven Thrower",
+      "url": "/page/Item:Dwarven_Thrower",
+      "ml": 6,
+      "type": "Throwing Axes",
+      "slot": "Weapon",
+      "item_revision": 672657,
+      "lines": [
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Omniscience": {
+      "name": "Omniscience",
+      "url": "/page/Item:Omniscience",
+      "ml": 20,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 633814,
+      "lines": [
+        "Heightened Awareness 4",
+        "Exceptional Resistance +2 (Reflex)",
+        "Exceptional Fortification (+25%)"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Shimmering Arrowhead": {
+      "name": "Shimmering Arrowhead",
+      "url": "/page/Item:Shimmering_Arrowhead",
+      "ml": 18,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 634645,
+      "lines": [
+        "Crippling",
+        "Seeker +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Thaarak Wraps": {
+      "name": "Thaarak Wraps",
+      "url": "/page/Item:Thaarak_Wraps",
+      "ml": 18,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672417,
+      "category_revision": 670930,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Phantasmal Killer — 3 Charges",
+        "Acid Burst",
+        "Acid Blast",
+        "Thaarak Corrosion",
+        "Nightmares",
+        "Inherent Acid Resistance - 10"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          6,
+          2,
+          3
+        ]
+      ]
+    },
+    "Dampened Greatclub of the Scrag": {
+      "name": "Dampened Greatclub of the Scrag",
+      "url": "/page/Item:Dampened_Greatclub_of_the_Scrag",
+      "type": "Great Clubs",
+      "slot": "Weapon",
+      "ml": 7,
+      "item_revision": 629305,
+      "lines": [
+        "Dampened",
+        "+2 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "damage_bonus": 2
+    },
+    "Conduit of the Arcane": {
+      "name": "Conduit of the Arcane",
+      "url": "/page/Item:Conduit_of_the_Arcane",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "ml": 3,
+      "item_revision": 629109,
+      "lines": [
+        "Wizardry +41"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Conduit of the Arcane": {
+      "name": "Legendary Conduit of the Arcane",
+      "url": "/page/Item:Legendary_Conduit_of_the_Arcane",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "ml": 29,
+      "item_revision": 631976,
+      "lines": [
+        "Wizardry +269"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Dragonmarked Necklace": {
+      "name": "Dragonmarked Necklace",
+      "url": "/page/Item:Dragonmarked_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 629613,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gilvaenor's Necklace": {
+      "name": "Gilvaenor's Necklace",
+      "url": "/page/Item:Gilvaenor%27s_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 631085,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Oremi's Necklace": {
+      "name": "Oremi's Necklace",
+      "url": "/page/Item:Oremi%27s_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 633827,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Stalwart Necklace": {
+      "name": "Stalwart Necklace",
+      "url": "/page/Item:Stalwart_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 635022,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Verik's Necklace": {
+      "name": "Verik's Necklace",
+      "url": "/page/Item:Verik%27s_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 635710,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Belt of the Defenders of Siberys": {
+      "name": "Belt of the Defenders of Siberys",
+      "url": "/page/Item:Belt_of_the_Defenders_of_Siberys",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 628533,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Knost's Belt": {
+      "name": "Knost's Belt",
+      "url": "/page/Item:Knost%27s_Belt",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 631679,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Morgana's Belt": {
+      "name": "Morgana's Belt",
+      "url": "/page/Item:Morgana%27s_Belt",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 633530,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Vorne's Belt": {
+      "name": "Vorne's Belt",
+      "url": "/page/Item:Vorne%27s_Belt",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 635736,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Linen Wraps": {
+      "name": "Epic Linen Wraps",
+      "url": "/page/Item:Epic_Linen_Wraps",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 25,
+      "item_revision": 630207,
+      "lines": [
+        "Strength +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Fists of Justice": {
+      "name": "Fists of Justice",
+      "url": "/page/Item:Fists_of_Justice",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 15,
+      "item_revision": 630869,
+      "lines": [
+        "Strength +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Knight's Gauntlets": {
+      "name": "Knight's Gauntlets",
+      "url": "/page/Item:Knight%27s_Gauntlets",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 15,
+      "item_revision": 631671,
+      "lines": [
+        "Strength +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Linen Wraps": {
+      "name": "Linen Wraps",
+      "url": "/page/Item:Linen_Wraps",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 7,
+      "item_revision": 633260,
+      "lines": [
+        "Strength +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Memories of the Mighty": {
+      "name": "Epic Memories of the Mighty",
+      "url": "/page/Item:Epic_Memories_of_the_Mighty",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 23,
+      "item_revision": 630235,
+      "lines": [
+        "Strength +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Memories of the Mighty": {
+      "name": "Memories of the Mighty",
+      "url": "/page/Item:Memories_of_the_Mighty",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 6,
+      "item_revision": 633483,
+      "lines": [
+        "Strength +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Belt of Brute Strength": {
+      "name": "Belt of Brute Strength",
+      "url": "/page/Item:Belt_of_Brute_Strength",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 9,
+      "item_revision": 628520,
+      "lines": [
+        "Strength +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Girdle of Giants' Brawn (level 14)": {
+      "name": "Girdle of Giants' Brawn (level 14)",
+      "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_14)",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 14,
+      "item_revision": 649423,
+      "lines": [
+        "Strength +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Barbette's Bracers": {
+      "name": "Barbette's Bracers",
+      "url": "/page/Item:Barbette%27s_Bracers",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "ml": 14,
+      "item_revision": 628427,
+      "lines": [
+        "Insightful Strength +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Barbette's Bracer": {
+      "name": "Epic Barbette's Bracer",
+      "url": "/page/Item:Epic_Barbette%27s_Bracer",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "ml": 28,
+      "item_revision": 629828,
+      "lines": [
+        "Insightful Strength +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Helm of the Warblade": {
+      "name": "Helm of the Warblade",
+      "url": "/page/Item:Helm_of_the_Warblade",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 13,
+      "item_revision": 685233,
+      "lines": [
+        "Quality Resistance +1"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Helm of the Warblade": {
+      "name": "Legendary Helm of the Warblade",
+      "url": "/page/Item:Legendary_Helm_of_the_Warblade",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 33,
+      "item_revision": 685371,
+      "lines": [
+        "Quality Resistance +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Blood's Bellows": {
+      "name": "Blood's Bellows",
+      "url": "/page/Item:Blood%27s_Bellows",
+      "ml": 16,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 628620,
+      "shield_bonus": 10,
+      "lines": [
+        "Greater Shout",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Enhanced Phiarlan Veil Shield (angular)": {
+      "name": "Enhanced Phiarlan Veil Shield (angular)",
+      "url": "/page/Item:Enhanced_Phiarlan_Veil_Shield_(angular)",
+      "ml": 4,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 675788,
+      "lines": [
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 6
+    },
+    "Enhanced Phiarlan Veil Shield (round)": {
+      "name": "Enhanced Phiarlan Veil Shield (round)",
+      "url": "/page/Item:Enhanced_Phiarlan_Veil_Shield_(round)",
+      "ml": 4,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 675793,
+      "lines": [
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 6
+    },
+    "Shield of Morning (level 17)": {
+      "name": "Shield of Morning (level 17)",
+      "url": "/page/Item:Shield_of_Morning_(level_17)",
+      "ml": 17,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649744,
+      "lines": [
+        "Shield of Lesser Sunburst",
+        "+3 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 8
+    },
+    "Shield of Morning (level 18)": {
+      "name": "Shield of Morning (level 18)",
+      "url": "/page/Item:Shield_of_Morning_(level_18)",
+      "ml": 18,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649742,
+      "lines": [
+        "Shield of Lesser Sunburst",
+        "+4 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 9
+    },
+    "Shield of Morning (level 19)": {
+      "name": "Shield of Morning (level 19)",
+      "url": "/page/Item:Shield_of_Morning_(level_19)",
+      "ml": 19,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649753,
+      "lines": [
+        "Shield of Lesser Sunburst",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 10
+    },
+    "Shield of Morning (level 26)": {
+      "name": "Shield of Morning (level 26)",
+      "url": "/page/Item:Shield_of_Morning_(level_26)",
+      "ml": 26,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649754,
+      "lines": [
+        "Shield of Greater Sunburst",
+        "+6 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 11
+    },
+    "Shield of Morning (level 27)": {
+      "name": "Shield of Morning (level 27)",
+      "url": "/page/Item:Shield_of_Morning_(level_27)",
+      "ml": 27,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649756,
+      "lines": [
+        "Shield of Greater Sunburst",
+        "+7 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 12
+    },
+    "Shield of Morning (level 28)": {
+      "name": "Shield of Morning (level 28)",
+      "url": "/page/Item:Shield_of_Morning_(level_28)",
+      "ml": 28,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 649757,
+      "lines": [
+        "Shield of Greater Sunburst",
+        "+8 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "shield_bonus": 13
+    },
+    "+1 Starter Great Axe": {
+      "name": "+1 Starter Great Axe",
+      "url": "/page/Item:%2B1_Starter_Great_Axe",
+      "ml": 2,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 627665,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "+1 Starter Greatsword": {
+      "name": "+1 Starter Greatsword",
+      "url": "/page/Item:%2B1_Starter_Greatsword",
+      "ml": 2,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "item_revision": 627666,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671062
+    },
+    "+1 Starter Handwraps": {
+      "name": "+1 Starter Handwraps",
+      "url": "/page/Item:%2B1_Starter_Handwraps",
+      "ml": 2,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672410,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670930
+    },
+    "+1 Starter Kama": {
+      "name": "+1 Starter Kama",
+      "url": "/page/Item:%2B1_Starter_Kama",
+      "ml": 2,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672436,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670928
+    },
+    "+1 Starter Rapier": {
+      "name": "+1 Starter Rapier",
+      "url": "/page/Item:%2B1_Starter_Rapier",
+      "ml": 2,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "item_revision": 672635,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670919
+    },
+    "+1 Starter Scimitar": {
+      "name": "+1 Starter Scimitar",
+      "url": "/page/Item:%2B1_Starter_Scimitar",
+      "ml": 2,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 672713,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671063
+    },
+    "+1 Starter Shortsword": {
+      "name": "+1 Starter Shortsword",
+      "url": "/page/Item:%2B1_Starter_Shortsword",
+      "ml": 2,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 672812,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "Tiefling Assassin's Blade": {
+      "name": "Tiefling Assassin's Blade",
+      "url": "/page/Item:Tiefling_Assassin%27s_Blade",
+      "ml": 4,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 678012,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 706056
+    },
+    "The Darkwood Skull": {
+      "name": "The Darkwood Skull",
+      "url": "/page/Item:The_Darkwood_Skull",
+      "ml": 4,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 716593,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 12,
+      "category_revision": 326878
+    },
+    "Tainted Helm of Mystery": {
+      "name": "Tainted Helm of Mystery",
+      "url": "/page/Item:Tainted_Helm_of_Mystery",
+      "ml": 5,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 635245,
+      "lines": [
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary The Blood of Demons": {
+      "name": "Legendary The Blood of Demons",
+      "url": "/page/Item:Legendary_The_Blood_of_Demons",
+      "ml": 35,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 699724,
+      "lines": [
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Blood of Demons": {
+      "name": "The Blood of Demons",
+      "url": "/page/Item:The_Blood_of_Demons",
+      "ml": 11,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 699723,
+      "lines": [
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Litany of the Dead": {
+      "name": "Epic Litany of the Dead",
+      "url": "/page/Item:Epic_Litany_of_the_Dead",
+      "ml": 26,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 684826,
+      "lines": [
+        "Turn the Page — 5 Charges",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Litany of the Dead": {
+      "name": "Litany of the Dead",
+      "url": "/page/Item:Litany_of_the_Dead",
+      "ml": 13,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 633265,
+      "lines": [
+        "Turn the Page — 3 Charges",
+        "Litany of the Dead - Ability Bonus",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    "Bete Noir": {
+      "name": "Bete Noir",
+      "url": "/page/Item:Bete_Noir",
+      "ml": 11,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 628559,
+      "lines": [
+        "Unholy Blight — 3 Charges",
+        "Taint of Evil"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Guardian's Girdle (level 26)": {
+      "name": "Guardian's Girdle (level 26)",
+      "url": "/page/Item:Guardian%27s_Girdle_(level_26)",
+      "ml": 26,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 649947,
+      "lines": [
+        "Hit Points +50"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary The Baron's Bandolier": {
+      "name": "Legendary The Baron's Bandolier",
+      "url": "/page/Item:Legendary_The_Baron%27s_Bandolier",
+      "ml": 34,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 685437,
+      "lines": [
+        "Enhanced Bloodrage",
+        "False Life +57"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "The Baron's Bandolier": {
+      "name": "The Baron's Bandolier",
+      "url": "/page/Item:The_Baron%27s_Bandolier",
+      "ml": 8,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 685541,
+      "lines": [
+        "Blood Rage",
+        "False Life +18"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Guardian's Helmet (level 19)": {
+      "name": "Guardian's Helmet (level 19)",
+      "url": "/page/Item:Guardian%27s_Helmet_(level_19)",
+      "ml": 19,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 649921,
+      "lines": [
+        "Fortification +100%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Guardian's Helmet (level 27)": {
+      "name": "Guardian's Helmet (level 27)",
+      "url": "/page/Item:Guardian%27s_Helmet_(level_27)",
+      "ml": 27,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 649924,
+      "lines": [
+        "Fortification +120%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Electric Haze": {
+      "name": "Electric Haze",
+      "url": "/page/Item:Electric_Haze",
+      "ml": 13,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 629717,
+      "lines": [
+        "Fortification +100%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 14)": {
+      "name": "Trapsmith's Crossbow (level 14)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_14)",
+      "ml": 14,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666384,
+      "lines": [
+        "Poison IV",
+        "Doubleshot 5%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 15)": {
+      "name": "Trapsmith's Crossbow (level 15)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_15)",
+      "ml": 15,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666386,
+      "lines": [
+        "Poison V",
+        "Doubleshot 5%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 16)": {
+      "name": "Trapsmith's Crossbow (level 16)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_16)",
+      "ml": 16,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666391,
+      "lines": [
+        "Poison V",
+        "Doubleshot 6%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 25)": {
+      "name": "Trapsmith's Crossbow (level 25)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_25)",
+      "ml": 25,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666402,
+      "lines": [
+        "Poison VII",
+        "Doubleshot 8%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 26)": {
+      "name": "Trapsmith's Crossbow (level 26)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_26)",
+      "ml": 26,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666403,
+      "lines": [
+        "Poison VIII",
+        "Doubleshot 8%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Trapsmith's Crossbow (level 27)": {
+      "name": "Trapsmith's Crossbow (level 27)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_27)",
+      "ml": 27,
+      "type": "Repeating Heavy Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666404,
+      "lines": [
+        "Poison VIII",
+        "Doubleshot 9%",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bastion (level 16)": {
+      "name": "Bastion (level 16)",
+      "url": "/page/Item:Bastion_(level_16)",
+      "ml": 16,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648860,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 5/Piercing",
+        "Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 14,
+      "category_revision": 326878
+    },
+    "Bastion (level 17)": {
+      "name": "Bastion (level 17)",
+      "url": "/page/Item:Bastion_(level_17)",
+      "ml": 17,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648863,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 5/Piercing",
+        "Sheltering +3"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 15,
+      "category_revision": 326878
+    },
+    "Bastion (level 18)": {
+      "name": "Bastion (level 18)",
+      "url": "/page/Item:Bastion_(level_18)",
+      "ml": 18,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648865,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 10/Piercing",
+        "Sheltering +6"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 15,
+      "category_revision": 326878
+    },
+    "Bastion (level 23)": {
+      "name": "Bastion (level 23)",
+      "url": "/page/Item:Bastion_(level_23)",
+      "ml": 23,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648867,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +10%",
+        "DR 10/Piercing",
+        "Sheltering +9"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 18,
+      "category_revision": 326878
+    },
+    "Bastion (level 24)": {
+      "name": "Bastion (level 24)",
+      "url": "/page/Item:Bastion_(level_24)",
+      "ml": 24,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648895,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +20%",
+        "DR 10/Piercing",
+        "Sheltering +9"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 19,
+      "category_revision": 326878
+    },
+    "Bastion (level 25)": {
+      "name": "Bastion (level 25)",
+      "url": "/page/Item:Bastion_(level_25)",
+      "ml": 25,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 648892,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Improved Bashing",
+        "Shield Bashing +20%",
+        "DR 15/Piercing",
+        "Sheltering +12"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 19,
+      "category_revision": 326878
+    },
+    "Lynnabel's Bug Killer (level 10)": {
+      "name": "Lynnabel's Bug Killer (level 10)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_10)",
+      "ml": 10,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667654,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Vermin Bane 3",
+        "Vermin Bane 3",
+        "Vermin Bane 3",
+        "Vermin Bane 3",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 15)": {
+      "name": "Lynnabel's Bug Killer (level 15)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_15)",
+      "ml": 15,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667663,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 20)": {
+      "name": "Lynnabel's Bug Killer (level 20)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_20)",
+      "ml": 20,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667669,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Vermin Bane 4",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 25)": {
+      "name": "Lynnabel's Bug Killer (level 25)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_25)",
+      "ml": 25,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667675,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Vermin Bane 5",
+        "Vermin Bane 5",
+        "Vermin Bane 5",
+        "Vermin Bane 5",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 30)": {
+      "name": "Lynnabel's Bug Killer (level 30)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_30)",
+      "ml": 30,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667687,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Vermin Bane 6",
+        "Vermin Bane 6",
+        "Vermin Bane 6",
+        "Vermin Bane 6",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Lynnabel's Bug Killer (level 5)": {
+      "name": "Lynnabel's Bug Killer (level 5)",
+      "url": "/page/Item:Lynnabel%27s_Bug_Killer_(level_5)",
+      "ml": 5,
+      "type": "Throwing Daggers",
+      "slot": "Weapon",
+      "item_revision": 667648,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Vermin Bane 2",
+        "Vermin Bane 2",
+        "Vermin Bane 2",
+        "Vermin Bane 2",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "category_revision": 670936
+    },
+    "Protector's Gloves": {
+      "name": "Protector's Gloves",
+      "url": "/page/Item:Protector%27s_Gloves",
+      "ml": 1,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 634057,
+      "lines": [
+        "Intimidate +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Headman's Hood": {
+      "name": "Headman's Hood",
+      "url": "/page/Item:Headman%27s_Hood",
+      "ml": 7,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 631378,
+      "lines": [
+        "Fear — 1 Charges",
+        "Intimidate +9"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Undying Gaze": {
+      "name": "Undying Gaze",
+      "url": "/page/Item:Undying_Gaze",
+      "ml": 11,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 635652,
+      "lines": [
+        "Fear — 1 Charges",
+        "Intimidate +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Berserker Bracers": {
+      "name": "Berserker Bracers",
+      "url": "/page/Item:Berserker_Bracers",
+      "ml": 1,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 628556,
+      "lines": [
+        "DR 1/-",
+        "Intimidate +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Dawn's Herald-Charm": {
+      "name": "Dawn's Herald-Charm",
+      "url": "/page/Item:Dawn%27s_Herald-Charm",
+      "ml": 10,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 629324,
+      "lines": [
+        "Wisdom +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Dawn's Herald-Charm": {
+      "name": "Legendary Dawn's Herald-Charm",
+      "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+      "ml": 29,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 632037,
+      "lines": [
+        "Wisdom +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Mystic Belt": {
+      "name": "Mystic Belt",
+      "url": "/page/Item:Mystic_Belt",
+      "ml": 9,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 633650,
+      "lines": [
+        "Shield — 2 Charges",
+        "Wisdom +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Necklace of Contemplation": {
+      "name": "Necklace of Contemplation",
+      "url": "/page/Item:Necklace_of_Contemplation",
+      "ml": 1,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 633665,
+      "lines": [
+        "Concentration +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gloves of Forgotten Craft (level 12)": {
+      "name": "Gloves of Forgotten Craft (level 12)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_12)",
+      "ml": 12,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 649349,
+      "lines": [
+        "Disable Device +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gloves of Forgotten Craft (level 13)": {
+      "name": "Gloves of Forgotten Craft (level 13)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_13)",
+      "ml": 13,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 649353,
+      "lines": [
+        "Disable Device +15"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gloves of Forgotten Craft (level 14)": {
+      "name": "Gloves of Forgotten Craft (level 14)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_14)",
+      "ml": 14,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 649355,
+      "lines": [
+        "Disable Device +15"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Shard of the Shadowfell": {
+      "name": "Shard of the Shadowfell",
+      "url": "/page/Item:Shard_of_the_Shadowfell",
+      "ml": 15,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 634626,
+      "lines": [
+        "Sneak Attack Bonus +4",
+        "Dodge +4%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Book of Amaunator": {
+      "name": "Book of Amaunator",
+      "url": "/page/Item:Book_of_Amaunator",
+      "ml": 15,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 628659,
+      "lines": [
+        "Efficient Metamagic - Empower Healing II",
+        "Exceptional Healing Amplification +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Wooden Prayer Beads": {
+      "name": "Wooden Prayer Beads",
+      "url": "/page/Item:Wooden_Prayer_Beads",
+      "ml": 3,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 635853,
+      "lines": [
+        "Bless — 3 Charges",
+        "Competence Healing Amplification +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Epic Icon of Mielikki": {
+      "name": "Epic Icon of Mielikki",
+      "url": "/page/Item:Epic_Icon_of_Mielikki",
+      "ml": 27,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 685172,
+      "lines": [
+        "Devotion +135"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Icon of Mielikki": {
+      "name": "Icon of Mielikki",
+      "url": "/page/Item:Icon_of_Mielikki",
+      "ml": 5,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 685236,
+      "lines": [
+        "Devotion +59"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Chainmail Coif": {
+      "name": "Chainmail Coif",
+      "url": "/page/Item:Chainmail_Coif",
+      "ml": 11,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 628931,
+      "lines": [
+        "Potency +49"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Chainmail Coif": {
+      "name": "Epic Chainmail Coif",
+      "url": "/page/Item:Epic_Chainmail_Coif",
+      "ml": 20,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 629923,
+      "lines": [
+        "Potency +73"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Chainmail Coif": {
+      "name": "Legendary Chainmail Coif",
+      "url": "/page/Item:Legendary_Chainmail_Coif",
+      "ml": 30,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 631924,
+      "lines": [
+        "Potency +100"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Baron Aubrecker's Family Amulet": {
+      "name": "Baron Aubrecker's Family Amulet",
+      "url": "/page/Item:Baron_Aubrecker%27s_Family_Amulet",
+      "ml": 8,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 691087,
+      "lines": [
+        "Power in Pact +1",
+        "Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Baron Aubrecker's Family Amulet": {
+      "name": "Legendary Baron Aubrecker's Family Amulet",
+      "url": "/page/Item:Legendary_Baron_Aubrecker%27s_Family_Amulet",
+      "ml": 34,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 689834,
+      "lines": [
+        "Power in Pact +3",
+        "Spell Focus Mastery +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bodysnatcher's Bracers": {
+      "name": "Bodysnatcher's Bracers",
+      "url": "/page/Item:Bodysnatcher%27s_Bracers",
+      "ml": 8,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 685041,
+      "lines": [
+        "Legendary Accuracy +1"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Bodysnatcher's Bracers": {
+      "name": "Legendary Bodysnatcher's Bracers",
+      "url": "/page/Item:Legendary_Bodysnatcher%27s_Bracers",
+      "ml": 34,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 685274,
+      "lines": [
+        "Legendary Accuracy +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Skull Fetish Mask": {
+      "name": "Skull Fetish Mask",
+      "url": "/page/Item:Skull_Fetish_Mask",
+      "ml": 9,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 718598,
+      "lines": [
+        "Charisma +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Wind Howler Mask": {
+      "name": "Wind Howler Mask",
+      "url": "/page/Item:Wind_Howler_Mask",
+      "ml": 28,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 635824,
+      "lines": [
+        "Insightful Dexterity +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Steady Handed Armbands (level 12)": {
+      "name": "Steady Handed Armbands (level 12)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_12)",
+      "ml": 12,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "item_revision": 649807,
+      "lines": [
+        "Attack Bonus +1",
+        "Dexterity +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bluefire Necklace": {
+      "name": "Bluefire Necklace",
+      "url": "/page/Item:Bluefire_Necklace",
+      "ml": 13,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 628647,
+      "lines": [
+        "Fire Shield — 3 Charges",
+        "Fire Resistance +30"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Forgeblade": {
+      "name": "Forgeblade",
+      "url": "/page/Item:Forgeblade",
+      "ml": 15,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "item_revision": 630979,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "True Law",
+        "Bloodletter IV"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671062
+    },
+    "Legendary Planar Lariat": {
+      "name": "Legendary Planar Lariat",
+      "url": "/page/Item:Legendary_Planar_Lariat",
+      "ml": 35,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 707218,
+      "lines": [
+        "Greater Heroism — 3 Charges",
+        "Chaos Absorption +25%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Planar Lariat": {
+      "name": "Planar Lariat",
+      "url": "/page/Item:Planar_Lariat",
+      "ml": 11,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 707284,
+      "lines": [
+        "Greater Heroism — 3 Charges",
+        "Chaos Absorption +16%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
     }
   }
 }

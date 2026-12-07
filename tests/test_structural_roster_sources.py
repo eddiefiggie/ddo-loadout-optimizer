@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3235
+    assert sum(len(r["affixes"]) for r in rows) == 2935
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 740
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 803
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1755,7 +1755,7 @@ def test_finger_numeric_positions_require_printed_level_unit_and_revision():
     from src import wiki_affix_carriers as carriers
     rows = carriers.ordered_numeric_hosts()
     owned = [row for row in rows.values() if row["type"] == "Finger items"]
-    assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 50
+    assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 51
     assert all(name not in rows for name in ("Deathwarden", "Clouded Dreams"))
     items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     grants = json.loads(carriers.SHARD.read_text())["records"]
@@ -1780,7 +1780,7 @@ def test_back_and_club_numeric_literals_keep_unit_bucket_and_ordinal():
     rows = carriers.ordered_numeric_hosts()
     assert "Silver Dragonscale Capelet" not in rows
     assert "Cloak of the Mimic (level 28)" not in rows
-    assert rows["Capelet of Cuisine"]["positions"] == [0, 1]
+    assert rows["Capelet of Cuisine"]["positions"] == [0, 1, 2]
 
 
 def test_rune_numeric_coordinates_require_independent_structural_receipts():
@@ -1789,7 +1789,7 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
     rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
-    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 95
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 98
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     assert 1 not in hosts["The Unspeakable Maw"]["positions"]
     name = "Glass Cannon"
@@ -1810,6 +1810,13 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
             carriers.ordered_numeric_carrier(item, receipt, dict(row, **change))
     with raises(ValueError):
         carriers.ordered_numeric_carrier(dict(item, affixes=[{"name": "Intelligence"}]), receipt, row)
+    for ml in (22, 23, 24):
+        nature = f"Corruption of Nature (level {ml})"
+        record = hosts[nature]
+        grants = json.loads(carriers.SHARD.read_text())["records"][nature]
+        assert record["printed_positions"] == [3, 4, 6]
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(raw[nature], grants, dict(record, printed_positions=[3, 4, 5]))
     with patch.object(carriers, "_rune_rows", return_value={}), raises(ValueError):
         carriers.ordered_numeric_carrier(item, receipt, row)
 
@@ -1822,7 +1829,7 @@ def test_neck_wrist_literal_qualifiers_units_and_held_ranks():
     assert not matches("Quality Fortification +40", ["Fortification", "Quality", 40])
     rows = carriers.ordered_numeric_hosts()
     assert rows["Bracers of the Sun Soul"]["positions"] == [0, 1, 2]
-    assert 1 not in rows["Brightlord, the Sigil of the Flame"]["positions"]
+    assert 1 in rows["Brightlord, the Sigil of the Flame"]["positions"]
     assert "Epic Jidz-Tet'ka" not in rows
 
 
@@ -1845,9 +1852,9 @@ def test_direct_siren_and_st_muray_receipts_preserve_channel_and_rank():
 def test_orb_and_accessory_literal_positions_and_qualifiers():
     from src import wiki_affix_carriers as carriers
     rows = carriers.ordered_numeric_hosts()
-    assert rows["Resplendant Fury"]["positions"] == [1]
-    assert 3 not in rows["Legendary Hat of the Head Chef"]["positions"]
-    assert 1 not in rows["The Two-Headed Platinum Piece"]["positions"]
+    assert rows["Resplendant Fury"]["positions"] == [0, 1]
+    assert 3 in rows["Legendary Hat of the Head Chef"]["positions"]
+    assert 1 in rows["The Two-Headed Platinum Piece"]["positions"]
     assert not carriers.printed_numeric_matches("+5 Orb Bonus", ["Orb Bonus", "Enhancement", 5])
     assert not carriers.printed_numeric_matches("Competence Healing Amplification +18",
                                                ["Healing Amplification", "Equipment", 18])
@@ -1881,7 +1888,7 @@ def test_held_upgrade_tiers_speed_and_shifted_nightshield_grants():
     for level in (20, 24):
         assert f"Epic Ornamented Dagger (legacy) (level {level})" not in rows
     assert rows["Epic Docent of Shadow (level 28)"]["positions"] == [0, 1]
-    assert 2 not in rows["Steel-Toed Steps"]["positions"]
+    assert rows["Steel-Toed Steps"]["positions"] == [0, 1, 2]
     assert 0 not in rows["Official Kobold Union Buckle"]["positions"]
 
 
@@ -1923,6 +1930,24 @@ def test_inserted_effect_coordinates_reject_changed_or_duplicate_evidence():
             c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
 
 
+def test_individual_speed_and_shadow_robe_receipts_reject_changed_coordinates():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    hosts = c.ordered_numeric_hosts()
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    name = "Steel-Toed Steps"
+    with patch.dict(c._ITEM_SPEED, {635049: (28, 15)}), TestCase().assertRaises(ValueError):
+        c.ordered_numeric_carrier(raw[name], receipts[name], hosts[name])
+    name = "Epic Robe of Shadow (level 28)"
+    row = hosts[name]
+    with TestCase().assertRaises(ValueError):
+        c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, printed_positions=[1, 2, 3]))
+    with TestCase().assertRaises(ValueError):
+        c.ordered_numeric_carrier(dict(raw[name], affixes=[]), receipts[name], row)
+
+
 def test_individual_first_enhancements_pin_conditions_revision_damage_and_identity():
     from unittest import TestCase
     from unittest.mock import patch
@@ -1931,12 +1956,12 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r["name"] in c.ITEM_FIRST_GRANTS]
     assert all(r["affix_carrier_source"].startswith(("partial:item:first:", "partial:item:passive:")) for r in owners)
-    assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 8
+    assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 23
     for row in owners:
         name = row["name"]
         receipt = receipts[name]
         c.carrier_affixes(row)
-        for key, value in (("ml", -1), ("slot", "Armor"), ("url", "/page/Item:Other"), ("type", "Clubs")):
+        for key, value in (("ml", -1), ("slot", "Armor"), ("url", "/page/Item:Other"), ("type", "Armor")):
             with TestCase().assertRaises(ValueError):
                 c.individual_first_grant(dict(row, **{key: value}), receipt)
         for change in ({"unread": ["<unknown>"]}, {"revid": 0}, {"affixes": receipt["affixes"] * 2},
@@ -1950,7 +1975,7 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
             c.individual_first_grant(dict(row, affixes=[{"name": "Enhancement Bonus (Weapon)"}]), receipt)
 
 
-def test_insignia_only_owns_the_first_lore_before_the_unresolved_metamagic_rank():
+def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
     hosts = c.ordered_numeric_hosts()
@@ -1960,7 +1985,7 @@ def test_insignia_only_owns_the_first_lore_before_the_unresolved_metamagic_rank(
         name = f"{prefix} Insignia"
         row = hosts[name]
         item = next(r for r in raw if r["name"] == name)
-        assert row["positions"] == [0]
+        assert row["positions"] == [0, 1, 2]
         assert item["affixes"][0]["name"] == "Efficient Metamagic - Intensify"
         for change in ({"positions": [0, 1]}, {"positions": [0, 2]}, {"item_revision": 0},
                        {"lines": [row["lines"][0].replace("21%", "21"), *row["lines"][1:]]}):
@@ -1977,7 +2002,7 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 99
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 299
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 307
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2015,7 +2040,7 @@ def test_activated_items_reject_changed_intervening_effects_and_rank_ownership()
         lines[printed] = "Changed preceding grant"
         with TestCase().assertRaises(ValueError):
             c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))
-    assert {"name": "Speed", "type": "Enhancement", "value": "30"} in items["Doctor Lifestone's Hunting Horn"]["affixes"]
+    assert {"name": "Speed", "type": "Enhancement", "value": "30"} in c.carrier_affixes(items["Doctor Lifestone's Hunting Horn"])[1]
     assert {"name": "Spell Lore", "type": "Equipment", "value": "6"} in items["Mindfury Symbiont"]["affixes"]
 
 
@@ -2093,8 +2118,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 495 and len(rows) == 486
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1211
+    assert len(owners) == 665 and len(rows) == 656
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1421
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2180,6 +2205,8 @@ def test_shield_receipts_keep_infobox_and_distinct_sheltering_bonuses_separate()
     items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, index, wrong in (
         ("Weathered Targe", 3, "Quality Magical Sheltering +6"),
+        ("Shield of Morning (level 17)", 0, "Shield of Greater Sunburst"),
+        ("Bastion (level 16)", 3, "DR 5/Slashing"),
         ("Large Shield of the Fallen Age", 1, "Shield Bashing +23%"),
         ("Buckler of the Demonic Soldier", 1, "Dazing VII"),
         ("Buckler of the Golden Age", 3, "Greater Shield Spikes"),
@@ -2330,6 +2357,23 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         ("Docent of the Flames", 0, "Nightshield — 2 Charges"),
         ("Epic Slice", 3, "Destruction"),
         ("Slice", 1, "Heartseeker VI"),
+        ("Tailara's Wraps", 1, "Chilling 7"),
+        ("Sunken Blasphemy", 1, "Keen"),
+        ("Epic Fanged Gloves", 1, "Lesser Displacement"),
+        ("Omniscience", 2, "Insightful Fortification +25%"),
+        ("Backstabber's Gloves (level 12)", 1, "Sneak Attack Bonus +4"),
+        ("Ember Sickle", 1, "Flaming"),
+        ("Forgeblade", 2, "Bloodletter VII"),
+        ("Legendary Planar Lariat", 1, "Chaos Absorption +16%"),
+        ("Backstabber's Gloves (level 24)", 2, "Insightful Sneak Attack Bonus +1"),
+        ("Lynnabel's Bug Killer (level 10)", 2, "Vermin Bane 4"),
+        ("Trapsmith's Crossbow (level 15)", 0, "Poison IV"),
+        ("+1 Starter Rapier", 1, "Flaming 2"),
+        ("Dampened Greatclub of the Scrag", 0, "+2 Enhancement Bonus"),
+        ("Blood's Bellows", 1, "+10 Enhancement Bonus"),
+        ("Epic Barbette's Bracer", 0, "Strength +4"),
+        ("Legendary Helm of the Warblade", 0, "Resistance +2"),
+        ("Thaarak Wraps", 6, "Insightful Acid Resistance +10"),
         ("Flame Blade (level 30)", 3, "Flaming Blast 6"),
         ("First Light (level 10)", 3, "Coruscating 7"),
         ("Shadowblade (level 20)", 3, "Impactful 4"),
