@@ -2896,6 +2896,10 @@ def build() -> dict:
             raise ValueError(f"Incomplete drop roll tiers for {host['variant_id']}")
         host["drop_roll_tiers"] = [tiers[key] for key in sorted(tiers)]
 
+    from src.fiddle_artifact import check_exported_claims, load_evidence
+    with open(os.path.join(COMPENDIUM_DIR, "wiki_item_meta.json"), encoding="utf-8") as fh:
+        check_exported_claims(out["items"], json.load(fh)["records"], load_evidence())
+
     # build_id hashes the full assembled dataset (everything except metadata) so
     # drift in sets, augments, or crafting inputs — not just base variants —
     # marks a saved snapshot stale.

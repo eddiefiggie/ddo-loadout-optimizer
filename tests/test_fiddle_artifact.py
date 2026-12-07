@@ -47,3 +47,57 @@ def test_conflicting_or_ambiguous_second_row():
         row[1] = row[1].replace(NAME + " Raid MA", NAME + " " + label)
         with TestCase().assertRaises(ValueError):
             check(evidence=evidence)
+
+
+def export_fixture():
+    from urllib.parse import quote
+    from src.fiddle_artifact import AUDITED
+    items, records = [], {}
+    for name, (revision, slot, kind, _) in AUDITED.items():
+        records[name] = dict(revid=revision, ml=29, slot=slot, type=kind)
+        items.append(dict(source_item=name, variant_id=name, ml=29, type=kind,
+                          slot="Off Hand" if slot == "Offhand" else slot,
+                          wiki_url="https://ddowiki.com/page/Item:" + quote(name.replace(" ", "_")),
+                          artifact=True))
+    return items, records, load_evidence()
+
+
+def test_unmarked_orbs_and_legacy_flags_have_unknown_evidence_status():
+    from src.fiddle_artifact import check_exported_claims
+    items, records, evidence = export_fixture()
+    items.extend(dict(source_item=f"other {flag}", type="Orbs", artifact=flag)
+                 for flag in (True, False, None))
+    assert check_exported_claims(items, records, evidence) == {
+        "positive": 5, "negative": 0, "unknown_to_this_audit": 3}
+
+
+def test_positive_marker_requires_exact_export_and_item_identity():
+    from src.fiddle_artifact import check_exported_claims
+    for field, wrong in (("artifact", False), ("artifact", 1), ("ml", 30), ("type", "Orbs"),
+                         ("slot", "Off Hand"), ("wiki_url", ""), ("variant_id", "Other")):
+        items, records, evidence = export_fixture()
+        items[1][field] = wrong
+        with TestCase().assertRaises(ValueError):
+            check_exported_claims(items, records, evidence)
+    for field in ("slot", "type", "ml", "revid"):
+        items, records, evidence = export_fixture()
+        records["Magmatic Grasp"][field] = None
+        with TestCase().assertRaises(ValueError):
+            check_exported_claims(items, records, evidence)
+
+
+def test_table_marker_scope_conflicts_and_missing_hosts_fail_closed():
+    from src.fiddle_artifact import check_exported_claims
+    for replacement in ("", " - Necklace", " MA?", " Not a Minor Artifact"):
+        items, records, evidence = export_fixture()
+        evidence["rows"][0][1] = evidence["rows"][0][1].replace(
+            " MA - Necklace (Spring/Autumn)", replacement)
+        with TestCase().assertRaises(ValueError):
+            check_exported_claims(items, records, evidence)
+    items, records, evidence = export_fixture()
+    for malformed in (items[1:], items + items[:1]):
+        with TestCase().assertRaises(ValueError):
+            check_exported_claims(malformed, records, evidence)
+    evidence["rows"][1][1] += "\nRosethorn Necklace - Not a Minor Artifact"
+    with TestCase().assertRaises(ValueError):
+        check_exported_claims(items, records, evidence)
