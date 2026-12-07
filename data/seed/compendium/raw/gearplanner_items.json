@@ -280,11 +280,6 @@
     {
         "affixes": [
             {
-                "name": "Shock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -294,7 +289,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a",
-        "affix_carrier_source": "partial:item:first:378c30c0bb8ba39f7001593a5e44b03c6582753d6f38aef0b5517538dfb6f31a"
+        "affix_carrier_source": "partial:item:passive:d49357a15306c18b67cb05eaa6480c3e1a075c6b7cce4b69a4a191edb76b47ff"
     },
     {
         "affixes": [
@@ -479,11 +474,6 @@
                 "name": "Meltscale",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Acrida, the Caustic Arbalest",
@@ -492,7 +482,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:45f8d5cc7c1f43c0188d960faf1a20f06c6186c74efa6a8f85f5b0d23e560c0c",
-        "affix_carrier_source": "partial:category:0:0:3924aee77bc0b8fbd3c7992bba4c9ca4c470d637f1533bd5cbc597f9f6075b9a"
+        "affix_carrier_source": "partial:category:item:passive:9b2df1477778ad351ecee5dd04e0a95ee62336285eb9465070554f2fc8f2ffc8"
     },
     {
         "affixes": [],
@@ -4730,11 +4720,6 @@
                 "name": "Teleport clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lesser Displacement",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Belt of Braided Beards",
@@ -4743,7 +4728,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d96efb10c2dc3908d81f847ff140ab834a31b53b04dc9d8a9ae04018ab5be75c",
-        "affix_carrier_source": "partial:item:activated:d85affbda662f17cfc158422281b1fe2456125a9d7975e5d29ca7472ac2ed401"
+        "affix_carrier_source": "partial:item:activated:ffad5e9ab6e47be0414d2c0441630b651588e1fa6ac1e6547bc7e180b5245329"
     },
     {
         "affixes": [],
@@ -6020,17 +6005,13 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "1"
-            },
-            {
-                "name": "Seeker",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Bold Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:66b17ced0946bfbf08302d3b02354ebc210158d0136add2e37065a5fd884ad15"
     },
     {
         "affixes": [],
@@ -6410,11 +6391,6 @@
                 "name": "Power of the Frozen Storm",
                 "type": "Quality",
                 "value": "36"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "52"
             }
         ],
         "name": "Bottled Rainstorm",
@@ -6422,7 +6398,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:255a4625fad3a48169ddafa0696dde2f63e33445c225243f49cfdd2be4b29e5f"
     },
     {
         "affixes": [],
@@ -7743,18 +7720,14 @@
                 "name": "Water Breathing clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Swim",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Bubble Belt",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6cc3ffa390d4eaea47dd939bae5416992f19c6f9af8b7856c925542d50a2cb13"
     },
     {
         "affixes": [],
@@ -16398,11 +16371,6 @@
             {
                 "name": "Eldritch",
                 "value": "3"
-            },
-            {
-                "name": "Stealth Strike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Divine Artillery",
@@ -16411,7 +16379,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3e666a9ade763fca5ee2dee2aa6cfcf46077426d9332123f32b4669fed9596f0",
-        "affix_carrier_source": "partial:category:0:0:7b86d6fc3caff46bbf57562a4086500f1b2cc06f5f11efdcbe066c5c5a1c838e"
+        "affix_carrier_source": "partial:category:item:passive:5fe915a2e97708c44a6c55f68c6234380f3ea2c9ccf791d6fc36b7c11f0a14a9"
     },
     {
         "affixes": [],
@@ -20107,18 +20075,14 @@
                 "name": "Cause Fear clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Emerald Claw Amulet",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c7a52699f8ffd0c8f94ad277bc74ca6425624ef06ac9180ff6f5efbca11bdc16",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1",
+        "affix_carrier_source": "partial:item:passive:09813990f8b762ac462b83508fc064ec70fe81d46748ff5254fe23b1537b929b"
     },
     {
         "affixes": [
@@ -20455,11 +20419,6 @@
     {
         "affixes": [
             {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly Spider Venom",
                 "type": "Bool",
                 "value": 1
@@ -20469,7 +20428,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:04a2d9a3286a604262a1f64873a0ee4d44b312ad50bb79b4adfe331f98addc32"
+        "affix_carrier_source": "partial:category:item:passive:e9150ce472551dfbf75a854383b300a04def401c443a5ae65c9be1ae2f7ded46"
     },
     {
         "affixes": [],
@@ -22260,11 +22219,6 @@
             {
                 "name": "Eldritch",
                 "value": "6"
-            },
-            {
-                "name": "Stealth Strike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Divine Artillery",
@@ -22273,7 +22227,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d7a1bc102924285e410f7c3cabdfc4742f34d57b00fcd6443a6d3c70922950cf",
-        "affix_carrier_source": "partial:category:0:0:08bbf4a0a070e56c1e806b525437664eb0f5d7de59a6a61fed4ca028412f78f3"
+        "affix_carrier_source": "partial:category:item:passive:c39e2005e25c1f5b42f3cb8fa29d70d57f3081633923f73f4f6868c65e4c94d4"
     },
     {
         "affixes": [
@@ -22679,11 +22633,6 @@
     {
         "affixes": [
             {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly Spider Venom",
                 "type": "Bool",
                 "value": 1
@@ -22699,7 +22648,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:911b9c43303d77cccb4fefd5f18ef030f15b44e7e09e5a9707cf4fa02e86cc94"
+        "affix_carrier_source": "partial:category:item:passive:a67a032cd03e3db8dba2daa0286a79b2855083361b56a099c1114083f75cfc82"
     },
     {
         "affixes": [],
@@ -27188,11 +27137,6 @@
                 "name": "Feather Fall clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lesser Displacement",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Token of the Proven",
@@ -27200,7 +27144,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:0f093c927ded94e681c551f1803959b82ac8d7c11f13330299512de606d72cbd"
+        "affix_carrier_source": "partial:item:activated:4dd0865cb6b2305a32ffda9603e53e49eab33f5a054da0d13b00931f39c9fd52"
     },
     {
         "affixes": [],
@@ -28414,11 +28358,6 @@
                 "name": "Vicious",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ribcracker",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Fanged Wraps",
@@ -28426,7 +28365,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e31eb292d81bec504260daa3e8698b5a51f6292ca6afb88c027e62b1d7180928",
-        "affix_carrier_source": "partial:category:0:0:212c9b40d39f7a7c056b1af33412f7a0ecb1a866117384ad349a45ad77999d5f"
+        "affix_carrier_source": "partial:category:item:passive:fc5c694ae79176b93553001992e0d8064e0d14e65b89e7d684129bbc202fcb36"
     },
     {
         "affixes": [
@@ -28673,11 +28612,6 @@
     {
         "affixes": [
             {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "4"
-            },
-            {
                 "name": "Path of the Fire Dragon",
                 "type": "Bool",
                 "value": 1
@@ -28688,7 +28622,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:fb3d1abfcd021e96f7db4b3689088851fb7b13e96c7cdec278f69eaf94b3d9cf"
+        "affix_carrier_source": "partial:category:item:passive:fcd40ee892343257be64057b41d9a45481011383eca089c8c0894ee46ca5082a"
     },
     {
         "affixes": [],
@@ -29125,17 +29059,13 @@
                 "name": "Good Luck - Reflex",
                 "type": "Luck",
                 "value": "1"
-            },
-            {
-                "name": "Swim",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Festival Luck Charms",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1e0a144a89f49382ec5235f4c46ae179893b5b1907185fce3a2034c76172b0bf"
+        "url_source": "wiki_receipt_path:1e0a144a89f49382ec5235f4c46ae179893b5b1907185fce3a2034c76172b0bf",
+        "affix_carrier_source": "partial:item:passive:c9897e2d893a876a254d3ca69655222fa878ce6b027c366245c075bb05ef38e1"
     },
     {
         "affixes": [],
@@ -29183,11 +29113,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Unholy",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Fiendish Requisition",
@@ -29196,7 +29121,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:569bb684012197963abdf51f436b2c9ed466294ad476eff9e9d7b60413d91d2f"
+        "affix_carrier_source": "partial:category:item:passive:b665abdbf26fd29087453a7b54e8010ddd0624676966e9daae71b37b0a929985"
     },
     {
         "affixes": [
@@ -34115,17 +34040,13 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "1"
-            },
-            {
-                "name": "Seeker",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Greater Bold Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:465f06bd89f06e39f6a99b5337b78ce8589a0f87a0719ed2377bd82ef210e5b8"
     },
     {
         "affixes": [
@@ -43231,11 +43152,6 @@
                 "value": 1
             },
             {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "140"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
@@ -43247,7 +43163,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b33adf9f0a4bc54b77680390bc5152843d6c9ff2041dc172873375d79a206458",
-        "affix_carrier_source": "partial:item:passive:9b9df6b14e31b976dcff5d3dcea083bb4ec10cc1a9c5b783b0eedbd356b51196"
+        "affix_carrier_source": "partial:item:passive:aeb9d353d82ff303cdc73263e8cfe0defc8630f2acb249af9335a4ba11f69b54"
     },
     {
         "affixes": [],
@@ -48018,11 +47934,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Unholy",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Fiendish Requisition",
@@ -48031,7 +47942,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8eaba79d233d9eb82fa7b6ecdb75dcf3a6594a681f6a6fc3aaa371dd63871bac"
+        "affix_carrier_source": "partial:category:item:passive:780fcd4b052fd8d9400c7a0535f04adc764f7069834eb8bf9fd4839c743d6efa"
     },
     {
         "affixes": [],
@@ -53681,11 +53592,6 @@
     {
         "affixes": [
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Trap the Soul",
                 "type": "Bool",
                 "value": 1
@@ -53697,7 +53603,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:1c63f4c64cbcda10e2d29b9428de7e18c3d55002079caadbbde30dbc388051af"
+        "affix_carrier_source": "partial:item:passive:a38705a1a1a11f199c492abf2711fded159dbaabde14a414660f27087477a83b"
     },
     {
         "affixes": [],
@@ -57775,11 +57681,6 @@
     {
         "affixes": [
             {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "14"
@@ -57796,7 +57697,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:95701ae02d58b8895ec0ae0606bfab07c1dafce02bdceec582121b7efa627c91",
-        "affix_carrier_source": "partial:category:0:0:40c333b30f159d876b870a97cf2bc774cf756b8d309bbacc93dc9515cfdbd793"
+        "affix_carrier_source": "partial:category:item:passive:06002a910d2bd1a1f31bcdb7b248bea53caa5bf7cff725739171bd74d94061a4"
     },
     {
         "affixes": [
@@ -63186,11 +63087,6 @@
             {
                 "name": "Wild Frenzy",
                 "value": "50"
-            },
-            {
-                "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Madness of the Demon Lords",
@@ -63199,7 +63095,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:462744fc16c1fd70b45802676f56595f581b55d0bb4f0aa9b6611ce25f899938"
+        "affix_carrier_source": "partial:category:item:passive:7f6663ad52542764fba308073c5f9622a2e7dd003abd95a9fc5501ff97976168"
     },
     {
         "affixes": [],
@@ -64838,11 +64734,6 @@
                 "name": "Greater Efficacy clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "6"
             }
         ],
         "name": "Mindfury Symbiont",
@@ -64850,7 +64741,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:69bb6609f7ab8f87a0b70011d5ad3928e78df8f2b1943b04cb55f8106e972924",
-        "affix_carrier_source": "partial:item:activated:1b6664eab8d3a8d49dff6d5d9846a88e8903544b738dfe94087008d54a1557bf"
+        "affix_carrier_source": "partial:item:activated:c5de5523ce3dffc25be1940420ec1c44eabbfb52da96fe6384b2ff67dce3e997"
     },
     {
         "affixes": [],
@@ -65315,11 +65206,6 @@
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Screaming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Moonhowl Axe",
@@ -65327,7 +65213,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b93092ecf0335c63e745a92cc3485dcbf706f2fc2b9e9fd3adb862ac5ea699e2",
-        "affix_carrier_source": "partial:category:0:0:9101ea3fd08c83770d585e9bc435b3a2fa43c4f6159eaf3d0e8a76c7fbbbb256"
+        "affix_carrier_source": "partial:category:item:passive:f3479bd144da71638f5511e58cf33555db1f51519dff53ec81e4132ab5e03d23"
     },
     {
         "affixes": [],
@@ -65933,11 +65819,6 @@
     {
         "affixes": [
             {
-                "name": "Bodyfeeder",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doom clicky",
                 "type": "Bool",
                 "value": 1
@@ -65949,7 +65830,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3cacc20a8932b904d7a76a661488c5fab8b3a4ea0f4599c66d51c68f6b15ddd0",
-        "affix_carrier_source": "partial:category:0:0:4ae99225eaf53e932465d3a7d9a23bf1a5417ba53d59c88a432ac6a802dca362"
+        "affix_carrier_source": "partial:category:item:passive:55afa0f02a7e17b164a7d4db7a2a488401c54c3d0b0db12d6ad6b48f96cd3d5a"
     },
     {
         "affixes": [],
@@ -66844,11 +66725,6 @@
     {
         "affixes": [
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Trap the Soul",
                 "type": "Bool",
                 "value": 1
@@ -66860,7 +66736,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:5962e02265ee8e5f339548289867a4411b072bbe96634411a401636d946cd978"
+        "affix_carrier_source": "partial:item:passive:0b61f0ed2dc03bbefa1aa7d5cf85710df4d1b332da9efd230a41d382c9a9f136"
     },
     {
         "affixes": [],
@@ -71909,11 +71785,6 @@
                 "name": "Absolute Law",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "name": "Rahl's Wrath",
@@ -71922,7 +71793,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:56b58f0c52f17cdde3b5068e1a9518e98adea1d68e38311320068bf3ba29883c",
         "pack_source": "wiki_quests_export:Ruins of Threnal",
-        "affix_carrier_source": "partial:category:0:0:341c8f24b070a0c72e33a526927c699ce182f3603958ede5355515c75f73938a"
+        "affix_carrier_source": "partial:category:item:passive:dc1f78b02f65d8b0353c7bf465b4018cc966f8afe90dfbabab0be620d39baaf4"
     },
     {
         "affixes": [],
@@ -72555,11 +72426,6 @@
     {
         "affixes": [
             {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Whirlwind Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -72569,7 +72435,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:8a77d80c464856ecdca10dd9e97e9c350a10006dfed3d4cf4c5419e47a0d7149"
     },
     {
         "affixes": [],
@@ -79072,11 +78939,6 @@
     {
         "affixes": [
             {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Roaring",
                 "type": "Bool",
                 "value": 1
@@ -79088,7 +78950,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8dd04c7bcf5501e3e7b80588325e35c364f02bc15149cde07fccf3ff1ba77ee5",
-        "affix_carrier_source": "partial:category:0:0:cdc535cba7bdb7b65307a4d0ac90b5e31d46b26381607cf4106b3f0a389d7225"
+        "affix_carrier_source": "partial:category:item:passive:9b93676581695743adb31baa62140810addb9ff3a367d11f5f4fed31cd79d6fd"
     },
     {
         "affixes": [],
@@ -80595,11 +80457,6 @@
     {
         "affixes": [
             {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -80608,7 +80465,8 @@
         "name": "Sly Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:98e78d0c6c1d713d1fe32fdd65f06a81a42688e3d954b9bffdfab476db7d6d60"
+        "url_source": "wiki_receipt_path:98e78d0c6c1d713d1fe32fdd65f06a81a42688e3d954b9bffdfab476db7d6d60",
+        "affix_carrier_source": "partial:item:passive:17b8902d1b59cfb53aece3d56635db0a2748f22122dde96ba7e7686c1105bd00"
     },
     {
         "affixes": [
@@ -80626,11 +80484,6 @@
     {
         "affixes": [
             {
-                "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "7"
@@ -80647,7 +80500,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2c12d1fb336f9eab4f8f27f285954d2e04eb3c524c77012dd611d01c09a68c9b",
-        "affix_carrier_source": "partial:category:0:0:230be38456a609df5f360ebf78d7b4eef8c714ad847c848d5f7a05d3fbf22021"
+        "affix_carrier_source": "partial:category:item:passive:f8e9eb24c72bb4ba845b2fc3572348b91c169841d351b7480a67eb8d587bd895"
     },
     {
         "affixes": [
@@ -83036,11 +82889,6 @@
     {
         "affixes": [
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "3"
@@ -83066,7 +82914,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:3c53af897d0a0fc4315b6a0248c356b04b2e43c6dee01dac9b8d70e442fe30de"
+        "affix_carrier_source": "partial:category:item:passive:446cd8c343c4434456ee414e5bae76bd32bf4db7a131bf184f67ea8b7664493d"
     },
     {
         "affixes": [],
@@ -88076,11 +87924,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Charge Rate",
                 "type": "Enhancement",
                 "value": "30"
@@ -88097,7 +87940,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4e2abfb43b0a940c4cb5244ccb29aafe8312b7ea13e11ba877306171394374e3",
-        "affix_carrier_source": "partial:lines:b66f33e90f175e0ad50c25de9e0252d62f26ca5e63a7e973a422e07b9faba893"
+        "affix_carrier_source": "partial:lines:48e11b6f71f2b66b1acdd954792759b28acee65010fb0c7e91600ff5e87b1840"
     },
     {
         "affixes": [

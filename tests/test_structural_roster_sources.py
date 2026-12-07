@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2935
+    assert sum(len(r["affixes"]) for r in rows) == 2902
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 803
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 804
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1789,9 +1789,20 @@ def test_rune_numeric_coordinates_require_independent_structural_receipts():
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
     rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
-    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 98
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 99
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
-    assert 1 not in hosts["The Unspeakable Maw"]["positions"]
+    maw = hosts["The Unspeakable Maw"]
+    assert list(zip(maw["printed_positions"], maw["positions"])) == [(3, 0), (4, 1), (5, 2)]
+    receipt = json.loads(carriers.SHARD.read_text())["records"][maw["name"]]
+    for label, grant in (("Insightful Spell Lore III", ["Spell Lore", "Insight", 2]),
+                         ("Insightful Spell Lore II", ["Spell Lore", "Equipment", 2]),
+                         ("Insightful Spell Lore II", ["Spell Lore", "Insight", 3])):
+        lines = maw["lines"].copy()
+        lines[4] = label
+        grants = receipt["affixes"].copy()
+        grants[1] = grant
+        with TestCase().assertRaises(ValueError):
+            carriers.ordered_numeric_carrier(raw[maw["name"]], dict(receipt, affixes=grants), dict(maw, lines=lines))
     name = "Glass Cannon"
     row = hosts[name]
     item = raw[name]
@@ -2002,7 +2013,7 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 99
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 307
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 310
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2041,7 +2052,7 @@ def test_activated_items_reject_changed_intervening_effects_and_rank_ownership()
         with TestCase().assertRaises(ValueError):
             c.activated_prefix_carrier(items[name], receipts[name], dict(row, lines=lines))
     assert {"name": "Speed", "type": "Enhancement", "value": "30"} in c.carrier_affixes(items["Doctor Lifestone's Hunting Horn"])[1]
-    assert {"name": "Spell Lore", "type": "Equipment", "value": "6"} in items["Mindfury Symbiont"]["affixes"]
+    assert {"name": "Spell Lore", "type": "Equipment", "value": "6"} in c.carrier_affixes(items["Mindfury Symbiont"])[1]
 
 
 def test_individual_activation_receipts_hold_revision_changes_and_intervening_effects():
@@ -2118,8 +2129,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 665 and len(rows) == 656
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1421
+    assert len(owners) == 691 and len(rows) == 682
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1451
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2388,3 +2399,31 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         lines[index] = changed
         with TestCase().assertRaises(ValueError):
             c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))
+
+
+def test_item_prefix_receipts_reject_rank_changes_and_displaced_occurrences():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    hosts = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, pos, replacement in (
+        ("Envenomed Blade", 1, "Poison Blast 5"),
+        ("Divine Artillery", 3, "Sovereign Vorpal"),
+        ("Epic Divine Artillery", 1, "Deception III"),
+        ("Bold Trinket", 0, "Upgradeable - Tier 3"),
+        ("Bubble Belt", 1, "Feather Falling"),
+        ("Small Shield of the Fallen Age", 1, "Shield Bashing +23%"),
+        ("Madness of the Demon Lords", 2, "Bleeding 4"),
+        ("Bottled Rainstorm", 1, "Quality Power of the Frozen Storm +74"),
+    ):
+        row = hosts[name]
+        lines = row["lines"].copy()
+        lines[pos] = replacement
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))
+        coords = [entry.copy() for entry in row["coordinates"]]
+        coords[-1][2] += 1
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(items[name], receipts[name], dict(row, coordinates=coords))

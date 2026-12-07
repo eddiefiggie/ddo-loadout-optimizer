@@ -838,13 +838,20 @@
       "type": "Neck items",
       "item_revision": 700046,
       "lines": [
-        "Quality Accuracy +5"
+        "Quality Accuracy +5",
+        "Enhanced Bloodrage",
+        "Incite +140%"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
         ]
       ]
     },
@@ -2513,6 +2520,11 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
           2,
           1,
           2
@@ -2550,6 +2562,11 @@
         "Profane Lifeforce +44"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
         [
           2,
           1,
@@ -17998,6 +18015,550 @@
           1,
           0,
           1
+        ]
+      ]
+    },
+    "Bottled Rainstorm": {
+      "name": "Bottled Rainstorm",
+      "url": "/page/Item:Bottled_Rainstorm",
+      "ml": 29,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 628698,
+      "lines": [
+        "Quenched",
+        "Insightful Power of the Frozen Storm +74",
+        "Quality Power of the Frozen Storm +36",
+        "Fire Resistance +52"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    "Envenomed Blade": {
+      "name": "Envenomed Blade",
+      "url": "/page/Item:Envenomed_Blade",
+      "ml": 16,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 629814,
+      "category_revision": 706056,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Envenomed Blade": {
+      "name": "Epic Envenomed Blade",
+      "url": "/page/Item:Epic_Envenomed_Blade",
+      "ml": 20,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 640352,
+      "category_revision": 706056,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Poison Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Small Shield of the Fallen Age": {
+      "name": "Legendary Small Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Small_Shield_of_the_Fallen_Age",
+      "ml": 33,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 632951,
+      "category_revision": 326877,
+      "shield_bonus": 34,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Small Shield of the Fallen Age": {
+      "name": "Small Shield of the Fallen Age",
+      "url": "/page/Item:Small_Shield_of_the_Fallen_Age",
+      "ml": 13,
+      "type": "Small shields",
+      "slot": "Offhand",
+      "item_revision": 634874,
+      "category_revision": 326877,
+      "shield_bonus": 13,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Divine Artillery": {
+      "name": "Divine Artillery",
+      "url": "/page/Item:Divine_Artillery",
+      "ml": 13,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666220,
+      "category_revision": 670931,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Deception III",
+        "Eldritch III",
+        "Vorpal",
+        "Stealth Strike"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Epic Divine Artillery": {
+      "name": "Epic Divine Artillery",
+      "url": "/page/Item:Epic_Divine_Artillery",
+      "ml": 28,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666232,
+      "category_revision": 670931,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Deception IX",
+        "Eldritch VI",
+        "Sovereign Vorpal",
+        "Stealth Strike"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          3
+        ]
+      ]
+    },
+    "Festival Luck Charms": {
+      "name": "Festival Luck Charms",
+      "url": "/page/Item:Festival_Luck_Charms",
+      "ml": 1,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 665219,
+      "lines": [
+        "Good Luck - Reflex +1",
+        "Swim +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Morningstar of the Heretic": {
+      "name": "Morningstar of the Heretic",
+      "url": "/page/Item:Morningstar_of_the_Heretic",
+      "ml": 2,
+      "type": "Morningstars",
+      "slot": "Weapon",
+      "item_revision": 633584,
+      "category_revision": 671055,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Bodyfeeder"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Rahl's Wrath": {
+      "name": "Rahl's Wrath",
+      "url": "/page/Item:Rahl%27s_Wrath",
+      "ml": 8,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "item_revision": 672478,
+      "category_revision": 670928,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Absolute Law",
+        "Cold Resistance +30"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Storm's Harness": {
+      "name": "Storm's Harness",
+      "url": "/page/Item:Storm%27s_Harness",
+      "ml": 27,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 699528,
+      "category_revision": 670930,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Deadly +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Emerald Claw Amulet": {
+      "name": "Emerald Claw Amulet",
+      "url": "/page/Item:Emerald_Claw_Amulet",
+      "ml": 5,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "item_revision": 629776,
+      "lines": [
+        "Cause Fear — 3 Charges",
+        "Diplomacy +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Sly Gloves": {
+      "name": "Sly Gloves",
+      "url": "/page/Item:Sly_Gloves",
+      "ml": 15,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "item_revision": 634872,
+      "lines": [
+        "Doublestrike 3%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Renard's Elegant Hat": {
+      "name": "Renard's Elegant Hat",
+      "url": "/page/Item:Renard%27s_Elegant_Hat",
+      "ml": 18,
+      "type": "Head items",
+      "slot": "Helm",
+      "item_revision": 634184,
+      "lines": [
+        "Feather Falling"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Acrida, the Caustic Arbalest": {
+      "name": "Acrida, the Caustic Arbalest",
+      "url": "/page/Item:Acrida,_the_Caustic_Arbalest",
+      "ml": 33,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666239,
+      "category_revision": 670931,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Meltscale",
+        "Lingering Acidic Burn"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Fernian Wraps": {
+      "name": "Fernian Wraps",
+      "url": "/page/Item:Fernian_Wraps",
+      "ml": 8,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672353,
+      "category_revision": 670930,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Flaming Burst",
+        "Reflex Save +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Fanged Wraps": {
+      "name": "Fanged Wraps",
+      "url": "/page/Item:Fanged_Wraps",
+      "ml": 6,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "item_revision": 672352,
+      "category_revision": 670930,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Vicious",
+        "Ribcracker III"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Moonhowl Axe": {
+      "name": "Moonhowl Axe",
+      "url": "/page/Item:Moonhowl_Axe",
+      "ml": 4,
+      "type": "Great Clubs",
+      "slot": "Weapon",
+      "item_revision": 633523,
+      "category_revision": 670925,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Proficiency: Greatclub",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "+2 Starter Great Axe": {
+      "name": "+2 Starter Great Axe",
+      "url": "/page/Item:%2B2_Starter_Great_Axe",
+      "ml": 4,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 627686,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Shock"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Shrieking Star": {
+      "name": "Shrieking Star",
+      "url": "/page/Item:Shrieking_Star",
+      "ml": 8,
+      "type": "Morningstars",
+      "slot": "Weapon",
+      "item_revision": 634732,
+      "category_revision": 671055,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Shrieking"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Bold Trinket": {
+      "name": "Bold Trinket",
+      "url": "/page/Item:Bold_Trinket",
+      "ml": 4,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 628650,
+      "lines": [
+        "Upgradeable - Tier 2",
+        "Damage Bonus +1",
+        "Insightful Seeker +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Greater Bold Trinket": {
+      "name": "Greater Bold Trinket",
+      "url": "/page/Item:Greater_Bold_Trinket",
+      "ml": 4,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "item_revision": 631232,
+      "lines": [
+        "Upgradeable - Tier 3",
+        "Damage Bonus +1",
+        "Insightful Seeker +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Bubble Belt": {
+      "name": "Bubble Belt",
+      "url": "/page/Item:Bubble_Belt",
+      "ml": 9,
+      "type": "Waist items",
+      "slot": "Belt",
+      "item_revision": 628819,
+      "lines": [
+        "Water Breathing — 3 Charges",
+        "Underwater Action",
+        "Swim +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Fiendish Requisition": {
+      "name": "Fiendish Requisition",
+      "url": "/page/Item:Fiendish_Requisition",
+      "ml": 11,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 699485,
+      "category_revision": 326878,
+      "shield_bonus": 17,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Bleeding 3",
+        "Legendary Conditioning +20%",
+        "Shield Bashing +10%",
+        "Unholy 3"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Fiendish Requisition": {
+      "name": "Legendary Fiendish Requisition",
+      "url": "/page/Item:Legendary_Fiendish_Requisition",
+      "ml": 35,
+      "type": "Tower shields",
+      "slot": "Offhand",
+      "item_revision": 700227,
+      "category_revision": 326878,
+      "shield_bonus": 41,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Revel in Blood (Piercing)",
+        "Legendary Conditioning +20%",
+        "Shield Bashing +25%",
+        "Unholy 7"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "Madness of the Demon Lords": {
+      "name": "Madness of the Demon Lords",
+      "url": "/page/Item:Madness_of_the_Demon_Lords",
+      "ml": 11,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "item_revision": 699487,
+      "category_revision": 671062,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Wild Frenzy 50",
+        "Bleeding 3",
+        "Unbalancing"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
         ]
       ]
     }

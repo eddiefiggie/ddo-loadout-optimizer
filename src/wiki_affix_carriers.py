@@ -459,6 +459,9 @@ def _legacy_category_grant(row, source, position, grant):
         (("St. Mu'Ray's Fire", "/page/Item:St._Mu%27Ray%27s_Fire", 24,
           "Rune Arms", "Offhand", 622595, 699676), 4, 1,
          "Inherent Electric Resistance - 10", ("Electric Resistance", "Insight", 10)),
+        (("The Unspeakable Maw", "/page/Item:The_Unspeakable_Maw", 35,
+          "Rune Arms", "Offhand", 622595, 714122), 4, 1,
+         "Insightful Spell Lore II", ("Spell Lore", "Insight", 2)),
         (("Bracers of the Sun Soul", "/page/Item:Bracers_of_the_Sun_Soul", 20,
           "Wrist items", "Bracers", 206369, 628741), 2, 2,
          "Parrying VIII", ("Parrying", "Insight", 8)),
@@ -783,7 +786,6 @@ _ACTIVATED_RETAINED = {
     "Epic Noxious Embers": (1, "Efficient Metamagic - Enlarge II", "Efficient Metamagic - Enlarge", "Enhancement", "2", False),
     "Thaarak Bracelet": (2, "DR 3/Lawful", "DR", "Lawful", "3", False),
     "Bloodrage Symbiont": (2, "DR 5/-", "DR", "-", "5", False),
-    "Epic Token of the Proven": (3, "Lesser Displacement", "Lesser Displacement", "Bool", 1, True),
     "Legendary Dusk Heart": (1, "Dusk", "Dusk", "Bool", 1, True),
 
     "Epic Helm of the Red Dragon": (3, "Improved Fire Augmentation IX", "Improved Fire Augmentation", "Untyped", "9", False),
@@ -920,11 +922,6 @@ def activated_prefix_carrier(item, receipt, row):
                 or any(a["name"] == effect for a in tail)):
             raise ValueError(f"{name}: changed intervening armor effect")
         expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(2, len(lines)) if i != pos]
-    if name == "Belt of Braided Beards":
-        fixed = "Lesser Displacement"
-        if lines[3] != fixed or grants[2] != [fixed, "Bool", 1] or tail[1:2] != [dict(name=fixed, type="Bool", value=1)]:
-            raise ValueError(f"{name}: changed retained displacement")
-        expected_coords.remove([3, 2, 3])
     if name in ("Perfected Torc of Prince Raiyum-de II", "Scorched Bracers", "Legendary Scorched Bracers"):
         if row["slot"] == "Necklace":
             pos, filename, effect, literal, value, bonus, revision = (1, "fixed_named_effect_families.csv", "The Mummy's Gift",
@@ -966,12 +963,6 @@ def activated_prefix_carrier(item, receipt, row):
                 or tail[1:2] != [dict(name="Improved Fire Augmentation", type="Untyped", value="9")]):
             raise ValueError(f"{name}: changed retained augmentation")
         expected_coords = [[1, 0, 1], [4, 1, 3], [5, 2, 4], [6, 3, 5]]
-    elif name == "Mindfury Symbiont":
-        # Keep the legacy rank in its original carrier. Its value is outside this transfer.
-        if (lines[2:3] != ["Spell Lore VI"] or grants[1:2] != [["Spell Lore", "Equipment", 6]]
-                or tail[1:2] != [dict(name="Spell Lore", type="Equipment", value="6")]):
-            raise ValueError(f"{name}: changed retained Spell Lore occurrence")
-        expected_coords = [[1, 0, 1], [3, 2, 3], [4, 3, 4]]
     elif name == "Epic Deific Diadem":
         if lines[1:2] != ["Deific Focus II"] or tail[1:2] != [dict(name="Deific Focus", type="Sacred", value="2")]:
             raise ValueError(f"{name}: changed retained Deific Focus")
@@ -1001,6 +992,10 @@ def activated_prefix_carrier(item, receipt, row):
                         and (lines[printed], grants[typed]) == _item_speed(row))
                     or (row["item_revision"] in (635380, 635390) and (printed, typed, exported) == (1, 0, 1)
                         and lines[printed] == "Soundproof" and grants[typed] == ["Soundproof", "Bool", 1])
+                    or (row["item_revision"], printed, typed, exported, lines[printed], stat, bonus, value) in (
+                        (630560, 3, 1, 2, "Lesser Displacement", "Lesser Displacement", "Bool", 1),
+                        (628518, 3, 2, 3, "Lesser Displacement", "Lesser Displacement", "Bool", 1),
+                        (690580, 2, 1, 2, "Spell Lore VI", "Spell Lore", "Equipment", 6))
                     or printed_numeric_matches(lines[printed], grants[typed])
                     or stat == "Dodge" and bonus == "Enhancement" and lines[printed] == f"Dodge +{value}%"
                     or name in eye_positions and (stat, bonus, value, lines[printed]) ==
@@ -1339,6 +1334,19 @@ _BUG_KILLER_RANKS = {
 }
 
 _SERIES_WEAPON_LINES = {
+    699487: ("Great Swords", 11, "Wild Frenzy 50", "Bleeding 3", "Unbalancing"),
+    629814: ("Short Swords", 16, "Poison Blast 4"),
+    640352: ("Short Swords", 20, "Poison Blast 4"),
+    633584: ("Morningstars", 2, "Bodyfeeder"),
+    634732: ("Morningstars", 8, "Shrieking"),
+    699528: ("Handwraps", 27, "Deadly +10"),
+    672478: ("Kamas", 8, "Absolute Law", "Cold Resistance +30"),
+    666239: ("Great Crossbows", 33, "Meltscale", "Lingering Acidic Burn"),
+    633523: ("Great Clubs", 4, "Proficiency: Greatclub", "Screaming"),
+    672353: ("Handwraps", 8, "Flaming Burst", "Reflex Save +4"),
+    672352: ("Handwraps", 6, "Vicious", "Ribcracker III"),
+    666220: ("Great Crossbows", 13, "Deception III", "Eldritch III", "Vorpal", "Stealth Strike"),
+    666232: ("Great Crossbows", 28, "Deception IX", "Eldritch VI", "Sovereign Vorpal", "Stealth Strike"),
     630979: ("Great Swords", 15, "True Law", "Bloodletter IV"),
     **{revision: ("Throwing Daggers", ml, *((f"Vermin Bane {rank}",) * 4), "Returning")
        for revision, (ml, rank) in _BUG_KILLER_RANKS.items()},
@@ -1437,6 +1445,7 @@ _INDIVIDUAL_WEAPON_PREFIXES = {
     666402: ("Repeating Heavy Crossbows", 25, "Poison VII", "Doubleshot 8%", "Keen"),
     666403: ("Repeating Heavy Crossbows", 26, "Poison VIII", "Doubleshot 8%", "Keen"),
     666404: ("Repeating Heavy Crossbows", 27, "Poison VIII", "Doubleshot 9%", "Keen"),
+    627686: ("Great Axes", 4, "+2 Enhancement Bonus", "Shock"),
     627665: ("Great Axes", 2, "+1 Enhancement Bonus", "Flaming"),
     629305: ("Great Clubs", 7, "Dampened", "+2 Enhancement Bonus"),
     672659: ('Rapiers', 1, 'Masterwork', 'Fire Touch'),
@@ -1554,12 +1563,48 @@ def passive_item_carrier(item, receipt, row):
                 ranked[label] = ["Negative Resistance", "Enhancement", int(label.split("+")[1])]
             else:
                 ranked[label] = [re.sub(r" [0-9]+$", "", label), "Bool", 1]
+    if revision in (676775, 722687):
+        del retained["Ghostly"]
+        ranked["Ghostly"] = ["Ghostly", "Bool", 1]
+    if revision in (672478, 666239, 633523, 672352):
+        prefix = series[2]
+        retained[prefix] = (prefix, "Bool", 1)
+    if revision == 672352:
+        ranked["Ribcracker III"] = ["Ribcracker", "Bool", 1]
+    if revision == 699528:
+        ranked["Deadly +10"] = ["Deadly", "Competence", 10]
+    if revision in (666220, 666232):
+        retained[series[2]] = ("Deception", None, "3" if revision == 666220 else "9")
+        retained[series[3]] = ("Eldritch", None, "3" if revision == 666220 else "6")
+    if revision == 634184:
+        ranked["Feather Falling"] = ["Feather Falling", "Bool", 1]
+    if revision == 634872:
+        ranked["Doublestrike 3%"] = ["Doublestrike", "Enhancement", 3]
+    if revision == 700046:
+        retained["Enhanced Bloodrage"] = ("Bloodrage", "Bool", 1)
+        ranked["Incite +140%"] = ["Incite", "Enhancement", 140]
+    if revision == 699487:
+        retained["Wild Frenzy 50"] = ("Wild Frenzy", None, "50")
+    if revision in (628650, 631232):
+        retained["Damage Bonus +1"] = ("Deadly", "Competence", "1")
+    if revision == 628819:
+        retained["Water Breathing — 3 Charges"] = ("Water Breathing clicky", "Bool", 1)
+    if revision in (699485, 700227):
+        retained["Legendary Conditioning +20%"] = ("False Life (%)", "Legendary", "20")
+        ranked["Unholy 3" if revision == 699485 else "Unholy 7"] = ["Unholy", "Bool", 1]
+    if revision == 629776:
+        retained["Cause Fear — 3 Charges"] = ("Cause Fear clicky", "Bool", 1)
+    if revision == 665219:
+        retained["Good Luck - Reflex +1"] = ("Good Luck - Reflex", "Luck", "1")
+    if revision == 628698:
+        retained["Insightful Power of the Frozen Storm +74"] = ("Power of the Frozen Storm", "Insight", "74")
+        retained["Quality Power of the Frozen Storm +36"] = ("Power of the Frozen Storm", "Quality", "36")
     if direct_weapon:
         domain, level, *lines = direct_weapon
         if ((row["type"], row["slot"], row["ml"]) != (domain, "Weapon", level)
                 or row["lines"] != lines):
             raise ValueError(f"{name}: changed individual weapon prefix")
-        if revision in (627665, 683312, 683313):
+        if revision in (627665, 627686, 683312, 683313):
             individual_first_grant(item, receipt)
         for line in lines:
             if line.endswith(" Enhancement Bonus"):
@@ -2189,6 +2234,27 @@ def passive_item_carrier(item, receipt, row):
             continue
         fixed = _PASSIVE_FIXED.get(line)
         fixed_position = printed
+        if revision in (628650, 631232) and printed == 0:
+            tier = "2" if revision == 628650 else "3"
+            if line != f"Upgradeable - Tier {tier}":
+                raise ValueError(f"{name}: changed upgrade tier")
+            fixed = ("cove_tier_labels", revision, "Upgradeable - Tier", tier, "Untyped")
+        if revision == 628819 and printed == 1 and line == "Underwater Action":
+            fixed = ("fixed_sensory_defense", 527974, line, "1", "Bool")
+        if revision == 700227 and printed == 1 and line == "Revel in Blood (Piercing)":
+            fixed = ("fixed_armor_shield_labels", 326878, line, line, "Bool")
+        if revision == 628698 and printed == 0 and line == "Quenched":
+            fixed = ("fixed_named_effect_families", 353097, line, line, "Bool")
+        if revision == 672353 and printed == 1 and line == "Flaming Burst":
+            fixed = ("fixed_category_procs", 670930, line, line, "Bool")
+        if revision in (666220, 666232) and printed == 3:
+            with SHARD.with_name("fixed_weapon_effects.csv").open(newline="") as stream:
+                matches = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"] and r["effect"] == line]
+            if (len(matches) != 1 or matches[0]["catalog_name"] != name or matches[0]["ml"] != str(row["ml"])
+                    or matches[0]["category"] != "Great_Crossbows" or matches[0]["position"] != "3"
+                    or matches[0]["copies"] != "1" or any(a["name"] == line for a in tail)):
+                raise ValueError(f"{name}: changed independent Vorpal occurrence")
+            continue
         if berserker and printed in (1, 2):
             # Ranked equipment restores Lifesealed at 1 before the guard table
             # inserts Fury at 1, shifting Lifesealed to printed position 2.
@@ -2223,11 +2289,11 @@ def passive_item_carrier(item, receipt, row):
             fixed = ("fixed_named_effect_families", 671069, line, line, "Bool")
         if revision == 640436 and line == "Anarchic Burst 4":
             fixed = ("fixed_category_procs", 670925, "Anarchic Burst", "Anarchic Burst 4", "Bool")
-        if revision in (668219, 632580, 635690) and printed == 1:
+        if printed == {668219: 1, 632580: 1, 635690: 1, 699485: 1, 699487: 2}.get(revision):
             with SHARD.with_name("ranked_bleeding.csv").open(newline="") as stream:
                 owners = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
             if (len(owners) != 1 or owners[0]["item_revision"] != str(revision)
-                    or owners[0]["position"] != "1" or owners[0]["effect"] != "Bleeding"
+                    or owners[0]["position"] != str(printed) or owners[0]["effect"] != "Bleeding"
                     or owners[0]["revision"] != "723746" or owners[0]["copies"] != "1"
                     or line != "Bleeding " + owners[0]["printed"] or any(a["name"] == "Bleeding" for a in tail)):
                 raise ValueError(f"{name}: changed Bleeding occurrence")
@@ -2379,8 +2445,7 @@ def passive_item_carrier(item, receipt, row):
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
                     raise ValueError(f"{name}: changed typed fire effect")
                 typed += 1
-            if ((line == "Ghostly" and name in ("Necronomicannon", "Legendary Necronomicannon"))
-                    or (line == "Keen" and name == "The Inferno's Demands")):
+            if line == "Keen" and name == "The Inferno's Demands":
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
                     raise ValueError(f"{name}: changed typed presence")
                 typed += 1
