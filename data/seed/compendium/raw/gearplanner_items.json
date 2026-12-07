@@ -527,11 +527,6 @@
                 "value": "5"
             },
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
@@ -545,7 +540,9 @@
         "name": "Adamantine Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:cd3736982d1c19fbaaec06fb412b5e395164966d19007fe7f1333d55e4559076"
+        "url_source": "wiki_receipt_path:cd3736982d1c19fbaaec06fb412b5e395164966d19007fe7f1333d55e4559076",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "52489da1c432fe6273ad12c572f095547659edb88d9ae34f934add6a63952ada"
     },
     {
         "affixes": [],
@@ -21092,11 +21089,6 @@
         "affixes": [
             {
                 "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Elemental Resistance",
                 "type": "Competence",
                 "value": "10"
             }
@@ -21106,7 +21098,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "upgrade_host_source": "492179aa9543563745328fb39189cec2583027dc0c436ce5ede69c927f49f7f0",
-        "affix_carrier_source": "partial:lines:94b037355db76484bf4bd945196c83fe66b542d1d2c5bac61ed5df532a856166"
+        "affix_carrier_source": "partial:lines:94b037355db76484bf4bd945196c83fe66b542d1d2c5bac61ed5df532a856166",
+        "occurrence_source": "d7e7f1e724a759238b6a343a000ddba8585db224f9a1b0bd5dc6f3a7a404289f"
     },
     {
         "affixes": [
@@ -21672,11 +21665,6 @@
         "affixes": [
             {
                 "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Elemental Resistance",
                 "type": "Competence",
                 "value": "10"
             }
@@ -21686,7 +21674,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "upgrade_host_source": "31350e4dabee9c3cd91d39f65a253a4585dc92270f66314de5d626d26d445efa",
-        "affix_carrier_source": "partial:lines:a4e1aa4640432d8a4d5117ea6af93b65c68a5f3dc524085a8073212ece0934e3"
+        "affix_carrier_source": "partial:lines:a4e1aa4640432d8a4d5117ea6af93b65c68a5f3dc524085a8073212ece0934e3",
+        "occurrence_source": "fba0523a5629a2d82a6eea34c2610790e79c08c8d2f338be299b328ade214295"
     },
     {
         "affixes": [
@@ -21964,18 +21953,14 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "7"
             }
         ],
         "name": "Epic Docent of Shadow (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:e7e8d1cbe570569b35748906257f7188ddfafbb36ab92ea936f2da827480eabc"
+        "affix_carrier_source": "partial:lines:e7e8d1cbe570569b35748906257f7188ddfafbb36ab92ea936f2da827480eabc",
+        "occurrence_source": "7b74dcdfed1c5a29fa8a16eeba2b3511a1bec62469c52e1daaf60f9ef3c0dd0e"
     },
     {
         "affixes": [],
@@ -23086,16 +23071,6 @@
     {
         "affixes": [
             {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Heal, Mass clicky",
                 "type": "Bool",
                 "value": 1
@@ -23106,7 +23081,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:a8b285032fc85e4fd40c84d6fc9bd281cd29b1b86cfd1e14078272dc6f6308c4"
+        "affix_carrier_source": "partial:category:0:0:a8b285032fc85e4fd40c84d6fc9bd281cd29b1b86cfd1e14078272dc6f6308c4",
+        "occurrence_source": "340fd647ac5a312195dccb1aa8fb6016120080a229187c77af306a50e51ebd23"
     },
     {
         "affixes": [
@@ -31135,11 +31111,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 17)",
@@ -31148,7 +31119,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f0f5461564f174dd8bd7d5dd0f85b5ff1eb23b225a4779901c7fd22628dbcd97",
-        "affix_carrier_source": "partial:category:0:0:6f2f1d746ac5e4ce680b5ace531eb7cde7a8bbf63ff1b06e4eb6f62b2b2e3df1"
+        "affix_carrier_source": "partial:category:0:0:6f2f1d746ac5e4ce680b5ace531eb7cde7a8bbf63ff1b06e4eb6f62b2b2e3df1",
+        "occurrence_source": "09ed7b9b0deecb423ecac23a4de3246d2ce5398c21b47a60d988d01d37a079ff"
     },
     {
         "affixes": [
@@ -31161,11 +31133,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 18)",
@@ -31174,7 +31141,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:42310180cbf74fa78e37bc04c7231ad27d8b1dd7dcea11a94174eeca6fb5e1f4",
-        "affix_carrier_source": "partial:category:0:0:35a1cb87fafc3009aa24292b5326aed4f69b39a180130fa6efa4abf3236dfe67"
+        "affix_carrier_source": "partial:category:0:0:35a1cb87fafc3009aa24292b5326aed4f69b39a180130fa6efa4abf3236dfe67",
+        "occurrence_source": "8f75aed11e41da4c309987b4bf114c8a985b7aaaaa201f99f61f4b4b98252240"
     },
     {
         "affixes": [
@@ -31187,11 +31155,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 19)",
@@ -31200,7 +31163,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5f0647c24f087b65be71e0b45cc775bdb76443727d2f16c7cc8bed2b34f789e7",
-        "affix_carrier_source": "partial:category:0:0:4933d9bcbfd040286f0d246be55e832aedf91449499fee1762242ba72cb232e9"
+        "affix_carrier_source": "partial:category:0:0:4933d9bcbfd040286f0d246be55e832aedf91449499fee1762242ba72cb232e9",
+        "occurrence_source": "b7461f41aa46a1926c9fb9e3f0f41adb469993038b8b77eef30726a4b95dca39"
     },
     {
         "affixes": [
@@ -37031,11 +36995,6 @@
                 "value": "3"
             },
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -37049,7 +37008,9 @@
         "name": "Iron Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:321a215e770818d50efba3039c0ca73a234996a5c9f2b07d6047fd2e9bc08157"
+        "url_source": "wiki_receipt_path:321a215e770818d50efba3039c0ca73a234996a5c9f2b07d6047fd2e9bc08157",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "a98d51cad3963c555ae7961eba4fdd13a2b79578605bea8ca0d3cf213497f798"
     },
     {
         "affixes": [],
@@ -37447,11 +37408,6 @@
                 "value": "10"
             },
             {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -37462,7 +37418,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:153359b7fde5696689bb9089e322402f0937141236c0f76741b66deb4403b7b7"
+        "url_source": "wiki_socket_path:153359b7fde5696689bb9089e322402f0937141236c0f76741b66deb4403b7b7",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "bf8e430756cb20f273dcf513335ab622f26156ac34e42c2d2cadfb765d9f1b50"
     },
     {
         "affixes": [
@@ -44748,18 +44706,14 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "10"
             }
         ],
         "name": "Legendary Docent of Shadow (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:1e4eb03e023f50c406574c766240f89092a4f5d97c98e562d7cc9f6fbd63f1a8"
+        "affix_carrier_source": "partial:lines:1e4eb03e023f50c406574c766240f89092a4f5d97c98e562d7cc9f6fbd63f1a8",
+        "occurrence_source": "a39a866ce10974104a6a3190400e58c485f424b0ee2984a37df17c93e889be6b"
     },
     {
         "affixes": [
@@ -44767,18 +44721,14 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "14"
             }
         ],
         "name": "Legendary Docent of Shadow (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:3807b7b0feaace25794c8ab86ced13372994dd873d3d49bef3c08a438c1e132a"
+        "affix_carrier_source": "partial:lines:3807b7b0feaace25794c8ab86ced13372994dd873d3d49bef3c08a438c1e132a",
+        "occurrence_source": "894bbf9e6574011d6c9cf52a0d352f11b131a95ecb36f3815ad6a937aaa1f1b2"
     },
     {
         "affixes": [],
@@ -49580,23 +49530,15 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "name": "Legendary Hammer of Life",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "fc3a546d6329832061b42d74083c81b7d9114e3ac9b682850f7406675f81a2a5"
     },
     {
         "affixes": [],
@@ -56875,11 +56817,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "5"
-            },
-            {
-                "name": "Alluring Skills Bonus",
-                "type": "Exceptional",
-                "value": "10"
             }
         ],
         "name": "Legendary Souvenir Coin",
@@ -56888,7 +56825,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "932d220c86c228961d70d44d07e075306738156dbf9e79bc9a90018804805303",
-        "url_source": "wiki_receipt_path:c39f0e19905923149cc8d77e2fa715674f5835f179a9a8f750ef17e5542a2b19"
+        "url_source": "wiki_receipt_path:c39f0e19905923149cc8d77e2fa715674f5835f179a9a8f750ef17e5542a2b19",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "3e49cdbd730d9fdcbc8887ac3417cc7705e5e97dee50a0ba9d3a3ef90c252935"
     },
     {
         "affixes": [],
@@ -79350,11 +79289,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "3"
-            },
-            {
-                "name": "Alluring Skills Bonus",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "name": "Souvenir Coin",
@@ -79363,7 +79297,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "4614e69ec429c932c84588b29eb26f563708fa131e7e9ce708d29f2c65dca694",
-        "url_source": "wiki_receipt_path:9307798fe308bffd6b269e477fe658a60af35ad55c7fa2a40aa639114bf9a4bf"
+        "url_source": "wiki_receipt_path:9307798fe308bffd6b269e477fe658a60af35ad55c7fa2a40aa639114bf9a4bf",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "828e54eb071050a3b9b9fd8c098bb6c0aa456fce71b4dec33f82204938085f12"
     },
     {
         "affixes": [],
@@ -86111,11 +86047,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Acid Resistance",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "The Turmoil Within (level 13)",
@@ -86123,7 +86054,9 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6",
-        "rune_arm_essence_source": "d9b6352bdb060a6eb8ff89f2354e8ef3ec6b53d8d07bd7932f1e1bfce85a885f"
+        "rune_arm_essence_source": "d9b6352bdb060a6eb8ff89f2354e8ef3ec6b53d8d07bd7932f1e1bfce85a885f",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "0463590aaa8989c0c26bfbd2071fecd62882d781937562d6a767695107e6c183"
     },
     {
         "affixes": [
@@ -86131,18 +86064,15 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
-            },
-            {
-                "name": "Acid Resistance",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "The Turmoil Within (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:696061e48c9aad839613bb3ffd5eb0912ef7204bcc705deeabab2bea038838f7"
+        "url_source": "wiki_socket_path:696061e48c9aad839613bb3ffd5eb0912ef7204bcc705deeabab2bea038838f7",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "0330ea27c66d8267f0d7c5080767398f018026f3fe80675db84a543a8151ced8"
     },
     {
         "affixes": [
@@ -86150,18 +86080,15 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
-            },
-            {
-                "name": "Acid Resistance",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "The Turmoil Within (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2a5070968e353861dbe368f0a59946e064d7e8f262186baea12426b9da243f1a"
+        "url_source": "wiki_socket_path:2a5070968e353861dbe368f0a59946e064d7e8f262186baea12426b9da243f1a",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "e711594a8bcdfa0824db32986a24cc1aa6db6e1030da4208ce0ce5627afce10f"
     },
     {
         "affixes": [
@@ -89282,11 +89209,6 @@
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "name": "Visions of Precision",
@@ -89295,7 +89217,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50383919db66287016d550d3f6df9695386684235b0d7abe8724eee875ac9108",
-        "affix_carrier_source": "partial:item:passive:05b35414f547508a3c4447316da6dd014c9b509c7c55ab422288f64025ac77a7"
+        "affix_carrier_source": "partial:item:passive:05b35414f547508a3c4447316da6dd014c9b509c7c55ab422288f64025ac77a7",
+        "occurrence_source": "1e7b35a9ebb1e70379bb23a65c0f738aae9e6534d9dc50012444de0fb76acbff"
     },
     {
         "affixes": [],
@@ -89873,11 +89796,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
                 "name": "On critical hits, this weapon saps the target.",
                 "type": "Bool",
                 "value": 1
@@ -89888,7 +89806,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:11137c8eecb754fe950554a7540c3439755f9f41d653de55e075c8ac89f762d4"
+        "affix_carrier_source": "partial:category:0:0:11137c8eecb754fe950554a7540c3439755f9f41d653de55e075c8ac89f762d4",
+        "occurrence_source": "b6e8b0abb7e3c798f5d09c10978148fecc6e0820017757c862657006c6403105"
     },
     {
         "affixes": [],
