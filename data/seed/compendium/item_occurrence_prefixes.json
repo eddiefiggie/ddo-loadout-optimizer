@@ -1,0 +1,1469 @@
+{
+  "records": {
+    "Embrace of the Spider Queen": {
+      "name": "Embrace of the Spider Queen",
+      "url": "/page/Item:Embrace_of_the_Spider_Queen",
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708426,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "One of the following ability scores",
+        "Vitality +20",
+        "Proof Against Poison +6",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "armor_bonus": 27
+    },
+    "Epic Stonemeld Plate Armor": {
+      "name": "Epic Stonemeld Plate Armor",
+      "url": "/page/Item:Epic_Stonemeld_Plate_Armor",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708424,
+      "prefix": [
+        "Stoneskin — 5 Charges",
+        "+6 Enhancement Bonus",
+        "Earthgrab Guard",
+        "DR 15/-",
+        "Sheltering +24",
+        "Protection +8"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "armor_bonus": 26
+    },
+    "Cavalry Plate (legacy) (level 12)": {
+      "name": "Cavalry Plate (legacy) (level 12)",
+      "url": "/page/Item:Cavalry_Plate_(legacy)_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708400,
+      "prefix": [
+        "Upgradeable - Tier 1",
+        "+3 Enhancement Bonus",
+        "Life Shield",
+        "Improved False Life",
+        "DR 1/Chaotic",
+        "Resistance +3"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "armor_bonus": 15
+    },
+    "Cavalry Plate (legacy) (level 4)": {
+      "name": "Cavalry Plate (legacy) (level 4)",
+      "url": "/page/Item:Cavalry_Plate_(legacy)_(level_4)",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708366,
+      "prefix": [
+        "Upgradeable - Tier 1",
+        "+1 Enhancement Bonus",
+        "Life Shield",
+        "Lesser False Life",
+        "Resistance +1"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "armor_bonus": 9
+    },
+    "Cavalry Plate (legacy) (level 8)": {
+      "name": "Cavalry Plate (legacy) (level 8)",
+      "url": "/page/Item:Cavalry_Plate_(legacy)_(level_8)",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708375,
+      "prefix": [
+        "Upgradeable - Tier 1",
+        "+2 Enhancement Bonus",
+        "Life Shield",
+        "False Life",
+        "Resistance +2"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "armor_bonus": 14
+    },
+    "Stonemeld Plate Armor": {
+      "name": "Stonemeld Plate Armor",
+      "url": "/page/Item:Stonemeld_Plate_Armor",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708395,
+      "prefix": [
+        "Stoneskin — 5 Charges",
+        "+4 Enhancement Bonus",
+        "Earthgrab Guard",
+        "DR 5/-",
+        "Physical Sheltering +14"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "armor_bonus": 20
+    },
+    "Bloodbark Bracers": {
+      "name": "Bloodbark Bracers",
+      "url": "/page/Item:Bloodbark_Bracers",
+      "ml": 29,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 628621,
+      "prefix": [
+        "Raging Strength 3",
+        "Improved Deception",
+        "Speed +30%",
+        "Quality Doublestrike 3%"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Bracers of the Spider Queen": {
+      "name": "Bracers of the Spider Queen",
+      "url": "/page/Item:Bracers_of_the_Spider_Queen",
+      "ml": 11,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 707256,
+      "prefix": [
+        "Necromancy Focus +4",
+        "Insightful Necromancy Focus +2"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Perfected Bracers of the Demon's Consort": {
+      "name": "Perfected Bracers of the Demon's Consort",
+      "url": "/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 633915,
+      "prefix": [
+        "Demonic Curse",
+        "Legendary Demonic Shield",
+        "Utter Disintegration Guard",
+        "Combat Mastery +12",
+        "Demonic Drain",
+        "Strength +14"
+      ],
+      "positions": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ]
+    },
+    "War Wizard's Bracers": {
+      "name": "War Wizard's Bracers",
+      "url": "/page/Item:War_Wizard%27s_Bracers",
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 635768,
+      "prefix": [
+        "Armor Bonus +9",
+        "Spell Penetration III",
+        "Elemental Spell Power",
+        "Greater Elemental Energy"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Yeenoghu's Reign": {
+      "name": "Yeenoghu's Reign",
+      "url": "/page/Item:Yeenoghu%27s_Reign",
+      "ml": 35,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 700306,
+      "prefix": [
+        "Enhanced Bloodrage",
+        "Ram's Might",
+        "Major Anger",
+        "Quality Deadly +4"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "Epic Emerald Gaze": {
+      "name": "Epic Emerald Gaze",
+      "url": "/page/Item:Epic_Emerald_Gaze",
+      "ml": 27,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 684800,
+      "prefix": [
+        "Intimidate +20",
+        "Shatter +12",
+        "Insightful Will Save +2",
+        "Immunity to Fear",
+        "Strength +11"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    "Sightless": {
+      "name": "Sightless",
+      "url": "/page/Item:Sightless",
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 634745,
+      "prefix": [
+        "True Seeing",
+        "Lifesealed +34",
+        "Ranged Power +6",
+        "Melee Power +6",
+        "Sheltering +33",
+        "Constitution +13"
+      ],
+      "positions": [
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ]
+    },
+    "The Skull of the Horned King": {
+      "name": "The Skull of the Horned King",
+      "url": "/page/Item:The_Skull_of_the_Horned_King",
+      "ml": 35,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 714102,
+      "prefix": [
+        "Relentless Fury",
+        "Armor-Piercing 25%",
+        "Doublestrike 18%"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Belt of Thoughtful Rememberance": {
+      "name": "Epic Belt of Thoughtful Rememberance",
+      "url": "/page/Item:Epic_Belt_of_Thoughtful_Rememberance",
+      "ml": 27,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 684803,
+      "prefix": [
+        "Deathblock VII",
+        "Constitution +11",
+        "Concentration +20",
+        "Resistance +11",
+        "Dodge +11%"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ]
+    },
+    "Direbear Belt": {
+      "name": "Direbear Belt",
+      "url": "/page/Item:Direbear_Belt",
+      "ml": 5,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 629534,
+      "prefix": [
+        "Insightful Sheltering +5",
+        "Rough Hide +3",
+        "Natural Armor +4",
+        "Roar"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Direbear Belt": {
+      "name": "Legendary Direbear Belt",
+      "url": "/page/Item:Legendary_Direbear_Belt",
+      "ml": 29,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 632114,
+      "prefix": [
+        "Insightful Sheltering +17",
+        "Rough Hide +5",
+        "Natural Armor +13",
+        "Roar"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Morah's Belt": {
+      "name": "Morah's Belt",
+      "url": "/page/Item:Morah%27s_Belt",
+      "ml": 18,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 633529,
+      "prefix": [
+        "Jump — 3 Charges",
+        "Constitution +6",
+        "Tumble +15"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Greater Cunning Trinket": {
+      "name": "Greater Cunning Trinket",
+      "url": "/page/Item:Greater_Cunning_Trinket",
+      "ml": 4,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 690606,
+      "prefix": [
+        "Upgradeable - Tier 3",
+        "Pirate Cleverness",
+        "Enchantment Focus I",
+        "Necromancy Focus I"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Idol of Fortune": {
+      "name": "Idol of Fortune",
+      "url": "/page/Item:Idol_of_Fortune",
+      "ml": 25,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 631520,
+      "prefix": [
+        "Attuned to Heroism",
+        "Good Luck +2",
+        "Dodge +8%",
+        "Fortification +100%"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Greater Nimble Trinket": {
+      "name": "Greater Nimble Trinket",
+      "url": "/page/Item:Greater_Nimble_Trinket",
+      "ml": 4,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 631240,
+      "prefix": [
+        "Upgradeable - Tier 3",
+        "Attack Bonus +1",
+        "Dodge +2%",
+        "Blurry"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Battleworn Medal": {
+      "name": "Legendary Battleworn Medal",
+      "url": "/page/Item:Legendary_Battleworn_Medal",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 631805,
+      "prefix": [
+        "Action Boost Enhancement",
+        "Quality Charisma +3",
+        "Quality Doublestrike 3%"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Token of the Proven": {
+      "name": "Token of the Proven",
+      "url": "/page/Item:Token_of_the_Proven",
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 635557,
+      "prefix": [
+        "Feather Fall — 3 Charges",
+        "Invisibility Guard",
+        "Fortification +100%",
+        "Dusk"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Lion's Mane": {
+      "name": "Epic Lion's Mane",
+      "url": "/page/Item:Epic_Lion%27s_Mane",
+      "ml": 28,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 630208,
+      "prefix": [
+        "Improved Insightful False Life",
+        "Insightful Constitution +4",
+        "Insightful Natural Armor Bonus +5",
+        "Insightful Fortitude Save +3"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Locus of Vol": {
+      "name": "Epic Locus of Vol",
+      "url": "/page/Item:Epic_Locus_of_Vol",
+      "ml": 27,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 693990,
+      "prefix": [
+        "Taint of Evil",
+        "Fearsome",
+        "Blood Rage",
+        "Manslayer"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Lion's Mane": {
+      "name": "Lion's Mane",
+      "url": "/page/Item:Lion%27s_Mane",
+      "ml": 14,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 633261,
+      "prefix": [
+        "Insightful False Life",
+        "Insightful Constitution +2",
+        "Insightful Natural Armor Bonus +2",
+        "Insightful Fortitude Save +1"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Mad Brew Bottle": {
+      "name": "Legendary Mad Brew Bottle",
+      "url": "/page/Item:Legendary_Mad_Brew_Bottle",
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 711508,
+      "prefix": [
+        "Conjuration Focus +13",
+        "Insightful Conjuration Focus +6"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Raptor Teeth Necklace": {
+      "name": "Legendary Raptor Teeth Necklace",
+      "url": "/page/Item:Legendary_Raptor_Teeth_Necklace",
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 632725,
+      "prefix": [
+        "Enhanced Bloodrage",
+        "Relentless Fury",
+        "Seeker +13",
+        "Deception +10"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Salazar, Borne of Hemlock": {
+      "name": "Salazar, Borne of Hemlock",
+      "url": "/page/Item:Salazar,_Borne_of_Hemlock",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "revision": 668741,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Deception",
+        "Keen",
+        "Legendary Slicing Winds",
+        "Twining Hemlock",
+        "Returning"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          3
+        ]
+      ]
+    },
+    "Spite, the Fractured Shards": {
+      "name": "Spite, the Fractured Shards",
+      "url": "/page/Item:Spite,_the_Fractured_Shards",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "revision": 668738,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Glass Shards",
+        "Keen",
+        "Sovereign Disruption",
+        "Hemorrhaging",
+        "Returning"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          3,
+          3
+        ]
+      ]
+    },
+    "Dawnbringer (level 28)": {
+      "name": "Dawnbringer (level 28)",
+      "url": "/page/Item:Dawnbringer_(level_28)",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "revision": 668737,
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Returning",
+        "Sovereign Vorpal",
+        "Deadly XI",
+        "Bloodletter VII"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ]
+    },
+    "Furyform Gauntlets": {
+      "name": "Furyform Gauntlets",
+      "url": "/page/Item:Furyform_Gauntlets",
+      "ml": 21,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 631020,
+      "prefix": [
+        "Anger",
+        "Melee Alacrity 15%",
+        "False Life +38",
+        "Vitality +33"
+      ],
+      "positions": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Grip of the Marilith": {
+      "name": "Grip of the Marilith",
+      "url": "/page/Item:Grip_of_the_Marilith",
+      "ml": 11,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 707249,
+      "prefix": [
+        "Enchantment Focus +4",
+        "Insightful Enchantment Focus +2"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Grip of the Marilith": {
+      "name": "Legendary Grip of the Marilith",
+      "url": "/page/Item:Legendary_Grip_of_the_Marilith",
+      "ml": 35,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 707235,
+      "prefix": [
+        "Enchantment Focus +13",
+        "Insightful Enchantment Focus +6"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "The Wide Open Sky": {
+      "name": "The Wide Open Sky",
+      "url": "/page/Item:The_Wide_Open_Sky",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "revision": 667680,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Soul Tear",
+        "Holy 6",
+        "Coruscating 6",
+        "Red Augment Slot",
+        "Returning"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          3
+        ]
+      ]
+    },
+    "Epic Noxious Fang": {
+      "name": "Epic Noxious Fang",
+      "url": "/page/Item:Epic_Noxious_Fang",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "revision": 713339,
+      "prefix": [
+        "+9 Enhancement Bonus",
+        "Poisonous 4",
+        "Disintegration",
+        "Fortitude Save +9",
+        "Large Scorpion Poison",
+        "Returning"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ]
+    },
+    "Fate, the Knower of All": {
+      "name": "Fate, the Knower of All",
+      "url": "/page/Item:Fate,_the_Knower_of_All",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "revision": 667678,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Pick a Card",
+        "Sovereign Vorpal",
+        "Improved Deception",
+        "Metalline",
+        "Returning"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Storm": {
+      "name": "Legendary Storm",
+      "url": "/page/Item:Legendary_Storm",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Heavy Crossbows",
+      "revision": 666294,
+      "prefix": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Sovereign Lightning Strike",
+        "Shocking Blast 6",
+        "Screeching 15",
+        "Thunderstorm Lore +22%",
+        "Power of the Thunderstorm +151"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          6,
+          5,
+          5
+        ]
+      ]
+    },
+    "The Hallowed Splinters": {
+      "name": "The Hallowed Splinters",
+      "url": "/page/Item:The_Hallowed_Splinters",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Heavy Crossbows",
+      "revision": 667157,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Mind Tear",
+        "Holy 6",
+        "Blunted Ammunition"
+      ],
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ]
+    },
+    "Horseshoe Crab Shield (level 26)": {
+      "name": "Horseshoe Crab Shield (level 26)",
+      "url": "/page/Item:Horseshoe_Crab_Shield_(level_26)",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "revision": 700838,
+      "prefix": [
+        "+11 Enhancement Bonus",
+        "Improved Bashing",
+        "Natural Armor +11",
+        "Insightful Sheltering +5"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 16
+    },
+    "Epic Shield of the Demonic Soldier": {
+      "name": "Epic Shield of the Demonic Soldier",
+      "url": "/page/Item:Epic_Shield_of_the_Demonic_Soldier",
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "revision": 630410,
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Dazing VII",
+        "Impact",
+        "Quality Magical Sheltering +2"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 17
+    },
+    "Epic Unkor's Cleaver": {
+      "name": "Epic Unkor's Cleaver",
+      "url": "/page/Item:Epic_Unkor%27s_Cleaver",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Battle Axes",
+      "revision": 645951,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Keen",
+        "Improved Vorpal",
+        "Bleeding 4",
+        "Fracturing 4",
+        "Limb Chopper"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ]
+    },
+    "Legendary Unkor's Cleaver": {
+      "name": "Legendary Unkor's Cleaver",
+      "url": "/page/Item:Legendary_Unkor%27s_Cleaver",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Battle Axes",
+      "revision": 645952,
+      "prefix": [
+        "Jerky — 3 Charges",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Sovereign Vorpal",
+        "Bleeding 6",
+        "Fracturing 6",
+        "Limb Chopper"
+      ],
+      "positions": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          2
+        ]
+      ]
+    },
+    "Grix's Gouger": {
+      "name": "Grix's Gouger",
+      "url": "/page/Item:Grix%27s_Gouger",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "revision": 631308,
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Sovereign Vorpal",
+        "Electric Vulnerability",
+        "Shocking Blast 6",
+        "Insightful Magnetism +74",
+        "Quality Magnetism +36"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          4
+        ]
+      ]
+    },
+    "Legendary Planar Spike": {
+      "name": "Legendary Planar Spike",
+      "url": "/page/Item:Legendary_Planar_Spike",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Light Picks",
+      "revision": 672606,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Trace of Madness",
+        "Piercing 6",
+        "Heartseeker VII",
+        "Screeching 14"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ]
+    },
+    "Legendary Mirage": {
+      "name": "Legendary Mirage",
+      "url": "/page/Item:Legendary_Mirage",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "revision": 672773,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Deception +20",
+        "Enhanced Ghostly",
+        "Deception +11",
+        "Seeker +13"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "The Inferno's Demands": {
+      "name": "The Inferno's Demands",
+      "url": "/page/Item:The_Inferno%27s_Demands",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 690211,
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Keen"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Vivace, the Dreamcarver": {
+      "name": "Vivace, the Dreamcarver",
+      "url": "/page/Item:Vivace,_the_Dreamcarver",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "revision": 691460,
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Sound and Silence",
+        "Sonic Intensity +20%",
+        "Sonic Lore +22%",
+        "Resonance +148"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "Barnacled Buckler": {
+      "name": "Barnacled Buckler",
+      "url": "/page/Item:Barnacled_Buckler",
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "revision": 628429,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Riposte VIII",
+        "Competence Elemental Resistance +10",
+        "Corrosive Salt Guard",
+        "Vulnerability Guard",
+        "Sheltering +12"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          2,
+          2
+        ]
+      ],
+      "shield_bonus": 9
+    },
+    "Legendary Warden's Hand Turret": {
+      "name": "Legendary Warden's Hand Turret",
+      "url": "/page/Item:Legendary_Warden%27s_Hand_Turret",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Great Crossbows",
+      "revision": 670766,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Legendary Paralysis",
+        "Legendary Manslayer",
+        "Bonesplitter",
+        "Bludgeoning 7"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "Tenderizer": {
+      "name": "Tenderizer",
+      "url": "/page/Item:Tenderizer",
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "revision": 635265,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Adamantine",
+        "Impact",
+        "Stunning +10",
+        "Bleed"
+      ],
+      "positions": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    }
+  }
+}

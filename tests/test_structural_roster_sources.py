@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2763
+    assert sum(len(r["affixes"]) for r in rows) == 2642
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2447,3 +2447,28 @@ def test_item_prefix_receipts_reject_rank_changes_and_displaced_occurrences():
         coords[-1][2] += 1
         with TestCase().assertRaises(ValueError):
             c.passive_item_carrier(items[name], receipts[name], dict(row, coordinates=coords))
+
+
+def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    records = json.loads(carriers.SHARD.with_name("item_occurrence_prefixes.json").read_text())["records"]
+    receipts = json.loads(carriers.SHARD.read_text())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [item for item in raw if "occurrence_source" in item]
+    assert len(owners) == len(records) == 51
+    assert sum(len(row["positions"]) for row in records.values()) == 121
+    for item in owners:
+        name = item["name"]
+        row = records[name]
+        receipt = receipts[name]
+        restored = carriers.restore_item_occurrences(item, receipt, row)
+        printed, typed, residual = row["positions"][0]
+        for changed in (dict(row, revision=0), dict(row, prefix=row["prefix"][1:]),
+                        dict(row, positions=[[printed + 1, typed, residual], *row["positions"][1:]])):
+            with TestCase().assertRaises(ValueError):
+                carriers.restore_item_occurrences(item, receipt, changed)
+        for changed in (dict(item, url="/page/Item:Other"), dict(item, occurrence_source=""),
+                        dict(item, affixes=[*item["affixes"], restored[residual]])):
+            with TestCase().assertRaises(ValueError):
+                carriers.restore_item_occurrences(changed, receipt, row)

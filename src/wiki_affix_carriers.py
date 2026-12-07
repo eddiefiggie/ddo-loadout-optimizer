@@ -2744,6 +2744,40 @@ def passive_item_carrier(item, receipt, row):
     return "partial:item:passive:" + digest, output + tail[raw_index:]
 
 
+@lru_cache(maxsize=1)
+def item_occurrence_hosts():
+    path = SHARD.with_name("item_occurrence_prefixes.json")
+    return json.loads(path.read_text())["records"]
+
+
+def restore_item_occurrences(item, receipt, row):
+    """Reinsert independently sourced top-level effects before resolving earlier owners."""
+    name = item["name"]
+    fields = ("name", "url", "ml", "slot", "type")
+    if (not row or any(k in item and row[k] != item[k] for k in fields)
+            or row["revision"] != receipt.get("revid") or receipt.get("unread")):
+        raise ValueError(f"{name}: changed item occurrence receipt")
+    tail = list(item["affixes"])
+    digest = hashlib.sha256(json.dumps(
+        [row, signature(name, receipt), tail, item["affix_carrier_source"]],
+        sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    if digest != item.get("occurrence_source"):
+        raise ValueError(f"{name}: changed occurrence source, residual order or ownership")
+    grants = receipt["affixes"]
+    previous = (-1, -1, -1)
+    for printed, typed, residual in row["positions"]:
+        if (not all(a < b for a, b in zip(previous, (printed, typed, residual)))
+                or printed >= len(row["prefix"]) or typed >= len(grants) or residual > len(tail)):
+            raise ValueError(f"{name}: invalid occurrence coordinates")
+        previous = (printed, typed, residual)
+        stat, bonus, value = grants[typed]
+        affix = {"name": stat, "type": bonus, "value": fmt(stat, value, bonus)}
+        if grants.count(grants[typed]) != 1 or affix in tail:
+            raise ValueError(f"{name}: duplicate occurrence")
+        tail.insert(residual, affix)
+    return tail
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -2751,6 +2785,11 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    row = item_occurrence_hosts().get(name)
+    if row is not None or "occurrence_source" in item:
+        item = dict(item, affixes=restore_item_occurrences(item, receipt, row))
+        if token == "partial:item:occurrences":
+            return receipt["revid"], item["affixes"]
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
