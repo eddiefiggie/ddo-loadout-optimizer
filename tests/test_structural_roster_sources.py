@@ -19,6 +19,10 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     def digest(records):
         return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
 
+    # #1261 changes only the independently sourced Fiddle artifact flag.
+    assert digest(restored) == "9ab4e3a9bf03a684be8f86a0ef4015842b19fbcab0f0c04d8e04c92e1f564cfb"
+    fiddle = restored[3265]
+    assert fiddle["name"] == "Hyrsam's Fiddle" and fiddle.pop("artifact") is True
     assert digest(restored) == "d303a11982443030ffbc4d6571dfae6106c890386b1c825f6e013d63c7e3523d"
     # U75 preview-only items have no live acquisition pack.
     for index, suffix in enumerate(("Buckler", "Large Shield", "Small Shield", "Tower Shield"), 803):
