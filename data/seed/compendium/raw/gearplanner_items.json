@@ -266,11 +266,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -279,7 +274,8 @@
         "name": "+1 Starter Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:cafe1fc9a01ee3acc502d7076ba5a621a05d77ad84254d81516347efb24c2786"
+        "url_source": "wiki_receipt_path:cafe1fc9a01ee3acc502d7076ba5a621a05d77ad84254d81516347efb24c2786",
+        "affix_carrier_source": "partial:item:first:0f136658c02a7ef9c4084b9bae5ce68e29a29a0726d60266b703f0e26bc786ff"
     },
     {
         "affixes": [
@@ -3215,11 +3211,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Finesse",
                 "type": "Bool",
                 "value": 1
@@ -3235,7 +3226,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b600cdddf2d16f3eb931caea9786757c11073abd4e9bdc572dd47a29a5a73fea",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:first:65933f635dec4a75c10e25d3afcd633630934600279cc21bd145fcbeeddef2c3"
     },
     {
         "affixes": [],
@@ -3653,11 +3645,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
@@ -3668,7 +3655,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:14e25acc1360a4d6d55f8c88df0a7a6de0c72bb63a83c1fd07afa776e685b8bc"
     },
     {
         "affixes": [
@@ -4762,11 +4750,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Single-Mindedness",
                 "type": "Bool",
                 "value": 1
@@ -4784,7 +4767,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e9f7789eae25a495e6dfe92bbb7e895be683ce87253d4a605618b10f528d3671"
+        "url_source": "wiki_receipt_path:e9f7789eae25a495e6dfe92bbb7e895be683ce87253d4a605618b10f528d3671",
+        "affix_carrier_source": "partial:item:first:3cd74b4b69a417a6ca44c38cd4ed745527fc642c2c0c618fea330b2231371819"
     },
     {
         "affixes": [],
@@ -4857,11 +4841,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -4871,7 +4850,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:63f23c8154216b66c7e9a2542359d318db9867a16c62cebc50230a178b94e139"
+        "url_source": "wiki_receipt_path:63f23c8154216b66c7e9a2542359d318db9867a16c62cebc50230a178b94e139",
+        "affix_carrier_source": "partial:item:passive:1de4da654782b55464c491d1c34c9e0e06a24d7dcc8abf3d2824eb8596193759"
     },
     {
         "affixes": [],
@@ -5016,11 +4996,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -5030,7 +5005,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:8caf2c93f34fd41d404506126ac1d6c5ee426d3645384155a266f8e0c0af849a"
     },
     {
         "affixes": [],
@@ -5754,18 +5730,14 @@
                 "name": "Greater Shout clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
             }
         ],
         "name": "Blood's Bellows",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f387894f456f693e44e96e7c7246c43a73d2240c3d042e4c6fef78d6e4df9f1b"
     },
     {
         "affixes": [
@@ -11868,11 +11840,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "41"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -11882,7 +11849,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:20308e5749a8b83a0a093477ff425bb89af1914b318b9bb2e93b0198b8fb3d1f"
+        "url_source": "wiki_socket_path:20308e5749a8b83a0a093477ff425bb89af1914b318b9bb2e93b0198b8fb3d1f",
+        "affix_carrier_source": "partial:item:passive:01931a96d44c24824b0df42a026c2d016d3d87093b825a113d733a203e3cb75b"
     },
     {
         "affixes": [
@@ -13966,11 +13934,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "True Chaos",
                 "type": "Bool",
                 "value": 1
@@ -13985,7 +13948,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:796b714c2946b694344b303c7baafc27c77f01da9075afb73af6b615b4690b61"
     },
     {
         "affixes": [],
@@ -17499,11 +17463,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Lesser Dragonmark Charges",
                 "type": "Enhancement",
                 "value": "1"
@@ -17513,7 +17472,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4717d95d997d88ea462a8e73acb9103ffe17a42240192efe8a8bb7dd66df4b4c"
     },
     {
         "affixes": [],
@@ -19368,11 +19328,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Rock Shattering",
                 "type": "Bool",
                 "value": 1
@@ -19382,7 +19337,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:e503b0df5b5356a4333ce87b59b825ff9558f8288fe298ec74064de9baddf7e0"
     },
     {
         "affixes": [],
@@ -20869,11 +20825,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "10"
@@ -20884,7 +20835,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a6c248fad47daff4f944caa4fda001b69aeeca62b50b7be5b893df9209d92c48"
     },
     {
         "affixes": [
@@ -24326,11 +24278,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Curse of Clumsiness",
                 "type": "Bool",
                 "value": 1
@@ -24341,7 +24288,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:56577c2777cf40e50f149fe7a956f00fe1b9243de795158976551c09a735dc88"
     },
     {
         "affixes": [
@@ -24598,11 +24546,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "9"
@@ -24612,7 +24555,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6924db613e7c34283de970be78f00b6ce40b4c7dfc61e2a76b11a9e2587dfffd"
     },
     {
         "affixes": [],
@@ -29905,11 +29849,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -29918,7 +29857,8 @@
         "name": "Fists of Justice",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:03ac712965d5bdfb90eeabb1c1f3fb0bc12b3f9f90e147d1584ec7e318efcd9d"
+        "url_source": "wiki_receipt_path:03ac712965d5bdfb90eeabb1c1f3fb0bc12b3f9f90e147d1584ec7e318efcd9d",
+        "affix_carrier_source": "partial:item:passive:0c26f0c7643c543a079897b950d5c470002cad8e1d25f871c018a3345320fafb"
     },
     {
         "affixes": [],
@@ -32336,11 +32276,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -32350,7 +32285,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:c2afe0d287a3571ffc97ecd3c04a20637ade1786ea1695f1e561601d8aa6c390"
     },
     {
         "affixes": [],
@@ -32392,11 +32328,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Curse of Dullness",
                 "type": "Bool",
                 "value": 1
@@ -32407,7 +32338,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:01d24c7649ec49fb30dde0b2cb7bf3171a753d4e9e1d6281cfa68b41f3b5eeee"
+        "url_source": "wiki_socket_path:01d24c7649ec49fb30dde0b2cb7bf3171a753d4e9e1d6281cfa68b41f3b5eeee",
+        "affix_carrier_source": "partial:item:passive:2cbb5ca9b6d099ac03fe57a2488fce68b848d35f6c52072ef90380d9c39d9122"
     },
     {
         "affixes": [],
@@ -33275,11 +33207,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Stench",
                 "type": "Bool",
                 "value": 1
@@ -33289,7 +33216,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2645174987105b32135521d95732d3a502d1385176e95d870b21c4a29ca4f84a"
+        "url_source": "wiki_socket_path:2645174987105b32135521d95732d3a502d1385176e95d870b21c4a29ca4f84a",
+        "affix_carrier_source": "partial:item:first:180d03afcf8d8e995e1330e7299ceb3e981382f21962308b4966c3843d53128f"
     },
     {
         "affixes": [],
@@ -36618,11 +36546,6 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -36639,7 +36562,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:02b28fa5989bb1ffa37ee9db3af417d4e7c6bb7dc9113990d3576c94ee32801c"
     },
     {
         "affixes": [],
@@ -38245,11 +38169,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Cosmic",
                 "type": "Bool",
                 "value": 1
@@ -38259,7 +38178,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:0149f8815df9729eb62409332e59cdcbcf1f38e44242071ab1b08ab86c845f8c"
     },
     {
         "affixes": [
@@ -39171,11 +39091,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -39184,7 +39099,8 @@
         "name": "Knight's Gauntlets",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a6fc27d4278d177eac0e7aa9a245e5dd84b141bdd4924d4c713305c48908f102"
+        "url_source": "wiki_receipt_path:a6fc27d4278d177eac0e7aa9a245e5dd84b141bdd4924d4c713305c48908f102",
+        "affix_carrier_source": "partial:item:passive:2878d2860dc004bac373f3750ef2b91d4eaee43d0e878e62bb27149023bc6fa5"
     },
     {
         "affixes": [],
@@ -39250,11 +39166,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -39264,7 +39175,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:3691aa3e4f5d5c6a93758168e86e5f1e40a3c059ccc0cf3167ee82a9e29973c4"
     },
     {
         "affixes": [
@@ -44243,11 +44155,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "269"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -44267,7 +44174,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:403e0650b6154e1ad9859d491e89dd13d44712fec897c74e316da5ba89b53878"
+        "url_source": "wiki_socket_path:403e0650b6154e1ad9859d491e89dd13d44712fec897c74e316da5ba89b53878",
+        "affix_carrier_source": "partial:item:passive:fb5af76c6d99e73d21fa7110bb031ba321b377dbaeda2804455091ccab0e1106"
     },
     {
         "affixes": [
@@ -51424,11 +51332,6 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -51445,7 +51348,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:d9cbb288ed4e951184899196af0a7a00f9cdc66d83d19dd868893c10cabc0f70"
     },
     {
         "affixes": [],
@@ -62248,11 +62152,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Curse of Clumsiness",
                 "type": "Bool",
                 "value": 1
@@ -62263,7 +62162,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4a9b448cc154d0c0ad5adf6b43e83750d42c446e5bb8f2dc155534a81ec8734c"
     },
     {
         "affixes": [
@@ -63555,11 +63455,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Smiting",
                 "type": "Bool",
                 "value": 1
@@ -63569,15 +63464,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:43b45f4aca8006af04497a25743455724593c3edd6130bfa7e660cd630e858ff"
+        "url_source": "wiki_socket_path:43b45f4aca8006af04497a25743455724593c3edd6130bfa7e660cd630e858ff",
+        "affix_carrier_source": "partial:item:first:e44bed71348c1f56edc6e5493c328fd5632aa72abbdaca7048ff5393635d6375"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
             {
                 "name": "Ghost Touch",
                 "type": "Bool",
@@ -63593,7 +63484,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a710f4666873a2c2862f732ba101e5f87acfb33f3e54c2c5c8cc4515a46580f4"
+        "url_source": "wiki_socket_path:a710f4666873a2c2862f732ba101e5f87acfb33f3e54c2c5c8cc4515a46580f4",
+        "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8"
     },
     {
         "affixes": [
@@ -65089,11 +64981,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "3"
@@ -65103,7 +64990,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:48d333283234213a5d5fec67a51950b92a4cc64ee4b3de7d7bece75f1cb9eded"
     },
     {
         "affixes": [],
@@ -65892,11 +65780,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -65906,7 +65789,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:008650d9abda9f8dc711125bd70785b8a35b08734bf7dd1effe706ad6811f7d3"
     },
     {
         "affixes": [],
@@ -69036,11 +68920,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
@@ -69050,7 +68929,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:16dec3d7acd6c83ff760380579c49066c57eb3ad8f311c13bd7b0d0622273e7f"
     },
     {
         "affixes": [],
@@ -71038,11 +70918,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
@@ -71052,7 +70927,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9976ce92396369cf97df29989578486b47379acef54acd74812a9d0f94be1d4c"
+        "url_source": "wiki_socket_path:9976ce92396369cf97df29989578486b47379acef54acd74812a9d0f94be1d4c",
+        "affix_carrier_source": "partial:item:first:c10a3036c2162817323095a501359177612a8c8a9bee63435392de7654632829"
     },
     {
         "affixes": [],
@@ -76839,11 +76715,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
@@ -76853,7 +76724,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f9f20231498ca72a9cf5b16e1ff11690d9eb9f9b0dbe85d1a8643bc7041c5f2f"
+        "url_source": "wiki_socket_path:f9f20231498ca72a9cf5b16e1ff11690d9eb9f9b0dbe85d1a8643bc7041c5f2f",
+        "affix_carrier_source": "partial:item:first:62acd90812b6d1b6774f6204161ee07704b0cc8ea0c65f1035c1f9c8852f2f24"
     },
     {
         "affixes": [],
@@ -78714,11 +78586,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "6"
@@ -78728,7 +78595,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:99cdfdf0feb421f83015e068db6db2791559067a90fa96ceee114e90617dece8"
     },
     {
         "affixes": [],
@@ -82811,11 +82679,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "2"
@@ -82825,7 +82688,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:3738516bfb55b6a4d1d59c183a0ff7e8b92e7437b41614aae253d34097b70e55"
     },
     {
         "affixes": [],
@@ -85411,11 +85275,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -85429,7 +85288,8 @@
         "name": "Tchurvul's Kukri",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754"
     },
     {
         "affixes": [
@@ -85969,11 +85829,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Improved Smiting",
                 "type": "Bool",
                 "value": 1
@@ -85988,7 +85843,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:ae23702c8b8a5c643dd41fdf1d4270d74a789a61b489cc36c74516d5b4f0a840"
     },
     {
         "affixes": [
@@ -86245,11 +86101,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Legendary Vacuum",
                 "type": "Bool",
                 "value": 1
@@ -86260,15 +86111,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:8ba5d443158278c26db9e030c4456a4fa2ef2faa899949b8f9e1a3202888fa7b"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
             {
                 "name": "Legendary Vacuum",
                 "type": "Bool",
@@ -86280,7 +86127,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:a217da42baf6beb60f26f9528f2bc6ef8c557a8160f710a30e680e330f8db897"
     },
     {
         "affixes": [],
@@ -91651,11 +91499,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "2"
@@ -91665,7 +91508,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f8af6aae3aeecc99788e8d09838679b022e535a25a263eb363a09e5872799f9f"
     },
     {
         "affixes": [],
@@ -92020,11 +91864,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -92034,7 +91873,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:23dc5f37ded62d7a4b58ff8be3e3bf4d0b4e48042a5cf535021f432d7c14179f"
     },
     {
         "affixes": [],

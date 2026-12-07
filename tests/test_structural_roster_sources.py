@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3086
+    assert sum(len(r["affixes"]) for r in rows) == 3046
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1949,12 +1949,12 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r["name"] in c.ITEM_FIRST_GRANTS]
     assert all(r["affix_carrier_source"].startswith(("partial:item:first:", "partial:item:passive:")) for r in owners)
-    assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 8
+    assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 23
     for row in owners:
         name = row["name"]
         receipt = receipts[name]
         c.carrier_affixes(row)
-        for key, value in (("ml", -1), ("slot", "Armor"), ("url", "/page/Item:Other"), ("type", "Clubs")):
+        for key, value in (("ml", -1), ("slot", "Armor"), ("url", "/page/Item:Other"), ("type", "Armor")):
             with TestCase().assertRaises(ValueError):
                 c.individual_first_grant(dict(row, **{key: value}), receipt)
         for change in ({"unread": ["<unknown>"]}, {"revid": 0}, {"affixes": receipt["affixes"] * 2},
@@ -2111,8 +2111,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 563 and len(rows) == 554
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1312
+    assert len(owners) == 588 and len(rows) == 579
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1337
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2354,6 +2354,10 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         ("Omniscience", 2, "Insightful Fortification +25%"),
         ("Backstabber's Gloves (level 12)", 1, "Sneak Attack Bonus +4"),
         ("Ember Sickle", 1, "Flaming"),
+        ("Dampened Greatclub of the Scrag", 0, "+2 Enhancement Bonus"),
+        ("Blood's Bellows", 1, "+10 Enhancement Bonus"),
+        ("Epic Barbette's Bracer", 0, "Strength +4"),
+        ("Legendary Helm of the Warblade", 0, "Resistance +2"),
         ("Thaarak Wraps", 6, "Insightful Acid Resistance +10"),
         ("Flame Blade (level 30)", 3, "Flaming Blast 6"),
         ("First Light (level 10)", 3, "Coruscating 7"),

@@ -128,6 +128,21 @@ def first_weapon_enhancement(item, receipt):
 # Individual item pages directly inspected on December 6. Record the first
 # enchantment and the separate damage-row reading for the same revision.
 ITEM_FIRST_GRANTS = {
+    'Axe of the Unseen Blow': ('Axe_of_the_Unseen_Blow', 14, 'Hand Axes', 671289, '+5 Enhancement Bonus', 5),
+    'Mace of Smiting': ('Mace_of_Smiting', 6, 'Heavy Maces', 633353, '+3 Enhancement Bonus', 3),
+    'Mace of the Wraith': ('Mace_of_the_Wraith', 6, 'Heavy Maces', 633354, '+3 Enhancement Bonus', 3),
+    "The Butcher's Teeth": ('The_Butcher%27s_Teeth', 35, 'Heavy Maces', 714116, '+16 Enhancement Bonus', 16),
+    'Ironwood Khopesh (level 25)': ('Ironwood_Khopesh_(level_25)', 25, 'Khopeshes', 649658, '+7 Enhancement Bonus', 7),
+    "Tchurvul's Kukri": ('Tchurvul%27s_Kukri', 8, 'Kukris', 672534, '+1 Enhancement Bonus', 1),
+    'Poison-Tipped Crossbow': ('Poison-Tipped_Crossbow', 4, 'Light Crossbows', 666311, '+3 Enhancement Bonus', 3),
+    "Belashyrra's Cleansed Scepter": ('Belashyrra%27s_Cleansed_Scepter', 16, 'Light Hammers', 690948, '+5 Enhancement Bonus', 5),
+    "The Butcher's Tongue": ('The_Butcher%27s_Tongue', 35, 'Light Maces', 714117, '+16 Enhancement Bonus', 16),
+    '+1 Starter Shortbow': ('%2B1_Starter_Shortbow', 2, 'Short Bows', 627679, '+1 Enhancement Bonus', 1),
+    'Scorpion Tail Shortbow': ('Scorpion_Tail_Shortbow', 4, 'Short Bows', 634518, '+2 Enhancement Bonus', 2),
+    'Gnashtooth Sickle': ('Gnashtooth_Sickle', 2, 'Sickles', 672926, '+2 Enhancement Bonus', 2),
+    'Shining Crescents': ('Shining_Crescents', 10, 'Sickles', 722377, '+5 Enhancement Bonus', 5),
+    'Earthshatter Warhammer': ('Earthshatter_Warhammer', 16, 'War Hammers', 629699, '+5 Enhancement Bonus', 5),
+    'The Banhammer': ('The_Banhammer', 15, 'War Hammers', 669994, '+5 Enhancement Bonus', 5),
     "+1 Starter Great Axe": ("%2B1_Starter_Great_Axe", 2, "Great Axes", 627665, "+1 Enhancement Bonus", 1),
     "+2 Starter Great Axe": ("%2B2_Starter_Great_Axe", 4, "Great Axes", 627686, "+2 Enhancement Bonus", 2),
     "Drysvayla's Axe": ("Drysvayla%27s_Axe", 10, "Great Axes", 683312, "+5 Enhancement Bonus", 5),
@@ -1364,6 +1379,7 @@ _SPECTRE_BUCKLERS = {
 
 
 _INDIVIDUAL_WEAPON_PREFIXES = {
+    629305: ("Great Clubs", 7, "Dampened", "+2 Enhancement Bonus"),
     672659: ('Rapiers', 1, 'Masterwork', 'Fire Touch'),
     666433: ('Repeating Light Crossbows', 1, 'Masterwork', 'Fire Touch'),
     629772: ('Short Bows', 1, 'Masterwork', 'Fire Touch'),
@@ -1783,7 +1799,16 @@ def passive_item_carrier(item, receipt, row):
     elif shield:
         with SHARD.with_name("shield_bonuses.csv").open(newline="") as stream:
             bonuses = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
-        if (not category_row or len(bonuses) != 1 or bonuses[0]["shield_type"] != row["type"]
+        if revision == 628620:
+            if (name != "Blood's Bellows" or row["url"] != "/page/Item:Blood%27s_Bellows"
+                    or row["type"] != "Large shields" or row["ml"] != 16 or row.get("shield_bonus") != 10
+                    or row["lines"] != ["Greater Shout", "+5 Enhancement Bonus"] or category_row):
+                raise ValueError(f"{name}: changed individual shield receipt")
+            retained["Greater Shout"] = ("Greater Shout clicky", "Bool", 1)
+            ranked["+5 Enhancement Bonus"] = ["Enhancement Bonus (Armor)", "Enhancement", 5]
+        elif not category_row:
+            raise ValueError(f"{name}: missing category shield receipt")
+        if (len(bonuses) != 1 or bonuses[0]["shield_type"] != row["type"]
                 or int(bonuses[0]["minimum_level"]) != row["ml"]
                 or int(bonuses[0]["shield_bonus"]) != row.get("shield_bonus")):
             raise ValueError(f"{name}: changed shield infobox")
@@ -2126,6 +2151,10 @@ def passive_item_carrier(item, receipt, row):
                 "Nightmares": ("fixed_weapon_effect_labels", 4),
             }[line]
             fixed = (table, 670930, line, line, "Bool")
+        if revision == 629305 and printed == 0 and line == "Dampened":
+            if row.get("damage_bonus") != 2:
+                raise ValueError(f"{name}: changed damage row")
+            fixed = ("fixed_weapon_effect_labels", 670925, line, line, "Bool")
         if revision == 633814 and printed == 0 and line == "Heightened Awareness 4":
             fixed = ("fixed_ranked_equipment", 527601, "Heightened Awareness", "4", "Insight")
         if revision in (664078, 664079) and printed == 2 and line == "Alchemical Conservation":

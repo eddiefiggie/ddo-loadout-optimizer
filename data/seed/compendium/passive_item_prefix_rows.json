@@ -15977,6 +15977,460 @@
           3
         ]
       ]
+    },
+    "Dampened Greatclub of the Scrag": {
+      "name": "Dampened Greatclub of the Scrag",
+      "url": "/page/Item:Dampened_Greatclub_of_the_Scrag",
+      "type": "Great Clubs",
+      "slot": "Weapon",
+      "ml": 7,
+      "item_revision": 629305,
+      "lines": [
+        "Dampened",
+        "+2 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "damage_bonus": 2
+    },
+    "Conduit of the Arcane": {
+      "name": "Conduit of the Arcane",
+      "url": "/page/Item:Conduit_of_the_Arcane",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "ml": 3,
+      "item_revision": 629109,
+      "lines": [
+        "Wizardry +41"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Conduit of the Arcane": {
+      "name": "Legendary Conduit of the Arcane",
+      "url": "/page/Item:Legendary_Conduit_of_the_Arcane",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "ml": 29,
+      "item_revision": 631976,
+      "lines": [
+        "Wizardry +269"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Dragonmarked Necklace": {
+      "name": "Dragonmarked Necklace",
+      "url": "/page/Item:Dragonmarked_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 629613,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Gilvaenor's Necklace": {
+      "name": "Gilvaenor's Necklace",
+      "url": "/page/Item:Gilvaenor%27s_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 631085,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Oremi's Necklace": {
+      "name": "Oremi's Necklace",
+      "url": "/page/Item:Oremi%27s_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 633827,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Stalwart Necklace": {
+      "name": "Stalwart Necklace",
+      "url": "/page/Item:Stalwart_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 635022,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Verik's Necklace": {
+      "name": "Verik's Necklace",
+      "url": "/page/Item:Verik%27s_Necklace",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 18,
+      "item_revision": 635710,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Belt of the Defenders of Siberys": {
+      "name": "Belt of the Defenders of Siberys",
+      "url": "/page/Item:Belt_of_the_Defenders_of_Siberys",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 628533,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Knost's Belt": {
+      "name": "Knost's Belt",
+      "url": "/page/Item:Knost%27s_Belt",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 631679,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Morgana's Belt": {
+      "name": "Morgana's Belt",
+      "url": "/page/Item:Morgana%27s_Belt",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 633530,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Vorne's Belt": {
+      "name": "Vorne's Belt",
+      "url": "/page/Item:Vorne%27s_Belt",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 18,
+      "item_revision": 635736,
+      "lines": [
+        "Constitution +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Linen Wraps": {
+      "name": "Epic Linen Wraps",
+      "url": "/page/Item:Epic_Linen_Wraps",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 25,
+      "item_revision": 630207,
+      "lines": [
+        "Strength +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Fists of Justice": {
+      "name": "Fists of Justice",
+      "url": "/page/Item:Fists_of_Justice",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 15,
+      "item_revision": 630869,
+      "lines": [
+        "Strength +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Knight's Gauntlets": {
+      "name": "Knight's Gauntlets",
+      "url": "/page/Item:Knight%27s_Gauntlets",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 15,
+      "item_revision": 631671,
+      "lines": [
+        "Strength +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Linen Wraps": {
+      "name": "Linen Wraps",
+      "url": "/page/Item:Linen_Wraps",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 7,
+      "item_revision": 633260,
+      "lines": [
+        "Strength +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Memories of the Mighty": {
+      "name": "Epic Memories of the Mighty",
+      "url": "/page/Item:Epic_Memories_of_the_Mighty",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 23,
+      "item_revision": 630235,
+      "lines": [
+        "Strength +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Memories of the Mighty": {
+      "name": "Memories of the Mighty",
+      "url": "/page/Item:Memories_of_the_Mighty",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 6,
+      "item_revision": 633483,
+      "lines": [
+        "Strength +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Belt of Brute Strength": {
+      "name": "Belt of Brute Strength",
+      "url": "/page/Item:Belt_of_Brute_Strength",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 9,
+      "item_revision": 628520,
+      "lines": [
+        "Strength +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Girdle of Giants' Brawn (level 14)": {
+      "name": "Girdle of Giants' Brawn (level 14)",
+      "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_14)",
+      "type": "Waist items",
+      "slot": "Belt",
+      "ml": 14,
+      "item_revision": 649423,
+      "lines": [
+        "Strength +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Barbette's Bracers": {
+      "name": "Barbette's Bracers",
+      "url": "/page/Item:Barbette%27s_Bracers",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "ml": 14,
+      "item_revision": 628427,
+      "lines": [
+        "Insightful Strength +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Barbette's Bracer": {
+      "name": "Epic Barbette's Bracer",
+      "url": "/page/Item:Epic_Barbette%27s_Bracer",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "ml": 28,
+      "item_revision": 629828,
+      "lines": [
+        "Insightful Strength +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Helm of the Warblade": {
+      "name": "Helm of the Warblade",
+      "url": "/page/Item:Helm_of_the_Warblade",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 13,
+      "item_revision": 685233,
+      "lines": [
+        "Quality Resistance +1"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Helm of the Warblade": {
+      "name": "Legendary Helm of the Warblade",
+      "url": "/page/Item:Legendary_Helm_of_the_Warblade",
+      "type": "Head items",
+      "slot": "Helm",
+      "ml": 33,
+      "item_revision": 685371,
+      "lines": [
+        "Quality Resistance +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Blood's Bellows": {
+      "name": "Blood's Bellows",
+      "url": "/page/Item:Blood%27s_Bellows",
+      "ml": 16,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "item_revision": 628620,
+      "shield_bonus": 10,
+      "lines": [
+        "Greater Shout",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
     }
   }
 }
