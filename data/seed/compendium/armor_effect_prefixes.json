@@ -6655,6 +6655,82 @@
         "Identity Crisis": "Enemies hit with the weapon have significantly slowed movement.",
         "Nearly Finished": "Nested entries: Purple augment slot, Fetters of Unreality, Completed Weapon."
       }
+    },
+    "Calamity, a Brush with Death": {
+      "name": "Calamity, a Brush with Death",
+      "url": "/page/Item:Calamity,_a_Brush_with_Death",
+      "ml": 28,
+      "revision": 654107,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fetters of Unreality",
+        "Crippling Flames"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Crippling Flames": "On hit, 5% chance to apply two negative levels. On critical hit, deals 10d20+125 Fire damage."
+      }
+    },
+    "Duergarcraft Khopesh": {
+      "name": "Duergarcraft Khopesh",
+      "url": "/page/Item:Duergarcraft_Khopesh",
+      "ml": 11,
+      "revision": 701508,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Slashing 3",
+        "Gashing 7",
+        "Banishing 45"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Banishing 45": "On hit, deals 3d6 Bane damage to Outsiders. On a vorpal hit with this weapon, an Outsider below 1880 HP is instantly slain; above 1880 HP it takes 3d20 damage."
+      }
+    },
+    "Ironwood Khopesh (level 25)": {
+      "name": "Ironwood Khopesh (level 25)",
+      "url": "/page/Item:Ironwood_Khopesh_(level_25)",
+      "ml": 25,
+      "revision": 649658,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Stone Prison",
+        "Cosmic"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Cosmic": "A successful hit deals an extra 3d6 Force damage."
+      }
     }
   }
 }

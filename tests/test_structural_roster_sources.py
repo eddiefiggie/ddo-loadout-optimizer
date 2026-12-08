@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 230 and owners.keys() == records.keys()
+    assert len(records) == 233 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 430
+    assert count == 433
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3565,6 +3565,9 @@ def test_weapon_presence_effects_reject_unverified_amounts():
         ("Tchurvul's Kukri", "Curse of Repulsiveness", "On hit lowers enemy Charisma."),
         ("Legendary Midnight Greetings", "Utter Disintegration", "On hit 5% chance of 100 damage."),
         ("The Labrythine Edge", "Identity Crisis", "Slows by 50% for 5 seconds."),
+        ("Calamity, a Brush with Death", "Crippling Flames", "Negative levels last one minute."),
+        ("Duergarcraft Khopesh", "Banishing", "At exactly 1880 HP deals 3d20 Bane."),
+        ("Ironwood Khopesh (level 25)", "Cosmic", "Critical hits deal 3d6 Force."),
         ("Epic Crisis Claw", "Maiming", "Deals piercing damage."),
         ("Legendary Maiming Rocksplitter", "Maiming", "Deals damage on every hit."),
         ("Vampiric Rocksplitter", "Vampirism", "Heals two HP per second."),

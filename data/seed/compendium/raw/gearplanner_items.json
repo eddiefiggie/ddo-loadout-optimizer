@@ -8299,20 +8299,15 @@
         "affix_carrier_source": "numeric:eb8e53616e8502f87c4a10785f331f3e70897f306a9c5656f8b0dc68d1d49a61"
     },
     {
-        "affixes": [
-            {
-                "name": "Crippling Flames",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Calamity, a Brush with Death",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:5b4c94af9f1d5aa1f341e27b1aa2cd2404cf34a4fe490e7ad965a6a4606ff209"
+        "affix_carrier_source": "partial:item:passive:5b4c94af9f1d5aa1f341e27b1aa2cd2404cf34a4fe490e7ad965a6a4606ff209",
+        "armor_effect_source": "db4631d90c1d7facbbb2de64449de19f3378ef90e5ade966362a29a499945472"
     },
     {
         "affixes": [],
@@ -17913,20 +17908,15 @@
         "affix_carrier_source": "numeric:49e5b0b1162c1a50cce8a5db44a1acf3002090fc74e0d1717ea893015c406ebf"
     },
     {
-        "affixes": [
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Duergarcraft Khopesh",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c5db7b3ca022181313694977737956567a18ecc817fee6ee68b369e72fde57bb",
-        "affix_carrier_source": "partial:item:passive:2b35f7885dbf531ea082704fff54871aade8902e8077c9e3757af2fd4a1c7fbc"
+        "affix_carrier_source": "partial:item:passive:2b35f7885dbf531ea082704fff54871aade8902e8077c9e3757af2fd4a1c7fbc",
+        "armor_effect_source": "03d903df3ff079c2822045612dfc99b756c461719630968ba52ac5a2ab18c706"
     },
     {
         "affixes": [],
@@ -36324,19 +36314,14 @@
         "affix_carrier_source": "numeric:1401c1f83bd7076b38ce66e91548fdc57f91a77672cc9204db2e6cdbd7265eb8"
     },
     {
-        "affixes": [
-            {
-                "name": "Cosmic",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ironwood Khopesh (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:0149f8815df9729eb62409332e59cdcbcf1f38e44242071ab1b08ab86c845f8c"
+        "affix_carrier_source": "partial:item:first:0149f8815df9729eb62409332e59cdcbcf1f38e44242071ab1b08ab86c845f8c",
+        "armor_effect_source": "d937e721ee5b1c3115747b9d0e0cb757a5c4fcf2377f61ba4a0efba9115b5963"
     },
     {
         "affixes": [
