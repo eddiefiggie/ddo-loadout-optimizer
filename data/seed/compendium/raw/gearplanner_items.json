@@ -9020,64 +9020,44 @@
         "occurrence_source": "29cadbdd024e98eb80e09a4c75b862c01ab6a9c33892bd9d9539cc6d1b6f02f5"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 12)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:d6b63dd15e20ef539a14ede94db339a8fd1a44e3d30e9cc29df61db25054d9d6"
+        "affix_carrier_source": "partial:category:item:passive:d6b63dd15e20ef539a14ede94db339a8fd1a44e3d30e9cc29df61db25054d9d6",
+        "armor_effect_source": "088943a2975dc49f551b45a01c4a635d63fbeadf0e381aa9980b2db42e1f1099"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "14"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 16)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:cd7f2b05bde55b7c75725e7d55ef2225f874d2d3bc697abbde8aa18f67152592"
+        "affix_carrier_source": "partial:category:item:passive:cd7f2b05bde55b7c75725e7d55ef2225f874d2d3bc697abbde8aa18f67152592",
+        "armor_effect_source": "8d157404b1dc79cbcdfbd152ded41284d735189192f6266f7cd3af56e135a222"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:fea8c476e2ce97dda290cc7d21269ad125a959ed13d5d77c9589e05998974c76"
+        "affix_carrier_source": "partial:category:item:passive:fea8c476e2ce97dda290cc7d21269ad125a959ed13d5d77c9589e05998974c76",
+        "armor_effect_source": "10ca6a0e92ada102f0c564264673c99c99bed79bc93b1ff572fd981025e7774a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:aa893d1060690cbb5db010fa42f213aaa80d02e7ef7634b77e47976f35c96c15"
+        "affix_carrier_source": "partial:category:item:passive:aa893d1060690cbb5db010fa42f213aaa80d02e7ef7634b77e47976f35c96c15",
+        "armor_effect_source": "14f39e80472f49853b97348f874ac8d0263173ed137d210a766af7e79a5f82a2"
     },
     {
         "affixes": [],
@@ -16423,66 +16403,36 @@
         "affix_carrier_source": "numeric:cda9c8b2fb2444e204c7b78553f0b202d79ffe6899c8b4053a4beab780775040"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Celestial Avenger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c0619cbffcb4cf44edecff02ca429aea1a381fa8a42fe3d1bb4baad72eb1e454",
         "pack_source": "wiki_access:2f96b023deb349520668ee6ae1a9356713ea42966e4297440d2b05f66097a164",
-        "affix_carrier_source": "partial:category:0:0:f499aa2fc67be999d889da82a6c7d9ac549a9d8375854384ef4c2ad48a2cdd98"
+        "affix_carrier_source": "partial:category:0:0:f499aa2fc67be999d889da82a6c7d9ac549a9d8375854384ef4c2ad48a2cdd98",
+        "armor_effect_source": "62d633764e3d25eac5d80a3b0cd60f8056f2af572373e2aa234fe62f85ea25d1"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Celestial Sage",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:26939b1736228f5f0fa33757b8a2852783edfcd708167bd9f96a86dbcc8647ec",
         "pack_source": "wiki_access:7e81f76cbfab02cc88cce575f20fd3ce655ee895403c5fec525c00ce6ce861f5",
-        "affix_carrier_source": "partial:category:0:0:77163640c53a8275e9a68094d23f3fa2a8feade3d0022456b1ed5c0cbe08f7a0"
+        "affix_carrier_source": "partial:category:0:0:77163640c53a8275e9a68094d23f3fa2a8feade3d0022456b1ed5c0cbe08f7a0",
+        "armor_effect_source": "b6d9d298992fae63184e5cba37f4794ba97a294e31ff823485eff5396fcd7fc7"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Claw",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:e155c8b9527b513f1c6ebb2edf17bafed963624c3f56b87879d5f166f115cf4e"
+        "affix_carrier_source": "partial:item:passive:e155c8b9527b513f1c6ebb2edf17bafed963624c3f56b87879d5f166f115cf4e",
+        "armor_effect_source": "113117ccb0891eb39b6789f9960593edea5c25a1ee17819bc9152df0c7a3f1b9"
     },
     {
         "affixes": [],
@@ -20443,23 +20393,13 @@
         "affix_carrier_source": "numeric:514bdebc83fddec0624bc711635f3a72090aa1d778164d509c96ed8ec1b31a1a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Epic",
-                "value": "15"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Blademark's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0359681bc8b7475ff537b8fbe119989dcb98bf731631236eb54a9c3f8bf393cc"
+        "affix_carrier_source": "partial:category:item:passive:0359681bc8b7475ff537b8fbe119989dcb98bf731631236eb54a9c3f8bf393cc",
+        "armor_effect_source": "78ba11bcac4e349100ff68cb76788eeed8e7f5f25a18a00cbbcfeddd54965eec"
     },
     {
         "affixes": [],
@@ -21041,49 +20981,34 @@
         "structure_source": "wiki_equipment_category_708443"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cavalry Plate (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:bf125466fb67d718d78662cf356f555c2b05943ae8795afc6df4f2b6cf848e7c"
+        "affix_carrier_source": "partial:category:item:passive:bf125466fb67d718d78662cf356f555c2b05943ae8795afc6df4f2b6cf848e7c",
+        "armor_effect_source": "3468e26df919e62405b2336d45ea067d7e1cd5a217e6303e7423178c487064d1"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cavalry Plate (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:15f6b1e4840544e54fd43ef7c7376a5e647307d441a9d6498da813ee420b49bb"
+        "affix_carrier_source": "partial:category:item:passive:15f6b1e4840544e54fd43ef7c7376a5e647307d441a9d6498da813ee420b49bb",
+        "armor_effect_source": "4b74c20ba3ad8c14ebe5adaf1a810f1c1974861fc932b66ad4390d1b24126c6e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cavalry Plate (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c760d756dfaf7518c72ed0bbae6a97195f604ddb253b966082c6d5cf171b2dde"
+        "affix_carrier_source": "partial:category:item:passive:c760d756dfaf7518c72ed0bbae6a97195f604ddb253b966082c6d5cf171b2dde",
+        "armor_effect_source": "c1c825794d63fce49c5c979ae993e493f5c4be8d6932d5dfd676e674ab186274"
     },
     {
         "affixes": [
@@ -22841,18 +22766,13 @@
         "url_source": "wiki_receipt_path:e4c5a1b06c87462b0bf2d06b7dae6e5bec84de2057650997faa3ff3e43a96bcf"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Full Plate of the Ringleader",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:6c4e9c27463e2945dc19bfef9a8ab33b7633d82ebb5cf388a651a85e194c053d"
+        "affix_carrier_source": "partial:category:item:passive:6c4e9c27463e2945dc19bfef9a8ab33b7633d82ebb5cf388a651a85e194c053d",
+        "armor_effect_source": "ef6ef926d203caa0017fc8b3c2b5aaa5448b031af42d883926b1545c0db9deb6"
     },
     {
         "affixes": [],
@@ -23354,19 +23274,14 @@
         "upgrade_host_source": "2f9b30af716a276fb9928f5c52fcb1d1ef2c475ec4cdd060e6b3b4b0cae6e2d6"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Infested Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:94c8420c1f6883e06d600c6a2e0baa98c525ad7520027b2ae9bd0b47be2f1308"
+        "affix_carrier_source": "partial:category:item:passive:94c8420c1f6883e06d600c6a2e0baa98c525ad7520027b2ae9bd0b47be2f1308",
+        "armor_effect_source": "a65af10648fa542410acca9c1413203443ed84a39271babf4b8d27f7fa372f6f"
     },
     {
         "affixes": [
@@ -26049,19 +25964,14 @@
         "affix_carrier_source": "partial:category:0:0:7ecb4fa1268a206070aadc643013e42b260f53dfc6fbfa95035b6bb996330b6e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Stonemeld Plate Armor",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "1b8fec14e0ea63d27f69421858831506a9494a43e5649d6ce5865f2826f4e0d4"
+        "occurrence_source": "1b8fec14e0ea63d27f69421858831506a9494a43e5649d6ce5865f2826f4e0d4",
+        "armor_effect_source": "2f4b7a888b83521f8c84d072ddd2b088fb9f75502a4ff3ede0ea9cbf605ae8ff"
     },
     {
         "affixes": [],
@@ -26534,18 +26444,13 @@
         "affix_carrier_source": "numeric:4680c284a23aba70f069748b37f912cbea1487c56afda4b777a00649436f200d"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Templar's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c8e792b1196e6daa8e780c45f1096c2bf9e24c4fd8d7b1e5b0af3ef53d237217"
+        "affix_carrier_source": "partial:category:item:passive:c8e792b1196e6daa8e780c45f1096c2bf9e24c4fd8d7b1e5b0af3ef53d237217",
+        "armor_effect_source": "361ff19516bd7e06524424c9b03edf2cfb2711121fbfeec2358f7c1d813f0988"
     },
     {
         "affixes": [],
@@ -36635,20 +36540,15 @@
         "affix_carrier_source": "numeric:7e7fc4741fc1d0114f79214b21cbef72cc27043eee1536b2be5b88c10124fda4"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Infested Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:10aa94dbf7cce3b92537f6ff8a2553bd3b5115382e0a6feae336d4f4b46e3260"
+        "affix_carrier_source": "partial:category:item:passive:10aa94dbf7cce3b92537f6ff8a2553bd3b5115382e0a6feae336d4f4b46e3260",
+        "armor_effect_source": "c7b1f1f8de9ab61609683fa9b0f60cfc8234e30c736a8544208d670972e0ee74"
     },
     {
         "affixes": [
@@ -40144,18 +40044,13 @@
         "affix_carrier_source": "numeric:daa9cc0c26ed3e3aa924335e470be0e4380fbffe3871b1ffca3d07bccd099d54"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Blademark's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:f003d51a86911875a4653cbeadc8d40b5bb312a17f00fe9f64f72aedf8572083"
+        "affix_carrier_source": "partial:category:item:passive:f003d51a86911875a4653cbeadc8d40b5bb312a17f00fe9f64f72aedf8572083",
+        "armor_effect_source": "2493c3cfcefeeceb980e161673cb05aaacda503ca6155d836d93614e6457e802"
     },
     {
         "affixes": [],
@@ -42181,34 +42076,24 @@
         "affix_carrier_source": "numeric:3b8a13ec4a238ddbabada60c678e0c4e59c5c4a1f01db5218a9becae8359f96b"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cavalry Plate (level 32)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c4ef1f43063eb9b69a5c6b88de1965874683363f02e2c45b09229ab6ec8ec4bb"
+        "affix_carrier_source": "partial:category:item:passive:c4ef1f43063eb9b69a5c6b88de1965874683363f02e2c45b09229ab6ec8ec4bb",
+        "armor_effect_source": "3242354282f56df6e861d941817515724d72d3513d0a4988e7e8a1c6caf03b97"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cavalry Plate (level 36)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:cf1ce7327ba39e8cf37f02011d7409b9efb5692b8b684955ed389f662d07ca51"
+        "affix_carrier_source": "partial:category:item:passive:cf1ce7327ba39e8cf37f02011d7409b9efb5692b8b684955ed389f662d07ca51",
+        "armor_effect_source": "42151b9c870b7745767111823aeceadc845a709dcabab619267b024f0795f7b9"
     },
     {
         "affixes": [
@@ -50388,19 +50273,14 @@
         "affix_carrier_source": "numeric:d7b8e245ae573cf434939b8407f0a18ffa7f6dcc852fe5a78ec127a8f03a883f"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Infested Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:9033148b62bbb90e708e06b23de86420bb35628ea2c778802ab0b1b35b113954"
+        "affix_carrier_source": "partial:category:item:passive:9033148b62bbb90e708e06b23de86420bb35628ea2c778802ab0b1b35b113954",
+        "armor_effect_source": "c655990677f378a5845e333d8b5f1578f5659a39318bf51565dc31ead9dc1eed"
     },
     {
         "affixes": [],
@@ -58076,19 +57956,14 @@
         "affix_carrier_source": "numeric:3ca6455465cd2ad4b025d57c67dfc0a0a28b2ad7425f99b966a6b31896dab446"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "50"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Templar's Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5bae38001c95e63d8de88d407ee4717ca60aee452cbb0c1df5ab5960256d8ae4"
+        "affix_carrier_source": "partial:category:item:passive:5bae38001c95e63d8de88d407ee4717ca60aee452cbb0c1df5ab5960256d8ae4",
+        "armor_effect_source": "295eb7856373ca84b1a57a5d06e29edc119dce4d9187e844464cf62a92b95936"
     },
     {
         "affixes": [],
@@ -60677,94 +60552,64 @@
         "affix_carrier_source": "numeric:c7b73f6be34156fa36b2999fb406f488f31924a9165e2d74fb85a9ea5d6b432e"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:98fbe99378c5cb0fa00d537989ffbd2b70288ef63ab8b5174d6fd91896ce609c",
-        "affix_carrier_source": "partial:category:item:passive:507b1361633c7947d5db726da4634f8544159791e622df54eec545ab6f4a1d23"
+        "affix_carrier_source": "partial:category:item:passive:507b1361633c7947d5db726da4634f8544159791e622df54eec545ab6f4a1d23",
+        "armor_effect_source": "5131b37c31bdaac62fec96de56fc5fe369cbf3a69f53e83bf299b2d46e3a8300"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7a10a845c4229778e9198fd53ad55bc27e399a2c59ad013fae3078b8c4ba3698",
-        "affix_carrier_source": "partial:category:item:passive:0a99317b9624815a5423a4ec13f05db59ea06b85feb414ba5a4fdf11b36ad4ba"
+        "affix_carrier_source": "partial:category:item:passive:0a99317b9624815a5423a4ec13f05db59ea06b85feb414ba5a4fdf11b36ad4ba",
+        "armor_effect_source": "e47a21555a6e91c1076be19b48208e5b66f4f017822b66bf0f6e20cc0afd5124"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:81c6aa835c3562673cd282c25b44f48cb0dc1962d485d76ab439bacf1148e813",
-        "affix_carrier_source": "partial:category:item:passive:e0d113af47297884f2ba7da2e0c9d51a0b1b0d96109660d381936df7dd21d4e3"
+        "affix_carrier_source": "partial:category:item:passive:e0d113af47297884f2ba7da2e0c9d51a0b1b0d96109660d381936df7dd21d4e3",
+        "armor_effect_source": "142c80f9859c1ef8d65b4d9f16d88a6c49779e438861ffaf852b86810ab9af0f"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 22)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1435ea54c4c54712dc9c66e0f60f25a8b39a43601aba5d14e017c1bee6133343",
-        "affix_carrier_source": "partial:category:item:passive:4b7384c046fc32f856d552a3db934b1f22ea1f6710ef9934e303337ed4e35196"
+        "affix_carrier_source": "partial:category:item:passive:4b7384c046fc32f856d552a3db934b1f22ea1f6710ef9934e303337ed4e35196",
+        "armor_effect_source": "f770873d36442667359aad00400eed36b6263bd1e1399279566778eb9589f839"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f3a775e8d7a2d22a9e4eb6cc0ac6fe631511b2ece3f5639be0aabb6fae8fd283",
-        "affix_carrier_source": "partial:category:item:passive:4dcf50f873f0c3a055426f387c368b7e67e6f2d11f9a34b0ab2b624e67bd18b4"
+        "affix_carrier_source": "partial:category:item:passive:4dcf50f873f0c3a055426f387c368b7e67e6f2d11f9a34b0ab2b624e67bd18b4",
+        "armor_effect_source": "96dcd9e98f5a7bc054e0731cc514a621f5119031d76278788af0c7b8d7b3ed8b"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:efd145fcd1a7513183c31b724ecc6fcb927de294bd832ef3c2767c05caa67b45",
-        "affix_carrier_source": "partial:category:item:passive:a2a1079633b4680558fcaf7d3df1d20e9861df4d6f43e80b835d380421f8e13d"
+        "affix_carrier_source": "partial:category:item:passive:a2a1079633b4680558fcaf7d3df1d20e9861df4d6f43e80b835d380421f8e13d",
+        "armor_effect_source": "bf9a80701b345c4c3c2343915b7213b1ca767f84020d0bc7b8d1f7431640853e"
     },
     {
         "affixes": [],
@@ -69063,46 +68908,26 @@
         "affix_carrier_source": "numeric:4ccdc9869b48561c371c403cf88ef9bf502199bf677287d192306d23ad845f3c"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Platemail of the Celestial Avenger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b5c2ccb9e72fd3c2703d4848d87ab68f18f01d79790b8fb71115b110793c13b",
         "pack_source": "wiki_access:119d597c8fdbf397d4e7050aa9e246153620f3b31d18f12e47b2583206fe42d9",
-        "affix_carrier_source": "partial:category:0:0:71d5e2e6beed6cabd8a3cc3581745d075a78520ada24b89a1d0ae6588ab024d3"
+        "affix_carrier_source": "partial:category:0:0:71d5e2e6beed6cabd8a3cc3581745d075a78520ada24b89a1d0ae6588ab024d3",
+        "armor_effect_source": "1800753b64e60190b83166b5105399c257c8fa3629bb3ec598e027cd83859dc0"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Platemail of the Celestial Sage",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:76138497314c34700c813d7fd4e04c04bdd4c4fa757bb5490ba9e7cd5b0deb97",
         "pack_source": "wiki_access:6d837d33c50b540eae9417bfac008ac4cb54cfb38ddb9322b720de6efda39ebd",
-        "affix_carrier_source": "partial:category:0:0:54c19eeadcfe94671112a29e8c9513ffb0e34f738914d4df624395f3b38c9b56"
+        "affix_carrier_source": "partial:category:0:0:54c19eeadcfe94671112a29e8c9513ffb0e34f738914d4df624395f3b38c9b56",
+        "armor_effect_source": "ecc0143294c1ebdb2a79ed4115fb841afedcf65bfa30fb4760058c204b55e546"
     },
     {
         "affixes": [],
@@ -81211,20 +81036,15 @@
         "affix_carrier_source": "partial:category:0:0:d61231793b2b60dc00dba54066cb2c8135a3019960d24c22b3ce1d51beac27e5"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Stonemeld Plate Armor",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "169dc1795ecf5e46df735ae3088a538b341e0aaf9c2811128a6397b231514e08"
+        "occurrence_source": "169dc1795ecf5e46df735ae3088a538b341e0aaf9c2811128a6397b231514e08",
+        "armor_effect_source": "3521c54d70e6c4d4e5b37d250241c3906b78362cbad955bcd5f1242a1a4f3a61"
     },
     {
         "affixes": [],
@@ -83172,18 +82992,13 @@
         "affix_carrier_source": "numeric:9848c14a1a89467d0e11486e2f3c009c344c107eaf4191c129d4f7fd97e57e34"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Templar's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:a26e4370ec5a14df99979f57e645db408076ab87a9688e8864eafb2bb42bf85b"
+        "affix_carrier_source": "partial:category:item:passive:a26e4370ec5a14df99979f57e645db408076ab87a9688e8864eafb2bb42bf85b",
+        "armor_effect_source": "1c0bc507dce12f48f36b77995e39c5ec7eb5fdfd0dc88f0f58640bcd5cd7a4a5"
     },
     {
         "affixes": [],

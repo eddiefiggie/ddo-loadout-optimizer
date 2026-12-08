@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2470
+    assert sum(len(r["affixes"]) for r in rows) == 2433
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2489,7 +2489,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 39 and owners.keys() == records.keys()
+    assert len(records) == 70 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2504,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 50
+    assert count == 87
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2598,3 +2598,84 @@ def test_elemental_resistance_occurrences_leave_the_disputed_four_element_row_ra
         enhancement, insight = scope[name]["affixes"]
         assert (enhancement["type"], enhancement["value"], enhancement["sonic"]) == ("Enhancement", 30, True)
         assert (insight["type"], insight["value"], insight["sonic"]) == ("Insight", 10, False)
+
+
+def test_docent_and_platemail_effects_keep_scoped_tooltips_and_printed_order():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    hosts = effects.armor_effect_hosts()
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    expected = {
+        "Docent of the Celestial Avenger": [[7, 0]],
+        "Docent of the Celestial Sage": [[7, 0]],
+        "Platemail of the Celestial Avenger": [[6, 0]],
+        "Platemail of the Celestial Sage": [[7, 0]],
+        "Docent of the Claw": [[2, 0], [3, 1]],
+        "Epic Blademark's Docent": [[1, 0], [5, 1]],
+        "Legendary Blademark's Docent": [[5, 0]],
+    }
+    for name, positions in expected.items():
+        row = hosts[name]
+        assert row["positions"] == positions
+        for printed, _ in positions:
+            label = row["prefix"][printed]
+            altered = dict(row["tooltips"], **{label: "untyped"})
+            with TestCase().assertRaises(ValueError):
+                effects.restore(items[name], dict(row, tooltips=altered), meta[name])
+    for unsupported in ("Construct Fortification (25%)", "Exceptional Fortification (10%)",
+                        "DR 15/Unknown", "Deathblock VIII"):
+        with TestCase().assertRaises(ValueError):
+            effects.printed_grants(unsupported)
+
+
+def test_reviewed_dr_scopes_reject_swapped_bypass_and_magnitude():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    records = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, bypass, value in (("Epic Infested Armor", "Good", "15"),
+                                ("Epic Templar's Docent", "Evil", "15"),
+                                ("Epic Stonemeld Plate Armor", "-", "15")):
+        row = records[name]
+        label = f"DR {value}/{bypass}"
+        assert effects.restore(raw[name], row, meta[name]) == [
+            {"name": "DR", "type": bypass, "value": value}]
+        for wrong in ("DR 50/Evil", "DR 15/Epic"):
+            changed = dict(row, prefix=[*row["prefix"][:-1], wrong])
+            with TestCase().assertRaises(ValueError):
+                effects.restore(raw[name], changed, meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: "Reduces damage."}), meta[name])
+
+
+def test_cavalry_dr_receipts_reject_legacy_and_swapped_bypass():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    hosts = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, row in hosts.items():
+        if "Cavalry Plate (level " not in name:
+            continue
+        assert row["positions"] == [[3, 0]]
+        label = row["prefix"][3]
+        assert label.endswith("/Chaotic")
+        assert "except from Chaotic attacks" in row["tooltips"][label]
+        for changed in (dict(row, name=name.replace("(level", "(legacy) (level")),
+                        dict(row, positions=[[2, 0]]),
+                        dict(row, tooltips={label: row["tooltips"][label].replace("Chaotic", "Lawful")})):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(raw[name], changed, meta[name])
+
+
+def test_livewood_core_rough_hide_has_its_own_natural_armor_type_and_position():
+    from src import wiki_armor_effects as effects
+    for ml, position, amount in ((15, 1, 3), (16, 1, 3), (17, 1, 4),
+                                 (22, 3, 4), (23, 3, 5), (24, 3, 6)):
+        row = effects.armor_effect_hosts()[f"Livewood Core (level {ml})"]
+        assert row["positions"] == [[position, 0]]
+        label = row["prefix"][position]
+        assert effects.printed_grants(label) == [("Armor Class", "Primal Natural", str(amount))]
+        assert f"+{amount} Primal bonus to your natural armor" in row["tooltips"][label]

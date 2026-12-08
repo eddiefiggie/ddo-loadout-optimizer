@@ -868,6 +868,775 @@
           0
         ]
       ]
+    },
+    "Docent of the Celestial Avenger": {
+      "name": "Docent of the Celestial Avenger",
+      "url": "/page/Item:Docent_of_the_Celestial_Avenger",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 647833,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Speed XV",
+        "Doublestrike 14%",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Docent of the Celestial Sage": {
+      "name": "Docent of the Celestial Sage",
+      "url": "/page/Item:Docent_of_the_Celestial_Sage",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 694882,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Dodge +13%",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Platemail of the Celestial Avenger": {
+      "name": "Platemail of the Celestial Avenger",
+      "url": "/page/Item:Platemail_of_the_Celestial_Avenger",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 633989,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Doublestrike 3%",
+        "Parrying +6",
+        "Sheltering +33",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Platemail of the Celestial Sage": {
+      "name": "Platemail of the Celestial Sage",
+      "url": "/page/Item:Platemail_of_the_Celestial_Sage",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 27,
+      "revision": 633990,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Reflex Save +3",
+        "Quality Potency +23",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      }
+    },
+    "Docent of the Claw": {
+      "name": "Docent of the Claw",
+      "url": "/page/Item:Docent_of_the_Claw",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629571,
+      "prefix": [
+        "Nightshield — 1 Charges",
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification.",
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Epic Blademark's Docent": {
+      "name": "Epic Blademark's Docent",
+      "url": "/page/Item:Epic_Blademark%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 629841,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "DR 15/Epic",
+        "Life Shield",
+        "False Life +36",
+        "Vertigo +11",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Epic": "Damage Reduction 15/Epic: Reduces physical damage by 15, except from Epic attacks.",
+        "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification."
+      }
+    },
+    "Legendary Blademark's Docent": {
+      "name": "Legendary Blademark's Docent",
+      "url": "/page/Item:Legendary_Blademark%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 631834,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Sheltering +34",
+        "Angelic Grace",
+        "False Life +51",
+        "Vertigo +15",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification."
+      }
+    },
+    "Templar's Docent": {
+      "name": "Templar's Docent",
+      "url": "/page/Item:Templar%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 635260,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "DR 5/Evil"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Evil": "Reduces physical damage by 5, except from Evil attacks."
+      }
+    },
+    "Epic Templar's Docent": {
+      "name": "Epic Templar's Docent",
+      "url": "/page/Item:Epic_Templar%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 630539,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "DR 15/Evil"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Evil": "Reduces physical damage by 15, except from Evil attacks."
+      }
+    },
+    "Legendary Templar's Docent": {
+      "name": "Legendary Templar's Docent",
+      "url": "/page/Item:Legendary_Templar%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 633062,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "DR 50/Evil"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 50/Evil": "Reduces physical damage by 50, except from Evil aligned attacks."
+      }
+    },
+    "Infested Armor": {
+      "name": "Infested Armor",
+      "url": "/page/Item:Infested_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 4,
+      "revision": 708363,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8",
+        "DR 5/Good"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Good": "Reduces physical damage by 5, except from Good attacks."
+      }
+    },
+    "Epic Infested Armor": {
+      "name": "Epic Infested Armor",
+      "url": "/page/Item:Epic_Infested_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 630187,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Good": "Reduces physical damage by 15, except from Good attacks."
+      }
+    },
+    "Legendary Infested Armor": {
+      "name": "Legendary Infested Armor",
+      "url": "/page/Item:Legendary_Infested_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632492,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Good": "Reduces physical damage by 30, except from Good aligned attacks."
+      }
+    },
+    "Stonemeld Plate Armor": {
+      "name": "Stonemeld Plate Armor",
+      "url": "/page/Item:Stonemeld_Plate_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 10,
+      "revision": 708395,
+      "prefix": [
+        "Stoneskin — 5 Charges",
+        "+4 Enhancement Bonus",
+        "Earthgrab Guard",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/-": "Reduces all physical damage by 5."
+      }
+    },
+    "Epic Stonemeld Plate Armor": {
+      "name": "Epic Stonemeld Plate Armor",
+      "url": "/page/Item:Epic_Stonemeld_Plate_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708424,
+      "prefix": [
+        "Stoneskin — 5 Charges",
+        "+6 Enhancement Bonus",
+        "Earthgrab Guard",
+        "DR 15/-"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/-": "Reduces all physical damage by 15."
+      }
+    },
+    "Epic Full Plate of the Ringleader": {
+      "name": "Epic Full Plate of the Ringleader",
+      "url": "/page/Item:Epic_Full_Plate_of_the_Ringleader",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708421,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "DR 15/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/-": "Reduces all physical damage by 15."
+      }
+    },
+    "Cavalry Plate (level 4)": {
+      "name": "Cavalry Plate (level 4)",
+      "url": "/page/Item:Cavalry_Plate_(level_4)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 4,
+      "revision": 717898,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Life Shield",
+        "False Life +12",
+        "DR 10/Chaotic",
+        "Resistance +3",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Chaotic": "Damage Reduction 10/Chaotic: Reduces physical damage by 10, except from Chaotic attacks."
+      }
+    },
+    "Cavalry Plate (level 8)": {
+      "name": "Cavalry Plate (level 8)",
+      "url": "/page/Item:Cavalry_Plate_(level_8)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 8,
+      "revision": 717897,
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Life Shield",
+        "False Life +18",
+        "DR 10/Chaotic",
+        "Resistance +4",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Chaotic": "Damage Reduction 10/Chaotic: Reduces physical damage by 10, except from Chaotic attacks."
+      }
+    },
+    "Cavalry Plate (level 12)": {
+      "name": "Cavalry Plate (level 12)",
+      "url": "/page/Item:Cavalry_Plate_(level_12)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 12,
+      "revision": 717896,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Life Shield",
+        "False Life +24",
+        "DR 10/Chaotic",
+        "Resistance +5",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Chaotic": "Damage Reduction 10/Chaotic: Reduces physical damage by 10, except from Chaotic attacks."
+      }
+    },
+    "Cavalry Plate (level 16)": {
+      "name": "Cavalry Plate (level 16)",
+      "url": "/page/Item:Cavalry_Plate_(level_16)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 717895,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Life Shield",
+        "False Life +30",
+        "DR 14/Chaotic",
+        "Resistance +6",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 14/Chaotic": "Damage Reduction 14/Chaotic: Reduces physical damage by 14, except from Chaotic attacks."
+      }
+    },
+    "Epic Cavalry Plate (level 20)": {
+      "name": "Epic Cavalry Plate (level 20)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_20)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 717894,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +36",
+        "DR 15/Chaotic",
+        "Resistance +8",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Chaotic": "Damage Reduction 15/Chaotic: Reduces physical damage by 15, except from Chaotic attacks."
+      }
+    },
+    "Epic Cavalry Plate (level 24)": {
+      "name": "Epic Cavalry Plate (level 24)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_24)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 24,
+      "revision": 717893,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +42",
+        "DR 20/Chaotic",
+        "Resistance +9",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 20/Chaotic": "Damage Reduction 20/Chaotic: Reduces physical damage by 20, except from Chaotic attacks."
+      }
+    },
+    "Epic Cavalry Plate (level 28)": {
+      "name": "Epic Cavalry Plate (level 28)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_28)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 28,
+      "revision": 717892,
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +48",
+        "DR 30/Chaotic",
+        "Resistance +10",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
+      }
+    },
+    "Legendary Cavalry Plate (level 32)": {
+      "name": "Legendary Cavalry Plate (level 32)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_32)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 32,
+      "revision": 718278,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +54",
+        "DR 30/Chaotic",
+        "Resistance +11",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
+      }
+    },
+    "Legendary Cavalry Plate (level 36)": {
+      "name": "Legendary Cavalry Plate (level 36)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_36)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 36,
+      "revision": 715363,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +60",
+        "DR 30/Chaotic",
+        "Resistance +12",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
+      }
+    },
+    "Livewood Core (level 15)": {
+      "name": "Livewood Core (level 15)",
+      "url": "/page/Item:Livewood_Core_(level_15)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 15,
+      "revision": 653714,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +3": "Rough Hide +3: This item fuses with your body and toughens your skin, providing a +3 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 16)": {
+      "name": "Livewood Core (level 16)",
+      "url": "/page/Item:Livewood_Core_(level_16)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 653715,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +3": "Rough Hide +3: This item fuses with your body and toughens your skin, providing a +3 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 17)": {
+      "name": "Livewood Core (level 17)",
+      "url": "/page/Item:Livewood_Core_(level_17)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 17,
+      "revision": 653716,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +4",
+        "Fortification +100%",
+        "Exceptional Fortification (+25%)",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +4": "Rough Hide +4: This item fuses with your body and toughens your skin, providing a +4 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 22)": {
+      "name": "Livewood Core (level 22)",
+      "url": "/page/Item:Livewood_Core_(level_22)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 22,
+      "revision": 653717,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +4",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +2",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +4": "Rough Hide +4: This item fuses with your body and toughens your skin, providing a +4 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 23)": {
+      "name": "Livewood Core (level 23)",
+      "url": "/page/Item:Livewood_Core_(level_23)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 23,
+      "revision": 653719,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +5",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +3",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +5": "Rough Hide +5: This item fuses with your body and toughens your skin, providing a +5 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 24)": {
+      "name": "Livewood Core (level 24)",
+      "url": "/page/Item:Livewood_Core_(level_24)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 24,
+      "revision": 653718,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +6",
+        "Exceptional Fortification (+50%)",
+        "Insightful Wisdom +3",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +6": "Rough Hide +6: This item fuses with your body and toughens your skin, providing a +6 Primal bonus to your natural armor."
+      }
     }
   }
 }
