@@ -23407,11 +23407,6 @@
             {
                 "name": "Finesse",
                 "value": "9"
-            },
-            {
-                "name": "Clever Strike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Midnight Greetings",
@@ -23419,7 +23414,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c41ac47762e60076a70627fd7e1b5b45c0c64eaa74b17b0494fb9f10cfbe1f3f"
+        "affix_carrier_source": "partial:item:passive:c41ac47762e60076a70627fd7e1b5b45c0c64eaa74b17b0494fb9f10cfbe1f3f",
+        "armor_effect_source": "ed80ef33cb93e0a4feeab2d9df3d96df23822db20cdb1381b08d7e30be6c31ee"
     },
     {
         "affixes": [],
@@ -52463,20 +52459,15 @@
         "affix_carrier_source": "partial:item:passive:15018198c6292b3d65bb54ddb6b00d64a1fa2650fd7530da2b371a8446e1ec29"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Planar Spike",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "1a4f5d5840d7adac145acda668947c03e564e70ade2434fb58a16ff5e341391f"
+        "occurrence_source": "1a4f5d5840d7adac145acda668947c03e564e70ade2434fb58a16ff5e341391f",
+        "armor_effect_source": "60f7708b51f8953b5a5d1e0fb92590fdc52d885aea2c918ef7ea7ad406a1ea3f"
     },
     {
         "affixes": [],

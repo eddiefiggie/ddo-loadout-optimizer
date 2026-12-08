@@ -6522,6 +6522,63 @@
       "tooltips": {
         "Electric Vulnerability": "On hit, applies a stack of Vulnerable: 1% more damage for 3 seconds, stacks up to 20, and loses one stack on expiration. May occur only once per second."
       }
+    },
+    "Legendary Planar Spike": {
+      "name": "Legendary Planar Spike",
+      "url": "/page/Item:Legendary_Planar_Spike",
+      "ml": 29,
+      "revision": 672606,
+      "slot": "Weapon",
+      "type": "Light Picks",
+      "wiki_type": "Light Pick",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Trace of Madness",
+        "Piercing 6",
+        "Heartseeker VII",
+        "Screeching 14",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Epic Midnight Greetings": {
+      "name": "Epic Midnight Greetings",
+      "url": "/page/Item:Epic_Midnight_Greetings",
+      "ml": 20,
+      "revision": 672501,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Improved Deception +17",
+        "Disintegration",
+        "Improved Paralyzing",
+        "Assassinate +11",
+        "Finesse +9",
+        "Clever Strike"
+      ],
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Clever Strike": "While equipped, enhancement bonus equals Intelligence modifier, minimum 6 and maximum 10."
+      }
     }
   }
 }

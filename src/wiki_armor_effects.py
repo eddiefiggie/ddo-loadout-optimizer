@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Planar Spike": {"Maiming 6": ("Maiming", "Bool", 1)},
+    "Epic Midnight Greetings": {"Clever Strike": ("Clever Strike", "Bool", 1)},
     "Savior, the Breaker of Chains": {"Memory of Chains Broken": ("Memory of Chains Broken", "Bool", 1)},
     "Grix's Gouger": {"Electric Vulnerability": ("Electric Vulnerability", "Bool", 1)},
     "Epic Crisis Claw": {"Maiming 6": ("Maiming", "Bool", 1)},
