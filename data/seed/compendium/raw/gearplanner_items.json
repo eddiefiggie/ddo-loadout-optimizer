@@ -79419,51 +79419,26 @@
         "affix_carrier_source": "numeric:b8dc47cc83b044edefa7e7c280557e8ec0da59d701e14e2bd2626139d8fefff7"
     },
     {
-        "affixes": [
-            {
-                "name": "Titania's Warmth",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Purifying Flame Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Summer's Impertenence",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Staff of the Summer Solstice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:519d8b3d2bb7bd1404a0979167d86a7f06ffccc3d59b4364c9e9f2e233dd10a8",
-        "affix_carrier_source": "partial:item:passive:ece1aeeed5502466428954875f8ce1feeaa15745d5e81d5438717c3abb7b3a9a"
+        "affix_carrier_source": "partial:item:passive:ece1aeeed5502466428954875f8ce1feeaa15745d5e81d5438717c3abb7b3a9a",
+        "armor_effect_source": "1c3e316391f563dc51fa219e7b97c29916ed296ce6be401de02faadc28d3a61a"
     },
     {
-        "affixes": [
-            {
-                "name": "Shielded by Moonlight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Winter's Impertenence",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Staff of the Winter Solstice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e41aed94d8d69c356257491d2bd81f87227804e316ad6d0cb01de731ffe85643",
-        "affix_carrier_source": "partial:item:passive:6372f5dbe598ed650770e97ed9888feff15eea28daab74e8d219b03e5423ba31"
+        "affix_carrier_source": "partial:item:passive:6372f5dbe598ed650770e97ed9888feff15eea28daab74e8d219b03e5423ba31",
+        "armor_effect_source": "2d0d7745ae36b312e2c924889c6e23b09e40bad94e1d542674497da540252e7b"
     },
     {
         "affixes": [],
@@ -84035,30 +84010,15 @@
         "affix_carrier_source": "numeric:d9d0d0e8d72ce89363c3ffb46acff11c902ada8a6b3318424d36d380bbba94f2"
     },
     {
-        "affixes": [
-            {
-                "name": "Thunderclap",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Proficiency: Greatclub",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Mad Lute",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:bf56dd2daf5ff52511bf1fe52c656e03c21c4f27baafe16fa22ed498ae65c525"
+        "affix_carrier_source": "partial:item:passive:bf56dd2daf5ff52511bf1fe52c656e03c21c4f27baafe16fa22ed498ae65c525",
+        "armor_effect_source": "b054fc9b684f966ba5ffd3e2be3eab5eb84688be2cac8d403995c59f96e376b3"
     },
     {
         "affixes": [

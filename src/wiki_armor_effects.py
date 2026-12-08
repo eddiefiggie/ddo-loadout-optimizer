@@ -192,6 +192,20 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_WEAPON_GRANTS = {
+    "Staff of the Summer Solstice": {
+        "Titania's Warmth": ("Titania's Warmth", "Bool", 1),
+        "Purifying Flame Lore +22%": ("Purifying Flame Lore", "Equipment", "22"),
+        "Summer's Impertenence": ("Summer's Impertenence", "Bool", 1),
+    },
+    "Staff of the Winter Solstice": {
+        "Shielded by Moonlight": ("Shielded by Moonlight", "Bool", 1),
+        "Winter's Impertenence": ("Winter's Impertenence", "Bool", 1),
+    },
+    "The Mad Lute": {
+        "Thunderclap": ("Thunderclap", "Bool", 1),
+        "Sonic Lore V": ("Sonic Lore", "Equipment", "5"),
+        "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
+    },
     "Driftwood": {
         "Insightful Impulse +74": ("Force Spell Power", "Insight", "74"),
         "Quality Impulse +36": ("Force Spell Power", "Quality", "36"),

@@ -4504,6 +4504,117 @@
         "Greater Water Elemental Form": "In Water Elemental form from Druid Form or Sorcerer Elemental Apotheosis: +5 cold spell caster levels, +50 Exceptional Cold spell power, +5% Exceptional Cold spell critical damage.",
         "Swirling Icy Shield": "Three charges, three recharge daily. Activation and absorption capacity unspecified."
       }
+    },
+    "Staff of the Summer Solstice": {
+      "name": "Staff of the Summer Solstice",
+      "url": "/page/Item:Staff_of_the_Summer_Solstice",
+      "ml": 29,
+      "revision": 691457,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Titania's Warmth",
+        "Purifying Flame Lore +22%",
+        "Power of Flames of Purity +148",
+        "Sacred Spell Focus Mastery +2",
+        "Summer's Impertenence"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Titania's Warmth": "Attacks and offensive spells have a chance to grant 1000 temporary HP. One-minute cooldown.",
+        "Purifying Flame Lore +22%": "22% Equipment critical chance for Fire and Light spells.",
+        "Summer's Impertenence": "+20% Enhancement critical damage with Fire and Light spells."
+      }
+    },
+    "Staff of the Winter Solstice": {
+      "name": "Staff of the Winter Solstice",
+      "url": "/page/Item:Staff_of_the_Winter_Solstice",
+      "ml": 29,
+      "revision": 691458,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Shielded by Moonlight",
+        "Moonlit Haunt Lore +22%",
+        "Power of Moonlit Haunt +148",
+        "Profane Spell Focus Mastery +2",
+        "Winter's Impertenence"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shielded by Moonlight": "When struck in melee, small chance to restore some lost HP and SP to the wearer. Offensive spells have a chance to grant 100 temporary SP. The one-minute cooldown follows the offensive-spell effect.",
+        "Winter's Impertenence": "+20% Enhancement critical damage with Force and Negative spells."
+      }
+    },
+    "The Mad Lute": {
+      "name": "The Mad Lute",
+      "url": "/page/Item:The_Mad_Lute",
+      "ml": 18,
+      "revision": 693680,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "race": "None",
+      "wiki_type": "Great Club/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Metalline",
+        "Shrieking",
+        "Thunderclap",
+        "Resonance +84",
+        "Spell Penetration II",
+        "Sonic Lore V",
+        "Proficiency: Greatclub"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Thunderclap": "On natural 20 confirmed critical the target may suffer Stunned, Knockdown or Disorient.",
+        "Sonic Lore V": "15% Equipment critical chance for Sonic spells.",
+        "Proficiency: Greatclub": "While equipped, the wielder can wield a Greatclub without proficiency penalty."
+      }
     }
   }
 }
