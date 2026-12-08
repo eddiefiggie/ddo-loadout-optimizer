@@ -4995,6 +4995,152 @@
         "Mage Armor": "Caster level 1, one charge, one recharge per day.",
         "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
       }
+    },
+    "Celestia, Brightest Star of Day": {
+      "name": "Celestia, Brightest Star of Day",
+      "url": "/page/Item:Celestia,_Brightest_Star_of_Day",
+      "ml": 23,
+      "revision": 695375,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword/Piercing",
+      "race": "None",
+      "required_trait": "Good",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Supreme Good",
+        "Radiance",
+        "Greater Sunburst",
+        "Fiery Detonation",
+        "Attuned to Heroism"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Radiance": "Successful critical hit deals 4d6 Light damage and blinds target.",
+        "Fiery Detonation": "Natural 20 confirmed critical hit deals 15d6 Fire to target and nearby enemies, DC39 Fortitude halves damage.",
+        "Attuned to Heroism": "Relic attuned to heroic actions."
+      },
+      "nested": {
+        "Attuned to Heroism": [
+          "Tier 1: Planar Conflux requires a matching Planar Focus for set bonus.",
+          "Tier 2: +7 to +8 Enhancement attack and damage.",
+          "Tier 3: Banishing.",
+          "Tier 4: Green augment slot."
+        ]
+      }
+    },
+    "Nova, the Wild Star": {
+      "name": "Nova, the Wild Star",
+      "url": "/page/Item:Nova,_the_Wild_Star",
+      "ml": 33,
+      "revision": 668754,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "wiki_type": "Shuriken/Thrown",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "Touched by Wild Magic",
+        "Legendary Steam",
+        "Sealed in Fire",
+        "Returning",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Legendary Steam": "Attacks and offensive spells have a chance to deal Untyped damage. Amount and rate unspecified.",
+        "Returning": "Missile returns."
+      },
+      "nested": {
+        "Sealed in Fire": {
+          "station": "Ritual Table",
+          "choose_one": [
+            "Affirmation",
+            "Ash",
+            "Dust",
+            "Ooze",
+            "Salt",
+            "Vacuum"
+          ]
+        }
+      }
+    },
+    "Waste, the Weak's End": {
+      "name": "Waste, the Weak's End",
+      "url": "/page/Item:Waste,_the_Weak%27s_End",
+      "ml": 33,
+      "revision": 672981,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "wiki_type": "Sickle/Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Grip of Venom",
+        "Venomscale",
+        "Legendary Paralysis",
+        "Sealed in Mist",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Grip of Venom": "Attacks and offensive spells have a high chance to apply a strong Poison damage-over-time effect.",
+        "Venomscale": "Adds Cold Iron material and 15d6 Poison damage on hit.",
+        "Legendary Paralysis": "On hit, chance to paralyze enemy. DC100 Fortitude negates."
+      },
+      "nested": {
+        "Sealed in Mist": {
+          "station": "Augmentation Altar",
+          "choose_one": [
+            "Affirmation",
+            "Ash",
+            "Dust",
+            "Ooze",
+            "Salt",
+            "Vacuum"
+          ]
+        }
+      }
     }
   }
 }

@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 176 and owners.keys() == records.keys()
+    assert len(records) == 179 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 346
+    assert count == 354
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3340,3 +3340,18 @@ def test_starter_robe_receipts_preserve_literal_level_and_charged_spell_residual
         for changed in (dict(row, printed_minimum_level="1"), dict(row, positions=[[1-position, position], [2, 2]])):
             with TestCase().assertRaises(ValueError):
                 effects.restore(owners[name], changed, metadata)
+
+
+def test_weapon_menu_choices_stay_nested_and_wild_magic_stays_unverified():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, indices in (("Celestia, Brightest Star of Day", [2, 4, 5]),
+                          ("Nova, the Wild Star", [3, 5]), ("Waste, the Weak's End", [1, 2, 3])):
+        row = rows[name]
+        assert [i for i, _ in row["positions"]] == indices
+        assert len(effects.restore(owners[name], row, HM.load()["records"][name])) == 3
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, nested={}), HM.load()["records"][name])
+    assert owners["Nova, the Wild Star"]["affixes"] == [dict(name="Touched by Wild Magic", type="Bool", value=1)]

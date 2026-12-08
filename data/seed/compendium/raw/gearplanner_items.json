@@ -8965,29 +8965,14 @@
         "affix_carrier_source": "numeric:7301ae885009019de44845e2b63047a2429a32150574941bf41a0a46525619f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Radiance (enchantment)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery Detonation",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Attuned to Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Celestia, Brightest Star of Day",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e044f499a658ffc5f6dbc75fc108a53f9e8459d4f1b1787b7f37f967fd27fcf5"
+        "affix_carrier_source": "partial:category:0:0:e044f499a658ffc5f6dbc75fc108a53f9e8459d4f1b1787b7f37f967fd27fcf5",
+        "armor_effect_source": "ac405669f2097fe5db85a453bd6cde81e7eff4b0d5af27466336d24ff62609b1"
     },
     {
         "affixes": [],
@@ -65763,16 +65748,6 @@
                 "name": "Touched by Wild Magic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Steam",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Nova, the Wild Star",
@@ -65782,7 +65757,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3701019485324269c1e8631463a4b6779ce9a15c4252bdba31152a8f5a54aaa0",
-        "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8"
+        "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8",
+        "armor_effect_source": "459a78365921750cafbba81c8c9348b909f919359d3d01c28c54471a4d27541f"
     },
     {
         "affixes": [
@@ -88369,30 +88345,15 @@
         "affix_carrier_source": "numeric:417d603d11da60854a9c52bedc2db5a21013d0c742450f6bc3732dddc97b910b"
     },
     {
-        "affixes": [
-            {
-                "name": "Grip of Venom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Venomscale",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Waste, the Weak's End",
         "quest_source": "wiki",
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7365877245ff75ca9a7272d3eacfcdffdb4dbde3fefb5b4cf8b57ef235257df8",
-        "affix_carrier_source": "partial:item:passive:584fbe4b6d46374a80fde9d64cfff4c3dd63f816e2d732e64f54514eb31fbf1b"
+        "affix_carrier_source": "partial:item:passive:584fbe4b6d46374a80fde9d64cfff4c3dd63f816e2d732e64f54514eb31fbf1b",
+        "armor_effect_source": "f4eb6bb5648ebc374bfac374f9b04ec29e6fcf25f481c64f04fa3fe9529b136b"
     },
     {
         "affixes": [],

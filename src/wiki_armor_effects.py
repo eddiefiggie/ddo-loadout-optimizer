@@ -192,6 +192,20 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Celestia, Brightest Star of Day": {
+        "Radiance": ("Radiance (enchantment)", "Bool", 1),
+        "Fiery Detonation": ("Fiery Detonation", "Bool", 1),
+        "Attuned to Heroism": ("Attuned to Heroism", "Bool", 1),
+    },
+    "Nova, the Wild Star": {
+        "Legendary Steam": ("Legendary Steam", "Bool", 1),
+        "Returning": ("Returning", "Bool", 1),
+    },
+    "Waste, the Weak's End": {
+        "Grip of Venom": ("Grip of Venom", "Bool", 1),
+        "Venomscale": ("Venomscale", "Bool", 1),
+        "Legendary Paralysis": ("Legendary Paralysis", "Bool", 1),
+    },
     "Staff of the Summer Solstice": {
         "Titania's Warmth": ("Titania's Warmth", "Bool", 1),
         "Purifying Flame Lore +22%": ("Purifying Flame Lore", "Equipment", "22"),
