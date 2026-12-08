@@ -159,6 +159,27 @@ CHAOS_BOTTLE_GRANTS = {
 }
 
 
+LEGENDARY_CHAOS_BOTTLE_GRANTS = {
+    "Spell Turmoil": CHAOS_BOTTLE_GRANTS["Spell Turmoil"],
+    "Potency +98": ("Potency", "Equipment", "98"),
+    "Wizardry +269": ("Wizardry", "Enhancement", "269"),
+    "Magical Sheltering +33": ("Magical Sheltering", "Enhancement", "33"),
+    "Taint of Chaos": CHAOS_BOTTLE_GRANTS["Taint of Chaos"],
+}
+
+LEADEN_CLOUDS_GRANTS = {
+    "Spellcasting Implement +12": ("Universal Spell Power", "Implement", "12"),
+    "+4 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+4"),
+    "Sonic Lore V": ("Sonic Lore", "Equipment", "5"),
+    "Thundering": ("Thundering", "Bool", 1),
+    "Resonance +66": ("Sonic Spell Power", "Equipment", "66"),
+}
+LEADEN_CLOUDS_VARIANTS = {
+    "Hammer of the Leaden Clouds (historic)": (631358, ["Thundering", "Resonance +66"]),
+    "Hammer of the Leaden Clouds (level 12)": (649951, ["Resonance +66", "Thundering"]),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -188,6 +209,13 @@ def restore(item, row, metadata):
                 or row["positions"] != [[0, 1], [1, 2], [2, 3]]):
             raise ValueError("Changed Battered Phiarlan shield receipt or coordinates")
         tail.insert(0, dict(name="Armor Class", type="Shield", value="6"))
+    hammer = LEADEN_CLOUDS_VARIANTS.get(row["name"])
+    if hammer:
+        revision, suffix = hammer
+        if (row["revision"] != revision or row["ml"] != 12 or row["type"] != "War Hammers"
+                or row["prefix"] != ["Spellcasting Implement +12", "+4 Enhancement Bonus", "Sonic Lore V", *suffix]
+                or row["positions"] != [[i, i] for i in range(5)]):
+            raise ValueError("Changed Hammer of the Leaden Clouds variant or effect order")
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
@@ -216,6 +244,10 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
+        elif hammer:
+            grants = [LEADEN_CLOUDS_GRANTS[label]]
+        elif row["name"] == "Legendary Chaos in a Bottle":
+            grants = [LEGENDARY_CHAOS_BOTTLE_GRANTS[label]]
         elif phiarlan:
             grants = [PHIARLAN_PRINTED_GRANTS[label]]
         elif row["name"] == "Chaos in a Bottle":

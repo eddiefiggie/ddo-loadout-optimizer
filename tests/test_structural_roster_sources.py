@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2267
+    assert sum(len(r["affixes"]) for r in rows) == 2252
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 146 and owners.keys() == records.keys()
+    assert len(records) == 149 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 253
+    assert count == 268
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3174,3 +3174,20 @@ def test_phiarlan_shield_charges_and_chaos_trigger_keep_their_scope():
     assert row["revision"] == 628937
     assert "one of those four" in row["tooltips"]["Spell Turmoil"]
     assert effects.CHAOS_BOTTLE_GRANTS["Spell Turmoil"] == ("Spell Turmoil", "Bool", 1)
+
+def test_leaden_clouds_rejects_sibling_order_and_keeps_lore_rank():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name in effects.LEADEN_CLOUDS_VARIANTS:
+        row, item = rows[name], owners[name]
+        metadata = HM.load()["records"][name]
+        grants = effects.restore(item, row, metadata)
+        assert grants[2] == dict(name="Sonic Lore", type="Equipment", value="5")
+        assert "15%" in row["tooltips"]["Sonic Lore V"]
+        assert grants[3]["name"] == ("Thundering" if row["revision"] == 631358 else "Sonic Spell Power")
+        changed = dict(row, prefix=row["prefix"][:3] + row["prefix"][3:][::-1])
+        resigned = dict(item, armor_effect_source=effects.signature(changed, [], item["affix_carrier_source"]))
+        with TestCase().assertRaises(ValueError):
+            effects.restore(resigned, changed, metadata)

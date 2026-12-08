@@ -34132,72 +34132,24 @@
         "affix_carrier_source": "partial:category:item:passive:c5cf70e231a118595ef0ef64d5ffcb7c420d92f49e5461a2fa86021600b13a24"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Thundering",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (historic)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "7b600adc8999d3ed6ef58a7621ca6b221484ce963265628dda0e8a4222f7d726"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Thundering",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "71ce2f540027b633b1871c070bc1547c9e8d4a7202d8766043a6a76ec8f8ed01"
     },
     {
         "affixes": [
@@ -41847,38 +41799,14 @@
         "affix_carrier_source": "numeric:9a6408fd1cf19297f539f7606a1d3377807d2a501ef43121c3270cc401b35c2a"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Turmoil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "98"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "269"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Taint of Chaos",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Chaos in a Bottle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:de615eebdfcf8980774829c0506741222bc6967ddc221a4ccdee16529d1065ff"
+        "url_source": "wiki_socket_path:de615eebdfcf8980774829c0506741222bc6967ddc221a4ccdee16529d1065ff",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "fa890af1507791e74e9eeebb74cc3fb155b808d2a24948c58de9b8926b2413ca"
     },
     {
         "affixes": [],

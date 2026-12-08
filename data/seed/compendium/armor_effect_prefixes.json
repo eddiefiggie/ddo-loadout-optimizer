@@ -3874,6 +3874,148 @@
         "Magical Sheltering +16": "+16 Enhancement MRR.",
         "Taint of Chaos": "Lawful-aligned wearer receives a temporary negative level until removal."
       }
+    },
+    "Hammer of the Leaden Clouds (historic)": {
+      "name": "Hammer of the Leaden Clouds (historic)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(historic)",
+      "ml": 12,
+      "revision": 631358,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "race": "None",
+      "prefix": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Sonic Lore V",
+        "Thundering",
+        "Resonance +66"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +12": "+12 Implement universal spell power.",
+        "+4 Enhancement Bonus": "+4 Enhancement to attack and damage rolls.",
+        "Sonic Lore V": "15% Equipment critical chance for sonic spells.",
+        "Thundering": "On confirmed critical hit: 1d8 sonic at x2, 2d8 at x3, 3d8 at x4.",
+        "Resonance +66": "+66 Equipment sonic spell power."
+      },
+      "wiki_type": "War Hammer / Bludgeoning weapons",
+      "sentience": false,
+      "damage": "[1d8]+4 Bludgeon, Magic"
+    },
+    "Hammer of the Leaden Clouds (level 12)": {
+      "name": "Hammer of the Leaden Clouds (level 12)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_12)",
+      "ml": 12,
+      "revision": 649951,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "race": "None",
+      "prefix": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Sonic Lore V",
+        "Resonance +66",
+        "Thundering"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +12": "+12 Implement universal spell power.",
+        "+4 Enhancement Bonus": "+4 Enhancement to attack and damage rolls.",
+        "Sonic Lore V": "15% Equipment critical chance for sonic spells.",
+        "Thundering": "On confirmed critical hit: 1d8 sonic at x2, 2d8 at x3, 3d8 at x4.",
+        "Resonance +66": "+66 Equipment sonic spell power."
+      },
+      "wiki_type": "War Hammer / Bludgeoning weapons",
+      "sentience": false,
+      "damage": "[1d8]+4 Bludgeon, Magic"
+    },
+    "Legendary Chaos in a Bottle": {
+      "name": "Legendary Chaos in a Bottle",
+      "url": "/page/Item:Legendary_Chaos_in_a_Bottle",
+      "ml": 29,
+      "revision": 631928,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "race": "None",
+      "prefix": [
+        "Spell Turmoil",
+        "Potency +98",
+        "Wizardry +269",
+        "Magical Sheltering +33",
+        "Taint of Chaos"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spell Turmoil": "Chance on a damaging Fire, Cold, Acid or Electric spell to gain +20 Alchemical spell power to one of those four types for 30 seconds.",
+        "Potency +98": "+98 Equipment to each spell power.",
+        "Wizardry +269": "+269 Enhancement spell points.",
+        "Magical Sheltering +33": "+33 Enhancement MRR.",
+        "Taint of Chaos": "Lawful wearer receives a temporary negative level until removal."
+      },
+      "wiki_type": "Jewelry/Trinket"
     }
   }
 }
