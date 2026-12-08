@@ -1262,6 +1262,231 @@
       "tooltips": {
         "DR 15/-": "Reduces all physical damage by 15."
       }
+    },
+    "Cavalry Plate (level 4)": {
+      "name": "Cavalry Plate (level 4)",
+      "url": "/page/Item:Cavalry_Plate_(level_4)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 4,
+      "revision": 717898,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Life Shield",
+        "False Life +12",
+        "DR 10/Chaotic",
+        "Resistance +3",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Chaotic": "Damage Reduction 10/Chaotic: Reduces physical damage by 10, except from Chaotic attacks."
+      }
+    },
+    "Cavalry Plate (level 8)": {
+      "name": "Cavalry Plate (level 8)",
+      "url": "/page/Item:Cavalry_Plate_(level_8)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 8,
+      "revision": 717897,
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Life Shield",
+        "False Life +18",
+        "DR 10/Chaotic",
+        "Resistance +4",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Chaotic": "Damage Reduction 10/Chaotic: Reduces physical damage by 10, except from Chaotic attacks."
+      }
+    },
+    "Cavalry Plate (level 12)": {
+      "name": "Cavalry Plate (level 12)",
+      "url": "/page/Item:Cavalry_Plate_(level_12)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 12,
+      "revision": 717896,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Life Shield",
+        "False Life +24",
+        "DR 10/Chaotic",
+        "Resistance +5",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Chaotic": "Damage Reduction 10/Chaotic: Reduces physical damage by 10, except from Chaotic attacks."
+      }
+    },
+    "Cavalry Plate (level 16)": {
+      "name": "Cavalry Plate (level 16)",
+      "url": "/page/Item:Cavalry_Plate_(level_16)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 717895,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Life Shield",
+        "False Life +30",
+        "DR 14/Chaotic",
+        "Resistance +6",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 14/Chaotic": "Damage Reduction 14/Chaotic: Reduces physical damage by 14, except from Chaotic attacks."
+      }
+    },
+    "Epic Cavalry Plate (level 20)": {
+      "name": "Epic Cavalry Plate (level 20)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_20)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 717894,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +36",
+        "DR 15/Chaotic",
+        "Resistance +8",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Chaotic": "Damage Reduction 15/Chaotic: Reduces physical damage by 15, except from Chaotic attacks."
+      }
+    },
+    "Epic Cavalry Plate (level 24)": {
+      "name": "Epic Cavalry Plate (level 24)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_24)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 24,
+      "revision": 717893,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +42",
+        "DR 20/Chaotic",
+        "Resistance +9",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 20/Chaotic": "Damage Reduction 20/Chaotic: Reduces physical damage by 20, except from Chaotic attacks."
+      }
+    },
+    "Epic Cavalry Plate (level 28)": {
+      "name": "Epic Cavalry Plate (level 28)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(level_28)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 28,
+      "revision": 717892,
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +48",
+        "DR 30/Chaotic",
+        "Resistance +10",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
+      }
+    },
+    "Legendary Cavalry Plate (level 32)": {
+      "name": "Legendary Cavalry Plate (level 32)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_32)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 32,
+      "revision": 718278,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +54",
+        "DR 30/Chaotic",
+        "Resistance +11",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
+      }
+    },
+    "Legendary Cavalry Plate (level 36)": {
+      "name": "Legendary Cavalry Plate (level 36)",
+      "url": "/page/Item:Legendary_Cavalry_Plate_(level_36)",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 36,
+      "revision": 715363,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Demonic Shield",
+        "False Life +60",
+        "DR 30/Chaotic",
+        "Resistance +12",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
+      }
     }
   }
 }

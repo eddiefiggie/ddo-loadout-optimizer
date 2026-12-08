@@ -9020,64 +9020,44 @@
         "occurrence_source": "29cadbdd024e98eb80e09a4c75b862c01ab6a9c33892bd9d9539cc6d1b6f02f5"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 12)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:d6b63dd15e20ef539a14ede94db339a8fd1a44e3d30e9cc29df61db25054d9d6"
+        "affix_carrier_source": "partial:category:item:passive:d6b63dd15e20ef539a14ede94db339a8fd1a44e3d30e9cc29df61db25054d9d6",
+        "armor_effect_source": "088943a2975dc49f551b45a01c4a635d63fbeadf0e381aa9980b2db42e1f1099"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "14"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 16)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:cd7f2b05bde55b7c75725e7d55ef2225f874d2d3bc697abbde8aa18f67152592"
+        "affix_carrier_source": "partial:category:item:passive:cd7f2b05bde55b7c75725e7d55ef2225f874d2d3bc697abbde8aa18f67152592",
+        "armor_effect_source": "8d157404b1dc79cbcdfbd152ded41284d735189192f6266f7cd3af56e135a222"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:fea8c476e2ce97dda290cc7d21269ad125a959ed13d5d77c9589e05998974c76"
+        "affix_carrier_source": "partial:category:item:passive:fea8c476e2ce97dda290cc7d21269ad125a959ed13d5d77c9589e05998974c76",
+        "armor_effect_source": "10ca6a0e92ada102f0c564264673c99c99bed79bc93b1ff572fd981025e7774a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cavalry Plate (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:aa893d1060690cbb5db010fa42f213aaa80d02e7ef7634b77e47976f35c96c15"
+        "affix_carrier_source": "partial:category:item:passive:aa893d1060690cbb5db010fa42f213aaa80d02e7ef7634b77e47976f35c96c15",
+        "armor_effect_source": "14f39e80472f49853b97348f874ac8d0263173ed137d210a766af7e79a5f82a2"
     },
     {
         "affixes": [],
@@ -21001,49 +20981,34 @@
         "structure_source": "wiki_equipment_category_708443"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cavalry Plate (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:bf125466fb67d718d78662cf356f555c2b05943ae8795afc6df4f2b6cf848e7c"
+        "affix_carrier_source": "partial:category:item:passive:bf125466fb67d718d78662cf356f555c2b05943ae8795afc6df4f2b6cf848e7c",
+        "armor_effect_source": "3468e26df919e62405b2336d45ea067d7e1cd5a217e6303e7423178c487064d1"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cavalry Plate (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:15f6b1e4840544e54fd43ef7c7376a5e647307d441a9d6498da813ee420b49bb"
+        "affix_carrier_source": "partial:category:item:passive:15f6b1e4840544e54fd43ef7c7376a5e647307d441a9d6498da813ee420b49bb",
+        "armor_effect_source": "4b74c20ba3ad8c14ebe5adaf1a810f1c1974861fc932b66ad4390d1b24126c6e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cavalry Plate (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c760d756dfaf7518c72ed0bbae6a97195f604ddb253b966082c6d5cf171b2dde"
+        "affix_carrier_source": "partial:category:item:passive:c760d756dfaf7518c72ed0bbae6a97195f604ddb253b966082c6d5cf171b2dde",
+        "armor_effect_source": "c1c825794d63fce49c5c979ae993e493f5c4be8d6932d5dfd676e674ab186274"
     },
     {
         "affixes": [
@@ -42111,34 +42076,24 @@
         "affix_carrier_source": "numeric:3b8a13ec4a238ddbabada60c678e0c4e59c5c4a1f01db5218a9becae8359f96b"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cavalry Plate (level 32)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c4ef1f43063eb9b69a5c6b88de1965874683363f02e2c45b09229ab6ec8ec4bb"
+        "affix_carrier_source": "partial:category:item:passive:c4ef1f43063eb9b69a5c6b88de1965874683363f02e2c45b09229ab6ec8ec4bb",
+        "armor_effect_source": "3242354282f56df6e861d941817515724d72d3513d0a4988e7e8a1c6caf03b97"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cavalry Plate (level 36)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:cf1ce7327ba39e8cf37f02011d7409b9efb5692b8b684955ed389f662d07ca51"
+        "affix_carrier_source": "partial:category:item:passive:cf1ce7327ba39e8cf37f02011d7409b9efb5692b8b684955ed389f662d07ca51",
+        "armor_effect_source": "42151b9c870b7745767111823aeceadc845a709dcabab619267b024f0795f7b9"
     },
     {
         "affixes": [

@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2448
+    assert sum(len(r["affixes"]) for r in rows) == 2439
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2489,7 +2489,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 55 and owners.keys() == records.keys()
+    assert len(records) == 64 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2504,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 72
+    assert count == 81
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2648,3 +2648,23 @@ def test_reviewed_dr_scopes_reject_swapped_bypass_and_magnitude():
                 effects.restore(raw[name], changed, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(raw[name], dict(row, tooltips={label: "Reduces damage."}), meta[name])
+
+
+def test_cavalry_dr_receipts_reject_legacy_and_swapped_bypass():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    hosts = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, row in hosts.items():
+        if "Cavalry Plate (level " not in name:
+            continue
+        assert row["positions"] == [[3, 0]]
+        label = row["prefix"][3]
+        assert label.endswith("/Chaotic")
+        assert "except from Chaotic attacks" in row["tooltips"][label]
+        for changed in (dict(row, name=name.replace("(level", "(legacy) (level")),
+                        dict(row, positions=[[2, 0]]),
+                        dict(row, tooltips={label: row["tooltips"][label].replace("Chaotic", "Lawful")})):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(raw[name], changed, meta[name])
