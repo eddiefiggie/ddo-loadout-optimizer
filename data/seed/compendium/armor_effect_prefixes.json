@@ -4131,6 +4131,802 @@
         "Use Magic Device +5": "+5 Competence to Use Magic Device."
       },
       "wiki_type": "Quiver/Thin Quiver"
+    },
+    "Driftwood": {
+      "name": "Driftwood",
+      "url": "/page/Item:Driftwood",
+      "ml": 29,
+      "revision": 629643,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Salt Shot",
+        "Insightful Impulse +74",
+        "Quality Impulse +36",
+        "Natural Armor +13",
+        "Corrosive Salt Guard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Insightful Impulse +74": "+74 Insight Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
+        "Quality Impulse +36": "+36 Quality to the same five spell-power channels.",
+        "Natural Armor +13": "+13 Natural Armor to AC.",
+        "Corrosive Salt Guard": "Can trigger when the wearer is successfully attacked in melee."
+      }
+    },
+    "Legendary Toven's Hammer": {
+      "name": "Legendary Toven's Hammer",
+      "url": "/page/Item:Legendary_Toven%27s_Hammer",
+      "ml": 29,
+      "revision": 633097,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Electrical Storm",
+        "Insightful Intelligence +6",
+        "Transform Kinetic Energy",
+        "Rune Arm Charge Rate +30%",
+        "Sovereign Lightning Strike"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Insightful Intelligence +6": "+6 Insight Intelligence.",
+        "Transform Kinetic Energy": "Chance when hit in melee to convert the blow into spell points.",
+        "Rune Arm Charge Rate +30%": "+30% Enhancement rune arm charge rate.",
+        "Sovereign Lightning Strike": "On natural 20 confirmed critical, lightning strikes the foe; DC 100 Reflex for half."
+      }
+    },
+    "The Hunter's Darkblade": {
+      "name": "The Hunter's Darkblade",
+      "url": "/page/Item:The_Hunter%27s_Darkblade",
+      "ml": 29,
+      "revision": 672535,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Unholy Burst 6",
+        "Fetters of Unreality",
+        "Insightful Nullification +74",
+        "Quality Nullification +36"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage.",
+        "Keen": "Doubles base threat range. Does not stack with Improved Critical. Vorpal strikes bypass all fortification.",
+        "Unholy Burst 6": "Deals 6d6 Evil on hit and 14d6 Evil on critical to Good foes. Evil-aligned weapon; Good wielder gains one negative level.",
+        "Insightful Nullification +74": "+74 Insight Negative (Necrotic) and Poison spell power.",
+        "Quality Nullification +36": "+36 Quality Negative (Necrotic) and Poison spell power."
+      },
+      "wiki_type": "Kukri/Slashing weapons",
+      "race": "None",
+      "damage": "4.80[1d4+3]+15 Slash, Evil, Magic",
+      "sentience": true
+    },
+    "Forge's Flame": {
+      "name": "Forge's Flame",
+      "url": "/page/Item:Forge%27s_Flame",
+      "ml": 11,
+      "revision": 707437,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Fire Blast",
+        "Fire Intensity +12%",
+        "Insightful Spell Lore II",
+        "Insightful Rune Arm Focus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Fire Intensity +12%": "+12% Enhancement critical damage with Fire spells.",
+        "Insightful Spell Lore II": "+2% Insight critical chance for all spells.",
+        "Insightful Rune Arm Focus +2": "+2 Insight DC for rune arm spells."
+      }
+    },
+    "Legendary Forge's Flame": {
+      "name": "Legendary Forge's Flame",
+      "url": "/page/Item:Legendary_Forge%27s_Flame",
+      "ml": 35,
+      "revision": 707440,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Fire Blast",
+        "Fire Intensity +24%",
+        "Insightful Spell Lore V",
+        "Insightful Rune Arm Focus +6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Fire Intensity +24%": "+24% Enhancement critical damage with Fire spells.",
+        "Insightful Spell Lore V": "+5% Insight critical chance for all spells.",
+        "Insightful Rune Arm Focus +6": "+6 Insight DC for rune arm spells."
+      }
+    },
+    "Resplendence": {
+      "name": "Resplendence",
+      "url": "/page/Item:Resplendence",
+      "ml": 18,
+      "revision": 699669,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Light Spirals",
+        "Radiance +90",
+        "Ghostly",
+        "Life Shield",
+        "Undead Guard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Radiance +90": "+90 Equipment Light and Alignment spell power (Radiance).",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance. Enemy attacks have 10% incorporeal miss chance. +5 Enhancement Hide and Move Silently.",
+        "Undead Guard": "Deals 3d8 Good damage to attacking undead on a successful melee attack."
+      }
+    },
+    "Epic Resplendence": {
+      "name": "Epic Resplendence",
+      "url": "/page/Item:Epic_Resplendence",
+      "ml": 26,
+      "revision": 630317,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Light Spirals",
+        "Radiance +150",
+        "Ghostly",
+        "Life Shield",
+        "Undead Guard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Radiance +150": "+150 Equipment Light and Alignment spell power (Radiance).",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance. Enemy attacks have 10% incorporeal miss chance. +5 Enhancement Hide and Move Silently.",
+        "Undead Guard": "Deals 3d8 Good damage to attacking undead on a successful melee attack."
+      }
+    },
+    "Echo of Wave": {
+      "name": "Echo of Wave",
+      "url": "/page/Item:Echo_of_Wave",
+      "ml": 9,
+      "revision": 722304,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +9",
+        "+3 Enhancement Bonus",
+        "Cerulean Wave",
+        "Frozen Storm Lore +11%",
+        "Power of Frozen Storm +73",
+        "Underwater Action",
+        "Orange Augment Slot",
+        "Red Augment Slot",
+        "Swirling Icy Shield"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Cerulean Wave": "Spells you cast have a chance to freeze targets in solid ice, DC 35. Chance and save type unspecified.",
+        "Swirling Icy Shield": "One charge, one recharge daily; dispelled on unequip. Activation and absorption capacity unspecified.",
+        "Frozen Storm Lore +11%": "11% Equipment critical chance for Cold and Lightning spells."
+      }
+    },
+    "Legendary Echo of Wave": {
+      "name": "Legendary Echo of Wave",
+      "url": "/page/Item:Legendary_Echo_of_Wave",
+      "ml": 29,
+      "revision": 722378,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Legendary Cerulean Wave",
+        "Frozen Storm Lore +21%",
+        "Power of Frozen Storm +142",
+        "Freedom of Movement",
+        "Underwater Action",
+        "Orange Augment Slot",
+        "Red Augment Slot",
+        "Swirling Icy Shield"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Cerulean Wave": "Spells you cast have a chance to freeze targets in solid ice, DC 70. Chance and save type unspecified.",
+        "Swirling Icy Shield": "One charge, one recharge daily; dispelled on unequip. Activation and absorption capacity unspecified."
+      }
+    },
+    "Reflection of Wave": {
+      "name": "Reflection of Wave",
+      "url": "/page/Item:Reflection_of_Wave",
+      "ml": 29,
+      "revision": 654939,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Paragon Cerulean Wave",
+        "Frozen Thunderstorm Lore +21%",
+        "Power of Frozen Thunderstorm +145",
+        "Greater Water Elemental Form",
+        "Underwater Action",
+        "Swirling Icy Shield",
+        "Orange Augment Slot",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Paragon Cerulean Wave": "Spells you cast have a chance to freeze targets in solid ice, DC 100. Chance and save type unspecified.",
+        "Greater Water Elemental Form": "In Water Elemental form from Druid Form or Sorcerer Elemental Apotheosis: +5 cold spell caster levels, +50 Exceptional Cold spell power, +5% Exceptional Cold spell critical damage.",
+        "Swirling Icy Shield": "Three charges, three recharge daily. Activation and absorption capacity unspecified."
+      }
+    },
+    "Staff of the Summer Solstice": {
+      "name": "Staff of the Summer Solstice",
+      "url": "/page/Item:Staff_of_the_Summer_Solstice",
+      "ml": 29,
+      "revision": 691457,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Titania's Warmth",
+        "Purifying Flame Lore +22%",
+        "Power of Flames of Purity +148",
+        "Sacred Spell Focus Mastery +2",
+        "Summer's Impertenence"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Titania's Warmth": "Attacks and offensive spells have a chance to grant 1000 temporary HP. One-minute cooldown.",
+        "Purifying Flame Lore +22%": "22% Equipment critical chance for Fire and Light spells.",
+        "Summer's Impertenence": "+20% Enhancement critical damage with Fire and Light spells."
+      }
+    },
+    "Staff of the Winter Solstice": {
+      "name": "Staff of the Winter Solstice",
+      "url": "/page/Item:Staff_of_the_Winter_Solstice",
+      "ml": 29,
+      "revision": 691458,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Shielded by Moonlight",
+        "Moonlit Haunt Lore +22%",
+        "Power of Moonlit Haunt +148",
+        "Profane Spell Focus Mastery +2",
+        "Winter's Impertenence"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shielded by Moonlight": "When struck in melee, small chance to restore some lost HP and SP to the wearer. Offensive spells have a chance to grant 100 temporary SP. The one-minute cooldown follows the offensive-spell effect.",
+        "Winter's Impertenence": "+20% Enhancement critical damage with Force and Negative spells."
+      }
+    },
+    "The Mad Lute": {
+      "name": "The Mad Lute",
+      "url": "/page/Item:The_Mad_Lute",
+      "ml": 18,
+      "revision": 693680,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "race": "None",
+      "wiki_type": "Great Club/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Metalline",
+        "Shrieking",
+        "Thunderclap",
+        "Resonance +84",
+        "Spell Penetration II",
+        "Sonic Lore V",
+        "Proficiency: Greatclub"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Thunderclap": "On natural 20 confirmed critical the target may suffer Stunned, Knockdown or Disorient.",
+        "Sonic Lore V": "15% Equipment critical chance for Sonic spells.",
+        "Proficiency: Greatclub": "While equipped, the wielder can wield a Greatclub without proficiency penalty."
+      }
+    },
+    "Dagan's Mallet": {
+      "name": "Dagan's Mallet",
+      "url": "/page/Item:Dagan%27s_Mallet",
+      "ml": 27,
+      "revision": 667627,
+      "slot": "Weapon",
+      "type": "Throwing Hammers",
+      "race": "None",
+      "wiki_type": "Throwing Hammer/Thrown",
+      "prefix": [
+        "Returning",
+        "+10 Enhancement Bonus",
+        "Aligned",
+        "Knee Cracker",
+        "Thunderbane",
+        "Forged Lightning"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Knee Cracker": "On hit: 15% chance to slow non-boss targets by 25% for five seconds, no save.",
+        "Thunderbane": "Against constructs and undead: effective enhancement increases by 8 above normal, with an extra 7d6 damage against those foes.",
+        "Forged Lightning": "On hit: 2% chance of a blast dealing 300–500 damage. Damage type and radius unspecified."
+      }
+    },
+    "The Fetid Prince's Fury": {
+      "name": "The Fetid Prince's Fury",
+      "url": "/page/Item:The_Fetid_Prince%27s_Fury",
+      "ml": 35,
+      "revision": 714121,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "race": "None",
+      "wiki_type": "Maul/Bludgeoning",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Slime",
+        "Revel in Blood (Bludgeoning)",
+        "Blunt Trauma",
+        "Disintegrate 7"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Legendary Slime": "Attacks and offensive spells reduce enemy PRR and MRR by 10 each; nonstacking, refreshes on each hit.",
+        "Revel in Blood (Bludgeoning)": "Attacks and offensive spells have a high chance to inflict a strong Bane damage-over-time effect on bleeding-vulnerable creatures. Weapon critical hits deal 16d6 Bludgeoning damage.",
+        "Blunt Trauma": "Melee rolls of 19 or 20 gain +1 critical multiplier.",
+        "Disintegrate 7": "Weapon strikes have a small chance to deal 7d20+72 untyped damage (79–212)."
+      }
+    },
+    "Ward Token": {
+      "name": "Ward Token",
+      "url": "/page/Item:Ward_Token",
+      "ml": 26,
+      "revision": 635772,
+      "slot": "Ring",
+      "type": "Finger items",
+      "race": "None",
+      "wiki_type": "Jewelry/Ring",
+      "prefix": [
+        "Improved Earthen Guard",
+        "Protection +10",
+        "Diehard",
+        "Holding On",
+        "Earthgrab Guard"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Protection +10": "Passive +10 Deflection bonus to AC.",
+        "Diehard": "While equipped, automatically stabilizes the incapacitated wearer as the Diehard feat.",
+        "Holding On": "Extends unconsciousness range by 40 HP."
+      }
+    },
+    "Stone Wall": {
+      "name": "Stone Wall",
+      "url": "/page/Item:Stone_Wall",
+      "ml": 18,
+      "revision": 635066,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "race": "None",
+      "wiki_type": "Tower Shield",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spearblock V",
+        "Axeblock V",
+        "Hardened Exterior 1"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Spearblock V": "Passive physical DR 10, bypassed by Bludgeoning or Slashing.",
+        "Axeblock V": "Passive physical DR 10, bypassed by Bludgeoning or Piercing.",
+        "Hardened Exterior 1": "+1 Profane AC."
+      },
+      "infobox_shield_bonus": 16
+    },
+    "Epic Stone Wall": {
+      "name": "Epic Stone Wall",
+      "url": "/page/Item:Epic_Stone_Wall",
+      "ml": 26,
+      "revision": 630480,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "race": "None",
+      "wiki_type": "Tower Shield",
+      "prefix": [
+        "+10 Enhancement Bonus",
+        "Spearblock VII",
+        "Axeblock VII",
+        "Hardened Exterior 2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Spearblock VII": "Passive physical DR 14, bypassed by Bludgeoning or Slashing.",
+        "Axeblock VII": "Passive physical DR 14, bypassed by Bludgeoning or Piercing.",
+        "Hardened Exterior 2": "+2 Profane AC."
+      },
+      "infobox_shield_bonus": 21
+    },
+    "Dwarven Thrower": {
+      "name": "Dwarven Thrower",
+      "url": "/page/Item:Dwarven_Thrower",
+      "ml": 6,
+      "revision": 672657,
+      "slot": "Weapon",
+      "type": "Throwing Axes",
+      "race": "None",
+      "wiki_type": "Throwing Axe/Thrown",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Extra damage vs Giants",
+        "Returning",
+        "Extra damage vs non-Giants"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Extra damage vs Giants": "+2d8 extra damage against Giants. Damage type unspecified.",
+        "Returning": "The missile returns.",
+        "Extra damage vs non-Giants": "+1d8 extra damage against non-Giants. Damage type unspecified."
+      }
+    },
+    "Nature's Vengeance": {
+      "name": "Nature's Vengeance",
+      "url": "/page/Item:Nature%27s_Vengeance",
+      "ml": 16,
+      "revision": 679760,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Greater Aberration Bane",
+        "Sun Burst",
+        "Greater Stability",
+        "Densewood"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Sun Burst": "On critical hit: 6d6 Light and blindness, or 12d6 Light against Oozes or Undead. DC22 Reflex halves damage and negates blindness.",
+        "Greater Stability": "True Neutral wearer only: +4 Deflection AC and +4 Resistance saving throws.",
+        "Densewood": "Heavier and much harder than normal wood. No numeric magnitude specified."
+      },
+      "race": "None"
+    },
+    "Elfcrafted Robe": {
+      "name": "Elfcrafted Robe",
+      "url": "/page/Item:Elfcrafted_Robe",
+      "ml": 10,
+      "revision": 708644,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "prefix": [
+        "Armor Bonus +3",
+        "Evocation Focus +1",
+        "Arcane Lore",
+        "Minor Spell Penetration VII"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Evocation Focus +1": "+1 Equipment to Evocation spell DC."
+      },
+      "race_absolutely_excluded": "Warforged"
+    },
+    "Yeenoghu's Reign": {
+      "name": "Yeenoghu's Reign",
+      "url": "/page/Item:Yeenoghu%27s_Reign",
+      "ml": 35,
+      "revision": 700306,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "wiki_type": "Bracers/Wrist",
+      "prefix": [
+        "Enhanced Bloodrage",
+        "Ram's Might",
+        "Major Anger",
+        "Quality Deadly +4"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Enhanced Bloodrage": "On taking damage or killing an enemy: small chance of unholy bloodrage, greatly increasing Melee Power, Constitution and damage and slightly reducing AC against physical attacks. No numeric values specified.",
+        "Ram's Might": "Permanent benefit of the spell."
+      },
+      "race": "None"
     }
   }
 }

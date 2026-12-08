@@ -723,7 +723,9 @@ def test_374_the_real_shard_applies_cleanly_to_a_synthetic_refreshed_snapshot():
     canon-defence entries reaches a channel, so `assert_all_reached` would pass on
     its own merits rather than on the pending exemption."""
     shard = _shard()
-    items = _flip(vocabulary._load(vocabulary.ITEMS_PATH))
+    from src.harvest_meta import load_structural_roster
+    # Simulate the spelling refresh after Wiki-owned occurrences are restored.
+    items = _flip(load_structural_roster(vocabulary.ITEMS_PATH))
     crafting = _flip(crafting_catalog.load_catalog())
     sets_raw = _flip(set_catalog.load_raw())
     covs = [name_corrections.apply(o, shard) for o in (items, crafting, sets_raw)]

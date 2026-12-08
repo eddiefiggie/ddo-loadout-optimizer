@@ -1140,7 +1140,8 @@ def test_229_no_affix_shape_is_invisible_to_the_registry_walk():
     gate blind to a whole SHAPE of record does not report a gap; it reports success.
 
     This compares the gate's walk against a deliberately looser one over the same
-    raw sources. Any name the loose walk finds and the gate's does not is a shape
+    residual inputs and assembled source records. Any name the loose walk finds
+    and the gate's does not is a shape
     the registry cannot see, and the answer must be zero — not "zero as of a date".
     """
     items, crafting, sets = V._load(V.ITEMS_PATH), V._load(V.CRAFTING_PATH), V._load(V.SETS_PATH)
@@ -1156,24 +1157,36 @@ def test_229_no_affix_shape_is_invisible_to_the_registry_walk():
             for v in obj:
                 yield from loose(v)
 
-    gate, everything = set(), set()
-    for src in (items, crafting, sets):
-        gate.update(a["name"] for a in V.iter_affixes(src) if isinstance(a.get("name"), str))
-        everything.update(a["name"] for a in loose(src) if isinstance(a.get("name"), str))
-
-    # Independently inspect the source tuples behind removed raw placements.
+    from src import crafting_catalog
+    from src.harvest_meta import load_structural_roster
     from src.wiki_affix_carriers import SHARD
-    receipts = V._load(SHARD)["records"]
-    for item in items:
-        if "affix_carrier_source" in item:
-            everything.update(row[0] for row in receipts[item["name"]]["affixes"])
+
+    # Check the residual inputs as well as the materialized item and crafting
+    # records. A name visible in one channel must not mask a gap in another.
+    roster = load_structural_roster(V.ITEMS_PATH)
+    assembled_crafting = crafting_catalog.load_catalog()
+    channels = (
+        ("items", items, roster),
+        ("crafting inputs", crafting, crafting),
+        ("assembled crafting", assembled_crafting, assembled_crafting),
+        ("sets", sets, sets),
+    )
+    everything = set()
+    for channel, source, reference in channels:
+        expected = {a["name"] for a in loose(reference)
+                    if isinstance(a.get("name"), str)}
+        if channel == "items":
+            receipts = V._load(SHARD)["records"]
+            for item in items:
+                if "affix_carrier_source" in item:
+                    expected.update(row[0] for row in receipts[item["name"]]["affixes"])
+            expected.update(a["name"] for a in loose(items) if isinstance(a.get("name"), str))
+        walked = {a["name"] for a in V.iter_affixes(source) if isinstance(a.get("name"), str)}
+        missing = sorted(expected - walked)
+        assert not missing, f"{channel}: {len(missing)} invisible affix name(s): {missing[:8]}"
+        everything.update(expected)
 
     assert len(everything) > 1000, "premise: the walk inspects a real population"
-    missing = sorted(everything - gate)
-    assert not missing, (
-        f"{len(missing)} affix name(s) are invisible to the registry gate: {missing[:8]}. "
-        "An affix shape the gate cannot walk is one it cannot validate, so a new name "
-        "in that shape arrives with no new-name event.")
 
 
 def test_229_the_untyped_names_are_actually_in_the_frozen_registry():

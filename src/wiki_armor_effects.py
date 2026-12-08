@@ -191,6 +191,89 @@ SEEKER_TAP_GRANTS = {
 }
 
 
+SCOPED_ITEM_GRANTS = {
+    "Staff of the Summer Solstice": {
+        "Titania's Warmth": ("Titania's Warmth", "Bool", 1),
+        "Purifying Flame Lore +22%": ("Purifying Flame Lore", "Equipment", "22"),
+        "Summer's Impertenence": ("Summer's Impertenence", "Bool", 1),
+    },
+    "Staff of the Winter Solstice": {
+        "Shielded by Moonlight": ("Shielded by Moonlight", "Bool", 1),
+        "Winter's Impertenence": ("Winter's Impertenence", "Bool", 1),
+    },
+    "The Mad Lute": {
+        "Thunderclap": ("Thunderclap", "Bool", 1),
+        "Sonic Lore V": ("Sonic Lore", "Equipment", "5"),
+        "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
+    },
+    "Dagan's Mallet": {
+        "Knee Cracker": ("Knee Cracker", "Bool", 1),
+        "Thunderbane": ("Thunderbane", "Bool", 1),
+        "Forged Lightning": ("Forged Lightning", "Bool", 1),
+    },
+    "The Fetid Prince's Fury": {
+        "Legendary Slime": ("Legendary Slime", "Bool", 1),
+        "Revel in Blood (Bludgeoning)": ("Revel in Blood (Bludgeoning)", "Bool", 1),
+        "Blunt Trauma": ("Blunt Trauma", "Bool", 1),
+        "Disintegrate 7": ("Disintegrate", "Bool", 1),
+    },
+    "Dwarven Thrower": {
+        "Extra damage vs Giants": ("Extra damage vs Giants", "Bool", 1),
+        "Returning": ("Returning", "Bool", 1),
+        "Extra damage vs non-Giants": ("Extra damage vs non-Giants", "Bool", 1),
+    },
+    "Nature's Vengeance": {
+        "Sun Burst": ("Sun Burst", "Bool", 1),
+        "Greater Stability": ("Greater Stability", "Bool", 1),
+        "Densewood": ("Densewood", "Bool", 1),
+    },
+    "Elfcrafted Robe": {"Evocation Focus +1": ("Evocation Focus", "Equipment", "1")},
+    "Yeenoghu's Reign": {
+        "Enhanced Bloodrage": ("Bloodrage", "Bool", 1),
+        "Ram's Might": ("Ram's Might", "Bool", 1),
+    },
+    "Driftwood": {
+        "Insightful Impulse +74": ("Force Spell Power", "Insight", "74"),
+        "Quality Impulse +36": ("Force Spell Power", "Quality", "36"),
+        "Natural Armor +13": ("Armor Class", "Natural", "13"),
+        "Corrosive Salt Guard": ("Corrosive Salt Guard", "Bool", 1),
+    },
+    "Legendary Toven's Hammer": {
+        "Insightful Intelligence +6": ("Intelligence", "Insight", "6"),
+        "Transform Kinetic Energy": ("Transform Kinetic Energy", "Bool", 1),
+        "Rune Arm Charge Rate +30%": ("Rune Arm Charge Rate", "Enhancement", "30"),
+        "Sovereign Lightning Strike": ("Sovereign Lightning Strike", "Bool", 1),
+    },
+    "The Hunter's Darkblade": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Keen": ("Keen", "Bool", 1),
+        "Unholy Burst 6": ("Unholy Burst", "Bool", 1),
+        "Insightful Nullification +74": ("Negative Spell Power", "Insight", "74"),
+        "Quality Nullification +36": ("Negative Spell Power", "Quality", "36"),
+    },
+}
+
+
+FORGES_FLAME_VARIANTS = {
+    "Forge's Flame": ("12", "II", "2", "2"),
+    "Legendary Forge's Flame": ("24", "V", "5", "6"),
+}
+RESPLENDENCE_RADIANCE = {"Resplendence": "90", "Epic Resplendence": "150"}
+
+
+WAVE_STAFF_GRANTS = {
+    "Echo of Wave": {
+        "Cerulean Wave": ("Cerulean Wave", "Bool", 1),
+        "Frozen Storm Lore +11%": ("Frozen Storm Lore", "Equipment", "11"),
+    },
+    "Legendary Echo of Wave": {"Legendary Cerulean Wave": ("Legendary Cerulean Wave", "Bool", 1)},
+    "Reflection of Wave": {
+        "Paragon Cerulean Wave": ("Paragon Cerulean Wave", "Bool", 1),
+        "Greater Water Elemental Form": ("Greater Water Elemental Form", "Bool", 1),
+    },
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -265,6 +348,37 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] == "Seeker Tap of Spellsight":
             grants = [SEEKER_TAP_GRANTS[label]]
+        elif row["name"] in SCOPED_ITEM_GRANTS:
+            grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
+        elif row["name"] in FORGES_FLAME_VARIANTS:
+            damage, rank, chance, focus = FORGES_FLAME_VARIANTS[row["name"]]
+            grants = [{
+                f"Fire Intensity +{damage}%": ("Fire Intensity", "Enhancement", damage),
+                f"Insightful Spell Lore {rank}": ("Spell Lore", "Insight", chance),
+                f"Insightful Rune Arm Focus +{focus}": ("Rune Arm Focus", "Insight", focus),
+            }[label]]
+        elif row["name"] in RESPLENDENCE_RADIANCE:
+            power = RESPLENDENCE_RADIANCE[row["name"]]
+            grants = [{
+                f"Radiance +{power}": ("Radiance", "Equipment", power),
+                "Ghostly": ("Ghostly", "Bool", 1),
+                "Undead Guard": ("Undead Guard", "Bool", 1),
+            }[label]]
+        elif row["name"] in WAVE_STAFF_GRANTS:
+            grants = [WAVE_STAFF_GRANTS[row["name"]][label]]
+        elif row["name"] == "Ward Token":
+            grants = [{
+                "Protection +10": ("Armor Class", "Deflection", "10"),
+                "Diehard": ("Diehard", "Bool", 1),
+                "Holding On": ("Holding On", "Bool", 1),
+            }[label]]
+        elif row["name"] in ("Stone Wall", "Epic Stone Wall"):
+            roman, rank, armor = ("V", "5", "1") if row["name"] == "Stone Wall" else ("VII", "7", "2")
+            grants = [{
+                f"Spearblock {roman}": ("Spearblock", "Untyped", rank),
+                f"Axeblock {roman}": ("Axeblock", "Untyped", rank),
+                f"Hardened Exterior {armor}": ("Hardened Exterior", "Profane", armor),
+            }[label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]
         elif row["name"] == "Legendary Chaos in a Bottle":
