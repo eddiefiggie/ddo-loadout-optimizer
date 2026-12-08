@@ -5660,24 +5660,14 @@
         "affix_carrier_source": "numeric:e6480f40a32eac1429681e3265b231ffd89d725ad7bd5f2fac822e8ea70ca192"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Bloodrage Symbiont",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:item:activated:a2ce1ee35aef845def46288d8a1215b90601deb6232c43ebc16ed6b5fd3c2340"
+        "affix_carrier_source": "partial:item:activated:a2ce1ee35aef845def46288d8a1215b90601deb6232c43ebc16ed6b5fd3c2340",
+        "armor_effect_source": "5d837be74ba7e06dcbcac74420e0da10930da2f921613955876a93afafb503f0"
     },
     {
         "affixes": [
@@ -77673,24 +77663,15 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Evil clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Flame Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0a9196e396c6e44d012307b2922bdbb0f119ce2b70f089d22f6556a52924d507"
+        "url_source": "wiki_socket_path:0a9196e396c6e44d012307b2922bdbb0f119ce2b70f089d22f6556a52924d507",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "9d32c83a50a92061aa8b6887fe1fe64a8d89a39d538d64516830ec1814f4d6fd"
     },
     {
         "affixes": [
@@ -83014,24 +82995,14 @@
         "occurrence_source": "9db29c746d83db7122333a6dc513c78822cbee7dd6f722c5da66c9307b232038"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Breath clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Thaarak Bracelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741",
-        "affix_carrier_source": "partial:item:activated:29d6a9715f8e035a0f25cb00e7a96895f52a056c69f56f0bbde08f8c65deae77"
+        "affix_carrier_source": "partial:item:activated:29d6a9715f8e035a0f25cb00e7a96895f52a056c69f56f0bbde08f8c65deae77",
+        "armor_effect_source": "03f73b5df2b8b5b5ad9bd4da02c720b48821237904d6f584f7d7a0cf4d6c0f85"
     },
     {
         "affixes": [],

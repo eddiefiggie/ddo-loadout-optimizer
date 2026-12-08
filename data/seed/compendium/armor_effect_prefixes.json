@@ -2209,6 +2209,92 @@
         "Elemental Absorption +20%": "Elemental Absorption +20%: Passive: 20% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
       },
       "required_race": "Warforged"
+    },
+    "Bloodrage Symbiont": {
+      "name": "Bloodrage Symbiont",
+      "url": "/page/Item:Bloodrage_Symbiont",
+      "ml": 7,
+      "revision": 660777,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 3 Charges",
+        "Constitution -2",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Rage — 3 Charges": "Caster level: 5, Charges: 3 (3/day).",
+        "DR 5/-": "Reduces all physical damage by 5."
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Thaarak Bracelet": {
+      "name": "Thaarak Bracelet",
+      "url": "/page/Item:Thaarak_Bracelet",
+      "ml": 15,
+      "revision": 718196,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Acid Breath — 3 Charges",
+        "Vitality +20",
+        "DR 3/Lawful"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Acid Breath — 3 Charges": "Caster level: 10, Charges: 3 (3/day).",
+        "DR 3/Lawful": "Reduces physical damage by 3, except from Lawful attacks."
+      },
+      "wiki_type": "Jewelry/Bracers",
+      "required_race": null
+    },
+    "Silver Flame Bracers": {
+      "name": "Silver Flame Bracers",
+      "url": "/page/Item:Silver_Flame_Bracers",
+      "ml": 3,
+      "revision": 634774,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Protection from Evil — 3 Charges",
+        "Protection +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Protection from Evil — 3 Charges": "Caster level: 1, Charges: 3 (3/day).",
+        "Protection +2": "Passive: +2 Deflection bonus to Armor Class."
+      },
+      "wiki_type": "Jewelry/Bracers",
+      "required_race": null
     }
   }
 }
