@@ -28,6 +28,10 @@ def printed_grants(label):
         return [(label.removesuffix(" — 3 Charges") + " clicky", "Bool", 1)]
     if label == "Protection +2":
         return [("Armor Class", "Deflection", "2")]
+    if label == "Shadow Walk — 1 Charges (Recharged/Day:1)":
+        return [("Shadow Walk clicky", "Bool", 1)]
+    if label in {"Resistance +5", "Resistance +6"}:
+        return [("Resistance", "Resistance", label.removeprefix("Resistance +"))]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):

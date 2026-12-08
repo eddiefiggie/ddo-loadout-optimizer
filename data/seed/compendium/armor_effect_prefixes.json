@@ -2295,6 +2295,90 @@
       },
       "wiki_type": "Jewelry/Bracers",
       "required_race": null
+    },
+    "Shade's Hood (level 14)": {
+      "name": "Shade's Hood (level 14)",
+      "url": "/page/Item:Shade%27s_Hood_(level_14)",
+      "ml": 14,
+      "revision": 649461,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +5": "Passive: +5 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Shade's Hood (level 15)": {
+      "name": "Shade's Hood (level 15)",
+      "url": "/page/Item:Shade%27s_Hood_(level_15)",
+      "ml": 15,
+      "revision": 649469,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +6": "Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Shade's Hood (level 16)": {
+      "name": "Shade's Hood (level 16)",
+      "url": "/page/Item:Shade%27s_Hood_(level_16)",
+      "ml": 16,
+      "revision": 649463,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +6": "Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
     }
   }
 }
