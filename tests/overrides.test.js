@@ -442,7 +442,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1184/#1185 restore 23 typed magnitudes and 13 named proc presences.
   // #1190 derives twelve Poison Lore components from fixed Equipment Void Lore.
   // #1123 adds nine fixed Boolean grants across three Fell Shivs; #1225 adds one Poison component.
-  assert.strictEqual(total, 46372, "post-normalize pool size");
+  // #1269 moves the Horn’s no-effect Summon Raptor row from Bool to display metadata.
+  assert.strictEqual(total, 46371, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.

@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12082026.1 displays the Hunting Horn’s Summon Raptor inscription as having no effect. Its once-daily Summon Legendary Dinosaur activation remains rankable.
+Build 12082026.1 displays the Hunting Horn’s Summon Raptor inscription as having no effect. Its once-daily Summon Legendary Dinosaur activation remains rankable. This release also carries the Sacred, Hallowed and turning-attempt label corrections from unpublished Build 12072026.7.
 
 Build 12072026.1 counts Hyrsam's Fiddle toward the one-Minor-Artifact limit. Two pinned Minor Artifacts make a build infeasible whether automatic artifact selection is on or off. Either artifact can be pinned individually, and Syne can still pair with an ordinary orb. Thanks to galvarian and peng for reporting and correcting the classification. [#1261](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1261)
 
