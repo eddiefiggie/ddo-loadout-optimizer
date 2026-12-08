@@ -115,6 +115,45 @@
     return "Requires 15 or more bonus effective Bard levels. Totals exclude the conditional +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore.";
   }
 
+  // #1267: only the printed grants verified on these particular item revisions.
+  // Each coif's Turning tooltip establishes attempts after rest but gives no stacking type.
+  const turningGrants = new Map([
+    ["The Dark Six-Fingered Glove", {sacred: 9}],                    // 682160
+    ["Legendary The Dark Six-Fingered Glove", {sacred: 14}],         // 682161
+    ["Alaric's Grim Gauntlets", {sacred: 14, hallowed: 14}],         // 628179
+    ["Chainmail Coif", {sacred: 6, hallowed: 6, attempts: 3}],       // 628931
+    ["Epic Chainmail Coif", {sacred: 9, hallowed: 9, attempts: 3}],  // 629923
+    ["Legendary Chainmail Coif", {sacred: 13, hallowed: 13, attempts: 3}], // 631924
+    ["Epic Sacred Helm", {sacred: 9, hallowed: 9}], // 630352
+    ["Legendary Sacred Helm", {sacred: 13, hallowed: 13}], // 632809
+    ["Lolth's Protection", {sacred: 7, hallowed: 7}], // 699699
+    ["Legendary Lolth's Protection", {sacred: 16, hallowed: 16}], // 712879
+    ["Epic Pillar of Light", {sacred: 11, hallowed: 11}], // 630275
+    ["Glory's Guard", {sacred: 1, hallowed: 1}], // 631131
+    ["Hallowed Gauntlets", {sacred: 10, hallowed: 10}], // 631348
+    ["Tattered Scrolls of the Broken One", {sacred: 13, hallowed: 13}], // 681153
+    ["Storna's Pendant", {sacred: 3}],                             // 685535
+    ["Legendary Storna's Pendant", {sacred: 14}],                   // 685433
+    ["Band of the Holy Way", {sacred: 7, hallowed: 7, marker: "Lesser Turning", uses: 2}], // 628424
+    ["Legendary Band of the Holy Way", {sacred: 14, hallowed: 14, marker: "Greater Turning", uses: 4}], // 631799
+  ]);
+  function turningGrantLabel(item, affix) {
+    const grants = turningGrants.get(item.variant_id);
+    if (!grants || item.source_item !== item.variant_id) return "";
+    const name = affixOwnName(affix), value = Number(affix.value);
+    const type = affix.type || affix.bonus_type;
+    if (grants.marker && name === grants.marker && type === "Bool" && value === 1)
+      return `${name}: +${grants.uses} Turn Undead attempts after resting, lost on unequip`;
+    if (type !== "Enhancement") return "";
+    if (name === "Turn Undead" && value === grants.sacred)
+      return `Sacred: +${value} Enhancement to effective turning level for Turn Undead users`;
+    if (name === "Hallowed" && value === grants.hallowed)
+      return `Hallowed: +${value} Enhancement to maximum Hit Dice of undead turned for Turn Undead users`;
+    if (name === "Turning" && value === grants.attempts)
+      return `Turning: +${value} Turn Undead attempts after resting`;
+    return "";
+  }
+
   function displayedItemAffixes(v) {
     const affixes = v.affixes || [];
     if (!v.upgrade_tiers) return affixes;
@@ -3895,7 +3934,7 @@
     // model.js; re-exported so exporters can recognize the sentinel row)
     utilityLine, utilityPriceLine, utilityUnsecuredLines, UTILITY_SENTINEL: UTILITY_NAME,
     // pure primitives (results.js binds these; single definition, no drift)
-    carrierPresenceNote, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
+    carrierPresenceNote, turningGrantLabel, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
     attributionByTarget, whyThis, itemContributions, saturatedStats, saturationLineFor,
     // #449 (U2) — the achieved/ceiling fraction: numbers, state and wording from
     // one place, plus the once-per-document full statement.

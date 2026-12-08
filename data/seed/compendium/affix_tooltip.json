@@ -1650,7 +1650,7 @@
       "harvested": "2026-09-04",
       "label": "Hallowed",
       "tooltip": "Hallowed: An item with this quality assists only wearers who have the ability to turn undead. Hallowed items provide an +14 Enhancement bonus to the maximum Hit Dice of undead turned.",
-      "note": "The wiki engraves this under 'Hallowed', the enchantment that grants the Turn Undead bonus ('Hallowed items provide an +N Enhancement bonus to ... turn undead'); the label differs from the stat name by design, not by capture."
+      "note": "This Hallowed tooltip establishes maximum Hit Dice on the cited carrier only. It cannot identify the mechanic for every Turn Undead record. The Dark Six-Fingered Glove (682160) and its legendary version (682161) explicitly grant Sacred, an Enhancement bonus to effective turning level for Turn Undead users."
     },
     "Turning": {
       "carrier": "Item:Chainmail_Coif",
