@@ -5872,6 +5872,111 @@
         "Improved Smiting": "On hit: 4d6 Bane against Constructs. On vorpal, a Construct below 1500 HP is slain; above 1500 HP it takes 150 damage.",
         "Anchoring": "Wearer is immune to time-based or planar displacement effects."
       }
+    },
+    "The Wicked Pull": {
+      "name": "The Wicked Pull",
+      "url": "/page/Item:The_Wicked_Pull",
+      "ml": 11,
+      "revision": 699661,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "wiki_type": "Great Club/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "1.20[1d10]+5 Bludgeon, Silver, Adamantine, Mithral, Cold Iron, Magic, Byeshk",
+      "prefix": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Sirocco +50",
+        "Reverberating 3",
+        "Screeching 8",
+        "Sonic Lore +13%",
+        "Metalline",
+        "Proficiency: Greatclub"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sirocco +50": "On critical hit the creature struck by this weapon must make a DC50 Reflex save or be Blinded for 6 seconds.",
+        "Proficiency: Greatclub": "While equipped, the wielder can wield a Greatclub without proficiency penalties."
+      }
+    },
+    "Legendary The Wicked Pull": {
+      "name": "Legendary The Wicked Pull",
+      "url": "/page/Item:Legendary_The_Wicked_Pull",
+      "ml": 35,
+      "revision": 700286,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "wiki_type": "Great Club/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "6[1d10+6]+16 Bludgeon, Silver, Adamantine, Mithral, Cold Iron, Magic, Byeshk",
+      "prefix": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Sirocco +122",
+        "Reverberating 7",
+        "Rupturing Echo",
+        "Sonic Lore +25%",
+        "Metalline",
+        "Proficiency: Greatclub"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sirocco +122": "On critical hit the creature struck by this weapon must make a DC122 Reflex save or be Blinded for 6 seconds.",
+        "Proficiency: Greatclub": "While equipped, the wielder can wield a Greatclub without proficiency penalties."
+      }
+    },
+    "Dampened Greatclub of the Scrag": {
+      "name": "Dampened Greatclub of the Scrag",
+      "url": "/page/Item:Dampened_Greatclub_of_the_Scrag",
+      "ml": 7,
+      "revision": 629305,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "wiki_type": "Great Club/Bludgeoning",
+      "race": "None",
+      "required_trait": "Chaotic",
+      "damage_infobox": "[1d10]+2 Bludgeon, Chaotic, Magic",
+      "prefix": [
+        "Dampened",
+        "+2 Enhancement Bonus",
+        "True Chaos",
+        "Cold Touch",
+        "Regeneration"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "True Chaos": "Only wieldable by chaotic-aligned characters. Deals an extra 1d6 damage to non-chaotic targets.",
+        "Regeneration": "Wearer regenerates 1 HP per minute using positive energy."
+      }
     }
   }
 }

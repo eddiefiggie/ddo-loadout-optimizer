@@ -13354,24 +13354,14 @@
         "affix_carrier_source": "numeric:86c0137abd720940cb9d1860514aadc2b6ab90cdee0055eab66153b981ff6b7d"
     },
     {
-        "affixes": [
-            {
-                "name": "True Chaos",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dampened Greatclub of the Scrag",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:796b714c2946b694344b303c7baafc27c77f01da9075afb73af6b615b4690b61"
+        "affix_carrier_source": "partial:item:passive:796b714c2946b694344b303c7baafc27c77f01da9075afb73af6b615b4690b61",
+        "armor_effect_source": "7ffbd271171a523b3088740e488ed679f52315eeba547cdebb5bbc82092b3904"
     },
     {
         "affixes": [],
@@ -57308,25 +57298,15 @@
         "light_prefix_source": "534b377c43de357d42938ee190b5be5a2d390025f721f2ffd3fa37f20ae413dd"
     },
     {
-        "affixes": [
-            {
-                "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Greatclub",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary The Wicked Pull",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:ea9d75434a16521d9da3005455591d422311598433c5cc728c2f4ad542622f94"
+        "affix_carrier_source": "partial:item:passive:ea9d75434a16521d9da3005455591d422311598433c5cc728c2f4ad542622f94",
+        "armor_effect_source": "6e5b7e1a8082a44f0b8385be651bb655937926666c50e0ac59b17f2652b1e282"
     },
     {
         "affixes": [],
@@ -84670,25 +84650,15 @@
         "affix_carrier_source": "numeric:5f97d0e414076af5c38453d0eafa6f0ebfce4b4a49d266c0dcbe17e819bf0ed6"
     },
     {
-        "affixes": [
-            {
-                "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Greatclub",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Wicked Pull",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:0a3d8a4d600b1394d150ee378d1e0117dede8dc75d5e80f2680d1ff5676f862e"
+        "affix_carrier_source": "partial:item:passive:0a3d8a4d600b1394d150ee378d1e0117dede8dc75d5e80f2680d1ff5676f862e",
+        "armor_effect_source": "93cbf5dfc1c78f230928a9940ae5860a79b67fa6a51d45f306e4d9bcfd76b202"
     },
     {
         "affixes": [],

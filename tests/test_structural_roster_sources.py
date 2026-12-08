@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 202 and owners.keys() == records.keys()
+    assert len(records) == 205 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 396
+    assert count == 402
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3481,3 +3481,18 @@ def test_leaden_clouds_lore_rank_and_banhammer_construct_scope():
     row = rows[name]
     with TestCase().assertRaises(ValueError):
         effects.restore(owners[name], dict(row, positions=[[2, 0], [5, 1]]), HM.load()["records"][name])
+
+
+def test_wicked_pull_uses_printed_sirocco_and_scrag_requires_chaotic_wielder():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    rows = effects.armor_effect_hosts()
+    for name, dc in (("The Wicked Pull", 50), ("Legendary The Wicked Pull", 122)):
+        row = rows[name]
+        assert row["prefix"][2] == f"Sirocco +{dc}"
+        assert effects.restore(owners[name], row, HM.load()["records"][name])[0] == dict(name="Sirocco", type="Bool", value=1)
+    name = "Dampened Greatclub of the Scrag"
+    assert rows[name]["required_trait"] == "Chaotic"
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(rows[name], required_trait="None"), HM.load()["records"][name])

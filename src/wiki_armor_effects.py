@@ -192,6 +192,18 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Wicked Pull": {
+        "Sirocco +50": ("Sirocco", "Bool", 1),
+        "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
+    },
+    "Legendary The Wicked Pull": {
+        "Sirocco +122": ("Sirocco", "Bool", 1),
+        "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
+    },
+    "Dampened Greatclub of the Scrag": {
+        "True Chaos": ("True Chaos", "Bool", 1),
+        "Regeneration": ("Regeneration", "Bool", 1),
+    },
     "Hammer of the Leaden Clouds (level 13)": {
         "+5 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+5"),
         "Sonic Lore V": LEADEN_CLOUDS_GRANTS["Sonic Lore V"],
