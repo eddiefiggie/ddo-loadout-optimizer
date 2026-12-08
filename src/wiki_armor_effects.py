@@ -214,6 +214,13 @@ SCOPED_WEAPON_GRANTS = {
 }
 
 
+FORGES_FLAME_VARIANTS = {
+    "Forge's Flame": ("12", "II", "2", "2"),
+    "Legendary Forge's Flame": ("24", "V", "5", "6"),
+}
+RESPLENDENCE_RADIANCE = {"Resplendence": "90", "Epic Resplendence": "150"}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -290,6 +297,20 @@ def restore(item, row, metadata):
             grants = [SEEKER_TAP_GRANTS[label]]
         elif row["name"] in SCOPED_WEAPON_GRANTS:
             grants = [SCOPED_WEAPON_GRANTS[row["name"]][label]]
+        elif row["name"] in FORGES_FLAME_VARIANTS:
+            damage, rank, chance, focus = FORGES_FLAME_VARIANTS[row["name"]]
+            grants = [{
+                f"Fire Intensity +{damage}%": ("Fire Intensity", "Enhancement", damage),
+                f"Insightful Spell Lore {rank}": ("Spell Lore", "Insight", chance),
+                f"Insightful Rune Arm Focus +{focus}": ("Rune Arm Focus", "Insight", focus),
+            }[label]]
+        elif row["name"] in RESPLENDENCE_RADIANCE:
+            power = RESPLENDENCE_RADIANCE[row["name"]]
+            grants = [{
+                f"Radiance +{power}": ("Radiance", "Equipment", power),
+                "Ghostly": ("Ghostly", "Bool", 1),
+                "Undead Guard": ("Undead Guard", "Bool", 1),
+            }[label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]
         elif row["name"] == "Legendary Chaos in a Bottle":

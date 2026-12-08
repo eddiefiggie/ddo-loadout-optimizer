@@ -4261,6 +4261,144 @@
       "race": "None",
       "damage": "4.80[1d4+3]+15 Slash, Evil, Magic",
       "sentience": true
+    },
+    "Forge's Flame": {
+      "name": "Forge's Flame",
+      "url": "/page/Item:Forge%27s_Flame",
+      "ml": 11,
+      "revision": 707437,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Fire Blast",
+        "Fire Intensity +12%",
+        "Insightful Spell Lore II",
+        "Insightful Rune Arm Focus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Fire Intensity +12%": "+12% Enhancement critical damage with Fire spells.",
+        "Insightful Spell Lore II": "+2% Insight critical chance for all spells.",
+        "Insightful Rune Arm Focus +2": "+2 Insight DC for rune arm spells."
+      }
+    },
+    "Legendary Forge's Flame": {
+      "name": "Legendary Forge's Flame",
+      "url": "/page/Item:Legendary_Forge%27s_Flame",
+      "ml": 35,
+      "revision": 707440,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Fire Blast",
+        "Fire Intensity +24%",
+        "Insightful Spell Lore V",
+        "Insightful Rune Arm Focus +6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Fire Intensity +24%": "+24% Enhancement critical damage with Fire spells.",
+        "Insightful Spell Lore V": "+5% Insight critical chance for all spells.",
+        "Insightful Rune Arm Focus +6": "+6 Insight DC for rune arm spells."
+      }
+    },
+    "Resplendence": {
+      "name": "Resplendence",
+      "url": "/page/Item:Resplendence",
+      "ml": 18,
+      "revision": 699669,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Light Spirals",
+        "Radiance +90",
+        "Ghostly",
+        "Life Shield",
+        "Undead Guard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Radiance +90": "+90 Equipment Light and Alignment spell power (Radiance).",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance. Enemy attacks have 10% incorporeal miss chance. +5 Enhancement Hide and Move Silently.",
+        "Undead Guard": "Deals 3d8 Good damage to attacking undead on a successful melee attack."
+      }
+    },
+    "Epic Resplendence": {
+      "name": "Epic Resplendence",
+      "url": "/page/Item:Epic_Resplendence",
+      "ml": 26,
+      "revision": 630317,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Light Spirals",
+        "Radiance +150",
+        "Ghostly",
+        "Life Shield",
+        "Undead Guard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Radiance +150": "+150 Equipment Light and Alignment spell power (Radiance).",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance. Enemy attacks have 10% incorporeal miss chance. +5 Enhancement Hide and Move Silently.",
+        "Undead Guard": "Deals 3d8 Good damage to attacking undead on a successful melee attack."
+      }
     }
   }
 }

@@ -24157,29 +24157,15 @@
         "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
-        "affixes": [
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "150"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Resplendence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "5507813d4226a92c5cff8aab7f6858001307c09a98de85d26ab6e9e3d55679b0"
     },
     {
         "affixes": [],
@@ -29705,30 +29691,16 @@
         "affix_carrier_source": "numeric:a0f0ebc5b53cb61d48f3cce6b6296fdd9c5229ab6d4752c5bdc4609a15b480c1"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Insight",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:654c4a89053886e942d5ca1fab60ba98a2dab8cf66a7e1165d56bf1435f984d5",
-        "runearm_prefix_source": "88acba47fceb852e92bf36b5078edca32119462bbc193b027a1e9afeb2ba1074"
+        "runearm_prefix_source": "88acba47fceb852e92bf36b5078edca32119462bbc193b027a1e9afeb2ba1074",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "ae73836bd137095ba93b034ee330dbaba5b91daac302a45f757971129fba107c"
     },
     {
         "affixes": [
@@ -47012,30 +46984,16 @@
         "affix_carrier_source": "numeric:d9acf517ae6ec59864703767f1df185c5ba4b2622d8ef4fc83923d083b81d712"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Insight",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e12c8687a5a38c7c5d39ce0ee394ec268975c2176cf92bdea3b306eec44a4b51",
-        "runearm_prefix_source": "8c3d8fe54f8fad9c5aea223a74c0de8625c5ca837930cf1bea15fe29523f8d08"
+        "runearm_prefix_source": "8c3d8fe54f8fad9c5aea223a74c0de8625c5ca837930cf1bea15fe29523f8d08",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e314ed623b9043d59f39149201005b811a364ea420c6cf68540d50d803a3ed30"
     },
     {
         "affixes": [],
@@ -70419,29 +70377,15 @@
         "affix_carrier_source": "partial:lines:a9f568cd512ea6ed0edc2162cee10e1e3392a00640019222ab7653ac03270ead"
     },
     {
-        "affixes": [
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Resplendence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "774e3b1606f92a9f6ed7a7f7d6c49790a24460551780353c07df39382b2de4e9"
     },
     {
         "affixes": [],

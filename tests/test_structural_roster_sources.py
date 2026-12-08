@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2228
+    assert sum(len(r["affixes"]) for r in rows) == 2216
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 155 and owners.keys() == records.keys()
+    assert len(records) == 159 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 292
+    assert count == 304
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3218,3 +3218,22 @@ def test_rune_arm_triggers_and_darkblade_fetters_gap():
             effects.restore(owners[name], dict(row, tooltips={}), HM.load()["records"][name])
     assert effects.SCOPED_WEAPON_GRANTS["Driftwood"]["Corrosive Salt Guard"] == ("Corrosive Salt Guard", "Bool", 1)
     assert effects.SCOPED_WEAPON_GRANTS["Legendary Toven's Hammer"]["Transform Kinetic Energy"] == ("Transform Kinetic Energy", "Bool", 1)
+
+def test_forge_and_resplendence_exclude_fired_shot_life_shield_and_menu():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name in (*effects.FORGES_FLAME_VARIANTS, *effects.RESPLENDENCE_RADIANCE):
+        row, item = rows[name], raw[name]
+        grants = effects.restore(item, row, HM.load()["records"][name])
+        if name in effects.FORGES_FLAME_VARIANTS:
+            assert row["positions"] == [[2, 0], [3, 1], [4, 2]]
+            assert [(g["name"], g["type"]) for g in grants] == [
+                ("Fire Intensity", "Enhancement"), ("Spell Lore", "Insight"), ("Rune Arm Focus", "Insight")]
+        else:
+            assert row["positions"] == [[2, 0], [3, 1], [5, 2]]
+            assert grants == [dict(name="Radiance", type="Equipment", value=effects.RESPLENDENCE_RADIANCE[name]),
+                              dict(name="Ghostly", type="Bool", value=1), dict(name="Undead Guard", type="Bool", value=1)]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(item, dict(row, positions=[[1, 0], *row["positions"][1:]]), HM.load()["records"][name])
