@@ -3628,6 +3628,132 @@
         "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
         "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
       }
+    },
+    "Lolth's Protection": {
+      "name": "Lolth's Protection",
+      "url": "/page/Item:Lolth%27s_Protection",
+      "ml": 11,
+      "revision": 699699,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Sacred +7",
+        "Hallowed +7",
+        "Insightful Faith",
+        "Rough Hide +7",
+        "Lifesealed +22",
+        "Undying +85"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Sacred +7": "Wearers able to turn undead: +7 Enhancement to effective turning level.",
+        "Hallowed +7": "Wearers able to turn undead: +7 Enhancement to maximum HD turned.",
+        "Insightful Faith": "Wearers able to turn undead: Insight +2 effective turning check level, +2 maximum HD turned, +4 total HD turned.",
+        "Rough Hide +7": "+7 Primal natural armor.",
+        "Lifesealed +22": "Immunity to magical instant death and 22% Enhancement negative energy absorption.",
+        "Undying +85": "+85 Enhancement incapacitation range."
+      }
+    },
+    "Legendary Lolth's Protection": {
+      "name": "Legendary Lolth's Protection",
+      "url": "/page/Item:Legendary_Lolth%27s_Protection",
+      "ml": 35,
+      "revision": 712879,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Sacred +16",
+        "Hallowed +16",
+        "Insightful Faith",
+        "Rough Hide +16",
+        "Lifesealed +40",
+        "Undying +315"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Sacred +16": "Wearers able to turn undead: +16 Enhancement to effective turning level.",
+        "Hallowed +16": "Wearers able to turn undead: +16 Enhancement to maximum HD turned.",
+        "Insightful Faith": "Wearers able to turn undead: Insight +2 effective turning check level, +2 maximum HD turned, +4 total HD turned.",
+        "Rough Hide +16": "+16 Primal natural armor.",
+        "Lifesealed +40": "Immunity to magical instant death and 40% Enhancement negative energy absorption.",
+        "Undying +315": "+315 Enhancement incapacitation range."
+      }
+    },
+    "Wind Howler Bracers": {
+      "name": "Wind Howler Bracers",
+      "url": "/page/Item:Wind_Howler_Bracers",
+      "ml": 12,
+      "revision": 635823,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Cyclonic Blast",
+        "Marksmanship",
+        "Proficiency: Longbow",
+        "Proficiency: Shortbow",
+        "Shrieking Bolt",
+        "Deception +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Cyclonic Blast": "Caster level 9, 3 charges, 3 recharge per day.",
+        "Marksmanship": "Ranged attack +2 and damage +1.",
+        "Proficiency: Longbow": "While equipped, wield longbows without proficiency penalties.",
+        "Proficiency: Shortbow": "While equipped, wield shortbows without proficiency penalties.",
+        "Shrieking Bolt": "Confirmed ranged critical on natural 20: 10d6 sonic, Fortitude DC22 half.",
+        "Deception +5": "Enhancement +5 hit and +8 damage for qualifying sneak attacks."
+      }
     }
   }
 }

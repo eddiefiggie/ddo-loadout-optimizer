@@ -176,6 +176,21 @@ def restore(item, row, metadata):
                 grants = [(label + " clicky", "Bool", 1)]
             else:
                 raise ValueError(f"Unsupported arcane staff occurrence {label!r}")
+        elif row["name"] in ("Lolth's Protection", "Legendary Lolth's Protection"):
+            amount, undying = ("7", "85") if row["revision"] == 699699 else ("16", "315")
+            grants = [{
+                f"Sacred +{amount}": ("Turn Undead", "Enhancement", amount),
+                "Insightful Faith": ("Faith", "Bool", 1),
+                f"Rough Hide +{amount}": ("Armor Class", "Primal Natural", amount),
+                f"Undying +{undying}": ("Undying", "Enhancement", undying),
+            }[label]]
+        elif row["name"] == "Wind Howler Bracers":
+            grants = [{
+                "Cyclonic Blast": ("Cyclonic Blast clicky", "Bool", 1),
+                "Proficiency: Longbow": ("Proficiency: Longbow", "Bool", 1),
+                "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
+                "Deception +5": ("Deception", "Enhancement", "5"),
+            }[label]]
         elif dethek and label not in DETHEK_GRANTS:
             raise ValueError(f"Dethek Runestone: unsupported printed effect {label!r}")
         else:

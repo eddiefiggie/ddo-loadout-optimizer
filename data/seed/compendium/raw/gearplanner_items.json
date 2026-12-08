@@ -50951,34 +50951,15 @@
         "affix_carrier_source": "numeric:4321f699a91b0d13b563e7b2a9f92405278fd6ed6cf40678eb265ad7c9fc8c77"
     },
     {
-        "affixes": [
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "16"
-            },
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "315"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Lolth's Protection",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a2f70023dfd83ad2671741bc787b665f0accc114b52770fff0ec237b1ee92a54"
     },
     {
         "affixes": [],
@@ -60247,34 +60228,15 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "7"
-            },
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "85"
-            }
-        ],
+        "affixes": [],
         "name": "Lolth's Protection",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "7018f808a60848002d4baca8546ce41766648f0278be4a1b33e7adb06e25b157"
     },
     {
         "affixes": [],
@@ -89410,34 +89372,15 @@
         "affix_carrier_source": "numeric:f2427731a01bad7f1c169ef313060c1bc558c5a3066f1013dc78d26d2de3a933"
     },
     {
-        "affixes": [
-            {
-                "name": "Cyclonic Blast clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Longbow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Shortbow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deception",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Wind Howler Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "7b657f50c962059f5292a875999c1d6112c2debe45c7ef11e2f68dac890d04d0"
     },
     {
         "affixes": [
