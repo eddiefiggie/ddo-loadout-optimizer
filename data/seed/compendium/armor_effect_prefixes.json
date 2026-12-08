@@ -5977,6 +5977,96 @@
         "True Chaos": "Only wieldable by chaotic-aligned characters. Deals an extra 1d6 damage to non-chaotic targets.",
         "Regeneration": "Wearer regenerates 1 HP per minute using positive energy."
       }
+    },
+    "Epic Morningstar of the Heretic": {
+      "name": "Epic Morningstar of the Heretic",
+      "url": "/page/Item:Epic_Morningstar_of_the_Heretic",
+      "ml": 23,
+      "revision": 630242,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "wiki_type": "Morningstar/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "3.60[1d8]+6 Bludgeon, Magic",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Improved Quelling Strikes",
+        "Maiming 5",
+        "Bleeding 5",
+        "Unholy Blight"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Quelling Strikes": "On a vorpal melee attack, the enemy is Quelled for 6 seconds and cannot cast divine spells. 50% chance to prevent all spellcasting for 3 seconds. Cooldown 12 seconds.",
+        "Unholy Blight": "Caster level 7, three charges, three recharged daily."
+      }
+    },
+    "Lamplighter": {
+      "name": "Lamplighter",
+      "url": "/page/Item:Lamplighter",
+      "ml": 29,
+      "revision": 641211,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "wiki_type": "Morningstar/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.80[1d8+3]+15 Pierce, Bludgeon, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Impact",
+        "Fetters of Unreality",
+        "Flaming Blast 6",
+        "Lights Out"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Flaming Blast 6": "Successful hit deals 6d6 Fire with an additional 6d6 Fire on a critical hit.",
+        "Lights Out": "On hit, chance to blind enemies with ash."
+      }
+    },
+    "Legendary Suncrusher": {
+      "name": "Legendary Suncrusher",
+      "url": "/page/Item:Legendary_Suncrusher",
+      "ml": 29,
+      "revision": 641213,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "wiki_type": "Morningstar/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.80[1d8+2]+15 Bludgeoning, Good, Evil, Lawful, Chaotic, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fiery 6",
+        "Coruscating 6",
+        "Aligned",
+        "Sovereign Smiting"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sovereign Smiting": "On hit, 4d6 Bane against Constructs. On vorpal, a Construct below 3000 HP is slain; above 3000 HP it takes 300 damage."
+      }
     }
   }
 }

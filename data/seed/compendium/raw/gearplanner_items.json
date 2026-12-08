@@ -23447,11 +23447,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy Blight clicky",
                 "type": "Bool",
                 "value": 1
@@ -23463,7 +23458,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6c09c990336d11fdff8b1abbbfe8bdfcf79b48af314a765aeb3208535f32555d"
+        "affix_carrier_source": "partial:category:0:0:6c09c990336d11fdff8b1abbbfe8bdfcf79b48af314a765aeb3208535f32555d",
+        "armor_effect_source": "cd3250bc8caf8219a9e05301aabaf10598809e2c2bdcdac06b5d1f3f1ec916e6"
     },
     {
         "affixes": [],
@@ -37804,24 +37800,14 @@
         "light_prefix_source": "07f61cf66f425e3168332cc780c5d10981531ec83c35a7530500fc87824f3495"
     },
     {
-        "affixes": [
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lights Out",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lamplighter",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7d175ea02535c50cafa111a235df8be5f01dfb420b871d7fccd2d17bcd2ad0bc"
+        "affix_carrier_source": "partial:category:item:passive:7d175ea02535c50cafa111a235df8be5f01dfb420b871d7fccd2d17bcd2ad0bc",
+        "armor_effect_source": "e6c57e189727ebe21b2ceb6a2df1ffbbe6aca79c81def17b332c005bf770fa20"
     },
     {
         "affixes": [
@@ -56393,20 +56379,15 @@
         "affix_carrier_source": "numeric:ac911b67a2cd6de482bca9fe3f74e1390af48e7db287d7039646f003419d87f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Smiting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Suncrusher",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d2d301f5033982c8f6c87570c1595d032f66d1fa5b0b0a662b50bff5fece486e",
-        "affix_carrier_source": "partial:category:item:passive:d52ae8388033f1cd77ac8305836b9bf59f67aa9cade6152b989cabd199b26f79"
+        "affix_carrier_source": "partial:category:item:passive:d52ae8388033f1cd77ac8305836b9bf59f67aa9cade6152b989cabd199b26f79",
+        "armor_effect_source": "9ee60e6484d93186ac7a2f18bd4b012f39aa7896671d771fbc3810a3dbfb6d4b"
     },
     {
         "affixes": [

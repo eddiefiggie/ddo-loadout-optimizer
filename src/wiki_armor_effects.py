@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Epic Morningstar of the Heretic": {"Improved Quelling Strikes": ("Improved Quelling Strikes", "Bool", 1)},
+    "Lamplighter": {
+        "Flaming Blast 6": ("Flaming Blast", "Bool", 1),
+        "Lights Out": ("Lights Out", "Bool", 1),
+    },
+    "Legendary Suncrusher": {"Sovereign Smiting": ("Sovereign Smiting", "Bool", 1)},
     "The Wicked Pull": {
         "Sirocco +50": ("Sirocco", "Bool", 1),
         "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
