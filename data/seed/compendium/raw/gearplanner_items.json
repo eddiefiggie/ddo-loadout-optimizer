@@ -18462,28 +18462,13 @@
         "affix_carrier_source": "numeric:39bfe4ec9524cc4268acad1fc4c9a7a16be83aa33691a90ca41926126e82ae06"
     },
     {
-        "affixes": [
-            {
-                "name": "Extra damage vs Giants",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Extra damage vs non-Giants",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dwarven Thrower",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:215e1fd295ef8b437e0eff6705cba5c819b97e811dc52de983e43672d8187799",
-        "affix_carrier_source": "partial:item:passive:d057bf0f54cf2ce699d71292ef7541191dfef89b965934baccdf2a9651ffa049"
+        "affix_carrier_source": "partial:item:passive:d057bf0f54cf2ce699d71292ef7541191dfef89b965934baccdf2a9651ffa049",
+        "armor_effect_source": "cf1c1aef6714f6a6b9e8a014d8763feaed2fa424647c0e0b43b6209ca1feaf88"
     },
     {
         "affixes": [],
@@ -25557,30 +25542,15 @@
         "affix_carrier_source": "numeric:7619ac8624cc7e0db76b5b0323e9975f4fe18f5a3c19eabebd191e417fa1c27b"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "7"
-            },
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "7"
-            },
-            {
-                "name": "Hardened Exterior",
-                "type": "Profane",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Stone Wall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:7ecb4fa1268a206070aadc643013e42b260f53dfc6fbfa95035b6bb996330b6e"
+        "affix_carrier_source": "partial:category:0:0:7ecb4fa1268a206070aadc643013e42b260f53dfc6fbfa95035b6bb996330b6e",
+        "armor_effect_source": "d73643c9c7961cf54be5a6911cb898d97c36ef16a35de123e196e1c2cec70423"
     },
     {
         "affixes": [],
@@ -79998,30 +79968,15 @@
         "affix_carrier_source": "partial:item:passive:4cc2e5b95f6917288932f69bb5033a59e89064602655e049b820d59e83893053"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Hardened Exterior",
-                "type": "Profane",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Stone Wall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:764ea865708bed54fb02c96e68d6c0e5d48571cbf83e7840da757204985ab010"
+        "affix_carrier_source": "partial:category:0:0:764ea865708bed54fb02c96e68d6c0e5d48571cbf83e7840da757204985ab010",
+        "armor_effect_source": "e37b9799862b007c7a06be7954822687ed8b8118b6eb3feedcb8b737bd897e9f"
     },
     {
         "affixes": [],

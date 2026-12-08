@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2193
+    assert sum(len(r["affixes"]) for r in rows) == 2184
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 168 and owners.keys() == records.keys()
+    assert len(records) == 171 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 327
+    assert count == 336
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3286,3 +3286,22 @@ def test_mallet_maul_and_ward_token_preserve_conditional_presence():
         assert all(g["type"] == "Bool" and g["value"] == 1 for g in grants)
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, tooltips={}), HM.load()["records"][name])
+
+def test_stone_wall_bypasses_and_dwarven_thrower_target_order():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, rank, amount in (("Stone Wall", "5", 10), ("Epic Stone Wall", "7", 14)):
+        row = rows[name]
+        spear, axe = row["prefix"][1:3]
+        tips = row["tooltips"]
+        assert tips[spear] == f"Passive physical DR {amount}, bypassed by Bludgeoning or Slashing."
+        assert tips[axe] == f"Passive physical DR {amount}, bypassed by Bludgeoning or Piercing."
+        result = effects.restore(owners[name], row, HM.load()["records"][name])
+        assert [(g["name"], g["value"]) for g in result[:2]] == [("Spearblock", rank), ("Axeblock", rank)]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**tips, axe: tips[spear]}), HM.load()["records"][name])
+    row = rows["Dwarven Thrower"]
+    assert row["positions"] == [[1, 0], [2, 1], [3, 2]]
+    assert row["prefix"][1:] == ["Extra damage vs Giants", "Returning", "Extra damage vs non-Giants"]

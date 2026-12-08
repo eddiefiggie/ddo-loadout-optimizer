@@ -217,6 +217,11 @@ SCOPED_WEAPON_GRANTS = {
         "Blunt Trauma": ("Blunt Trauma", "Bool", 1),
         "Disintegrate 7": ("Disintegrate", "Bool", 1),
     },
+    "Dwarven Thrower": {
+        "Extra damage vs Giants": ("Extra damage vs Giants", "Bool", 1),
+        "Returning": ("Returning", "Bool", 1),
+        "Extra damage vs non-Giants": ("Extra damage vs non-Giants", "Bool", 1),
+    },
     "Driftwood": {
         "Insightful Impulse +74": ("Force Spell Power", "Insight", "74"),
         "Quality Impulse +36": ("Force Spell Power", "Quality", "36"),
@@ -356,6 +361,13 @@ def restore(item, row, metadata):
                 "Protection +10": ("Armor Class", "Deflection", "10"),
                 "Diehard": ("Diehard", "Bool", 1),
                 "Holding On": ("Holding On", "Bool", 1),
+            }[label]]
+        elif row["name"] in ("Stone Wall", "Epic Stone Wall"):
+            roman, rank, armor = ("V", "5", "1") if row["name"] == "Stone Wall" else ("VII", "7", "2")
+            grants = [{
+                f"Spearblock {roman}": ("Spearblock", "Untyped", rank),
+                f"Axeblock {roman}": ("Axeblock", "Untyped", rank),
+                f"Hardened Exterior {armor}": ("Hardened Exterior", "Profane", armor),
             }[label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]

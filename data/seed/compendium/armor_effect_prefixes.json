@@ -4729,6 +4729,113 @@
         "Diehard": "While equipped, automatically stabilizes the incapacitated wearer as the Diehard feat.",
         "Holding On": "Extends unconsciousness range by 40 HP."
       }
+    },
+    "Stone Wall": {
+      "name": "Stone Wall",
+      "url": "/page/Item:Stone_Wall",
+      "ml": 18,
+      "revision": 635066,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "race": "None",
+      "wiki_type": "Tower Shield",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spearblock V",
+        "Axeblock V",
+        "Hardened Exterior 1"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Spearblock V": "Passive physical DR 10, bypassed by Bludgeoning or Slashing.",
+        "Axeblock V": "Passive physical DR 10, bypassed by Bludgeoning or Piercing.",
+        "Hardened Exterior 1": "+1 Profane AC."
+      },
+      "infobox_shield_bonus": 16
+    },
+    "Epic Stone Wall": {
+      "name": "Epic Stone Wall",
+      "url": "/page/Item:Epic_Stone_Wall",
+      "ml": 26,
+      "revision": 630480,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "race": "None",
+      "wiki_type": "Tower Shield",
+      "prefix": [
+        "+10 Enhancement Bonus",
+        "Spearblock VII",
+        "Axeblock VII",
+        "Hardened Exterior 2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Spearblock VII": "Passive physical DR 14, bypassed by Bludgeoning or Slashing.",
+        "Axeblock VII": "Passive physical DR 14, bypassed by Bludgeoning or Piercing.",
+        "Hardened Exterior 2": "+2 Profane AC."
+      },
+      "infobox_shield_bonus": 21
+    },
+    "Dwarven Thrower": {
+      "name": "Dwarven Thrower",
+      "url": "/page/Item:Dwarven_Thrower",
+      "ml": 6,
+      "revision": 672657,
+      "slot": "Weapon",
+      "type": "Throwing Axes",
+      "race": "None",
+      "wiki_type": "Throwing Axe/Thrown",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Extra damage vs Giants",
+        "Returning",
+        "Extra damage vs non-Giants"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Extra damage vs Giants": "+2d8 extra damage against Giants. Damage type unspecified.",
+        "Returning": "The missile returns.",
+        "Extra damage vs non-Giants": "+1d8 extra damage against non-Giants. Damage type unspecified."
+      }
     }
   }
 }
