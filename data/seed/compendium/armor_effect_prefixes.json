@@ -4131,6 +4131,136 @@
         "Use Magic Device +5": "+5 Competence to Use Magic Device."
       },
       "wiki_type": "Quiver/Thin Quiver"
+    },
+    "Driftwood": {
+      "name": "Driftwood",
+      "url": "/page/Item:Driftwood",
+      "ml": 29,
+      "revision": 629643,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Salt Shot",
+        "Insightful Impulse +74",
+        "Quality Impulse +36",
+        "Natural Armor +13",
+        "Corrosive Salt Guard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Insightful Impulse +74": "+74 Insight Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
+        "Quality Impulse +36": "+36 Quality to the same five spell-power channels.",
+        "Natural Armor +13": "+13 Natural Armor to AC.",
+        "Corrosive Salt Guard": "Can trigger when the wearer is successfully attacked in melee."
+      }
+    },
+    "Legendary Toven's Hammer": {
+      "name": "Legendary Toven's Hammer",
+      "url": "/page/Item:Legendary_Toven%27s_Hammer",
+      "ml": 29,
+      "revision": 633097,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Electrical Storm",
+        "Insightful Intelligence +6",
+        "Transform Kinetic Energy",
+        "Rune Arm Charge Rate +30%",
+        "Sovereign Lightning Strike"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Insightful Intelligence +6": "+6 Insight Intelligence.",
+        "Transform Kinetic Energy": "Chance when hit in melee to convert the blow into spell points.",
+        "Rune Arm Charge Rate +30%": "+30% Enhancement rune arm charge rate.",
+        "Sovereign Lightning Strike": "On natural 20 confirmed critical, lightning strikes the foe; DC 100 Reflex for half."
+      }
+    },
+    "The Hunter's Darkblade": {
+      "name": "The Hunter's Darkblade",
+      "url": "/page/Item:The_Hunter%27s_Darkblade",
+      "ml": 29,
+      "revision": 672535,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Unholy Burst 6",
+        "Fetters of Unreality",
+        "Insightful Nullification +74",
+        "Quality Nullification +36"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage.",
+        "Keen": "Doubles base threat range. Does not stack with Improved Critical. Vorpal strikes bypass all fortification.",
+        "Unholy Burst 6": "Deals 6d6 Evil on hit and 14d6 Evil on critical to Good foes. Evil-aligned weapon; Good wielder gains one negative level.",
+        "Insightful Nullification +74": "+74 Insight Negative (Necrotic) and Poison spell power.",
+        "Quality Nullification +36": "+36 Quality Negative (Necrotic) and Poison spell power."
+      },
+      "wiki_type": "Kukri/Slashing weapons",
+      "race": "None",
+      "damage": "4.80[1d4+3]+15 Slash, Evil, Magic",
+      "sentience": true
     }
   }
 }

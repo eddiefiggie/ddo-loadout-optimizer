@@ -191,6 +191,29 @@ SEEKER_TAP_GRANTS = {
 }
 
 
+SCOPED_WEAPON_GRANTS = {
+    "Driftwood": {
+        "Insightful Impulse +74": ("Force Spell Power", "Insight", "74"),
+        "Quality Impulse +36": ("Force Spell Power", "Quality", "36"),
+        "Natural Armor +13": ("Armor Class", "Natural", "13"),
+        "Corrosive Salt Guard": ("Corrosive Salt Guard", "Bool", 1),
+    },
+    "Legendary Toven's Hammer": {
+        "Insightful Intelligence +6": ("Intelligence", "Insight", "6"),
+        "Transform Kinetic Energy": ("Transform Kinetic Energy", "Bool", 1),
+        "Rune Arm Charge Rate +30%": ("Rune Arm Charge Rate", "Enhancement", "30"),
+        "Sovereign Lightning Strike": ("Sovereign Lightning Strike", "Bool", 1),
+    },
+    "The Hunter's Darkblade": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Keen": ("Keen", "Bool", 1),
+        "Unholy Burst 6": ("Unholy Burst", "Bool", 1),
+        "Insightful Nullification +74": ("Negative Spell Power", "Insight", "74"),
+        "Quality Nullification +36": ("Negative Spell Power", "Quality", "36"),
+    },
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -265,6 +288,8 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] == "Seeker Tap of Spellsight":
             grants = [SEEKER_TAP_GRANTS[label]]
+        elif row["name"] in SCOPED_WEAPON_GRANTS:
+            grants = [SCOPED_WEAPON_GRANTS[row["name"]][label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]
         elif row["name"] == "Legendary Chaos in a Bottle":

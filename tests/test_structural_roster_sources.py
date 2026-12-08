@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2241
+    assert sum(len(r["affixes"]) for r in rows) == 2228
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 152 and owners.keys() == records.keys()
+    assert len(records) == 155 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 279
+    assert count == 292
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3203,3 +3203,18 @@ def test_whirling_belt_seconds_and_quiver_untyped_residual():
     name = "Seeker Tap of Spellsight"
     assert rows[name]["positions"] == [[0, 0], [2, 2], [3, 3]]
     assert owners[name]["affixes"] == [dict(name="Arcane Casting Dexterity", type="Untyped", value="10")]
+
+def test_rune_arm_triggers_and_darkblade_fetters_gap():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    records = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, positions in (("Driftwood", [2, 3, 4, 5]), ("Legendary Toven's Hammer", [2, 3, 4, 5]),
+                            ("The Hunter's Darkblade", [1, 2, 3, 5, 6])):
+        row = records[name]
+        assert row["positions"] == [[printed, i] for i, printed in enumerate(positions)]
+        assert list(effects.SCOPED_WEAPON_GRANTS[name]) == [row["prefix"][i] for i in positions]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={}), HM.load()["records"][name])
+    assert effects.SCOPED_WEAPON_GRANTS["Driftwood"]["Corrosive Salt Guard"] == ("Corrosive Salt Guard", "Bool", 1)
+    assert effects.SCOPED_WEAPON_GRANTS["Legendary Toven's Hammer"]["Transform Kinetic Energy"] == ("Transform Kinetic Energy", "Bool", 1)

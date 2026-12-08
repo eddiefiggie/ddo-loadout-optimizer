@@ -17264,34 +17264,15 @@
         "eye_prefix_source": "e72ad5e18baac367a82332f5f7a1514e7c9eac058182248a286504ce40ce3a9e"
     },
     {
-        "affixes": [
-            {
-                "name": "Force Spell Power",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Quality",
-                "value": "36"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Corrosive Salt Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Driftwood",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "31e262083003f4a71c8e5667ab10822c8b200a5318b6a9142f1cf9f8c21dbc23"
     },
     {
         "affixes": [],
@@ -57890,33 +57871,14 @@
         "affix_carrier_source": "partial:category:item:passive:69776c44be8a0611a0b96a9102a9a6cdd4244547eb027186ecedbe4e3d45da51"
     },
     {
-        "affixes": [
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Transform Kinetic Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Sovereign Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Toven's Hammer",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0b60f0dd7c118b1215fba6f6f1f84a507703c92e10e8ec05365abf071c09bcb8"
+        "url_source": "wiki_socket_path:0b60f0dd7c118b1215fba6f6f1f84a507703c92e10e8ec05365abf071c09bcb8",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "f9abf52b73b0dbe625aa47e1be36109ffacdd053290b218868ee37fbf835efd7"
     },
     {
         "affixes": [
@@ -83704,39 +83666,14 @@
         "affix_carrier_source": "numeric:372a540c6aaa1788598a27f9d164c6f475ccf01d50586b2d606a7e223031d9e3"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unholy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Quality",
-                "value": "36"
-            }
-        ],
+        "affixes": [],
         "name": "The Hunter's Darkblade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:8718727c7ab4aa5820e9e113679542b5be23cda484632967c80a1656e4268e74"
+        "affix_carrier_source": "partial:item:passive:8718727c7ab4aa5820e9e113679542b5be23cda484632967c80a1656e4268e74",
+        "armor_effect_source": "e60fa9c2f2ae77f6102306e682b2fcc3f7b795f3adf331a754ac8885439751f0"
     },
     {
         "affixes": [],
