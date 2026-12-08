@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 208 and owners.keys() == records.keys()
+    assert len(records) == 211 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 406
+    assert count == 409
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3508,3 +3508,18 @@ def test_morningstar_smiting_threshold_and_unproven_clicky():
     with TestCase().assertRaises(ValueError):
         effects.restore(owners[name], dict(row, tooltips={"Sovereign Smiting": "Slays at exactly 3000 HP."}),
                         HM.load()["records"][name])
+
+
+def test_morningstar_receipts_bind_roaring_smiting_and_vacuum():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, index, effect, unsupported in (
+        ("Shrieking Star", 2, "Roaring", "On hit, shakes for six seconds."),
+        ("Suncrusher", 4, "Smiting", "Slays constructs at exactly 1000 HP."),
+        ("The Butcher's Mouth", 1, "Legendary Vacuum", "Applies five stacks."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        assert row["positions"] == [[index, 0]] and row["prefix"][index] == effect
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={effect: unsupported}), HM.load()["records"][name])

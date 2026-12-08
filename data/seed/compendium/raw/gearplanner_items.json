@@ -76102,20 +76102,15 @@
         "affix_carrier_source": "numeric:623ee5e41c1a44d2611750b00740e2a6d55b506271bbb23a74229901c19f9173"
     },
     {
-        "affixes": [
-            {
-                "name": "Roaring",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shrieking Star",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8dd04c7bcf5501e3e7b80588325e35c364f02bc15149cde07fccf3ff1ba77ee5",
-        "affix_carrier_source": "partial:category:item:passive:9b93676581695743adb31baa62140810addb9ff3a367d11f5f4fed31cd79d6fd"
+        "affix_carrier_source": "partial:category:item:passive:9b93676581695743adb31baa62140810addb9ff3a367d11f5f4fed31cd79d6fd",
+        "armor_effect_source": "6ffbde9642f5820c0e512f94f2bd99347eb01cf54ba4570d4eb979989d67fec8"
     },
     {
         "affixes": [],
@@ -80171,20 +80166,15 @@
         "url_source": "wiki_receipt_path:bbce2f6c984437b49a17cb4a0a5128077f5768541f98c238abd8fbb4f39fd522"
     },
     {
-        "affixes": [
-            {
-                "name": "Smiting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Suncrusher",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:af6a62542dd645fd70f580c48980b6ece08cbb1eb6807038afeddac533445f49",
-        "affix_carrier_source": "partial:category:item:passive:68f34101259ade6f508f766742586ee2ad30502f5dffd8466b58f8c8ca2bb1a9"
+        "affix_carrier_source": "partial:category:item:passive:68f34101259ade6f508f766742586ee2ad30502f5dffd8466b58f8c8ca2bb1a9",
+        "armor_effect_source": "ab21bc29f30abd6546fa088574e1e6c10826e94133bea165c720bfc260147fe8"
     },
     {
         "affixes": [
@@ -82351,20 +82341,15 @@
         "affix_carrier_source": "partial:lines:dfa1481c2a961f423775555ef28faac149a2c52a16443fd0ad53d2228f6cbc55"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Butcher's Mouth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:aa11b08f6aa16bf79c3844355605326621de4d6cab823cff13cb9c48775702c0"
+        "affix_carrier_source": "partial:category:0:0:aa11b08f6aa16bf79c3844355605326621de4d6cab823cff13cb9c48775702c0",
+        "armor_effect_source": "e2865c5dc3e3d0bba2d0bd346fe47bd8d64f494a21e0a883916d796fb81df320"
     },
     {
         "affixes": [

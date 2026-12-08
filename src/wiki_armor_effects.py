@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Shrieking Star": {"Roaring": ("Roaring", "Bool", 1)},
+    "Suncrusher": {"Smiting": ("Smiting", "Bool", 1)},
+    "The Butcher's Mouth": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},
     "Epic Morningstar of the Heretic": {"Improved Quelling Strikes": ("Improved Quelling Strikes", "Bool", 1)},
     "Lamplighter": {
         "Flaming Blast 6": ("Flaming Blast", "Bool", 1),

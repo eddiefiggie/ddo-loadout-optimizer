@@ -6067,6 +6067,85 @@
       "tooltips": {
         "Sovereign Smiting": "On hit, 4d6 Bane against Constructs. On vorpal, a Construct below 3000 HP is slain; above 3000 HP it takes 300 damage."
       }
+    },
+    "Shrieking Star": {
+      "name": "Shrieking Star",
+      "url": "/page/Item:Shrieking_Star",
+      "ml": 8,
+      "revision": 634732,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "wiki_type": "Morningstar/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "[1d10]+4 Pierce, Bludgeon, Magic, Crystal",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Shrieking",
+        "Roaring"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Roaring": "Causes targets to be shaken (DC25 Will negates). On a critical hit deals 2d6 Sonic damage to the target."
+      }
+    },
+    "Suncrusher": {
+      "name": "Suncrusher",
+      "url": "/page/Item:Suncrusher",
+      "ml": 15,
+      "revision": 641214,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "wiki_type": "Morningstar/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "2[1d8]+5 Bludgeon, Good, Evil, Lawful, Chaotic, Magic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Fiery 4",
+        "Coruscating 4",
+        "Aligned",
+        "Smiting"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Smiting": "On hit, 4d6 Bane against Constructs. On vorpal, a Construct below 1000 HP is instantly slain; above 1000 HP it takes 100 damage."
+      }
+    },
+    "The Butcher's Mouth": {
+      "name": "The Butcher's Mouth",
+      "url": "/page/Item:The_Butcher%27s_Mouth",
+      "ml": 35,
+      "revision": 714115,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "wiki_type": "Morningstar/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "6[1d8+3]+16 Pierce, Bludgeon, Magic",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Vacuum"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
+      }
     }
   }
 }
