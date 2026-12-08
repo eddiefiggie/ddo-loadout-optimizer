@@ -6731,6 +6731,86 @@
       "tooltips": {
         "Cosmic": "A successful hit deals an extra 3d6 Force damage."
       }
+    },
+    "Drysvayla's Axe": {
+      "name": "Drysvayla's Axe",
+      "url": "/page/Item:Drysvayla%27s_Axe",
+      "ml": 10,
+      "revision": 683312,
+      "slot": "Weapon",
+      "type": "Great Axes",
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Poisonous 3",
+        "Toxic 7",
+        "Limb Chopper",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Legendary Drysvayla's Axe": {
+      "name": "Legendary Drysvayla's Axe",
+      "url": "/page/Item:Legendary_Drysvayla%27s_Axe",
+      "ml": 34,
+      "revision": 683313,
+      "slot": "Weapon",
+      "type": "Great Axes",
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Poisonous 7",
+        "Toxic 16",
+        "Limb Chopper",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Epic Riftmaker": {
+      "name": "Epic Riftmaker",
+      "url": "/page/Item:Epic_Riftmaker",
+      "ml": 28,
+      "revision": 630321,
+      "slot": "Weapon",
+      "type": "Great Axes",
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Improved Banishing",
+        "Bloodletter VII",
+        "Melee Power +6"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Melee Power +6": "+6 Enhancement bonus to Melee Power."
+      }
     }
   }
 }

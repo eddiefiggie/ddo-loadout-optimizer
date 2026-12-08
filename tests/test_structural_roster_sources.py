@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 233 and owners.keys() == records.keys()
+    assert len(records) == 236 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 433
+    assert count == 436
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3586,3 +3586,18 @@ def test_weapon_presence_effects_reject_unverified_amounts():
     row = effects.armor_effect_hosts()[name]
     with TestCase().assertRaises(ValueError):
         effects.restore(owners[name], dict(row, positions=[[1, 1]]), HM.load()["records"][name])
+
+
+def test_great_axe_grants_reject_changed_scope_or_type():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, unsupported in (
+        ("Drysvayla's Axe", "3d8 bleeding on every hit."),
+        ("Legendary Drysvayla's Axe", "+21% Enhancement fortification bypass."),
+        ("Epic Riftmaker", "+6 Quality bonus to Melee Power."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={row["prefix"][-1]: unsupported}),
+                            HM.load()["records"][name])

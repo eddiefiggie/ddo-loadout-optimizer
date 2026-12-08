@@ -17475,19 +17475,14 @@
         "affix_carrier_source": "partial:item:passive:2ece51f28d8480f1c6d17c83dc88270afa0cadcd949a89f4f95c6ada857eb280"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Drysvayla's Axe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fefb4f3f96df1af2d3b82289332c9064ceaf883056e489bb64bcdde19b832d8b",
-        "affix_carrier_source": "partial:item:passive:a4044717336d46577667822eecaee4c4a46f82f792281b02bc62ae1495d7eb3b"
+        "affix_carrier_source": "partial:item:passive:a4044717336d46577667822eecaee4c4a46f82f792281b02bc62ae1495d7eb3b",
+        "armor_effect_source": "aecf3ffaa210b7eba072f0b34966a449577a3f88f6c49b53ccdfc89d0aefbe7d"
     },
     {
         "affixes": [
@@ -24058,11 +24053,6 @@
                 "name": "Bloodletter",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Melee Power",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Epic Riftmaker",
@@ -24071,7 +24061,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:98a9a9df06311e9f3f5ca7f392b471a25af6407675d3be291a6ab57c5d96297c"
+        "affix_carrier_source": "partial:item:first:98a9a9df06311e9f3f5ca7f392b471a25af6407675d3be291a6ab57c5d96297c",
+        "armor_effect_source": "4167ffd7f8bc6bb4e088b69c78b06dd7dca2f88f04e90f8d36f97e9dc40ea160"
     },
     {
         "affixes": [
@@ -44301,19 +44292,14 @@
         "affix_carrier_source": "numeric:7d4857d838f1393f2c135404b0e95356c403f2a0a0bfb473c4d71753f04aaabb"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Drysvayla's Axe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1eeedd70edf5f74699a60fbd50b2720d73331ec803dddeacce92521bce7ac322",
-        "affix_carrier_source": "partial:item:passive:72a6473e7962b88b728618edf7a92d3e81ea1a301218cb984190facd3b54bd08"
+        "affix_carrier_source": "partial:item:passive:72a6473e7962b88b728618edf7a92d3e81ea1a301218cb984190facd3b54bd08",
+        "armor_effect_source": "fd5f60bd991306da09a71959e2b5b9eb45330908fca103833c053f27354eb9ba"
     },
     {
         "affixes": [
