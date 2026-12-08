@@ -124,6 +124,10 @@
     ["Chainmail Coif", {sacred: 6, hallowed: 6, attempts: 3}],       // 628931
     ["Epic Chainmail Coif", {sacred: 9, hallowed: 9, attempts: 3}],  // 629923
     ["Legendary Chainmail Coif", {sacred: 13, hallowed: 13, attempts: 3}], // 631924
+    ["Epic Sacred Helm", {sacred: 9, hallowed: 9}], // 630352
+    ["Legendary Sacred Helm", {sacred: 13, hallowed: 13}], // 632809
+    ["Lolth's Protection", {sacred: 7, hallowed: 7}], // 699699
+    ["Legendary Lolth's Protection", {sacred: 16, hallowed: 16}], // 712879
     ["Storna's Pendant", {sacred: 3}],                             // 685535
     ["Legendary Storna's Pendant", {sacred: 14}],                   // 685433
     ["Band of the Holy Way", {sacred: 7, hallowed: 7, marker: "Lesser Turning", uses: 2}], // 628424
