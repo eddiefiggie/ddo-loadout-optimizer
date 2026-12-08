@@ -4703,33 +4703,14 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Deception",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Belt of Whirling Blades",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:55f77df8bd42da493cb29ae5417d4f4444982b6a22f81250cbd8c59efffeb3c2"
+        "url_source": "wiki_socket_path:55f77df8bd42da493cb29ae5417d4f4444982b6a22f81250cbd8c59efffeb3c2",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "0dac9adb9c849feafb4ee6e5c895ce2ab69623e6ba9e3c5ea04b7695727005b1"
     },
     {
         "affixes": [],
@@ -39357,33 +39338,14 @@
         "affix_carrier_source": "numeric:647fbc70501d8624f77c02ac7ef209450f6231ff8351497428d2b9279ed62cc8"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "11"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Deception",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Belt of Whirling Blades",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:cb5a5aec31292c8c18b57d8e0e7629c74899e186a5e90355c5a5455b16de2f87"
+        "url_source": "wiki_socket_path:cb5a5aec31292c8c18b57d8e0e7629c74899e186a5e90355c5a5455b16de2f87",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "16b8e6af9f68f48a4421ca7b265837fe5a7d01ac7a069cc96d6e6bdb67ab7d84"
     },
     {
         "affixes": [],
@@ -74297,30 +74259,17 @@
     {
         "affixes": [
             {
-                "name": "Toughness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Seeker Tap of Spellsight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9ee8104197340f85a9081143e6707dd19341320117930a59f2b89246e1e9a9f2"
+        "url_source": "wiki_receipt_path:9ee8104197340f85a9081143e6707dd19341320117930a59f2b89246e1e9a9f2",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "af10e3fadc81bc4bca20d4701202d37cf2b28a19099ee2777a4da6ea3d655cb4"
     },
     {
         "affixes": [],

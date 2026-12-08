@@ -180,6 +180,17 @@ LEADEN_CLOUDS_VARIANTS = {
 }
 
 
+WHIRLING_BELT_VALUES = {
+    "Belt of Whirling Blades": ("6", "9", "6", "3"),
+    "Legendary Belt of Whirling Blades": ("11", "15", "11", "6"),
+}
+SEEKER_TAP_GRANTS = {
+    "Toughness": ("Toughness", "Bool", 1),
+    "Seeker +10": ("Seeker", "Enhancement", "10"),
+    "Use Magic Device +5": ("Use Magic Device", "Competence", "5"),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -244,6 +255,16 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
+        elif row["name"] in WHIRLING_BELT_VALUES:
+            duration, doublestrike, deception, mastery = WHIRLING_BELT_VALUES[row["name"]]
+            grants = [{
+                f"Tendon Slice +{duration}": ("Tendon Slice", "Untyped", duration),
+                f"Doublestrike +{doublestrike}%": ("Doublestrike", "Enhancement", doublestrike),
+                f"Deception +{deception}": ("Deception", "Enhancement", deception),
+                f"Insightful Combat Mastery +{mastery}": ("Combat Mastery", "Insight", mastery),
+            }[label]]
+        elif row["name"] == "Seeker Tap of Spellsight":
+            grants = [SEEKER_TAP_GRANTS[label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]
         elif row["name"] == "Legendary Chaos in a Bottle":

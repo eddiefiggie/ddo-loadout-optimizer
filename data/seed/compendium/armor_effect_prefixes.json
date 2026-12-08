@@ -4016,6 +4016,121 @@
         "Taint of Chaos": "Lawful wearer receives a temporary negative level until removal."
       },
       "wiki_type": "Jewelry/Trinket"
+    },
+    "Belt of Whirling Blades": {
+      "name": "Belt of Whirling Blades",
+      "url": "/page/Item:Belt_of_Whirling_Blades",
+      "ml": 16,
+      "revision": 628527,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Tendon Slice +6",
+        "Doublestrike +9%",
+        "Deception +6",
+        "Insightful Combat Mastery +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Tendon Slice +6": "On hit, 6% chance to slow movement by 50% for 6 seconds.",
+        "Doublestrike +9%": "9% Enhancement chance for an additional melee hit.",
+        "Deception +6": "+6 Enhancement to hit and +9 damage on qualifying sneak attacks.",
+        "Insightful Combat Mastery +3": "+3 Insight DC to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist."
+      },
+      "wiki_type": "Clothing/Belt",
+      "race": "None"
+    },
+    "Legendary Belt of Whirling Blades": {
+      "name": "Legendary Belt of Whirling Blades",
+      "url": "/page/Item:Legendary_Belt_of_Whirling_Blades",
+      "ml": 31,
+      "revision": 631813,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Tendon Slice +11",
+        "Doublestrike +15%",
+        "Deception +11",
+        "Insightful Combat Mastery +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Tendon Slice +11": "On hit, 6% chance to slow movement by 50% for 11 seconds.",
+        "Doublestrike +15%": "15% Enhancement chance for an additional melee hit.",
+        "Deception +11": "+11 Enhancement to hit and +17 damage on qualifying sneak attacks.",
+        "Insightful Combat Mastery +6": "+6 Insight DC to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist."
+      },
+      "wiki_type": "Clothing/Belt",
+      "race": "None"
+    },
+    "Seeker Tap of Spellsight": {
+      "name": "Seeker Tap of Spellsight",
+      "url": "/page/Item:Seeker_Tap_of_Spellsight",
+      "ml": 16,
+      "revision": 634547,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "prefix": [
+        "Toughness",
+        "Arcane Casting Dexterity",
+        "Seeker +10",
+        "Use Magic Device +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Toughness": "While equipped, +20 HP. Stacks with all except other Toughness items.",
+        "Arcane Casting Dexterity": "Reduces arcane spell failure by 10%. Stacking type unspecified.",
+        "Seeker +10": "+10 Enhancement to critical confirmation and critical damage before multipliers.",
+        "Use Magic Device +5": "+5 Competence to Use Magic Device."
+      },
+      "wiki_type": "Quiver/Thin Quiver"
     }
   }
 }
