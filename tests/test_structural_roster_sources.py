@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2420
+    assert sum(len(r["affixes"]) for r in rows) == 2416
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2489,7 +2489,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 83 and owners.keys() == records.keys()
+    assert len(records) == 87 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2504,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 100
+    assert count == 104
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2723,3 +2723,23 @@ def test_docent_quality_grants_and_literal_starter_level():
             changed = dict(row, tooltip_scope={label: "untyped"})
         with TestCase().assertRaises(ValueError):
             effects.restore(raw[name], changed, meta[name])
+
+
+def test_four_heavy_armor_dr_receipts_pin_physical_scope_and_knight_restriction():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, enhancement, amount in (("Full Plate of Giants", 5, 5), ("Platemail of Giants", 1, 5),
+                                      ("Gargoyle Granite Plate", 2, 2), ("Purple Dragon Knight's Armor", 5, 3)):
+        row = rows[name]
+        label = f"DR {amount}/-"
+        assert row["prefix"] == [f"+{enhancement} Enhancement Bonus", label]
+        assert row["positions"] == [[1, 0]]
+        assert effects.restore(raw[name], row, meta[name]) == [{"name": "DR", "type": "-", "value": str(amount)}]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: "Except from Good attacks."}), meta[name])
+    assert row["required_race"] == "Purple Dragon Knight"
+    with TestCase().assertRaises(ValueError):
+        effects.restore(raw[name], dict(row, required_race="Any"), meta[name])

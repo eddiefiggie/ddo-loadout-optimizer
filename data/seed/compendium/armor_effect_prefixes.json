@@ -1955,6 +1955,91 @@
         "Starter": "Starter equipment cannot be traded, sold, crafted, or fed to sentient jewels."
       },
       "printed_minimum_level": "None"
+    },
+    "Full Plate of Giants": {
+      "name": "Full Plate of Giants",
+      "url": "/page/Item:Full_Plate_of_Giants",
+      "ml": 8,
+      "revision": 708378,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/-": "Damage Reduction 5/-: Reduces all physical damage by 5."
+      }
+    },
+    "Platemail of Giants": {
+      "name": "Platemail of Giants",
+      "url": "/page/Item:Platemail_of_Giants",
+      "ml": 8,
+      "revision": 708374,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/-": "Damage Reduction 5/-: Reduces all physical damage by 5."
+      }
+    },
+    "Gargoyle Granite Plate": {
+      "name": "Gargoyle Granite Plate",
+      "url": "/page/Item:Gargoyle_Granite_Plate",
+      "ml": 4,
+      "revision": 708361,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "DR 2/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 2/-": "Damage Reduction 2/-: Reduces all physical damage by 2."
+      }
+    },
+    "Purple Dragon Knight's Armor": {
+      "name": "Purple Dragon Knight's Armor",
+      "url": "/page/Item:Purple_Dragon_Knight%27s_Armor",
+      "ml": 15,
+      "revision": 634073,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "DR 3/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 3/-": "Damage Reduction 3/-: Reduces all physical damage by 3."
+      },
+      "required_race": "Purple Dragon Knight"
     }
   }
 }

@@ -30505,19 +30505,14 @@
         "url_source": "wiki_receipt_path:1e1dd56813cd2f7627134574db8c127adf90313acf6d7e9dc03a7f7a5ac9da37"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Full Plate of Giants",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f3de21aa2e2dfb53737d690476293e186d9576648a597c00d9d7e7e96dd3dae7",
-        "affix_carrier_source": "partial:category:0:0:32e535bfc963bdfbb38beee03cda4042af7ef53e3787fdf293144597cb20ec16"
+        "affix_carrier_source": "partial:category:0:0:32e535bfc963bdfbb38beee03cda4042af7ef53e3787fdf293144597cb20ec16",
+        "armor_effect_source": "0c4dd91737ad2ed70859f7a371071feab2e1ecc5b0199da700161ce2aef12731"
     },
     {
         "affixes": [],
@@ -30631,19 +30626,14 @@
         "affix_carrier_source": "numeric:2a767ef95692fe55e92dd12382ed9ad56fb9925e2d095c8b9460af2cdabb7d36"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Gargoyle Granite Plate",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:924b12665cb031d87042b73c6bc7a593a8fa70799e9cd2dfd3279c48411b63c6",
-        "affix_carrier_source": "partial:category:0:0:cfa5ea8c0b5d7b90d2305c1ba27aa6107dd974ee290256ae445f626a3bbdfadc"
+        "affix_carrier_source": "partial:category:0:0:cfa5ea8c0b5d7b90d2305c1ba27aa6107dd974ee290256ae445f626a3bbdfadc",
+        "armor_effect_source": "8681ec6010e4381654ac5338edec1093369f6a35cfebb858510a2aa858287dfd"
     },
     {
         "affixes": [],
@@ -68810,18 +68800,13 @@
         "affix_carrier_source": "numeric:46cd6d9c46ded909cbaee81ccd2b6db24aa61dd36abb4f3935022a8daed1353a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Platemail of Giants",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fc971271a3013176ce644db6edc2eb2e1824c3ff568d495fbdcb339cb1f77418",
-        "affix_carrier_source": "partial:category:0:0:26a92b760fe7cacf493724819fefd7ca5033e351fe50fb02b2d2f55079657201"
+        "affix_carrier_source": "partial:category:0:0:26a92b760fe7cacf493724819fefd7ca5033e351fe50fb02b2d2f55079657201",
+        "armor_effect_source": "23dae59cc94ac9c9bd732ddd1dfaf2c8102ed6e63ec2f2564dd7ac6f49d885f0"
     },
     {
         "affixes": [],
@@ -69869,18 +69854,13 @@
         "affix_carrier_source": "partial:lines:d53d0be3c139c2b353addb7dfd5d27fd89322568851b0185737f59ad89078fd8"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Purple Dragon Knight's Armor",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c9246bececdd022b1aa7203f506686d5f4c4ab9c20661d50a0976bf452b3df98",
-        "affix_carrier_source": "partial:category:0:0:cf5a2f44112beafdfe4739460e4f4b1b4c367b6a832e5150641758d790fafe4f"
+        "affix_carrier_source": "partial:category:0:0:cf5a2f44112beafdfe4739460e4f4b1b4c367b6a832e5150641758d790fafe4f",
+        "armor_effect_source": "a6b49c26d4488cef17c451b605edeb788c5a692a179dd4d9c5e99cdc8014dde4"
     },
     {
         "affixes": [
