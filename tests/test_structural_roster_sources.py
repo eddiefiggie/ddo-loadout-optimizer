@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2411
+    assert sum(len(r["affixes"]) for r in rows) == 2408
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 92 and owners.keys() == records.keys()
+    assert len(records) == 95 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 109
+    assert count == 112
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2778,3 +2778,26 @@ def test_activated_armor_effects_restore_only_boolean_presence():
             effects.restore(raw[name], dict(row, tooltips={label: "Passive"}), meta[name])
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(f"{spell} — 2 Charges")
+
+
+def test_cyran_guard_absorption_preserves_five_element_scope_and_single_grant():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    scopes = json.loads(effects.SHARD.with_name("elemental_absorption.json").read_text())["harvested"]
+    for ml, revision, enhancement, value in ((26, 649035, 8, 18), (27, 649039, 9, 19), (28, 649040, 9, 20)):
+        name = f"Cyran Guard (level {ml})"
+        label = f"Elemental Absorption +{value}%"
+        row = effects.armor_effect_hosts()[name]
+        assert row["revision"] == revision and row["required_race"] == "Warforged"
+        assert row["prefix"] == [f"+{enhancement} Enhancement Bonus", label] and row["positions"] == [[1, 0]]
+        tooltip = scopes[name]["tooltip"]
+        assert scopes[name]["value"] == {"sonic": True}
+        assert row["tooltips"][label] == tooltip and "Electrical, and Sonic Absorption" in tooltip
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name="Elemental Absorption", type="Enhancement", value=str(value))
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: tooltip.replace(", and Sonic", "")}), meta[name])

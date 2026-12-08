@@ -13293,49 +13293,34 @@
         "affix_carrier_source": "numeric:fd242fd972fffe4bafbcf6f2ec19c372fb0138f2f10a1c6e6eb8b0bb9083a07f"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "18"
-            }
-        ],
+        "affixes": [],
         "name": "Cyran Guard (level 26)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:cee8788af18217c94b015b3c71147be853c36a52f8884576fe5e1cb9a507c284",
-        "affix_carrier_source": "partial:category:0:0:8d50fd05880221a3b52ec40d99a37ee187395e4e8436607613343f1077e062f9"
+        "affix_carrier_source": "partial:category:0:0:8d50fd05880221a3b52ec40d99a37ee187395e4e8436607613343f1077e062f9",
+        "armor_effect_source": "ba69dc374daecbbedd6912b90bf383e783fc3d717425b124838bf9b27f4eaf9b"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "19"
-            }
-        ],
+        "affixes": [],
         "name": "Cyran Guard (level 27)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:08684bbf5cb077dd9ffe76fc4498f0c7d60b7cb3df049820d58ab612b4d1e4e4",
-        "affix_carrier_source": "partial:category:0:0:953c82f87079f8342e6a1aa1a88b16cbe330a2e92abf7563ad8b19dadc490b60"
+        "affix_carrier_source": "partial:category:0:0:953c82f87079f8342e6a1aa1a88b16cbe330a2e92abf7563ad8b19dadc490b60",
+        "armor_effect_source": "83edcfeb8505ceaf853a645fded3d66c40894ebc26975b9a006ddf9b5c156cf5"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Cyran Guard (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bffa50a0a79762fa4ae9daee675457efd5ae31c2e9b6ebc0ace2b53888fe133d",
-        "affix_carrier_source": "partial:category:0:0:ecac577dd666436fccfe2c2a99c9769fa6d419160d01c2550f4576432861618e"
+        "affix_carrier_source": "partial:category:0:0:ecac577dd666436fccfe2c2a99c9769fa6d419160d01c2550f4576432861618e",
+        "armor_effect_source": "3118980682461e85b364f90f376d4326fcc642c6af04277fabb62cb0386b2e41"
     },
     {
         "affixes": [

@@ -22,6 +22,8 @@ def printed_grants(label):
         return [("Gorgon Breath clicky", "Bool", 1)]
     if label == "Titan Shield — 1 Charges":
         return [("Titan Shield clicky", "Bool", 1)]
+    if label in {"Elemental Absorption +18%", "Elemental Absorption +19%", "Elemental Absorption +20%"}:
+        return [("Elemental Absorption", "Enhancement", label.removeprefix("Elemental Absorption +")[:-1])]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):

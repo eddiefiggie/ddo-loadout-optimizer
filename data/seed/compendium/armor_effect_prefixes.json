@@ -2143,6 +2143,72 @@
         "Titan Shield — 1 Charges": "Caster level: 10, Charges: 1 (1/day)."
       },
       "required_race": "Warforged"
+    },
+    "Cyran Guard (level 26)": {
+      "name": "Cyran Guard (level 26)",
+      "url": "/page/Item:Cyran_Guard_(level_26)",
+      "ml": 26,
+      "revision": 649035,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "+8 Enhancement Bonus",
+        "Elemental Absorption +18%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Absorption +18%": "Elemental Absorption +18%: Passive: 18% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
+      },
+      "required_race": "Warforged"
+    },
+    "Cyran Guard (level 27)": {
+      "name": "Cyran Guard (level 27)",
+      "url": "/page/Item:Cyran_Guard_(level_27)",
+      "ml": 27,
+      "revision": 649039,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "+9 Enhancement Bonus",
+        "Elemental Absorption +19%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Absorption +19%": "Elemental Absorption +19%: Passive: 19% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
+      },
+      "required_race": "Warforged"
+    },
+    "Cyran Guard (level 28)": {
+      "name": "Cyran Guard (level 28)",
+      "url": "/page/Item:Cyran_Guard_(level_28)",
+      "ml": 28,
+      "revision": 649040,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "+9 Enhancement Bonus",
+        "Elemental Absorption +20%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Absorption +20%": "Elemental Absorption +20%: Passive: 20% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
+      },
+      "required_race": "Warforged"
     }
   }
 }
