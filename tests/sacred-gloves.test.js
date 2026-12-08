@@ -22,6 +22,10 @@ test("#1267 Scoped turning descriptions preserve the saved target and scored con
     ["Legendary Sacred Helm", [13, 13, 0, 0, 0]],
     ["Lolth's Protection", [7, 7, 0, 0, 0]],
     ["Legendary Lolth's Protection", [16, 16, 0, 0, 0]],
+    ["Epic Pillar of Light", [11, 11, 0, 0, 0]],
+    ["Glory's Guard", [1, 1, 0, 0, 0]],
+    ["Hallowed Gauntlets", [10, 10, 0, 0, 0]],
+    ["Tattered Scrolls of the Broken One", [13, 13, 0, 0, 0]],
     ["Storna's Pendant", [3, 0, 0, 0, 0]],
     ["Legendary Storna's Pendant", [14, 0, 0, 0, 0]],
     ["Band of the Holy Way", [7, 7, 0, 0, 0]],
@@ -53,7 +57,8 @@ test("#1267 Scoped turning descriptions preserve the saved target and scored con
     const changed = { ...item, affixes: [{ name: "Turn Undead", type: "Insight", value: expected[0] }] };
     assert.ok(!affixText(changed).join(" ").includes("effective turning level"));
   }
-  const unreviewed = dataset.items.find(i => i.variant_id === "Epic Pillar of Light");
+  const pillar = dataset.items.find(i => i.variant_id === "Epic Pillar of Light");
+  const unreviewed = {...pillar, source_item: "Different source item"};
   for (const label of ["Turn Undead +11", "Hallowed +11"]) {
     assert.ok(affixText(unreviewed).includes(label));
     assert.ok(equippedBody(unreviewed, -1, null, new Map()).includes(label));

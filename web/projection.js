@@ -128,6 +128,10 @@
     ["Legendary Sacred Helm", {sacred: 13, hallowed: 13}], // 632809
     ["Lolth's Protection", {sacred: 7, hallowed: 7}], // 699699
     ["Legendary Lolth's Protection", {sacred: 16, hallowed: 16}], // 712879
+    ["Epic Pillar of Light", {sacred: 11, hallowed: 11}], // 630275
+    ["Glory's Guard", {sacred: 1, hallowed: 1}], // 631131
+    ["Hallowed Gauntlets", {sacred: 10, hallowed: 10}], // 631348
+    ["Tattered Scrolls of the Broken One", {sacred: 13, hallowed: 13}], // 681153
     ["Storna's Pendant", {sacred: 3}],                             // 685535
     ["Legendary Storna's Pendant", {sacred: 14}],                   // 685433
     ["Band of the Holy Way", {sacred: 7, hallowed: 7, marker: "Lesser Turning", uses: 2}], // 628424
