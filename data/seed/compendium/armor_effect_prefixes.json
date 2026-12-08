@@ -1637,6 +1637,893 @@
       "tooltips": {
         "Rough Hide +6": "Rough Hide +6: This item fuses with your body and toughens your skin, providing a +6 Primal bonus to your natural armor."
       }
+    },
+    "Docent of Grace": {
+      "name": "Docent of Grace",
+      "url": "/page/Item:Docent_of_Grace",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 10,
+      "revision": 629553,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Dexterity +6",
+        "Balance +12",
+        "Tumble +12",
+        "Immunity to Slippery Surfaces",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Epic Docent of Grace": {
+      "name": "Epic Docent of Grace",
+      "url": "/page/Item:Epic_Docent_of_Grace",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 629992,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Dexterity +9",
+        "Balance +17",
+        "Tumble +17",
+        "Freedom of Movement",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Legendary Docent of Grace": {
+      "name": "Legendary Docent of Grace",
+      "url": "/page/Item:Legendary_Docent_of_Grace",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632116,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dexterity +14",
+        "Balance +21",
+        "Tumble +21",
+        "Freedom of Movement",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Docent of the Flames": {
+      "name": "Docent of the Flames",
+      "url": "/page/Item:Docent_of_the_Flames",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629576,
+      "prefix": [
+        "Nightshield — 1 Charges (Recharged/Day:1)",
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Dragontouched Docent": {
+      "name": "Dragontouched Docent",
+      "url": "/page/Item:Dragontouched_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629616,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Epic Red Dragonscale Docent": {
+      "name": "Epic Red Dragonscale Docent",
+      "url": "/page/Item:Epic_Red_Dragonscale_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 630315,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Eternal Fire",
+        "Fire Lore +16%",
+        "Combustion +111",
+        "Fire Resistance +36",
+        "Fire Guard II",
+        "Incineration Guard",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Legendary Red Dragonscale Docent": {
+      "name": "Legendary Red Dragonscale Docent",
+      "url": "/page/Item:Legendary_Red_Dragonscale_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632733,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "Fire Lore +22%",
+        "Combustion +151",
+        "Fire Resistance +54",
+        "Fire Guard II",
+        "Incineration Guard",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Docent of Insight": {
+      "name": "Docent of Insight",
+      "url": "/page/Item:Docent_of_Insight",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 14,
+      "revision": 629554,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Insightful Intelligence +2",
+        "Quality Armor Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Armor Bonus +2": "+2 armor bonus to AC."
+      }
+    },
+    "Epic Docent of Insight": {
+      "name": "Epic Docent of Insight",
+      "url": "/page/Item:Epic_Docent_of_Insight",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 28,
+      "revision": 629993,
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Insightful Intelligence +4",
+        "Quality Armor Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Armor Bonus +4": "+4 armor bonus to AC."
+      }
+    },
+    "Emissary's Stone": {
+      "name": "Emissary's Stone",
+      "url": "/page/Item:Emissary%27s_Stone",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 10,
+      "revision": 652062,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Physical Sheltering +14",
+        "Insightful Magical Sheltering +6",
+        "Quality Stunning +1"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Stunning +1": "+1 Quality bonus to the DC of Stunning Blow and Stunning Fist attempts."
+      }
+    },
+    "Legendary Emissary's Stone": {
+      "name": "Legendary Emissary's Stone",
+      "url": "/page/Item:Legendary_Emissary%27s_Stone",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 28,
+      "revision": 652063,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Physical Sheltering +33",
+        "Insightful Magical Sheltering +16",
+        "Quality Stunning +3"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Stunning +3": "+3 Quality bonus to the DC of Stunning Blow and Stunning Fist attempts."
+      }
+    },
+    "+1 Starter Docent": {
+      "name": "+1 Starter Docent",
+      "url": "/page/Item:%2B1_Starter_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 691571,
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Starter": "Starter equipment cannot be traded, sold, crafted, or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Initiate's Docent": {
+      "name": "Initiate's Docent",
+      "url": "/page/Item:Initiate%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 631557,
+      "prefix": [
+        "Repair +3",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Starter": "Starter equipment cannot be traded, sold, crafted, or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Full Plate of Giants": {
+      "name": "Full Plate of Giants",
+      "url": "/page/Item:Full_Plate_of_Giants",
+      "ml": 8,
+      "revision": 708378,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/-": "Damage Reduction 5/-: Reduces all physical damage by 5."
+      }
+    },
+    "Platemail of Giants": {
+      "name": "Platemail of Giants",
+      "url": "/page/Item:Platemail_of_Giants",
+      "ml": 8,
+      "revision": 708374,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/-": "Damage Reduction 5/-: Reduces all physical damage by 5."
+      }
+    },
+    "Gargoyle Granite Plate": {
+      "name": "Gargoyle Granite Plate",
+      "url": "/page/Item:Gargoyle_Granite_Plate",
+      "ml": 4,
+      "revision": 708361,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "DR 2/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 2/-": "Damage Reduction 2/-: Reduces all physical damage by 2."
+      }
+    },
+    "Purple Dragon Knight's Armor": {
+      "name": "Purple Dragon Knight's Armor",
+      "url": "/page/Item:Purple_Dragon_Knight%27s_Armor",
+      "ml": 15,
+      "revision": 634073,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "DR 3/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 3/-": "Damage Reduction 3/-: Reduces all physical damage by 3."
+      },
+      "required_race": "Purple Dragon Knight"
+    },
+    "Gorgon Armor": {
+      "name": "Gorgon Armor",
+      "url": "/page/Item:Gorgon_Armor",
+      "ml": 8,
+      "revision": 708380,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 10, Charges: 3 (3/day)."
+      }
+    },
+    "Gorgon Docent": {
+      "name": "Gorgon Docent",
+      "url": "/page/Item:Gorgon_Docent",
+      "ml": 8,
+      "revision": 631203,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 10, Charges: 3 (3/day)."
+      },
+      "required_race": "Warforged"
+    },
+    "Legendary Gorgon Armor": {
+      "name": "Legendary Gorgon Armor",
+      "url": "/page/Item:Legendary_Gorgon_Armor",
+      "ml": 31,
+      "revision": 708430,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 30, Charges: 3 (3/day)."
+      }
+    },
+    "Legendary Gorgon Docent": {
+      "name": "Legendary Gorgon Docent",
+      "url": "/page/Item:Legendary_Gorgon_Docent",
+      "ml": 31,
+      "revision": 632356,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 30, Charges: 3 (3/day)."
+      },
+      "required_race": "Warforged"
+    },
+    "Titanic Docent": {
+      "name": "Titanic Docent",
+      "url": "/page/Item:Titanic_Docent",
+      "ml": 10,
+      "revision": 635554,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "Titan Shield — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Titan Shield — 1 Charges": "Caster level: 10, Charges: 1 (1/day)."
+      },
+      "required_race": "Warforged"
+    },
+    "Cyran Guard (level 26)": {
+      "name": "Cyran Guard (level 26)",
+      "url": "/page/Item:Cyran_Guard_(level_26)",
+      "ml": 26,
+      "revision": 649035,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "+8 Enhancement Bonus",
+        "Elemental Absorption +18%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Absorption +18%": "Elemental Absorption +18%: Passive: 18% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
+      },
+      "required_race": "Warforged"
+    },
+    "Cyran Guard (level 27)": {
+      "name": "Cyran Guard (level 27)",
+      "url": "/page/Item:Cyran_Guard_(level_27)",
+      "ml": 27,
+      "revision": 649039,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "+9 Enhancement Bonus",
+        "Elemental Absorption +19%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Absorption +19%": "Elemental Absorption +19%: Passive: 19% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
+      },
+      "required_race": "Warforged"
+    },
+    "Cyran Guard (level 28)": {
+      "name": "Cyran Guard (level 28)",
+      "url": "/page/Item:Cyran_Guard_(level_28)",
+      "ml": 28,
+      "revision": 649040,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "+9 Enhancement Bonus",
+        "Elemental Absorption +20%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Absorption +20%": "Elemental Absorption +20%: Passive: 20% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption."
+      },
+      "required_race": "Warforged"
+    },
+    "Bloodrage Symbiont": {
+      "name": "Bloodrage Symbiont",
+      "url": "/page/Item:Bloodrage_Symbiont",
+      "ml": 7,
+      "revision": 660777,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 3 Charges",
+        "Constitution -2",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Rage — 3 Charges": "Caster level: 5, Charges: 3 (3/day).",
+        "DR 5/-": "Reduces all physical damage by 5."
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Thaarak Bracelet": {
+      "name": "Thaarak Bracelet",
+      "url": "/page/Item:Thaarak_Bracelet",
+      "ml": 15,
+      "revision": 718196,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Acid Breath — 3 Charges",
+        "Vitality +20",
+        "DR 3/Lawful"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Acid Breath — 3 Charges": "Caster level: 10, Charges: 3 (3/day).",
+        "DR 3/Lawful": "Reduces physical damage by 3, except from Lawful attacks."
+      },
+      "wiki_type": "Jewelry/Bracers",
+      "required_race": null
+    },
+    "Silver Flame Bracers": {
+      "name": "Silver Flame Bracers",
+      "url": "/page/Item:Silver_Flame_Bracers",
+      "ml": 3,
+      "revision": 634774,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Protection from Evil — 3 Charges",
+        "Protection +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Protection from Evil — 3 Charges": "Caster level: 1, Charges: 3 (3/day).",
+        "Protection +2": "Passive: +2 Deflection bonus to Armor Class."
+      },
+      "wiki_type": "Jewelry/Bracers",
+      "required_race": null
+    },
+    "Shade's Hood (level 14)": {
+      "name": "Shade's Hood (level 14)",
+      "url": "/page/Item:Shade%27s_Hood_(level_14)",
+      "ml": 14,
+      "revision": 649461,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +5": "Passive: +5 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Shade's Hood (level 15)": {
+      "name": "Shade's Hood (level 15)",
+      "url": "/page/Item:Shade%27s_Hood_(level_15)",
+      "ml": 15,
+      "revision": 649469,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +6": "Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Shade's Hood (level 16)": {
+      "name": "Shade's Hood (level 16)",
+      "url": "/page/Item:Shade%27s_Hood_(level_16)",
+      "ml": 16,
+      "revision": 649463,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +6": "Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Amara's Belt": {
+      "name": "Amara's Belt",
+      "url": "/page/Item:Amara%27s_Belt",
+      "ml": 18,
+      "revision": 628239,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Healing spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Singed Belt": {
+      "name": "Singed Belt",
+      "url": "/page/Item:Singed_Belt",
+      "ml": 18,
+      "revision": 634796,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Inferno — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Inferno — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Fire spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Telvi's Sash": {
+      "name": "Telvi's Sash",
+      "url": "/page/Item:Telvi%27s_Sash",
+      "ml": 18,
+      "revision": 635255,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Freeze — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Freeze — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Cold spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Thamor's Belt": {
+      "name": "Thamor's Belt",
+      "url": "/page/Item:Thamor%27s_Belt",
+      "ml": 18,
+      "revision": 635277,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Erosion — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Erosion — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Acid spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Tokala's Belt": {
+      "name": "Tokala's Belt",
+      "url": "/page/Item:Tokala%27s_Belt",
+      "ml": 18,
+      "revision": 635555,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Healing spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
     }
   }
 }

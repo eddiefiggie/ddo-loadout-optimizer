@@ -31,17 +31,13 @@
         "affix_carrier_source": "partial:category:0:0:a42f76c09a8a71842d5aedbec44b48c51cfd1f20b0142db8d1d5f70537a156fd"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4bdcd9374d61282e2d82eab0e3ee5505b138bb974a1bde004a9990e11b63dcff"
+        "url_source": "wiki_receipt_path:4bdcd9374d61282e2d82eab0e3ee5505b138bb974a1bde004a9990e11b63dcff",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "0318ee0a52406fecfda518f37bba424e096624ef0300a56ec03fa4644398ffce"
     },
     {
         "affixes": [
@@ -1417,23 +1413,14 @@
         "affix_carrier_source": "numeric:17b23cc92906cd66f56314d8bc01020a8bec1e0bf58ebf929b0fe658aa5e062c"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Ardor clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Amara's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "7fcf15d6728f8f390e08fd28acca0ccef1663055883755b66a72a40e987635a7"
     },
     {
         "affixes": [],
@@ -5664,24 +5651,14 @@
         "affix_carrier_source": "numeric:e6480f40a32eac1429681e3265b231ffd89d725ad7bd5f2fac822e8ea70ca192"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Bloodrage Symbiont",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:item:activated:a2ce1ee35aef845def46288d8a1215b90601deb6232c43ebc16ed6b5fd3c2340"
+        "affix_carrier_source": "partial:item:activated:a2ce1ee35aef845def46288d8a1215b90601deb6232c43ebc16ed6b5fd3c2340",
+        "armor_effect_source": "5d837be74ba7e06dcbcac74420e0da10930da2f921613955876a93afafb503f0"
     },
     {
         "affixes": [
@@ -13297,49 +13274,34 @@
         "affix_carrier_source": "numeric:fd242fd972fffe4bafbcf6f2ec19c372fb0138f2f10a1c6e6eb8b0bb9083a07f"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "18"
-            }
-        ],
+        "affixes": [],
         "name": "Cyran Guard (level 26)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:cee8788af18217c94b015b3c71147be853c36a52f8884576fe5e1cb9a507c284",
-        "affix_carrier_source": "partial:category:0:0:8d50fd05880221a3b52ec40d99a37ee187395e4e8436607613343f1077e062f9"
+        "affix_carrier_source": "partial:category:0:0:8d50fd05880221a3b52ec40d99a37ee187395e4e8436607613343f1077e062f9",
+        "armor_effect_source": "ba69dc374daecbbedd6912b90bf383e783fc3d717425b124838bf9b27f4eaf9b"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "19"
-            }
-        ],
+        "affixes": [],
         "name": "Cyran Guard (level 27)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:08684bbf5cb077dd9ffe76fc4498f0c7d60b7cb3df049820d58ab612b4d1e4e4",
-        "affix_carrier_source": "partial:category:0:0:953c82f87079f8342e6a1aa1a88b16cbe330a2e92abf7563ad8b19dadc490b60"
+        "affix_carrier_source": "partial:category:0:0:953c82f87079f8342e6a1aa1a88b16cbe330a2e92abf7563ad8b19dadc490b60",
+        "armor_effect_source": "83edcfeb8505ceaf853a645fded3d66c40894ebc26975b9a006ddf9b5c156cf5"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Cyran Guard (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bffa50a0a79762fa4ae9daee675457efd5ae31c2e9b6ebc0ace2b53888fe133d",
-        "affix_carrier_source": "partial:category:0:0:ecac577dd666436fccfe2c2a99c9769fa6d419160d01c2550f4576432861618e"
+        "affix_carrier_source": "partial:category:0:0:ecac577dd666436fccfe2c2a99c9769fa6d419160d01c2550f4576432861618e",
+        "armor_effect_source": "3118980682461e85b364f90f376d4326fcc642c6af04277fabb62cb0386b2e41"
     },
     {
         "affixes": [
@@ -16225,35 +16187,25 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Grace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:lines:8aad553af5633b49bb8fd523e30ef4768097b1660f16fd7dd42047d7830d93dc"
+        "affix_carrier_source": "partial:category:lines:8aad553af5633b49bb8fd523e30ef4768097b1660f16fd7dd42047d7830d93dc",
+        "armor_effect_source": "c190144f8aac2e0d598118a2decd8223d0bafe3470f56cd9486ced6acfac4da3"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Quality",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Insight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d56d64733bff6620e0a9dbdf9d9da88b42714d3bb3b0e4e650b5c5b66da76f5c",
-        "affix_carrier_source": "partial:category:item:passive:935ab163892fa67d8ca1836ff191b7a41b603c8d3d7ef9e8be2458b63c033f3a"
+        "affix_carrier_source": "partial:category:item:passive:935ab163892fa67d8ca1836ff191b7a41b603c8d3d7ef9e8be2458b63c033f3a",
+        "armor_effect_source": "90636b401ea52a3c550b80dad68f1549d3ee45a0ec33b5b28779915fa3206637"
     },
     {
         "affixes": [],
@@ -16471,19 +16423,14 @@
         "affix_carrier_source": "numeric:114e3676652f30088784471a3addb397611b9f513d374f45584db0c2230f6811"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Flames",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:0dc72bf02bab368d1a7aef88aff49f926fdfca5804c29ec29b1dd04cdb04c2b2"
+        "affix_carrier_source": "partial:item:passive:0dc72bf02bab368d1a7aef88aff49f926fdfca5804c29ec29b1dd04cdb04c2b2",
+        "armor_effect_source": "d9a25a6d9cdf2b6f7b7c426edc7b93170e928e11a2ffd4755af776001f599a7e"
     },
     {
         "affixes": [],
@@ -17085,18 +17032,13 @@
         "affix_carrier_source": "numeric:8f543c44c50f1ab723e216f01a89b0458a5343f4d60bc79da84308aead3c6f76"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Dragontouched Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:bfae2e29cc5d8f0a42a104d4ebc8c08a71a6bbf2cf8f11435d2071dcb62709d3"
+        "affix_carrier_source": "partial:category:0:0:bfae2e29cc5d8f0a42a104d4ebc8c08a71a6bbf2cf8f11435d2071dcb62709d3",
+        "armor_effect_source": "c953ce849f996a3795f635757de484b0189a8b76fc15bd5fddfdbd1740879a54"
     },
     {
         "affixes": [],
@@ -19796,20 +19738,15 @@
         "url_source": "wiki_receipt_path:aeec2bc3e818ca3e5ff7ffe410d7407aeedb3a50d823314682a14706a425fe89"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Emissary's Stone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:27b65a2d9823e4ca33d457f9cc04848f728fdb3e4aab2632e75e67ff16204617",
-        "affix_carrier_source": "partial:category:item:passive:2115eac9ec77ac0b2b37d35754b3d38f3977ad34533c149191a3c9bf81f49385"
+        "affix_carrier_source": "partial:category:item:passive:2115eac9ec77ac0b2b37d35754b3d38f3977ad34533c149191a3c9bf81f49385",
+        "armor_effect_source": "1913051ea22de276488a0c7977a8e61968d4f7471354112e254ece414c5ed92d"
     },
     {
         "affixes": [
@@ -21805,34 +21742,24 @@
         "affix_carrier_source": "partial:category:item:passive:c39e2005e25c1f5b42f3cb8fa29d70d57f3081633923f73f4f6868c65e4c94d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Grace",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3ad92e82a668a7fc7a02251d1c2b3c274c66294176ae8ec08acfd7fe9dbc94eb",
-        "affix_carrier_source": "partial:category:lines:499b3b7dbb705374dc52600fe9189e4745472cfff029afecf8860f829422b3e3"
+        "affix_carrier_source": "partial:category:lines:499b3b7dbb705374dc52600fe9189e4745472cfff029afecf8860f829422b3e3",
+        "armor_effect_source": "d2bbf955167e1098f8933ceaf7f0b4f79a3c02a550e0dfcaaca133c9b7fee14c"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Quality",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Insight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f39e3f6983f7e6cfdf1a660d1f8ae6651eab23aa88e866cea0e6d962137ea583",
-        "affix_carrier_source": "partial:category:item:passive:f3a5d4ba90d92d87714de905a43921fda9752c14131cb7e095adf4f000d46819"
+        "affix_carrier_source": "partial:category:item:passive:f3a5d4ba90d92d87714de905a43921fda9752c14131cb7e095adf4f000d46819",
+        "armor_effect_source": "858b04166abd492c35db3c6e5af22a0733812bd2422b56f65a4c9ed7729cd97c"
     },
     {
         "affixes": [
@@ -24437,20 +24364,15 @@
         "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Red Dragonscale Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:item:passive:b196bd54e73799083b75b5b6a38fefaa3880b8bbcb4ddea33560877071059ba3"
+        "affix_carrier_source": "partial:category:item:passive:b196bd54e73799083b75b5b6a38fefaa3880b8bbcb4ddea33560877071059ba3",
+        "armor_effect_source": "0c534b9b2f85955e4f6b651484be0db2038fa429cc222ee577797ad72d6cc84b"
     },
     {
         "affixes": [],
@@ -30549,19 +30471,14 @@
         "url_source": "wiki_receipt_path:1e1dd56813cd2f7627134574db8c127adf90313acf6d7e9dc03a7f7a5ac9da37"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Full Plate of Giants",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f3de21aa2e2dfb53737d690476293e186d9576648a597c00d9d7e7e96dd3dae7",
-        "affix_carrier_source": "partial:category:0:0:32e535bfc963bdfbb38beee03cda4042af7ef53e3787fdf293144597cb20ec16"
+        "affix_carrier_source": "partial:category:0:0:32e535bfc963bdfbb38beee03cda4042af7ef53e3787fdf293144597cb20ec16",
+        "armor_effect_source": "0c4dd91737ad2ed70859f7a371071feab2e1ecc5b0199da700161ce2aef12731"
     },
     {
         "affixes": [],
@@ -30675,19 +30592,14 @@
         "affix_carrier_source": "numeric:2a767ef95692fe55e92dd12382ed9ad56fb9925e2d095c8b9460af2cdabb7d36"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Gargoyle Granite Plate",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:924b12665cb031d87042b73c6bc7a593a8fa70799e9cd2dfd3279c48411b63c6",
-        "affix_carrier_source": "partial:category:0:0:cfa5ea8c0b5d7b90d2305c1ba27aa6107dd974ee290256ae445f626a3bbdfadc"
+        "affix_carrier_source": "partial:category:0:0:cfa5ea8c0b5d7b90d2305c1ba27aa6107dd974ee290256ae445f626a3bbdfadc",
+        "armor_effect_source": "8681ec6010e4381654ac5338edec1093369f6a35cfebb858510a2aa858287dfd"
     },
     {
         "affixes": [],
@@ -32634,35 +32546,25 @@
         "url_source": "wiki_receipt_path:aeed62af95258ad3dfa69c0bce5eb04c0966ce055a67577ec260ca0ef2855c5f"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gorgon Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:266e4ba900363863bf8aafe6ea49703db45aa1284c4171c6e3a30699aba56f2e",
-        "occurrence_source": "ba51644d32fe6fa8f6c79146bfe8dca712d5eca7c446dd5600d860c76aa32e55"
+        "occurrence_source": "ba51644d32fe6fa8f6c79146bfe8dca712d5eca7c446dd5600d860c76aa32e55",
+        "armor_effect_source": "ea966a3e7d604b077553fc5f27e0b6d2754ed8c49bcc5bf806c10c31fddf52e0"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gorgon Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:c016f1c1c6944ac6aecb033d1b803d25f17b3fab1ff38367cdcd1b600b1d1747"
+        "affix_carrier_source": "partial:item:activated:c016f1c1c6944ac6aecb033d1b803d25f17b3fab1ff38367cdcd1b600b1d1747",
+        "armor_effect_source": "ff9003c380fc791f9fb9e3fdfe2d8dbd8c158d7eb39b3b92c2cdb921ddc2cbc0"
     },
     {
         "affixes": [
@@ -36632,18 +36534,13 @@
         "affix_carrier_source": "numeric:1cbd750b3371bfb8556192c730a2591bb113ee870609fa0f8584e9238ca5a3c7"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Initiate's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:db612341aa7320db93db20ec9bd762add0c4acd81b8e049fc5c1a7df4f1584d0",
-        "affix_carrier_source": "partial:item:passive:790c623db781d2f0559ea2dbb5cb5ce25ca47153b7787781a9ae870bc34a5e58"
+        "affix_carrier_source": "partial:item:passive:790c623db781d2f0559ea2dbb5cb5ce25ca47153b7787781a9ae870bc34a5e58",
+        "armor_effect_source": "e1fc529f3509aafe455e4689b51fe0d94232a92531ecf359f6f96bb2dc06ccc4"
     },
     {
         "affixes": [],
@@ -44562,18 +44459,13 @@
         "affix_carrier_source": "numeric:97bd7be36a93a4d52506d1ab16aabf6c29788e9fc052d9bc64ae00db26249b2c"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Docent of Grace",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7ce10606df025c89322e2770c6fa65c37ba3620012b7c21a1707af685cede017",
-        "affix_carrier_source": "partial:category:lines:b1dee38500078e0f0d5fbefd0d83baaca93bf706bb8f8450ea695a490bad8e06"
+        "affix_carrier_source": "partial:category:lines:b1dee38500078e0f0d5fbefd0d83baaca93bf706bb8f8450ea695a490bad8e06",
+        "armor_effect_source": "f927c49397a11488e1d0f4b69a8370e3c3534718dae564334c258ec85abb91fb"
     },
     {
         "affixes": [],
@@ -46078,20 +45970,15 @@
         "affix_carrier_source": "numeric:6badedfd04c8e055bb37a348c51adf7edbb918f54a684b2c023e859dbcd0651d"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Emissary's Stone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7b3a2da3c4e03752d30f4da4e8f42ae91716563fc69e0fc4b92e9c9327c4c89a",
-        "affix_carrier_source": "partial:category:item:passive:7de4cda14e07522727f20a7e3e65fe807257d98c87807edbbd3b6601d64a2c38"
+        "affix_carrier_source": "partial:category:item:passive:7de4cda14e07522727f20a7e3e65fe807257d98c87807edbbd3b6601d64a2c38",
+        "armor_effect_source": "fde367f791e417f43daa29f3e3f76c883e7dedcb2fef55200623bd8ce351cbed"
     },
     {
         "affixes": [
@@ -48351,35 +48238,25 @@
         "url_source": "wiki_receipt_path:6e8a30398dfcb9d530805fea90583e17834a2885d27d05f62da9e1291849e211"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Gorgon Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:053ed9196b0ac8a9fc106a053ec34115b7d4afd4f6972ebb6220b1f3aed2fb25",
-        "occurrence_source": "f5e685f4f3c2e9d0afdd561afab3301c712fd9a3e6faafc99af452fced46c108"
+        "occurrence_source": "f5e685f4f3c2e9d0afdd561afab3301c712fd9a3e6faafc99af452fced46c108",
+        "armor_effect_source": "ef1b18ccf0c1bee9d47c7bb3dfe80ba131d94f7562a0a51c3ea78e37aab7842c"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Gorgon Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:ad4fb59f3ec7079a84f64f1d56c5c02205ab6fea5343d0021b27bab355a2c50c"
+        "affix_carrier_source": "partial:item:activated:ad4fb59f3ec7079a84f64f1d56c5c02205ab6fea5343d0021b27bab355a2c50c",
+        "armor_effect_source": "1a7417b5c8d0b5bacbccafd1396b121143dec55c966d2069388600100195a79b"
     },
     {
         "affixes": [
@@ -53798,19 +53675,14 @@
         "affix_carrier_source": "numeric:51efef6706c5b1e5a97cc438c52b6a0fb11c01254116e5dccd9f47d541d62745"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Red Dragonscale Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:96c37b3b5d4fc68e7216c5925aa402b82cc4ae60697364640be82c344c2a86a5"
+        "affix_carrier_source": "partial:category:item:passive:96c37b3b5d4fc68e7216c5925aa402b82cc4ae60697364640be82c344c2a86a5",
+        "armor_effect_source": "631990f1c321ce88d3219a264c1798badb3c87f2ca3c1e35794a04b9298d68cc"
     },
     {
         "affixes": [],
@@ -68874,18 +68746,13 @@
         "affix_carrier_source": "numeric:46cd6d9c46ded909cbaee81ccd2b6db24aa61dd36abb4f3935022a8daed1353a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Platemail of Giants",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fc971271a3013176ce644db6edc2eb2e1824c3ff568d495fbdcb339cb1f77418",
-        "affix_carrier_source": "partial:category:0:0:26a92b760fe7cacf493724819fefd7ca5033e351fe50fb02b2d2f55079657201"
+        "affix_carrier_source": "partial:category:0:0:26a92b760fe7cacf493724819fefd7ca5033e351fe50fb02b2d2f55079657201",
+        "armor_effect_source": "23dae59cc94ac9c9bd732ddd1dfaf2c8102ed6e63ec2f2564dd7ac6f49d885f0"
     },
     {
         "affixes": [],
@@ -69933,18 +69800,13 @@
         "affix_carrier_source": "partial:lines:d53d0be3c139c2b353addb7dfd5d27fd89322568851b0185737f59ad89078fd8"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Purple Dragon Knight's Armor",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c9246bececdd022b1aa7203f506686d5f4c4ab9c20661d50a0976bf452b3df98",
-        "affix_carrier_source": "partial:category:0:0:cf5a2f44112beafdfe4739460e4f4b1b4c367b6a832e5150641758d790fafe4f"
+        "affix_carrier_source": "partial:category:0:0:cf5a2f44112beafdfe4739460e4f4b1b4c367b6a832e5150641758d790fafe4f",
+        "armor_effect_source": "a6b49c26d4488cef17c451b605edeb788c5a692a179dd4d9c5e99cdc8014dde4"
     },
     {
         "affixes": [
@@ -75256,67 +75118,40 @@
         "affix_carrier_source": "partial:category:0:0:5e34f7cb56ce0f5aeca273b834b73031e5019506bf999d37b7a05c7233d12c58"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:db29a369cf9368e364658c1dc54d3db02384ce0e2643bdf8db6030f55b41473d",
-        "ordered_roll_source": "9b9af7b67f511e7954bec51b3c702ce1b8a32341c07a49c0debbe5bc93453fac"
+        "ordered_roll_source": "9b9af7b67f511e7954bec51b3c702ce1b8a32341c07a49c0debbe5bc93453fac",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "cb39ac14aa97785c15da44ec877172fc49d75d9884fb1a1bb27bc02bfb3c4cc4"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:54a3451b5b2a2f9b1d2f8e3ee5e328c93ce495755af7e357b8e9bfc92557996b",
-        "ordered_roll_source": "cb64007bd46b77c860fc6e6b0ad642161956c3aecb302b78f59af1bea5678ea0"
+        "ordered_roll_source": "cb64007bd46b77c860fc6e6b0ad642161956c3aecb302b78f59af1bea5678ea0",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "c50e4b4188ca45d5c969787e011398c2a97949c5707b340c11f07119c51ea0ec"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eb407eca650a2f419957f1d2383d5da58e9f5993fa95683bcf35f4069b3d80f0",
-        "ordered_roll_source": "5ac54acea9c5aaee936108ed9692e70320c047d4b51138904ae15e168146fefb"
+        "ordered_roll_source": "5ac54acea9c5aaee936108ed9692e70320c047d4b51138904ae15e168146fefb",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "fb9ca0008bccaf94963b820fbef387eabf8393d56ecb8c60153d65454b5bf4ff"
     },
     {
         "affixes": [
@@ -77792,24 +77627,15 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 1"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Evil clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Silver Flame Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0a9196e396c6e44d012307b2922bdbb0f119ce2b70f089d22f6556a52924d507"
+        "url_source": "wiki_socket_path:0a9196e396c6e44d012307b2922bdbb0f119ce2b70f089d22f6556a52924d507",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "9d32c83a50a92061aa8b6887fe1fe64a8d89a39d538d64516830ec1814f4d6fd"
     },
     {
         "affixes": [
@@ -78001,23 +77827,14 @@
         "affix_carrier_source": "numeric:ce9c1061581c0e2b29af352950aa639ade2b283b6ac14ebd3008aa950ae96e13"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Inferno clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Singed Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "fdc694ca54459e3be9c3b703d32d56246327bd9edaafb559c7e5861f50cd3b75"
     },
     {
         "affixes": [
@@ -82931,23 +82748,14 @@
         "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Freeze clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Telvi's Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e37b690134f7e1ec39c5cfcc78dd8b6090a795e6aace26c85446d54ee8e2f281"
     },
     {
         "affixes": [],
@@ -83133,24 +82941,14 @@
         "occurrence_source": "9db29c746d83db7122333a6dc513c78822cbee7dd6f722c5da66c9307b232038"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Breath clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Thaarak Bracelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741",
-        "affix_carrier_source": "partial:item:activated:29d6a9715f8e035a0f25cb00e7a96895f52a056c69f56f0bbde08f8c65deae77"
+        "affix_carrier_source": "partial:item:activated:29d6a9715f8e035a0f25cb00e7a96895f52a056c69f56f0bbde08f8c65deae77",
+        "armor_effect_source": "03f73b5df2b8b5b5ad9bd4da02c720b48821237904d6f584f7d7a0cf4d6c0f85"
     },
     {
         "affixes": [],
@@ -83190,23 +82988,14 @@
         "url_source": "wiki_receipt_path:67166d272723ba9106940e88a2ba1cc18df8f7c52e2a9c2cc54cf50c6257d471"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Erosion clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Thamor's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "3e467e09c5a0ef12c39096457278d6ea29abbe3ec3c08561a5aba2063654a71e"
     },
     {
         "affixes": [],
@@ -87245,38 +87034,24 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Titan Shield clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Titanic Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5510274717173630609f014a0fa99740c204073182a740299ab5fa11a25bbc7e",
-        "affix_carrier_source": "partial:item:activated:78e00fc780ee5a7581f2b7493ff738b4e0e7418c28c6cd21273c447a224819bc"
+        "affix_carrier_source": "partial:item:activated:78e00fc780ee5a7581f2b7493ff738b4e0e7418c28c6cd21273c447a224819bc",
+        "armor_effect_source": "e6abdb32b30942206dca0def8a4615ab35700c20d193b22322362e70cf6f4074"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Ardor clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Tokala's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a633a99bec5b066a0b0adda7089db93cc1a4d794bef1477661b9b218a36911a3"
     },
     {
         "affixes": [],

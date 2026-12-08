@@ -18,15 +18,36 @@ def printed_grants(label):
         return [("Fortification", "Insight", "10")]
     if label == "DR 15/Epic":
         return [("DR", "Epic", "15")]
+    if label == "Gorgon Breath — 3 Charges":
+        return [("Gorgon Breath clicky", "Bool", 1)]
+    if label == "Titan Shield — 1 Charges":
+        return [("Titan Shield clicky", "Bool", 1)]
+    if label in {"Elemental Absorption +18%", "Elemental Absorption +19%", "Elemental Absorption +20%"}:
+        return [("Elemental Absorption", "Enhancement", label.removeprefix("Elemental Absorption +")[:-1])]
+    if label in {"Rage — 3 Charges", "Acid Breath — 3 Charges", "Protection from Evil — 3 Charges"}:
+        return [(label.removesuffix(" — 3 Charges") + " clicky", "Bool", 1)]
+    if label == "Protection +2":
+        return [("Armor Class", "Deflection", "2")]
+    if label == "Shadow Walk — 1 Charges (Recharged/Day:1)":
+        return [("Shadow Walk clicky", "Bool", 1)]
+    if label in {"Resistance +5", "Resistance +6"}:
+        return [("Resistance", "Resistance", label.removeprefix("Resistance +"))]
+    belt_spell = label.removesuffix(" — 3 Charges (Recharged/Day: 3)")
+    if belt_spell != label and belt_spell in {"Greater Ardor", "Greater Inferno", "Greater Freeze", "Greater Erosion"}:
+        return [(belt_spell + " clicky", "Bool", 1)]
+    if label == "Wizardry VI":
+        return [("Wizardry", "Enhancement", "6")]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):
         amount, bypass = label[3:].split("/")
         if amount.isdecimal() and (bypass in {"Good", "Lawful", "Chaotic"}
                                    or (bypass == "Evil" and amount in {"5", "15", "50"})
-                                   or (bypass == "-" and amount in {"5", "15"})):
+                                   or (bypass == "-" and amount in {"2", "3", "5", "15"})):
             return [("DR", bypass, amount)]
     for prefix, name, bonus in (
+        ("Quality Armor Bonus +", "Armor Class", "Quality"),
+        ("Quality Stunning +", "Stunning", "Quality"),
         ("Attack Bonus +", "Accuracy", "Competence"),
         ("Accuracy +", "Accuracy", "Competence"),
         ("Rough Hide +", "Armor Class", "Primal Natural"),

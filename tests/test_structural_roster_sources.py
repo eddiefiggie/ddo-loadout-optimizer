@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2433
+    assert sum(len(r["affixes"]) for r in rows) == 2386
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2022,6 +2022,10 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
         _, restored = c.carrier_affixes(item)
+        original = item
+        if "armor_effect_source" in item:
+            from src import wiki_armor_effects as effects
+            item = dict(item, affixes=effects.restore(item, effects.armor_effect_hosts()[name], HM.load()["records"][name]))
         assert restored[0] == item["affixes"][0]
         first, *rest = row["coordinates"]
         for change in ({"activation": "Rage — 9 Charges"}, {"item_revision": 0}, {"category_revision": 0},
@@ -2037,8 +2041,11 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
                 c.activated_prefix_carrier(dict(item, **change), receipt, row)
         replacement = row["activation"] + " (Recharged/Day:1)" if "(" not in row["activation"] else row["activation"].split(" (")[0]
         changed = dict(row, activation=replacement, lines=[replacement, *row["lines"][1:]])
-        with patch.object(c, "_records", side_effect=[receipts, {name: changed}]), TestCase().assertRaises(ValueError):
-            c.carrier_affixes(item)
+        original_records = c._records
+        def mutated_records(path, stamp):
+            return {name: changed} if path.name == "activated_prefix_rows.json" else original_records(path, stamp)
+        with patch.object(c, "_records", side_effect=mutated_records), TestCase().assertRaises(ValueError):
+            c.carrier_affixes(original)
 
 
 def test_activated_items_reject_changed_intervening_effects_and_rank_ownership():
@@ -2489,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 70 and owners.keys() == records.keys()
+    assert len(records) == 106 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 87
+    assert count == 134
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2679,3 +2686,193 @@ def test_livewood_core_rough_hide_has_its_own_natural_armor_type_and_position():
         label = row["prefix"][position]
         assert effects.printed_grants(label) == [("Armor Class", "Primal Natural", str(amount))]
         assert f"+{amount} Primal bonus to your natural armor" in row["tooltips"][label]
+
+
+def test_construct_fortification_docents_pin_scope_race_and_printed_position():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    label = "Construct Fortification (10%)"
+    for name, pos in (("Docent of Grace", 5), ("Epic Docent of Grace", 5),
+                      ("Legendary Docent of Grace", 5), ("Docent of the Flames", 2),
+                      ("Dragontouched Docent", 1), ("Epic Red Dragonscale Docent", 7),
+                      ("Legendary Red Dragonscale Docent", 7)):
+        row = rows[name]
+        assert row["required_race"] == "Warforged"
+        assert row["positions"] == [[pos, 0]] and row["prefix"][pos] == label
+        assert effects.restore(raw[name], row, meta[name]) == [
+            {"name": "Fortification", "type": "Insight", "value": "10"}]
+        for changed in (dict(row, required_race="any"),
+                        dict(row, tooltip_scope={label: "10% Enhancement Fortification"})):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(raw[name], changed, meta[name])
+
+
+def test_docent_quality_grants_and_literal_starter_level():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    from src.wiki_affix_carriers import _ITEM_PREFIXES
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name in ("Docent of Insight", "Epic Docent of Insight", "Emissary's Stone",
+                 "Legendary Emissary's Stone", "+1 Starter Docent", "Initiate's Docent"):
+        row = rows[name]
+        label = row["prefix"][-1]
+        if label == "Starter":
+            assert row["printed_minimum_level"] == "None" and row["ml"] == 1
+            assert effects.printed_grants(label) == [("Starter", "Bool", 1)]
+            changed = dict(row, printed_minimum_level="1")
+        else:
+            assert effects.printed_grants(label) == [_ITEM_PREFIXES[name, row["revision"]][label]]
+            changed = dict(row, tooltip_scope={label: "untyped"})
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], changed, meta[name])
+
+
+def test_four_heavy_armor_dr_receipts_pin_physical_scope_and_knight_restriction():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, enhancement, amount in (("Full Plate of Giants", 5, 5), ("Platemail of Giants", 1, 5),
+                                      ("Gargoyle Granite Plate", 2, 2), ("Purple Dragon Knight's Armor", 5, 3)):
+        row = rows[name]
+        label = f"DR {amount}/-"
+        assert row["prefix"] == [f"+{enhancement} Enhancement Bonus", label]
+        assert row["positions"] == [[1, 0]]
+        assert effects.restore(raw[name], row, meta[name]) == [{"name": "DR", "type": "-", "value": str(amount)}]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: "Except from Good attacks."}), meta[name])
+    assert row["required_race"] == "Purple Dragon Knight"
+    with TestCase().assertRaises(ValueError):
+        effects.restore(raw[name], dict(row, required_race="Any"), meta[name])
+
+
+def test_activated_armor_effects_restore_only_boolean_presence():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, spell, level, charges in (
+        ("Gorgon Armor", "Gorgon Breath", 10, 3),
+        ("Gorgon Docent", "Gorgon Breath", 10, 3),
+        ("Legendary Gorgon Armor", "Gorgon Breath", 30, 3),
+        ("Legendary Gorgon Docent", "Gorgon Breath", 30, 3),
+        ("Titanic Docent", "Titan Shield", 10, 1),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        label = f"{spell} — {charges} Charges"
+        assert row["prefix"] == [label] and row["positions"] == [[0, 0]]
+        assert row["tooltips"][label] == f"Caster level: {level}, Charges: {charges} ({charges}/day)."
+        if name.endswith("Docent"):
+            assert row["required_race"] == "Warforged"
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name=f"{spell} clicky", type="Bool", value=1)
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: "Passive"}), meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.printed_grants(f"{spell} — 2 Charges")
+
+
+def test_cyran_guard_absorption_preserves_five_element_scope_and_single_grant():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    scopes = json.loads(effects.SHARD.with_name("elemental_absorption.json").read_text())["harvested"]
+    for ml, revision, enhancement, value in ((26, 649035, 8, 18), (27, 649039, 9, 19), (28, 649040, 9, 20)):
+        name = f"Cyran Guard (level {ml})"
+        label = f"Elemental Absorption +{value}%"
+        row = effects.armor_effect_hosts()[name]
+        assert row["revision"] == revision and row["required_race"] == "Warforged"
+        assert row["prefix"] == [f"+{enhancement} Enhancement Bonus", label] and row["positions"] == [[1, 0]]
+        tooltip = scopes[name]["tooltip"]
+        assert scopes[name]["value"] == {"sonic": True}
+        assert row["tooltips"][label] == tooltip and "Electrical, and Sonic Absorption" in tooltip
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name="Elemental Absorption", type="Enhancement", value=str(value))
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: tooltip.replace(", and Sonic", "")}), meta[name])
+
+
+def test_jewelry_activation_and_passive_grants_preserve_separate_scopes():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, spell, level, middle, target, passive in (
+        ("Bloodrage Symbiont", "Rage", 5, ["Constitution -2"], "DR 5/-", ("DR", "-", "5")),
+        ("Thaarak Bracelet", "Acid Breath", 10, ["Vitality +20"], "DR 3/Lawful", ("DR", "Lawful", "3")),
+        ("Silver Flame Bracers", "Protection from Evil", 1, [], "Protection +2", ("Armor Class", "Deflection", "2")),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        label = f"{spell} — 3 Charges"
+        assert row["prefix"] == [label, *middle, target]
+        assert row["positions"] == [[0, 0], [len(middle) + 1, 1]]
+        assert row["tooltips"][label] == f"Caster level: {level}, Charges: 3 (3/day)."
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name=spell + " clicky", type="Bool", value=1),
+            dict(zip(("name", "type", "value"), passive)),
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, prefix=[target, *middle, label]), meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={**row["tooltips"], target: "While active"}), meta[name])
+
+
+def test_heroic_shades_hood_keeps_elemental_choice_out_of_fixed_grants():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    activation = "Shadow Walk — 1 Charges (Recharged/Day:1)"
+    for ml, revision, value in ((14, 649461, 5), (15, 649469, 6), (16, 649463, 6)):
+        name = f"Shade's Hood (level {ml})"
+        row = effects.armor_effect_hosts()[name]
+        save = f"Resistance +{value}"
+        assert row["prefix"] == [activation, save] and row["positions"] == [[0, 0], [1, 1]]
+        assert row["revision"] == revision and row["tooltips"][activation] == "Caster level: 14, Charges: 1 (1/day)."
+        assert row["tooltips"][save] == f"Passive: +{value} Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+        assert raw[name]["ordered_roll_source"]
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name="Shadow Walk clicky", type="Bool", value=1),
+            dict(name="Resistance", type="Resistance", value=str(value)),
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, prefix=[activation, "Acid Resistance +25"]), meta[name])
+
+
+def test_activated_belt_spell_power_and_wizardry_use_distinct_units():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, spell, school in (
+        ("Amara's Belt", "Greater Ardor", "Healing"), ("Singed Belt", "Greater Inferno", "Fire"),
+        ("Telvi's Sash", "Greater Freeze", "Cold"), ("Thamor's Belt", "Greater Erosion", "Acid"),
+        ("Tokala's Belt", "Greater Ardor", "Healing"),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        activation = spell + " — 3 Charges (Recharged/Day: 3)"
+        assert row["prefix"] == [activation, "Wizardry VI"] and row["positions"] == [[0, 0], [1, 1]]
+        assert row["wizardry_revision"] == 617801
+        assert row["tooltips"][activation] == f"When activated: +20 Alchemical {school} spell power for three minutes."
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name=spell + " clicky", type="Bool", value=1),
+            dict(name="Wizardry", type="Enhancement", value="6"),
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, wizardry_revision=0), meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, prefix=[activation, "Wizardry X"]), meta[name])
