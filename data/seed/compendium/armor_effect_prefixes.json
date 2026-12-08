@@ -3096,6 +3096,83 @@
       },
       "wiki_type": "Quarterstaff/Bludgeoning",
       "required_race": null
+    },
+    "Epic Belt of Thoughtful Rememberance": {
+      "name": "Epic Belt of Thoughtful Rememberance",
+      "url": "/page/Item:Epic_Belt_of_Thoughtful_Rememberance",
+      "ml": 27,
+      "revision": 684803,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Deathblock VII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VII": "Passive: 21% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing/Belt"
+    },
+    "Outfit of the Celestial Avenger": {
+      "name": "Outfit of the Celestial Avenger",
+      "url": "/page/Item:Outfit_of_the_Celestial_Avenger",
+      "ml": 27,
+      "revision": 633847,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Diversion +20%",
+        "Doublestrike +14%",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Outfit of the Celestial Guardian": {
+      "name": "Outfit of the Celestial Guardian",
+      "url": "/page/Item:Outfit_of_the_Celestial_Guardian",
+      "ml": 27,
+      "revision": 633848,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Doublestrike +3%",
+        "Quality Deadly +3",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing"
     }
   }
 }

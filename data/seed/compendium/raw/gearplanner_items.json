@@ -20185,25 +20185,15 @@
         "affix_carrier_source": "numeric:e9a1fbc488530f36bd2bfefe9c45ae329c691791ddb697c85516c50be929ad7d"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Belt of Thoughtful Rememberance",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "upgrade_host_source": "c63081978efc0ffe026b9421df3a914a8feeda3f541a5cd917c77226aa5920c1",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "a88b9842c63f4b2613decb3a999118cfcab56562bf3063b42be37f3b8aadd658"
+        "occurrence_source": "a88b9842c63f4b2613decb3a999118cfcab56562bf3063b42be37f3b8aadd658",
+        "armor_effect_source": "b8b0f20f42bfab9280e8e08d692a85bf716256235d50922f58b440706eae4b76"
     },
     {
         "affixes": [],
@@ -66948,46 +66938,26 @@
         "affix_carrier_source": "numeric:86d78dbddf1d079a9f402074d3808345304ac4c7b93fd52faa792b1affeacd02"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Outfit of the Celestial Avenger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:70850f55ce93df6d30f104d5fa3e66a0d8eef7d45deba35610c4aef366bb8cf5",
         "pack_source": "wiki_access:f762bcb37ba08ea3c9eaa8b0e78da7d67ed60712a88650917b6177a47135e266",
-        "affix_carrier_source": "partial:category:0:0:c225dd2efcf319b0a36daa8f4769015d51aebe54e6c2cb1e7a3c161ec68ecee0"
+        "affix_carrier_source": "partial:category:0:0:c225dd2efcf319b0a36daa8f4769015d51aebe54e6c2cb1e7a3c161ec68ecee0",
+        "armor_effect_source": "e44efe707745eec30938b7219798ea1154060d290f522d3b35089014953e1fbb"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Outfit of the Celestial Guardian",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:78d33deca20b521a9bbbb83557cf4c73b822bc705c03006496cfcfaba12e0b70",
         "pack_source": "wiki_access:d62d8d239ab579edc2fc8eddf83e4d7785850107b5eebb394245b128c6357f5b",
-        "affix_carrier_source": "partial:category:0:0:fd86d876940dcc0a6c075ec086e72bd0564869b32123dca6f910b4c2e2b3b987"
+        "affix_carrier_source": "partial:category:0:0:fd86d876940dcc0a6c075ec086e72bd0564869b32123dca6f910b4c2e2b3b987",
+        "armor_effect_source": "b22b055a8e161e52cedc08f4f64c36dfb7279a88575462bd5de0868c5fff938c"
     },
     {
         "affixes": [],
