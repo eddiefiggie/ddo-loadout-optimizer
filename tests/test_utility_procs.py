@@ -497,7 +497,7 @@ def test_no_quarantined_name_leaks_into_the_shipping_admitted_stamp():
     for n, e in retired.items():
         assert e.get("retired_from") in ("allow", "quarantined"), n
         assert (e.get("retired_2026_08_18") or "").strip(), f"{n}: no stated reason"
-        assert n not in _real_untyped_candidates(), (
+        assert n not in live, (
             f"{n}: retired as no-longer-untyped, but the roster still carries an "
             f"untyped instance — the adjudication is still live")
 
