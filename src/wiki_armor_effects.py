@@ -192,6 +192,18 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Glorious Obscenity": {
+        "Mind Turbulence": ("Mind Turbulence", "Bool", 1),
+        "Taint of Chaos": ("Taint of Chaos", "Bool", 1),
+    },
+    "Knives Eternal": {
+        "Spike Guard": ("Spike Guard", "Bool", 1),
+        "Spiked": ("Spiked", "Bool", 1),
+    },
+    "Legendary Lucid Dreams": {
+        "Sovereign Nightmares": ("Sovereign Nightmares", "Bool", 1),
+        "Mind Drain": ("Mind Drain", "Bool", 1),
+    },
     "Animus": {
         "Banishing Weapons": ("Banishing Weapons", "Bool", 1),
         "Taint of Evil": ("Taint of Evil", "Bool", 1),

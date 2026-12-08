@@ -31330,24 +31330,15 @@
         "armor_effect_source": "7b38812a1d7596fdc9392199ecafd3bc2f0f0f54f017dc9b517b87f36f1161e6"
     },
     {
-        "affixes": [
-            {
-                "name": "Mind Turbulence",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Taint of Chaos",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Obscenity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d31ec4e2854b9502300c7c633724e6aeed70c1c173d517ef967567c898ff9fc2",
-        "rune_arm_essence_source": "22d61a0e4c8b9ce55e32fa5e845bff77f297b9c7b479b818e3c9d3e807f4abab"
+        "rune_arm_essence_source": "22d61a0e4c8b9ce55e32fa5e845bff77f297b9c7b479b818e3c9d3e807f4abab",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "25cc48300787edf73987d6f7fdce2219425e6ca6a41f2ff7acac29535bb90c3d"
     },
     {
         "affixes": [
@@ -37383,25 +37374,15 @@
         "affix_carrier_source": "numeric:a44c5e2037f9a93faa4f425da2b730f8dd05e61368a6af6f1d5e84672071b5b4"
     },
     {
-        "affixes": [
-            {
-                "name": "Spike Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Spiked",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Knives Eternal",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
         "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:passive:94952200135442b7fc766813625a86512d90f481379f2e605298bfa6dc799213"
+        "affix_carrier_source": "partial:item:passive:94952200135442b7fc766813625a86512d90f481379f2e605298bfa6dc799213",
+        "armor_effect_source": "18e402b73f544f627224a2d07a7ed0ae0f7d6e023b47329fd63b9c83a175c260"
     },
     {
         "affixes": [
@@ -50741,24 +50722,14 @@
         "affix_carrier_source": "numeric:85ff3428793e2e07921a6bcb0590dace6611869760c49483c32a5083f596146e"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Mind Drain",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Lucid Dreams",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:efa9b87d18093fda5bdffdf634c3e639429e5bd3651abd76cc3505331ba4cb5c"
+        "affix_carrier_source": "partial:lines:efa9b87d18093fda5bdffdf634c3e639429e5bd3651abd76cc3505331ba4cb5c",
+        "armor_effect_source": "1ce7bb46020f2a24f6ad0fc4cfc267e4c91f68bb73ea9b85dfc6f1f36833410e"
     },
     {
         "affixes": [

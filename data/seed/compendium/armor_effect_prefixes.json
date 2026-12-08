@@ -5274,6 +5274,103 @@
         "Taint of Chaos": "Lawful-aligned wearer suffers a temporary negative level until removal.",
         "Rune Arm Charge Rate +30%": "30% Enhancement bonus to this rune arm’s charge rate."
       }
+    },
+    "Glorious Obscenity": {
+      "name": "Glorious Obscenity",
+      "url": "/page/Item:Glorious_Obscenity",
+      "ml": 17,
+      "revision": 699609,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Acid Shot",
+        "Enhanced Spot +5",
+        "Seeker +6",
+        "Mind Turbulence",
+        "Taint of Chaos"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Mind Turbulence": "Item imposes a -10 Concentration penalty.",
+        "Taint of Chaos": "Lawful-aligned wearer suffers a temporary negative level until removal."
+      }
+    },
+    "Knives Eternal": {
+      "name": "Knives Eternal",
+      "url": "/page/Item:Knives_Eternal",
+      "ml": 26,
+      "revision": 699631,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Knife Shot",
+        "Spike Guard",
+        "Impulse +142",
+        "Kinetic Lore +21%",
+        "Spiked"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Spike Guard": "When hit in melee, 5% chance to deal 510–700 Piercing damage to the attacker.",
+        "Spiked": "On Damage: 10% chance of an additional 10d6 (10–60) Piercing damage."
+      }
+    },
+    "Legendary Lucid Dreams": {
+      "name": "Legendary Lucid Dreams",
+      "url": "/page/Item:Legendary_Lucid_Dreams",
+      "ml": 29,
+      "revision": 632566,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Force Shot",
+        "Spell Lore +12%",
+        "Potency +102",
+        "Sovereign Nightmares",
+        "Legendary Nightmare Guard",
+        "Mind Drain"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sovereign Nightmares": "On a vorpal hit with any weapon, targets below 5000 HP die as if by Phantasmal Killer. Above 5000 HP, the target takes significant Force damage.",
+        "Mind Drain": "Maximum spell points reduced by 5% while equipped."
+      }
     }
   }
 }
