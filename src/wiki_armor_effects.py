@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Hellstroke Heavy Mace": {"Maiming 6": ("Maiming", "Bool", 1)},
+    "Legendary Beacon of Night": {"Sovereign Disruption": ("Sovereign Disruption", "Bool", 1)},
+    "Phosphor": {"Sun Burst": ("Sun Burst", "Bool", 1)},
     "Mace of Smiting": {"Smiting": ("Smiting", "Bool", 1)},
     "Mace of the Wraith": {"Force": ("Force", "Bool", 1)},
     "The Butcher's Teeth": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},

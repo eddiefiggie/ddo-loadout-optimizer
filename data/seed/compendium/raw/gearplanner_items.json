@@ -34507,20 +34507,15 @@
         "affix_carrier_source": "numeric:731c4f2e2f98f6f17a2d2d9be55f33c6f57b50cbf6c7aad31812ecd68e9446b9"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hellstroke Heavy Mace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:1ddf137ae1e2528c18b0ea52db8820ef9fc97d42c634921039b682c123829d4f"
+        "affix_carrier_source": "partial:item:passive:1ddf137ae1e2528c18b0ea52db8820ef9fc97d42c634921039b682c123829d4f",
+        "armor_effect_source": "f0e03a8c9b81d9a864e40b7ad6f96f8b5837c9745c43d70b2a99b1af0260f874"
     },
     {
         "affixes": [],
@@ -39019,20 +39014,15 @@
         "affix_carrier_source": "numeric:2363db765192f282a7286d49b2336ba2de685bc8168b3fdb8f624f79715356e2"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Disruption",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Beacon of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:passive:4c65efb5de33de15309e755187ae06fabe528c6e07d5dc9ee97dc7ebec831df6",
-        "occurrence_source": "c849160a4b663094e8b9ce534a4dcfe9f48c346fc73635dd9ec2bb4a617464f6"
+        "occurrence_source": "c849160a4b663094e8b9ce534a4dcfe9f48c346fc73635dd9ec2bb4a617464f6",
+        "armor_effect_source": "828661efd3813f2f84514b38cca1e7809f19e47a0eb83cfcba1ff0a63ecd01d6"
     },
     {
         "affixes": [],
@@ -67521,19 +67511,14 @@
         "affix_carrier_source": "numeric:ed55e03e09d73ca37f26be2b0aa72ae4d2006a0bbdb60375e2ed97b6ed7ae1d6"
     },
     {
-        "affixes": [
-            {
-                "name": "Sun Burst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Phosphor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fd153631d9078281bc08b4cdf7de779783afd97c3948151485b82ffb57ba437a",
-        "affix_carrier_source": "partial:item:passive:736bc99ae89210eaa82050c062e3f5c4782c5ed2798e9d6918ae373b6a72ea74"
+        "affix_carrier_source": "partial:item:passive:736bc99ae89210eaa82050c062e3f5c4782c5ed2798e9d6918ae373b6a72ea74",
+        "armor_effect_source": "b3edd016996334bc20f193094672f121baffa3a5af95951e78eecfab98182684"
     },
     {
         "affixes": [],

@@ -6223,6 +6223,82 @@
       "tooltips": {
         "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
       }
+    },
+    "Hellstroke Heavy Mace": {
+      "name": "Hellstroke Heavy Mace",
+      "url": "/page/Item:Hellstroke_Heavy_Mace",
+      "ml": 28,
+      "revision": 631408,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.60[1d8+3]+15 Bludgeon, Cold Iron, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Legendary Beacon of Night": {
+      "name": "Legendary Beacon of Night",
+      "url": "/page/Item:Legendary_Beacon_of_Night",
+      "ml": 29,
+      "revision": 631808,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.80[1d8+2]+15 Bludgeon, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Reverberating 6",
+        "Sovereign Disruption"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sovereign Disruption": "On hit, 4d6 Bane against Undead. On vorpal, an Undead target below 3000 HP is slain; above 3000 HP it takes 300 damage."
+      }
+    },
+    "Phosphor": {
+      "name": "Phosphor",
+      "url": "/page/Item:Phosphor",
+      "ml": 14,
+      "revision": 633954,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "1.80[2d4]+5 Bludgeon, Good, Magic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sun Burst"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sun Burst": "Any critical hit deals 6d6 Light damage and blinds the target. Oozes and Undead take 12d6 Light damage. A DC22 Reflex save halves damage and negates blindness."
+      }
     }
   }
 }
