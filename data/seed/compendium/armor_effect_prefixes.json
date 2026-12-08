@@ -4836,6 +4836,97 @@
         "Returning": "The missile returns.",
         "Extra damage vs non-Giants": "+1d8 extra damage against non-Giants. Damage type unspecified."
       }
+    },
+    "Nature's Vengeance": {
+      "name": "Nature's Vengeance",
+      "url": "/page/Item:Nature%27s_Vengeance",
+      "ml": 16,
+      "revision": 679760,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Greater Aberration Bane",
+        "Sun Burst",
+        "Greater Stability",
+        "Densewood"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Sun Burst": "On critical hit: 6d6 Light and blindness, or 12d6 Light against Oozes or Undead. DC22 Reflex halves damage and negates blindness.",
+        "Greater Stability": "True Neutral wearer only: +4 Deflection AC and +4 Resistance saving throws.",
+        "Densewood": "Heavier and much harder than normal wood. No numeric magnitude specified."
+      },
+      "race": "None"
+    },
+    "Elfcrafted Robe": {
+      "name": "Elfcrafted Robe",
+      "url": "/page/Item:Elfcrafted_Robe",
+      "ml": 10,
+      "revision": 708644,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "prefix": [
+        "Armor Bonus +3",
+        "Evocation Focus +1",
+        "Arcane Lore",
+        "Minor Spell Penetration VII"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Evocation Focus +1": "+1 Equipment to Evocation spell DC."
+      },
+      "race_absolutely_excluded": "Warforged"
+    },
+    "Yeenoghu's Reign": {
+      "name": "Yeenoghu's Reign",
+      "url": "/page/Item:Yeenoghu%27s_Reign",
+      "ml": 35,
+      "revision": 700306,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "wiki_type": "Bracers/Wrist",
+      "prefix": [
+        "Enhanced Bloodrage",
+        "Ram's Might",
+        "Major Anger",
+        "Quality Deadly +4"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Enhanced Bloodrage": "On taking damage or killing an enemy: small chance of unholy bloodrage, greatly increasing Melee Power, Constitution and damage and slightly reducing AC against physical attacks. No numeric values specified.",
+        "Ram's Might": "Permanent benefit of the spell."
+      },
+      "race": "None"
     }
   }
 }

@@ -19196,11 +19196,6 @@
     {
         "affixes": [
             {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
                 "name": "Arcane Lore",
                 "type": "Bool",
                 "value": 1
@@ -19214,7 +19209,9 @@
         "name": "Elfcrafted Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:00e7e7d2d0272f1f1fd918cb61c7a1da88104a738b9338c83099832973eba450"
+        "url_source": "wiki_receipt_path:00e7e7d2d0272f1f1fd918cb61c7a1da88104a738b9338c83099832973eba450",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "ecd6ce8e659db8a13510b9e1335d4c1dbf8871dda47f0a06d1d5c5ede2c9db19"
     },
     {
         "affix_carrier_source": "a2a4d58a6d17ac2ae00867e292c29d3efa1639c1b22e81a91370ead4d9324a00",
@@ -64404,29 +64401,14 @@
         "affix_carrier_source": "numeric:4bac7d68c05d3675d179fee074e37d09038f43c444a1d3f1fe522fb054ebc88a"
     },
     {
-        "affixes": [
-            {
-                "name": "Sun Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Stability",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Densewood",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Nature's Vengeance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c219a1fd8cf29874fe8f7750d2e155afb4fe052668ded1b690045f5eca60a699",
-        "affix_carrier_source": "partial:category:item:passive:11b82130433e5cf872c7c2e01ed21d58c54db05d047ea179e251ac929d4eeecb"
+        "affix_carrier_source": "partial:category:item:passive:11b82130433e5cf872c7c2e01ed21d58c54db05d047ea179e251ac929d4eeecb",
+        "armor_effect_source": "ca919dacfe83de68502622795213951f9c6b9ca3f27ee974f9c85b05d8145828"
     },
     {
         "affixes": [],
@@ -89489,16 +89471,6 @@
     {
         "affixes": [
             {
-                "name": "Bloodrage",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ram's Might",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Major Anger",
                 "type": "Enhancement",
                 "value": "5"
@@ -89512,7 +89484,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b12f1c4bc51080e8b84249692700d294feffdd388b5821b9e8ca064537b5458a",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "f1d55ce2c85cc925e8488d606593115a9098d858d481f8dd8fd7be80e036db27"
+        "occurrence_source": "f1d55ce2c85cc925e8488d606593115a9098d858d481f8dd8fd7be80e036db27",
+        "armor_effect_source": "74cc9a01c5840e2edf96a64020931cf1f44cee6a8b08ded791a7f11dfad4758f"
     },
     {
         "affixes": [

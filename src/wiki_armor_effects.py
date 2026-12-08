@@ -191,7 +191,7 @@ SEEKER_TAP_GRANTS = {
 }
 
 
-SCOPED_WEAPON_GRANTS = {
+SCOPED_ITEM_GRANTS = {
     "Staff of the Summer Solstice": {
         "Titania's Warmth": ("Titania's Warmth", "Bool", 1),
         "Purifying Flame Lore +22%": ("Purifying Flame Lore", "Equipment", "22"),
@@ -221,6 +221,16 @@ SCOPED_WEAPON_GRANTS = {
         "Extra damage vs Giants": ("Extra damage vs Giants", "Bool", 1),
         "Returning": ("Returning", "Bool", 1),
         "Extra damage vs non-Giants": ("Extra damage vs non-Giants", "Bool", 1),
+    },
+    "Nature's Vengeance": {
+        "Sun Burst": ("Sun Burst", "Bool", 1),
+        "Greater Stability": ("Greater Stability", "Bool", 1),
+        "Densewood": ("Densewood", "Bool", 1),
+    },
+    "Elfcrafted Robe": {"Evocation Focus +1": ("Evocation Focus", "Equipment", "1")},
+    "Yeenoghu's Reign": {
+        "Enhanced Bloodrage": ("Bloodrage", "Bool", 1),
+        "Ram's Might": ("Ram's Might", "Bool", 1),
     },
     "Driftwood": {
         "Insightful Impulse +74": ("Force Spell Power", "Insight", "74"),
@@ -338,8 +348,8 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] == "Seeker Tap of Spellsight":
             grants = [SEEKER_TAP_GRANTS[label]]
-        elif row["name"] in SCOPED_WEAPON_GRANTS:
-            grants = [SCOPED_WEAPON_GRANTS[row["name"]][label]]
+        elif row["name"] in SCOPED_ITEM_GRANTS:
+            grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in FORGES_FLAME_VARIANTS:
             damage, rank, chance, focus = FORGES_FLAME_VARIANTS[row["name"]]
             grants = [{
