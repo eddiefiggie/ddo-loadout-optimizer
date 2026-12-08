@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 211 and owners.keys() == records.keys()
+    assert len(records) == 214 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 409
+    assert count == 412
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3523,3 +3523,15 @@ def test_morningstar_receipts_bind_roaring_smiting_and_vacuum():
         assert row["positions"] == [[index, 0]] and row["prefix"][index] == effect
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, tooltips={effect: unsupported}), HM.load()["records"][name])
+
+
+def test_wraith_mace_force_keeps_ghost_touch_in_residual():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    name = "Mace of the Wraith"
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    row = effects.armor_effect_hosts()[name]
+    assert owner["affixes"] == [dict(name="Ghost Touch", type="Bool", value=1)]
+    assert row["positions"] == [[2, 1]]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owner, dict(row, positions=[[1, 1]]), HM.load()["records"][name])

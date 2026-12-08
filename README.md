@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12082026.4 sources 63 fixed item grants from revision-checked DDO Wiki receipts. The ordered item export remains byte-identical to Build 12082026.3.
+Build 12082026.5 sources 70 fixed item grants from revision-checked DDO Wiki receipts. The ordered item export remains byte-identical to Build 12082026.4.
 
 Build 12082026.1 displays the Hunting Horn’s Summon Raptor inscription as having no effect. Its once-daily Summon Legendary Dinosaur activation remains rankable. This release also carries the Sacred, Hallowed and turning-attempt label corrections from unpublished Build 12072026.7.
 
@@ -150,7 +150,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12082026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12082026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

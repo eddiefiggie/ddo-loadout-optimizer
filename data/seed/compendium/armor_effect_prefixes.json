@@ -6146,6 +6146,83 @@
       "tooltips": {
         "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
       }
+    },
+    "Mace of Smiting": {
+      "name": "Mace of Smiting",
+      "url": "/page/Item:Mace_of_Smiting",
+      "ml": 6,
+      "revision": 633353,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "[1d10]+3 Bludgeon, Adamantine, Magic",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Adamantine",
+        "Smiting"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Smiting": "On hit, 4d6 Bane against Constructs. On vorpal, a Construct below 1000 HP is slain; above 1000 HP it takes 100 damage."
+      }
+    },
+    "Mace of the Wraith": {
+      "name": "Mace of the Wraith",
+      "url": "/page/Item:Mace_of_the_Wraith",
+      "ml": 6,
+      "revision": 633354,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "[1d8]+3 Bludgeon, Magic",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Ghost Touch",
+        "Force"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Force": "This weapon deals an extra 1d6 Force damage on a successful hit."
+      }
+    },
+    "The Butcher's Teeth": {
+      "name": "The Butcher's Teeth",
+      "url": "/page/Item:The_Butcher%27s_Teeth",
+      "ml": 35,
+      "revision": 714116,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "6[1d8+3]+16 Pierce, Bludgeon, Magic",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Vacuum"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
+      }
     }
   }
 }

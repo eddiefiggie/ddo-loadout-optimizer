@@ -60703,29 +60703,19 @@
         "affix_carrier_source": "numeric:01304a8f40af079e4f3b4ceaf414a7c828d23d607e91accd43b710a186103b84"
     },
     {
-        "affixes": [
-            {
-                "name": "Smiting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Mace of Smiting",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:43b45f4aca8006af04497a25743455724593c3edd6130bfa7e660cd630e858ff",
-        "affix_carrier_source": "partial:item:first:e44bed71348c1f56edc6e5493c328fd5632aa72abbdaca7048ff5393635d6375"
+        "affix_carrier_source": "partial:item:first:e44bed71348c1f56edc6e5493c328fd5632aa72abbdaca7048ff5393635d6375",
+        "armor_effect_source": "fdaf3796047c48acbc11523d63e91ddf2a7162e560a30cba5878a80e16d0b546"
     },
     {
         "affixes": [
             {
                 "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force",
                 "type": "Bool",
                 "value": 1
             }
@@ -60735,7 +60725,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a710f4666873a2c2862f732ba101e5f87acfb33f3e54c2c5c8cc4515a46580f4",
-        "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8"
+        "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8",
+        "armor_effect_source": "13c47233962c40f98feb72ba5d8dbbc20a31eac6bb5f08bfb312416fd308c0c7"
     },
     {
         "affixes": [],
@@ -82352,20 +82343,15 @@
         "armor_effect_source": "e2865c5dc3e3d0bba2d0bd346fe47bd8d64f494a21e0a883916d796fb81df320"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Butcher's Teeth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:8ba5d443158278c26db9e030c4456a4fa2ef2faa899949b8f9e1a3202888fa7b"
+        "affix_carrier_source": "partial:item:first:8ba5d443158278c26db9e030c4456a4fa2ef2faa899949b8f9e1a3202888fa7b",
+        "armor_effect_source": "2b88087dacea7d6cf0bf9a60c7ea41f158c48db263a1ddd284918859bc3c6df4"
     },
     {
         "affixes": [

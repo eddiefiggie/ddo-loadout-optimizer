@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Mace of Smiting": {"Smiting": ("Smiting", "Bool", 1)},
+    "Mace of the Wraith": {"Force": ("Force", "Bool", 1)},
+    "The Butcher's Teeth": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},
     "Shrieking Star": {"Roaring": ("Roaring", "Bool", 1)},
     "Suncrusher": {"Smiting": ("Smiting", "Bool", 1)},
     "The Butcher's Mouth": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},
