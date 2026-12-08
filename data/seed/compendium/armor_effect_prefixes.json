@@ -6387,6 +6387,88 @@
       "tooltips": {
         "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
       }
+    },
+    "Epic Crisis Claw": {
+      "name": "Epic Crisis Claw",
+      "url": "/page/Item:Epic_Crisis_Claw",
+      "ml": 27,
+      "revision": 678686,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.40[1d6]+15 Pierce, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Entropic 6",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Legendary Maiming Rocksplitter": {
+      "name": "Legendary Maiming Rocksplitter",
+      "url": "/page/Item:Legendary_Maiming_Rocksplitter",
+      "ml": 31,
+      "revision": 632583,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "5.20[1d6+2]+15 Pierce, Adamantine, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Overwhelming Shockwave",
+        "Reverberating 6",
+        "Improved Destruction",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Vampiric Rocksplitter": {
+      "name": "Vampiric Rocksplitter",
+      "url": "/page/Item:Vampiric_Rocksplitter",
+      "ml": 12,
+      "revision": 635693,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "1.40[1d6]+5 Pierce, Adamantine, Magic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sonic Blast 3",
+        "Reverberating 3",
+        "Destruction",
+        "Vampirism 1"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Vampirism 1": "Heals the wielder 1d2 HP on each hit. Internal cooldown 1 second."
+      }
     }
   }
 }

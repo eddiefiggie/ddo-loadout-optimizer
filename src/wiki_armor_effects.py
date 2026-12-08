@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Epic Crisis Claw": {"Maiming 6": ("Maiming", "Bool", 1)},
+    "Legendary Maiming Rocksplitter": {"Maiming 6": ("Maiming", "Bool", 1)},
+    "Vampiric Rocksplitter": {"Vampirism 1": ("Vampirism", "Bool", 1)},
     "Lightning Coil": {
         "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
         "Static Attraction": ("Static Attraction", "Bool", 1),

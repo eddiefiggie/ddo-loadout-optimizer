@@ -21002,20 +21002,15 @@
         "affix_carrier_source": "numeric:054563055acefaa9eb6c512310620a0c9c080fe23b324d1a2af64657a84e25c4"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Crisis Claw",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:6e66d90b8fb55704a755d98f44096c6d1413d23400f0b581b364901665000318",
-        "affix_carrier_source": "partial:item:passive:9e16e10e6abf9abb1af2c07bc3cf2255dac56878e30b5eea963759fee47fd819"
+        "affix_carrier_source": "partial:item:passive:9e16e10e6abf9abb1af2c07bc3cf2255dac56878e30b5eea963759fee47fd819",
+        "armor_effect_source": "22e142919c4799a4b2291ea5da3a6c3505da8704c93489000ff443d61618e1cf"
     },
     {
         "affixes": [],
@@ -50867,19 +50862,14 @@
         "affix_carrier_source": "numeric:1b59680b1526937940cffd228e065e9dbb11763a92317def0ee351711b04a68d"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Maiming Rocksplitter",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:81b0d1e135dde3d592bce1f0666155471c6eacbb9d2de6fab3fed611c5d42049"
+        "affix_carrier_source": "partial:item:passive:81b0d1e135dde3d592bce1f0666155471c6eacbb9d2de6fab3fed611c5d42049",
+        "armor_effect_source": "370b71ce7aeecf475e3fba510def50604199d2c2c9b711c21fd5eea5bd9f2174"
     },
     {
         "affixes": [],
@@ -87146,19 +87136,14 @@
         "affix_carrier_source": "numeric:0ab0140d5a243e702b745d75815af27cbe01ab48d27900291b0dc64c94e7a2c9"
     },
     {
-        "affixes": [
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vampiric Rocksplitter",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:6e2eb82c42801fe9d99ced8242b443edbee46f4127f698adaf4842429de20bb4",
-        "affix_carrier_source": "partial:item:passive:3c939ebff36a81b4fc59c11b67586cb2805173f8bf7629075d7902c78e102cf7"
+        "affix_carrier_source": "partial:item:passive:3c939ebff36a81b4fc59c11b67586cb2805173f8bf7629075d7902c78e102cf7",
+        "armor_effect_source": "78306a92cb16f0b08330595c132d9e13bd005d5f061f0d93604317a6cef95df9"
     },
     {
         "affixes": [],
