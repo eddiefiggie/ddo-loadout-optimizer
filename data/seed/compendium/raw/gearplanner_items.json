@@ -30595,11 +30595,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 26)",
@@ -30608,7 +30603,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d469bf424ed9aa88fce5b8fc540ebd0aee5b0be24c660fbafcc21a9663af5536",
-        "affix_carrier_source": "partial:category:0:0:0c6d83ad2e8748db052f428b00b0fc9e2b3b7599855f17053e88eaa748fdfda6"
+        "affix_carrier_source": "partial:category:0:0:0c6d83ad2e8748db052f428b00b0fc9e2b3b7599855f17053e88eaa748fdfda6",
+        "armor_effect_source": "41812c6f74fdf80b2ea6499f50b523efb0632e15e900a0b7d2d86fa03e67698a"
     },
     {
         "affixes": [
@@ -30621,11 +30617,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 27)",
@@ -30634,7 +30625,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c02aeec8cddd7ecf65491db0b9aa9f26378a473172034035c912baf0fe6e24c4",
-        "affix_carrier_source": "partial:category:0:0:0915f5796e3af601a0e5e8791e7b9e4ccf8bd1028b87af746b9cbb072e9c74f2"
+        "affix_carrier_source": "partial:category:0:0:0915f5796e3af601a0e5e8791e7b9e4ccf8bd1028b87af746b9cbb072e9c74f2",
+        "armor_effect_source": "e203c24429eb8d403d16fef48a02ed5e153cd97d2578e3d8d28f0dd951adc475"
     },
     {
         "affixes": [
@@ -30647,11 +30639,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 28)",
@@ -30660,7 +30647,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:43df34b73626a12dcc461cf9d3f4ad1395a97a35ee24f5a75fc264f487aa79e2",
-        "affix_carrier_source": "partial:category:0:0:ad322ff03867e358ad26f1b2a4dd544cf39d2eae1b47faf71c71156feaf3bc34"
+        "affix_carrier_source": "partial:category:0:0:ad322ff03867e358ad26f1b2a4dd544cf39d2eae1b47faf71c71156feaf3bc34",
+        "armor_effect_source": "874548ef85fc4548588e774b492135791c5146430a22e3b592499b3ef1fc958d"
     },
     {
         "affixes": [],

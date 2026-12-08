@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Giant's Fist (level 26)": {"Impact": ("Impact", "Bool", 1)},
+    "Giant's Fist (level 27)": {"Impact": ("Impact", "Bool", 1)},
+    "Giant's Fist (level 28)": {"Impact": ("Impact", "Bool", 1)},
     "Tira's Splendor": {
         "Tira's Splendor": ("Tira's Splendor", "Bool", 1),
         "Embodiment of Law": ("Embodiment of Law", "Bool", 1),

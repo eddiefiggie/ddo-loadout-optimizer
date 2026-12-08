@@ -5460,6 +5460,84 @@
         "Rune Arm Charge Rate +30%": "30% Enhancement bonus to this rune arm’s charge rate.",
         "Legendary Ash": "Attacks and offensive spells have a chance to reduce enemy Magical Resistance Rating and Universal Spell Power."
       }
+    },
+    "Giant's Fist (level 26)": {
+      "name": "Giant's Fist (level 26)",
+      "url": "/page/Item:Giant%27s_Fist_(level_26)",
+      "ml": 26,
+      "revision": 649157,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "wiki_type": "Maul/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Dazing VII",
+        "Sundering VII",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Impact": "Doubles the base threat range of this weapon. Does not stack with Improved Critical. Vorpal strikes by this weapon bypass all Fortification."
+      }
+    },
+    "Giant's Fist (level 27)": {
+      "name": "Giant's Fist (level 27)",
+      "url": "/page/Item:Giant%27s_Fist_(level_27)",
+      "ml": 27,
+      "revision": 649175,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "wiki_type": "Maul/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Dazing VIII",
+        "Sundering VIII",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Impact": "Doubles the base threat range of this weapon. Does not stack with Improved Critical. Vorpal strikes by this weapon bypass all Fortification."
+      }
+    },
+    "Giant's Fist (level 28)": {
+      "name": "Giant's Fist (level 28)",
+      "url": "/page/Item:Giant%27s_Fist_(level_28)",
+      "ml": 28,
+      "revision": 649185,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "wiki_type": "Maul/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Dazing IX",
+        "Sundering IX",
+        "Impact"
+      ],
+      "positions": [
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Impact": "Doubles the base threat range of this weapon. Does not stack with Improved Critical. Vorpal strikes by this weapon bypass all Fortification."
+      }
     }
   }
 }
