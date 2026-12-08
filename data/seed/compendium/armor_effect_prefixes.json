@@ -3754,6 +3754,126 @@
         "Shrieking Bolt": "Confirmed ranged critical on natural 20: 10d6 sonic, Fortitude DC22 half.",
         "Deception +5": "Enhancement +5 hit and +8 damage for qualifying sneak attacks."
       }
+    },
+    "Battered Phiarlan Shield (angular)": {
+      "name": "Battered Phiarlan Shield (angular)",
+      "url": "/page/Item:Battered_Phiarlan_Shield_(angular)",
+      "ml": 4,
+      "revision": 677539,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Acid Guard +2",
+        "Acid Absorption +15%",
+        "Absorb Enchantment Spells"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tooltips": {
+        "+3 Enhancement Bonus": "+3 Enhancement to Armor Class.",
+        "Acid Guard +2": "Chance when hit to deal 2d8 acid.",
+        "Acid Absorption +15%": "Passive 15% Enhancement acid absorption after resistance.",
+        "Absorb Enchantment Spells": "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
+      },
+      "infobox_shield_bonus": 6
+    },
+    "Battered Phiarlan Shield (round)": {
+      "name": "Battered Phiarlan Shield (round)",
+      "url": "/page/Item:Battered_Phiarlan_Shield_(round)",
+      "ml": 4,
+      "revision": 677528,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Acid Guard +2",
+        "Acid Absorption +15%",
+        "Absorb Enchantment Spells"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tooltips": {
+        "+3 Enhancement Bonus": "+3 Enhancement to Armor Class.",
+        "Acid Guard +2": "Chance when hit to deal 2d8 acid.",
+        "Acid Absorption +15%": "Passive 15% Enhancement acid absorption after resistance.",
+        "Absorb Enchantment Spells": "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
+      },
+      "infobox_shield_bonus": 6
+    },
+    "Chaos in a Bottle": {
+      "name": "Chaos in a Bottle",
+      "url": "/page/Item:Chaos_in_a_Bottle",
+      "ml": 12,
+      "revision": 628937,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "race": "None",
+      "prefix": [
+        "Spell Turmoil",
+        "Potency +52",
+        "Wizardry +129",
+        "Magical Sheltering +16",
+        "Taint of Chaos"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spell Turmoil": "Casting a damaging Fire, Cold, Acid or Electric spell has a chance to grant +20 Alchemical spell power to one of those four types for 30 seconds.",
+        "Potency +52": "+52 Equipment to each spell power.",
+        "Wizardry +129": "+129 Enhancement spell points.",
+        "Magical Sheltering +16": "+16 Enhancement MRR.",
+        "Taint of Chaos": "Lawful-aligned wearer receives a temporary negative level until removal."
+      }
     }
   }
 }

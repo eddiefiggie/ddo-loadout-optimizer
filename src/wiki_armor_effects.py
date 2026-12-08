@@ -141,6 +141,24 @@ def _projector_grants(row):
     ]
 
 
+PHIARLAN_SHIELD_REVISIONS = {
+    "Battered Phiarlan Shield (angular)": 677539,
+    "Battered Phiarlan Shield (round)": 677528,
+}
+PHIARLAN_PRINTED_GRANTS = {
+    "+3 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+3"),
+    "Acid Guard +2": ("Acid Guard", "Bool", 1),
+    "Acid Absorption +15%": ("Acid Absorption", "Enhancement", "15"),
+}
+CHAOS_BOTTLE_GRANTS = {
+    "Spell Turmoil": ("Spell Turmoil", "Bool", 1),
+    "Potency +52": ("Potency", "Equipment", "52"),
+    "Wizardry +129": ("Wizardry", "Enhancement", "129"),
+    "Magical Sheltering +16": ("Magical Sheltering", "Enhancement", "16"),
+    "Taint of Chaos": ("Taint of Chaos", "Bool", 1),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -163,6 +181,13 @@ def restore(item, row, metadata):
                 681142, 26, "Large shields", 23):
             raise ValueError("Dethek Runestone: changed shield infobox")
         tail.insert(0, dict(name="Armor Class", type="Shield", value="23"))
+    phiarlan = row["name"] in PHIARLAN_SHIELD_REVISIONS
+    if phiarlan:
+        if (row["revision"] != PHIARLAN_SHIELD_REVISIONS[row["name"]]
+                or row.get("infobox_shield_bonus") != 6 or row["type"] != "Large shields"
+                or row["positions"] != [[0, 1], [1, 2], [2, 3]]):
+            raise ValueError("Changed Battered Phiarlan shield receipt or coordinates")
+        tail.insert(0, dict(name="Armor Class", type="Shield", value="6"))
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
@@ -191,6 +216,10 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
+        elif phiarlan:
+            grants = [PHIARLAN_PRINTED_GRANTS[label]]
+        elif row["name"] == "Chaos in a Bottle":
+            grants = [CHAOS_BOTTLE_GRANTS[label]]
         elif dethek and label not in DETHEK_GRANTS:
             raise ValueError(f"Dethek Runestone: unsupported printed effect {label!r}")
         else:

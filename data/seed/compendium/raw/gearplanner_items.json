@@ -4228,26 +4228,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
-                "name": "Acid Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acid Absorption",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Absorb Enchantment Spells clicky",
                 "type": "Bool",
                 "value": 1
@@ -4256,30 +4236,12 @@
         "name": "Battered Phiarlan Shield (angular)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e46046b09e5bf958d51471100248ecfe1271b31aef2bc799fb6d94761ed68129"
+        "url_source": "wiki_receipt_path:e46046b09e5bf958d51471100248ecfe1271b31aef2bc799fb6d94761ed68129",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "d816ff14ca04d4390df237f8c677f4f005a26068cdd5c0833625a36063d5cb2e"
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
-                "name": "Acid Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acid Absorption",
-                "type": "Enhancement",
-                "value": "15"
-            },
             {
                 "name": "Absorb Enchantment Spells clicky",
                 "type": "Bool",
@@ -4289,7 +4251,9 @@
         "name": "Battered Phiarlan Shield (round)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:943278f2babc1eb9693d9452807c277111f0d55b5c65c6240e5e004fc4d5e131"
+        "url_source": "wiki_receipt_path:943278f2babc1eb9693d9452807c277111f0d55b5c65c6240e5e004fc4d5e131",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "c209378a1113089351aa6688d3cc1f8e88c4812eab107491c07c32821af2fdb4"
     },
     {
         "affixes": [],
@@ -9376,38 +9340,14 @@
         "affix_carrier_source": "numeric:044ef2f92f800f00f9a7b0401e986e26c01aaebbfe579815220d4f6bd41f003f"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Turmoil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "52"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "129"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Taint of Chaos",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Chaos in a Bottle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f2af7b72098a449bf87fb52bbdbf86cd38f47b79f5f694ee0197a1d0142fb317"
+        "url_source": "wiki_socket_path:f2af7b72098a449bf87fb52bbdbf86cd38f47b79f5f694ee0197a1d0142fb317",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "2984bcfc4004f6670d413f4be5d33f248fb4c650c93f3cfc5e5621d848362f3a"
     },
     {
         "affixes": [],
