@@ -12,8 +12,9 @@ def armor_effect_hosts():
 
 
 def printed_grants(label):
-    if label == "Deathblock IX":
-        return [("Negative Energy Absorption", "Enhancement", "27"), ("Deathblock", "Bool", 1)]
+    deathblock_absorption = {"Deathblock II": "6", "Deathblock VIII": "24", "Deathblock IX": "27"}
+    if label in deathblock_absorption:
+        return [("Negative Energy Absorption", "Enhancement", deathblock_absorption[label]), ("Deathblock", "Bool", 1)]
     if label == "Construct Fortification (10%)":
         return [("Fortification", "Insight", "10")]
     if label == "DR 15/Epic":

@@ -23845,16 +23845,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -23863,7 +23853,8 @@
         "name": "Epic Mushroom Cap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "5380d4862997f77b023a66e745523bd16692226ea52f2bd29d64fb4f4537527f"
     },
     {
         "affixes": [],
@@ -64727,16 +64718,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "10"
@@ -64745,7 +64726,8 @@
         "name": "Mushroom Cap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "e6cac07595792be9db76a8d2573f2e0a3698d6eee25f17811db99d6891e99ac9"
     },
     {
         "affixes": [],

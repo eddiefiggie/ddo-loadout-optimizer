@@ -2764,6 +2764,52 @@
       },
       "wiki_type": "Clothing/Gloves",
       "required_race": null
+    },
+    "Mushroom Cap": {
+      "name": "Mushroom Cap",
+      "url": "/page/Item:Mushroom_Cap",
+      "ml": 7,
+      "revision": 700837,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Proof Against Poison +6",
+        "Deathblock II"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock II": "Passive: 6% Enhancement Bonus to Negative Energy Absorption; immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Epic Mushroom Cap": {
+      "name": "Epic Mushroom Cap",
+      "url": "/page/Item:Epic_Mushroom_Cap",
+      "ml": 26,
+      "revision": 700836,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Proof Against Poison +10",
+        "Deathblock VIII"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VIII": "Passive: 24% Enhancement Bonus to Negative Energy Absorption; immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
     }
   }
 }
