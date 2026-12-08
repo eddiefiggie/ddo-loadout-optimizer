@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Tchurvul's Kukri": {"Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1)},
+    "Legendary Midnight Greetings": {"Utter Disintegration": ("Utter Disintegration", "Bool", 1)},
+    "The Labrythine Edge": {"Identity Crisis": ("Identity Crisis", "Bool", 1)},
     "Legendary Planar Spike": {"Maiming 6": ("Maiming", "Bool", 1)},
     "Epic Midnight Greetings": {"Clever Strike": ("Clever Strike", "Bool", 1)},
     "Savior, the Breaker of Chains": {"Memory of Chains Broken": ("Memory of Chains Broken", "Bool", 1)},

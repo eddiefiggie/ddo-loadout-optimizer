@@ -51254,11 +51254,6 @@
     {
         "affixes": [
             {
-                "name": "Utter Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Finesse",
                 "value": "13"
             }
@@ -51268,7 +51263,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:f5c04186ca00e10e6e842d0585cacdc91a8cc55f5f6fe7982467c6bb9c001ece"
+        "affix_carrier_source": "partial:item:passive:f5c04186ca00e10e6e842d0585cacdc91a8cc55f5f6fe7982467c6bb9c001ece",
+        "armor_effect_source": "7128fd7fb5b95139dd5a4b418eece6db6025837935784743fd46105aae81bf9b"
     },
     {
         "affixes": [],
@@ -81576,11 +81572,6 @@
     {
         "affixes": [
             {
-                "name": "Curse of Repulsiveness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tchurvul's Touch",
                 "type": "Bool",
                 "value": 1
@@ -81590,7 +81581,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754"
+        "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754",
+        "armor_effect_source": "0cf8f9111d0aadd6bd0cabcf327ba18af736a553948bbb05360dead88362f790"
     },
     {
         "affixes": [],
@@ -83241,11 +83233,6 @@
                 "value": 1
             },
             {
-                "name": "Identity Crisis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
@@ -83260,7 +83247,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0f72f811009d10d7719f3e74ffe96a34fb6cd7e161da0c8efa75aab47ecceaf0",
-        "affix_carrier_source": "partial:item:passive:fd1bd0cbdc1ba1e593747fce3736758738a87ec7e9554b06d2ce36cd13d2f24a"
+        "affix_carrier_source": "partial:item:passive:fd1bd0cbdc1ba1e593747fce3736758738a87ec7e9554b06d2ce36cd13d2f24a",
+        "armor_effect_source": "4a231d6158b37d2b473f9c54a6115f0924448417ab7d2347cd4ec7236f132c21"
     },
     {
         "affixes": [],

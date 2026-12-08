@@ -6579,6 +6579,82 @@
       "tooltips": {
         "Clever Strike": "While equipped, enhancement bonus equals Intelligence modifier, minimum 6 and maximum 10."
       }
+    },
+    "Tchurvul's Kukri": {
+      "name": "Tchurvul's Kukri",
+      "url": "/page/Item:Tchurvul%27s_Kukri",
+      "ml": 8,
+      "revision": 672534,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Curse of Repulsiveness": "Passive -1 penalty to the wearer's Charisma. The curse lowers the minimum level required to equip the item."
+      }
+    },
+    "Legendary Midnight Greetings": {
+      "name": "Legendary Midnight Greetings",
+      "url": "/page/Item:Legendary_Midnight_Greetings",
+      "ml": 30,
+      "revision": 672523,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Deception +20",
+        "Utter Disintegration"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Utter Disintegration": "Weapon power occasionally lashes at enemies, attempting disintegration and destroying weaker foes."
+      }
+    },
+    "The Labrythine Edge": {
+      "name": "The Labrythine Edge",
+      "url": "/page/Item:The_Labrythine_Edge",
+      "ml": 29,
+      "revision": 722370,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Keen",
+        "Identity Crisis"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Identity Crisis": "Enemies hit with the weapon have significantly slowed movement.",
+        "Nearly Finished": "Nested entries: Purple augment slot, Fetters of Unreality, Completed Weapon."
+      }
     }
   }
 }
