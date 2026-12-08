@@ -192,6 +192,15 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Tira's Splendor": {
+        "Tira's Splendor": ("Tira's Splendor", "Bool", 1),
+        "Embodiment of Law": ("Embodiment of Law", "Bool", 1),
+    },
+    "Toven's Hammer": {"Lightning Strike Weapons": ("Lightning Strike Weapons", "Bool", 1)},
+    "The Unspeakable Maw": {
+        "Rune Arm Charge Rate +30%": ("Rune Arm Charge Rate", "Enhancement", "30"),
+        "Legendary Ash": ("Legendary Ash", "Bool", 1),
+    },
     "Glorious Obscenity": {
         "Mind Turbulence": ("Mind Turbulence", "Bool", 1),
         "Taint of Chaos": ("Taint of Chaos", "Bool", 1),

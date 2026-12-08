@@ -5371,6 +5371,95 @@
         "Sovereign Nightmares": "On a vorpal hit with any weapon, targets below 5000 HP die as if by Phantasmal Killer. Above 5000 HP, the target takes significant Force damage.",
         "Mind Drain": "Maximum spell points reduced by 5% while equipped."
       }
+    },
+    "Tira's Splendor": {
+      "name": "Tira's Splendor",
+      "url": "/page/Item:Tira%27s_Splendor",
+      "ml": 15,
+      "revision": 682841,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Light Spirals",
+        "Equipment Healing Amplification +40",
+        "Deathblock",
+        "Tira's Splendor",
+        "Embodiment of Law"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Tira's Splendor": "Any wielded weapon bypasses Silver damage reduction.",
+        "Embodiment of Law": "Chaotic-aligned wearer suffers a temporary negative level until removal."
+      }
+    },
+    "Toven's Hammer": {
+      "name": "Toven's Hammer",
+      "url": "/page/Item:Toven%27s_Hammer",
+      "ml": 19,
+      "revision": 695815,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Electrical Storm",
+        "Lightning Strike Weapons"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Lightning Strike Weapons": "While worn, melee and ranged weapons occasionally trigger a massive lightning strike on hit."
+      }
+    },
+    "The Unspeakable Maw": {
+      "name": "The Unspeakable Maw",
+      "url": "/page/Item:The_Unspeakable_Maw",
+      "ml": 35,
+      "revision": 714122,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Acid Shot",
+        "Acid Lore +25%",
+        "Insightful Spell Lore II",
+        "Insightful Rune Arm Focus +7",
+        "Rune Arm Charge Rate +30%",
+        "Legendary Ash"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Rune Arm Charge Rate +30%": "30% Enhancement bonus to this rune arm’s charge rate.",
+        "Legendary Ash": "Attacks and offensive spells have a chance to reduce enemy Magical Resistance Rating and Universal Spell Power."
+      }
     }
   }
 }

@@ -84708,25 +84708,15 @@
         "affix_carrier_source": "partial:item:passive:14bc4f88478b58f01edf9ae349de2fca51f4ad1e689960dcc0cd2a9f713236d5"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Legendary Ash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Unspeakable Maw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4e2abfb43b0a940c4cb5244ccb29aafe8312b7ea13e11ba877306171394374e3",
-        "affix_carrier_source": "partial:lines:48e11b6f71f2b66b1acdd954792759b28acee65010fb0c7e91600ff5e87b1840"
+        "affix_carrier_source": "partial:lines:48e11b6f71f2b66b1acdd954792759b28acee65010fb0c7e91600ff5e87b1840",
+        "armor_effect_source": "3f66fad657d8993c4cc08a3eb0c4a4770b650fafd9153aa719df3052fb739c27"
     },
     {
         "affixes": [
@@ -85920,23 +85910,14 @@
         "affix_carrier_source": "numeric:e72939f6e1512c9032e5465e1628f66706f141bf2da9bd3c4412192816323382"
     },
     {
-        "affixes": [
-            {
-                "name": "Tira's Splendor",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Embodiment of Law",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tira's Splendor",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8631ea43a28111ed250696be940ffb9a6ab59c66659df6f75ab42b976a569ef0",
-        "rune_arm_essence_source": "c5a2ac74d9bc9dfb8ac8b4523d09d0f8d2ec1845324ed8edefad72548bfd826b"
+        "rune_arm_essence_source": "c5a2ac74d9bc9dfb8ac8b4523d09d0f8d2ec1845324ed8edefad72548bfd826b",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "6fe62cfcc0e91456638a0a4e1574635dc54eb859181f619c1c0246a02382157b"
     },
     {
         "affixes": [],
@@ -86263,11 +86244,6 @@
     {
         "affixes": [
             {
-                "name": "Lightning Strike Weapons",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Missing Parts",
                 "type": "Bool",
                 "value": 1
@@ -86278,7 +86254,9 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29",
-        "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34"
+        "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "decfc070bccc54b1ad6cc58f44037c5a2e08a5bb7a2e8270cb2a4927e8428c67"
     },
     {
         "affixes": [],
