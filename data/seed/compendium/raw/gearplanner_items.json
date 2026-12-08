@@ -1651,23 +1651,14 @@
         "affix_carrier_source": "numeric:d5606c06c1b4d538ba1706c81dea8959da7509d63afe47e94d12cd77561393e0"
     },
     {
-        "affixes": [
-            {
-                "name": "Banishing Weapons",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Animus",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c58b268401f625e2c091d0513c9b6ea87d779b405cc7350fca13d08e1a6ecb51",
-        "rune_arm_essence_source": "3d5044a631e5ef338c5e778cb6f6cb841e6d8319072e942b871471fa9a456df9"
+        "rune_arm_essence_source": "3d5044a631e5ef338c5e778cb6f6cb841e6d8319072e942b871471fa9a456df9",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "4ae7c28b1577008265db19fd84dba520a13322fca28fb26c4446eb590d2f441a"
     },
     {
         "affixes": [],
@@ -9707,18 +9698,7 @@
         "affix_carrier_source": "numeric:13b2cac3282bc612146e104c4b795741faeb2bdcbf6d0445055e82c38601b004"
     },
     {
-        "affixes": [
-            {
-                "name": "Proficiency: Bastard Sword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra"
         ],
@@ -9727,7 +9707,9 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:610d56b437091026c883e7df787a78e00558a286ff2b75fae68325a8cb6a49b1",
-        "rune_arm_essence_source": "755d532b3bba07c71b1500171d528f27683d6708bc0b763540f88a41561527d8"
+        "rune_arm_essence_source": "755d532b3bba07c71b1500171d528f27683d6708bc0b763540f88a41561527d8",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "f5942dac5b024c712bebfbd80c6dda8ab55315831341ada62e3c759f4355130d"
     },
     {
         "affixes": [
@@ -60880,25 +60862,15 @@
         "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Chaos",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Machination of Madness",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aedae8b23cde4f57d0b59801caa93b7a33e8d8f3ffe1558cf50d6355e3666a34",
         "pack_source": "wiki_access:0cc13854a405dd1cc226df2654fc37ea828da4adbc5bd3c7b24d70cc24c39c0b",
-        "affix_carrier_source": "partial:item:passive:96e0b451ba61257e9af99911474c759b1db9439ab606cab1262049ce481963d9"
+        "affix_carrier_source": "partial:item:passive:96e0b451ba61257e9af99911474c759b1db9439ab606cab1262049ce481963d9",
+        "armor_effect_source": "bccb2d3f81d2c77a6369a0562ccc07bcff18e50b565207d8042ad85ec6b5f2f0"
     },
     {
         "affixes": [

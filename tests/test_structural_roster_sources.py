@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 180 and owners.keys() == records.keys()
+    assert len(records) == 183 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 357
+    assert count == 363
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3372,3 +3372,21 @@ def test_envenomed_craft_fixed_grants_pin_critical_damage_chance_and_dc():
                     dict(row, tooltips={**row["tooltips"], "Acid Intensity +24%": "Acid critical chance."})):
         with TestCase().assertRaises(ValueError):
             effects.restore(owner, changed, metadata)
+
+
+def test_rune_arm_equipped_effects_pin_alignment_and_item_charge_rate():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    records = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, label, unsupported in (
+        ("Animus", "Taint of Evil", "Lawful wearer loses a level."),
+        ("Chimera's Breath", "Diehard", "Always stabilizes, even after removal."),
+        ("Machination of Madness", "Rune Arm Charge Rate +30%", "30% Enhancement to all rune arms."),
+    ):
+        row = records[name]
+        assert row["positions"] == [[2, 0], [3, 1]]
+        assert row["required_feat"] == "Artificer Rune Arm Use"
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], label: unsupported}),
+                            HM.load()["records"][name])

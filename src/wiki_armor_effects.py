@@ -192,6 +192,18 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Animus": {
+        "Banishing Weapons": ("Banishing Weapons", "Bool", 1),
+        "Taint of Evil": ("Taint of Evil", "Bool", 1),
+    },
+    "Chimera's Breath": {
+        "Proficiency: Bastard Sword": ("Proficiency: Bastard Sword", "Bool", 1),
+        "Diehard": ("Diehard", "Bool", 1),
+    },
+    "Machination of Madness": {
+        "Taint of Chaos": ("Taint of Chaos", "Bool", 1),
+        "Rune Arm Charge Rate +30%": ("Rune Arm Charge Rate", "Enhancement", "30"),
+    },
     "Legendary Envenomed Craft": {
         "Acid Intensity +24%": ("Acid Intensity", "Enhancement", "24"),
         "Insightful Spell Lore V": ("Spell Lore", "Insight", "5"),

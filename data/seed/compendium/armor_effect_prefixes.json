@@ -5184,6 +5184,96 @@
         "Nearly Complete Skill": "One of six +11 Exceptional skill bundles at the upper-floor Gravenhollow forge with melted material."
       },
       "worn_imbue": "Acid VI: any wielded weapon deals 2d12 Acid per hit while worn."
+    },
+    "Animus": {
+      "name": "Animus",
+      "url": "/page/Item:Animus",
+      "ml": 19,
+      "revision": 699552,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Exploding Fire Shot",
+        "Banishing Weapons",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Banishing Weapons": "While worn, melee and ranged weapons banish the creature on a natural 20 confirmed critical. Powerful creatures can resist until sufficiently wounded.",
+        "Taint of Evil": "Good-aligned wearer suffers a temporary negative level until removal."
+      }
+    },
+    "Chimera's Breath": {
+      "name": "Chimera's Breath",
+      "url": "/page/Item:Chimera%27s_Breath",
+      "ml": 5,
+      "revision": 718043,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier III",
+        "Electrical Blast",
+        "Proficiency: Bastard Sword",
+        "Diehard"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Proficiency: Bastard Sword": "While equipped, grants Bastard Sword proficiency without the proficiency penalty.",
+        "Diehard": "If incapacitated while equipped, wearer automatically stabilizes as with the Diehard feat."
+      }
+    },
+    "Machination of Madness": {
+      "name": "Machination of Madness",
+      "url": "/page/Item:Machination_of_Madness",
+      "ml": 27,
+      "revision": 690653,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Bee Shot",
+        "Taint of Chaos",
+        "Rune Arm Charge Rate +30%"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Taint of Chaos": "Lawful-aligned wearer suffers a temporary negative level until removal.",
+        "Rune Arm Charge Rate +30%": "30% Enhancement bonus to this rune arm’s charge rate."
+      }
     }
   }
 }
