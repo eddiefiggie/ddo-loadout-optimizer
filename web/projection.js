@@ -115,18 +115,28 @@
     return "Requires 15 or more bonus effective Bard levels. Totals exclude the conditional +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore.";
   }
 
-  // #1267: the item pages (revisions 682160 and 682161) identify Sacred as
-  // effective turning level. Other carriers of the saved Turn Undead key need
-  // their own evidence before this label can be applied to them.
-  const sacredGloveLevels = new Map([
-    ["The Dark Six-Fingered Glove", 9],
-    ["Legendary The Dark Six-Fingered Glove", 14],
+  // #1267: only the printed grants verified on these particular item revisions.
+  // Each coif's Turning tooltip establishes attempts after rest but gives no stacking type.
+  const turningGrants = new Map([
+    ["The Dark Six-Fingered Glove", {sacred: 9}],                    // 682160
+    ["Legendary The Dark Six-Fingered Glove", {sacred: 14}],         // 682161
+    ["Alaric's Grim Gauntlets", {sacred: 14, hallowed: 14}],         // 628179
+    ["Chainmail Coif", {sacred: 6, hallowed: 6, attempts: 3}],       // 628931
+    ["Epic Chainmail Coif", {sacred: 9, hallowed: 9, attempts: 3}],  // 629923
+    ["Legendary Chainmail Coif", {sacred: 13, hallowed: 13, attempts: 3}], // 631924
   ]);
-  function sacredGloveLabel(item, affix) {
-    const level = sacredGloveLevels.get(item.variant_id);
-    if (!level || item.source_item !== item.variant_id || affixOwnName(affix) !== "Turn Undead"
-        || (affix.type || affix.bonus_type) !== "Enhancement" || Number(affix.value) !== level) return "";
-    return `Sacred: +${level} Enhancement to effective turning level for Turn Undead users`;
+  function turningGrantLabel(item, affix) {
+    const grants = turningGrants.get(item.variant_id);
+    if (!grants || item.source_item !== item.variant_id) return "";
+    const name = affixOwnName(affix), value = Number(affix.value);
+    if ((affix.type || affix.bonus_type) !== "Enhancement") return "";
+    if (name === "Turn Undead" && value === grants.sacred)
+      return `Sacred: +${value} Enhancement to effective turning level for Turn Undead users`;
+    if (name === "Hallowed" && value === grants.hallowed)
+      return `Hallowed: +${value} Enhancement to maximum Hit Dice of undead turned for Turn Undead users`;
+    if (name === "Turning" && value === grants.attempts)
+      return `Turning: +${value} Turn Undead attempts after resting`;
+    return "";
   }
 
   function displayedItemAffixes(v) {
@@ -3909,7 +3919,7 @@
     // model.js; re-exported so exporters can recognize the sentinel row)
     utilityLine, utilityPriceLine, utilityUnsecuredLines, UTILITY_SENTINEL: UTILITY_NAME,
     // pure primitives (results.js binds these; single definition, no drift)
-    carrierPresenceNote, sacredGloveLabel, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
+    carrierPresenceNote, turningGrantLabel, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
     attributionByTarget, whyThis, itemContributions, saturatedStats, saturationLineFor,
     // #449 (U2) — the achieved/ceiling fraction: numbers, state and wording from
     // one place, plus the once-per-document full statement.

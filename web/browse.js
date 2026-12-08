@@ -309,7 +309,7 @@ function affixEntries(v) {
     // the only gate on the marker: a counted name that happens to render as a
     // magnitude on some item still earns its ★. `presenceName` keeps its narrower
     // "renders as a presence tick" meaning for any caller that wants it.
-    return { text: _browseProjection.sacredGloveLabel(v, a) || `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
+    return { text: _browseProjection.turningGrantLabel(v, a) || `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
   });
   for (const tier of v.upgrade_tiers || []) entries.push({text: "Upgradeable - Tier " + tier, presenceName: null, markName: null});
   if (v.effect_note) entries.push({ text: v.effect_note, presenceName: null, markName: null });

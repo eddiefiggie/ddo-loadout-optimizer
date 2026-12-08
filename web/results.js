@@ -859,7 +859,7 @@ function statChipEntries(v, idx2, maps, contribIdx, craftStated) {
     // craft bundle.
     const key = Proj.affixCoverageKey(entry);
     const src = raw.some(([a, s]) => s === "craft" && Proj.affixCoverageKey(a) === key) ? "craft" : null;
-    return { affix: entry, source: src, displayLabel: src ? "" : Proj.sacredGloveLabel(v, entry) };
+    return { affix: entry, source: src, displayLabel: src ? "" : Proj.turningGrantLabel(v, entry) };
   });
   // Set-sourced contributions carry no affix record on the item at all — which
   // is exactly why `pd-prio` was the only surface they ever appeared on.
