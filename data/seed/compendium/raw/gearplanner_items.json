@@ -1413,23 +1413,14 @@
         "affix_carrier_source": "numeric:17b23cc92906cd66f56314d8bc01020a8bec1e0bf58ebf929b0fe658aa5e062c"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Ardor clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Amara's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "7fcf15d6728f8f390e08fd28acca0ccef1663055883755b66a72a40e987635a7"
     },
     {
         "affixes": [],
@@ -77836,23 +77827,14 @@
         "affix_carrier_source": "numeric:ce9c1061581c0e2b29af352950aa639ade2b283b6ac14ebd3008aa950ae96e13"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Inferno clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Singed Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "fdc694ca54459e3be9c3b703d32d56246327bd9edaafb559c7e5861f50cd3b75"
     },
     {
         "affixes": [
@@ -82766,23 +82748,14 @@
         "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Freeze clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Telvi's Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e37b690134f7e1ec39c5cfcc78dd8b6090a795e6aace26c85446d54ee8e2f281"
     },
     {
         "affixes": [],
@@ -83015,23 +82988,14 @@
         "url_source": "wiki_receipt_path:67166d272723ba9106940e88a2ba1cc18df8f7c52e2a9c2cc54cf50c6257d471"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Erosion clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Thamor's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "3e467e09c5a0ef12c39096457278d6ea29abbe3ec3c08561a5aba2063654a71e"
     },
     {
         "affixes": [],
@@ -87080,23 +87044,14 @@
         "armor_effect_source": "e6abdb32b30942206dca0def8a4615ab35700c20d193b22322362e70cf6f4074"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Ardor clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Tokala's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a633a99bec5b066a0b0adda7089db93cc1a4d794bef1477661b9b218a36911a3"
     },
     {
         "affixes": [],

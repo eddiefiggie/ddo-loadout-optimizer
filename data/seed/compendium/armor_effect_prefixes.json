@@ -2379,6 +2379,151 @@
       },
       "wiki_type": "Clothing/Helm",
       "required_race": null
+    },
+    "Amara's Belt": {
+      "name": "Amara's Belt",
+      "url": "/page/Item:Amara%27s_Belt",
+      "ml": 18,
+      "revision": 628239,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Healing spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Singed Belt": {
+      "name": "Singed Belt",
+      "url": "/page/Item:Singed_Belt",
+      "ml": 18,
+      "revision": 634796,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Inferno — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Inferno — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Fire spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Telvi's Sash": {
+      "name": "Telvi's Sash",
+      "url": "/page/Item:Telvi%27s_Sash",
+      "ml": 18,
+      "revision": 635255,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Freeze — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Freeze — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Cold spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Thamor's Belt": {
+      "name": "Thamor's Belt",
+      "url": "/page/Item:Thamor%27s_Belt",
+      "ml": 18,
+      "revision": 635277,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Erosion — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Erosion — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Acid spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
+    },
+    "Tokala's Belt": {
+      "name": "Tokala's Belt",
+      "url": "/page/Item:Tokala%27s_Belt",
+      "ml": 18,
+      "revision": 635555,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Ardor — 3 Charges (Recharged/Day: 3)": "When activated: +20 Alchemical Healing spell power for three minutes.",
+        "Wizardry VI": "+150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null,
+      "wizardry_revision": 617801
     }
   }
 }

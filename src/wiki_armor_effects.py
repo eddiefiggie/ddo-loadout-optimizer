@@ -32,6 +32,11 @@ def printed_grants(label):
         return [("Shadow Walk clicky", "Bool", 1)]
     if label in {"Resistance +5", "Resistance +6"}:
         return [("Resistance", "Resistance", label.removeprefix("Resistance +"))]
+    belt_spell = label.removesuffix(" — 3 Charges (Recharged/Day: 3)")
+    if belt_spell != label and belt_spell in {"Greater Ardor", "Greater Inferno", "Greater Freeze", "Greater Erosion"}:
+        return [(belt_spell + " clicky", "Bool", 1)]
+    if label == "Wizardry VI":
+        return [("Wizardry", "Enhancement", "6")]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):
