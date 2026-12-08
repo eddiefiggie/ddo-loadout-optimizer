@@ -58604,19 +58604,14 @@
         "affix_carrier_source": "numeric:d9909bade8572d445ab9b7c6e469f79bc6fa249a0b85d718e5ab35861791149c"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Wing of Tailara",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:951644b7b2a67a27238b546efe47b46b2b4583f6dd5d4da1dc8a21d1309eeb96"
+        "affix_carrier_source": "partial:item:passive:951644b7b2a67a27238b546efe47b46b2b4583f6dd5d4da1dc8a21d1309eeb96",
+        "armor_effect_source": "112abc5278488be87d0527baadddd70fa014221253cedd8d85d09efdabde06ef"
     },
     {
         "affixes": [],
@@ -86937,18 +86932,7 @@
         "affix_carrier_source": "numeric:0679946071ea2e5918e0993a7fc969d52087e366cc869b57ea5423e7e8bf17a2"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Electric Storm",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Nearly Finished"
         ],
@@ -86958,7 +86942,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:918160c96d373ff60a87546ab8fb60314c0e8fbce0d8b603b5e42085e06b910e"
+        "affix_carrier_source": "partial:item:passive:918160c96d373ff60a87546ab8fb60314c0e8fbce0d8b603b5e42085e06b910e",
+        "armor_effect_source": "76a9e2d9db0f2b22eb56cc0439f91dfebc6a144ec0594e2a391911ed494f86c5"
     },
     {
         "affixes": [],
@@ -88599,19 +88584,14 @@
         "affix_carrier_source": "numeric:2b6ba89539eef7949d8a9bf379b71c0dba817b864814cf35fec6d412bc0ceb80"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Wing of Tailara",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ecf33dda2b6fd22fac4653d92f94b2620a3e5ea1c31aa965b91afc5037b0a271",
-        "affix_carrier_source": "partial:item:passive:283c91debc3f7765c9c2c880c8e1c250275c0550c1f3c1cacf3b7373e2d7b935"
+        "affix_carrier_source": "partial:item:passive:283c91debc3f7765c9c2c880c8e1c250275c0550c1f3c1cacf3b7373e2d7b935",
+        "armor_effect_source": "698d6fabd271f7d21720dda03ccdbee6a8de899e812a8fb78d7bee6b09f48f83"
     },
     {
         "affixes": [],

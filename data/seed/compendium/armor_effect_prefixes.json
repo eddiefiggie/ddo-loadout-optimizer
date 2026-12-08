@@ -6811,6 +6811,94 @@
       "tooltips": {
         "Melee Power +6": "+6 Enhancement bonus to Melee Power."
       }
+    },
+    "Wing of Tailara": {
+      "name": "Wing of Tailara",
+      "url": "/page/Item:Wing_of_Tailara",
+      "ml": 10,
+      "revision": 683738,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Chilling 3",
+        "Freezing 7",
+        "Banishing",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      },
+      "damage_infobox": "[1d8]+4 Slash, Magic"
+    },
+    "Legendary Wing of Tailara": {
+      "name": "Legendary Wing of Tailara",
+      "url": "/page/Item:Legendary_Wing_of_Tailara",
+      "ml": 34,
+      "revision": 683739,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Chilling 7",
+        "Freezing 16",
+        "Sovereign Banishing",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Untold, Crack in the Sky": {
+      "name": "Untold, Crack in the Sky",
+      "url": "/page/Item:Untold,_Crack_in_the_Sky",
+      "ml": 29,
+      "revision": 635677,
+      "slot": "Weapon",
+      "type": "Battle Axes",
+      "wiki_type": "Battle Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Fetters of Unreality",
+        "Greater Electric Storm",
+        "Electrifying 6"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Nearly Finished": "Nested entries: Purple augment slot, Armor-Piercing 21%, Completed Weapon.",
+        "Greater Electric Storm": "On a natural 20 confirmed critical hit, the target and nearby enemies take 30d3+90 Electric damage. DC 90 Reflex halves damage.",
+        "Electrifying 6": "Each hit deals 6d6 Lightning damage."
+      }
     }
   }
 }

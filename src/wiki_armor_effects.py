@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Wing of Tailara": {"Dragon's Edge 3": ("Dragon's Edge", "Enhancement", "3")},
+    "Legendary Wing of Tailara": {"Dragon's Edge 7": ("Dragon's Edge", "Enhancement", "7")},
+    "Untold, Crack in the Sky": {
+        "Greater Electric Storm": ("Greater Electric Storm", "Bool", 1),
+        "Electrifying 6": ("Electrifying", "Bool", 1),
+    },
     "Drysvayla's Axe": {"Dragon's Edge 3": ("Dragon's Edge", "Enhancement", "3")},
     "Legendary Drysvayla's Axe": {"Dragon's Edge 7": ("Dragon's Edge", "Enhancement", "7")},
     "Epic Riftmaker": {"Melee Power +6": ("Melee Power", "Enhancement", "6")},
