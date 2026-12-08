@@ -6299,6 +6299,94 @@
       "tooltips": {
         "Sun Burst": "Any critical hit deals 6d6 Light damage and blinds the target. Oozes and Undead take 12d6 Light damage. A DC22 Reflex save halves damage and negates blindness."
       }
+    },
+    "Lightning Coil": {
+      "name": "Lightning Coil",
+      "url": "/page/Item:Lightning_Coil",
+      "ml": 28,
+      "revision": 722368,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "wiki_type": "Light Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.60[1d6+3]+15 Bludgeon, Magic",
+      "prefix": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Static Attraction"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage rolls.",
+        "Static Attraction": "While held in the main hand, gains one charge every five seconds, maximum three. Provides +10 Exceptional Electric Spell Power and +5% Exceptional Electric Spell Lore. Casting an Electric spell consumes all stacks."
+      }
+    },
+    "Mori's Focus": {
+      "name": "Mori's Focus",
+      "url": "/page/Item:Mori%27s_Focus",
+      "ml": 29,
+      "revision": 633536,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "wiki_type": "Light Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.80[1d6+3]+15 Bludgeon, Magic",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Acid Vulnerability",
+        "Soul Tear"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage rolls.",
+        "Soul Tear": "This weapon reduces foes’ Physical Resistance Rating and Healing Amplification."
+      }
+    },
+    "The Butcher's Tongue": {
+      "name": "The Butcher's Tongue",
+      "url": "/page/Item:The_Butcher%27s_Tongue",
+      "ml": 35,
+      "revision": 714117,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "wiki_type": "Light Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "6[1d6+3]+16 Pierce, Bludgeon, Magic",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Vacuum"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
+      }
     }
   }
 }

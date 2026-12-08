@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 217 and owners.keys() == records.keys()
+    assert len(records) == 220 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 415
+    assert count == 420
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3551,3 +3551,19 @@ def test_heavy_mace_critical_effects_reject_unprinted_qualifiers():
         row = effects.armor_effect_hosts()[name]
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, tooltips={label: unsupported}), HM.load()["records"][name])
+
+
+def test_light_mace_presence_effects_reject_unverified_amounts():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, effect, unsupported in (
+        ("Lightning Coil", "Static Attraction", "+10 Electric Spell Power per charge."),
+        ("Mori's Focus", "Soul Tear", "On hit, reduces PRR by 10."),
+        ("The Butcher's Tongue", "Legendary Vacuum", "Applies five stacks."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        meta = HM.load()["records"][name]
+        assert effects.restore(owners[name], row, meta)[-1] == dict(name=effect, type="Bool", value=1)
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], effect: unsupported}), meta)

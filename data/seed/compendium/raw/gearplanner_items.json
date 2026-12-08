@@ -59397,25 +59397,15 @@
         "affix_carrier_source": "partial:category:item:passive:5746a93bfcfada685ed8dcbabafa70ac5f72250200e3d9f70c601eb2a9c80806"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Static Attraction",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lightning Coil",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:11aa633b0c6aae9487551721e8ab7bf4f164ba8ed4521a0ed7e56a2c8b66f40d"
+        "affix_carrier_source": "partial:item:passive:11aa633b0c6aae9487551721e8ab7bf4f164ba8ed4521a0ed7e56a2c8b66f40d",
+        "armor_effect_source": "d6a97b5de18c567b5bda91edc9b6655435caf0d36a9e873c4ef552029a597ebb"
     },
     {
         "affixes": [],
@@ -62999,24 +62989,14 @@
         "affix_carrier_source": "numeric:204c40bd7679d4fb020c1d392614172acb1584ff134e9ac81b4e6a47c0094391"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Soul Tear",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Mori's Focus",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:6eb717003868f5b55293aed394862490f22cafb6358cb5d37f80f7625321127d"
+        "affix_carrier_source": "partial:item:passive:6eb717003868f5b55293aed394862490f22cafb6358cb5d37f80f7625321127d",
+        "armor_effect_source": "ed7f4211ee8bf4f38d2d1d78be69dec90aa473633b60e1d64459ecee65f37f89"
     },
     {
         "affixes": [
@@ -82339,20 +82319,15 @@
         "armor_effect_source": "2b88087dacea7d6cf0bf9a60c7ea41f158c48db263a1ddd284918859bc3c6df4"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Butcher's Tongue",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:a217da42baf6beb60f26f9528f2bc6ef8c557a8160f710a30e680e330f8db897"
+        "affix_carrier_source": "partial:item:first:a217da42baf6beb60f26f9528f2bc6ef8c557a8160f710a30e680e330f8db897",
+        "armor_effect_source": "1f734a78792b0ba929e8b6234bacfbd729f8468c1b684fc6d284da00220be83e"
     },
     {
         "affixes": [],

@@ -192,6 +192,15 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Lightning Coil": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Static Attraction": ("Static Attraction", "Bool", 1),
+    },
+    "Mori's Focus": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Soul Tear": ("Soul Tear", "Bool", 1),
+    },
+    "The Butcher's Tongue": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},
     "Hellstroke Heavy Mace": {"Maiming 6": ("Maiming", "Bool", 1)},
     "Legendary Beacon of Night": {"Sovereign Disruption": ("Sovereign Disruption", "Bool", 1)},
     "Phosphor": {"Sun Burst": ("Sun Burst", "Bool", 1)},
