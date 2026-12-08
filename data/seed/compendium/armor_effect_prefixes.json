@@ -1816,6 +1816,145 @@
       "tooltip_scope": {
         "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
       }
+    },
+    "Docent of Insight": {
+      "name": "Docent of Insight",
+      "url": "/page/Item:Docent_of_Insight",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 14,
+      "revision": 629554,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Insightful Intelligence +2",
+        "Quality Armor Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Armor Bonus +2": "+2 armor bonus to AC."
+      }
+    },
+    "Epic Docent of Insight": {
+      "name": "Epic Docent of Insight",
+      "url": "/page/Item:Epic_Docent_of_Insight",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 28,
+      "revision": 629993,
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Insightful Intelligence +4",
+        "Quality Armor Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Armor Bonus +4": "+4 armor bonus to AC."
+      }
+    },
+    "Emissary's Stone": {
+      "name": "Emissary's Stone",
+      "url": "/page/Item:Emissary%27s_Stone",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 10,
+      "revision": 652062,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Physical Sheltering +14",
+        "Insightful Magical Sheltering +6",
+        "Quality Stunning +1"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Stunning +1": "+1 Quality bonus to the DC of Stunning Blow and Stunning Fist attempts."
+      }
+    },
+    "Legendary Emissary's Stone": {
+      "name": "Legendary Emissary's Stone",
+      "url": "/page/Item:Legendary_Emissary%27s_Stone",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 28,
+      "revision": 652063,
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Physical Sheltering +33",
+        "Insightful Magical Sheltering +16",
+        "Quality Stunning +3"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Quality Stunning +3": "+3 Quality bonus to the DC of Stunning Blow and Stunning Fist attempts."
+      }
+    },
+    "+1 Starter Docent": {
+      "name": "+1 Starter Docent",
+      "url": "/page/Item:%2B1_Starter_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 691571,
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Starter": "Starter equipment cannot be traded, sold, crafted, or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Initiate's Docent": {
+      "name": "Initiate's Docent",
+      "url": "/page/Item:Initiate%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 1,
+      "revision": 631557,
+      "prefix": [
+        "Repair +3",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Starter": "Starter equipment cannot be traded, sold, crafted, or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
     }
   }
 }

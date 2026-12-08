@@ -31,17 +31,13 @@
         "affix_carrier_source": "partial:category:0:0:a42f76c09a8a71842d5aedbec44b48c51cfd1f20b0142db8d1d5f70537a156fd"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4bdcd9374d61282e2d82eab0e3ee5505b138bb974a1bde004a9990e11b63dcff"
+        "url_source": "wiki_receipt_path:4bdcd9374d61282e2d82eab0e3ee5505b138bb974a1bde004a9990e11b63dcff",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "0318ee0a52406fecfda518f37bba424e096624ef0300a56ec03fa4644398ffce"
     },
     {
         "affixes": [
@@ -16235,20 +16231,15 @@
         "armor_effect_source": "c190144f8aac2e0d598118a2decd8223d0bafe3470f56cd9486ced6acfac4da3"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Quality",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Insight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d56d64733bff6620e0a9dbdf9d9da88b42714d3bb3b0e4e650b5c5b66da76f5c",
-        "affix_carrier_source": "partial:category:item:passive:935ab163892fa67d8ca1836ff191b7a41b603c8d3d7ef9e8be2458b63c033f3a"
+        "affix_carrier_source": "partial:category:item:passive:935ab163892fa67d8ca1836ff191b7a41b603c8d3d7ef9e8be2458b63c033f3a",
+        "armor_effect_source": "90636b401ea52a3c550b80dad68f1549d3ee45a0ec33b5b28779915fa3206637"
     },
     {
         "affixes": [],
@@ -19781,20 +19772,15 @@
         "url_source": "wiki_receipt_path:aeec2bc3e818ca3e5ff7ffe410d7407aeedb3a50d823314682a14706a425fe89"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Emissary's Stone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:27b65a2d9823e4ca33d457f9cc04848f728fdb3e4aab2632e75e67ff16204617",
-        "affix_carrier_source": "partial:category:item:passive:2115eac9ec77ac0b2b37d35754b3d38f3977ad34533c149191a3c9bf81f49385"
+        "affix_carrier_source": "partial:category:item:passive:2115eac9ec77ac0b2b37d35754b3d38f3977ad34533c149191a3c9bf81f49385",
+        "armor_effect_source": "1913051ea22de276488a0c7977a8e61968d4f7471354112e254ece414c5ed92d"
     },
     {
         "affixes": [
@@ -21799,20 +21785,15 @@
         "armor_effect_source": "d2bbf955167e1098f8933ceaf7f0b4f79a3c02a550e0dfcaaca133c9b7fee14c"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Quality",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Insight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f39e3f6983f7e6cfdf1a660d1f8ae6651eab23aa88e866cea0e6d962137ea583",
-        "affix_carrier_source": "partial:category:item:passive:f3a5d4ba90d92d87714de905a43921fda9752c14131cb7e095adf4f000d46819"
+        "affix_carrier_source": "partial:category:item:passive:f3a5d4ba90d92d87714de905a43921fda9752c14131cb7e095adf4f000d46819",
+        "armor_effect_source": "858b04166abd492c35db3c6e5af22a0733812bd2422b56f65a4c9ed7729cd97c"
     },
     {
         "affixes": [
@@ -36607,18 +36588,13 @@
         "affix_carrier_source": "numeric:1cbd750b3371bfb8556192c730a2591bb113ee870609fa0f8584e9238ca5a3c7"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Initiate's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:db612341aa7320db93db20ec9bd762add0c4acd81b8e049fc5c1a7df4f1584d0",
-        "affix_carrier_source": "partial:item:passive:790c623db781d2f0559ea2dbb5cb5ce25ca47153b7787781a9ae870bc34a5e58"
+        "affix_carrier_source": "partial:item:passive:790c623db781d2f0559ea2dbb5cb5ce25ca47153b7787781a9ae870bc34a5e58",
+        "armor_effect_source": "e1fc529f3509aafe455e4689b51fe0d94232a92531ecf359f6f96bb2dc06ccc4"
     },
     {
         "affixes": [],
@@ -46048,20 +46024,15 @@
         "affix_carrier_source": "numeric:6badedfd04c8e055bb37a348c51adf7edbb918f54a684b2c023e859dbcd0651d"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Emissary's Stone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7b3a2da3c4e03752d30f4da4e8f42ae91716563fc69e0fc4b92e9c9327c4c89a",
-        "affix_carrier_source": "partial:category:item:passive:7de4cda14e07522727f20a7e3e65fe807257d98c87807edbbd3b6601d64a2c38"
+        "affix_carrier_source": "partial:category:item:passive:7de4cda14e07522727f20a7e3e65fe807257d98c87807edbbd3b6601d64a2c38",
+        "armor_effect_source": "fde367f791e417f43daa29f3e3f76c883e7dedcb2fef55200623bd8ce351cbed"
     },
     {
         "affixes": [

@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2426
+    assert sum(len(r["affixes"]) for r in rows) == 2420
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2489,7 +2489,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 77 and owners.keys() == records.keys()
+    assert len(records) == 83 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2504,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 94
+    assert count == 100
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2701,3 +2701,25 @@ def test_construct_fortification_docents_pin_scope_race_and_printed_position():
                         dict(row, tooltip_scope={label: "10% Enhancement Fortification"})):
             with TestCase().assertRaises(ValueError):
                 effects.restore(raw[name], changed, meta[name])
+
+
+def test_docent_quality_grants_and_literal_starter_level():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    from src.wiki_affix_carriers import _ITEM_PREFIXES
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name in ("Docent of Insight", "Epic Docent of Insight", "Emissary's Stone",
+                 "Legendary Emissary's Stone", "+1 Starter Docent", "Initiate's Docent"):
+        row = rows[name]
+        label = row["prefix"][-1]
+        if label == "Starter":
+            assert row["printed_minimum_level"] == "None" and row["ml"] == 1
+            assert effects.printed_grants(label) == [("Starter", "Bool", 1)]
+            changed = dict(row, printed_minimum_level="1")
+        else:
+            assert effects.printed_grants(label) == [_ITEM_PREFIXES[name, row["revision"]][label]]
+            changed = dict(row, tooltip_scope={label: "untyped"})
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], changed, meta[name])

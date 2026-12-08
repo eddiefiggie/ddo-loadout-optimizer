@@ -27,6 +27,8 @@ def printed_grants(label):
                                    or (bypass == "-" and amount in {"5", "15"})):
             return [("DR", bypass, amount)]
     for prefix, name, bonus in (
+        ("Quality Armor Bonus +", "Armor Class", "Quality"),
+        ("Quality Stunning +", "Stunning", "Quality"),
         ("Attack Bonus +", "Accuracy", "Competence"),
         ("Accuracy +", "Accuracy", "Competence"),
         ("Rough Hide +", "Armor Class", "Primal Natural"),
