@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2380
+    assert sum(len(r["affixes"]) for r in rows) == 2371
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 109 and owners.keys() == records.keys()
+    assert len(records) == 112 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 140
+    assert count == 149
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2879,3 +2879,31 @@ def test_activated_belt_spell_power_and_wizardry_use_distinct_units():
             effects.restore(raw[name], dict(row, wizardry_revision=0), meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(raw[name], dict(row, prefix=[activation, "Wizardry X"]), meta[name])
+
+
+def test_brawns_spirits_curses_remain_two_distinct_passive_flags():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    activations = json.loads(effects.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
+    meta = HM.load()["records"]
+    for name, caster_level, charges in (
+        ("Brawn's Spirits", 5, 3), ("Epic Brawn's Spirits", 15, 5), ("Legendary Brawn's Spirits", 15, 5),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        prefix = activations[name]["lines"]
+        foolishness, dullness = "Curse of Foolishness", "Curse of Dullness"
+        assert row["prefix"] == [*prefix, foolishness, dullness]
+        assert row["positions"] == [[0, 0], [len(prefix), 1], [len(prefix) + 1, 2]]
+        tips = row["tooltips"]
+        assert tips[prefix[0]] == f"Caster level: {caster_level}, Charges: {charges} ({charges}/day)."
+        assert "Passive -1 Penalty to Wisdom." in tips[foolishness]
+        assert "Passive -1 Penalty to Intelligence." in tips[dullness]
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name=flag, type="Bool", value=1) for flag in ("Rage clicky", foolishness, dullness)
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={**tips, foolishness: tips[dullness]}), meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, prefix=[*prefix, dullness, foolishness]), meta[name])

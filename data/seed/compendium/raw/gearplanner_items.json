@@ -6973,29 +6973,14 @@
         "affix_carrier_source": "numeric:7a5e0d3d2deb3c1c0b05a70a280e0b6690fcb1a0abb4befa1870b54acaf933d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Brawn's Spirits",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e",
-        "affix_carrier_source": "partial:item:activated:c8573c1ec81884888e9c6b367759230ede4b78feeeca9edc7269b395259d0a3c"
+        "affix_carrier_source": "partial:item:activated:c8573c1ec81884888e9c6b367759230ede4b78feeeca9edc7269b395259d0a3c",
+        "armor_effect_source": "2c1866bc2500577c49b5357a7d1fff1f2357ca65a4b87d2038839963a34a5073"
     },
     {
         "affixes": [],
@@ -20590,28 +20575,13 @@
         "affix_carrier_source": "numeric:293245793cde12e1a833fa1e317fcad1da6e9a760b8f21c3afb0126968dda383"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:790aec51c27691f7e4a2e4b1fb104b5096c1ffbd53b4604085c325017a9f4506",
-        "affix_carrier_source": "partial:item:activated:cba477b3bb86dd58c41cc59fb7fd5f3513ed7a8bce9a393e7a7294a0be7405ba"
+        "affix_carrier_source": "partial:item:activated:cba477b3bb86dd58c41cc59fb7fd5f3513ed7a8bce9a393e7a7294a0be7405ba",
+        "armor_effect_source": "008d50534b04131e562e3d54c7daaea047edc17e63562c1db774c1b56e427791"
     },
     {
         "affixes": [],
@@ -40568,28 +40538,13 @@
         "affix_carrier_source": "numeric:3754f7868f89c01b91910b085c42cfe951c58692567cb816b61d197b6750e211"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ce7d3a274d64823735a86cd588a0ed6913b1fb934aa643a74644e32070214047",
-        "affix_carrier_source": "partial:item:activated:c27296f025595a25a9ce4806c8836689f779c3c1b65674fff62e4df1f1d764db"
+        "affix_carrier_source": "partial:item:activated:c27296f025595a25a9ce4806c8836689f779c3c1b65674fff62e4df1f1d764db",
+        "armor_effect_source": "b72ef531b7a4be1639b7e0c08790b2447205203c6f0163d7e1aeb3dce4ae42d2"
     },
     {
         "affixes": [],

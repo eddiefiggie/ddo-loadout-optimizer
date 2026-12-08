@@ -37,6 +37,10 @@ def printed_grants(label):
         return [(belt_spell + " clicky", "Bool", 1)]
     if label == "Wizardry VI":
         return [("Wizardry", "Enhancement", "6")]
+    if label in {"Rage — 5 Charges", "Rage — 5 Charges (Recharged/Day:5)"}:
+        return [("Rage clicky", "Bool", 1)]
+    if label in {"Curse of Foolishness", "Curse of Dullness"}:
+        return [(label, "Bool", 1)]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):

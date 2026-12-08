@@ -2608,6 +2608,118 @@
       },
       "wiki_type": "Clothing/Helm",
       "required_race": null
+    },
+    "Brawn's Spirits": {
+      "name": "Brawn's Spirits",
+      "url": "/page/Item:Brawn%27s_Spirits",
+      "ml": 4,
+      "revision": 628763,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 3 Charges",
+        "Intimidate +6",
+        "Incite +38",
+        "Curse of Foolishness",
+        "Curse of Dullness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Rage — 3 Charges": "Caster level: 5, Charges: 3 (3/day).",
+        "Curse of Foolishness": "Curse of Foolishness: Passive -1 Penalty to Wisdom. (The minimum level required to equip this item is lower than normal due to this curse.)",
+        "Curse of Dullness": "Curse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Epic Brawn's Spirits": {
+      "name": "Epic Brawn's Spirits",
+      "url": "/page/Item:Epic_Brawn%27s_Spirits",
+      "ml": 20,
+      "revision": 629876,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 5 Charges",
+        "Intimidate +17",
+        "Incite +91",
+        "Insightful Strength +4",
+        "Insightful Constitution +4",
+        "Curse of Foolishness",
+        "Curse of Dullness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Rage — 5 Charges": "Caster level: 15, Charges: 5 (5/day).",
+        "Curse of Foolishness": "Curse of Foolishness: Passive -1 Penalty to Wisdom. (The minimum level required to equip this item is lower than normal due to this curse.)",
+        "Curse of Dullness": "Curse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Legendary Brawn's Spirits": {
+      "name": "Legendary Brawn's Spirits",
+      "url": "/page/Item:Legendary_Brawn%27s_Spirits",
+      "ml": 30,
+      "revision": 631885,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 5 Charges (Recharged/Day:5)",
+        "Intimidate +20",
+        "Incite +124",
+        "Insightful Strength +6",
+        "Insightful Constitution +6",
+        "Curse of Foolishness",
+        "Curse of Dullness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Rage — 5 Charges (Recharged/Day:5)": "Caster level: 15, Charges: 5 (5/day).",
+        "Curse of Foolishness": "Curse of Foolishness: Passive -1 Penalty to Wisdom. (The minimum level required to equip this item is lower than normal due to this curse.)",
+        "Curse of Dullness": "Curse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
     }
   }
 }
