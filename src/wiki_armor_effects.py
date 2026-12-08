@@ -192,6 +192,19 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Ratkiller (legacy) (level 4)": {
+        "+1 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+1"),
+        "Stunning +2": ("Stunning", "Enhancement", "2"),
+        "Lesser Animal Bane": ("Lesser Animal Bane", "Bool", 1),
+    },
+    "Ratkiller (legacy) (level 8)": {
+        "+2 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+2"),
+        "Stunning +4": ("Stunning", "Enhancement", "4"),
+        "Animal Bane": ("Animal Bane", "Bool", 1),
+    },
+    "Legendary Hammer of Life": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+    },
     "Giant's Fist (level 26)": {"Impact": ("Impact", "Bool", 1)},
     "Giant's Fist (level 27)": {"Impact": ("Impact", "Bool", 1)},
     "Giant's Fist (level 28)": {"Impact": ("Impact", "Bool", 1)},

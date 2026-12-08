@@ -5538,6 +5538,114 @@
       "tooltips": {
         "Impact": "Doubles the base threat range of this weapon. Does not stack with Improved Critical. Vorpal strikes by this weapon bypass all Fortification."
       }
+    },
+    "Ratkiller (legacy) (level 4)": {
+      "name": "Ratkiller (legacy) (level 4)",
+      "url": "/page/Item:Ratkiller_(legacy)_(level_4)",
+      "ml": 4,
+      "revision": 634128,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "wiki_type": "Maul/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "[1d10]+1 Bludgeon, Magic",
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+1 Enhancement Bonus",
+        "Stunning +2",
+        "Lesser Animal Bane"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+1 Enhancement Bonus": "+1 Enhancement to attack and damage rolls.",
+        "Stunning +2": "+2 Enhancement to the DC of Stunning Blow and Stunning Fist.",
+        "Lesser Animal Bane": "Against Animals only: +1 effective enhancement above normal and 1–6 extra damage."
+      },
+      "upgrades": {
+        "Tier 2": "Enhancement +1 to +2",
+        "Tier 3": "Stunning +2 to +4"
+      }
+    },
+    "Ratkiller (legacy) (level 8)": {
+      "name": "Ratkiller (legacy) (level 8)",
+      "url": "/page/Item:Ratkiller_(legacy)_(level_8)",
+      "ml": 8,
+      "revision": 634129,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "wiki_type": "Maul/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "1.25[1d10]+2 Bludgeon, Magic",
+      "prefix": [
+        "Upgradeable Item (Tier 1)",
+        "+2 Enhancement Bonus",
+        "Stunning +4",
+        "Animal Bane"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+2 Enhancement Bonus": "+2 Enhancement to attack and damage rolls.",
+        "Stunning +4": "+4 Enhancement to the DC of Stunning Blow and Stunning Fist.",
+        "Animal Bane": "Against Animals only: +2 effective enhancement above normal and 2–12 extra damage."
+      },
+      "upgrades": {
+        "Tier 2": "Enhancement +2 to +3",
+        "Tier 3": "Stunning +4 to +6"
+      }
+    },
+    "Legendary Hammer of Life": {
+      "name": "Legendary Hammer of Life",
+      "url": "/page/Item:Legendary_Hammer_of_Life",
+      "ml": 30,
+      "revision": 632426,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "wiki_type": "Maul/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "5[1d10+6]+15 Bludgeon, Good, Magic",
+      "prefix": [
+        "Heal, Mass",
+        "+15 Enhancement Bonus"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage rolls.",
+        "Heal, Mass": "Caster level 17, three charges, one charge recharged daily."
+      }
     }
   }
 }

@@ -48654,11 +48654,6 @@
                 "name": "Heal, Mass clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Hammer of Life",
@@ -48667,7 +48662,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "fc3a546d6329832061b42d74083c81b7d9114e3ac9b682850f7406675f81a2a5"
+        "occurrence_source": "fc3a546d6329832061b42d74083c81b7d9114e3ac9b682850f7406675f81a2a5",
+        "armor_effect_source": "e70a441455ff541f8b6f3c279896cea5b7311461a29060f28619f320db5950a7"
     },
     {
         "affixes": [],
@@ -69566,50 +69562,22 @@
         "affix_carrier_source": "partial:item:passive:3b4d0ae7aed4a15cf8e5fbc40adc6d82f4e843a0220474b10df3f16c782e6df5"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Lesser Animal Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a46c450765840ed5379217e7748f5be73dadb8f450e03d733f698a40f7b73969"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e4f90e370e2d294e7d6b9d5e0fdc5520aaefb49e649faba845c86d48a7280305"
     },
     {
         "affixes": [],

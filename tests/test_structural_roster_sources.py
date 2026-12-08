@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 192 and owners.keys() == records.keys()
+    assert len(records) == 195 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 377
+    assert count == 384
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3438,3 +3438,16 @@ def test_giants_fist_impact_leaves_untyped_tactical_claims_in_residual():
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, tooltips={"Impact": "Stacks with Improved Critical."}),
                             HM.load()["records"][name])
+
+
+def test_ratkiller_base_grants_and_hammer_charges_stay_separate():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for level in (4, 8):
+        name = f"Ratkiller (legacy) (level {level})"
+        row = effects.armor_effect_hosts()[name]
+        assert row["positions"] == [[1, 0], [2, 1], [3, 2]]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, upgrades={}), HM.load()["records"][name])
+    assert owners["Legendary Hammer of Life"]["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
