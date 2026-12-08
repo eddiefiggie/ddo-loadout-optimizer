@@ -30,7 +30,7 @@ def printed_grants(label):
         return [("Armor Class", "Deflection", "2")]
     if label == "Shadow Walk — 1 Charges (Recharged/Day:1)":
         return [("Shadow Walk clicky", "Bool", 1)]
-    if label in {"Resistance +5", "Resistance +6"}:
+    if label in {"Resistance +5", "Resistance +6", "Resistance +8", "Resistance +9"}:
         return [("Resistance", "Resistance", label.removeprefix("Resistance +"))]
     belt_spell = label.removesuffix(" — 3 Charges (Recharged/Day: 3)")
     if belt_spell != label and belt_spell in {"Greater Ardor", "Greater Inferno", "Greater Freeze", "Greater Erosion"}:

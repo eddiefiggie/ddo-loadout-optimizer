@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2386
+    assert sum(len(r["affixes"]) for r in rows) == 2380
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 106 and owners.keys() == records.keys()
+    assert len(records) == 109 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 134
+    assert count == 140
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2829,14 +2829,17 @@ def test_jewelry_activation_and_passive_grants_preserve_separate_scopes():
             effects.restore(raw[name], dict(row, tooltips={**row["tooltips"], target: "While active"}), meta[name])
 
 
-def test_heroic_shades_hood_keeps_elemental_choice_out_of_fixed_grants():
+def test_shades_hood_keeps_elemental_choice_out_of_fixed_grants():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
 
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     meta = HM.load()["records"]
     activation = "Shadow Walk — 1 Charges (Recharged/Day:1)"
-    for ml, revision, value in ((14, 649461, 5), (15, 649469, 6), (16, 649463, 6)):
+    for ml, revision, value, elemental_choice in (
+        (14, 649461, 5, 25), (15, 649469, 6, 25), (16, 649463, 6, 30),
+        (25, 649466, 8, 40), (26, 649471, 9, 40), (27, 649472, 9, 45),
+    ):
         name = f"Shade's Hood (level {ml})"
         row = effects.armor_effect_hosts()[name]
         save = f"Resistance +{value}"
@@ -2849,7 +2852,7 @@ def test_heroic_shades_hood_keeps_elemental_choice_out_of_fixed_grants():
             dict(name="Resistance", type="Resistance", value=str(value)),
         ]
         with TestCase().assertRaises(ValueError):
-            effects.restore(raw[name], dict(row, prefix=[activation, "Acid Resistance +25"]), meta[name])
+            effects.restore(raw[name], dict(row, prefix=[activation, f"Acid Resistance +{elemental_choice}"]), meta[name])
 
 
 def test_activated_belt_spell_power_and_wizardry_use_distinct_units():

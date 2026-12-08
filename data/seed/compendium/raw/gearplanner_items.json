@@ -75154,67 +75154,40 @@
         "armor_effect_source": "fb9ca0008bccaf94963b820fbef387eabf8393d56ecb8c60153d65454b5bf4ff"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f5e55eb73b0520674bfa05083c903713ef7b84aae1a62b6361deab074f3109dc",
-        "ordered_roll_source": "ceba5430742bf546d5215f61a1a29edea91d2902372e61c1954c8b9bc4a10559"
+        "ordered_roll_source": "ceba5430742bf546d5215f61a1a29edea91d2902372e61c1954c8b9bc4a10559",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "231d516f951a053e7cdb496141f53f82f4f6fb15b9658a47632b07f5295137e6"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2cd7b82677ef7ea8e9c5e92620ad00662dbbd0564a7ed223b026326e48b9513b",
-        "ordered_roll_source": "3cffa7241ede8ef1058af015530c3c3de5b83491a072d8a3c5f2198088e1f0cd"
+        "ordered_roll_source": "3cffa7241ede8ef1058af015530c3c3de5b83491a072d8a3c5f2198088e1f0cd",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "afc1d104d4206a4c0ca957dee160b2484bd11f86f282720aed96a6b3aa0bf56a"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9d873ee4ce4636de6e3b8b6e4e57aaff48780c62c52a72297ba8e66a3bbb53b7",
-        "ordered_roll_source": "d99a1c3baab9f304dfe6fcfd5e1ccc75515d1571b1fffaae8071c44fb321d946"
+        "ordered_roll_source": "d99a1c3baab9f304dfe6fcfd5e1ccc75515d1571b1fffaae8071c44fb321d946",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "83a53300c6e58d299ff4dc8e25e184eaac062276ac9811126a55d24fac079eab"
     },
     {
         "affixes": [],
