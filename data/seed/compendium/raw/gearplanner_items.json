@@ -60552,94 +60552,64 @@
         "affix_carrier_source": "numeric:c7b73f6be34156fa36b2999fb406f488f31924a9165e2d74fb85a9ea5d6b432e"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:98fbe99378c5cb0fa00d537989ffbd2b70288ef63ab8b5174d6fd91896ce609c",
-        "affix_carrier_source": "partial:category:item:passive:507b1361633c7947d5db726da4634f8544159791e622df54eec545ab6f4a1d23"
+        "affix_carrier_source": "partial:category:item:passive:507b1361633c7947d5db726da4634f8544159791e622df54eec545ab6f4a1d23",
+        "armor_effect_source": "5131b37c31bdaac62fec96de56fc5fe369cbf3a69f53e83bf299b2d46e3a8300"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7a10a845c4229778e9198fd53ad55bc27e399a2c59ad013fae3078b8c4ba3698",
-        "affix_carrier_source": "partial:category:item:passive:0a99317b9624815a5423a4ec13f05db59ea06b85feb414ba5a4fdf11b36ad4ba"
+        "affix_carrier_source": "partial:category:item:passive:0a99317b9624815a5423a4ec13f05db59ea06b85feb414ba5a4fdf11b36ad4ba",
+        "armor_effect_source": "e47a21555a6e91c1076be19b48208e5b66f4f017822b66bf0f6e20cc0afd5124"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:81c6aa835c3562673cd282c25b44f48cb0dc1962d485d76ab439bacf1148e813",
-        "affix_carrier_source": "partial:category:item:passive:e0d113af47297884f2ba7da2e0c9d51a0b1b0d96109660d381936df7dd21d4e3"
+        "affix_carrier_source": "partial:category:item:passive:e0d113af47297884f2ba7da2e0c9d51a0b1b0d96109660d381936df7dd21d4e3",
+        "armor_effect_source": "142c80f9859c1ef8d65b4d9f16d88a6c49779e438861ffaf852b86810ab9af0f"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 22)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1435ea54c4c54712dc9c66e0f60f25a8b39a43601aba5d14e017c1bee6133343",
-        "affix_carrier_source": "partial:category:item:passive:4b7384c046fc32f856d552a3db934b1f22ea1f6710ef9934e303337ed4e35196"
+        "affix_carrier_source": "partial:category:item:passive:4b7384c046fc32f856d552a3db934b1f22ea1f6710ef9934e303337ed4e35196",
+        "armor_effect_source": "f770873d36442667359aad00400eed36b6263bd1e1399279566778eb9589f839"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f3a775e8d7a2d22a9e4eb6cc0ac6fe631511b2ece3f5639be0aabb6fae8fd283",
-        "affix_carrier_source": "partial:category:item:passive:4dcf50f873f0c3a055426f387c368b7e67e6f2d11f9a34b0ab2b624e67bd18b4"
+        "affix_carrier_source": "partial:category:item:passive:4dcf50f873f0c3a055426f387c368b7e67e6f2d11f9a34b0ab2b624e67bd18b4",
+        "armor_effect_source": "96dcd9e98f5a7bc054e0731cc514a621f5119031d76278788af0c7b8d7b3ed8b"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Livewood Core (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:efd145fcd1a7513183c31b724ecc6fcb927de294bd832ef3c2767c05caa67b45",
-        "affix_carrier_source": "partial:category:item:passive:a2a1079633b4680558fcaf7d3df1d20e9861df4d6f43e80b835d380421f8e13d"
+        "affix_carrier_source": "partial:category:item:passive:a2a1079633b4680558fcaf7d3df1d20e9861df4d6f43e80b835d380421f8e13d",
+        "armor_effect_source": "bf9a80701b345c4c3c2343915b7213b1ca767f84020d0bc7b8d1f7431640853e"
     },
     {
         "affixes": [],

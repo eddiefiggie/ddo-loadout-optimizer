@@ -1487,6 +1487,156 @@
       "tooltips": {
         "DR 30/Chaotic": "Damage Reduction 30/Chaotic: Reduces physical damage by 30, except from Chaotic attacks."
       }
+    },
+    "Livewood Core (level 15)": {
+      "name": "Livewood Core (level 15)",
+      "url": "/page/Item:Livewood_Core_(level_15)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 15,
+      "revision": 653714,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +3": "Rough Hide +3: This item fuses with your body and toughens your skin, providing a +3 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 16)": {
+      "name": "Livewood Core (level 16)",
+      "url": "/page/Item:Livewood_Core_(level_16)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 653715,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +3",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +3": "Rough Hide +3: This item fuses with your body and toughens your skin, providing a +3 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 17)": {
+      "name": "Livewood Core (level 17)",
+      "url": "/page/Item:Livewood_Core_(level_17)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 17,
+      "revision": 653716,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Rough Hide +4",
+        "Fortification +100%",
+        "Exceptional Fortification (+25%)",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +4": "Rough Hide +4: This item fuses with your body and toughens your skin, providing a +4 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 22)": {
+      "name": "Livewood Core (level 22)",
+      "url": "/page/Item:Livewood_Core_(level_22)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 22,
+      "revision": 653717,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +4",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +2",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +4": "Rough Hide +4: This item fuses with your body and toughens your skin, providing a +4 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 23)": {
+      "name": "Livewood Core (level 23)",
+      "url": "/page/Item:Livewood_Core_(level_23)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 23,
+      "revision": 653719,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +5",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +3",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +5": "Rough Hide +5: This item fuses with your body and toughens your skin, providing a +5 Primal bonus to your natural armor."
+      }
+    },
+    "Livewood Core (level 24)": {
+      "name": "Livewood Core (level 24)",
+      "url": "/page/Item:Livewood_Core_(level_24)",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 24,
+      "revision": 653718,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +6",
+        "Exceptional Fortification (+50%)",
+        "Insightful Wisdom +3",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +6": "Rough Hide +6: This item fuses with your body and toughens your skin, providing a +6 Primal bonus to your natural armor."
+      }
     }
   }
 }
