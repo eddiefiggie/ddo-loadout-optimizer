@@ -332,7 +332,7 @@ def label_problems(shard: dict) -> list:
     CONTAINED the key, and so filed `Repair` under 'Repair Amplification' and
     `Armor Class` under an armor's '+1 Enhancement Bonus'. A tooltip is evidence
     only for the enchantment it names; a label that differs for a real reason
-    (`Turn Undead` engraved as 'Hallowed') says so, and one that differs by
+    (including carrier-specific evidence) says so, and one that differs by
     accident cannot reach the shard again."""
     out = []
     for name, e in sorted(((shard or {}).get("harvested") or {}).items()):

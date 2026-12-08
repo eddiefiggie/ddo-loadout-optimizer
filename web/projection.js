@@ -115,6 +115,20 @@
     return "Requires 15 or more bonus effective Bard levels. Totals exclude the conditional +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore.";
   }
 
+  // #1267: the item pages (revisions 682160 and 682161) identify Sacred as
+  // effective turning level. Other carriers of the saved Turn Undead key need
+  // their own evidence before this label can be applied to them.
+  const sacredGloveLevels = new Map([
+    ["The Dark Six-Fingered Glove", 9],
+    ["Legendary The Dark Six-Fingered Glove", 14],
+  ]);
+  function sacredGloveLabel(item, affix) {
+    const level = sacredGloveLevels.get(item.variant_id);
+    if (!level || item.source_item !== item.variant_id || affixOwnName(affix) !== "Turn Undead"
+        || (affix.type || affix.bonus_type) !== "Enhancement" || Number(affix.value) !== level) return "";
+    return `Sacred: +${level} Enhancement to effective turning level for Turn Undead users`;
+  }
+
   function displayedItemAffixes(v) {
     const affixes = v.affixes || [];
     if (!v.upgrade_tiers) return affixes;
@@ -3895,7 +3909,7 @@
     // model.js; re-exported so exporters can recognize the sentinel row)
     utilityLine, utilityPriceLine, utilityUnsecuredLines, UTILITY_SENTINEL: UTILITY_NAME,
     // pure primitives (results.js binds these; single definition, no drift)
-    carrierPresenceNote, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
+    carrierPresenceNote, sacredGloveLabel, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
     attributionByTarget, whyThis, itemContributions, saturatedStats, saturationLineFor,
     // #449 (U2) — the achieved/ceiling fraction: numbers, state and wording from
     // one place, plus the once-per-document full statement.

@@ -659,11 +659,11 @@ function chipQualifiers(contrib) {
  *  axis is what made the card unreadable in the first place. */
 function statChipRow(entries, cover, idx, ranked) {
   const rows = entries.map((e) => ({
-    a: e.affix, source: e.source || null,
+    a: e.affix, source: e.source || null, displayLabel: e.displayLabel,
     cls: affixChipClass(e.affix, cover, idx.keys, ranked),
   }));
   let seen = 0;
-  return rows.map(({ a, cls, source }) => {
+  return rows.map(({ a, cls, source, displayLabel }) => {
     // #469 — the cap still bounds INCIDENTAL chips only, and `ranked` is not
     // incidental: a stat the player named is never the thing collapsed away.
     const over = cls === "incidental" && ++seen > INCIDENTAL_CHIP_CAP;
@@ -689,7 +689,7 @@ function statChipRow(entries, cover, idx, ranked) {
     const where = source || "item";
     const note = Proj.carrierPresenceNote(a);
     return stackLine(cls, where,
-      `${esc(affixLabel(a, { mark: false }))}${chipQualifiers(contrib)}${note ? ` <small class="muted">${esc(note)}</small>` : ""}`,
+      `${esc(displayLabel || affixLabel(a, { mark: false }))}${chipQualifiers(contrib)}${note ? ` <small class="muted">${esc(note)}</small>` : ""}`,
       // A row's appearance must not depend on how high its stat sits (#487)
       // in the list. The #1 priority used to take a glow (and, before that, a
       // hue) on its marker.
@@ -859,7 +859,7 @@ function statChipEntries(v, idx2, maps, contribIdx, craftStated) {
     // craft bundle.
     const key = Proj.affixCoverageKey(entry);
     const src = raw.some(([a, s]) => s === "craft" && Proj.affixCoverageKey(a) === key) ? "craft" : null;
-    return { affix: entry, source: src };
+    return { affix: entry, source: src, displayLabel: src ? "" : Proj.sacredGloveLabel(v, entry) };
   });
   // Set-sourced contributions carry no affix record on the item at all — which
   // is exactly why `pd-prio` was the only surface they ever appeared on.
