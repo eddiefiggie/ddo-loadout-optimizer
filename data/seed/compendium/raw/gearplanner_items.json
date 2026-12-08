@@ -15015,13 +15015,7 @@
         "affix_carrier_source": "numeric:44d4e64a81080e7b3b8c80c60cb019a02c7ed32454daa2c9b8499c5c5297acdf"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+13"
-            }
-        ],
+        "affixes": [],
         "name": "Dethek Runestone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -15029,7 +15023,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:317da1c9a19f25dae8bfadd3a343d5351a1e205c013e495083263bb6d1ae7516",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "d8c662a0dfa8ca4cf8f721def692a69d5588d63511f5ab88294b49ec039587b5"
+        "armor_effect_source": "dcd729d804830fbec8195356a3db4b0ea44fa1d6726125fe561345125d071413"
     },
     {
         "affixes": [],

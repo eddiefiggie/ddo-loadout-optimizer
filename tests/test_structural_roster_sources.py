@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2310
+    assert sum(len(r["affixes"]) for r in rows) == 2309
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 210
+    assert count == 211
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3081,11 +3081,20 @@ def test_regalia_and_dethek_keep_rank_upgrade_and_shield_scope_separate():
     ]
     name = "Dethek Runestone"
     row = rows[name]
-    assert raw[name]["affixes"] == [dict(name="Enhancement Bonus (Armor)", type="Enhancement", value="+13")]
-    assert [i for i, _ in row["positions"]] == [0, 2, 3, 4, 5, 6]
+    assert raw[name]["affixes"] == []
+    assert [i for i, _ in row["positions"]] == list(range(7))
     restored = effects.restore(raw[name], row, meta[name])
     assert restored[0] == dict(name="Armor Class", type="Shield", value="23")
-    assert restored[2] == raw[name]["affixes"][0]
+    assert restored[2] == dict(name="Enhancement Bonus (Armor)", type="Enhancement", value="+13")
+    evidence = row["shield_enhancement_evidence"]
+    assert evidence["enhancement_rule"]["url"].endswith("oldid=699462")
+    assert evidence["bash_rule"]["url"].endswith("oldid=706305")
+    assert evidence["item_damage"] == "5.20[1d10]+13 Bludgeon, Magic"
+    assert [a for a in restored if a["name"] == "Armor Class"] == [
+        dict(name="Armor Class", type="Shield", value="23"), dict(name="Armor Class", type="Natural", value="13"),
+    ]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(raw[name], dict(row, shield_enhancement_evidence={}), meta[name])
     for changed in (dict(row, infobox_shield_bonus=13), dict(row, positions=[[1, 1]]),
                     dict(row, tooltips={}), dict(row, revision=681143)):
         with TestCase().assertRaises(ValueError):

@@ -3400,6 +3400,10 @@
           1
         ],
         [
+          1,
+          2
+        ],
+        [
           2,
           3
         ],
@@ -3430,7 +3434,20 @@
         "Runic Revitalization": "Positive Energy spell casts have a 10% chance to grant 100 temporary HP and 50 temporary SP for 60 seconds, once per 120 seconds."
       },
       "wiki_type": "Large Shield",
-      "infobox_shield_bonus": 23
+      "infobox_shield_bonus": 23,
+      "shield_enhancement_evidence": {
+        "item_damage": "5.20[1d10]+13 Bludgeon, Magic",
+        "attack_modifier": "STR",
+        "damage_modifier": "STR",
+        "enhancement_rule": {
+          "url": "https://ddowiki.com/index.php?title=Enhancement_bonus&oldid=699462",
+          "scope": "Shield enhancement increases shield attack, damage, shield bonus to AC and DR while actively blocking. The blocking DR stacks with other DR."
+        },
+        "bash_rule": {
+          "url": "https://ddowiki.com/index.php?title=Shield_bashing&oldid=706305",
+          "scope": "Active and passive bashes use shield stats, bonuses and effects. A secondary bash has a separate attack roll. Active bashing negates shield DR and negates shield AC unless the wearer has Improved Shield Bash."
+        }
+      }
     }
   }
 }

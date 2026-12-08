@@ -36,6 +36,7 @@ for amount in (36, 51):
 
 
 DETHEK_GRANTS = {
+    "+13 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+13"),
     "Spellcasting Implement +39": ("Universal Spell Power", "Implement", "39"),
     "Permanent Efficacy": ("Permanent Efficacy", "Bool", 1),
     "Insightful Devotion +71": ("Positive Spell Power", "Insight", "71"),
