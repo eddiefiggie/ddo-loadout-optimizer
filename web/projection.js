@@ -124,12 +124,19 @@
     ["Chainmail Coif", {sacred: 6, hallowed: 6, attempts: 3}],       // 628931
     ["Epic Chainmail Coif", {sacred: 9, hallowed: 9, attempts: 3}],  // 629923
     ["Legendary Chainmail Coif", {sacred: 13, hallowed: 13, attempts: 3}], // 631924
+    ["Storna's Pendant", {sacred: 3}],                             // 685535
+    ["Legendary Storna's Pendant", {sacred: 14}],                   // 685433
+    ["Band of the Holy Way", {sacred: 7, hallowed: 7, marker: "Lesser Turning", uses: 2}], // 628424
+    ["Legendary Band of the Holy Way", {sacred: 14, hallowed: 14, marker: "Greater Turning", uses: 4}], // 631799
   ]);
   function turningGrantLabel(item, affix) {
     const grants = turningGrants.get(item.variant_id);
     if (!grants || item.source_item !== item.variant_id) return "";
     const name = affixOwnName(affix), value = Number(affix.value);
-    if ((affix.type || affix.bonus_type) !== "Enhancement") return "";
+    const type = affix.type || affix.bonus_type;
+    if (grants.marker && name === grants.marker && type === "Bool" && value === 1)
+      return `${name}: +${grants.uses} Turn Undead attempts after resting, lost on unequip`;
+    if (type !== "Enhancement") return "";
     if (name === "Turn Undead" && value === grants.sacred)
       return `Sacred: +${value} Enhancement to effective turning level for Turn Undead users`;
     if (name === "Hallowed" && value === grants.hallowed)

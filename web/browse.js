@@ -296,12 +296,13 @@ function presenceMarker(name, sets) {
 function affixEntries(v) {
   const entries = (v.affixes || []).map((a) => {
     const name = affixName(a), bt = affixType(a);
+    const turningLabel = _browseProjection.turningGrantLabel(v, a);
     if (_browseIsPresenceType(bt)) {
       // U4: presence, not a magnitude.
       const detail = a.charges != null && a.recharge_per_day != null
         ? ` (passive, ${a.charges} charges, recharges ${a.recharge_per_day} per day)` : "";
       const note = _browseCarrierNote(a);
-      return { text: `✓ ${name}${detail}${note ? " · " + note : ""}`, presenceName: name, markName: name };
+      return { text: `✓ ${turningLabel || name}${detail}${note ? " · " + note : ""}`, presenceName: name, markName: name };
     }
     const type = bt && bt !== "Enhancement" ? ` ${bt}` : "";
     const unit = a.unit === "pct" ? "%" : "";
@@ -309,7 +310,7 @@ function affixEntries(v) {
     // the only gate on the marker: a counted name that happens to render as a
     // magnitude on some item still earns its ★. `presenceName` keeps its narrower
     // "renders as a presence tick" meaning for any caller that wants it.
-    return { text: _browseProjection.turningGrantLabel(v, a) || `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
+    return { text: turningLabel || `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
   });
   for (const tier of v.upgrade_tiers || []) entries.push({text: "Upgradeable - Tier " + tier, presenceName: null, markName: null});
   if (v.effect_note) entries.push({ text: v.effect_note, presenceName: null, markName: null });
