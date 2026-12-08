@@ -155,7 +155,8 @@
   }
 
   function displayedItemAffixes(v) {
-    const affixes = v.affixes || [];
+    const affixes = v.printed_effect_note
+      ? [...(v.affixes || []), {effect_detail: v.printed_effect_note}] : (v.affixes || []);
     if (!v.upgrade_tiers) return affixes;
     return [...affixes, ...v.upgrade_tiers.map(n => ({effect_detail: "Upgradeable - Tier " + n}))];
   }
