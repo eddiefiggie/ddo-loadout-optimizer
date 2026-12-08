@@ -1058,6 +1058,210 @@
       "tooltips": {
         "Construct Fortification (10%)": "This docent produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a +10% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This ability is considered as Insight bonus when determining stacking with other sources of fortification."
       }
+    },
+    "Templar's Docent": {
+      "name": "Templar's Docent",
+      "url": "/page/Item:Templar%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 635260,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "DR 5/Evil"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Evil": "Reduces physical damage by 5, except from Evil attacks."
+      }
+    },
+    "Epic Templar's Docent": {
+      "name": "Epic Templar's Docent",
+      "url": "/page/Item:Epic_Templar%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 630539,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "DR 15/Evil"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Evil": "Reduces physical damage by 15, except from Evil attacks."
+      }
+    },
+    "Legendary Templar's Docent": {
+      "name": "Legendary Templar's Docent",
+      "url": "/page/Item:Legendary_Templar%27s_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 633062,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "DR 50/Evil"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 50/Evil": "Reduces physical damage by 50, except from Evil aligned attacks."
+      }
+    },
+    "Infested Armor": {
+      "name": "Infested Armor",
+      "url": "/page/Item:Infested_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 4,
+      "revision": 708363,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8",
+        "DR 5/Good"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Good": "Reduces physical damage by 5, except from Good attacks."
+      }
+    },
+    "Epic Infested Armor": {
+      "name": "Epic Infested Armor",
+      "url": "/page/Item:Epic_Infested_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 630187,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/Good": "Reduces physical damage by 15, except from Good attacks."
+      }
+    },
+    "Legendary Infested Armor": {
+      "name": "Legendary Infested Armor",
+      "url": "/page/Item:Legendary_Infested_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632492,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 30/Good": "Reduces physical damage by 30, except from Good aligned attacks."
+      }
+    },
+    "Stonemeld Plate Armor": {
+      "name": "Stonemeld Plate Armor",
+      "url": "/page/Item:Stonemeld_Plate_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 10,
+      "revision": 708395,
+      "prefix": [
+        "Stoneskin — 5 Charges",
+        "+4 Enhancement Bonus",
+        "Earthgrab Guard",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/-": "Reduces all physical damage by 5."
+      }
+    },
+    "Epic Stonemeld Plate Armor": {
+      "name": "Epic Stonemeld Plate Armor",
+      "url": "/page/Item:Epic_Stonemeld_Plate_Armor",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708424,
+      "prefix": [
+        "Stoneskin — 5 Charges",
+        "+6 Enhancement Bonus",
+        "Earthgrab Guard",
+        "DR 15/-"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/-": "Reduces all physical damage by 15."
+      }
+    },
+    "Epic Full Plate of the Ringleader": {
+      "name": "Epic Full Plate of the Ringleader",
+      "url": "/page/Item:Epic_Full_Plate_of_the_Ringleader",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 708421,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "DR 15/-"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 15/-": "Reduces all physical damage by 15."
+      }
     }
   }
 }

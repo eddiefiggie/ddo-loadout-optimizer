@@ -22801,18 +22801,13 @@
         "url_source": "wiki_receipt_path:e4c5a1b06c87462b0bf2d06b7dae6e5bec84de2057650997faa3ff3e43a96bcf"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Full Plate of the Ringleader",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:6c4e9c27463e2945dc19bfef9a8ab33b7633d82ebb5cf388a651a85e194c053d"
+        "affix_carrier_source": "partial:category:item:passive:6c4e9c27463e2945dc19bfef9a8ab33b7633d82ebb5cf388a651a85e194c053d",
+        "armor_effect_source": "ef6ef926d203caa0017fc8b3c2b5aaa5448b031af42d883926b1545c0db9deb6"
     },
     {
         "affixes": [],
@@ -23314,19 +23309,14 @@
         "upgrade_host_source": "2f9b30af716a276fb9928f5c52fcb1d1ef2c475ec4cdd060e6b3b4b0cae6e2d6"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Infested Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:94c8420c1f6883e06d600c6a2e0baa98c525ad7520027b2ae9bd0b47be2f1308"
+        "affix_carrier_source": "partial:category:item:passive:94c8420c1f6883e06d600c6a2e0baa98c525ad7520027b2ae9bd0b47be2f1308",
+        "armor_effect_source": "a65af10648fa542410acca9c1413203443ed84a39271babf4b8d27f7fa372f6f"
     },
     {
         "affixes": [
@@ -26009,19 +25999,14 @@
         "affix_carrier_source": "partial:category:0:0:7ecb4fa1268a206070aadc643013e42b260f53dfc6fbfa95035b6bb996330b6e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Stonemeld Plate Armor",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "1b8fec14e0ea63d27f69421858831506a9494a43e5649d6ce5865f2826f4e0d4"
+        "occurrence_source": "1b8fec14e0ea63d27f69421858831506a9494a43e5649d6ce5865f2826f4e0d4",
+        "armor_effect_source": "2f4b7a888b83521f8c84d072ddd2b088fb9f75502a4ff3ede0ea9cbf605ae8ff"
     },
     {
         "affixes": [],
@@ -26494,18 +26479,13 @@
         "affix_carrier_source": "numeric:4680c284a23aba70f069748b37f912cbea1487c56afda4b777a00649436f200d"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Templar's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c8e792b1196e6daa8e780c45f1096c2bf9e24c4fd8d7b1e5b0af3ef53d237217"
+        "affix_carrier_source": "partial:category:item:passive:c8e792b1196e6daa8e780c45f1096c2bf9e24c4fd8d7b1e5b0af3ef53d237217",
+        "armor_effect_source": "361ff19516bd7e06524424c9b03edf2cfb2711121fbfeec2358f7c1d813f0988"
     },
     {
         "affixes": [],
@@ -36595,20 +36575,15 @@
         "affix_carrier_source": "numeric:7e7fc4741fc1d0114f79214b21cbef72cc27043eee1536b2be5b88c10124fda4"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Infested Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:10aa94dbf7cce3b92537f6ff8a2553bd3b5115382e0a6feae336d4f4b46e3260"
+        "affix_carrier_source": "partial:category:item:passive:10aa94dbf7cce3b92537f6ff8a2553bd3b5115382e0a6feae336d4f4b46e3260",
+        "armor_effect_source": "c7b1f1f8de9ab61609683fa9b0f60cfc8234e30c736a8544208d670972e0ee74"
     },
     {
         "affixes": [
@@ -50343,19 +50318,14 @@
         "affix_carrier_source": "numeric:d7b8e245ae573cf434939b8407f0a18ffa7f6dcc852fe5a78ec127a8f03a883f"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Infested Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:9033148b62bbb90e708e06b23de86420bb35628ea2c778802ab0b1b35b113954"
+        "affix_carrier_source": "partial:category:item:passive:9033148b62bbb90e708e06b23de86420bb35628ea2c778802ab0b1b35b113954",
+        "armor_effect_source": "c655990677f378a5845e333d8b5f1578f5659a39318bf51565dc31ead9dc1eed"
     },
     {
         "affixes": [],
@@ -58031,19 +58001,14 @@
         "affix_carrier_source": "numeric:3ca6455465cd2ad4b025d57c67dfc0a0a28b2ad7425f99b966a6b31896dab446"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "50"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Templar's Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5bae38001c95e63d8de88d407ee4717ca60aee452cbb0c1df5ab5960256d8ae4"
+        "affix_carrier_source": "partial:category:item:passive:5bae38001c95e63d8de88d407ee4717ca60aee452cbb0c1df5ab5960256d8ae4",
+        "armor_effect_source": "295eb7856373ca84b1a57a5d06e29edc119dce4d9187e844464cf62a92b95936"
     },
     {
         "affixes": [],
@@ -81146,20 +81111,15 @@
         "affix_carrier_source": "partial:category:0:0:d61231793b2b60dc00dba54066cb2c8135a3019960d24c22b3ce1d51beac27e5"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Stonemeld Plate Armor",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "169dc1795ecf5e46df735ae3088a538b341e0aaf9c2811128a6397b231514e08"
+        "occurrence_source": "169dc1795ecf5e46df735ae3088a538b341e0aaf9c2811128a6397b231514e08",
+        "armor_effect_source": "3521c54d70e6c4d4e5b37d250241c3906b78362cbad955bcd5f1242a1a4f3a61"
     },
     {
         "affixes": [],
@@ -83107,18 +83067,13 @@
         "affix_carrier_source": "numeric:9848c14a1a89467d0e11486e2f3c009c344c107eaf4191c129d4f7fd97e57e34"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Templar's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:a26e4370ec5a14df99979f57e645db408076ab87a9688e8864eafb2bb42bf85b"
+        "affix_carrier_source": "partial:category:item:passive:a26e4370ec5a14df99979f57e645db408076ab87a9688e8864eafb2bb42bf85b",
+        "armor_effect_source": "1c0bc507dce12f48f36b77995e39c5ec7eb5fdfd0dc88f0f58640bcd5cd7a4a5"
     },
     {
         "affixes": [],

@@ -22,7 +22,9 @@ def printed_grants(label):
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):
         amount, bypass = label[3:].split("/")
-        if amount.isdecimal() and bypass in {"Good", "Lawful", "Chaotic"}:
+        if amount.isdecimal() and (bypass in {"Good", "Lawful", "Chaotic"}
+                                   or (bypass == "Evil" and amount in {"5", "15", "50"})
+                                   or (bypass == "-" and amount in {"5", "15"})):
             return [("DR", bypass, amount)]
     for prefix, name, bonus in (
         ("Attack Bonus +", "Accuracy", "Competence"),
