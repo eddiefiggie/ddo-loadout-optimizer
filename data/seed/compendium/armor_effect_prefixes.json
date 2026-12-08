@@ -2524,6 +2524,913 @@
       "wiki_type": "Clothing/Belt",
       "required_race": null,
       "wizardry_revision": 617801
+    },
+    "Shade's Hood (level 25)": {
+      "name": "Shade's Hood (level 25)",
+      "url": "/page/Item:Shade%27s_Hood_(level_25)",
+      "ml": 25,
+      "revision": 649466,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +8"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +8": "Passive: +8 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Shade's Hood (level 26)": {
+      "name": "Shade's Hood (level 26)",
+      "url": "/page/Item:Shade%27s_Hood_(level_26)",
+      "ml": 26,
+      "revision": 649471,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +9"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +9": "Passive: +9 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Shade's Hood (level 27)": {
+      "name": "Shade's Hood (level 27)",
+      "url": "/page/Item:Shade%27s_Hood_(level_27)",
+      "ml": 27,
+      "revision": 649472,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Shadow Walk — 1 Charges (Recharged/Day:1)",
+        "Resistance +9"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Shadow Walk — 1 Charges (Recharged/Day:1)": "Caster level: 14, Charges: 1 (1/day).",
+        "Resistance +9": "Passive: +9 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Brawn's Spirits": {
+      "name": "Brawn's Spirits",
+      "url": "/page/Item:Brawn%27s_Spirits",
+      "ml": 4,
+      "revision": 628763,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 3 Charges",
+        "Intimidate +6",
+        "Incite +38",
+        "Curse of Foolishness",
+        "Curse of Dullness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Rage — 3 Charges": "Caster level: 5, Charges: 3 (3/day).",
+        "Curse of Foolishness": "Curse of Foolishness: Passive -1 Penalty to Wisdom. (The minimum level required to equip this item is lower than normal due to this curse.)",
+        "Curse of Dullness": "Curse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Epic Brawn's Spirits": {
+      "name": "Epic Brawn's Spirits",
+      "url": "/page/Item:Epic_Brawn%27s_Spirits",
+      "ml": 20,
+      "revision": 629876,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 5 Charges",
+        "Intimidate +17",
+        "Incite +91",
+        "Insightful Strength +4",
+        "Insightful Constitution +4",
+        "Curse of Foolishness",
+        "Curse of Dullness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Rage — 5 Charges": "Caster level: 15, Charges: 5 (5/day).",
+        "Curse of Foolishness": "Curse of Foolishness: Passive -1 Penalty to Wisdom. (The minimum level required to equip this item is lower than normal due to this curse.)",
+        "Curse of Dullness": "Curse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Legendary Brawn's Spirits": {
+      "name": "Legendary Brawn's Spirits",
+      "url": "/page/Item:Legendary_Brawn%27s_Spirits",
+      "ml": 30,
+      "revision": 631885,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Rage — 5 Charges (Recharged/Day:5)",
+        "Intimidate +20",
+        "Incite +124",
+        "Insightful Strength +6",
+        "Insightful Constitution +6",
+        "Curse of Foolishness",
+        "Curse of Dullness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Rage — 5 Charges (Recharged/Day:5)": "Caster level: 15, Charges: 5 (5/day).",
+        "Curse of Foolishness": "Curse of Foolishness: Passive -1 Penalty to Wisdom. (The minimum level required to equip this item is lower than normal due to this curse.)",
+        "Curse of Dullness": "Curse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "The Dark Six-Fingered Glove": {
+      "name": "The Dark Six-Fingered Glove",
+      "url": "/page/Item:The_Dark_Six-Fingered_Glove",
+      "ml": 18,
+      "revision": 682160,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "prefix": [
+        "Dark Discorporation"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."
+      },
+      "wiki_type": "Clothing/Gloves",
+      "required_race": null
+    },
+    "Legendary The Dark Six-Fingered Glove": {
+      "name": "Legendary The Dark Six-Fingered Glove",
+      "url": "/page/Item:Legendary_The_Dark_Six-Fingered_Glove",
+      "ml": 32,
+      "revision": 682161,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "prefix": [
+        "Dark Discorporation"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."
+      },
+      "wiki_type": "Clothing/Gloves",
+      "required_race": null
+    },
+    "Mushroom Cap": {
+      "name": "Mushroom Cap",
+      "url": "/page/Item:Mushroom_Cap",
+      "ml": 7,
+      "revision": 700837,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Proof Against Poison +6",
+        "Deathblock II"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock II": "Passive: 6% Enhancement Bonus to Negative Energy Absorption; immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Epic Mushroom Cap": {
+      "name": "Epic Mushroom Cap",
+      "url": "/page/Item:Epic_Mushroom_Cap",
+      "ml": 26,
+      "revision": 700836,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Proof Against Poison +10",
+        "Deathblock VIII"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VIII": "Passive: 24% Enhancement Bonus to Negative Energy Absorption; immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing/Helm",
+      "required_race": null
+    },
+    "Glorious Dawn (level 14)": {
+      "name": "Glorious Dawn (level 14)",
+      "url": "/page/Item:Glorious_Dawn_(level_14)",
+      "ml": 14,
+      "revision": 649350,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock IV",
+        "Solar Guard III",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IV": "Passive: 12% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 15)": {
+      "name": "Glorious Dawn (level 15)",
+      "url": "/page/Item:Glorious_Dawn_(level_15)",
+      "ml": 15,
+      "revision": 649336,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock IV",
+        "Solar Guard IV",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IV": "Passive: 12% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 16)": {
+      "name": "Glorious Dawn (level 16)",
+      "url": "/page/Item:Glorious_Dawn_(level_16)",
+      "ml": 16,
+      "revision": 649358,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock IV",
+        "Solar Guard V",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IV": "Passive: 12% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 25)": {
+      "name": "Glorious Dawn (level 25)",
+      "url": "/page/Item:Glorious_Dawn_(level_25)",
+      "ml": 25,
+      "revision": 649360,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock VI",
+        "Solar Guard VI",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VI": "Passive: 18% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 26)": {
+      "name": "Glorious Dawn (level 26)",
+      "url": "/page/Item:Glorious_Dawn_(level_26)",
+      "ml": 26,
+      "revision": 649341,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock VI",
+        "Solar Guard VII",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VI": "Passive: 18% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 27)": {
+      "name": "Glorious Dawn (level 27)",
+      "url": "/page/Item:Glorious_Dawn_(level_27)",
+      "ml": 27,
+      "revision": 649342,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock VI",
+        "Solar Guard VIII",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VI": "Passive: 18% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Doctor Lifestone's Hunting Horn": {
+      "name": "Doctor Lifestone's Hunting Horn",
+      "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+      "ml": 31,
+      "revision": 720046,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Summon Legendary Dinosaur — 1 Charge (Recharged/Day: 1)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Summon Legendary Dinosaur — 1 Charge (Recharged/Day: 1)": "1/day."
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Eerie Belt": {
+      "name": "Eerie Belt",
+      "url": "/page/Item:Eerie_Belt",
+      "ml": 18,
+      "revision": 629711,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Efficacy — 2 Charges (Recharged/Day: 2)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Efficacy — 2 Charges (Recharged/Day: 2)": "Caster level: 12. Charges: 2 (2/day)."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null
+    },
+    "Rahkir's Sash": {
+      "name": "Rahkir's Sash",
+      "url": "/page/Item:Rahkir%27s_Sash",
+      "ml": 18,
+      "revision": 668589,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Efficacy — 3 Charges (Recharged/Day: 3)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Efficacy — 3 Charges (Recharged/Day: 3)": "Caster level: 1. Charges: 3 (3/day)."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null
+    },
+    "Kormor's Belt": {
+      "name": "Kormor's Belt",
+      "url": "/page/Item:Kormor%27s_Belt",
+      "ml": 18,
+      "revision": 631689,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Wild Mage Surge — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Wild Mage Surge — 3 Charges": "Caster level: 15. Charges: 3 (3/day)."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null
+    },
+    "Amulet of the Stormreaver": {
+      "name": "Amulet of the Stormreaver",
+      "url": "/page/Item:Amulet_of_the_Stormreaver",
+      "ml": 13,
+      "revision": 628247,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "prefix": [
+        "Chain Lightning — 3 Charges (Recharged/Day:3)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Chain Lightning — 3 Charges (Recharged/Day:3)": "Caster level: 12. Charges: 3 (3/day)."
+      },
+      "wiki_type": "Jewelry/Necklace",
+      "required_race": null
+    },
+    "Stave of the Seer": {
+      "name": "Stave of the Seer",
+      "url": "/page/Item:Stave_of_the_Seer",
+      "ml": 8,
+      "revision": 635041,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Intelligence +5",
+        "Wisdom +5",
+        "Use Magic Device +5",
+        "True Seeing — 1 Charges"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Seeing — 1 Charges": "Caster level: 9. Charges: 1 (1/day)."
+      },
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "required_race": null
+    },
+    "Epic Belt of Thoughtful Rememberance": {
+      "name": "Epic Belt of Thoughtful Rememberance",
+      "url": "/page/Item:Epic_Belt_of_Thoughtful_Rememberance",
+      "ml": 27,
+      "revision": 684803,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Deathblock VII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VII": "Passive: 21% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing/Belt"
+    },
+    "Outfit of the Celestial Avenger": {
+      "name": "Outfit of the Celestial Avenger",
+      "url": "/page/Item:Outfit_of_the_Celestial_Avenger",
+      "ml": 27,
+      "revision": 633847,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Diversion +20%",
+        "Doublestrike +14%",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Outfit of the Celestial Guardian": {
+      "name": "Outfit of the Celestial Guardian",
+      "url": "/page/Item:Outfit_of_the_Celestial_Guardian",
+      "ml": 27,
+      "revision": 633848,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Fortification +141%",
+        "Quality Doublestrike +3%",
+        "Quality Deadly +3",
+        "Sheltering +33",
+        "Parrying +6",
+        "Blurry",
+        "Deathblock IX"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Epic Ironweave Robe": {
+      "name": "Epic Ironweave Robe",
+      "url": "/page/Item:Epic_Ironweave_Robe",
+      "ml": 20,
+      "revision": 686723,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "Greater Spark",
+        "+6 Enhancement Bonus",
+        "Wizardry +195",
+        "Lightning Lore +16%",
+        "Magnetism +111",
+        "Protection +8"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tooltips": {
+        "Greater Spark": "Activated, 3 charges, 3/day. +20 Alchemical Electric spell power for three minutes.",
+        "+6 Enhancement Bonus": "Enhancement to armor class.",
+        "Wizardry +195": "195 Enhancement maximum spell points.",
+        "Lightning Lore +16%": "16% Equipment Electricity spell critical chance.",
+        "Magnetism +111": "111 Equipment Electricity spell power.",
+        "Protection +8": "8 Deflection armor class."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Epic Robe of Dissonance": {
+      "name": "Epic Robe of Dissonance",
+      "url": "/page/Item:Epic_Robe_of_Dissonance",
+      "ml": 20,
+      "revision": 630342,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spell Resonance",
+        "Soundproof",
+        "Resonance +111",
+        "Impulse +111",
+        "Sonic Resistance +36"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "Enhancement to armor class.",
+        "Spell Resonance": "Chance when casting Force or Sonic spells to gain +20 Alchemical spell power of the respective type for 30 seconds.",
+        "Soundproof": "Protects against stun, daze, and disorientation from sound-based spells.",
+        "Resonance +111": "111 Equipment Sonic spell power.",
+        "Impulse +111": "111 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
+        "Sonic Resistance +36": "36 Enhancement Sonic resistance."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Legendary Robe of Dissonance": {
+      "name": "Legendary Robe of Dissonance",
+      "url": "/page/Item:Legendary_Robe_of_Dissonance",
+      "ml": 30,
+      "revision": 632780,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Spell Resonance",
+        "Soundproof",
+        "Resonance +146",
+        "Impulse +146",
+        "Sonic Resistance +51"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "Enhancement to armor class.",
+        "Spell Resonance": "Chance when casting Force or Sonic spells to gain +20 Alchemical spell power of the respective type for 30 seconds.",
+        "Soundproof": "Protects against stun, daze, and disorientation from sound-based spells.",
+        "Resonance +146": "146 Equipment Sonic spell power.",
+        "Impulse +146": "146 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
+        "Sonic Resistance +51": "51 Enhancement Sonic resistance."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Regalia of the Phoenix": {
+      "name": "Regalia of the Phoenix",
+      "url": "/page/Item:Regalia_of_the_Phoenix",
+      "ml": 18,
+      "revision": 708668,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "Greater Inferno",
+        "Evocation Focus I",
+        "Combustion +78",
+        "Fire Lore III",
+        "Feather Falling",
+        "Suppressed Power"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Greater Inferno": "Activated +20 Alchemical Fire spell power for three minutes, three uses/day.",
+        "Evocation Focus I": "+1 Equipment Evocation spell DC.",
+        "Combustion +78": "+78 Equipment Fire spell power.",
+        "Fire Lore III": "13% Equipment Fire spell critical chance.",
+        "Feather Falling": "Slows descent.",
+        "Suppressed Power": "Upgrade only: Evocation Focus I to II (+1 to +2 Equipment), Fire Lore III to V (13% to 15% Equipment); binds to character on acquire and becomes Exclusive."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Dethek Runestone": {
+      "name": "Dethek Runestone",
+      "url": "/page/Item:Dethek_Runestone",
+      "ml": 26,
+      "revision": 681142,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "prefix": [
+        "Spellcasting Implement +39",
+        "+13 Enhancement Bonus",
+        "Permanent Efficacy",
+        "Insightful Devotion +71",
+        "Natural Armor +13",
+        "Stone Paws",
+        "Runic Revitalization"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +39": "+39 Implement Universal spell power.",
+        "+13 Enhancement Bonus": "+13 Enhancement to attack and damage rolls.",
+        "Permanent Efficacy": "Passive +20 Alchemical to each spell power.",
+        "Insightful Devotion +71": "+71 Insight Positive spell power.",
+        "Natural Armor +13": "+13 Natural Armor bonus to AC.",
+        "Stone Paws": "Animal Form only: +2[W] and DR 15/Adamantine.",
+        "Runic Revitalization": "Positive Energy spell casts have a 10% chance to grant 100 temporary HP and 50 temporary SP for 60 seconds, once per 120 seconds."
+      },
+      "wiki_type": "Large Shield",
+      "infobox_shield_bonus": 23
     }
   }
 }

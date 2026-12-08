@@ -11,9 +11,46 @@ def armor_effect_hosts():
     return json.loads(SHARD.with_name("armor_effect_prefixes.json").read_text())["records"]
 
 
-def printed_grants(label):
-    if label == "Deathblock IX":
-        return [("Negative Energy Absorption", "Enhancement", "27"), ("Deathblock", "Bool", 1)]
+ROBE_GRANTS = {
+    "Greater Inferno": ("Greater Inferno clicky", "Bool", 1),
+    "Evocation Focus I": ("Evocation Focus", "Equipment", "1"),
+    "Combustion +78": ("Fire Spell Power", "Equipment", "78"),
+    "Fire Lore III": ("Fire Lore", "Equipment", "3"),
+    "Feather Falling": ("Feather Falling", "Bool", 1),
+    "Suppressed Power": ("Suppressed Power", "Bool", 1),
+    "Greater Spark": ("Greater Spark clicky", "Bool", 1),
+    "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+    "+15 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+15"),
+    "Wizardry +195": ("Wizardry", "Enhancement", "195"),
+    "Lightning Lore +16%": ("Lightning Lore", "Equipment", "16"),
+    "Magnetism +111": ("Electric Spell Power", "Equipment", "111"),
+    "Protection +8": ("Armor Class", "Deflection", "8"),
+    "Spell Resonance": ("Spell Resonance", "Bool", 1),
+    "Soundproof": ("Soundproof", "Bool", 1),
+}
+for amount in (111, 146):
+    ROBE_GRANTS[f"Resonance +{amount}"] = ("Sonic Spell Power", "Equipment", str(amount))
+    ROBE_GRANTS[f"Impulse +{amount}"] = ("Force Spell Power", "Equipment", str(amount))
+for amount in (36, 51):
+    ROBE_GRANTS[f"Sonic Resistance +{amount}"] = ("Sonic Resistance", "Enhancement", str(amount))
+
+
+DETHEK_GRANTS = {
+    "Spellcasting Implement +39": ("Universal Spell Power", "Implement", "39"),
+    "Permanent Efficacy": ("Permanent Efficacy", "Bool", 1),
+    "Insightful Devotion +71": ("Positive Spell Power", "Insight", "71"),
+    "Natural Armor +13": ("Armor Class", "Natural", "13"),
+    "Stone Paws": ("Stone Paws", "Bool", 1),
+    "Runic Revitalization": ("Runic Revitalization", "Bool", 1),
+}
+
+
+def printed_grants(label, *, cloth_armor=False):
+    if cloth_armor and label in ROBE_GRANTS:
+        return [ROBE_GRANTS[label]]
+    deathblock_absorption = {"Deathblock II": "6", "Deathblock IV": "12", "Deathblock VI": "18", "Deathblock VII": "21", "Deathblock VIII": "24", "Deathblock IX": "27"}
+    if label in deathblock_absorption:
+        return [("Negative Energy Absorption", "Enhancement", deathblock_absorption[label]), ("Deathblock", "Bool", 1)]
     if label == "Construct Fortification (10%)":
         return [("Fortification", "Insight", "10")]
     if label == "DR 15/Epic":
@@ -30,13 +67,25 @@ def printed_grants(label):
         return [("Armor Class", "Deflection", "2")]
     if label == "Shadow Walk — 1 Charges (Recharged/Day:1)":
         return [("Shadow Walk clicky", "Bool", 1)]
-    if label in {"Resistance +5", "Resistance +6"}:
+    if label in {"Resistance +5", "Resistance +6", "Resistance +8", "Resistance +9"}:
         return [("Resistance", "Resistance", label.removeprefix("Resistance +"))]
     belt_spell = label.removesuffix(" — 3 Charges (Recharged/Day: 3)")
     if belt_spell != label and belt_spell in {"Greater Ardor", "Greater Inferno", "Greater Freeze", "Greater Erosion"}:
         return [(belt_spell + " clicky", "Bool", 1)]
     if label == "Wizardry VI":
         return [("Wizardry", "Enhancement", "6")]
+    if label in {"Rage — 5 Charges", "Rage — 5 Charges (Recharged/Day:5)"}:
+        return [("Rage clicky", "Bool", 1)]
+    if label in {"Curse of Foolishness", "Curse of Dullness"}:
+        return [(label, "Bool", 1)]
+    if label == "Summon Legendary Dinosaur — 1 Charge (Recharged/Day: 1)":
+        return [("Summon Legendary Dinosaur clicky", "Bool", 1)]
+    if label in {"Greater Efficacy — 2 Charges (Recharged/Day: 2)", "Greater Efficacy — 3 Charges (Recharged/Day: 3)"}:
+        return [("Greater Efficacy clicky", "Bool", 1)]
+    if label in {"Wild Mage Surge — 3 Charges", "Chain Lightning — 3 Charges (Recharged/Day:3)", "True Seeing — 1 Charges"}:
+        return [(label.split(" — ", 1)[0] + " clicky", "Bool", 1)]
+    if label == "Dark Discorporation":
+        return [("Dark Discorporation clicky", "Bool", 1)]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):
@@ -74,12 +123,22 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    dethek = row["name"] == "Dethek Runestone"
+    if dethek:
+        if (row["revision"], row["ml"], row["type"], row.get("infobox_shield_bonus")) != (
+                681142, 26, "Large shields", 23):
+            raise ValueError("Dethek Runestone: changed shield infobox")
+        tail.insert(0, dict(name="Armor Class", type="Shield", value="23"))
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
-        for name, bonus, value in printed_grants(row["prefix"][printed]):
+        label = row["prefix"][printed]
+        if dethek and label not in DETHEK_GRANTS:
+            raise ValueError(f"Dethek Runestone: unsupported printed effect {label!r}")
+        grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
+        for name, bonus, value in grants:
             affix = dict(name=name, type=bonus, value=value)
             if affix in tail:
                 raise ValueError(f"{item['name']}: duplicate armor effect")

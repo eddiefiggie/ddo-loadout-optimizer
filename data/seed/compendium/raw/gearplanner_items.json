@@ -1501,20 +1501,15 @@
         "affix_carrier_source": "numeric:aa3988053501d6bc81a3f026993c0c01b8775b2c5935cbed48256fe86fe9cc2c"
     },
     {
-        "affixes": [
-            {
-                "name": "Chain Lightning clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Amulet of the Stormreaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f",
         "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0",
-        "affix_carrier_source": "partial:item:activated:68047c3189aeedb4287726eb67650b1d8ec813fad61f9c46d95572469d90d424"
+        "affix_carrier_source": "partial:item:activated:68047c3189aeedb4287726eb67650b1d8ec813fad61f9c46d95572469d90d424",
+        "armor_effect_source": "fec52b5e90d2c1eb68faadb52cfaee4baeb0f95fde32aee768980c0b181d00d8"
     },
     {
         "affixes": [],
@@ -6973,29 +6968,14 @@
         "affix_carrier_source": "numeric:7a5e0d3d2deb3c1c0b05a70a280e0b6690fcb1a0abb4befa1870b54acaf933d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Brawn's Spirits",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1cb4ff6a4f4b0bd4a404f973921b2194c313938f6dff614ea892a3c2cfc3eb5e",
-        "affix_carrier_source": "partial:item:activated:c8573c1ec81884888e9c6b367759230ede4b78feeeca9edc7269b395259d0a3c"
+        "affix_carrier_source": "partial:item:activated:c8573c1ec81884888e9c6b367759230ede4b78feeeca9edc7269b395259d0a3c",
+        "armor_effect_source": "2c1866bc2500577c49b5357a7d1fff1f2357ca65a4b87d2038839963a34a5073"
     },
     {
         "affixes": [],
@@ -15037,44 +15017,9 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "23"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "39"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+13"
-            },
-            {
-                "name": "Permanent Efficacy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Stone Paws",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Runic Revitalization",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Dethek Runestone",
@@ -15082,7 +15027,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:317da1c9a19f25dae8bfadd3a343d5351a1e205c013e495083263bb6d1ae7516"
+        "url_source": "wiki_socket_path:317da1c9a19f25dae8bfadd3a343d5351a1e205c013e495083263bb6d1ae7516",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "d8c662a0dfa8ca4cf8f721def692a69d5588d63511f5ab88294b49ec039587b5"
     },
     {
         "affixes": [],
@@ -16527,11 +16474,6 @@
     {
         "affixes": [
             {
-                "name": "Summon Legendary Dinosaur clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell: Summon Raptor",
                 "type": "Bool",
                 "value": 1
@@ -16543,7 +16485,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:84bf353ce968c1fbf5b8ba59ca7ed37935507ff5afc11d9459c28b6679a54f61"
+        "affix_carrier_source": "partial:item:activated:84bf353ce968c1fbf5b8ba59ca7ed37935507ff5afc11d9459c28b6679a54f61",
+        "armor_effect_source": "1b52d0276462e0dcd73cdf031a0f081f73597e79f6614c69f555d8e3b946d4f0"
     },
     {
         "affixes": [],
@@ -18962,20 +18905,15 @@
         "affix_carrier_source": "partial:lines:0de9897973942ed33f9243fb98acfa456d6338ccc5c8f336afc5a978c3193a9e"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Efficacy clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Eerie Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "8f8ef08a10a8c0e2cf53ab007e1f4cbc530390c9be4c709f9c1e3e2709cca5fc"
+        "occurrence_source": "8f8ef08a10a8c0e2cf53ab007e1f4cbc530390c9be4c709f9c1e3e2709cca5fc",
+        "armor_effect_source": "fad3763206eadbe6688b81dc2e943ee75433b88d396fd10347d02e814bc0e4bc"
     },
     {
         "affixes": [],
@@ -20214,25 +20152,15 @@
         "affix_carrier_source": "numeric:e9a1fbc488530f36bd2bfefe9c45ae329c691791ddb697c85516c50be929ad7d"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Belt of Thoughtful Rememberance",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "upgrade_host_source": "c63081978efc0ffe026b9421df3a914a8feeda3f541a5cd917c77226aa5920c1",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "a88b9842c63f4b2613decb3a999118cfcab56562bf3063b42be37f3b8aadd658"
+        "occurrence_source": "a88b9842c63f4b2613decb3a999118cfcab56562bf3063b42be37f3b8aadd658",
+        "armor_effect_source": "b8b0f20f42bfab9280e8e08d692a85bf716256235d50922f58b440706eae4b76"
     },
     {
         "affixes": [],
@@ -20590,28 +20518,13 @@
         "affix_carrier_source": "numeric:293245793cde12e1a833fa1e317fcad1da6e9a760b8f21c3afb0126968dda383"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:790aec51c27691f7e4a2e4b1fb104b5096c1ffbd53b4604085c325017a9f4506",
-        "affix_carrier_source": "partial:item:activated:cba477b3bb86dd58c41cc59fb7fd5f3513ed7a8bce9a393e7a7294a0be7405ba"
+        "affix_carrier_source": "partial:item:activated:cba477b3bb86dd58c41cc59fb7fd5f3513ed7a8bce9a393e7a7294a0be7405ba",
+        "armor_effect_source": "008d50534b04131e562e3d54c7daaea047edc17e63562c1db774c1b56e427791"
     },
     {
         "affixes": [],
@@ -23284,42 +23197,14 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "6"
-            },
-            {
-                "name": "Greater Spark clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "8"
             }
         ],
         "name": "Epic Ironweave Robe",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bd9e0a52703bbe9a98b930da9c448cec6a1d9737042ed659c4471a890c6987c3"
+        "url_source": "wiki_socket_path:bd9e0a52703bbe9a98b930da9c448cec6a1d9737042ed659c4471a890c6987c3",
+        "armor_effect_source": "941b18d1a156501f37aa2e88a7136d58438981801fcf0ce5898ad3ccbf01ced6",
+        "affix_carrier_source": "partial:item:armor"
     },
     {
         "affixes": [],
@@ -23875,16 +23760,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
@@ -23893,7 +23768,8 @@
         "name": "Epic Mushroom Cap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "5380d4862997f77b023a66e745523bd16692226ea52f2bd29d64fb4f4537527f"
     },
     {
         "affixes": [],
@@ -24682,42 +24558,14 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Spell Resonance",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Soundproof",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "36"
             }
         ],
         "name": "Epic Robe of Dissonance",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:e2000e34a49f5cfeefe7d1bb4320260da965ae76b500745e8ce1ee5576b87c5e"
+        "url_source": "wiki_socket_path:e2000e34a49f5cfeefe7d1bb4320260da965ae76b500745e8ce1ee5576b87c5e",
+        "armor_effect_source": "3dcca0c525844881afc0aad5f0d4849aa7a938556b3d4234d8e75c9c15a85415",
+        "affix_carrier_source": "partial:item:armor"
     },
     {
         "affixes": [
@@ -31669,124 +31517,64 @@
         "affix_carrier_source": "numeric:b342468e53edb179d120f3e13678fa9ac3c9c6705e833a5a4c8b5d2ce3447b02"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "80b9ccd465b7aec000be7086b0d65ac4e2ae3f0336eea4d929fcf37886b0ec53"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "81834d3cb546f602206670f1718b805b0b5f15ccdcc00e81cbd464e86b5d9fef"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "12bdfa5afccdf412eaaa09236061ad91e07013ed26060bd30038918a0ac4741e"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "18"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "44aca2671d18e4a7f511d0a9778d56e9b0092ec19752832e3e2b27dc58b13430"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "18"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "e05107426afa5b6152458a4493c72c4c0e15ac178e5690cc3d0ab3f855b3ede2"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "18"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "7b38812a1d7596fdc9392199ecafd3bc2f0f0f54f017dc9b517b87f36f1161e6"
     },
     {
         "affixes": [
@@ -38030,20 +37818,15 @@
         "affix_carrier_source": "numeric:268de1b23882fa83d943e5a4e47316192405c71df773a4d0ea14ea1c7324bdb1"
     },
     {
-        "affixes": [
-            {
-                "name": "Wild Mage Surge clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Kormor's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "07ef48bd9fd16e10b52d3f4cd50f201a972f841418a39594f9a943331e49d94d"
+        "occurrence_source": "07ef48bd9fd16e10b52d3f4cd50f201a972f841418a39594f9a943331e49d94d",
+        "armor_effect_source": "c220440cefaee69561d159774031be6632213556628c45c6c8f65be9ec99a3bd"
     },
     {
         "affixes": [],
@@ -40568,28 +40351,13 @@
         "affix_carrier_source": "numeric:3754f7868f89c01b91910b085c42cfe951c58692567cb816b61d197b6750e211"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Brawn's Spirits",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ce7d3a274d64823735a86cd588a0ed6913b1fb934aa643a74644e32070214047",
-        "affix_carrier_source": "partial:item:activated:c27296f025595a25a9ce4806c8836689f779c3c1b65674fff62e4df1f1d764db"
+        "affix_carrier_source": "partial:item:activated:c27296f025595a25a9ce4806c8836689f779c3c1b65674fff62e4df1f1d764db",
+        "armor_effect_source": "b72ef531b7a4be1639b7e0c08790b2447205203c6f0163d7e1aeb3dce4ae42d2"
     },
     {
         "affixes": [],
@@ -54245,43 +54013,15 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Spell Resonance",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Soundproof",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "51"
             }
         ],
         "name": "Legendary Robe of Dissonance",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:13d27c2797f687b9dda870912a281776999cd36b15c2d9d6decae35fca2a5bee"
+        "url_source": "wiki_socket_path:13d27c2797f687b9dda870912a281776999cd36b15c2d9d6decae35fca2a5bee",
+        "armor_effect_source": "396fbf4885f789acb5a65146ef45584a013836ba1dafc89e3bc8daf5f2567624",
+        "affix_carrier_source": "partial:item:armor"
     },
     {
         "affixes": [],
@@ -57966,11 +57706,6 @@
     {
         "affixes": [
             {
-                "name": "Dark Discorporation clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
@@ -57986,7 +57721,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e1bec2940425a20429e831128630c4c8bf92203652f563aa63b5264ee50f0063"
     },
     {
         "affixes": [
@@ -64775,16 +64512,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "10"
@@ -64793,7 +64520,8 @@
         "name": "Mushroom Cap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "e6cac07595792be9db76a8d2573f2e0a3698d6eee25f17811db99d6891e99ac9"
     },
     {
         "affixes": [],
@@ -67093,46 +66821,26 @@
         "affix_carrier_source": "numeric:86d78dbddf1d079a9f402074d3808345304ac4c7b93fd52faa792b1affeacd02"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Outfit of the Celestial Avenger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:70850f55ce93df6d30f104d5fa3e66a0d8eef7d45deba35610c4aef366bb8cf5",
         "pack_source": "wiki_access:f762bcb37ba08ea3c9eaa8b0e78da7d67ed60712a88650917b6177a47135e266",
-        "affix_carrier_source": "partial:category:0:0:c225dd2efcf319b0a36daa8f4769015d51aebe54e6c2cb1e7a3c161ec68ecee0"
+        "affix_carrier_source": "partial:category:0:0:c225dd2efcf319b0a36daa8f4769015d51aebe54e6c2cb1e7a3c161ec68ecee0",
+        "armor_effect_source": "e44efe707745eec30938b7219798ea1154060d290f522d3b35089014953e1fbb"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Outfit of the Celestial Guardian",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:78d33deca20b521a9bbbb83557cf4c73b822bc705c03006496cfcfaba12e0b70",
         "pack_source": "wiki_access:d62d8d239ab579edc2fc8eddf83e4d7785850107b5eebb394245b128c6357f5b",
-        "affix_carrier_source": "partial:category:0:0:fd86d876940dcc0a6c075ec086e72bd0564869b32123dca6f910b4c2e2b3b987"
+        "affix_carrier_source": "partial:category:0:0:fd86d876940dcc0a6c075ec086e72bd0564869b32123dca6f910b4c2e2b3b987",
+        "armor_effect_source": "b22b055a8e161e52cedc08f4f64c36dfb7279a88575462bd5de0868c5fff938c"
     },
     {
         "affixes": [],
@@ -70192,20 +69900,15 @@
         "affix_carrier_source": "numeric:e6bf52c3bacebfc849bd8a934bf78aeb432abea3c562b5ed596553cb8d05e702"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Efficacy clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rahkir's Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "30c328749b16d54a0b32092a75a41248a9574d94a9fe2ebb2a38e27b086eb5a2"
+        "occurrence_source": "30c328749b16d54a0b32092a75a41248a9574d94a9fe2ebb2a38e27b086eb5a2",
+        "armor_effect_source": "695b4661c2d417e1b2a039f61f1cb635672591a77b355ac08ae029f4f212ba73"
     },
     {
         "affixes": [
@@ -70784,43 +70487,14 @@
         "affix_carrier_source": "numeric:dde6c7787773b66dc9484784f989f9aff985a1ae66ee6b01d188cef04643ca60"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Inferno clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Regalia of the Phoenix",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0746c82f4c6329f6fe3533c1e879cd9981c4e6d67b67e424d8dbcf89aa9dc05c"
+        "url_source": "wiki_receipt_path:0746c82f4c6329f6fe3533c1e879cd9981c4e6d67b67e424d8dbcf89aa9dc05c",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "74de105b13ff4503939c3689f13268717e4764a7fa1a422c2df62fcb07ca4dd4"
     },
     {
         "affixes": [],
@@ -71495,7 +71169,7 @@
     {
         "affixes": [
             {
-                "name": "Increases spellcasting, melee, and ranged threat by 15%✔",
+                "name": "Increases spellcasting, melee, and ranged threat by 15%\u2714",
                 "type": "Bool",
                 "value": 1
             }
@@ -75154,67 +74828,40 @@
         "armor_effect_source": "fb9ca0008bccaf94963b820fbef387eabf8393d56ecb8c60153d65454b5bf4ff"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f5e55eb73b0520674bfa05083c903713ef7b84aae1a62b6361deab074f3109dc",
-        "ordered_roll_source": "ceba5430742bf546d5215f61a1a29edea91d2902372e61c1954c8b9bc4a10559"
+        "ordered_roll_source": "ceba5430742bf546d5215f61a1a29edea91d2902372e61c1954c8b9bc4a10559",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "231d516f951a053e7cdb496141f53f82f4f6fb15b9658a47632b07f5295137e6"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2cd7b82677ef7ea8e9c5e92620ad00662dbbd0564a7ed223b026326e48b9513b",
-        "ordered_roll_source": "3cffa7241ede8ef1058af015530c3c3de5b83491a072d8a3c5f2198088e1f0cd"
+        "ordered_roll_source": "3cffa7241ede8ef1058af015530c3c3de5b83491a072d8a3c5f2198088e1f0cd",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "afc1d104d4206a4c0ca957dee160b2484bd11f86f282720aed96a6b3aa0bf56a"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Shade's Hood (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9d873ee4ce4636de6e3b8b6e4e57aaff48780c62c52a72297ba8e66a3bbb53b7",
-        "ordered_roll_source": "d99a1c3baab9f304dfe6fcfd5e1ccc75515d1571b1fffaae8071c44fb321d946"
+        "ordered_roll_source": "d99a1c3baab9f304dfe6fcfd5e1ccc75515d1571b1fffaae8071c44fb321d946",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "83a53300c6e58d299ff4dc8e25e184eaac062276ac9811126a55d24fac079eab"
     },
     {
         "affixes": [],
@@ -80392,20 +80039,15 @@
         "occurrence_source": "7480beb3d92170bb87bb4fae7fc91fa4ac289476517541549408cb993c9dbf44"
     },
     {
-        "affixes": [
-            {
-                "name": "True Seeing clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Stave of the Seer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:6abd2f3e4c5b2cf89e601cae54d4e92511252d40507e73efdcdfb9c5f4e58653",
-        "affix_carrier_source": "partial:category:lines:763f03dbe90336f793e128991fec1dc68c2ed4fdf7c9b353c622a9de3ff15623"
+        "affix_carrier_source": "partial:category:lines:763f03dbe90336f793e128991fec1dc68c2ed4fdf7c9b353c622a9de3ff15623",
+        "armor_effect_source": "ac44241277c2ac65a6cc409aa7900209333a0801b1ea66cac1d3f214c254bda2"
     },
     {
         "affixes": [],
@@ -83670,11 +83312,6 @@
     {
         "affixes": [
             {
-                "name": "Dark Discorporation clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
@@ -83690,7 +83327,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "5bfc3ca4d211b1ae6d813788768bd47399c53932a080affe63b9da7695da0c89"
     },
     {
         "affixes": [
