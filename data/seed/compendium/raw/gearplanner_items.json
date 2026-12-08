@@ -57921,11 +57921,6 @@
     {
         "affixes": [
             {
-                "name": "Dark Discorporation clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
@@ -57941,7 +57936,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e1bec2940425a20429e831128630c4c8bf92203652f563aa63b5264ee50f0063"
     },
     {
         "affixes": [
@@ -83598,11 +83595,6 @@
     {
         "affixes": [
             {
-                "name": "Dark Discorporation clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
@@ -83618,7 +83610,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "5bfc3ca4d211b1ae6d813788768bd47399c53932a080affe63b9da7695da0c89"
     },
     {
         "affixes": [

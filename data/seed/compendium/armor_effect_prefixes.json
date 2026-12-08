@@ -2720,6 +2720,50 @@
       },
       "wiki_type": "Jewelry/Trinket",
       "required_race": null
+    },
+    "The Dark Six-Fingered Glove": {
+      "name": "The Dark Six-Fingered Glove",
+      "url": "/page/Item:The_Dark_Six-Fingered_Glove",
+      "ml": 18,
+      "revision": 682160,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "prefix": [
+        "Dark Discorporation"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."
+      },
+      "wiki_type": "Clothing/Gloves",
+      "required_race": null
+    },
+    "Legendary The Dark Six-Fingered Glove": {
+      "name": "Legendary The Dark Six-Fingered Glove",
+      "url": "/page/Item:Legendary_The_Dark_Six-Fingered_Glove",
+      "ml": 32,
+      "revision": 682161,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "prefix": [
+        "Dark Discorporation"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."
+      },
+      "wiki_type": "Clothing/Gloves",
+      "required_race": null
     }
   }
 }

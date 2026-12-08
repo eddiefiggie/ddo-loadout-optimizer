@@ -41,6 +41,8 @@ def printed_grants(label):
         return [("Rage clicky", "Bool", 1)]
     if label in {"Curse of Foolishness", "Curse of Dullness"}:
         return [(label, "Bool", 1)]
+    if label == "Dark Discorporation":
+        return [("Dark Discorporation clicky", "Bool", 1)]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):
