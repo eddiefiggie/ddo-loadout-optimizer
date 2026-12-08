@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2433
+    assert sum(len(r["affixes"]) for r in rows) == 2426
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2489,7 +2489,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 70 and owners.keys() == records.keys()
+    assert len(records) == 77 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2504,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 87
+    assert count == 94
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2679,3 +2679,25 @@ def test_livewood_core_rough_hide_has_its_own_natural_armor_type_and_position():
         label = row["prefix"][position]
         assert effects.printed_grants(label) == [("Armor Class", "Primal Natural", str(amount))]
         assert f"+{amount} Primal bonus to your natural armor" in row["tooltips"][label]
+
+
+def test_construct_fortification_docents_pin_scope_race_and_printed_position():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    label = "Construct Fortification (10%)"
+    for name, pos in (("Docent of Grace", 5), ("Epic Docent of Grace", 5),
+                      ("Legendary Docent of Grace", 5), ("Docent of the Flames", 2),
+                      ("Dragontouched Docent", 1), ("Epic Red Dragonscale Docent", 7),
+                      ("Legendary Red Dragonscale Docent", 7)):
+        row = rows[name]
+        assert row["required_race"] == "Warforged"
+        assert row["positions"] == [[pos, 0]] and row["prefix"][pos] == label
+        assert effects.restore(raw[name], row, meta[name]) == [
+            {"name": "Fortification", "type": "Insight", "value": "10"}]
+        for changed in (dict(row, required_race="any"),
+                        dict(row, tooltip_scope={label: "10% Enhancement Fortification"})):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(raw[name], changed, meta[name])

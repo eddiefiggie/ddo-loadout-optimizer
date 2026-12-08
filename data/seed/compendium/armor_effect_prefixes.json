@@ -1637,6 +1637,185 @@
       "tooltips": {
         "Rough Hide +6": "Rough Hide +6: This item fuses with your body and toughens your skin, providing a +6 Primal bonus to your natural armor."
       }
+    },
+    "Docent of Grace": {
+      "name": "Docent of Grace",
+      "url": "/page/Item:Docent_of_Grace",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 10,
+      "revision": 629553,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Dexterity +6",
+        "Balance +12",
+        "Tumble +12",
+        "Immunity to Slippery Surfaces",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Epic Docent of Grace": {
+      "name": "Epic Docent of Grace",
+      "url": "/page/Item:Epic_Docent_of_Grace",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 629992,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Dexterity +9",
+        "Balance +17",
+        "Tumble +17",
+        "Freedom of Movement",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Legendary Docent of Grace": {
+      "name": "Legendary Docent of Grace",
+      "url": "/page/Item:Legendary_Docent_of_Grace",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632116,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dexterity +14",
+        "Balance +21",
+        "Tumble +21",
+        "Freedom of Movement",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Docent of the Flames": {
+      "name": "Docent of the Flames",
+      "url": "/page/Item:Docent_of_the_Flames",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629576,
+      "prefix": [
+        "Nightshield — 1 Charges (Recharged/Day:1)",
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Dragontouched Docent": {
+      "name": "Dragontouched Docent",
+      "url": "/page/Item:Dragontouched_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 16,
+      "revision": 629616,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Epic Red Dragonscale Docent": {
+      "name": "Epic Red Dragonscale Docent",
+      "url": "/page/Item:Epic_Red_Dragonscale_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 20,
+      "revision": 630315,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Eternal Fire",
+        "Fire Lore +16%",
+        "Combustion +111",
+        "Fire Resistance +36",
+        "Fire Guard II",
+        "Incineration Guard",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
+    },
+    "Legendary Red Dragonscale Docent": {
+      "name": "Legendary Red Dragonscale Docent",
+      "url": "/page/Item:Legendary_Red_Dragonscale_Docent",
+      "type": "Docents",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 632733,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "Fire Lore +22%",
+        "Combustion +151",
+        "Fire Resistance +54",
+        "Fire Guard II",
+        "Incineration Guard",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "required_race": "Warforged",
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% chance to negate a critical hit or sneak attack and roll normal damage; Insight bonus for stacking with other sources of fortification."
+      }
     }
   }
 }

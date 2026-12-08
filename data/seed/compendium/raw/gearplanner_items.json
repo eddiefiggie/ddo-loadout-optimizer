@@ -16225,19 +16225,14 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Grace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:lines:8aad553af5633b49bb8fd523e30ef4768097b1660f16fd7dd42047d7830d93dc"
+        "affix_carrier_source": "partial:category:lines:8aad553af5633b49bb8fd523e30ef4768097b1660f16fd7dd42047d7830d93dc",
+        "armor_effect_source": "c190144f8aac2e0d598118a2decd8223d0bafe3470f56cd9486ced6acfac4da3"
     },
     {
         "affixes": [
@@ -16471,19 +16466,14 @@
         "affix_carrier_source": "numeric:114e3676652f30088784471a3addb397611b9f513d374f45584db0c2230f6811"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Flames",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:0dc72bf02bab368d1a7aef88aff49f926fdfca5804c29ec29b1dd04cdb04c2b2"
+        "affix_carrier_source": "partial:item:passive:0dc72bf02bab368d1a7aef88aff49f926fdfca5804c29ec29b1dd04cdb04c2b2",
+        "armor_effect_source": "d9a25a6d9cdf2b6f7b7c426edc7b93170e928e11a2ffd4755af776001f599a7e"
     },
     {
         "affixes": [],
@@ -17085,18 +17075,13 @@
         "affix_carrier_source": "numeric:8f543c44c50f1ab723e216f01a89b0458a5343f4d60bc79da84308aead3c6f76"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Dragontouched Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:bfae2e29cc5d8f0a42a104d4ebc8c08a71a6bbf2cf8f11435d2071dcb62709d3"
+        "affix_carrier_source": "partial:category:0:0:bfae2e29cc5d8f0a42a104d4ebc8c08a71a6bbf2cf8f11435d2071dcb62709d3",
+        "armor_effect_source": "c953ce849f996a3795f635757de484b0189a8b76fc15bd5fddfdbd1740879a54"
     },
     {
         "affixes": [],
@@ -21805,18 +21790,13 @@
         "affix_carrier_source": "partial:category:item:passive:c39e2005e25c1f5b42f3cb8fa29d70d57f3081633923f73f4f6868c65e4c94d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Grace",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3ad92e82a668a7fc7a02251d1c2b3c274c66294176ae8ec08acfd7fe9dbc94eb",
-        "affix_carrier_source": "partial:category:lines:499b3b7dbb705374dc52600fe9189e4745472cfff029afecf8860f829422b3e3"
+        "affix_carrier_source": "partial:category:lines:499b3b7dbb705374dc52600fe9189e4745472cfff029afecf8860f829422b3e3",
+        "armor_effect_source": "d2bbf955167e1098f8933ceaf7f0b4f79a3c02a550e0dfcaaca133c9b7fee14c"
     },
     {
         "affixes": [
@@ -24437,20 +24417,15 @@
         "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Red Dragonscale Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:item:passive:b196bd54e73799083b75b5b6a38fefaa3880b8bbcb4ddea33560877071059ba3"
+        "affix_carrier_source": "partial:category:item:passive:b196bd54e73799083b75b5b6a38fefaa3880b8bbcb4ddea33560877071059ba3",
+        "armor_effect_source": "0c534b9b2f85955e4f6b651484be0db2038fa429cc222ee577797ad72d6cc84b"
     },
     {
         "affixes": [],
@@ -44562,18 +44537,13 @@
         "affix_carrier_source": "numeric:97bd7be36a93a4d52506d1ab16aabf6c29788e9fc052d9bc64ae00db26249b2c"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Docent of Grace",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7ce10606df025c89322e2770c6fa65c37ba3620012b7c21a1707af685cede017",
-        "affix_carrier_source": "partial:category:lines:b1dee38500078e0f0d5fbefd0d83baaca93bf706bb8f8450ea695a490bad8e06"
+        "affix_carrier_source": "partial:category:lines:b1dee38500078e0f0d5fbefd0d83baaca93bf706bb8f8450ea695a490bad8e06",
+        "armor_effect_source": "f927c49397a11488e1d0f4b69a8370e3c3534718dae564334c258ec85abb91fb"
     },
     {
         "affixes": [],
@@ -53798,19 +53768,14 @@
         "affix_carrier_source": "numeric:51efef6706c5b1e5a97cc438c52b6a0fb11c01254116e5dccd9f47d541d62745"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Red Dragonscale Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:96c37b3b5d4fc68e7216c5925aa402b82cc4ae60697364640be82c344c2a86a5"
+        "affix_carrier_source": "partial:category:item:passive:96c37b3b5d4fc68e7216c5925aa402b82cc4ae60697364640be82c344c2a86a5",
+        "armor_effect_source": "631990f1c321ce88d3219a264c1798badb3c87f2ca3c1e35794a04b9298d68cc"
     },
     {
         "affixes": [],
