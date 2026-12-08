@@ -3173,6 +3173,159 @@
         "Deathblock IX": "Passive: 27% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
       },
       "wiki_type": "Clothing"
+    },
+    "Epic Ironweave Robe": {
+      "name": "Epic Ironweave Robe",
+      "url": "/page/Item:Epic_Ironweave_Robe",
+      "ml": 20,
+      "revision": 686723,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "Greater Spark",
+        "+6 Enhancement Bonus",
+        "Wizardry +195",
+        "Lightning Lore +16%",
+        "Magnetism +111",
+        "Protection +8"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tooltips": {
+        "Greater Spark": "Activated, 3 charges, 3/day. +20 Alchemical Electric spell power for three minutes.",
+        "+6 Enhancement Bonus": "Enhancement to armor class.",
+        "Wizardry +195": "195 Enhancement maximum spell points.",
+        "Lightning Lore +16%": "16% Equipment Electricity spell critical chance.",
+        "Magnetism +111": "111 Equipment Electricity spell power.",
+        "Protection +8": "8 Deflection armor class."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Epic Robe of Dissonance": {
+      "name": "Epic Robe of Dissonance",
+      "url": "/page/Item:Epic_Robe_of_Dissonance",
+      "ml": 20,
+      "revision": 630342,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spell Resonance",
+        "Soundproof",
+        "Resonance +111",
+        "Impulse +111",
+        "Sonic Resistance +36"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "Enhancement to armor class.",
+        "Spell Resonance": "Chance when casting Force or Sonic spells to gain +20 Alchemical spell power of the respective type for 30 seconds.",
+        "Soundproof": "Protects against stun, daze, and disorientation from sound-based spells.",
+        "Resonance +111": "111 Equipment Sonic spell power.",
+        "Impulse +111": "111 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
+        "Sonic Resistance +36": "36 Enhancement Sonic resistance."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Legendary Robe of Dissonance": {
+      "name": "Legendary Robe of Dissonance",
+      "url": "/page/Item:Legendary_Robe_of_Dissonance",
+      "ml": 30,
+      "revision": 632780,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Spell Resonance",
+        "Soundproof",
+        "Resonance +146",
+        "Impulse +146",
+        "Sonic Resistance +51"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "Enhancement to armor class.",
+        "Spell Resonance": "Chance when casting Force or Sonic spells to gain +20 Alchemical spell power of the respective type for 30 seconds.",
+        "Soundproof": "Protects against stun, daze, and disorientation from sound-based spells.",
+        "Resonance +146": "146 Equipment Sonic spell power.",
+        "Impulse +146": "146 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
+        "Sonic Resistance +51": "51 Enhancement Sonic resistance."
+      },
+      "wiki_type": "Clothing"
     }
   }
 }

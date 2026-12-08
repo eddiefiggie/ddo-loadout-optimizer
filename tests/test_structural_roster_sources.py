@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2341
+    assert sum(len(r["affixes"]) for r in rows) == 2323
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 131 and owners.keys() == records.keys()
+    assert len(records) == 134 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 179
+    assert count == 197
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3039,3 +3039,28 @@ def test_ml27_belt_and_outfits_restore_deathblock_only():
         ]
         with TestCase().assertRaises(ValueError):
             effects.restore(raw[name], dict(row, tooltips={label: "Instant death immunity only"}), meta)
+
+
+def test_three_robe_receipts_preserve_separate_unsourced_body_ac():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, revision, armor in [
+        ("Epic Ironweave Robe", 686723, "6"),
+        ("Epic Robe of Dissonance", 630342, "6"),
+        ("Legendary Robe of Dissonance", 632780, "15"),
+    ]:
+        item = raw[name]
+        row = effects.armor_effect_hosts()[name]
+        meta = HM.load()["records"][name]
+        assert row["revision"] == revision and row["positions"] == [[i, i + 1] for i in range(6)]
+        assert item["affixes"] == [dict(name="Armor Class", type="Armor", value=armor)]
+        restored = effects.restore(item, row, meta)
+        assert restored[:1] == item["affixes"] and len(restored) == 7
+        names = ["Greater Spark clicky"] if name == "Epic Ironweave Robe" else ["Spell Resonance", "Soundproof"]
+        assert [a["name"] for a in restored if a["type"] == "Bool" and a["value"] == 1] == names
+        with TestCase().assertRaises(ValueError):
+            effects.restore(item, dict(row, tooltips={}), meta)
+        with TestCase().assertRaises(ValueError):
+            effects.printed_grants(f"+{armor} Enhancement Bonus")

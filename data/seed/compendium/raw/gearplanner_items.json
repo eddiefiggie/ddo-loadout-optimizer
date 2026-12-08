@@ -23230,42 +23230,14 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "6"
-            },
-            {
-                "name": "Greater Spark clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "8"
             }
         ],
         "name": "Epic Ironweave Robe",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bd9e0a52703bbe9a98b930da9c448cec6a1d9737042ed659c4471a890c6987c3"
+        "url_source": "wiki_socket_path:bd9e0a52703bbe9a98b930da9c448cec6a1d9737042ed659c4471a890c6987c3",
+        "armor_effect_source": "941b18d1a156501f37aa2e88a7136d58438981801fcf0ce5898ad3ccbf01ced6",
+        "affix_carrier_source": "partial:item:armor"
     },
     {
         "affixes": [],
@@ -24619,42 +24591,14 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Spell Resonance",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Soundproof",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "36"
             }
         ],
         "name": "Epic Robe of Dissonance",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:e2000e34a49f5cfeefe7d1bb4320260da965ae76b500745e8ce1ee5576b87c5e"
+        "url_source": "wiki_socket_path:e2000e34a49f5cfeefe7d1bb4320260da965ae76b500745e8ce1ee5576b87c5e",
+        "armor_effect_source": "3dcca0c525844881afc0aad5f0d4849aa7a938556b3d4234d8e75c9c15a85415",
+        "affix_carrier_source": "partial:item:armor"
     },
     {
         "affixes": [
@@ -54102,43 +54046,15 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Spell Resonance",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Soundproof",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Sonic Resistance",
-                "type": "Enhancement",
-                "value": "51"
             }
         ],
         "name": "Legendary Robe of Dissonance",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:13d27c2797f687b9dda870912a281776999cd36b15c2d9d6decae35fca2a5bee"
+        "url_source": "wiki_socket_path:13d27c2797f687b9dda870912a281776999cd36b15c2d9d6decae35fca2a5bee",
+        "armor_effect_source": "396fbf4885f789acb5a65146ef45584a013836ba1dafc89e3bc8daf5f2567624",
+        "affix_carrier_source": "partial:item:armor"
     },
     {
         "affixes": [],
@@ -71315,7 +71231,7 @@
     {
         "affixes": [
             {
-                "name": "Increases spellcasting, melee, and ranged threat by 15%✔",
+                "name": "Increases spellcasting, melee, and ranged threat by 15%\u2714",
                 "type": "Bool",
                 "value": 1
             }

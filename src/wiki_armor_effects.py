@@ -11,7 +11,27 @@ def armor_effect_hosts():
     return json.loads(SHARD.with_name("armor_effect_prefixes.json").read_text())["records"]
 
 
-def printed_grants(label):
+ROBE_GRANTS = {
+    "Greater Spark": ("Greater Spark clicky", "Bool", 1),
+    "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+    "+15 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+15"),
+    "Wizardry +195": ("Wizardry", "Enhancement", "195"),
+    "Lightning Lore +16%": ("Lightning Lore", "Equipment", "16"),
+    "Magnetism +111": ("Electric Spell Power", "Equipment", "111"),
+    "Protection +8": ("Armor Class", "Deflection", "8"),
+    "Spell Resonance": ("Spell Resonance", "Bool", 1),
+    "Soundproof": ("Soundproof", "Bool", 1),
+}
+for amount in (111, 146):
+    ROBE_GRANTS[f"Resonance +{amount}"] = ("Sonic Spell Power", "Equipment", str(amount))
+    ROBE_GRANTS[f"Impulse +{amount}"] = ("Force Spell Power", "Equipment", str(amount))
+for amount in (36, 51):
+    ROBE_GRANTS[f"Sonic Resistance +{amount}"] = ("Sonic Resistance", "Enhancement", str(amount))
+
+
+def printed_grants(label, *, cloth_armor=False):
+    if cloth_armor and label in ROBE_GRANTS:
+        return [ROBE_GRANTS[label]]
     deathblock_absorption = {"Deathblock II": "6", "Deathblock IV": "12", "Deathblock VI": "18", "Deathblock VII": "21", "Deathblock VIII": "24", "Deathblock IX": "27"}
     if label in deathblock_absorption:
         return [("Negative Energy Absorption", "Enhancement", deathblock_absorption[label]), ("Deathblock", "Bool", 1)]
@@ -92,7 +112,7 @@ def restore(item, row, metadata):
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
-        for name, bonus, value in printed_grants(row["prefix"][printed]):
+        for name, bonus, value in printed_grants(row["prefix"][printed], cloth_armor=row["type"] == "Cloth armor"):
             affix = dict(name=name, type=bonus, value=value)
             if affix in tail:
                 raise ValueError(f"{item['name']}: duplicate armor effect")
