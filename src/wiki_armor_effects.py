@@ -12,6 +12,12 @@ def armor_effect_hosts():
 
 
 ROBE_GRANTS = {
+    "Greater Inferno": ("Greater Inferno clicky", "Bool", 1),
+    "Evocation Focus I": ("Evocation Focus", "Equipment", "1"),
+    "Combustion +78": ("Fire Spell Power", "Equipment", "78"),
+    "Fire Lore III": ("Fire Lore", "Equipment", "3"),
+    "Feather Falling": ("Feather Falling", "Bool", 1),
+    "Suppressed Power": ("Suppressed Power", "Bool", 1),
     "Greater Spark": ("Greater Spark clicky", "Bool", 1),
     "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
     "+15 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+15"),
@@ -27,6 +33,16 @@ for amount in (111, 146):
     ROBE_GRANTS[f"Impulse +{amount}"] = ("Force Spell Power", "Equipment", str(amount))
 for amount in (36, 51):
     ROBE_GRANTS[f"Sonic Resistance +{amount}"] = ("Sonic Resistance", "Enhancement", str(amount))
+
+
+DETHEK_GRANTS = {
+    "Spellcasting Implement +39": ("Universal Spell Power", "Implement", "39"),
+    "Permanent Efficacy": ("Permanent Efficacy", "Bool", 1),
+    "Insightful Devotion +71": ("Positive Spell Power", "Insight", "71"),
+    "Natural Armor +13": ("Armor Class", "Natural", "13"),
+    "Stone Paws": ("Stone Paws", "Bool", 1),
+    "Runic Revitalization": ("Runic Revitalization", "Bool", 1),
+}
 
 
 def printed_grants(label, *, cloth_armor=False):
@@ -107,12 +123,22 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    dethek = row["name"] == "Dethek Runestone"
+    if dethek:
+        if (row["revision"], row["ml"], row["type"], row.get("infobox_shield_bonus")) != (
+                681142, 26, "Large shields", 23):
+            raise ValueError("Dethek Runestone: changed shield infobox")
+        tail.insert(0, dict(name="Armor Class", type="Shield", value="23"))
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
-        for name, bonus, value in printed_grants(row["prefix"][printed], cloth_armor=row["type"] == "Cloth armor"):
+        label = row["prefix"][printed]
+        if dethek and label not in DETHEK_GRANTS:
+            raise ValueError(f"Dethek Runestone: unsupported printed effect {label!r}")
+        grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
+        for name, bonus, value in grants:
             affix = dict(name=name, type=bonus, value=value)
             if affix in tail:
                 raise ValueError(f"{item['name']}: duplicate armor effect")

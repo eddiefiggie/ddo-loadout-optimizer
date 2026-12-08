@@ -3326,6 +3326,111 @@
         "Sonic Resistance +51": "51 Enhancement Sonic resistance."
       },
       "wiki_type": "Clothing"
+    },
+    "Regalia of the Phoenix": {
+      "name": "Regalia of the Phoenix",
+      "url": "/page/Item:Regalia_of_the_Phoenix",
+      "ml": 18,
+      "revision": 708668,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "Greater Inferno",
+        "Evocation Focus I",
+        "Combustion +78",
+        "Fire Lore III",
+        "Feather Falling",
+        "Suppressed Power"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Greater Inferno": "Activated +20 Alchemical Fire spell power for three minutes, three uses/day.",
+        "Evocation Focus I": "+1 Equipment Evocation spell DC.",
+        "Combustion +78": "+78 Equipment Fire spell power.",
+        "Fire Lore III": "13% Equipment Fire spell critical chance.",
+        "Feather Falling": "Slows descent.",
+        "Suppressed Power": "Upgrade only: Evocation Focus I to II (+1 to +2 Equipment), Fire Lore III to V (13% to 15% Equipment); binds to character on acquire and becomes Exclusive."
+      },
+      "wiki_type": "Clothing"
+    },
+    "Dethek Runestone": {
+      "name": "Dethek Runestone",
+      "url": "/page/Item:Dethek_Runestone",
+      "ml": 26,
+      "revision": 681142,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "prefix": [
+        "Spellcasting Implement +39",
+        "+13 Enhancement Bonus",
+        "Permanent Efficacy",
+        "Insightful Devotion +71",
+        "Natural Armor +13",
+        "Stone Paws",
+        "Runic Revitalization"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +39": "+39 Implement Universal spell power.",
+        "+13 Enhancement Bonus": "+13 Enhancement to attack and damage rolls.",
+        "Permanent Efficacy": "Passive +20 Alchemical to each spell power.",
+        "Insightful Devotion +71": "+71 Insight Positive spell power.",
+        "Natural Armor +13": "+13 Natural Armor bonus to AC.",
+        "Stone Paws": "Animal Form only: +2[W] and DR 15/Adamantine.",
+        "Runic Revitalization": "Positive Energy spell casts have a 10% chance to grant 100 temporary HP and 50 temporary SP for 60 seconds, once per 120 seconds."
+      },
+      "wiki_type": "Large Shield",
+      "infobox_shield_bonus": 23
     }
   }
 }

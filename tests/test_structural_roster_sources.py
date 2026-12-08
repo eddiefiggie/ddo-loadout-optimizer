@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2323
+    assert sum(len(r["affixes"]) for r in rows) == 2310
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 134 and owners.keys() == records.keys()
+    assert len(records) == 136 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 197
+    assert count == 210
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3064,3 +3064,29 @@ def test_three_robe_receipts_preserve_separate_unsourced_body_ac():
             effects.restore(item, dict(row, tooltips={}), meta)
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(f"+{armor} Enhancement Bonus")
+
+
+def test_regalia_and_dethek_keep_rank_upgrade_and_shield_scope_separate():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    rows = effects.armor_effect_hosts()
+    meta = HM.load()["records"]
+    name = "Regalia of the Phoenix"
+    restored = effects.restore(raw[name], rows[name], meta[name])
+    assert [(a["name"], a["value"]) for a in restored] == [
+        ("Greater Inferno clicky", 1), ("Evocation Focus", "1"), ("Fire Spell Power", "78"),
+        ("Fire Lore", "3"), ("Feather Falling", 1), ("Suppressed Power", 1),
+    ]
+    name = "Dethek Runestone"
+    row = rows[name]
+    assert raw[name]["affixes"] == [dict(name="Enhancement Bonus (Armor)", type="Enhancement", value="+13")]
+    assert [i for i, _ in row["positions"]] == [0, 2, 3, 4, 5, 6]
+    restored = effects.restore(raw[name], row, meta[name])
+    assert restored[0] == dict(name="Armor Class", type="Shield", value="23")
+    assert restored[2] == raw[name]["affixes"][0]
+    for changed in (dict(row, infobox_shield_bonus=13), dict(row, positions=[[1, 1]]),
+                    dict(row, tooltips={}), dict(row, revision=681143)):
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], changed, meta[name])

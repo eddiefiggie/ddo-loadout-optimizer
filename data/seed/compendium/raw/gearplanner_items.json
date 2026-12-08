@@ -15017,44 +15017,9 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "23"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "39"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+13"
-            },
-            {
-                "name": "Permanent Efficacy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Insight",
-                "value": "71"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "13"
-            },
-            {
-                "name": "Stone Paws",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Runic Revitalization",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Dethek Runestone",
@@ -15062,7 +15027,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:317da1c9a19f25dae8bfadd3a343d5351a1e205c013e495083263bb6d1ae7516"
+        "url_source": "wiki_socket_path:317da1c9a19f25dae8bfadd3a343d5351a1e205c013e495083263bb6d1ae7516",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "d8c662a0dfa8ca4cf8f721def692a69d5588d63511f5ab88294b49ec039587b5"
     },
     {
         "affixes": [],
@@ -70520,43 +70487,14 @@
         "affix_carrier_source": "numeric:dde6c7787773b66dc9484784f989f9aff985a1ae66ee6b01d188cef04643ca60"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Inferno clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Regalia of the Phoenix",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0746c82f4c6329f6fe3533c1e879cd9981c4e6d67b67e424d8dbcf89aa9dc05c"
+        "url_source": "wiki_receipt_path:0746c82f4c6329f6fe3533c1e879cd9981c4e6d67b67e424d8dbcf89aa9dc05c",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "74de105b13ff4503939c3689f13268717e4764a7fa1a422c2df62fcb07ca4dd4"
     },
     {
         "affixes": [],
