@@ -54002,19 +54002,13 @@
         "affix_carrier_source": "numeric:67c80c26ab7d65a93a903b86fd0773fd242bf31cff5d534e0be41f56c29a30dc"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Robe of Dissonance",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:13d27c2797f687b9dda870912a281776999cd36b15c2d9d6decae35fca2a5bee",
-        "armor_effect_source": "396fbf4885f789acb5a65146ef45584a013836ba1dafc89e3bc8daf5f2567624",
+        "armor_effect_source": "eaad92b6a09b03fefff93ecd9a511241ad20711f9d384b8e297838ac4e26db36",
         "affix_carrier_source": "partial:item:armor"
     },
     {
@@ -82762,43 +82756,14 @@
         "affix_carrier_source": "numeric:05c25c651e2af38570764d5623d33ae0a7e13b95967c8fc52361e9f6e57e50bb"
     },
     {
-        "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Rune Arm Imbue: Evil Shot",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Ghost Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disrupting Weapons",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Astral Projector",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "de0eac299d5a5dcf6bf3ba023b4c884771651c8ddc8107f651fd38618ae5296b"
     },
     {
         "affixes": [],
@@ -83605,43 +83570,14 @@
         "affix_carrier_source": "partial:lines:6be38692c6b0fecac3d05f45f4cb31e083411289d36ecc6a2e77e07a3a5f0704"
     },
     {
-        "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Rune Arm Imbue: Evil Shot",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Ghost Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "115"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disrupting Weapons",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Epic Astral Projector",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "91c0c59b4d9c6169e10b315896845c5b0d11f5a375cc31d4e25a087b8afc9574"
     },
     {
         "affixes": [],

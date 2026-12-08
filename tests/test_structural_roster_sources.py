@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2309
+    assert sum(len(r["affixes"]) for r in rows) == 2296
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 136 and owners.keys() == records.keys()
+    assert len(records) == 138 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 211
+    assert count == 224
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3041,7 +3041,7 @@ def test_ml27_belt_and_outfits_restore_deathblock_only():
             effects.restore(raw[name], dict(row, tooltips={label: "Instant death immunity only"}), meta)
 
 
-def test_three_robe_receipts_preserve_separate_unsourced_body_ac():
+def test_three_robe_receipts_preserve_separate_body_ac():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
 
@@ -3055,9 +3055,10 @@ def test_three_robe_receipts_preserve_separate_unsourced_body_ac():
         row = effects.armor_effect_hosts()[name]
         meta = HM.load()["records"][name]
         assert row["revision"] == revision and row["positions"] == [[i, i + 1] for i in range(6)]
-        assert item["affixes"] == [dict(name="Armor Class", type="Armor", value=armor)]
+        body = [dict(name="Armor Class", type="Armor", value=armor)]
+        assert item["affixes"] == ([] if revision == 632780 else body)
         restored = effects.restore(item, row, meta)
-        assert restored[:1] == item["affixes"] and len(restored) == 7
+        assert restored[:1] == body and len(restored) == 7
         names = ["Greater Spark clicky"] if name == "Epic Ironweave Robe" else ["Spell Resonance", "Soundproof"]
         assert [a["name"] for a in restored if a["type"] == "Bool" and a["value"] == 1] == names
         with TestCase().assertRaises(ValueError):
@@ -3099,3 +3100,21 @@ def test_regalia_and_dethek_keep_rank_upgrade_and_shield_scope_separate():
                     dict(row, tooltips={}), dict(row, revision=681143)):
         with TestCase().assertRaises(ValueError):
             effects.restore(raw[name], changed, meta[name])
+
+
+def test_projector_worn_imbue_rank_and_fired_shot_have_distinct_coordinates():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    for name, tier, rank in [("The Astral Projector", "3", "2"), ("The Epic Astral Projector", "5", "4")]:
+        row = effects.armor_effect_hosts()[name]
+        grants = effects._projector_grants(row)
+        assert [a["value"] for a in grants[:3]] == [tier, rank, 1]
+        assert [a["name"] for a in grants] == [
+            "Maximum Charge Tier", "Rune Arm Imbue: Evil Shot", "Ghost Shot",
+            "Radiance", "Ghostly", "Disrupting Weapons",
+        ]
+        for changed in (dict(row, positions=sorted(row["positions"])), dict(row, ml=0),
+                        dict(row, prefix=[*row["prefix"][:7], "Imbue Dice", *row["prefix"][8:]])):
+            with TestCase().assertRaises(ValueError):
+                effects._projector_grants(changed)

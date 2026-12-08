@@ -117,6 +117,30 @@ def signature(row, residual, carrier):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
+def _projector_grants(row):
+    # The worn imbue prints after the socket but precedes the fired shot in the roster.
+    hosts = {
+        "The Astral Projector": (720636, 7, "III", "3", "II", "2", "66", "18"),
+        "The Epic Astral Projector": (720635, 21, "V", "5", "IV", "4", "115", "28"),
+    }
+    rev, ml, tier, tier_value, rank, rank_value, power, life = hosts[row["name"]]
+    labels = [f"Maximum Charge Tier {tier}", "Ghost Shot", f"Radiance +{power}",
+              f"Lifesealed +{life}", "Ghostly", "Disrupting Weapons", "Green Augment Slot",
+              f"Rune Arm Imbue: Evil Shot {rank}", "Craftable Rune Arm"]
+    if ((row["revision"], row["ml"], row["type"], row["slot"]) != (rev, ml, "Rune Arms", "Offhand")
+            or row["prefix"] != labels
+            or row["positions"] != [[0, 0], [7, 1], [1, 2], [2, 3], [4, 4], [5, 5]]):
+        raise ValueError(f"{row['name']}: changed rune arm identity, rank or occurrence")
+    return [
+        dict(name="Maximum Charge Tier", type="Untyped", value=tier_value),
+        dict(name="Rune Arm Imbue: Evil Shot", type="Untyped", value=rank_value),
+        dict(name="Ghost Shot", type="Bool", value=1),
+        dict(name="Radiance", type="Equipment", value=power),
+        dict(name="Ghostly", type="Bool", value=1),
+        dict(name="Disrupting Weapons", type="Bool", value=1),
+    ]
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -124,6 +148,15 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] in ("The Astral Projector", "The Epic Astral Projector"):
+        if tail:
+            raise ValueError(f"{item['name']}: unexpected residual rune arm grants")
+        return _projector_grants(row)
+    if row["name"] == "Legendary Robe of Dissonance":
+        if (row["revision"] != 632780 or row["type"] != "Cloth armor"
+                or row.get("body_infobox") != {"armor_bonus": 15, "race_absolutely_excluded": "Warforged"}):
+            raise ValueError("Legendary Robe of Dissonance: changed body armor infobox")
+        tail.insert(0, dict(name="Armor Class", type="Armor", value="15"))
     dethek = row["name"] == "Dethek Runestone"
     if dethek:
         if (row["revision"], row["ml"], row["type"], row.get("infobox_shield_bonus")) != (

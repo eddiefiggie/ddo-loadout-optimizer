@@ -3325,7 +3325,11 @@
         "Impulse +146": "146 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
         "Sonic Resistance +51": "51 Enhancement Sonic resistance."
       },
-      "wiki_type": "Clothing"
+      "wiki_type": "Clothing",
+      "body_infobox": {
+        "armor_bonus": 15,
+        "race_absolutely_excluded": "Warforged"
+      }
     },
     "Regalia of the Phoenix": {
       "name": "Regalia of the Phoenix",
@@ -3447,6 +3451,114 @@
           "url": "https://ddowiki.com/index.php?title=Shield_bashing&oldid=706305",
           "scope": "Active and passive bashes use shield stats, bonuses and effects. A secondary bash has a separate attack roll. Active bashing negates shield DR and negates shield AC unless the wearer has Improved Shield Bash."
         }
+      }
+    },
+    "The Astral Projector": {
+      "name": "The Astral Projector",
+      "url": "/page/Item:The_Astral_Projector",
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 720636,
+      "prefix": [
+        "Maximum Charge Tier III",
+        "Ghost Shot",
+        "Radiance +66",
+        "Lifesealed +18",
+        "Ghostly",
+        "Disrupting Weapons",
+        "Green Augment Slot",
+        "Rune Arm Imbue: Evil Shot II",
+        "Craftable Rune Arm"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Ghost Shot": "Fired spectres; more at higher charge. Foe, directional or breakable; Evocation, no spell resistance, Fortitude half.",
+        "Radiance +66": "+66 Equipment Light and Alignment spell power.",
+        "Lifesealed +18": "Magical instant-death immunity and 18% Enhancement Negative Energy Absorption.",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance; incoming attacks have 10% incorporeal miss chance; +5 Enhancement Hide and Move Silently.",
+        "Disrupting Weapons": "Wielder’s melee and ranged weapons gain Vorpal against undead on a confirmed natural 20. Powerful undead may resist until damaged.",
+        "Rune Arm Imbue: Evil Shot II": "While worn, any wielded weapon deals an additional 1d4 evil damage per hit.",
+        "Craftable Rune Arm": "Disjunct the rune arm before using crafting devices."
+      }
+    },
+    "The Epic Astral Projector": {
+      "name": "The Epic Astral Projector",
+      "url": "/page/Item:The_Epic_Astral_Projector",
+      "ml": 21,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 720635,
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Ghost Shot",
+        "Radiance +115",
+        "Lifesealed +28",
+        "Ghostly",
+        "Disrupting Weapons",
+        "Green Augment Slot",
+        "Rune Arm Imbue: Evil Shot IV",
+        "Craftable Rune Arm"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Ghost Shot": "Fired spectres; more at higher charge. Foe, directional or breakable; Evocation, no spell resistance, Fortitude half.",
+        "Radiance +115": "+115 Equipment Light and Alignment spell power.",
+        "Lifesealed +28": "Magical instant-death immunity and 28% Enhancement Negative Energy Absorption.",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance; incoming attacks have 10% incorporeal miss chance; +5 Enhancement Hide and Move Silently.",
+        "Disrupting Weapons": "Wielder’s melee and ranged weapons gain Vorpal against undead on a confirmed natural 20. Powerful undead may resist until damaged.",
+        "Rune Arm Imbue: Evil Shot IV": "While worn, any wielded weapon deals an additional 2d6 evil damage per hit.",
+        "Craftable Rune Arm": "Disjunct the rune arm before using crafting devices."
       }
     }
   }
