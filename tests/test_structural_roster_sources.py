@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 179 and owners.keys() == records.keys()
+    assert len(records) == 180 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 354
+    assert count == 357
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3355,3 +3355,20 @@ def test_weapon_menu_choices_stay_nested_and_wild_magic_stays_unverified():
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, nested={}), HM.load()["records"][name])
     assert owners["Nova, the Wild Star"]["affixes"] == [dict(name="Touched by Wild Magic", type="Bool", value=1)]
+
+
+def test_envenomed_craft_fixed_grants_pin_critical_damage_chance_and_dc():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    name = "Legendary Envenomed Craft"
+    row = effects.armor_effect_hosts()[name]
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    metadata = HM.load()["records"][name]
+    assert effects.restore(owner, row, metadata) == [
+        dict(name="Acid Intensity", type="Enhancement", value="24"),
+        dict(name="Spell Lore", type="Insight", value="5"),
+        dict(name="Rune Arm Focus", type="Insight", value="6")]
+    for changed in (dict(row, nested={}), dict(row, positions=[[2, 0], [3, 1], [5, 2]]),
+                    dict(row, tooltips={**row["tooltips"], "Acid Intensity +24%": "Acid critical chance."})):
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owner, changed, metadata)

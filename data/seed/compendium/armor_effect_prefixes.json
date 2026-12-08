@@ -5141,6 +5141,49 @@
           ]
         }
       }
+    },
+    "Legendary Envenomed Craft": {
+      "name": "Legendary Envenomed Craft",
+      "url": "/page/Item:Legendary_Envenomed_Craft",
+      "ml": 35,
+      "revision": 707431,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Acid Shot",
+        "Acid Intensity +24%",
+        "Insightful Spell Lore V",
+        "Insightful Rune Arm Focus +6",
+        "Nearly Complete Skill",
+        "Green Augment Slot",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Acid Intensity +24%": "24% Enhancement to Acid spell critical damage.",
+        "Insightful Spell Lore V": "5% Insightful critical chance for all spells.",
+        "Insightful Rune Arm Focus +6": "+6 Insight to rune arm spell DC."
+      },
+      "nested": {
+        "Nearly Complete Skill": "One of six +11 Exceptional skill bundles at the upper-floor Gravenhollow forge with melted material."
+      },
+      "worn_imbue": "Acid VI: any wielded weapon deals 2d12 Acid per hit while worn."
     }
   }
 }

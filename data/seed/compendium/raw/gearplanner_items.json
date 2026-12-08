@@ -45518,30 +45518,16 @@
         "affix_carrier_source": "numeric:1676a6c24598093a94976fee84f5ab5545866c4191dc9684d64a8f2722321f66"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Insight",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3610988e8f6de71662829566c07877b0ffa884c0189ff0665338ca152e43d469",
-        "runearm_prefix_source": "8b67f3f019b2defd0d02f6e9c22a34188a1e1f4d25f812245001cffa693aac61"
+        "runearm_prefix_source": "8b67f3f019b2defd0d02f6e9c22a34188a1e1f4d25f812245001cffa693aac61",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a6902d977e233bb0f71a330847b2adb2f133a6c94d43edb5a2524f504c5c7a57"
     },
     {
         "affixes": [],

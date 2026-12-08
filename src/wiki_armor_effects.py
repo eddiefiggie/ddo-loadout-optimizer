@@ -192,6 +192,11 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Envenomed Craft": {
+        "Acid Intensity +24%": ("Acid Intensity", "Enhancement", "24"),
+        "Insightful Spell Lore V": ("Spell Lore", "Insight", "5"),
+        "Insightful Rune Arm Focus +6": ("Rune Arm Focus", "Insight", "6"),
+    },
     "Celestia, Brightest Star of Day": {
         "Radiance": ("Radiance (enchantment)", "Bool", 1),
         "Fiery Detonation": ("Fiery Detonation", "Bool", 1),
