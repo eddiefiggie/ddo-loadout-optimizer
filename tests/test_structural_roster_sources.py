@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2216
+    assert sum(len(r["affixes"]) for r in rows) == 2211
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 159 and owners.keys() == records.keys()
+    assert len(records) == 162 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 304
+    assert count == 309
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3237,3 +3237,15 @@ def test_forge_and_resplendence_exclude_fired_shot_life_shield_and_menu():
                               dict(name="Ghostly", type="Bool", value=1), dict(name="Undead Guard", type="Bool", value=1)]
         with TestCase().assertRaises(ValueError):
             effects.restore(item, dict(row, positions=[[1, 0], *row["positions"][1:]]), HM.load()["records"][name])
+
+def test_wave_staff_shield_charges_leave_activation_unverified():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, grant_map in effects.WAVE_STAFF_GRANTS.items():
+        item, row = raw[name], rows[name]
+        assert [row["prefix"][p] for p, _ in row["positions"]] == list(grant_map)
+        assert item["affixes"] == [dict(name="Swirling Icy Shield clicky", type="Bool", value=1)]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(item, dict(row, tooltips={}), HM.load()["records"][name])

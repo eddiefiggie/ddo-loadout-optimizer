@@ -221,6 +221,19 @@ FORGES_FLAME_VARIANTS = {
 RESPLENDENCE_RADIANCE = {"Resplendence": "90", "Epic Resplendence": "150"}
 
 
+WAVE_STAFF_GRANTS = {
+    "Echo of Wave": {
+        "Cerulean Wave": ("Cerulean Wave", "Bool", 1),
+        "Frozen Storm Lore +11%": ("Frozen Storm Lore", "Equipment", "11"),
+    },
+    "Legendary Echo of Wave": {"Legendary Cerulean Wave": ("Legendary Cerulean Wave", "Bool", 1)},
+    "Reflection of Wave": {
+        "Paragon Cerulean Wave": ("Paragon Cerulean Wave", "Bool", 1),
+        "Greater Water Elemental Form": ("Greater Water Elemental Form", "Bool", 1),
+    },
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -311,6 +324,8 @@ def restore(item, row, metadata):
                 "Ghostly": ("Ghostly", "Bool", 1),
                 "Undead Guard": ("Undead Guard", "Bool", 1),
             }[label]]
+        elif row["name"] in WAVE_STAFF_GRANTS:
+            grants = [WAVE_STAFF_GRANTS[row["name"]][label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]
         elif row["name"] == "Legendary Chaos in a Bottle":

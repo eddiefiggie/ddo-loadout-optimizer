@@ -18656,16 +18656,6 @@
     {
         "affixes": [
             {
-                "name": "Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Frozen Storm Lore",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
                 "name": "Swirling Icy Shield clicky",
                 "type": "Bool",
                 "value": 1
@@ -18676,7 +18666,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:70e0f83e1b9cdfad03fb29f455e7bc67b47b82ef0fe963d89394de64c60a4519"
+        "affix_carrier_source": "partial:item:passive:70e0f83e1b9cdfad03fb29f455e7bc67b47b82ef0fe963d89394de64c60a4519",
+        "armor_effect_source": "577d39fe44f68a76652af61b0e0bb6c9b9a48692c91e6befb5e7a32c50b37bf6"
     },
     {
         "affixes": [
@@ -45342,11 +45333,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swirling Icy Shield clicky",
                 "type": "Bool",
                 "value": 1
@@ -45357,7 +45343,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:1af1610b0ae126ec02ea674d33027ae05b36760165251cb6b799745895f4155c"
+        "affix_carrier_source": "partial:item:passive:1af1610b0ae126ec02ea674d33027ae05b36760165251cb6b799745895f4155c",
+        "armor_effect_source": "a9badb62efa25bae4518ca495bca5d53ab2d438b4a9e0e6b04d0789269066a77"
     },
     {
         "affixes": [
@@ -70059,16 +70046,6 @@
     {
         "affixes": [
             {
-                "name": "Paragon Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Water Elemental Form",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swirling Icy Shield clicky",
                 "type": "Bool",
                 "value": 1
@@ -70079,7 +70056,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c39d5c8749863e0c76020e55787da2f06d4bac06f6d81415898373d798d8e603"
+        "affix_carrier_source": "partial:item:passive:c39d5c8749863e0c76020e55787da2f06d4bac06f6d81415898373d798d8e603",
+        "armor_effect_source": "602e032607580f5e9156d5e777ae73ac5e447a6cf765b0ea17a2ee05cda9c15c"
     },
     {
         "affixes": [],

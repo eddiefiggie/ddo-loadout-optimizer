@@ -4399,6 +4399,111 @@
         "Ghostly": "Equipped melee attacks ignore incorporeal miss chance. Enemy attacks have 10% incorporeal miss chance. +5 Enhancement Hide and Move Silently.",
         "Undead Guard": "Deals 3d8 Good damage to attacking undead on a successful melee attack."
       }
+    },
+    "Echo of Wave": {
+      "name": "Echo of Wave",
+      "url": "/page/Item:Echo_of_Wave",
+      "ml": 9,
+      "revision": 722304,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +9",
+        "+3 Enhancement Bonus",
+        "Cerulean Wave",
+        "Frozen Storm Lore +11%",
+        "Power of Frozen Storm +73",
+        "Underwater Action",
+        "Orange Augment Slot",
+        "Red Augment Slot",
+        "Swirling Icy Shield"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Cerulean Wave": "Spells you cast have a chance to freeze targets in solid ice, DC 35. Chance and save type unspecified.",
+        "Swirling Icy Shield": "One charge, one recharge daily; dispelled on unequip. Activation and absorption capacity unspecified.",
+        "Frozen Storm Lore +11%": "11% Equipment critical chance for Cold and Lightning spells."
+      }
+    },
+    "Legendary Echo of Wave": {
+      "name": "Legendary Echo of Wave",
+      "url": "/page/Item:Legendary_Echo_of_Wave",
+      "ml": 29,
+      "revision": 722378,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Legendary Cerulean Wave",
+        "Frozen Storm Lore +21%",
+        "Power of Frozen Storm +142",
+        "Freedom of Movement",
+        "Underwater Action",
+        "Orange Augment Slot",
+        "Red Augment Slot",
+        "Swirling Icy Shield"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Cerulean Wave": "Spells you cast have a chance to freeze targets in solid ice, DC 70. Chance and save type unspecified.",
+        "Swirling Icy Shield": "One charge, one recharge daily; dispelled on unequip. Activation and absorption capacity unspecified."
+      }
+    },
+    "Reflection of Wave": {
+      "name": "Reflection of Wave",
+      "url": "/page/Item:Reflection_of_Wave",
+      "ml": 29,
+      "revision": 654939,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "race": "None",
+      "wiki_type": "Quarterstaff/Bludgeoning weapons",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Paragon Cerulean Wave",
+        "Frozen Thunderstorm Lore +21%",
+        "Power of Frozen Thunderstorm +145",
+        "Greater Water Elemental Form",
+        "Underwater Action",
+        "Swirling Icy Shield",
+        "Orange Augment Slot",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Paragon Cerulean Wave": "Spells you cast have a chance to freeze targets in solid ice, DC 100. Chance and save type unspecified.",
+        "Greater Water Elemental Form": "In Water Elemental form from Druid Form or Sorcerer Elemental Apotheosis: +5 cold spell caster levels, +50 Exceptional Cold spell power, +5% Exceptional Cold spell critical damage.",
+        "Swirling Icy Shield": "Three charges, three recharge daily. Activation and absorption capacity unspecified."
+      }
     }
   }
 }
