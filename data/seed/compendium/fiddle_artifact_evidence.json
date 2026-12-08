@@ -9,5 +9,16 @@
       "Eminence of Winter (Legendary) [ML:29]",
       "Icon of the Bitterwind Raid - Trinket\nLegendary Crown of Snow - Helm\nLegendary Cloak of Winter - Cloak\nThe Prince's Gauntlet MA - Gloves (Summer/Winter)\nLegendary Deepsnow Boots - Boots\n\nOff Hand:\n\nLegendary Bulwark of Snow - Tower Shield\nThe Heart of the Prince FEYTWISTED - Orb\nHyrsam's Fiddle Raid MA - Orb (Spring/Winter)\nLegendary Necronomicannon - Rune Arm\n\nArmor:\n\nChainmail of the First Snow FEYTWISTED - Light\nLegendary Snowscale - Medium\nLegendary Plate of the Winter Solstice - Heavy\nLegendary Bittersnow - Docent\nSphere of Souls FEYTWISTED - Docent\n\nNecklaces:\n\nLegendary Winter Court Necklace\nRune Lodestone Raid\n\nBelts:\n\nDirewolf Belt FEYTWISTED\nLegendary Direbear Belt\nStrap of Autumn Leaves MA (Autumn/Winter)\n\nBracers:\n\nAdamantine Bracers FEYTWISTED\nLegendary Cold Iron Bracers\n\nRings:\n\nLegendary Nocturne Ring\nLegendary Ring of Winter's Chill"
     ]
+  ],
+  "item_pages": [
+    {
+      "name": "Syne, the Way of the Melody",
+      "source": "https://ddowiki.com/index.php?title=Item:Syne,_the_Way_of_the_Melody&oldid=691393",
+      "scope": "item classification",
+      "classification": "Minor Artifact",
+      "ml": 33,
+      "slot": "Eye",
+      "capacity_descriptor": "5-slot"
+    }
   ]
 }
