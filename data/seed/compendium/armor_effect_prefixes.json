@@ -6469,6 +6469,59 @@
       "tooltips": {
         "Vampirism 1": "Heals the wielder 1d2 HP on each hit. Internal cooldown 1 second."
       }
+    },
+    "Savior, the Breaker of Chains": {
+      "name": "Savior, the Breaker of Chains",
+      "url": "/page/Item:Savior,_the_Breaker_of_Chains",
+      "ml": 28,
+      "revision": 672578,
+      "slot": "Weapon",
+      "type": "Light Hammers",
+      "wiki_type": "Light Hammer",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Impactful 6",
+        "Bludgeoning 6",
+        "Reverberating 6",
+        "Memory of Chains Broken"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Memory of Chains Broken": "Hits have a 5% chance to paralyze enemies for 5 seconds."
+      }
+    },
+    "Grix's Gouger": {
+      "name": "Grix's Gouger",
+      "url": "/page/Item:Grix%27s_Gouger",
+      "ml": 29,
+      "revision": 631308,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Sovereign Vorpal",
+        "Electric Vulnerability"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Electric Vulnerability": "On hit, applies a stack of Vulnerable: 1% more damage for 3 seconds, stacks up to 20, and loses one stack on expiration. May occur only once per second."
+      }
     }
   }
 }

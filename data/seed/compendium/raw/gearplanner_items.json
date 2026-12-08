@@ -33412,20 +33412,15 @@
         "occurrence_source": "5853a7ae1f7f5fbe652f11c4ab0a0786223179642348a2bc6bb67fff8590167b"
     },
     {
-        "affixes": [
-            {
-                "name": "Electric Vulnerability",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Grix's Gouger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7199da862becf8e1c7f7c7c0e2423b6d794a8415889383f7782f0e9d0ce1e2ec",
         "affix_carrier_source": "partial:item:passive:c8bd4058bae7671f02ac9a0cae95821e95aba8e21c713b635ccc8a7d248bbd5b",
-        "occurrence_source": "38ef80e08f153c5aac153f81d0e595b833584e4b25879ff10056aae4655885aa"
+        "occurrence_source": "38ef80e08f153c5aac153f81d0e595b833584e4b25879ff10056aae4655885aa",
+        "armor_effect_source": "9f244ca62759e2c3f52a228ac90b0dece6cee5b896c2863334517d86dc15fc4d"
     },
     {
         "affixes": [],
@@ -72992,20 +72987,15 @@
         "affix_carrier_source": "partial:category:item:passive:2ebbab66239d8264ffa2a2ed50cb5e7b7dd173ac38e05b85606ecfb61f5395a6"
     },
     {
-        "affixes": [
-            {
-                "name": "Memory of Chains Broken",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Savior, the Breaker of Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a379ae338153f068a167ab2b5c0e597f660fce1d6bc5fda666f53fc77b76e1b0",
-        "affix_carrier_source": "partial:category:item:passive:8bb9076d7ab5dc90962f684c6738fc033d5a98cc57376872304043cf4d178b00"
+        "affix_carrier_source": "partial:category:item:passive:8bb9076d7ab5dc90962f684c6738fc033d5a98cc57376872304043cf4d178b00",
+        "armor_effect_source": "a3800e30fa884e9057c735885d7366c7058c3a1bedd5543528923025425cd88d"
     },
     {
         "affixes": [],

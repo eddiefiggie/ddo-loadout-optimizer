@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 223 and owners.keys() == records.keys()
+    assert len(records) == 225 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 423
+    assert count == 425
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3558,6 +3558,8 @@ def test_weapon_presence_effects_reject_unverified_amounts():
     from src import wiki_armor_effects as effects
     owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, effect, unsupported in (
+        ("Savior, the Breaker of Chains", "Memory of Chains Broken", "DC 100 negates paralysis."),
+        ("Grix's Gouger", "Electric Vulnerability", "Increases electric damage only."),
         ("Epic Crisis Claw", "Maiming", "Deals piercing damage."),
         ("Legendary Maiming Rocksplitter", "Maiming", "Deals damage on every hit."),
         ("Vampiric Rocksplitter", "Vampirism", "Heals two HP per second."),
