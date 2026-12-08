@@ -33949,29 +33949,14 @@
         "armor_effect_source": "71ce2f540027b633b1871c070bc1547c9e8d4a7202d8766043a6a76ec8f8ed01"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Thundering",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:464e84a90b85648d681274bf3309f3ad90893e833efbf61dbfda563da366f751"
+        "affix_carrier_source": "partial:item:passive:464e84a90b85648d681274bf3309f3ad90893e833efbf61dbfda563da366f751",
+        "armor_effect_source": "f143eebc0ceaccfb71c6d58568631a6caf6486ac2f713499d73db522dadd8b2a"
     },
     {
         "affixes": [],
@@ -33999,28 +33984,13 @@
         "affix_carrier_source": "lore:61fdfad03b6d157ce3cacc7027c4a38d1da46cb40c435f3db6e77b4053e3ce85"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Wailing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:8a0219ecc21408ca30d0a836b76bd40cc11c5b67e9697492478b115313011d01"
+        "affix_carrier_source": "partial:item:passive:8a0219ecc21408ca30d0a836b76bd40cc11c5b67e9697492478b115313011d01",
+        "armor_effect_source": "a7200b57cd7bbeeb4daeba1cd28362538d5f072dde894a7e98b49dc82dac35c4"
     },
     {
         "affixes": [],
@@ -82182,24 +82152,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Smiting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Anchoring",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Banhammer",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:ae23702c8b8a5c643dd41fdf1d4270d74a789a61b489cc36c74516d5b4f0a840"
+        "affix_carrier_source": "partial:item:first:ae23702c8b8a5c643dd41fdf1d4270d74a789a61b489cc36c74516d5b4f0a840",
+        "armor_effect_source": "850fa84cf9724a8284589d0f976519433fa2ca4a8a95a8ccab0980575f3d75e9"
     },
     {
         "affixes": [

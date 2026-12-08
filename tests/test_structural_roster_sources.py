@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 199 and owners.keys() == records.keys()
+    assert len(records) == 202 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 388
+    assert count == 396
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3464,3 +3464,20 @@ def test_epic_ratkiller_stunning_upgrade_is_not_the_base_grant():
     assert "Stunning +8 to +10" in row["upgrades"]["Tier 2"]
     with TestCase().assertRaises(ValueError):
         effects.restore(owner, dict(row, prefix=[*row["prefix"][:2], "Stunning +10"]), metadata)
+
+
+def test_leaden_clouds_lore_rank_and_banhammer_construct_scope():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    rows = effects.armor_effect_hosts()
+    for level, rank, percent in ((13, "5", 15), (25, "6", 16)):
+        name = f"Hammer of the Leaden Clouds (level {level})"
+        row = rows[name]
+        assert row["tooltips"][row["prefix"][2]].startswith(f"{percent}% Equipment")
+        assert effects.restore(owners[name], row, HM.load()["records"][name])[1] == dict(
+            name="Sonic Lore", type="Equipment", value=rank)
+    name = "The Banhammer"
+    row = rows[name]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(row, positions=[[2, 0], [5, 1]]), HM.load()["records"][name])

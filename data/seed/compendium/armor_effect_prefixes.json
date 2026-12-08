@@ -5762,6 +5762,116 @@
         "Tier 2": "Enhancement +6 to +7",
         "Tier 3": "Earthgrab and Red augment slot"
       }
+    },
+    "Hammer of the Leaden Clouds (level 13)": {
+      "name": "Hammer of the Leaden Clouds (level 13)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_13)",
+      "ml": 13,
+      "revision": 649948,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "wiki_type": "War Hammer/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "[1d8]+5 Bludgeon, Magic",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Sonic Lore V",
+        "Resonance +66",
+        "Thundering"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to attack and damage rolls.",
+        "Sonic Lore V": "15% Equipment critical chance for Sonic spells.",
+        "Thundering": "On successful critical hit, extra Sonic damage of 1d8/2d8/3d8 for x2/x3/x4."
+      }
+    },
+    "Hammer of the Leaden Clouds (level 25)": {
+      "name": "Hammer of the Leaden Clouds (level 25)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_25)",
+      "ml": 25,
+      "revision": 649254,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "wiki_type": "War Hammer/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "2.50[1d8]+7 Bludgeon, Magic",
+      "prefix": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Sonic Lore VI",
+        "Resonance +120",
+        "Wailing"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+7 Enhancement Bonus": "+7 Enhancement to attack and damage rolls.",
+        "Sonic Lore VI": "16% Equipment critical chance for Sonic spells.",
+        "Wailing": "On successful attack, an additional 3d6 Sonic damage."
+      }
+    },
+    "The Banhammer": {
+      "name": "The Banhammer",
+      "url": "/page/Item:The_Banhammer",
+      "ml": 15,
+      "revision": 669994,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "wiki_type": "War Hammer/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "2.50[1d8]+5 Bludgeon, Magic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Improved Vorpal",
+        "Improved Banishing",
+        "Improved Smiting",
+        "Improved Disruption",
+        "Anchoring"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Improved Smiting": "On hit: 4d6 Bane against Constructs. On vorpal, a Construct below 1500 HP is slain; above 1500 HP it takes 150 damage.",
+        "Anchoring": "Wearer is immune to time-based or planar displacement effects."
+      }
     }
   }
 }

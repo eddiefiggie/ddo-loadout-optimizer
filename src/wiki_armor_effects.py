@@ -192,6 +192,20 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Hammer of the Leaden Clouds (level 13)": {
+        "+5 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+5"),
+        "Sonic Lore V": LEADEN_CLOUDS_GRANTS["Sonic Lore V"],
+        "Thundering": LEADEN_CLOUDS_GRANTS["Thundering"],
+    },
+    "Hammer of the Leaden Clouds (level 25)": {
+        "+7 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+7"),
+        "Sonic Lore VI": ("Sonic Lore", "Equipment", "6"),
+        "Wailing": ("Wailing", "Bool", 1),
+    },
+    "The Banhammer": {
+        "Improved Smiting": ("Improved Smiting", "Bool", 1),
+        "Anchoring": ("Anchoring", "Bool", 1),
+    },
     "Ratkiller (legacy) (level 12)": {"Stunning +6": ("Stunning", "Enhancement", "6")},
     "Ratkiller (legacy) (level 16)": {"Stunning +8": ("Stunning", "Enhancement", "8")},
     "Epic Ratkiller (legacy) (level 20)": {"Stunning +8": ("Stunning", "Enhancement", "8")},
