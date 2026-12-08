@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 195 and owners.keys() == records.keys()
+    assert len(records) == 199 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 384
+    assert count == 388
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3451,3 +3451,16 @@ def test_ratkiller_base_grants_and_hammer_charges_stay_separate():
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, upgrades={}), HM.load()["records"][name])
     assert owners["Legendary Hammer of Life"]["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
+
+
+def test_epic_ratkiller_stunning_upgrade_is_not_the_base_grant():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    name = "Epic Ratkiller (legacy) (level 20)"
+    row = effects.armor_effect_hosts()[name]
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    metadata = HM.load()["records"][name]
+    assert effects.restore(owner, row, metadata) == [dict(name="Stunning", type="Enhancement", value="8")]
+    assert "Stunning +8 to +10" in row["upgrades"]["Tier 2"]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owner, dict(row, prefix=[*row["prefix"][:2], "Stunning +10"]), metadata)

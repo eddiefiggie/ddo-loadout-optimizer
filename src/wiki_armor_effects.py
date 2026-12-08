@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Ratkiller (legacy) (level 12)": {"Stunning +6": ("Stunning", "Enhancement", "6")},
+    "Ratkiller (legacy) (level 16)": {"Stunning +8": ("Stunning", "Enhancement", "8")},
+    "Epic Ratkiller (legacy) (level 20)": {"Stunning +8": ("Stunning", "Enhancement", "8")},
+    "Epic Ratkiller (legacy) (level 24)": {"Stunning +12": ("Stunning", "Enhancement", "12")},
     "Ratkiller (legacy) (level 4)": {
         "+1 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+1"),
         "Stunning +2": ("Stunning", "Enhancement", "2"),

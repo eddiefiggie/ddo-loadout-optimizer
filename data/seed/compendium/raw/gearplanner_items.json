@@ -23942,32 +23942,22 @@
         "armor_effect_source": "4d836ac0e967851e955c0cbca8bc28e3deb357fd863685774b51e092c6928240"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ratkiller (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:3442281213dcc663ab6bb3ac473fbc24760b93dd6f7617a9fa8829e0282f88be"
+        "affix_carrier_source": "partial:item:passive:3442281213dcc663ab6bb3ac473fbc24760b93dd6f7617a9fa8829e0282f88be",
+        "armor_effect_source": "e1329b9605718a82a8b06e785ce3428f186eae336d5e35d2eb79a2c8bf06672f"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ratkiller (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:7367eee56afab01875e2e9af8406f69bbab2f3aa262f22f52da0582b91ace8b3"
+        "affix_carrier_source": "partial:item:passive:7367eee56afab01875e2e9af8406f69bbab2f3aa262f22f52da0582b91ace8b3",
+        "armor_effect_source": "c3fcdcef9ae2d6f94e153096b1f6dca12fab039c0c1edfdd0fa3e83eae173057"
     },
     {
         "affixes": [],
@@ -69534,32 +69524,22 @@
         "affix_carrier_source": "numeric:ac37329eb5fda01181b329f6e836532f30dfbe94f80bd8afc06f28602bed94a6"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:4ffc414f91dc1050f28edc4b8a7f6481c2c37cd78a323f17e228be1ed702d01e"
+        "affix_carrier_source": "partial:item:passive:4ffc414f91dc1050f28edc4b8a7f6481c2c37cd78a323f17e228be1ed702d01e",
+        "armor_effect_source": "8e46630a5af32fd691a3c7cb632c36172bf39f8cb47f14f8b427aba73295b700"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:3b4d0ae7aed4a15cf8e5fbc40adc6d82f4e843a0220474b10df3f16c782e6df5"
+        "affix_carrier_source": "partial:item:passive:3b4d0ae7aed4a15cf8e5fbc40adc6d82f4e843a0220474b10df3f16c782e6df5",
+        "armor_effect_source": "1c0a865f4de70de2665ba349e87508d2eb816cb990736a3b6d1429ae86d2ba9f"
     },
     {
         "affixes": [],
