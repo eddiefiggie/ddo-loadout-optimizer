@@ -25593,11 +25593,6 @@
     {
         "affixes": [
             {
-                "name": "Arcane Augmentation",
-                "type": "Untyped",
-                "value": "9"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -25616,11 +25611,6 @@
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Staff of Arcane Power: Spell Selection clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Staff of Arcane Power",
@@ -25628,7 +25618,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:51da3a880bad40c6c86dd3893f21f78b941cf732aa3f4c017c76266827e5ae01"
+        "affix_carrier_source": "partial:category:item:passive:51da3a880bad40c6c86dd3893f21f78b941cf732aa3f4c017c76266827e5ae01",
+        "armor_effect_source": "d4d4f7c8a6d0800cf9d3a66ae23fb5d5f3df852e9bd23744fee1be4910b76e4d"
     },
     {
         "affixes": [],
@@ -56453,16 +56444,6 @@
     {
         "affixes": [
             {
-                "name": "Staff of Arcane Power: Spell Selection clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Arcane Augmentation",
-                "type": "Untyped",
-                "value": "9"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -56488,7 +56469,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:01c568c96e96240757ca02540552cdd5eea5b68370c4efa3ede3df3081c1ed9d"
+        "affix_carrier_source": "partial:item:activated:01c568c96e96240757ca02540552cdd5eea5b68370c4efa3ede3df3081c1ed9d",
+        "armor_effect_source": "a71f36a7b6d9f1cfc1e70edc06aa2272c25829cdc278e75972cd24d248cf639c"
     },
     {
         "affixes": [],

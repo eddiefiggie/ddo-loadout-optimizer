@@ -3560,6 +3560,74 @@
         "Rune Arm Imbue: Evil Shot IV": "While worn, any wielded weapon deals an additional 2d6 evil damage per hit.",
         "Craftable Rune Arm": "Disjunct the rune arm before using crafting devices."
       }
+    },
+    "Epic Staff of Arcane Power": {
+      "name": "Epic Staff of Arcane Power",
+      "url": "/page/Item:Epic_Staff_of_Arcane_Power",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 689889,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spell Focus Mastery +5",
+        "Wizardry +195",
+        "Arcane Augmentation IX",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Enlarge II",
+        "Efficient Metamagic - Extend II",
+        "Good Luck +3",
+        "Staff of Arcane Power: Spell Selection"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
+        "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
+      }
+    },
+    "Legendary Staff of Arcane Power": {
+      "name": "Legendary Staff of Arcane Power",
+      "url": "/page/Item:Legendary_Staff_of_Arcane_Power",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 720050,
+      "prefix": [
+        "Staff of Arcane Power: Spell Selection",
+        "+15 Enhancement Bonus",
+        "Spell Focus Mastery +7",
+        "Wizardry +291",
+        "Arcane Augmentation IX",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Enlarge II",
+        "Efficient Metamagic - Extend II",
+        "Good Luck +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
+        "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
+      }
     }
   }
 }

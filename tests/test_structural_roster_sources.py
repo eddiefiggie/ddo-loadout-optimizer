@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2296
+    assert sum(len(r["affixes"]) for r in rows) == 2292
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 138 and owners.keys() == records.keys()
+    assert len(records) == 140 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 224
+    assert count == 228
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3118,3 +3118,26 @@ def test_projector_worn_imbue_rank_and_fired_shot_have_distinct_coordinates():
                         dict(row, prefix=[*row["prefix"][:7], "Imbue Dice", *row["prefix"][8:]])):
             with TestCase().assertRaises(ValueError):
                 effects._projector_grants(changed)
+
+
+def test_staff_selection_and_augmentation_keep_charge_rate_and_rank_distinct():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, rev, positions in [
+        ("Epic Staff of Arcane Power", 689889, [[3, 0], [9, 5]]),
+        ("Legendary Staff of Arcane Power", 720050, [[0, 0], [4, 1]]),
+    ]:
+        row, item = effects.armor_effect_hosts()[name], raw[name]
+        assert row["revision"] == rev and row["positions"] == positions
+        assert len(item["affixes"]) == 4
+        meta = HM.load()["records"][name]
+        grants = effects.restore(item, row, meta)
+        for printed, exported in positions:
+            label = row["prefix"][printed]
+            expected = (dict(name="Arcane Augmentation", type="Untyped", value="9")
+                        if label == "Arcane Augmentation IX" else dict(name=label + " clicky", type="Bool", value=1))
+            assert grants[exported] == expected
+        with TestCase().assertRaises(ValueError):
+            effects.restore(item, dict(row, tooltips={"Spell Selection": "50 charges per day"}), meta)

@@ -169,9 +169,17 @@ def restore(item, row, metadata):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
         label = row["prefix"][printed]
-        if dethek and label not in DETHEK_GRANTS:
+        if row["name"] in ("Epic Staff of Arcane Power", "Legendary Staff of Arcane Power"):
+            if label == "Arcane Augmentation IX":
+                grants = [("Arcane Augmentation", "Untyped", "9")]
+            elif label == "Staff of Arcane Power: Spell Selection":
+                grants = [(label + " clicky", "Bool", 1)]
+            else:
+                raise ValueError(f"Unsupported arcane staff occurrence {label!r}")
+        elif dethek and label not in DETHEK_GRANTS:
             raise ValueError(f"Dethek Runestone: unsupported printed effect {label!r}")
-        grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
+        else:
+            grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
         for name, bonus, value in grants:
             affix = dict(name=name, type=bonus, value=value)
             if affix in tail:
