@@ -206,6 +206,17 @@ SCOPED_WEAPON_GRANTS = {
         "Sonic Lore V": ("Sonic Lore", "Equipment", "5"),
         "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
     },
+    "Dagan's Mallet": {
+        "Knee Cracker": ("Knee Cracker", "Bool", 1),
+        "Thunderbane": ("Thunderbane", "Bool", 1),
+        "Forged Lightning": ("Forged Lightning", "Bool", 1),
+    },
+    "The Fetid Prince's Fury": {
+        "Legendary Slime": ("Legendary Slime", "Bool", 1),
+        "Revel in Blood (Bludgeoning)": ("Revel in Blood (Bludgeoning)", "Bool", 1),
+        "Blunt Trauma": ("Blunt Trauma", "Bool", 1),
+        "Disintegrate 7": ("Disintegrate", "Bool", 1),
+    },
     "Driftwood": {
         "Insightful Impulse +74": ("Force Spell Power", "Insight", "74"),
         "Quality Impulse +36": ("Force Spell Power", "Quality", "36"),
@@ -340,6 +351,12 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] in WAVE_STAFF_GRANTS:
             grants = [WAVE_STAFF_GRANTS[row["name"]][label]]
+        elif row["name"] == "Ward Token":
+            grants = [{
+                "Protection +10": ("Armor Class", "Deflection", "10"),
+                "Diehard": ("Diehard", "Bool", 1),
+                "Holding On": ("Holding On", "Bool", 1),
+            }[label]]
         elif hammer:
             grants = [LEADEN_CLOUDS_GRANTS[label]]
         elif row["name"] == "Legendary Chaos in a Bottle":

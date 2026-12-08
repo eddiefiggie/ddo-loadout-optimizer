@@ -13205,29 +13205,14 @@
         "armor_effect_source": "3118980682461e85b364f90f376d4326fcc642c6af04277fabb62cb0386b2e41"
     },
     {
-        "affixes": [
-            {
-                "name": "Knee Cracker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Thunderbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Forged Lightning",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dagan's Mallet",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a9a73d581bf3807201e65c5057c54b618aad8d29b7a75179fe522c1a36aa6feb",
-        "affix_carrier_source": "partial:item:passive:9fbc14cde8528e4d9dbadfc61e1f592e86572e1cfc715279eab6d4fae006f48f"
+        "affix_carrier_source": "partial:item:passive:9fbc14cde8528e4d9dbadfc61e1f592e86572e1cfc715279eab6d4fae006f48f",
+        "armor_effect_source": "617206084ed978408bd293cf8aa9b5a400496818f6652da0edb6edcfa8d27531"
     },
     {
         "affixes": [],
@@ -83316,35 +83301,15 @@
         "affix_carrier_source": "numeric:bc72de2df2b2436ff3ff537d735bc76fd82b52cc0c379b875eafa35248d628a5"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Bludgeoning)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blunt Trauma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Fetid Prince's Fury",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2dc2f910bd3e83f4ba53beb989641dda6baac7e0bbddd93639b17ee882ce6d31",
-        "affix_carrier_source": "partial:category:0:0:c8f5871c5199b61f00d16bbb7462001bbb322b0ed9b21a5aa7243506d88c18fc"
+        "affix_carrier_source": "partial:category:0:0:c8f5871c5199b61f00d16bbb7462001bbb322b0ed9b21a5aa7243506d88c18fc",
+        "armor_effect_source": "5d4414e97811bd1057b0e57e1a9b0f808da64c255ca1f36fa9da599384a53048"
     },
     {
         "affixes": [],
@@ -88375,29 +88340,15 @@
         "affix_carrier_source": "numeric:674a9a9d69c853ec974e7cb9fe168e8efe038779ddd69eb14566b08aaf9afd82"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "10"
-            },
-            {
-                "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holding On",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ward Token",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "41eb0b939ab3cb258667ffed9efabc6f673b5690dada717e569176ae6d91263e"
     },
     {
         "affixes": [],

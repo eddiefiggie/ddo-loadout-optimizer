@@ -4615,6 +4615,120 @@
         "Sonic Lore V": "15% Equipment critical chance for Sonic spells.",
         "Proficiency: Greatclub": "While equipped, the wielder can wield a Greatclub without proficiency penalty."
       }
+    },
+    "Dagan's Mallet": {
+      "name": "Dagan's Mallet",
+      "url": "/page/Item:Dagan%27s_Mallet",
+      "ml": 27,
+      "revision": 667627,
+      "slot": "Weapon",
+      "type": "Throwing Hammers",
+      "race": "None",
+      "wiki_type": "Throwing Hammer/Thrown",
+      "prefix": [
+        "Returning",
+        "+10 Enhancement Bonus",
+        "Aligned",
+        "Knee Cracker",
+        "Thunderbane",
+        "Forged Lightning"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Knee Cracker": "On hit: 15% chance to slow non-boss targets by 25% for five seconds, no save.",
+        "Thunderbane": "Against constructs and undead: effective enhancement increases by 8 above normal, with an extra 7d6 damage against those foes.",
+        "Forged Lightning": "On hit: 2% chance of a blast dealing 300–500 damage. Damage type and radius unspecified."
+      }
+    },
+    "The Fetid Prince's Fury": {
+      "name": "The Fetid Prince's Fury",
+      "url": "/page/Item:The_Fetid_Prince%27s_Fury",
+      "ml": 35,
+      "revision": 714121,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "race": "None",
+      "wiki_type": "Maul/Bludgeoning",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Slime",
+        "Revel in Blood (Bludgeoning)",
+        "Blunt Trauma",
+        "Disintegrate 7"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Legendary Slime": "Attacks and offensive spells reduce enemy PRR and MRR by 10 each; nonstacking, refreshes on each hit.",
+        "Revel in Blood (Bludgeoning)": "Attacks and offensive spells have a high chance to inflict a strong Bane damage-over-time effect on bleeding-vulnerable creatures. Weapon critical hits deal 16d6 Bludgeoning damage.",
+        "Blunt Trauma": "Melee rolls of 19 or 20 gain +1 critical multiplier.",
+        "Disintegrate 7": "Weapon strikes have a small chance to deal 7d20+72 untyped damage (79–212)."
+      }
+    },
+    "Ward Token": {
+      "name": "Ward Token",
+      "url": "/page/Item:Ward_Token",
+      "ml": 26,
+      "revision": 635772,
+      "slot": "Ring",
+      "type": "Finger items",
+      "race": "None",
+      "wiki_type": "Jewelry/Ring",
+      "prefix": [
+        "Improved Earthen Guard",
+        "Protection +10",
+        "Diehard",
+        "Holding On",
+        "Earthgrab Guard"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Protection +10": "Passive +10 Deflection bonus to AC.",
+        "Diehard": "While equipped, automatically stabilizes the incapacitated wearer as the Diehard feat.",
+        "Holding On": "Extends unconsciousness range by 40 HP."
+      }
     }
   }
 }
