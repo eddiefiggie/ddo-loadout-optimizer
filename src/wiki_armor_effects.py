@@ -18,6 +18,10 @@ def printed_grants(label):
         return [("Fortification", "Insight", "10")]
     if label == "DR 15/Epic":
         return [("DR", "Epic", "15")]
+    if label == "Gorgon Breath — 3 Charges":
+        return [("Gorgon Breath clicky", "Bool", 1)]
+    if label == "Titan Shield — 1 Charges":
+        return [("Titan Shield clicky", "Bool", 1)]
     if label == "Starter":
         return [("Starter", "Bool", 1)]
     if label.startswith("DR "):

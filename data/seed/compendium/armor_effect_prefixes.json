@@ -2040,6 +2040,109 @@
         "DR 3/-": "Damage Reduction 3/-: Reduces all physical damage by 3."
       },
       "required_race": "Purple Dragon Knight"
+    },
+    "Gorgon Armor": {
+      "name": "Gorgon Armor",
+      "url": "/page/Item:Gorgon_Armor",
+      "ml": 8,
+      "revision": 708380,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 10, Charges: 3 (3/day)."
+      }
+    },
+    "Gorgon Docent": {
+      "name": "Gorgon Docent",
+      "url": "/page/Item:Gorgon_Docent",
+      "ml": 8,
+      "revision": 631203,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 10, Charges: 3 (3/day)."
+      },
+      "required_race": "Warforged"
+    },
+    "Legendary Gorgon Armor": {
+      "name": "Legendary Gorgon Armor",
+      "url": "/page/Item:Legendary_Gorgon_Armor",
+      "ml": 31,
+      "revision": 708430,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 30, Charges: 3 (3/day)."
+      }
+    },
+    "Legendary Gorgon Docent": {
+      "name": "Legendary Gorgon Docent",
+      "url": "/page/Item:Legendary_Gorgon_Docent",
+      "ml": 31,
+      "revision": 632356,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "Gorgon Breath — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Gorgon Breath — 3 Charges": "Caster level: 30, Charges: 3 (3/day)."
+      },
+      "required_race": "Warforged"
+    },
+    "Titanic Docent": {
+      "name": "Titanic Docent",
+      "url": "/page/Item:Titanic_Docent",
+      "ml": 10,
+      "revision": 635554,
+      "slot": "Armor",
+      "type": "Docents",
+      "prefix": [
+        "Titan Shield — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Titan Shield — 1 Charges": "Caster level: 10, Charges: 1 (1/day)."
+      },
+      "required_race": "Warforged"
     }
   }
 }

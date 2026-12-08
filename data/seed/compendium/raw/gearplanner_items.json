@@ -32580,35 +32580,25 @@
         "url_source": "wiki_receipt_path:aeed62af95258ad3dfa69c0bce5eb04c0966ce055a67577ec260ca0ef2855c5f"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gorgon Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:266e4ba900363863bf8aafe6ea49703db45aa1284c4171c6e3a30699aba56f2e",
-        "occurrence_source": "ba51644d32fe6fa8f6c79146bfe8dca712d5eca7c446dd5600d860c76aa32e55"
+        "occurrence_source": "ba51644d32fe6fa8f6c79146bfe8dca712d5eca7c446dd5600d860c76aa32e55",
+        "armor_effect_source": "ea966a3e7d604b077553fc5f27e0b6d2754ed8c49bcc5bf806c10c31fddf52e0"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gorgon Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:c016f1c1c6944ac6aecb033d1b803d25f17b3fab1ff38367cdcd1b600b1d1747"
+        "affix_carrier_source": "partial:item:activated:c016f1c1c6944ac6aecb033d1b803d25f17b3fab1ff38367cdcd1b600b1d1747",
+        "armor_effect_source": "ff9003c380fc791f9fb9e3fdfe2d8dbd8c158d7eb39b3b92c2cdb921ddc2cbc0"
     },
     {
         "affixes": [
@@ -48282,35 +48272,25 @@
         "url_source": "wiki_receipt_path:6e8a30398dfcb9d530805fea90583e17834a2885d27d05f62da9e1291849e211"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Gorgon Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:053ed9196b0ac8a9fc106a053ec34115b7d4afd4f6972ebb6220b1f3aed2fb25",
-        "occurrence_source": "f5e685f4f3c2e9d0afdd561afab3301c712fd9a3e6faafc99af452fced46c108"
+        "occurrence_source": "f5e685f4f3c2e9d0afdd561afab3301c712fd9a3e6faafc99af452fced46c108",
+        "armor_effect_source": "ef1b18ccf0c1bee9d47c7bb3dfe80ba131d94f7562a0a51c3ea78e37aab7842c"
     },
     {
-        "affixes": [
-            {
-                "name": "Gorgon Breath clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Gorgon Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:ad4fb59f3ec7079a84f64f1d56c5c02205ab6fea5343d0021b27bab355a2c50c"
+        "affix_carrier_source": "partial:item:activated:ad4fb59f3ec7079a84f64f1d56c5c02205ab6fea5343d0021b27bab355a2c50c",
+        "armor_effect_source": "1a7417b5c8d0b5bacbccafd1396b121143dec55c966d2069388600100195a79b"
     },
     {
         "affixes": [
@@ -87161,19 +87141,14 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Titan Shield clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Titanic Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5510274717173630609f014a0fa99740c204073182a740299ab5fa11a25bbc7e",
-        "affix_carrier_source": "partial:item:activated:78e00fc780ee5a7581f2b7493ff738b4e0e7418c28c6cd21273c447a224819bc"
+        "affix_carrier_source": "partial:item:activated:78e00fc780ee5a7581f2b7493ff738b4e0e7418c28c6cd21273c447a224819bc",
+        "armor_effect_source": "e6abdb32b30942206dca0def8a4615ab35700c20d193b22322362e70cf6f4074"
     },
     {
         "affixes": [

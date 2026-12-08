@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2416
+    assert sum(len(r["affixes"]) for r in rows) == 2411
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2022,6 +2022,10 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
         _, restored = c.carrier_affixes(item)
+        original = item
+        if "armor_effect_source" in item:
+            from src import wiki_armor_effects as effects
+            item = dict(item, affixes=effects.restore(item, effects.armor_effect_hosts()[name], HM.load()["records"][name]))
         assert restored[0] == item["affixes"][0]
         first, *rest = row["coordinates"]
         for change in ({"activation": "Rage — 9 Charges"}, {"item_revision": 0}, {"category_revision": 0},
@@ -2037,8 +2041,11 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
                 c.activated_prefix_carrier(dict(item, **change), receipt, row)
         replacement = row["activation"] + " (Recharged/Day:1)" if "(" not in row["activation"] else row["activation"].split(" (")[0]
         changed = dict(row, activation=replacement, lines=[replacement, *row["lines"][1:]])
-        with patch.object(c, "_records", side_effect=[receipts, {name: changed}]), TestCase().assertRaises(ValueError):
-            c.carrier_affixes(item)
+        original_records = c._records
+        def mutated_records(path, stamp):
+            return {name: changed} if path.name == "activated_prefix_rows.json" else original_records(path, stamp)
+        with patch.object(c, "_records", side_effect=mutated_records), TestCase().assertRaises(ValueError):
+            c.carrier_affixes(original)
 
 
 def test_activated_items_reject_changed_intervening_effects_and_rank_ownership():
@@ -2489,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 87 and owners.keys() == records.keys()
+    assert len(records) == 92 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2504,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 104
+    assert count == 109
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2743,3 +2750,31 @@ def test_four_heavy_armor_dr_receipts_pin_physical_scope_and_knight_restriction(
     assert row["required_race"] == "Purple Dragon Knight"
     with TestCase().assertRaises(ValueError):
         effects.restore(raw[name], dict(row, required_race="Any"), meta[name])
+
+
+def test_activated_armor_effects_restore_only_boolean_presence():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, spell, level, charges in (
+        ("Gorgon Armor", "Gorgon Breath", 10, 3),
+        ("Gorgon Docent", "Gorgon Breath", 10, 3),
+        ("Legendary Gorgon Armor", "Gorgon Breath", 30, 3),
+        ("Legendary Gorgon Docent", "Gorgon Breath", 30, 3),
+        ("Titanic Docent", "Titan Shield", 10, 1),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        label = f"{spell} — {charges} Charges"
+        assert row["prefix"] == [label] and row["positions"] == [[0, 0]]
+        assert row["tooltips"][label] == f"Caster level: {level}, Charges: {charges} ({charges}/day)."
+        if name.endswith("Docent"):
+            assert row["required_race"] == "Warforged"
+        assert effects.restore(raw[name], row, meta[name]) == [
+            dict(name=f"{spell} clicky", type="Bool", value=1)
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={label: "Passive"}), meta[name])
+        with TestCase().assertRaises(ValueError):
+            effects.printed_grants(f"{spell} — 2 Charges")
