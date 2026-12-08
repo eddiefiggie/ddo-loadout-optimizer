@@ -6958,6 +6958,87 @@
       "tooltips": {
         "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
       }
+    },
+    "Savaran's Tooth": {
+      "name": "Savaran's Tooth",
+      "url": "/page/Item:Savaran%27s_Tooth",
+      "ml": 10,
+      "revision": 683741,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Electrifying 3",
+        "Jolting 7",
+        "Heartseeker III",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Legendary Savaran's Tooth": {
+      "name": "Legendary Savaran's Tooth",
+      "url": "/page/Item:Legendary_Savaran%27s_Tooth",
+      "ml": 34,
+      "revision": 683736,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Electrifying 7",
+        "Jolting 16",
+        "Heartseeker VI",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Bloody Bite": {
+      "name": "Bloody Bite",
+      "url": "/page/Item:Bloody_Bite",
+      "ml": 15,
+      "revision": 672640,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier/Piercing",
+      "race": "Dhampir Dark Bargainer",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Piercing 3",
+        "Shockwave",
+        "Proficiency: Rapier"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Proficiency: Rapier": "While equipped, grants the wielder knowledge to wield a Rapier without proficiency penalties."
+      },
+      "damage_infobox": "[1d6]+3 Slash, Magic"
     }
   }
 }

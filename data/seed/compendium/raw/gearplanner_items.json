@@ -5579,18 +5579,13 @@
         "armor_effect_source": "5d837be74ba7e06dcbcac74420e0da10930da2f921613955876a93afafb503f0"
     },
     {
-        "affixes": [
-            {
-                "name": "Proficiency: Rapier",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bloody Bite",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:978d970e913908042381348d81275da3b799a25946f76b654ad8f127cd6d76d4"
+        "affix_carrier_source": "partial:category:item:passive:978d970e913908042381348d81275da3b799a25946f76b654ad8f127cd6d76d4",
+        "armor_effect_source": "569255ddef4b1d2fe75bafab434d6320b559e75e0950ee0f10e646fe6444b01e"
     },
     {
         "affixes": [],
@@ -53866,19 +53861,14 @@
         "affix_carrier_source": "numeric:cd148ceb34a036d76e48db8a2144af49c89dff00c89c3f73dd9ec1747cd35213"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Savaran's Tooth",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3840f7cbdc872462bfb52b9d97c16baaf5068e77995bc20a43a88cd53a5f0459",
-        "affix_carrier_source": "partial:category:item:passive:7bcd5773d83442c9c4507a03d646a6560b0d1a41c76a89d322b0fd3ae3d0ed97"
+        "affix_carrier_source": "partial:category:item:passive:7bcd5773d83442c9c4507a03d646a6560b0d1a41c76a89d322b0fd3ae3d0ed97",
+        "armor_effect_source": "6c42a07541ab832b9fd2653e15d390d7c1b224f8145f828bf0b6dfff430efd67"
     },
     {
         "affixes": [],
@@ -72909,19 +72899,14 @@
         "affix_carrier_source": "partial:category:0:0:f80539fc3accacffcfa2b439a95d41b3feca7eadc95f9563c86e1de6f60e5b37"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Savaran's Tooth",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0538b455e88680e058bedcab66a2f70b042f90daeeb6409c29f21573ae04a3a4",
-        "affix_carrier_source": "partial:category:item:passive:2ebbab66239d8264ffa2a2ed50cb5e7b7dd173ac38e05b85606ecfb61f5395a6"
+        "affix_carrier_source": "partial:category:item:passive:2ebbab66239d8264ffa2a2ed50cb5e7b7dd173ac38e05b85606ecfb61f5395a6",
+        "armor_effect_source": "f1bec063b025f50de611020f130d03d19340cb8c04dd0b85d68f8d23b76376a8"
     },
     {
         "affixes": [],
