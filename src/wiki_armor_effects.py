@@ -348,6 +348,8 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] == "Seeker Tap of Spellsight":
             grants = [SEEKER_TAP_GRANTS[label]]
+        elif row["name"] in ("Alchemical Apprentice's Robe", "Disciple's Robe") and label == "Concentration +1":
+            grants = [("Concentration", "Competence", "1")]
         elif row["name"] in SCOPED_ITEM_GRANTS:
             grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in FORGES_FLAME_VARIANTS:

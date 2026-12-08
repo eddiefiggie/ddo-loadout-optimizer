@@ -4927,6 +4927,74 @@
         "Ram's Might": "Permanent benefit of the spell."
       },
       "race": "None"
+    },
+    "Alchemical Apprentice's Robe": {
+      "name": "Alchemical Apprentice's Robe",
+      "url": "/page/Item:Alchemical_Apprentice%27s_Robe",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "revision": 708618,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "body_infobox": {
+        "armor_bonus": 0,
+        "race_absolutely_excluded": "Warforged"
+      },
+      "prefix": [
+        "Concentration +1",
+        "Mage Armor",
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Concentration +1": "+1 Competence to Concentration.",
+        "Mage Armor": "Caster level 1, one charge, one recharge per day.",
+        "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
+      }
+    },
+    "Disciple's Robe": {
+      "name": "Disciple's Robe",
+      "url": "/page/Item:Disciple%27s_Robe",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "revision": 708508,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "body_infobox": {
+        "armor_bonus": 0,
+        "race_absolutely_excluded": "Warforged"
+      },
+      "prefix": [
+        "Mage Armor",
+        "Concentration +1",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Concentration +1": "+1 Competence to Concentration.",
+        "Mage Armor": "Caster level 1, one charge, one recharge per day.",
+        "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
+      }
     }
   }
 }

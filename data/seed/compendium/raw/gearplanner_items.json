@@ -881,17 +881,7 @@
     {
         "affixes": [
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
                 "name": "Mage Armor clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Starter",
                 "type": "Bool",
                 "value": 1
             }
@@ -899,7 +889,9 @@
         "name": "Alchemical Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236"
+        "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "05fcf5ff72fcfd70cf622f14ec02204c640748447249b5a7bdb8b71fda09fa24"
     },
     {
         "affixes": [],
@@ -15871,22 +15863,14 @@
                 "name": "Mage Armor clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Disciple's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0368fff7e187884eec2d66a9e02b35e13aa76662698c143a592e3475d462751e"
+        "url_source": "wiki_receipt_path:0368fff7e187884eec2d66a9e02b35e13aa76662698c143a592e3475d462751e",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "45a3049201f7697e7bbd078634166984407080e9dd423dc0955d60f4e32d8aa0"
     },
     {
         "affixes": [

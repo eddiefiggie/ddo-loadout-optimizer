@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 174 and owners.keys() == records.keys()
+    assert len(records) == 176 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 342
+    assert count == 346
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3320,3 +3320,23 @@ def test_elfcrafted_and_yeenoghu_keep_unverified_effects_in_residual():
         dict(name="Bloodrage", type="Bool", value=1), dict(name="Ram's Might", type="Bool", value=1)]
     with TestCase().assertRaises(ValueError):
         effects.restore(owners[name], dict(row, prefix=["Blood Rage", *row["prefix"][1:]]), HM.load()["records"][name])
+
+
+def test_starter_robe_receipts_preserve_literal_level_and_charged_spell_residual():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    assert "Apprentice's Robe" not in rows
+    for name, position in (("Alchemical Apprentice's Robe", 0), ("Disciple's Robe", 1)):
+        row = rows[name]
+        assert row["printed_minimum_level"] == "None" and row["ml"] == 1
+        assert row["positions"] == [[position, position], [2, 2]]
+        assert owners[name]["affixes"] == [dict(name="Mage Armor clicky", type="Bool", value=1)]
+        metadata = HM.load()["records"][name]
+        grants = effects.restore(owners[name], row, metadata)
+        assert grants[position] == dict(name="Concentration", type="Competence", value="1")
+        assert grants[2] == dict(name="Starter", type="Bool", value=1)
+        for changed in (dict(row, printed_minimum_level="1"), dict(row, positions=[[1-position, position], [2, 2]])):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(owners[name], changed, metadata)
