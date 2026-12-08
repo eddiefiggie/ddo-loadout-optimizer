@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2365
+    assert sum(len(r["affixes"]) for r in rows) == 2359
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 116 and owners.keys() == records.keys()
+    assert len(records) == 119 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 155
+    assert count == 161
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2951,3 +2951,22 @@ def test_mushroom_caps_keep_deathblock_pair_and_separate_false_life():
             dict(name="Negative Energy Absorption", type="Enhancement", value=absorption),
             dict(name="Deathblock", type="Bool", value=1), *residual,
         ]
+
+def test_glorious_dawn_deathblock_iv_preserves_both_components():
+    from src import wiki_armor_effects as effects
+    from unittest import TestCase
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for level, revision, guard in [(14, 649350, "III"), (15, 649336, "IV"), (16, 649358, "V")]:
+        name = f"Glorious Dawn (level {level})"
+        row = effects.armor_effect_hosts()[name]
+        assert row["revision"] == revision and row["positions"] == [[0, 0]]
+        assert row["prefix"][:2] == ["Deathblock IV", "Solar Guard " + guard]
+        assert raw[name]["affixes"] == []
+        meta = HM.load()["records"][name]
+        assert effects.restore(raw[name], row, meta) == [
+            dict(name="Negative Energy Absorption", type="Enhancement", value="12"),
+            dict(name="Deathblock", type="Bool", value=1),
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={"Deathblock IV": "Instant death immunity only"}), meta)

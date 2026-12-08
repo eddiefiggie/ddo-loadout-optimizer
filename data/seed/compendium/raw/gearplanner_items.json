@@ -31630,64 +31630,34 @@
         "affix_carrier_source": "numeric:b342468e53edb179d120f3e13678fa9ac3c9c6705e833a5a4c8b5d2ce3447b02"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "80b9ccd465b7aec000be7086b0d65ac4e2ae3f0336eea4d929fcf37886b0ec53"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "81834d3cb546f602206670f1718b805b0b5f15ccdcc00e81cbd464e86b5d9fef"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Dawn (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "12bdfa5afccdf412eaaa09236061ad91e07013ed26060bd30038918a0ac4741e"
     },
     {
         "affixes": [
