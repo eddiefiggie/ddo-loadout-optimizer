@@ -36,6 +36,7 @@ for amount in (36, 51):
 
 
 DETHEK_GRANTS = {
+    "+13 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+13"),
     "Spellcasting Implement +39": ("Universal Spell Power", "Implement", "39"),
     "Permanent Efficacy": ("Permanent Efficacy", "Bool", 1),
     "Insightful Devotion +71": ("Positive Spell Power", "Insight", "71"),
@@ -116,6 +117,80 @@ def signature(row, residual, carrier):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
+def _projector_grants(row):
+    # The worn imbue prints after the socket but precedes the fired shot in the roster.
+    hosts = {
+        "The Astral Projector": (720636, 7, "III", "3", "II", "2", "66", "18"),
+        "The Epic Astral Projector": (720635, 21, "V", "5", "IV", "4", "115", "28"),
+    }
+    rev, ml, tier, tier_value, rank, rank_value, power, life = hosts[row["name"]]
+    labels = [f"Maximum Charge Tier {tier}", "Ghost Shot", f"Radiance +{power}",
+              f"Lifesealed +{life}", "Ghostly", "Disrupting Weapons", "Green Augment Slot",
+              f"Rune Arm Imbue: Evil Shot {rank}", "Craftable Rune Arm"]
+    if ((row["revision"], row["ml"], row["type"], row["slot"]) != (rev, ml, "Rune Arms", "Offhand")
+            or row["prefix"] != labels
+            or row["positions"] != [[0, 0], [7, 1], [1, 2], [2, 3], [4, 4], [5, 5]]):
+        raise ValueError(f"{row['name']}: changed rune arm identity, rank or occurrence")
+    return [
+        dict(name="Maximum Charge Tier", type="Untyped", value=tier_value),
+        dict(name="Rune Arm Imbue: Evil Shot", type="Untyped", value=rank_value),
+        dict(name="Ghost Shot", type="Bool", value=1),
+        dict(name="Radiance", type="Equipment", value=power),
+        dict(name="Ghostly", type="Bool", value=1),
+        dict(name="Disrupting Weapons", type="Bool", value=1),
+    ]
+
+
+PHIARLAN_SHIELD_REVISIONS = {
+    "Battered Phiarlan Shield (angular)": 677539,
+    "Battered Phiarlan Shield (round)": 677528,
+}
+PHIARLAN_PRINTED_GRANTS = {
+    "+3 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+3"),
+    "Acid Guard +2": ("Acid Guard", "Bool", 1),
+    "Acid Absorption +15%": ("Acid Absorption", "Enhancement", "15"),
+}
+CHAOS_BOTTLE_GRANTS = {
+    "Spell Turmoil": ("Spell Turmoil", "Bool", 1),
+    "Potency +52": ("Potency", "Equipment", "52"),
+    "Wizardry +129": ("Wizardry", "Enhancement", "129"),
+    "Magical Sheltering +16": ("Magical Sheltering", "Enhancement", "16"),
+    "Taint of Chaos": ("Taint of Chaos", "Bool", 1),
+}
+
+
+LEGENDARY_CHAOS_BOTTLE_GRANTS = {
+    "Spell Turmoil": CHAOS_BOTTLE_GRANTS["Spell Turmoil"],
+    "Potency +98": ("Potency", "Equipment", "98"),
+    "Wizardry +269": ("Wizardry", "Enhancement", "269"),
+    "Magical Sheltering +33": ("Magical Sheltering", "Enhancement", "33"),
+    "Taint of Chaos": CHAOS_BOTTLE_GRANTS["Taint of Chaos"],
+}
+
+LEADEN_CLOUDS_GRANTS = {
+    "Spellcasting Implement +12": ("Universal Spell Power", "Implement", "12"),
+    "+4 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+4"),
+    "Sonic Lore V": ("Sonic Lore", "Equipment", "5"),
+    "Thundering": ("Thundering", "Bool", 1),
+    "Resonance +66": ("Sonic Spell Power", "Equipment", "66"),
+}
+LEADEN_CLOUDS_VARIANTS = {
+    "Hammer of the Leaden Clouds (historic)": (631358, ["Thundering", "Resonance +66"]),
+    "Hammer of the Leaden Clouds (level 12)": (649951, ["Resonance +66", "Thundering"]),
+}
+
+
+WHIRLING_BELT_VALUES = {
+    "Belt of Whirling Blades": ("6", "9", "6", "3"),
+    "Legendary Belt of Whirling Blades": ("11", "15", "11", "6"),
+}
+SEEKER_TAP_GRANTS = {
+    "Toughness": ("Toughness", "Bool", 1),
+    "Seeker +10": ("Seeker", "Enhancement", "10"),
+    "Use Magic Device +5": ("Use Magic Device", "Competence", "5"),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -123,21 +198,85 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] in ("The Astral Projector", "The Epic Astral Projector"):
+        if tail:
+            raise ValueError(f"{item['name']}: unexpected residual rune arm grants")
+        return _projector_grants(row)
+    if row["name"] == "Legendary Robe of Dissonance":
+        if (row["revision"] != 632780 or row["type"] != "Cloth armor"
+                or row.get("body_infobox") != {"armor_bonus": 15, "race_absolutely_excluded": "Warforged"}):
+            raise ValueError("Legendary Robe of Dissonance: changed body armor infobox")
+        tail.insert(0, dict(name="Armor Class", type="Armor", value="15"))
     dethek = row["name"] == "Dethek Runestone"
     if dethek:
         if (row["revision"], row["ml"], row["type"], row.get("infobox_shield_bonus")) != (
                 681142, 26, "Large shields", 23):
             raise ValueError("Dethek Runestone: changed shield infobox")
         tail.insert(0, dict(name="Armor Class", type="Shield", value="23"))
+    phiarlan = row["name"] in PHIARLAN_SHIELD_REVISIONS
+    if phiarlan:
+        if (row["revision"] != PHIARLAN_SHIELD_REVISIONS[row["name"]]
+                or row.get("infobox_shield_bonus") != 6 or row["type"] != "Large shields"
+                or row["positions"] != [[0, 1], [1, 2], [2, 3]]):
+            raise ValueError("Changed Battered Phiarlan shield receipt or coordinates")
+        tail.insert(0, dict(name="Armor Class", type="Shield", value="6"))
+    hammer = LEADEN_CLOUDS_VARIANTS.get(row["name"])
+    if hammer:
+        revision, suffix = hammer
+        if (row["revision"] != revision or row["ml"] != 12 or row["type"] != "War Hammers"
+                or row["prefix"] != ["Spellcasting Implement +12", "+4 Enhancement Bonus", "Sonic Lore V", *suffix]
+                or row["positions"] != [[i, i] for i in range(5)]):
+            raise ValueError("Changed Hammer of the Leaden Clouds variant or effect order")
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
         label = row["prefix"][printed]
-        if dethek and label not in DETHEK_GRANTS:
+        if row["name"] in ("Epic Staff of Arcane Power", "Legendary Staff of Arcane Power"):
+            if label == "Arcane Augmentation IX":
+                grants = [("Arcane Augmentation", "Untyped", "9")]
+            elif label == "Staff of Arcane Power: Spell Selection":
+                grants = [(label + " clicky", "Bool", 1)]
+            else:
+                raise ValueError(f"Unsupported arcane staff occurrence {label!r}")
+        elif row["name"] in ("Lolth's Protection", "Legendary Lolth's Protection"):
+            amount, undying = ("7", "85") if row["revision"] == 699699 else ("16", "315")
+            grants = [{
+                f"Sacred +{amount}": ("Turn Undead", "Enhancement", amount),
+                "Insightful Faith": ("Faith", "Bool", 1),
+                f"Rough Hide +{amount}": ("Armor Class", "Primal Natural", amount),
+                f"Undying +{undying}": ("Undying", "Enhancement", undying),
+            }[label]]
+        elif row["name"] == "Wind Howler Bracers":
+            grants = [{
+                "Cyclonic Blast": ("Cyclonic Blast clicky", "Bool", 1),
+                "Proficiency: Longbow": ("Proficiency: Longbow", "Bool", 1),
+                "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
+                "Deception +5": ("Deception", "Enhancement", "5"),
+            }[label]]
+        elif row["name"] in WHIRLING_BELT_VALUES:
+            duration, doublestrike, deception, mastery = WHIRLING_BELT_VALUES[row["name"]]
+            grants = [{
+                f"Tendon Slice +{duration}": ("Tendon Slice", "Untyped", duration),
+                f"Doublestrike +{doublestrike}%": ("Doublestrike", "Enhancement", doublestrike),
+                f"Deception +{deception}": ("Deception", "Enhancement", deception),
+                f"Insightful Combat Mastery +{mastery}": ("Combat Mastery", "Insight", mastery),
+            }[label]]
+        elif row["name"] == "Seeker Tap of Spellsight":
+            grants = [SEEKER_TAP_GRANTS[label]]
+        elif hammer:
+            grants = [LEADEN_CLOUDS_GRANTS[label]]
+        elif row["name"] == "Legendary Chaos in a Bottle":
+            grants = [LEGENDARY_CHAOS_BOTTLE_GRANTS[label]]
+        elif phiarlan:
+            grants = [PHIARLAN_PRINTED_GRANTS[label]]
+        elif row["name"] == "Chaos in a Bottle":
+            grants = [CHAOS_BOTTLE_GRANTS[label]]
+        elif dethek and label not in DETHEK_GRANTS:
             raise ValueError(f"Dethek Runestone: unsupported printed effect {label!r}")
-        grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
+        else:
+            grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
         for name, bonus, value in grants:
             affix = dict(name=name, type=bonus, value=value)
             if affix in tail:

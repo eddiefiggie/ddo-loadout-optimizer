@@ -3325,7 +3325,11 @@
         "Impulse +146": "146 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
         "Sonic Resistance +51": "51 Enhancement Sonic resistance."
       },
-      "wiki_type": "Clothing"
+      "wiki_type": "Clothing",
+      "body_infobox": {
+        "armor_bonus": 15,
+        "race_absolutely_excluded": "Warforged"
+      }
     },
     "Regalia of the Phoenix": {
       "name": "Regalia of the Phoenix",
@@ -3400,6 +3404,10 @@
           1
         ],
         [
+          1,
+          2
+        ],
+        [
           2,
           3
         ],
@@ -3430,7 +3438,699 @@
         "Runic Revitalization": "Positive Energy spell casts have a 10% chance to grant 100 temporary HP and 50 temporary SP for 60 seconds, once per 120 seconds."
       },
       "wiki_type": "Large Shield",
-      "infobox_shield_bonus": 23
+      "infobox_shield_bonus": 23,
+      "shield_enhancement_evidence": {
+        "item_damage": "5.20[1d10]+13 Bludgeon, Magic",
+        "attack_modifier": "STR",
+        "damage_modifier": "STR",
+        "enhancement_rule": {
+          "url": "https://ddowiki.com/index.php?title=Enhancement_bonus&oldid=699462",
+          "scope": "Shield enhancement increases shield attack, damage, shield bonus to AC and DR while actively blocking. The blocking DR stacks with other DR."
+        },
+        "bash_rule": {
+          "url": "https://ddowiki.com/index.php?title=Shield_bashing&oldid=706305",
+          "scope": "Active and passive bashes use shield stats, bonuses and effects. A secondary bash has a separate attack roll. Active bashing negates shield DR and negates shield AC unless the wearer has Improved Shield Bash."
+        }
+      }
+    },
+    "The Astral Projector": {
+      "name": "The Astral Projector",
+      "url": "/page/Item:The_Astral_Projector",
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 720636,
+      "prefix": [
+        "Maximum Charge Tier III",
+        "Ghost Shot",
+        "Radiance +66",
+        "Lifesealed +18",
+        "Ghostly",
+        "Disrupting Weapons",
+        "Green Augment Slot",
+        "Rune Arm Imbue: Evil Shot II",
+        "Craftable Rune Arm"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Ghost Shot": "Fired spectres; more at higher charge. Foe, directional or breakable; Evocation, no spell resistance, Fortitude half.",
+        "Radiance +66": "+66 Equipment Light and Alignment spell power.",
+        "Lifesealed +18": "Magical instant-death immunity and 18% Enhancement Negative Energy Absorption.",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance; incoming attacks have 10% incorporeal miss chance; +5 Enhancement Hide and Move Silently.",
+        "Disrupting Weapons": "Wielder’s melee and ranged weapons gain Vorpal against undead on a confirmed natural 20. Powerful undead may resist until damaged.",
+        "Rune Arm Imbue: Evil Shot II": "While worn, any wielded weapon deals an additional 1d4 evil damage per hit.",
+        "Craftable Rune Arm": "Disjunct the rune arm before using crafting devices."
+      }
+    },
+    "The Epic Astral Projector": {
+      "name": "The Epic Astral Projector",
+      "url": "/page/Item:The_Epic_Astral_Projector",
+      "ml": 21,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 720635,
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Ghost Shot",
+        "Radiance +115",
+        "Lifesealed +28",
+        "Ghostly",
+        "Disrupting Weapons",
+        "Green Augment Slot",
+        "Rune Arm Imbue: Evil Shot IV",
+        "Craftable Rune Arm"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Ghost Shot": "Fired spectres; more at higher charge. Foe, directional or breakable; Evocation, no spell resistance, Fortitude half.",
+        "Radiance +115": "+115 Equipment Light and Alignment spell power.",
+        "Lifesealed +28": "Magical instant-death immunity and 28% Enhancement Negative Energy Absorption.",
+        "Ghostly": "Equipped melee attacks ignore incorporeal miss chance; incoming attacks have 10% incorporeal miss chance; +5 Enhancement Hide and Move Silently.",
+        "Disrupting Weapons": "Wielder’s melee and ranged weapons gain Vorpal against undead on a confirmed natural 20. Powerful undead may resist until damaged.",
+        "Rune Arm Imbue: Evil Shot IV": "While worn, any wielded weapon deals an additional 2d6 evil damage per hit.",
+        "Craftable Rune Arm": "Disjunct the rune arm before using crafting devices."
+      }
+    },
+    "Epic Staff of Arcane Power": {
+      "name": "Epic Staff of Arcane Power",
+      "url": "/page/Item:Epic_Staff_of_Arcane_Power",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 689889,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spell Focus Mastery +5",
+        "Wizardry +195",
+        "Arcane Augmentation IX",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Enlarge II",
+        "Efficient Metamagic - Extend II",
+        "Good Luck +3",
+        "Staff of Arcane Power: Spell Selection"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
+        "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
+      }
+    },
+    "Legendary Staff of Arcane Power": {
+      "name": "Legendary Staff of Arcane Power",
+      "url": "/page/Item:Legendary_Staff_of_Arcane_Power",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 720050,
+      "prefix": [
+        "Staff of Arcane Power: Spell Selection",
+        "+15 Enhancement Bonus",
+        "Spell Focus Mastery +7",
+        "Wizardry +291",
+        "Arcane Augmentation IX",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Enlarge II",
+        "Efficient Metamagic - Extend II",
+        "Good Luck +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
+        "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
+      }
+    },
+    "Lolth's Protection": {
+      "name": "Lolth's Protection",
+      "url": "/page/Item:Lolth%27s_Protection",
+      "ml": 11,
+      "revision": 699699,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Sacred +7",
+        "Hallowed +7",
+        "Insightful Faith",
+        "Rough Hide +7",
+        "Lifesealed +22",
+        "Undying +85"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Sacred +7": "Wearers able to turn undead: +7 Enhancement to effective turning level.",
+        "Hallowed +7": "Wearers able to turn undead: +7 Enhancement to maximum HD turned.",
+        "Insightful Faith": "Wearers able to turn undead: Insight +2 effective turning check level, +2 maximum HD turned, +4 total HD turned.",
+        "Rough Hide +7": "+7 Primal natural armor.",
+        "Lifesealed +22": "Immunity to magical instant death and 22% Enhancement negative energy absorption.",
+        "Undying +85": "+85 Enhancement incapacitation range."
+      }
+    },
+    "Legendary Lolth's Protection": {
+      "name": "Legendary Lolth's Protection",
+      "url": "/page/Item:Legendary_Lolth%27s_Protection",
+      "ml": 35,
+      "revision": 712879,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Sacred +16",
+        "Hallowed +16",
+        "Insightful Faith",
+        "Rough Hide +16",
+        "Lifesealed +40",
+        "Undying +315"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Sacred +16": "Wearers able to turn undead: +16 Enhancement to effective turning level.",
+        "Hallowed +16": "Wearers able to turn undead: +16 Enhancement to maximum HD turned.",
+        "Insightful Faith": "Wearers able to turn undead: Insight +2 effective turning check level, +2 maximum HD turned, +4 total HD turned.",
+        "Rough Hide +16": "+16 Primal natural armor.",
+        "Lifesealed +40": "Immunity to magical instant death and 40% Enhancement negative energy absorption.",
+        "Undying +315": "+315 Enhancement incapacitation range."
+      }
+    },
+    "Wind Howler Bracers": {
+      "name": "Wind Howler Bracers",
+      "url": "/page/Item:Wind_Howler_Bracers",
+      "ml": 12,
+      "revision": 635823,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Cyclonic Blast",
+        "Marksmanship",
+        "Proficiency: Longbow",
+        "Proficiency: Shortbow",
+        "Shrieking Bolt",
+        "Deception +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Cyclonic Blast": "Caster level 9, 3 charges, 3 recharge per day.",
+        "Marksmanship": "Ranged attack +2 and damage +1.",
+        "Proficiency: Longbow": "While equipped, wield longbows without proficiency penalties.",
+        "Proficiency: Shortbow": "While equipped, wield shortbows without proficiency penalties.",
+        "Shrieking Bolt": "Confirmed ranged critical on natural 20: 10d6 sonic, Fortitude DC22 half.",
+        "Deception +5": "Enhancement +5 hit and +8 damage for qualifying sneak attacks."
+      }
+    },
+    "Battered Phiarlan Shield (angular)": {
+      "name": "Battered Phiarlan Shield (angular)",
+      "url": "/page/Item:Battered_Phiarlan_Shield_(angular)",
+      "ml": 4,
+      "revision": 677539,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Acid Guard +2",
+        "Acid Absorption +15%",
+        "Absorb Enchantment Spells"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tooltips": {
+        "+3 Enhancement Bonus": "+3 Enhancement to Armor Class.",
+        "Acid Guard +2": "Chance when hit to deal 2d8 acid.",
+        "Acid Absorption +15%": "Passive 15% Enhancement acid absorption after resistance.",
+        "Absorb Enchantment Spells": "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
+      },
+      "infobox_shield_bonus": 6
+    },
+    "Battered Phiarlan Shield (round)": {
+      "name": "Battered Phiarlan Shield (round)",
+      "url": "/page/Item:Battered_Phiarlan_Shield_(round)",
+      "ml": 4,
+      "revision": 677528,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Acid Guard +2",
+        "Acid Absorption +15%",
+        "Absorb Enchantment Spells"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tooltips": {
+        "+3 Enhancement Bonus": "+3 Enhancement to Armor Class.",
+        "Acid Guard +2": "Chance when hit to deal 2d8 acid.",
+        "Acid Absorption +15%": "Passive 15% Enhancement acid absorption after resistance.",
+        "Absorb Enchantment Spells": "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
+      },
+      "infobox_shield_bonus": 6
+    },
+    "Chaos in a Bottle": {
+      "name": "Chaos in a Bottle",
+      "url": "/page/Item:Chaos_in_a_Bottle",
+      "ml": 12,
+      "revision": 628937,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "race": "None",
+      "prefix": [
+        "Spell Turmoil",
+        "Potency +52",
+        "Wizardry +129",
+        "Magical Sheltering +16",
+        "Taint of Chaos"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spell Turmoil": "Casting a damaging Fire, Cold, Acid or Electric spell has a chance to grant +20 Alchemical spell power to one of those four types for 30 seconds.",
+        "Potency +52": "+52 Equipment to each spell power.",
+        "Wizardry +129": "+129 Enhancement spell points.",
+        "Magical Sheltering +16": "+16 Enhancement MRR.",
+        "Taint of Chaos": "Lawful-aligned wearer receives a temporary negative level until removal."
+      }
+    },
+    "Hammer of the Leaden Clouds (historic)": {
+      "name": "Hammer of the Leaden Clouds (historic)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(historic)",
+      "ml": 12,
+      "revision": 631358,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "race": "None",
+      "prefix": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Sonic Lore V",
+        "Thundering",
+        "Resonance +66"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +12": "+12 Implement universal spell power.",
+        "+4 Enhancement Bonus": "+4 Enhancement to attack and damage rolls.",
+        "Sonic Lore V": "15% Equipment critical chance for sonic spells.",
+        "Thundering": "On confirmed critical hit: 1d8 sonic at x2, 2d8 at x3, 3d8 at x4.",
+        "Resonance +66": "+66 Equipment sonic spell power."
+      },
+      "wiki_type": "War Hammer / Bludgeoning weapons",
+      "sentience": false,
+      "damage": "[1d8]+4 Bludgeon, Magic"
+    },
+    "Hammer of the Leaden Clouds (level 12)": {
+      "name": "Hammer of the Leaden Clouds (level 12)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_12)",
+      "ml": 12,
+      "revision": 649951,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "race": "None",
+      "prefix": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Sonic Lore V",
+        "Resonance +66",
+        "Thundering"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +12": "+12 Implement universal spell power.",
+        "+4 Enhancement Bonus": "+4 Enhancement to attack and damage rolls.",
+        "Sonic Lore V": "15% Equipment critical chance for sonic spells.",
+        "Thundering": "On confirmed critical hit: 1d8 sonic at x2, 2d8 at x3, 3d8 at x4.",
+        "Resonance +66": "+66 Equipment sonic spell power."
+      },
+      "wiki_type": "War Hammer / Bludgeoning weapons",
+      "sentience": false,
+      "damage": "[1d8]+4 Bludgeon, Magic"
+    },
+    "Legendary Chaos in a Bottle": {
+      "name": "Legendary Chaos in a Bottle",
+      "url": "/page/Item:Legendary_Chaos_in_a_Bottle",
+      "ml": 29,
+      "revision": 631928,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "race": "None",
+      "prefix": [
+        "Spell Turmoil",
+        "Potency +98",
+        "Wizardry +269",
+        "Magical Sheltering +33",
+        "Taint of Chaos"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Spell Turmoil": "Chance on a damaging Fire, Cold, Acid or Electric spell to gain +20 Alchemical spell power to one of those four types for 30 seconds.",
+        "Potency +98": "+98 Equipment to each spell power.",
+        "Wizardry +269": "+269 Enhancement spell points.",
+        "Magical Sheltering +33": "+33 Enhancement MRR.",
+        "Taint of Chaos": "Lawful wearer receives a temporary negative level until removal."
+      },
+      "wiki_type": "Jewelry/Trinket"
+    },
+    "Belt of Whirling Blades": {
+      "name": "Belt of Whirling Blades",
+      "url": "/page/Item:Belt_of_Whirling_Blades",
+      "ml": 16,
+      "revision": 628527,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Tendon Slice +6",
+        "Doublestrike +9%",
+        "Deception +6",
+        "Insightful Combat Mastery +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Tendon Slice +6": "On hit, 6% chance to slow movement by 50% for 6 seconds.",
+        "Doublestrike +9%": "9% Enhancement chance for an additional melee hit.",
+        "Deception +6": "+6 Enhancement to hit and +9 damage on qualifying sneak attacks.",
+        "Insightful Combat Mastery +3": "+3 Insight DC to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist."
+      },
+      "wiki_type": "Clothing/Belt",
+      "race": "None"
+    },
+    "Legendary Belt of Whirling Blades": {
+      "name": "Legendary Belt of Whirling Blades",
+      "url": "/page/Item:Legendary_Belt_of_Whirling_Blades",
+      "ml": 31,
+      "revision": 631813,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Tendon Slice +11",
+        "Doublestrike +15%",
+        "Deception +11",
+        "Insightful Combat Mastery +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Tendon Slice +11": "On hit, 6% chance to slow movement by 50% for 11 seconds.",
+        "Doublestrike +15%": "15% Enhancement chance for an additional melee hit.",
+        "Deception +11": "+11 Enhancement to hit and +17 damage on qualifying sneak attacks.",
+        "Insightful Combat Mastery +6": "+6 Insight DC to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist."
+      },
+      "wiki_type": "Clothing/Belt",
+      "race": "None"
+    },
+    "Seeker Tap of Spellsight": {
+      "name": "Seeker Tap of Spellsight",
+      "url": "/page/Item:Seeker_Tap_of_Spellsight",
+      "ml": 16,
+      "revision": 634547,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "prefix": [
+        "Toughness",
+        "Arcane Casting Dexterity",
+        "Seeker +10",
+        "Use Magic Device +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Toughness": "While equipped, +20 HP. Stacks with all except other Toughness items.",
+        "Arcane Casting Dexterity": "Reduces arcane spell failure by 10%. Stacking type unspecified.",
+        "Seeker +10": "+10 Enhancement to critical confirmation and critical damage before multipliers.",
+        "Use Magic Device +5": "+5 Competence to Use Magic Device."
+      },
+      "wiki_type": "Quiver/Thin Quiver"
     }
   }
 }
