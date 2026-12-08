@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 239 and owners.keys() == records.keys()
+    assert len(records) == 241 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 440
+    assert count == 443
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3608,6 +3608,9 @@ def test_tailara_and_untold_preserve_critical_and_fixed_scopes():
     from src import wiki_armor_effects as effects
     owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, label, incorrect in (
+        ("Axe of Savaran", "Dragon's Edge 3", "Bleeding damage on each hit."),
+        ("Legendary Axe of Savaran", "Dragon's Edge 7", "21% fortification bypass."),
+        ("Epic Riftmaker", "Bloodletter VII", "15d10 at every critical multiplier."),
         ("Wing of Tailara", "Dragon's Edge 3", "Bleeding damage on each hit."),
         ("Legendary Wing of Tailara", "Dragon's Edge 7", "21% fortification bypass."),
         ("Untold, Crack in the Sky", "Greater Electric Storm", "On every critical hit."),

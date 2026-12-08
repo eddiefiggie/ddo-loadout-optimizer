@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Axe of Savaran": {"Dragon's Edge 3": ("Dragon's Edge", "Enhancement", "3")},
+    "Legendary Axe of Savaran": {"Dragon's Edge 7": ("Dragon's Edge", "Enhancement", "7")},
     "Wing of Tailara": {"Dragon's Edge 3": ("Dragon's Edge", "Enhancement", "3")},
     "Legendary Wing of Tailara": {"Dragon's Edge 7": ("Dragon's Edge", "Enhancement", "7")},
     "Untold, Crack in the Sky": {
@@ -200,7 +202,10 @@ SCOPED_ITEM_GRANTS = {
     },
     "Drysvayla's Axe": {"Dragon's Edge 3": ("Dragon's Edge", "Enhancement", "3")},
     "Legendary Drysvayla's Axe": {"Dragon's Edge 7": ("Dragon's Edge", "Enhancement", "7")},
-    "Epic Riftmaker": {"Melee Power +6": ("Melee Power", "Enhancement", "6")},
+    "Epic Riftmaker": {
+        "Bloodletter VII": ("Bloodletter", "Bool", 1),
+        "Melee Power +6": ("Melee Power", "Enhancement", "6"),
+    },
     "Calamity, a Brush with Death": {"Crippling Flames": ("Crippling Flames", "Bool", 1)},
     "Duergarcraft Khopesh": {"Banishing 45": ("Banishing", "Bool", 1)},
     "Ironwood Khopesh (level 25)": {"Cosmic": ("Cosmic", "Bool", 1)},

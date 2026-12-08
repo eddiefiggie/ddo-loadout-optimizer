@@ -6804,12 +6804,17 @@
       ],
       "positions": [
         [
+          2,
+          0
+        ],
+        [
           3,
           1
         ]
       ],
       "tooltips": {
-        "Melee Power +6": "+6 Enhancement bonus to Melee Power."
+        "Melee Power +6": "+6 Enhancement bonus to Melee Power.",
+        "Bloodletter VII": "On a critical hit, deals extra Slashing damage: 15d6 at x2, 15d8 at x3, and 15d10 at x4 or higher."
       }
     },
     "Wing of Tailara": {
@@ -6898,6 +6903,60 @@
         "Nearly Finished": "Nested entries: Purple augment slot, Armor-Piercing 21%, Completed Weapon.",
         "Greater Electric Storm": "On a natural 20 confirmed critical hit, the target and nearby enemies take 30d3+90 Electric damage. DC 90 Reflex halves damage.",
         "Electrifying 6": "Each hit deals 6d6 Lightning damage."
+      }
+    },
+    "Axe of Savaran": {
+      "name": "Axe of Savaran",
+      "url": "/page/Item:Axe_of_Savaran",
+      "ml": 10,
+      "revision": 683315,
+      "slot": "Weapon",
+      "type": "Throwing Axes",
+      "wiki_type": "Throwing Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Electrifying 3",
+        "Jolting 7",
+        "Limb Chopper",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Legendary Axe of Savaran": {
+      "name": "Legendary Axe of Savaran",
+      "url": "/page/Item:Legendary_Axe_of_Savaran",
+      "ml": 34,
+      "revision": 687101,
+      "slot": "Weapon",
+      "type": "Throwing Axes",
+      "wiki_type": "Throwing Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Electrifying 7",
+        "Jolting 16",
+        "Limb Chopper",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
       }
     }
   }

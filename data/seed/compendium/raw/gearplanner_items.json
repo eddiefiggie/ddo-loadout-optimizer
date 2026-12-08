@@ -3079,19 +3079,14 @@
         "affix_carrier_source": "partial:category:item:passive:ee13004b411566e324ca5d29c063f8da6490d5fa0e3cea68399f5c8b0cbbdd72"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Axe of Savaran",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ff1e6fabb4e8939074546774aee76163eb4465fe48773e9517d5c6d23d41b656",
-        "affix_carrier_source": "partial:item:passive:d11d8cb64d4c1c23ab0a08fdeec6c873881c785a51567d6afec14406efb9b46e"
+        "affix_carrier_source": "partial:item:passive:d11d8cb64d4c1c23ab0a08fdeec6c873881c785a51567d6afec14406efb9b46e",
+        "armor_effect_source": "9d32fcce0f07d2002824fee13066db31ed612f025ac8b765b31a48cd6822a666"
     },
     {
         "affixes": [
@@ -24048,13 +24043,7 @@
         "affix_carrier_source": "numeric:2d2f74d1a1b0f02e0979fbbb260bc320d1cadbeb31ed5706bcaf6b2ff6665cff"
     },
     {
-        "affixes": [
-            {
-                "name": "Bloodletter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Riftmaker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -24062,7 +24051,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:first:98a9a9df06311e9f3f5ca7f392b471a25af6407675d3be291a6ab57c5d96297c",
-        "armor_effect_source": "4167ffd7f8bc6bb4e088b69c78b06dd7dca2f88f04e90f8d36f97e9dc40ea160"
+        "armor_effect_source": "fda4f3d56fdf0c6abb83cb9ddb3b9f5b0cf7c3e188f9830c37994f31917e5af3"
     },
     {
         "affixes": [
@@ -38632,19 +38621,14 @@
         "affix_carrier_source": "numeric:a48a6b61c050c52220a840668f768968a6644e2b484554eb1b883f6d78e54208"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Axe of Savaran",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:995359784fe6e7e61c29c4fe64f97a38cb67b6334f3834aa0e0c1da52c111a06",
-        "affix_carrier_source": "partial:item:passive:b7fad65856234e6aa90a37b0547eeec057bfa2d56ef58603f8ca24b0e6671c66"
+        "affix_carrier_source": "partial:item:passive:b7fad65856234e6aa90a37b0547eeec057bfa2d56ef58603f8ca24b0e6671c66",
+        "armor_effect_source": "fe22017c9dec4faf09d3fe69960eba1b6f33a85c18e769f990d59fd22a4c6059"
     },
     {
         "affixes": [],
