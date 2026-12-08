@@ -2885,6 +2885,81 @@
       },
       "wiki_type": "Jewelry/Ring",
       "required_race": null
+    },
+    "Glorious Dawn (level 25)": {
+      "name": "Glorious Dawn (level 25)",
+      "url": "/page/Item:Glorious_Dawn_(level_25)",
+      "ml": 25,
+      "revision": 649360,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock VI",
+        "Solar Guard VI",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VI": "Passive: 18% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 26)": {
+      "name": "Glorious Dawn (level 26)",
+      "url": "/page/Item:Glorious_Dawn_(level_26)",
+      "ml": 26,
+      "revision": 649341,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock VI",
+        "Solar Guard VII",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VI": "Passive: 18% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
+    },
+    "Glorious Dawn (level 27)": {
+      "name": "Glorious Dawn (level 27)",
+      "url": "/page/Item:Glorious_Dawn_(level_27)",
+      "ml": 27,
+      "revision": 649342,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Deathblock VI",
+        "Solar Guard VIII",
+        "Green Augment Slot",
+        "Mythic Ring Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deathblock VI": "Passive: 18% Enhancement Bonus to Negative Energy Absorption. In addition, you are immune to magical effects that can cause instant death."
+      },
+      "wiki_type": "Jewelry/Ring",
+      "required_race": null
     }
   }
 }
