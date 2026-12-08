@@ -16512,11 +16512,6 @@
     {
         "affixes": [
             {
-                "name": "Summon Legendary Dinosaur clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell: Summon Raptor",
                 "type": "Bool",
                 "value": 1
@@ -16528,7 +16523,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:84bf353ce968c1fbf5b8ba59ca7ed37935507ff5afc11d9459c28b6679a54f61"
+        "affix_carrier_source": "partial:item:activated:84bf353ce968c1fbf5b8ba59ca7ed37935507ff5afc11d9459c28b6679a54f61",
+        "armor_effect_source": "1b52d0276462e0dcd73cdf031a0f081f73597e79f6614c69f555d8e3b946d4f0"
     },
     {
         "affixes": [],
@@ -18947,20 +18943,15 @@
         "affix_carrier_source": "partial:lines:0de9897973942ed33f9243fb98acfa456d6338ccc5c8f336afc5a978c3193a9e"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Efficacy clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Eerie Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "8f8ef08a10a8c0e2cf53ab007e1f4cbc530390c9be4c709f9c1e3e2709cca5fc"
+        "occurrence_source": "8f8ef08a10a8c0e2cf53ab007e1f4cbc530390c9be4c709f9c1e3e2709cca5fc",
+        "armor_effect_source": "fad3763206eadbe6688b81dc2e943ee75433b88d396fd10347d02e814bc0e4bc"
     },
     {
         "affixes": [],
@@ -70066,20 +70057,15 @@
         "affix_carrier_source": "numeric:e6bf52c3bacebfc849bd8a934bf78aeb432abea3c562b5ed596553cb8d05e702"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Efficacy clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rahkir's Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "30c328749b16d54a0b32092a75a41248a9574d94a9fe2ebb2a38e27b086eb5a2"
+        "occurrence_source": "30c328749b16d54a0b32092a75a41248a9574d94a9fe2ebb2a38e27b086eb5a2",
+        "armor_effect_source": "695b4661c2d417e1b2a039f61f1cb635672591a77b355ac08ae029f4f212ba73"
     },
     {
         "affixes": [

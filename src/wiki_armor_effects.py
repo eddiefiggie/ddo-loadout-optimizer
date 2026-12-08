@@ -42,6 +42,10 @@ def printed_grants(label):
         return [("Rage clicky", "Bool", 1)]
     if label in {"Curse of Foolishness", "Curse of Dullness"}:
         return [(label, "Bool", 1)]
+    if label == "Summon Legendary Dinosaur — 1 Charge (Recharged/Day: 1)":
+        return [("Summon Legendary Dinosaur clicky", "Bool", 1)]
+    if label in {"Greater Efficacy — 2 Charges (Recharged/Day: 2)", "Greater Efficacy — 3 Charges (Recharged/Day: 3)"}:
+        return [("Greater Efficacy clicky", "Bool", 1)]
     if label == "Dark Discorporation":
         return [("Dark Discorporation clicky", "Bool", 1)]
     if label == "Starter":

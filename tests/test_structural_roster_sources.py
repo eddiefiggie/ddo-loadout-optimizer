@@ -1652,7 +1652,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2353
+    assert sum(len(r["affixes"]) for r in rows) == 2350
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2496,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 122 and owners.keys() == records.keys()
+    assert len(records) == 125 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2511,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 167
+    assert count == 170
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2974,3 +2974,27 @@ def test_glorious_dawn_deathblock_preserves_both_components():
         ]
         with TestCase().assertRaises(ValueError):
             effects.restore(raw[name], dict(row, tooltips={label: "Instant death immunity only"}), meta)
+
+def test_horn_and_belt_activations_preserve_charge_scope():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, revision, spell, tip in [
+        ("Doctor Lifestone's Hunting Horn", 720046, "Summon Legendary Dinosaur", "1/day."),
+        ("Eerie Belt", 629711, "Greater Efficacy", "Caster level: 12. Charges: 2 (2/day)."),
+        ("Rahkir's Sash", 668589, "Greater Efficacy", "Caster level: 1. Charges: 3 (3/day)."),
+    ]:
+        row = effects.armor_effect_hosts()[name]
+        assert row["revision"] == revision and row["positions"] == [[0, 0]]
+        assert row["tooltips"] == {row["prefix"][0]: tip}
+        residual = [dict(name="Spell: Summon Raptor", type="Bool", value=1)] if revision == 720046 else []
+        assert raw[name]["affixes"] == residual
+        meta = HM.load()["records"][name]
+        assert effects.restore(raw[name], row, meta) == [
+            dict(name=spell + " clicky", type="Bool", value=1), *residual,
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(raw[name], dict(row, tooltips={row["prefix"][0]: "Passive"}), meta)
+    with TestCase().assertRaises(ValueError):
+        effects.printed_grants("Spell: Summon Raptor")

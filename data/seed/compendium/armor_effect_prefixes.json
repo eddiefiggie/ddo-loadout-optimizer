@@ -2960,6 +2960,72 @@
       },
       "wiki_type": "Jewelry/Ring",
       "required_race": null
+    },
+    "Doctor Lifestone's Hunting Horn": {
+      "name": "Doctor Lifestone's Hunting Horn",
+      "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+      "ml": 31,
+      "revision": 720046,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Summon Legendary Dinosaur — 1 Charge (Recharged/Day: 1)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Summon Legendary Dinosaur — 1 Charge (Recharged/Day: 1)": "1/day."
+      },
+      "wiki_type": "Jewelry/Trinket",
+      "required_race": null
+    },
+    "Eerie Belt": {
+      "name": "Eerie Belt",
+      "url": "/page/Item:Eerie_Belt",
+      "ml": 18,
+      "revision": 629711,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Efficacy — 2 Charges (Recharged/Day: 2)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Efficacy — 2 Charges (Recharged/Day: 2)": "Caster level: 12. Charges: 2 (2/day)."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null
+    },
+    "Rahkir's Sash": {
+      "name": "Rahkir's Sash",
+      "url": "/page/Item:Rahkir%27s_Sash",
+      "ml": 18,
+      "revision": 668589,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Greater Efficacy — 3 Charges (Recharged/Day: 3)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Efficacy — 3 Charges (Recharged/Day: 3)": "Caster level: 1. Charges: 3 (3/day)."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null
     }
   }
 }
