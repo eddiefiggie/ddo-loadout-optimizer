@@ -3026,6 +3026,76 @@
       },
       "wiki_type": "Clothing/Belt",
       "required_race": null
+    },
+    "Kormor's Belt": {
+      "name": "Kormor's Belt",
+      "url": "/page/Item:Kormor%27s_Belt",
+      "ml": 18,
+      "revision": 631689,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Wild Mage Surge — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Wild Mage Surge — 3 Charges": "Caster level: 15. Charges: 3 (3/day)."
+      },
+      "wiki_type": "Clothing/Belt",
+      "required_race": null
+    },
+    "Amulet of the Stormreaver": {
+      "name": "Amulet of the Stormreaver",
+      "url": "/page/Item:Amulet_of_the_Stormreaver",
+      "ml": 13,
+      "revision": 628247,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "prefix": [
+        "Chain Lightning — 3 Charges (Recharged/Day:3)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Chain Lightning — 3 Charges (Recharged/Day:3)": "Caster level: 12. Charges: 3 (3/day)."
+      },
+      "wiki_type": "Jewelry/Necklace",
+      "required_race": null
+    },
+    "Stave of the Seer": {
+      "name": "Stave of the Seer",
+      "url": "/page/Item:Stave_of_the_Seer",
+      "ml": 8,
+      "revision": 635041,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Intelligence +5",
+        "Wisdom +5",
+        "Use Magic Device +5",
+        "True Seeing — 1 Charges"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Seeing — 1 Charges": "Caster level: 9. Charges: 1 (1/day)."
+      },
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "required_race": null
     }
   }
 }

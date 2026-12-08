@@ -46,6 +46,8 @@ def printed_grants(label):
         return [("Summon Legendary Dinosaur clicky", "Bool", 1)]
     if label in {"Greater Efficacy — 2 Charges (Recharged/Day: 2)", "Greater Efficacy — 3 Charges (Recharged/Day: 3)"}:
         return [("Greater Efficacy clicky", "Bool", 1)]
+    if label in {"Wild Mage Surge — 3 Charges", "Chain Lightning — 3 Charges (Recharged/Day:3)", "True Seeing — 1 Charges"}:
+        return [(label.split(" — ", 1)[0] + " clicky", "Bool", 1)]
     if label == "Dark Discorporation":
         return [("Dark Discorporation clicky", "Bool", 1)]
     if label == "Starter":

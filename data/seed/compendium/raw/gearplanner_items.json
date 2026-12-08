@@ -1501,20 +1501,15 @@
         "affix_carrier_source": "numeric:aa3988053501d6bc81a3f026993c0c01b8775b2c5935cbed48256fe86fe9cc2c"
     },
     {
-        "affixes": [
-            {
-                "name": "Chain Lightning clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Amulet of the Stormreaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:839858dad17975e5c28f35228f19c6566af84a2173ee2841e5b3c81a6f00fd5f",
         "fixed_raid_source": "059e411127e10c19949a44327e6faf2033dce53c9ba172110f073b2a3daa8db0",
-        "affix_carrier_source": "partial:item:activated:68047c3189aeedb4287726eb67650b1d8ec813fad61f9c46d95572469d90d424"
+        "affix_carrier_source": "partial:item:activated:68047c3189aeedb4287726eb67650b1d8ec813fad61f9c46d95572469d90d424",
+        "armor_effect_source": "fec52b5e90d2c1eb68faadb52cfaee4baeb0f95fde32aee768980c0b181d00d8"
     },
     {
         "affixes": [],
@@ -37922,20 +37917,15 @@
         "affix_carrier_source": "numeric:268de1b23882fa83d943e5a4e47316192405c71df773a4d0ea14ea1c7324bdb1"
     },
     {
-        "affixes": [
-            {
-                "name": "Wild Mage Surge clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Kormor's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "07ef48bd9fd16e10b52d3f4cd50f201a972f841418a39594f9a943331e49d94d"
+        "occurrence_source": "07ef48bd9fd16e10b52d3f4cd50f201a972f841418a39594f9a943331e49d94d",
+        "armor_effect_source": "c220440cefaee69561d159774031be6632213556628c45c6c8f65be9ec99a3bd"
     },
     {
         "affixes": [],
@@ -80225,20 +80215,15 @@
         "occurrence_source": "7480beb3d92170bb87bb4fae7fc91fa4ac289476517541549408cb993c9dbf44"
     },
     {
-        "affixes": [
-            {
-                "name": "True Seeing clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Stave of the Seer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:6abd2f3e4c5b2cf89e601cae54d4e92511252d40507e73efdcdfb9c5f4e58653",
-        "affix_carrier_source": "partial:category:lines:763f03dbe90336f793e128991fec1dc68c2ed4fdf7c9b353c622a9de3ff15623"
+        "affix_carrier_source": "partial:category:lines:763f03dbe90336f793e128991fec1dc68c2ed4fdf7c9b353c622a9de3ff15623",
+        "armor_effect_source": "ac44241277c2ac65a6cc409aa7900209333a0801b1ea66cac1d3f214c254bda2"
     },
     {
         "affixes": [],
