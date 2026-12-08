@@ -313,6 +313,7 @@ function affixEntries(v) {
     return { text: turningLabel || `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
   });
   for (const tier of v.upgrade_tiers || []) entries.push({text: "Upgradeable - Tier " + tier, presenceName: null, markName: null});
+  if (v.printed_effect_note) entries.push({text: v.printed_effect_note, presenceName: null, markName: null});
   if (v.effect_note) entries.push({ text: v.effect_note, presenceName: null, markName: null });
   (v.scaling || []).forEach((s) => entries.push({
     text: `${s.stat} (scales to +${s.val_hi}${s.unit === "pct" ? "%" : ""})`, presenceName: null, markName: null }));

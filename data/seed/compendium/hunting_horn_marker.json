@@ -1,0 +1,12 @@
+{
+  "name": "Doctor Lifestone's Hunting Horn",
+  "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+  "revision": 720046,
+  "ml": 31,
+  "slot": "Trinket",
+  "type": "Trinket items",
+  "activation": "Summon Legendary Dinosaur",
+  "activation_uses_per_day": 1,
+  "marker": "Spell: Summon Raptor",
+  "tooltip": "This enchantment has no effect."
+}
