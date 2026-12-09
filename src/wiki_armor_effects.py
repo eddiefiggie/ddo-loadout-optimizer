@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Nightshard": {"Byeshk": ("Byeshk", "Bool", 1)},
+    "Finality, the Fall of the Sun": {"Legendary Negation": ("Legendary Negation", "Bool", 1)},
+    "Sword of Pain": {"Acid Touch": ("Acid Touch", "Bool", 1)},
     "Tiefling Assassin's Blade": {"Poison": ("Poison", "Bool", 1)},
     "The Willbreaker": {"Shattermantle": ("Shattermantle", "Bool", 1)},
     "Legendary Envenomed Blade": {"Enervation": ("Enervation", "Bool", 1)},

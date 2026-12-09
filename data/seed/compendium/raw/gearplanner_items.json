@@ -28002,13 +28002,7 @@
         "affix_carrier_source": "numeric:2beb1ce8abdd536a6aadbcbe9753f1e669465dadd456001c0d1ec5dfd13572be"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Negation",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Finality, the Fall of the Sun",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -28016,7 +28010,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:2d44356e2dad20ee3e6855aec3a21d0e57c4c12999fdd502767a4fead6385d55"
+        "affix_carrier_source": "partial:category:item:passive:2d44356e2dad20ee3e6855aec3a21d0e57c4c12999fdd502767a4fead6385d55",
+        "armor_effect_source": "deebf7036b094720f7ac782cdda5353e3e2e47846b1c28b56baf4571f895b813"
     },
     {
         "affixes": [],
@@ -65261,20 +65256,15 @@
         "affix_carrier_source": "numeric:2837dff85cef612ec385243041f4e4feaffc7b2fc96ed8cd7a881b92ccc7cf16"
     },
     {
-        "affixes": [
-            {
-                "name": "Byeshk",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Nightshard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:a84b05883043d9ff8287c60dc0beb522801ee242a14d05c2887b464961890219"
+        "affix_carrier_source": "partial:category:item:passive:a84b05883043d9ff8287c60dc0beb522801ee242a14d05c2887b464961890219",
+        "armor_effect_source": "f2d67e4d1eab7fe5ddb174bf883a44f0ec0488da591f91f07f59d27cfa412d55"
     },
     {
         "affixes": [],
@@ -80415,18 +80405,13 @@
         "affix_carrier_source": "partial:category:item:passive:575dfede2277a13f31c31cc7dbc6daa97c53c05ac31b8acd24d09f696cab2b4e"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Touch",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Sword of Pain",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6bb4d5446ee46ba63547c48e373939339e60c86e06b300450db54dd3039b8590",
-        "affix_carrier_source": "partial:category:0:0:bae71bd58f9737ec7714cf5bbd4e524ae9b3e74b1c5c93bd118f61e183929451"
+        "affix_carrier_source": "partial:category:0:0:bae71bd58f9737ec7714cf5bbd4e524ae9b3e74b1c5c93bd118f61e183929451",
+        "armor_effect_source": "6766cd975b07fe18ffe3714ba5c7ca77f8ecb67762c46e8c39a090279b8d1334"
     },
     {
         "affixes": [],

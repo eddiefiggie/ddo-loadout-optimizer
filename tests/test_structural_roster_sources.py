@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 256 and owners.keys() == records.keys()
+    assert len(records) == 259 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 458
+    assert count == 461
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3639,6 +3639,10 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Legendary Envenomed Blade", {"tooltips": {"Enervation": "Drains two levels on each strike."}}),
         ("The Willbreaker", {"tooltips": {"Shattermantle": "Stacks spell resistance reductions."}}),
         ("Tiefling Assassin's Blade", {"tooltips": {"Poison": "Deals 1d6 damage only on critical hits."}}),
+        ("Sword of Pain", {"printed_minimum_level": "1"}),
+        ("Sword of Pain", {"tooltips": {"Acid Touch": "Deals 1d6 acid damage."}}),
+        ("Finality, the Fall of the Sun", {"tooltips": {"Legendary Negation": "Always inflicts three levels."}}),
+        ("Nightshard", {"tooltips": {"Byeshk": "Adds 3d6 against aberrations."}}),
         ("Sting", {"positions": [[2, 0]]}),
         ("Epic Sting", {"tooltips": {"Large Scorpion Poison": "Immediate second Constitution loss."}}),
         ("Envenomed Blade", {"tooltips": {"Deadly Spider Venom": "Fortitude negates Poison damage."}}),

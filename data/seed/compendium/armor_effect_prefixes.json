@@ -7347,6 +7347,85 @@
       "tooltips": {
         "Poison": "A successful hit deals an additional 1d6 Poison damage."
       }
+    },
+    "Sword of Pain": {
+      "name": "Sword of Pain",
+      "url": "/page/Item:Sword_of_Pain",
+      "ml": 1,
+      "revision": 672894,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Acid Touch"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Acid Touch": "On a successful hit deals +1 acid damage."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Finality, the Fall of the Sun": {
+      "name": "Finality, the Fall of the Sun",
+      "url": "/page/Item:Finality,_the_Fall_of_the_Sun",
+      "ml": 33,
+      "revision": 672851,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Flamescale",
+        "Legendary Slay Living",
+        "Legendary Negation"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Negation": "Attacks and offensive spells have a chance to inflict 1d3 Negative Levels. Cooldown 30 seconds."
+      }
+    },
+    "Nightshard": {
+      "name": "Nightshard",
+      "url": "/page/Item:Nightshard",
+      "ml": 28,
+      "revision": 687382,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Identity Crisis",
+        "Keen",
+        "Utter Disintegration",
+        "Byeshk"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Byeshk": "Effective against Mind Flayers and other aberrations."
+      },
+      "damage_type": "Slash, Magic, Byeshk"
     }
   }
 }
