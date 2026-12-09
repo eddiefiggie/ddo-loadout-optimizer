@@ -23069,19 +23069,14 @@
         "affix_carrier_source": "numeric:e4f59f5f4af14e6c744786cbc1be24d276f806939e13c7d911a9fbabb59a3ad5"
     },
     {
-        "affixes": [
-            {
-                "name": "Epic Freezing Ice",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Leopard's Chill",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:83a2794855635fb19949bc6b18f936dd16f8cbafbf469075dfa0a5e5fb7799c3",
-        "affix_carrier_source": "partial:category:item:passive:993ecbd238732edcb4a675e3d651a6dffa8b4829c4a01ae9193cdb62e9e44392"
+        "affix_carrier_source": "partial:category:item:passive:993ecbd238732edcb4a675e3d651a6dffa8b4829c4a01ae9193cdb62e9e44392",
+        "armor_effect_source": "6264d6a0142db3684ebadb71abf50117e61d57fb5fd6b27dc760373669efcfcc"
     },
     {
         "affixes": [
@@ -27186,19 +27181,14 @@
         "affix_carrier_source": "numeric:c9080b64e46ce841d9556acf7b747a5ea4521ab735c632fafd7926476e7358f7"
     },
     {
-        "affixes": [
-            {
-                "name": "Peals of Thunder",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fang of Siberys",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:611968febc5a824cd8e789ee583c39c31e187ac2b753aab6de2050c0f3bc6d7f"
+        "affix_carrier_source": "partial:category:item:passive:611968febc5a824cd8e789ee583c39c31e187ac2b753aab6de2050c0f3bc6d7f",
+        "armor_effect_source": "2104428c2573931c750d22681e9c6f759054f00b4d57718f772e4b27e5e4e9e0"
     },
     {
         "affixes": [
@@ -51258,20 +51248,15 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cursespewing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Mirage",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:category:0:0:86a4ed63e6397474e90012ee43ff16b2425d68eca15308e8ce1529672dbaadb3",
-        "occurrence_source": "09798d45ff16862ce0f61d78311294d27c82733c1076ac1e158a8cdcabc6aab3"
+        "occurrence_source": "09798d45ff16862ce0f61d78311294d27c82733c1076ac1e158a8cdcabc6aab3",
+        "armor_effect_source": "3033286ea7fd362f1b985e9e9de3f1badf756b662de69e5d0b7750d24f8ee4d1"
     },
     {
         "affixes": [],
@@ -70376,7 +70361,7 @@
     {
         "affixes": [
             {
-                "name": "Increases spellcasting, melee, and ranged threat by 15%\u2714",
+                "name": "Increases spellcasting, melee, and ranged threat by 15%✔",
                 "type": "Bool",
                 "value": 1
             }

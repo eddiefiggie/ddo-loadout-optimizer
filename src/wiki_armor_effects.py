@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Mirage": {"Legendary Cursespewing": ("Legendary Cursespewing", "Bool", 1)},
+    "Fang of Siberys": {"Peals of Thunder": ("Peals of Thunder", "Bool", 1)},
+    "Epic Leopard's Chill": {"Epic Freezing Ice": ("Epic Freezing Ice", "Bool", 1)},
     "Turbulent Epee": {"Treason": ("Treason", "Bool", 1)},
     "Tyrzza's Bane": {"True Law": ("True Law", "Bool", 1)},
     "Vivace, the Dreamcarver": {"Sonic Intensity +20%": ("Sonic Intensity", "Enhancement", "20")},

@@ -7116,6 +7116,84 @@
         "Sonic Intensity +20%": "+20% Enhancement bonus to critical damage with Sonic spells.",
         "Sonic Lore +22%": "+22% Equipment Sonic spell critical chance."
       }
+    },
+    "Epic Leopard's Chill": {
+      "name": "Epic Leopard's Chill",
+      "url": "/page/Item:Epic_Leopard%27s_Chill",
+      "ml": 26,
+      "revision": 700638,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Evil Outsider Bane",
+        "Silver, Alchemical",
+        "Epic Freezing Ice"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Epic Freezing Ice": "When using this weapon, occasionally attempts to freeze the target solid. The separate worn-item clause applies to melee, ranged and unarmed attacks and specifies nine seconds; no duration or proc rate is stated for weapon use."
+      }
+    },
+    "Fang of Siberys": {
+      "name": "Fang of Siberys",
+      "url": "/page/Item:Fang_of_Siberys",
+      "ml": 16,
+      "revision": 672748,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "Good",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Peals of Thunder"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Peals of Thunder": "Occasionally deals lasting 2d8 Sonic damage every two seconds for six seconds. Reapplication stacks and resets the duration, up to three stacks."
+      }
+    },
+    "Legendary Mirage": {
+      "name": "Legendary Mirage",
+      "url": "/page/Item:Legendary_Mirage",
+      "ml": 30,
+      "revision": 672773,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Deception +20",
+        "Enhanced Ghostly",
+        "Deception +11",
+        "Seeker +13",
+        "Legendary Cursespewing"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Cursespewing": "On a vorpal hit the enemy takes a -4 morale penalty to attacks, saves and skill checks, and 6d6+6 damage every two seconds for twelve seconds. An additional vorpal extends the effect another twelve seconds."
+      }
     }
   }
 }
