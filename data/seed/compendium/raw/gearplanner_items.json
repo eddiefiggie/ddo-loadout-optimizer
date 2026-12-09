@@ -19126,18 +19126,13 @@
         "armor_effect_source": "5804696e8a7625b995c73fbcab8ab7eadf63b1f8994f73afc9306df7547b5c68"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:23ead14c1ea21e42a1bfc7caf5721e4c949efed667945c4dffde87ec12048401",
-        "affix_carrier_source": "partial:item:passive:1fd5113e5d77d665eb9805521b92238b483ec43e5bbdaadaf785fc477017bd8e"
+        "affix_carrier_source": "partial:item:passive:1fd5113e5d77d665eb9805521b92238b483ec43e5bbdaadaf785fc477017bd8e",
+        "armor_effect_source": "87641d5a1887dd6614b310f36508eca1959b2cc7b387a0453dc9941220774c82"
     },
     {
         "affixes": [
@@ -19168,32 +19163,22 @@
         "affix_carrier_source": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8e72deb6e084ae9cc6a480b537d51567c4a544cdd0fe57de8a21c008e9040f95",
-        "affix_carrier_source": "partial:item:passive:8e72c28a4d069e4b0e0a9117734528dbca7f2ddcab790182dae339e9b76f4557"
+        "affix_carrier_source": "partial:item:passive:8e72c28a4d069e4b0e0a9117734528dbca7f2ddcab790182dae339e9b76f4557",
+        "armor_effect_source": "5adc0f32418f26644979becdff49575df746c33a9568b472c68a7eaaac58402d"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dbcfe21dede4be15e32a51837e7b04467a509dd6dcb376f8d22cabc97d2981c9",
-        "affix_carrier_source": "partial:item:passive:83297a18ba4dba63cda7db9b946a29f6ef8c65be4e1ac46cef9da56077e2e289"
+        "affix_carrier_source": "partial:item:passive:83297a18ba4dba63cda7db9b946a29f6ef8c65be4e1ac46cef9da56077e2e289",
+        "armor_effect_source": "120dada2a17914ce579b579985469fd7fcbc2f16b1e79766fc658295d233b59a"
     },
     {
         "affixes": [

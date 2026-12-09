@@ -8789,6 +8789,87 @@
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       },
       "printed_minimum_level": "None"
+    },
+    "Ember Heavy Mace": {
+      "name": "Ember Heavy Mace",
+      "url": "/page/Item:Ember_Heavy_Mace",
+      "ml": 1,
+      "type": "Heavy Maces",
+      "slot": "Weapon",
+      "revision": 629766,
+      "printed_minimum_level": "None",
+      "wiki_type": "Heavy Mace",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Longsword": {
+      "name": "Ember Longsword",
+      "url": "/page/Item:Ember_Longsword",
+      "ml": 1,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "revision": 629768,
+      "printed_minimum_level": "None",
+      "wiki_type": "Long Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Rapier": {
+      "name": "Ember Rapier",
+      "url": "/page/Item:Ember_Rapier",
+      "ml": 1,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "revision": 672659,
+      "printed_minimum_level": "None",
+      "wiki_type": "Rapier",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }
