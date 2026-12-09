@@ -1420,15 +1420,48 @@ function lowestSetTier(setName, elig, augmentSetDefs, membershipSetDefs) {
   return low;
 }
 
-/** Distinct worn slots in the eligible pool that can supply an intrinsic piece. */
-function intrinsicPieceSlots(setName, elig) {
+/** Capacity of the eligible intrinsic carriers, including both physical ring positions. */
+function intrinsicPieceSlots(setName, elig, query = {}, rollHost = null) {
   const slots = new Set();
+  const constraints = query.slotConstraints || {};
+  const ringPins = new Set(pinnedVariantIds(constraints.Ring));
+  const eligibleRingIds = new Set();
+  const ringMembers = new Map();
   for (const v of elig || []) {
-    for (const sb of v.set_bonus || []) {
-      if (sb && sb.set === setName) slots.add(v.slot || v.category || "?");
+    const slot = v.slot || v.category || "?";
+    const id = variantKey(v);
+    if (slot === "Ring") eligibleRingIds.add(id);
+    if (!(v.set_bonus || []).some(sb => sb && sb.set === setName) && v !== rollHost) continue;
+    const constraint = constraints[slot];
+    if (constraint && constraint.type === "empty") continue;
+    if (slot === "Ring") {
+      ringMembers.set(id, v);
+    } else {
+      const pins = pinnedVariantIds(constraint);
+      if (!pins.length || pins.includes(id)) slots.add(slot);
     }
   }
-  return slots.size;
+  // The solver pins exactly one physical copy per present pinned id. Other
+  // eligible pins consume space even when they do not contribute to this set.
+  let pinnedSlots = 0, pinnedPieces = 0, freePieces = 0, freeArtifacts = 0;
+  for (const id of ringPins) {
+    if (eligibleRingIds.has(id)) pinnedSlots++;
+    if (ringMembers.has(id)) pinnedPieces++;
+  }
+  for (const [id, ring] of ringMembers) {
+    if (ringPins.has(id)) continue;
+    if (ring.artifact) {
+      freeArtifacts++;
+      continue;
+    }
+    freePieces++;
+    if (isTwinEligible(ring) && !(query.ownedMode && ring.set_drop_roll_source)
+        && !(query.blocklist || []).includes(twinIdOf(id))) freePieces++;
+  }
+  const pinnedArtifact = (elig || []).some(v => v.artifact &&
+    pinnedVariantIds(constraints[v.slot]).includes(variantKey(v)));
+  if (!pinnedArtifact && freeArtifacts) freePieces++;
+  return slots.size + pinnedPieces + Math.min(Math.max(0, 2 - pinnedSlots), freePieces);
 }
 
 /** Classify each requested set pin against what this query can actually reach.
@@ -1532,8 +1565,7 @@ function classifySetPins(query, elig, augmentSetDefs, membershipSetDefs, setAugG
       continue;
     }
     if (!craftSupplied && !requiredItems.length) {
-      const slots = intrinsicPieceSlots(set, elig)
-        + (rollHost ? (isTwinEligible(rollHost) && !(query.blocklist || []).includes(twinIdOf(variantKey(rollHost))) ? 2 : 1) : 0);
+      const slots = intrinsicPieceSlots(set, elig, query, rollHost);
       if (slots < tier) {
         report.push({ set, verdict: "unreachable", pieces_required: tier, available: slots,
           why: `only ${slots} slot${slots === 1 ? "" : "s"} in this pool can carry a piece, `
