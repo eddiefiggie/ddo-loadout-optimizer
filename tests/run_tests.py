@@ -11,6 +11,7 @@ import importlib
 import os
 import sys
 import traceback
+from time import monotonic
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -49,6 +50,7 @@ def run(filter_sub=None):
 
     try:
         for mod_name in discover(filter_sub):
+            module_start = monotonic()
             try:
                 mod = importlib.import_module(mod_name)
             except KeyboardInterrupt:
@@ -56,6 +58,7 @@ def run(filter_sub=None):
             except BaseException:  # noqa: BLE001
                 # One unimportable module is one failure, not the end of the run.
                 record_failure(f"{mod_name} (import)")
+                print(f"  TIME module {mod_name} {monotonic() - module_start:.3f}s")
                 continue
             for name in sorted(dir(mod)):
                 if not name.startswith("test_"):
@@ -63,6 +66,7 @@ def run(filter_sub=None):
                 fn = getattr(mod, name)
                 if not callable(fn):
                     continue
+                test_start = monotonic()
                 try:
                     fn()
                     passed += 1
@@ -71,6 +75,9 @@ def run(filter_sub=None):
                     raise
                 except BaseException:  # noqa: BLE001
                     record_failure(f"{mod_name}.{name}")
+                finally:
+                    print(f"  TIME test {mod_name}.{name} {monotonic() - test_start:.3f}s")
+            print(f"  TIME module {mod_name} {monotonic() - module_start:.3f}s")
     except KeyboardInterrupt:
         interrupted = True
         print("\n  INTERRUPTED — run stopped early, totals below are partial")

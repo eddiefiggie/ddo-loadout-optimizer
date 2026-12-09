@@ -6,6 +6,8 @@ stale catalog (plan R2/R6, KTD5). `build_id` must be deterministic for unchanged
 input — the same seed rebuilds to the same id — so staleness is real drift, not
 build-run noise.
 """
+from copy import deepcopy
+from functools import cache
 import os
 import sys
 
@@ -14,8 +16,14 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import build_dataset  # noqa: E402
 
 
-def _build():
+@cache
+def _reference_build():
     return build_dataset.build()
+
+
+def _build():
+    # Keep a private baseline. Each metadata consumer gets its own object graph.
+    return deepcopy(_reference_build())
 
 
 def test_metadata_carries_build_id_and_schema_version():
@@ -28,8 +36,8 @@ def test_metadata_carries_build_id_and_schema_version():
 
 
 def test_build_id_is_stable_for_unchanged_seed():
-    a = _build()["metadata"]["build_id"]
-    b = _build()["metadata"]["build_id"]
+    a = build_dataset.build()["metadata"]["build_id"]
+    b = build_dataset.build()["metadata"]["build_id"]
     assert a == b, (a, b)
 
 
