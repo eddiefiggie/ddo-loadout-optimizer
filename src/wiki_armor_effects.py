@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "+2 Starter Great Axe": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Great Axe": {"Starter": ("Starter", "Bool", 1)},
+    "Axe of Famine": {"Life-Devouring": ("Life-Devouring", "Bool", 1), "Strength Sapping": ("Strength Sapping", "Bool", 1)},
     "Legendary Chimera's Fang": {"Legendary Chimera's Ferocity": ("Legendary Chimera's Ferocity", "Bool", 1)},
     "Epic Chimera's Fang": {"Greater Chimera's Ferocity": ("Greater Chimera's Ferocity", "Bool", 1)},
     "Chimera's Fang": {"Maiming 2": ("Maiming", "Bool", 1), "Dragonshard Focus: Sentinel": ("Dragonshard Focus: Sentinel", "Bool", 1)},

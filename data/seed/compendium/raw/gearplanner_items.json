@@ -40,18 +40,13 @@
         "armor_effect_source": "0318ee0a52406fecfda518f37bba424e096624ef0300a56ec03fa4644398ffce"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8",
-        "affix_carrier_source": "partial:item:passive:1588c59ad59e5b9edf6a71c274adfe16bee8acd6bc322d910dc90e6020be8a8b"
+        "affix_carrier_source": "partial:item:passive:1588c59ad59e5b9edf6a71c274adfe16bee8acd6bc322d910dc90e6020be8a8b",
+        "armor_effect_source": "9e8839f2b8f60c430a0957689792d1901c868652a4a1d9e8394709aa7c8f778b"
     },
     {
         "affixes": [
@@ -269,18 +264,13 @@
         "affix_carrier_source": "numeric:2fd670139fa6126e59294f7e65f680bf1b4e0206afd00e0b21fcdf7bc2cae9d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+2 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a",
-        "affix_carrier_source": "partial:item:passive:d49357a15306c18b67cb05eaa6480c3e1a075c6b7cce4b69a4a191edb76b47ff"
+        "affix_carrier_source": "partial:item:passive:d49357a15306c18b67cb05eaa6480c3e1a075c6b7cce4b69a4a191edb76b47ff",
+        "armor_effect_source": "6622a4823fb7ee59e6959d7d2151b6192dee1c35f005b71d68ae11e2224311ee"
     },
     {
         "affixes": [
@@ -3049,24 +3039,14 @@
         "affix_carrier_source": "numeric:fed2b0e881527c77b62b4dfc65a02d2b3e2551b30ab88c4ab86d822b697cb0ab"
     },
     {
-        "affixes": [
-            {
-                "name": "Life-Devouring",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Strength Sapping",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Axe of Famine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f19c16ddba38bd1911d8f32173752b12221ddc7e3f20d5c1003583fd2a77d947",
-        "affix_carrier_source": "partial:category:item:passive:ee13004b411566e324ca5d29c063f8da6490d5fa0e3cea68399f5c8b0cbbdd72"
+        "affix_carrier_source": "partial:category:item:passive:ee13004b411566e324ca5d29c063f8da6490d5fa0e3cea68399f5c8b0cbbdd72",
+        "armor_effect_source": "62abf85d340ae1a228aed47a3a7fb808dd86009e74c9a79a8799b86f2ee78198"
     },
     {
         "affixes": [],

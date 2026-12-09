@@ -8471,6 +8471,88 @@
         "Storm": "+35% Enhancement Electric Absorption after resistance. Whirlwind Ward prevents air elemental whirlwind knockdown; knockback and contact are excluded.",
         "Warding": "+39 Enhancement Spell Resistance"
       }
+    },
+    "Axe of Famine": {
+      "name": "Axe of Famine",
+      "url": "/page/Item:Axe_of_Famine",
+      "ml": 14,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "revision": 628396,
+      "wiki_type": "Dwarven War Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Life-Devouring",
+        "Strength Sapping",
+        "Weakening",
+        "Incite +15"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Life-Devouring": "On an attack roll of 20, the enemy must make a DC 28 Fortitude save or take -6 to all stats. The wielder receives Greater Restoration: cures temporary ability damage, restores negative levels and removes fatigue, exhaustion, confusion and insanity.",
+        "Strength Sapping": "Each time this weapon damages the target, the target must make a DC 15 Fortitude save or become exhausted."
+      }
+    },
+    "+1 Starter Great Axe": {
+      "name": "+1 Starter Great Axe",
+      "url": "/page/Item:%2B1_Starter_Great_Axe",
+      "ml": 2,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 627665,
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+2 Starter Great Axe": {
+      "name": "+2 Starter Great Axe",
+      "url": "/page/Item:%2B2_Starter_Great_Axe",
+      "ml": 4,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 627686,
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Shock",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }
