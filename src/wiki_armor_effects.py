@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Windlasher (level 14)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
+    "Windlasher (level 13)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
+    "Windlasher (level 12)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Windlasher (level 25)": {"Wailing": ("Wailing", "Bool", 1), "Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Tail of Suulomades": {"Harnessed Lightning": ("Harnessed Lightning", "Bool", 1), "Aligned": ("Aligned", "Bool", 1)},
     "Omen, Herald of the Fall": {"Wrath of the Zealot": ("Wrath of the Zealot", "Bool", 1), "Favored Weapon": ("Favored Weapon", "Bool", 1)},

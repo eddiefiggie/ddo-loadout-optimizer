@@ -88222,52 +88222,37 @@
         "affix_carrier_source": "numeric:dcb70dad98e5019fb37a0e714eee0219c255411618949ca2a0b0a433a16ecc45"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7694c99a0068ebdef50ccecc08fd10fed7218b991745dc1f49a4d993b40670da",
-        "affix_carrier_source": "partial:category:item:passive:d00f339ff57f9c3dc28ec4738999ae8d16ffe73c922f966f6fa52b24eee42afd"
+        "affix_carrier_source": "partial:category:item:passive:d00f339ff57f9c3dc28ec4738999ae8d16ffe73c922f966f6fa52b24eee42afd",
+        "armor_effect_source": "3d70011ea5e8e4a1a8064f48a4449d38991aadf9b59a1a28ed93ea9b5c6a4b90"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:155cea4f058774fef3f964928f97ea22d28f5f8abefde9bdcd8d10abfbfde126",
-        "affix_carrier_source": "partial:category:item:passive:12c7ba70ca06685756fa4515e57441ce9b5f995ae79cea4d88cf59351c0d008e"
+        "affix_carrier_source": "partial:category:item:passive:12c7ba70ca06685756fa4515e57441ce9b5f995ae79cea4d88cf59351c0d008e",
+        "armor_effect_source": "a732e6888b9a227b455375afb1106e02d6df26abb8891ba03c00bb2558ff304f"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0d45e69b71c3854bcf905d8d42f523904b05dd34287e79c194c9685bca0d82df",
-        "affix_carrier_source": "partial:category:item:passive:a9babecaa1a5ed7995012a778ae77e56b81f3c9808682ce29b9e2c69ffd5f0ac"
+        "affix_carrier_source": "partial:category:item:passive:a9babecaa1a5ed7995012a778ae77e56b81f3c9808682ce29b9e2c69ffd5f0ac",
+        "armor_effect_source": "8ae0a44d6fc87956c5aafe85f43ce50695ef874ad4ef9a3da8920eb3d46c9e95"
     },
     {
         "affixes": [

@@ -8163,6 +8163,82 @@
         "Wailing": "A successful attack adds 3d6 Sonic damage.",
         "Weapon Focus: Falchion": "While equipped, grants Weapon Focus Slashing only for Falchions: +1 attack while using Falchions."
       }
+    },
+    "Windlasher (level 12)": {
+      "name": "Windlasher (level 12)",
+      "url": "/page/Item:Windlasher_(level_12)",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649867,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Screaming",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Windlasher (level 13)": {
+      "name": "Windlasher (level 13)",
+      "url": "/page/Item:Windlasher_(level_13)",
+      "ml": 13,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649866,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Screaming",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Windlasher (level 14)": {
+      "name": "Windlasher (level 14)",
+      "url": "/page/Item:Windlasher_(level_14)",
+      "ml": 14,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649870,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shrieking",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions.",
+        "Shrieking": "A successful attack adds 2d6 sonic damage."
+      }
     }
   }
 }
