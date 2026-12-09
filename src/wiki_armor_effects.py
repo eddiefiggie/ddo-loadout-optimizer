@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Tiefling Assassin's Blade": {"Poison": ("Poison", "Bool", 1)},
+    "The Willbreaker": {"Shattermantle": ("Shattermantle", "Bool", 1)},
+    "Legendary Envenomed Blade": {"Enervation": ("Enervation", "Bool", 1)},
     "Envenomed Blade": {"Deadly Spider Venom": ("Deadly Spider Venom", "Bool", 1)},
     "Epic Sting": {"Large Scorpion Poison": ("Large Scorpion Poison", "Bool", 1)},
     "Sting": {"Large Scorpion Poison": ("Large Scorpion Poison", "Bool", 1)},

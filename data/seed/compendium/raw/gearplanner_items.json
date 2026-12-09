@@ -45287,19 +45287,14 @@
         "affix_carrier_source": "partial:item:passive:871d00fa83293dac026f66b8ca1bac7731ec7104607326006d9570cd0f2a8934"
     },
     {
-        "affixes": [
-            {
-                "name": "Enervation",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Envenomed Blade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:2dda65b7edc9143d54e72b3d024ab8861bd85855f3745c4d8d86976f91079eb3"
+        "affix_carrier_source": "partial:category:item:passive:2dda65b7edc9143d54e72b3d024ab8861bd85855f3745c4d8d86976f91079eb3",
+        "armor_effect_source": "93deff5ef6935afea90f82c95c0545dadf380456dea61dad8bd34ddf0aed881e"
     },
     {
         "affixes": [],
@@ -84467,19 +84462,14 @@
         "occurrence_source": "0416df62316b5bc0a5e2546b00edff7da2275b1b9d09e9205179efb3791b1986"
     },
     {
-        "affixes": [
-            {
-                "name": "Shattermantle",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Willbreaker",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:59ec9e4a8351081c23e3ad12e3c512af527dc9293ea5352785cfedb0197f698f",
-        "affix_carrier_source": "partial:category:item:passive:4fc44f720c98bec2ce2e7d66c0fb993dcc975624845726ae41832e50166a591a"
+        "affix_carrier_source": "partial:category:item:passive:4fc44f720c98bec2ce2e7d66c0fb993dcc975624845726ae41832e50166a591a",
+        "armor_effect_source": "13e1069b5d3aea7f39c4fbe95ccab31380379599ce489b8d78e153778be160a5"
     },
     {
         "affixes": [],
@@ -85465,19 +85455,14 @@
         "affix_carrier_source": "numeric:048e81894c7cdd3a8c53850fefba8c88ad59393ccde35485ddb58ed8897a17bb"
     },
     {
-        "affixes": [
-            {
-                "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tiefling Assassin's Blade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:8868b087e87bc43f3a960bc2d7c3a3c8d1064e577a6a1d8005ec52a33e0ec47c"
+        "affix_carrier_source": "partial:category:item:passive:8868b087e87bc43f3a960bc2d7c3a3c8d1064e577a6a1d8005ec52a33e0ec47c",
+        "armor_effect_source": "8147eaab02156c10c9ac5fd2d77f2ce38534d7289c5e1e4a3738a0faa2706337"
     },
     {
         "affixes": [],

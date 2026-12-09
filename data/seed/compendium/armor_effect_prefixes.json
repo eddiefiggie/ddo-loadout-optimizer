@@ -7269,6 +7269,84 @@
       "tooltips": {
         "Deadly Spider Venom": "On a natural 20 confirmed critical hit the target takes 10d6 Poison damage every two seconds for six seconds, followed by 3d6 Constitution damage. A DC 34 Fortitude save negates only the Constitution damage."
       }
+    },
+    "Legendary Envenomed Blade": {
+      "name": "Legendary Envenomed Blade",
+      "url": "/page/Item:Legendary_Envenomed_Blade",
+      "ml": 30,
+      "revision": 632168,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Poison Blast 6",
+        "Legendary Paralysis",
+        "Armor-Piercing +21%",
+        "Legendary Virulent Poison",
+        "Enervation"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enervation": "Occasionally when using this weapon it drains enemy life force, giving negative levels."
+      }
+    },
+    "The Willbreaker": {
+      "name": "The Willbreaker",
+      "url": "/page/Item:The_Willbreaker",
+      "ml": 3,
+      "revision": 713487,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Shattermantle"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shattermantle": "On striking a foe with spell resistance, reduces its spell resistance by 3 for nine seconds. Only one Shattermantle effect can apply at once."
+      }
+    },
+    "Tiefling Assassin's Blade": {
+      "name": "Tiefling Assassin's Blade",
+      "url": "/page/Item:Tiefling_Assassin%27s_Blade",
+      "ml": 4,
+      "revision": 678012,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Keen",
+        "Wounding",
+        "Poison"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison": "A successful hit deals an additional 1d6 Poison damage."
+      }
     }
   }
 }
