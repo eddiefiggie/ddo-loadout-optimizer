@@ -7728,6 +7728,78 @@
       "tooltips": {
         "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
       }
+    },
+    "Fell Shiv (level 25)": {
+      "name": "Fell Shiv (level 25)",
+      "url": "/page/Item:Fell_Shiv_(level_25)",
+      "ml": 25,
+      "revision": 671200,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Greater Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
+      }
+    },
+    "Fell Shiv (level 26)": {
+      "name": "Fell Shiv (level 26)",
+      "url": "/page/Item:Fell_Shiv_(level_26)",
+      "ml": 26,
+      "revision": 671202,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Greater Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
+      }
+    },
+    "Fell Shiv (level 27)": {
+      "name": "Fell Shiv (level 27)",
+      "url": "/page/Item:Fell_Shiv_(level_27)",
+      "ml": 27,
+      "revision": 671205,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Greater Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
+      }
     }
   }
 }

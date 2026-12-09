@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Fell Shiv (level 27)": {"Greater Vorpal": ("Greater Vorpal", "Bool", 1)},
+    "Fell Shiv (level 26)": {"Greater Vorpal": ("Greater Vorpal", "Bool", 1)},
+    "Fell Shiv (level 25)": {"Greater Vorpal": ("Greater Vorpal", "Bool", 1)},
     "Fell Shiv (level 16)": {"Improved Vorpal": ("Improved Vorpal", "Bool", 1)},
     "Fell Shiv (level 15)": {"Improved Vorpal": ("Improved Vorpal", "Bool", 1)},
     "Fell Shiv (level 14)": {"Improved Vorpal": ("Improved Vorpal", "Bool", 1)},

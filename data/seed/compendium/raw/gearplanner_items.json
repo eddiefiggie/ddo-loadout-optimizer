@@ -27317,13 +27317,7 @@
         "armor_effect_source": "66ea0ee9fb2a339cef44aeb33c9776ff7989c604b006de911160f1a8a7f62864"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -27333,16 +27327,11 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e19eaf3c4c1534934e5a6d5066d160008a4525e2b7488fe3c2c190d6f6f7fb11"
+        "affix_carrier_source": "partial:category:0:0:e19eaf3c4c1534934e5a6d5066d160008a4525e2b7488fe3c2c190d6f6f7fb11",
+        "armor_effect_source": "81637b63638e53b69730841cea702e6f4119fcc1fcfab60e11fe359aab31a163"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -27352,16 +27341,11 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:c3aafa804269f38f10d842a7479f18d386947e84365a14bc0b95fe95a24a5521"
+        "affix_carrier_source": "partial:category:0:0:c3aafa804269f38f10d842a7479f18d386947e84365a14bc0b95fe95a24a5521",
+        "armor_effect_source": "f2ec9535d3e96fa2a156ce27c519521c35c7fa6e399c8c37eefe2217d328a6e2"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -27371,7 +27355,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e580c51e8914b1903f3ef479f6841d469694b1ee4b86baf2e56afc725359a99b"
+        "affix_carrier_source": "partial:category:0:0:e580c51e8914b1903f3ef479f6841d469694b1ee4b86baf2e56afc725359a99b",
+        "armor_effect_source": "2f3090a833f20032aeeb0a9a62926367a45c2be56160138f404b011c164ea624"
     },
     {
         "affixes": [],
