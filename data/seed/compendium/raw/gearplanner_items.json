@@ -69970,19 +69970,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "True Law",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Retribution",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:ad10b2821d4aa0329e67a36d4f95e3476cc8c667dade4c883cd54a74fb735aa3"
+        "affix_carrier_source": "partial:category:item:passive:ad10b2821d4aa0329e67a36d4f95e3476cc8c667dade4c883cd54a74fb735aa3",
+        "armor_effect_source": "e60a0268b860be82c52e4c5f138f56c8656d7ec1c4b4bbfeefdd5fb7c4666b87"
     },
     {
         "affixes": [],

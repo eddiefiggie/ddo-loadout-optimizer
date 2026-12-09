@@ -7851,6 +7851,32 @@
       "tooltips": {
         "Legendary Ash": "Your attacks and offensive spells have a chance to reduce the enemy’s Magical Resistance Rating and Universal Spell Power."
       }
+    },
+    "Retribution": {
+      "name": "Retribution",
+      "url": "/page/Item:Retribution",
+      "ml": 8,
+      "revision": 634214,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "wiki_type": "Long Sword",
+      "race": "None",
+      "required_trait": "Lawful",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Holy",
+        "True Law",
+        "Pure Good"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Law": "Deals an additional 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
+      }
     }
   }
 }
