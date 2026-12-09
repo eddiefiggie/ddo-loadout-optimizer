@@ -354,6 +354,8 @@ function equippedRow(label, pick, slotConstraints, satisfied, maps, augById, own
   // blocks on below, what the `title` shows on hover, and what every export
   // prints. See `Proj.displayItemName` for why the equality test is the guard.
   const name = locked ? "locked empty" : (v ? esc(Proj.displayItemName(v)) : "empty");
+  const ringCopies = label === "Ring" && v && !locked && prioCtx && prioCtx.copies > 1
+    ? prioCtx.copyPicks : null;
   const nameCls = (!v || locked) ? "pd-rname muted" : "pd-rname";
   // #469 — the header's meta line, rendered on EVERY row so the three header
   // lines (slot, name, meta) sit at the same height on every card in the grid.
@@ -389,7 +391,7 @@ function equippedRow(label, pick, slotConstraints, satisfied, maps, augById, own
   // augment's affixes by variant_id (the placed meta carries none).
   // #453 U2 (KTD2) — `prioCtx` was already here for the per-item note below;
   // the chips derive "tracked" from the same source rather than a second one.
-  const body = (v && !locked) ? equippedBody(v, pick ? pick.idx : -1, maps, augById, owned.mode, owned.augments, prioCtx) : "";
+  const body = (v && !locked) ? equippedBody(v, pick ? pick.idx : -1, maps, augById, owned.mode, owned.augments, prioCtx, ringCopies) : "";
   // #262 — the no-drop-source note on the gear box itself: the moment of seeing
   // the pick is where the player must learn it, not at the wiki after farming.
   // Same shared wording as every export (projection.js).
@@ -420,10 +422,12 @@ function equippedRow(label, pick, slotConstraints, satisfied, maps, augById, own
   // #471 — the owned-mode disclosure moves out of `pd-rbody` and joins the other
   // three here, so the foot is ONE uniform note family stacked in a fixed order
   // rather than three shapes in two places.
+  const physicalPicks = ringCopies || [pick];
   const rec = (v && !locked)
-    ? recNote(owned.mode, owned.augments, hasAugmentSlots(pick ? pick.idx : -1, maps),
-        craftRowsFor(v, pick ? pick.idx : -1, maps).length > 0)
+    ? recNote(owned.mode, owned.augments, physicalPicks.some(p => hasAugmentSlots(p.idx, maps)),
+        physicalPicks.some(p => craftRowsFor(p.variant, p.idx, maps).length > 0))
     : "";
+  const copyNote = ringCopies ? Proj.secondCopyContribution({ variant: v, count: ringCopies.length }) : "";
   // #614 — the penalty note, in the same foot-note family.
   //
   // It used to carry two weights, warn-coloured when the penalty landed on a
@@ -452,11 +456,11 @@ function equippedRow(label, pick, slotConstraints, satisfied, maps, augById, own
     return `<div class="pd-note pd-rnote pd-upgrade muted" title="One game item: blocking either name blocks both (#879)">`
       + `<span class="pd-note-ico" aria-hidden="true">⇧</span><span>${esc(txt)}</span></div>`;
   })();
-  const notes = `${reasonNote}${noDropNote}${upNote}${penNote}${rec}${prio}`;
+  const notes = `${reasonNote}${noDropNote}${upNote}${penNote}${copyNote ? `<div class="pd-note">${esc(copyNote)}</div>` : ""}${rec}${prio}`;
   return `<div class="${rowCls}">
     <div class="pd-card-head">
       <div class="pd-rtop"><div class="pd-rlabel">${esc(label)}</div>${ctl}</div>
-      <div class="${nameCls}"${v ? ` title="${esc(Proj.itemIdOf(v))}"` : ""}>${name}</div>
+      <div class="${nameCls}"${v ? ` title="${esc(Proj.itemIdOf(v))}"` : ""}>${name}${ringCopies ? ` ×${ringCopies.length}` : ""}</div>
       ${meta}
       ${sourceLine(v && !locked ? v : null)}
     </div>
@@ -919,7 +923,7 @@ function statChipEntries(v, idx2, maps, contribIdx, craftStated) {
 // and the item's assigned craft-upgrade slots (U2). `maps` (and the pick's `idx`)
 // are always supplied on the render path (buildViews -> equippedRow); a maps-less
 // call (only the pure test callers) simply renders no augment/craft section.
-function equippedBody(v, idx, maps, augById, ownedMode, ownedAugments, prioCtx) {
+function equippedBody(v, idx, maps, augById, ownedMode, ownedAugments, prioCtx, ringCopies) {
   // U8/R8 — the Loadout block collapses each expansion to its enchantment because
   // that is what the player compares against the in-game tooltip.
   // #455 — ONE stat surface. Printed affixes, craft-granted affixes and
@@ -946,11 +950,15 @@ function equippedBody(v, idx, maps, augById, ownedMode, ownedAugments, prioCtx) 
     ? `<div class="pd-sec pd-sec-stats"><span class="pd-slabel">Stats</span>`
       + `<ul class="pd-lines">${statChipRow(entries, cover, contribIdx, ranked)}</ul></div>` : "";
 
-  const augs = augmentSection(v, idx, maps, augById, contribIdx, ranked);
-  const crafts = craftSection(v, idx, maps, contribIdx, ranked);
-
-  if (!stats && !augs && !crafts) return "";
-  return `<div class="pd-rbody">${stats}${augs}${crafts}</div>`;
+  const assignments = (ringCopies || [{ variant: v, idx }]).map((p, i) => {
+    const copyContrib = ringCopies ? itemContribIndex(prioCtx, p.variant.variant_id) : contribIdx;
+    const sections = augmentSection(p.variant, p.idx, maps, augById, copyContrib, ranked)
+      + craftSection(p.variant, p.idx, maps, copyContrib, ranked);
+    return sections && ringCopies
+      ? `<div class="pd-sec"><span class="pd-slabel">Copy ${i + 1}</span>${sections}</div>` : sections;
+  }).join("");
+  if (!stats && !assignments) return "";
+  return `<div class="pd-rbody">${stats}${assignments}</div>`;
 }
 
 /** #471 — the owned-inventory disclosure, as one of the card's foot notes.

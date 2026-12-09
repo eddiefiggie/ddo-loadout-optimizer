@@ -5018,3 +5018,27 @@ test("wikiLink: only an http(s) URL becomes a link, and the text is always escap
     "a hostile scheme is not a link at all — not even an inert one that looks live");
   assert.ok(/rel="noopener"/.test(R.wikiLink("x", "https://ddowiki.com/page/X")));
 });
+
+test("#335: collapsed ring card retains both physical placements and one shared stat section", () => {
+  const id = "Legendary Katra's Razor Wit";
+  const twin = require("../web/model.js").twinIdOf(id);
+  const variant = { variant_id: id, source_item: id, set_bonus: [{ set: "Wrath of Sora Kell" }],
+    affixes: [{ stat: "Wisdom", bonus_type: "Enhancement", value: 6 }],
+    augment_slots_norm: { colors: ["Blue"] } };
+  const build = { chosen: [variant, { ...variant, variant_id: twin }].map(v => ({ slot: "Ring", variant: v })),
+    effective: {}, breakdown: {}, setsActive: [], augmentsPlaced: ["First gem", "Second gem"]
+      .map(variant_id => ({ variant_id, color: "Blue" })),
+    // Synthetic placement exercises future or saved craft-bearing variants.
+    ncPlaced: [{ item: twin, stat: "Constitution", bonus_type: "Enhancement", value: 15, unit: "flat" }] };
+  const model = { worn: [{ slot: "Ring", cardinality: 2 }], augments: [] };
+  const render = b => R.buildViews(b, model, { targets: [] }).paperdoll;
+  const before = JSON.stringify(build);
+  const html = render(build);
+  assert.strictEqual((html.match(/class="pd-row occupied/g) || []).length, 1);
+  assert.strictEqual((html.match(/pd-sec-stats/g) || []).length, 1);
+  assert.ok(html.includes("×2") && html.includes("The second copy counts as a second piece"));
+  assert.match(html, /Copy 1[\s\S]*First gem[\s\S]*Copy 2[\s\S]*Second gem[\s\S]*Constitution \+15/);
+  assert.strictEqual(JSON.stringify(build), before);
+  const single = render({ ...build, chosen: build.chosen.slice(0, 1), augmentsPlaced: [], ncPlaced: [] });
+  assert.ok(!/×2|The second copy|Copy 1/.test(single));
+});
