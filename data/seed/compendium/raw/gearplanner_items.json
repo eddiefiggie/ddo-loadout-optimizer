@@ -62403,17 +62403,12 @@
         "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moldy Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2a3c7c1f879acf257c0d87d968f698e008ad89dd2df562dd1d994fb3501ebae6"
+        "url_source": "wiki_receipt_path:2a3c7c1f879acf257c0d87d968f698e008ad89dd2df562dd1d994fb3501ebae6",
+        "armor_effect_source": "1ff2f06283b401e2d80e9062b039bc092db4ccc01fe2ff07cea94d7ddc8e5228"
     },
     {
         "affixes": [
@@ -62442,17 +62437,12 @@
         "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moldy Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5fd2e649b3c4e254b994a6fc56449fa8622e90dec2dff1c40d355f297e8f9ee3"
+        "url_source": "wiki_receipt_path:5fd2e649b3c4e254b994a6fc56449fa8622e90dec2dff1c40d355f297e8f9ee3",
+        "armor_effect_source": "a929794e73b921d7e4215177fa0479366c3c985628a1b52191d3a77c4ced1d51"
     },
     {
         "affix_carrier_source": "6d11607b7b386706ab786444b6f9db6ae42858356d34bcd18aa607af80911ae6",
@@ -72086,17 +72076,12 @@
         "armor_effect_source": "a98a8acbf30d6b62affb12f5112ae94ea2c6cc42082d28c2d8e5ae235953b7ac"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0c7b3705d86eba899086302216e1b1b8f6634f5e221e8330503c5289612f8124"
+        "url_source": "wiki_receipt_path:0c7b3705d86eba899086302216e1b1b8f6634f5e221e8330503c5289612f8124",
+        "armor_effect_source": "f1735331a423660cab1b2b4aeb8cb8f84622cd68cad38a3f25b0c68e38c07cdf"
     },
     {
         "affixes": [],

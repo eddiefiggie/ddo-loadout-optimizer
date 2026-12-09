@@ -9026,6 +9026,81 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "Rusty Rapier": {
+      "name": "Rusty Rapier",
+      "url": "/page/Item:Rusty_Rapier",
+      "ml": 1,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "revision": 672698,
+      "printed_minimum_level": "None",
+      "wiki_type": "Rapier",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Moldy Light Crossbow": {
+      "name": "Moldy Light Crossbow",
+      "url": "/page/Item:Moldy_Light_Crossbow",
+      "ml": 1,
+      "type": "Light Crossbows",
+      "slot": "Weapon",
+      "revision": 666307,
+      "printed_minimum_level": "None",
+      "wiki_type": "Light Crossbow",
+      "weapon_group": "Ranged",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Moldy Quarterstaff": {
+      "name": "Moldy Quarterstaff",
+      "url": "/page/Item:Moldy_Quarterstaff",
+      "ml": 1,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "revision": 679762,
+      "printed_minimum_level": "None",
+      "wiki_type": "Quarterstaff",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }
