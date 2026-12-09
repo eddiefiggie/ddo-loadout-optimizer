@@ -627,6 +627,7 @@ const UPGRADE_TIER_MARKER = "Upgradeable - Tier";
 const RETIRED_METADATA = new Map([
   ["upgradeable - tier", UPGRADE_TIER_MARKER],
   ["votau", "VotAU"],
+  ["the reaver's resolve", "The Reaver's Resolve"],
   ["spell: summon raptor", "Spell: Summon Raptor"],
 ]);
 

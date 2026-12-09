@@ -186,7 +186,7 @@ def test_374_the_minted_union_moves_exactly_the_minted_names_and_nothing_else():
     minted = V.local_affix_names()
     assert not (set(minted) & set(frozen)), \
         "a minted name reappeared in the frozen section — the union would be a no-op"
-    expected = sorted(({n for n in frozen if not B.is_noise_affix_name(n)} | set(minted)) - {"Spell: Summon Raptor"})
+    expected = sorted(({n for n in frozen if not B.is_noise_affix_name(n)} | set(minted)) - {"Spell: Summon Raptor", "The Reaver's Resolve"})
     assert _build()["metadata"]["affix_registry"] == expected
 
 
