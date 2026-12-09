@@ -8553,6 +8553,84 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "+1 Starter Greatsword": {
+      "name": "+1 Starter Greatsword",
+      "url": "/page/Item:%2B1_Starter_Greatsword",
+      "ml": 2,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "revision": 627666,
+      "wiki_type": "Great Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Handwraps": {
+      "name": "+1 Starter Handwraps",
+      "url": "/page/Item:%2B1_Starter_Handwraps",
+      "ml": 2,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "revision": 672410,
+      "wiki_type": "Handwrap",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Kama": {
+      "name": "+1 Starter Kama",
+      "url": "/page/Item:%2B1_Starter_Kama",
+      "ml": 2,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "revision": 672436,
+      "wiki_type": "Kama",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }

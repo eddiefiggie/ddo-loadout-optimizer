@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "+1 Starter Kama": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Handwraps": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Greatsword": {"Starter": ("Starter", "Bool", 1)},
     "+2 Starter Great Axe": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Great Axe": {"Starter": ("Starter", "Bool", 1)},
     "Axe of Famine": {"Life-Devouring": ("Life-Devouring", "Bool", 1), "Strength Sapping": ("Strength Sapping", "Bool", 1)},

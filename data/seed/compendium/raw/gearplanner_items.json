@@ -49,32 +49,22 @@
         "armor_effect_source": "9e8839f2b8f60c430a0957689792d1901c868652a4a1d9e8394709aa7c8f778b"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Greatsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d70ad73a5d688c76ef40f791861c8e2c5ac6d6c09cecd905038e92993abac5ec",
-        "affix_carrier_source": "partial:category:item:passive:21738689293e74f4201d2ff3f16e42e3d4f0f9d66e9c6a1ff3126acb8078b534"
+        "affix_carrier_source": "partial:category:item:passive:21738689293e74f4201d2ff3f16e42e3d4f0f9d66e9c6a1ff3126acb8078b534",
+        "armor_effect_source": "38e4255e1841ad4e25d3682afff709a8b0fdcdeafe24a353773db18c160f8f1f"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e712a3ba57a2b8ce710dff050b9817dcb40a6ae23f33d8b7ab4691b2c3eac28c",
-        "affix_carrier_source": "partial:category:item:passive:77c2f4f1fa736b00aca4966e52f6a1aef1157b3a762a05a7daa672effaf4cf2f"
+        "affix_carrier_source": "partial:category:item:passive:77c2f4f1fa736b00aca4966e52f6a1aef1157b3a762a05a7daa672effaf4cf2f",
+        "armor_effect_source": "8d6b03cd5397ed5369c38aedd13fe9a2ace1120ec07e913a985c87f9852cfb42"
     },
     {
         "affixes": [
@@ -122,18 +112,13 @@
         "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Kama",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c07517b0e710ac7cdffe58fc8a0cbe1338d365ae080bbf625dafd31dd25ec2fa",
-        "affix_carrier_source": "partial:category:item:passive:ad34a702b5374a3dfcb8f275a41c30dc88958f25c3771287a44b4c8b9c34edee"
+        "affix_carrier_source": "partial:category:item:passive:ad34a702b5374a3dfcb8f275a41c30dc88958f25c3771287a44b4c8b9c34edee",
+        "armor_effect_source": "e3bedf9d36a3784183bdb4b17857b294d529d6fc72fba8ab9a50526fa070c315"
     },
     {
         "affixes": [
