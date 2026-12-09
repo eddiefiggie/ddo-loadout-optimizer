@@ -8870,6 +8870,87 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "Ember Repeating Light Crossbow": {
+      "name": "Ember Repeating Light Crossbow",
+      "url": "/page/Item:Ember_Repeating_Light_Crossbow",
+      "ml": 1,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "revision": 666433,
+      "printed_minimum_level": "None",
+      "wiki_type": "Repeating Light Crossbow",
+      "weapon_group": "Ranged",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Shortbow": {
+      "name": "Ember Shortbow",
+      "url": "/page/Item:Ember_Shortbow",
+      "ml": 1,
+      "type": "Short Bows",
+      "slot": "Weapon",
+      "revision": 629772,
+      "printed_minimum_level": "None",
+      "wiki_type": "Short Bow",
+      "weapon_group": "Ranged",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Sickle": {
+      "name": "Ember Sickle",
+      "url": "/page/Item:Ember_Sickle",
+      "ml": 1,
+      "type": "Sickles",
+      "slot": "Weapon",
+      "revision": 672919,
+      "printed_minimum_level": "None",
+      "wiki_type": "Sickle",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }

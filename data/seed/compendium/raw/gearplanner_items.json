@@ -19181,46 +19181,31 @@
         "armor_effect_source": "120dada2a17914ce579b579985469fd7fcbc2f16b1e79766fc658295d233b59a"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Repeating Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:607f2abdaf6458d900a6982c02eb645f34b2977ca36584feccaec3954ba83831",
-        "affix_carrier_source": "partial:item:passive:2935a2efb44aeeee904bfea9fe4c8bc894c2fb2cdbee3d4a16e6a06455818be0"
+        "affix_carrier_source": "partial:item:passive:2935a2efb44aeeee904bfea9fe4c8bc894c2fb2cdbee3d4a16e6a06455818be0",
+        "armor_effect_source": "c76fe5fa264b51336a46cf8b090e3ea4fc0115a56b223f0b2d4d4d711197d9b4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0aade9230271ad4d40c0fd2bf086726737a684c4e7c9b09cdef9c72ebc830511",
-        "affix_carrier_source": "partial:item:passive:725213c66ae832b43ef2e259219d162e6ee92ea51510242139a16a00c3c41f43"
+        "affix_carrier_source": "partial:item:passive:725213c66ae832b43ef2e259219d162e6ee92ea51510242139a16a00c3c41f43",
+        "armor_effect_source": "25405a388f40a0196f208abe608de307349877c05e9688d2aa5d921f228c9b76"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Sickle",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c6d651c00632f731eb76b211264bed441a9b6be1b176699fe223f8d4b6c7105f",
-        "affix_carrier_source": "partial:item:passive:9ed76fa2c39c038224a9d79609b448a6353e6d0dc206f69bb59e8a56c0cb59f7"
+        "affix_carrier_source": "partial:item:passive:9ed76fa2c39c038224a9d79609b448a6353e6d0dc206f69bb59e8a56c0cb59f7",
+        "armor_effect_source": "8ee5a764757c2d35a55b52308a98f700b3e2503b7802b3c099cb98103122c3e3"
     },
     {
         "affixes": [],
