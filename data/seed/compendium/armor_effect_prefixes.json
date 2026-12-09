@@ -8709,6 +8709,86 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "+1 Starter Longsword": {
+      "name": "+1 Starter Longsword",
+      "url": "/page/Item:%2B1_Starter_Longsword",
+      "ml": 2,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "revision": 627675,
+      "wiki_type": "Long Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Quarterstaff": {
+      "name": "+1 Starter Quarterstaff",
+      "url": "/page/Item:%2B1_Starter_Quarterstaff",
+      "ml": 2,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "revision": 627676,
+      "wiki_type": "Quarterstaff",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Potency +20",
+        "Starter"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Great Axe": {
+      "name": "Ember Great Axe",
+      "url": "/page/Item:Ember_Great_Axe",
+      "ml": 1,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 629765,
+      "wiki_type": "Great Axe",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
     }
   }
 }

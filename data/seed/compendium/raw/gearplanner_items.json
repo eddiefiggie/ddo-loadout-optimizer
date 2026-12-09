@@ -149,32 +149,22 @@
         "affix_carrier_source": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:76874ac620e3fa0862c80a62c1fb7b066d81ee97f8d299646833485c5c6e4aba",
-        "affix_carrier_source": "partial:category:item:passive:c807878b889b9f2c6fb081250dde77624085a0bbb902c5adf7ada23bc78cf879"
+        "affix_carrier_source": "partial:category:item:passive:c807878b889b9f2c6fb081250dde77624085a0bbb902c5adf7ada23bc78cf879",
+        "armor_effect_source": "e3a8a74d62145fd0bffbcd50b391cfe3c6d327b062f3ef2bd9c9d3492a2ae6b4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:36ebfaf22e61d2b5cd84142290ecd4d35e60bb8d40d4ec2da4f194fde3b7f8da",
-        "affix_carrier_source": "partial:item:passive:d37b17c712f9487cb1ef7623aa044b79a4989bd15f820093c7c7d43dfa0c27b3"
+        "affix_carrier_source": "partial:item:passive:d37b17c712f9487cb1ef7623aa044b79a4989bd15f820093c7c7d43dfa0c27b3",
+        "armor_effect_source": "c990d66441531796dae4c9136da3275004fd795244109e09abd4cf789601c997"
     },
     {
         "affixes": [],
@@ -19127,18 +19117,13 @@
         "affix_carrier_source": "numeric:bcf2d4eab17cdb6215f0cf1023abd983e433f1ae41e9d5d895d9516106ffb242"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d18947de99ac0bca8e2830026b69216ba23870ec3df66d7f057d26c8622fc934",
-        "affix_carrier_source": "partial:item:passive:ad113337f80b03ea35ba3af9164306cfc34fb4bff2443ab774007ef7410177f5"
+        "affix_carrier_source": "partial:item:passive:ad113337f80b03ea35ba3af9164306cfc34fb4bff2443ab774007ef7410177f5",
+        "armor_effect_source": "5804696e8a7625b995c73fbcab8ab7eadf63b1f8994f73afc9306df7547b5c68"
     },
     {
         "affixes": [

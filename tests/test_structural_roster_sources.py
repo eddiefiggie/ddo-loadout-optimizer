@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 306 and owners.keys() == records.keys()
+    assert len(records) == 309 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 514
+    assert count == 517
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3697,6 +3697,9 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("+1 Starter Rapier", {"positions": [[1, 0]]}),
         ("+1 Starter Scimitar", {"weapon_group": "Piercing"}),
         ("+1 Starter Shortsword", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("+1 Starter Longsword", {"positions": [[1, 0]]}),
+        ("+1 Starter Quarterstaff", {"positions": [[2, 0]]}),
+        ("Ember Great Axe", {"printed_minimum_level": "1"}),
         ("Forgeblade", {"race": "None"}),
         ("Forgeblade", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to all enemies."}}),
         ("Retribution", {"positions": [[3, 0]]}),

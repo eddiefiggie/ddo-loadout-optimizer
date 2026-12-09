@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Ember Great Axe": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Quarterstaff": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Longsword": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Shortsword": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Scimitar": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Rapier": {"Starter": ("Starter", "Bool", 1)},
