@@ -8386,6 +8386,91 @@
         "Maiming 2": "On a critical hit, an additional 2d8 damage.",
         "Dragonshard Focus: Sentinel": "Additional benefits for bearers of the Dragonmark of Sentinel. Least: Exotic Weapon Proficiency: Bastard Sword. Lesser: Parrying I, +1 Insight to AC and Fortitude, Reflex and Will saves. Greater: +25% Insightful Fortification."
       }
+    },
+    "Epic Chimera's Fang": {
+      "name": "Epic Chimera's Fang",
+      "url": "/page/Item:Epic_Chimera%27s_Fang",
+      "ml": 20,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 640346,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Keen",
+        "Destruction",
+        "Shocking Blast 4",
+        "Shatter +11",
+        "Disintegration",
+        "Greater Chimera's Ferocity",
+        "Silver, Alchemical",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Chimera's Ferocity": "If the wearer has a Dragonmark, grants Exotic Weapon Proficiency: Bastard Sword and one benefit corresponding to the Mark."
+      },
+      "dragonmark_options": {
+        "Finding": "+55% Insight Fortification",
+        "Healing": "+38 Competence Healing Amplification for incoming positive healing",
+        "Making": "+38 Enhancement Repair Amplification for incoming repair healing",
+        "Passage": "+8 Resistance to Fortitude, Reflex and Will saves",
+        "Scribing": "+9 Shield AC; does not stack with an equipped shield",
+        "Sentinel": "+91% Enhancement Incite to melee threat",
+        "Shadow": "Lesser Displacement: 25% concealment miss chance",
+        "Storm": "+27% Enhancement Electric Absorption after resistance. Whirlwind Ward prevents air elemental whirlwind knockdown; knockback and contact are excluded.",
+        "Warding": "+28 Enhancement Spell Resistance"
+      }
+    },
+    "Legendary Chimera's Fang": {
+      "name": "Legendary Chimera's Fang",
+      "url": "/page/Item:Legendary_Chimera%27s_Fang",
+      "ml": 30,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 640319,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Improved Destruction",
+        "Shocking Blast 6",
+        "Shatter +15",
+        "Utter Disintegration",
+        "Legendary Chimera's Ferocity",
+        "Silver, Alchemical",
+        "Red Augment Slot",
+        "Orange Augment Slot"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Chimera's Ferocity": "If the wearer has a Dragonmark, grants Exotic Weapon Proficiency: Bastard Sword and one benefit corresponding to the Mark."
+      },
+      "dragonmark_options": {
+        "Finding": "+73% Insight Fortification",
+        "Healing": "+54 Competence Healing Amplification for incoming positive healing",
+        "Making": "+54 Enhancement Repair Amplification for incoming repair healing",
+        "Passage": "+11 Resistance to Fortitude, Reflex and Will saves",
+        "Scribing": "+13 Shield AC; does not stack with an equipped shield",
+        "Sentinel": "+124% Enhancement Incite to melee threat",
+        "Shadow": "Lesser Displacement: 25% concealment miss chance",
+        "Storm": "+35% Enhancement Electric Absorption after resistance. Whirlwind Ward prevents air elemental whirlwind knockdown; knockback and contact are excluded.",
+        "Warding": "+39 Enhancement Spell Resistance"
+      }
     }
   }
 }

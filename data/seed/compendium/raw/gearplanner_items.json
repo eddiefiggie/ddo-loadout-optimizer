@@ -20662,19 +20662,14 @@
         "affix_carrier_source": "partial:item:passive:3d11057954ad311f8288a18e490348db9f100162c3ef67e70c3e5124ad707735"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Chimera's Ferocity",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Chimera's Fang",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5d508adc316d280e96517c4d35088e268da50663fd6c90466f8c2d16b0f10aa9"
+        "affix_carrier_source": "partial:category:item:passive:5d508adc316d280e96517c4d35088e268da50663fd6c90466f8c2d16b0f10aa9",
+        "armor_effect_source": "82545428cf9488553c6fb547ab395532ef4e070fab474c774649e20551f49b25"
     },
     {
         "affixes": [],
@@ -41393,19 +41388,14 @@
         "affix_carrier_source": "partial:item:passive:7e6602657d7df4c0f9436c7dbd4240297246403849c18f7cbe08d641d1e5e039"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Chimera's Ferocity",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Chimera's Fang",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:4dd620ac18d79bbf184f39f7ca4d684536c36cb411907b1ec378cde2cedac309"
+        "affix_carrier_source": "partial:category:item:passive:4dd620ac18d79bbf184f39f7ca4d684536c36cb411907b1ec378cde2cedac309",
+        "armor_effect_source": "1cdc876761b027453d8fe50a443fbc8fa55297f43304762c8cf58611a383c707"
     },
     {
         "affixes": [],

@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Chimera's Fang": {"Legendary Chimera's Ferocity": ("Legendary Chimera's Ferocity", "Bool", 1)},
+    "Epic Chimera's Fang": {"Greater Chimera's Ferocity": ("Greater Chimera's Ferocity", "Bool", 1)},
     "Chimera's Fang": {"Maiming 2": ("Maiming", "Bool", 1), "Dragonshard Focus: Sentinel": ("Dragonshard Focus: Sentinel", "Bool", 1)},
     "Epic Spinal Tap": {"Greater Puncturing": ("Greater Puncturing", "Bool", 1), "Greater Wounding": ("Greater Wounding", "Bool", 1)},
     "Spinal Tap": {"Puncturing": ("Puncturing", "Bool", 1)},
