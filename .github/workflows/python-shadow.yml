@@ -1,0 +1,111 @@
+name: One-off Python shard comparison
+on:
+  pull_request:
+    branches: [main]
+    types: [opened]
+permissions:
+  contents: read
+  actions: read
+env:
+  HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+  EXPECTED_DATA: 9efc454345492e9065e6eba8c1cf1239646c91422d054f6fd032db344576657b
+jobs:
+  shard:
+    if: github.event.pull_request.draft && github.head_ref == 'maintenance/python-shadow-once' && github.event.pull_request.head.repo.full_name == github.repository && github.run_attempt == 1
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [0, 1, 2]
+    runs-on: ubuntu-latest
+    name: Python shadow shard ${{ matrix.index }}
+    timeout-minutes: 150
+    env:
+      INDEX: ${{ matrix.index }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ env.HEAD_SHA }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verify source and independently built input
+        run: |
+          test "$(git rev-parse HEAD)" = "$HEAD_SHA"
+          python build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+      - name: Run assigned whole modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir receipt
+          python -u tests/shard_rehearsal.py run --count 3 --index "$INDEX" | tee receipt/tests.log
+      - name: Bind successful log to job and attempt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" > "$RUNNER_TEMP/jobs.json"
+          job=$(jq -er --arg name "Python shadow shard $INDEX" '[.jobs[] | select(.name == $name)] | select(length == 1) | .[0].id' "$RUNNER_TEMP/jobs.json")
+          printf '%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$job" "$HEAD_SHA" "$EXPECTED_DATA" "$INDEX" > receipt/binding
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: shadow-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.index }}
+          path: receipt/
+          if-no-files-found: error
+          retention-days: 3
+
+  audit:
+    needs: shard
+    if: always() && needs.shard.result != 'skipped'
+    runs-on: ubuntu-latest
+    name: Audit shadow receipts
+    steps:
+      - name: Require successful matrix
+        env:
+          RESULT: ${{ needs.shard.result }}
+        run: test "$RESULT" = success
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ env.HEAD_SHA }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: |
+          test "$(git rev-parse HEAD)" = "$HEAD_SHA"
+          python build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: shadow-${{ github.run_id }}-${{ github.run_attempt }}-*
+          path: receipts
+      - name: Check bindings, successful job IDs and independent serial discovery
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" > "$RUNNER_TEMP/jobs.json"
+          logs=()
+          for index in 0 1 2; do
+            job=$(jq -er --arg name "Python shadow shard $index" '[.jobs[] | select(.name == $name and .conclusion == "success")] | select(length == 1) | .[0].id' "$RUNNER_TEMP/jobs.json")
+            dir="receipts/shadow-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$index"
+            printf '%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$job" "$HEAD_SHA" "$EXPECTED_DATA" "$index" | cmp - "$dir/binding"
+            logs+=("$dir/tests.log")
+          done
+          python tests/shard_rehearsal.py audit --count 3 "${logs[@]}"
+          PYTHONPATH=tests python - <<'PY'
+          from collections import Counter
+          import inspect, importlib, pathlib, re
+          import run_tests
+          expected = Counter(f"{m}.{n}" for m in run_tests.discover()
+                             for n, f in inspect.getmembers(importlib.import_module(m), callable)
+                             if n.startswith("test_"))
+          observed = Counter(name for log in pathlib.Path("receipts").glob("*/tests.log")
+                             for name in re.findall(r"^  PASS (\S+)$", log.read_text(), re.M))
+          if not expected or observed != expected or max(observed.values()) != 1:
+              raise SystemExit("incomplete or duplicated test receipts")
+          print(f"Verified {len(expected)} unique test IDs")
+          PY
+          jq '[.jobs[] | {id,name,started_at,completed_at,conclusion}]' "$RUNNER_TEMP/jobs.json" >> "$GITHUB_STEP_SUMMARY"
