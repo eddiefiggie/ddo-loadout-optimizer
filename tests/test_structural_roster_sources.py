@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 284 and owners.keys() == records.keys()
+    assert len(records) == 287 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 486
+    assert count == 491
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3670,6 +3670,11 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Nightblade", {"tooltips": {"Byeshk": "Bypasses all damage reduction."}}),
         ("Vampiric Cleaver", {"positions": [[3, 0]]}),
         ("Vampiric Cleaver", {"tooltips": {"Vampirism 1": "On critical hit: 15 temporary HP."}}),
+        ("Omen, Herald of the Fall", {"positions": [[4, 1]]}),
+        ("Tail of Suulomades", {"tooltips": {"Harnessed Lightning": "12d6 Electric on every hit."}}),
+        ("Tail of Suulomades", {"tooltips": {"Aligned": "Bypasses all physical DR."}}),
+        ("Windlasher (level 25)", {"tooltips": {"Wailing": "3d6 Sonic on critical hits only."}}),
+        ("Windlasher (level 25)", {"tooltips": {"Weapon Focus: Falchion": "+1 attack with every slashing weapon."}}),
         ("Forgeblade", {"race": "None"}),
         ("Forgeblade", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to all enemies."}}),
         ("Retribution", {"positions": [[3, 0]]}),

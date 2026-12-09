@@ -8066,6 +8066,98 @@
       "tooltips": {
         "Vampirism 1": "Each hit heals the wielder for 1d2 HP. Internal cooldown: 1 second."
       }
+    },
+    "Omen, Herald of the Fall": {
+      "name": "Omen, Herald of the Fall",
+      "url": "/page/Item:Omen,_Herald_of_the_Fall",
+      "ml": 33,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 679489,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Flamescale",
+        "Wrath of Zealot",
+        "Sovereign Vorpal",
+        "Sealed in Fire",
+        "Favored Weapon"
+      ],
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Favored Weapon": "Gains bonuses as a Favored Weapon regardless of Deity."
+      },
+      "printed_coordinate_note": "Position 4 is the separate Sealed in Fire crafting selection. Fixed Favored Weapon at printed position 5 is residual affix 1, after Wrath of the Zealot."
+    },
+    "Tail of Suulomades": {
+      "name": "Tail of Suulomades",
+      "url": "/page/Item:Tail_of_Suulomades",
+      "ml": 29,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 635243,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Harnessed Lightning",
+        "Keen",
+        "Sovereign Vorpal",
+        "Aligned"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Harnessed Lightning": "Successful hit: 6d6 Electric damage. Critical hit: an additional 6d6 Electric damage.",
+        "Aligned": "Bypasses alignment-based damage reduction: Chaotic, Good, Evil and Lawful."
+      }
+    },
+    "Windlasher (level 25)": {
+      "name": "Windlasher (level 25)",
+      "url": "/page/Item:Windlasher_(level_25)",
+      "ml": 25,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649883,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Wailing",
+        "Cacophony",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Wailing": "A successful attack adds 3d6 Sonic damage.",
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus Slashing only for Falchions: +1 attack while using Falchions."
+      }
     }
   }
 }

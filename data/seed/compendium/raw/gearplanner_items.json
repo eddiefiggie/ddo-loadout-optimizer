@@ -65636,11 +65636,6 @@
                 "name": "Wrath of the Zealot",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Favored Weapon",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Omen, Herald of the Fall",
@@ -65650,7 +65645,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a881d2d6e5d7f77d87aa620b626f0b11611af8d0129097fba79fbc3716dd2425",
-        "affix_carrier_source": "partial:category:item:passive:154ecae5e77f3d2098802c2a30979e3a2529fd493b3f6f4d54f1840b38f6841f"
+        "affix_carrier_source": "partial:category:item:passive:154ecae5e77f3d2098802c2a30979e3a2529fd493b3f6f4d54f1840b38f6841f",
+        "armor_effect_source": "747002889f10c0423169d98287d08b27350203662f28194ba376900e923915fb"
     },
     {
         "affixes": [
@@ -81179,24 +81175,14 @@
         "affix_carrier_source": "numeric:96a0b2d912bcab34e80e6c850c04cebb34b42b597436b89d24b41b115ec76afd"
     },
     {
-        "affixes": [
-            {
-                "name": "Harnessed Lightning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tail of Suulomades",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4c1ad8abcd33dc0dbaae567929cb127ce4b7e8267af1903bda4873947bd6a98c",
-        "affix_carrier_source": "partial:category:item:passive:3dd894464a3c486491b3dc40380f7fdea830f3d4167b772437f663ce6cf4b489"
+        "affix_carrier_source": "partial:category:item:passive:3dd894464a3c486491b3dc40380f7fdea830f3d4167b772437f663ce6cf4b489",
+        "armor_effect_source": "e44a37cc18ea2762cbcda987d36d2f86d83eaf325a00c7571d1dbafa7d2ae06d"
     },
     {
         "affixes": [],
@@ -88322,25 +88308,15 @@
         "affix_carrier_source": "partial:category:item:passive:cc3ea98546e9b6f32fa0ea6e654c6a6b7977b7baecce635f6834fcd568a6dd94"
     },
     {
-        "affixes": [
-            {
-                "name": "Wailing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:44decadd323ef0b44d1358ce1652fcd3c8a2db0ff1e8f31d05153af6a14d70c1",
-        "affix_carrier_source": "partial:category:item:passive:7236374d09f91a9098805f89a73e138efef95fc054711380cb8b4542faf41a15"
+        "affix_carrier_source": "partial:category:item:passive:7236374d09f91a9098805f89a73e138efef95fc054711380cb8b4542faf41a15",
+        "armor_effect_source": "16c6a167ed41cae295f18d678acae884c73e0ca1f570c549b66ddda537646f86"
     },
     {
         "affixes": [],
