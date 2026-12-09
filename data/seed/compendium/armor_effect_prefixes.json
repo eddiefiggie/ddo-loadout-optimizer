@@ -7800,6 +7800,57 @@
       "tooltips": {
         "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
       }
+    },
+    "Risk": {
+      "name": "Risk",
+      "url": "/page/Item:Risk",
+      "ml": 15,
+      "revision": 671157,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "Shadar-Kai",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Vicious",
+        "Heartseeker III",
+        "Risk and Reward"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Vicious": "On a weapon strike the opponent receives 2d6 extra damage and the wielder receives 1d3 damage."
+      }
+    },
+    "The Deep Father's Fang": {
+      "name": "The Deep Father's Fang",
+      "url": "/page/Item:The_Deep_Father%27s_Fang",
+      "ml": 35,
+      "revision": 717020,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Ash",
+        "Revel in Blood (Piercing)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Ash": "Your attacks and offensive spells have a chance to reduce the enemy’s Magical Resistance Rating and Universal Spell Power."
+      }
     }
   }
 }

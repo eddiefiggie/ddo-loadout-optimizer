@@ -71091,18 +71091,13 @@
         "affix_carrier_source": "numeric:acad70dc04f1564e34fef4db2edf499fdf6887af43155f829ccfdebb22188294"
     },
     {
-        "affixes": [
-            {
-                "name": "Vicious",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Risk",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:1f44271a85a92a17d9238edeab8c3eb8906f955b0ffb8f1477cdb3c15dadb719"
+        "affix_carrier_source": "partial:category:item:passive:1f44271a85a92a17d9238edeab8c3eb8906f955b0ffb8f1477cdb3c15dadb719",
+        "armor_effect_source": "cc30895dc204e912cc4b1fe8b98ec28385361a36a7b55c84ec670eb283702c11"
     },
     {
         "affixes": [],
@@ -82313,20 +82308,15 @@
         "url_source": "wiki_receipt_path:1a3ed240b796feee020af1fecbf330411d120ee85cfe9d385b79b52495ad734f"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Ash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Deep Father's Fang",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:3f302816ca896df011719b1f8434680ffb67d9b968a213137af2d9c66db3df10"
+        "affix_carrier_source": "partial:category:0:0:3f302816ca896df011719b1f8434680ffb67d9b968a213137af2d9c66db3df10",
+        "armor_effect_source": "ae3f2a261fb36964a3f974f7c12b7fcdf2076408802f8c6eb5aaa032e0d777b6"
     },
     {
         "affixes": [],

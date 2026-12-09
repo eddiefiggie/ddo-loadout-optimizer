@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Deep Father's Fang": {"Legendary Ash": ("Legendary Ash", "Bool", 1)},
+    "Risk": {"Vicious": ("Vicious", "Bool", 1)},
     "Fell Shiv (level 27)": {"Greater Vorpal": ("Greater Vorpal", "Bool", 1)},
     "Fell Shiv (level 26)": {"Greater Vorpal": ("Greater Vorpal", "Bool", 1)},
     "Fell Shiv (level 25)": {"Greater Vorpal": ("Greater Vorpal", "Bool", 1)},
