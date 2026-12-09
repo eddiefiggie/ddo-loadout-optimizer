@@ -32,3 +32,34 @@ def test_pages_checks_exact_dataset_and_reuses_audited_shard_contract():
     assert "for t in tests/*.test.js;" in PAGES and "node \"$t\" || exit 1" in PAGES
     assert PAGES.count("pages-${{ github.run_id }}-${{ github.run_attempt }}") == 2
     assert "path: web\n" in PAGES and "cancel-in-progress: false" in PAGES
+
+
+def test_pages_tar_must_match_site_bytes_paths_and_multiplicity():
+    from scripts.pages_site_manifest import site_manifest
+    from unittest import TestCase
+    import io
+    import tarfile
+    import tempfile
+    with tempfile.TemporaryDirectory() as temp:
+        root = Path(temp) / "web"
+        (root / "data").mkdir(parents=True)
+        entries = [("index.html", b"site"), ("data/items.json", b"data")]
+        for name, content in entries:
+            (root / name).write_bytes(content)
+        expected = site_manifest(root)
+        archive = Path(temp) / "artifact.tar"
+
+        def package(rows):
+            with tarfile.open(archive, "w") as tar:
+                for name, content in rows:
+                    header = tarfile.TarInfo("./" + name)
+                    header.size = len(content)
+                    tar.addfile(header, io.BytesIO(content))
+            return site_manifest(archive, True)
+
+        assert package(entries[::-1]) == expected
+        assert package([entries[0], ("data/items.json", b"other")]) != expected
+        assert package(entries + [("unexpected.js", b"code")]) != expected
+        for bad in (entries[:1], entries + entries[:1], entries + [("../outside", b"")]):
+            with TestCase().assertRaises(ValueError):
+                package(bad)

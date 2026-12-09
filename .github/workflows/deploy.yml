@@ -21,6 +21,8 @@ jobs:
       contents: read
       pages: read
     outputs:
+      site_sha: ${{ steps.build.outputs.site_sha }}
+      artifact_id: ${{ steps.package.outputs.artifact_id }}
       dataset_sha: ${{ steps.build.outputs.dataset_sha }}
     steps:
       - uses: actions/checkout@v5
@@ -34,9 +36,12 @@ jobs:
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           python3 build_dataset.py
+          site=$(python3 scripts/pages_site_manifest.py web)
+          echo "site_sha=$site" >> "$GITHUB_OUTPUT"
           echo "dataset_sha=$(sha256sum web/data/items.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+      - id: package
+        uses: actions/upload-pages-artifact@v5
         with:
           name: pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: web
@@ -63,6 +68,32 @@ jobs:
           python3 build_dataset.py
           echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
           for t in tests/*.test.js; do echo "== $t =="; node "$t" || exit 1; done
+
+      - name: Verify independently rebuilt and packaged site manifests
+        env:
+          SITE: ${{ needs.prepare.outputs.site_sha }}
+        run: |
+          [[ "$SITE" =~ ^[0-9a-f]{64}$ ]]
+          test "$(python3 scripts/pages_site_manifest.py web)" = "$SITE"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact_id }}
+          path: ${{ runner.temp }}/pages-artifact
+          merge-multiple: true
+      - name: Bind uploaded artifact to this checkout, run, attempt and site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.prepare.outputs.artifact_id }}
+          SITE: ${{ needs.prepare.outputs.site_sha }}
+        run: |
+          [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" | jq -e \
+            --arg id "$ARTIFACT_ID" --arg run "$GITHUB_RUN_ID" --arg sha "$GITHUB_SHA" \
+            --arg repo "$GITHUB_REPOSITORY_ID" --arg name "pages-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" \
+            '(.id|tostring)==$id and .name==$name and .expired==false and
+             (.workflow_run.id|tostring)==$run and .workflow_run.head_sha==$sha and
+             (.workflow_run.repository_id|tostring)==$repo'
+          test "$(python3 scripts/pages_site_manifest.py --archive "$RUNNER_TEMP/pages-artifact/artifact.tar")" = "$SITE"
 
   shard:
     needs: prepare
