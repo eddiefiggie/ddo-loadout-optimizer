@@ -27284,52 +27284,37 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fell Shiv (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:66319f6796f6c03fb202fa42417be2999c2e8364a5c409ebd0a26b1f597d9b83",
-        "affix_carrier_source": "partial:category:0:0:7e7e3d63d7d125f02ba9e6065e5b5d16f3607c79774d891da9d82b8c86a7cfec"
+        "affix_carrier_source": "partial:category:0:0:7e7e3d63d7d125f02ba9e6065e5b5d16f3607c79774d891da9d82b8c86a7cfec",
+        "armor_effect_source": "4ce9bda0db30dde40f3efc6643b415abafed7c73dc70c8888942b9612fa89307"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fell Shiv (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3cd073ee6cc77b76da46a9108fb9b9582b42c291be1030d4d8d42f3668483dee",
-        "affix_carrier_source": "partial:category:0:0:7d87ee327ca35bf0d3b1d10bae28a99043b3e5ba2e4817773570d575b11632a6"
+        "affix_carrier_source": "partial:category:0:0:7d87ee327ca35bf0d3b1d10bae28a99043b3e5ba2e4817773570d575b11632a6",
+        "armor_effect_source": "c2800fdc1084d4a420cd4b26a2e60ca0b256e5c24fcc05458b4c84d2858a5322"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fell Shiv (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c6b705dcb014191ee7af886be5a98a2bf32e87782bfc2a611b4b734cf0e0c8c3",
-        "affix_carrier_source": "partial:category:0:0:c6b46ecc13cb3acf29d49a35ddc9d79612b8432a750c6ab66b80fe66cdfb0ed9"
+        "affix_carrier_source": "partial:category:0:0:c6b46ecc13cb3acf29d49a35ddc9d79612b8432a750c6ab66b80fe66cdfb0ed9",
+        "armor_effect_source": "66ea0ee9fb2a339cef44aeb33c9776ff7989c604b006de911160f1a8a7f62864"
     },
     {
         "affixes": [

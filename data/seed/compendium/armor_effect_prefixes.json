@@ -7656,6 +7656,78 @@
       "tooltips": {
         "Enfeebling": "Critical hits deal 1d6 Strength damage."
       }
+    },
+    "Fell Shiv (level 14)": {
+      "name": "Fell Shiv (level 14)",
+      "url": "/page/Item:Fell_Shiv_(level_14)",
+      "ml": 14,
+      "revision": 671154,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Improved Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
+      }
+    },
+    "Fell Shiv (level 15)": {
+      "name": "Fell Shiv (level 15)",
+      "url": "/page/Item:Fell_Shiv_(level_15)",
+      "ml": 15,
+      "revision": 671159,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Improved Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
+      }
+    },
+    "Fell Shiv (level 16)": {
+      "name": "Fell Shiv (level 16)",
+      "url": "/page/Item:Fell_Shiv_(level_16)",
+      "ml": 16,
+      "revision": 671165,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Improved Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
+      }
     }
   }
 }

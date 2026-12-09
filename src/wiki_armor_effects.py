@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Fell Shiv (level 16)": {"Improved Vorpal": ("Improved Vorpal", "Bool", 1)},
+    "Fell Shiv (level 15)": {"Improved Vorpal": ("Improved Vorpal", "Bool", 1)},
+    "Fell Shiv (level 14)": {"Improved Vorpal": ("Improved Vorpal", "Bool", 1)},
     "Whisperdoom's Fang": {"Enfeebling": ("Enfeebling", "Bool", 1)},
     "Grievous Blade": {"Puncturing": ("Puncturing", "Bool", 1)},
     "Epic Cursed Shard": {"Weakening 2": ("Weakening", "Bool", 1)},
