@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Rusty Longsword": {"Starter": ("Starter", "Bool", 1)},
+    "Rusty Heavy Mace": {"Starter": ("Starter", "Bool", 1)},
+    "Rusty Great Axe": {"Starter": ("Starter", "Bool", 1)},
     "Ember Sickle": {"Starter": ("Starter", "Bool", 1)},
     "Ember Shortbow": {"Starter": ("Starter", "Bool", 1)},
     "Ember Repeating Light Crossbow": {"Starter": ("Starter", "Bool", 1)},

@@ -72062,43 +72062,28 @@
         "affix_carrier_source": "numeric:66f94e58b768a4bcfdfeca9a1ab83b16773571918d6e30ace368c2419cb400ea"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c485eaf2070abf399cbfa0cfebb7cf70a38568645dbaa8b9c7e635a62a163e80"
+        "url_source": "wiki_receipt_path:c485eaf2070abf399cbfa0cfebb7cf70a38568645dbaa8b9c7e635a62a163e80",
+        "armor_effect_source": "4954df118cddbf8ddceb8234c7a4df62e4ba5409ed84f0a241e491e581be1eb4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1242257a94e5d550c41c496dbc495a991c1681da30918afc52167af5e425cc62"
+        "url_source": "wiki_receipt_path:1242257a94e5d550c41c496dbc495a991c1681da30918afc52167af5e425cc62",
+        "armor_effect_source": "0ba11327bfb3380c41fb2c197118997dbdabcda8564b563f2f84677c558d20bb"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0241a043bdcefd4c997e7a70ef1a8840280cf09565e4a7ef0a99e9e7cb832ed6"
+        "url_source": "wiki_receipt_path:0241a043bdcefd4c997e7a70ef1a8840280cf09565e4a7ef0a99e9e7cb832ed6",
+        "armor_effect_source": "a98a8acbf30d6b62affb12f5112ae94ea2c6cc42082d28c2d8e5ae235953b7ac"
     },
     {
         "affixes": [

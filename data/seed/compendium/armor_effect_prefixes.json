@@ -8951,6 +8951,81 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "Rusty Great Axe": {
+      "name": "Rusty Great Axe",
+      "url": "/page/Item:Rusty_Great_Axe",
+      "ml": 1,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 634414,
+      "wiki_type": "Great Axe",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Rusty Heavy Mace": {
+      "name": "Rusty Heavy Mace",
+      "url": "/page/Item:Rusty_Heavy_Mace",
+      "ml": 1,
+      "type": "Heavy Maces",
+      "slot": "Weapon",
+      "revision": 634415,
+      "printed_minimum_level": "None",
+      "wiki_type": "Heavy Mace",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Rusty Longsword": {
+      "name": "Rusty Longsword",
+      "url": "/page/Item:Rusty_Longsword",
+      "ml": 1,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "revision": 634416,
+      "printed_minimum_level": "None",
+      "wiki_type": "Long Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }
