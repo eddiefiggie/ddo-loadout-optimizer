@@ -1,9 +1,5 @@
 name: Deploy site to GitHub Pages
 
-# main auto-deploys, so this workflow's `build` job is the last gate before the live
-# site. ci.yml runs the SAME three gate steps on every pull request; keep the two in
-# sync — if you add or change a gate here, mirror it there, or PRs stop catching what
-# main catches.
 on:
   push:
     branches: [main]
@@ -11,45 +7,229 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  actions: read
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  build:
+  prepare:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      site_sha: ${{ steps.build.outputs.site_sha }}
+      artifact_id: ${{ steps.package.outputs.artifact_id }}
+      dataset_sha: ${{ steps.build.outputs.dataset_sha }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Build dataset (parse -> expand -> verify)
-        run: python3 build_dataset.py
-      - name: Run Python tests
-        run: python3 tests/run_tests.py
+      - id: build
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 build_dataset.py
+          site=$(python3 scripts/pages_site_manifest.py web)
+          echo "site_sha=$site" >> "$GITHUB_OUTPUT"
+          echo "dataset_sha=$(sha256sum web/data/items.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/configure-pages@v6
+      - id: package
+        uses: actions/upload-pages-artifact@v5
+        with:
+          name: pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: web
+
+  javascript:
+    needs: prepare
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
       - uses: actions/setup-node@v5
         with:
           node-version: "20"
-      - name: Run JS tests (solver, model, browse, results, breakdown)
+      - name: Verify suite input and run every JS file
+        env:
+          EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
         run: |
-          set -e
-          for t in tests/*.test.js; do echo "== $t =="; node "$t"; done
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+          for t in tests/*.test.js; do echo "== $t =="; node "$t" || exit 1; done
+
+      - name: Verify independently rebuilt and packaged site manifests
+        env:
+          SITE: ${{ needs.prepare.outputs.site_sha }}
+        run: |
+          [[ "$SITE" =~ ^[0-9a-f]{64}$ ]]
+          test "$(python3 scripts/pages_site_manifest.py web)" = "$SITE"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
-          path: web
+          artifact-ids: ${{ needs.prepare.outputs.artifact_id }}
+          path: ${{ runner.temp }}/pages-artifact
+          merge-multiple: true
+      - name: Bind uploaded artifact to this checkout, run, attempt and site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.prepare.outputs.artifact_id }}
+          SITE: ${{ needs.prepare.outputs.site_sha }}
+        run: |
+          [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" | jq -e \
+            --arg id "$ARTIFACT_ID" --arg run "$GITHUB_RUN_ID" --arg sha "$GITHUB_SHA" \
+            --arg repo "$GITHUB_REPOSITORY_ID" --arg name "pages-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" \
+            '(.id|tostring)==$id and .name==$name and .expired==false and
+             (.workflow_run.id|tostring)==$run and .workflow_run.head_sha==$sha and
+             (.workflow_run.repository_id|tostring)==$repo'
+          test "$(python3 scripts/pages_site_manifest.py --archive "$RUNNER_TEMP/pages-artifact/artifact.tar")" = "$SITE"
+
+  shard:
+    needs: prepare
+    env:
+      HEAD_SHA: ${{ github.sha }}
+      EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
+      INDEX: ${{ matrix.index }}
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [0, 1, 2]
+    runs-on: ubuntu-latest
+    name: Python shard ${{ matrix.index }}
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verify source and independently built input
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+      - name: Run assigned whole modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir receipt
+          python -u tests/shard_rehearsal.py run --count 3 --index "$INDEX" | tee receipt/tests.log
+      - name: Bind successful log to job and attempt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" > "$RUNNER_TEMP/jobs.json"
+          job=$(jq -er --arg name "Python shard $INDEX" '[.jobs[] | select(.name == $name)] | select(length == 1) | .[0].id' "$RUNNER_TEMP/jobs.json")
+          printf '%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$job" "$GITHUB_SHA" "$HEAD_SHA" "$EXPECTED_DATA" "$INDEX" > receipt/binding
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: python-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.index }}
+          path: receipt/
+          if-no-files-found: error
+          retention-days: 3
+
+  audit:
+    needs: [prepare, shard]
+    env:
+      HEAD_SHA: ${{ github.sha }}
+      EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
+    runs-on: ubuntu-latest
+    name: Audit Python receipts
+    steps:
+      - name: Require successful matrix
+        env:
+          RESULT: ${{ needs.shard.result }}
+        run: test "$RESULT" = success
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: python-${{ github.run_id }}-${{ github.run_attempt }}-*
+          path: receipts
+      - name: Check bindings, successful job IDs and independent serial discovery
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" > "$RUNNER_TEMP/jobs.json"
+          test "$(find receipts -mindepth 1 -maxdepth 1 | wc -l)" -eq 3
+          logs=()
+          for index in 0 1 2; do
+            job=$(jq -er --arg name "Python shard $index" '[.jobs[] | select(.name == $name and .conclusion == "success")] | select(length == 1) | .[0].id' "$RUNNER_TEMP/jobs.json")
+            dir="receipts/python-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$index"
+            printf '%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$job" "$GITHUB_SHA" "$HEAD_SHA" "$EXPECTED_DATA" "$index" | cmp - "$dir/binding"
+            logs+=("$dir/tests.log")
+          done
+          python tests/shard_rehearsal.py audit --count 3 "${logs[@]}"
+          PYTHONPATH=tests python - <<'PY'
+          from collections import Counter
+          import inspect, importlib, pathlib, re
+          import run_tests
+          expected = Counter(f"{m}.{n}" for m in run_tests.discover()
+                             for n, f in inspect.getmembers(importlib.import_module(m), callable)
+                             if n.startswith("test_"))
+          observed = Counter(name for log in pathlib.Path("receipts").glob("*/tests.log")
+                             for name in re.findall(r"^  PASS (\S+)$", log.read_text(), re.M))
+          if not expected or observed != expected or max(observed.values()) != 1:
+              raise SystemExit("incomplete or duplicated test receipts")
+          print(f"Verified {len(expected)} unique test IDs")
+          PY
+          jq '[.jobs[] | {id,name,started_at,completed_at,conclusion}]' "$RUNNER_TEMP/jobs.json" >> "$GITHUB_STEP_SUMMARY"
+
+  verify:
+    needs: [prepare, javascript, shard, audit]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require every full-build gate
+        env:
+          PREPARE: ${{ needs.prepare.result }}
+          JAVASCRIPT: ${{ needs.javascript.result }}
+          SHARD: ${{ needs.shard.result }}
+          AUDIT: ${{ needs.audit.result }}
+        run: test "$PREPARE/$JAVASCRIPT/$SHARD/$AUDIT" = success/success/success/success
 
   deploy:
-    needs: build
+    needs: verify
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
       - name: Verify Pacific release number against the published site
         run: |
           curl --fail --silent --show-error --location --retry 3 --max-time 30 \
@@ -59,3 +239,5 @@ jobs:
           python3 scripts/check_stamp_advanced.py --published-app "$RUNNER_TEMP/published-app.js"
       - id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: pages-${{ github.run_id }}-${{ github.run_attempt }}
