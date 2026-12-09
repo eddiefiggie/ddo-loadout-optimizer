@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "+1 Starter Shortsword": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Scimitar": {"Starter": ("Starter", "Bool", 1)},
+    "+1 Starter Rapier": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Kama": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Handwraps": {"Starter": ("Starter", "Bool", 1)},
     "+1 Starter Greatsword": {"Starter": ("Starter", "Bool", 1)},

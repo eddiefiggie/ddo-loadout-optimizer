@@ -8631,6 +8631,84 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "+1 Starter Rapier": {
+      "name": "+1 Starter Rapier",
+      "url": "/page/Item:%2B1_Starter_Rapier",
+      "ml": 2,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "revision": 672635,
+      "wiki_type": "Rapier",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Scimitar": {
+      "name": "+1 Starter Scimitar",
+      "url": "/page/Item:%2B1_Starter_Scimitar",
+      "ml": 2,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "revision": 672713,
+      "wiki_type": "Scimitar",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Shortsword": {
+      "name": "+1 Starter Shortsword",
+      "url": "/page/Item:%2B1_Starter_Shortsword",
+      "ml": 2,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "revision": 672812,
+      "wiki_type": "Short Sword",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }

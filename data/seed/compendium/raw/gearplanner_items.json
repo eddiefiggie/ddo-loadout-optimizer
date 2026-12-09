@@ -177,32 +177,22 @@
         "affix_carrier_source": "partial:item:passive:d37b17c712f9487cb1ef7623aa044b79a4989bd15f820093c7c7d43dfa0c27b3"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dccb01319e9ce020f30137badd8768240427a55ebecf532134c3347b7c8d152e",
-        "affix_carrier_source": "partial:category:item:passive:195d59098744bd1864fed587433b578d3b0fb4d9e4fb72e88f01914dce56fecc"
+        "affix_carrier_source": "partial:category:item:passive:195d59098744bd1864fed587433b578d3b0fb4d9e4fb72e88f01914dce56fecc",
+        "armor_effect_source": "7d4dfeb2366a444a3d8450efb4f4afb30291c0eeb2d4fdc6e8bf4191e3e542ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Scimitar",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cc07c6d047ec61ceee98ea1c0c3e4948b026f96809f771e25eb80d7c7e573e5d",
-        "affix_carrier_source": "partial:category:item:passive:57a5d44dd9ecfcd13f890dd1a878f0cc8db5ccbc4cd887708ee6e4d918384456"
+        "affix_carrier_source": "partial:category:item:passive:57a5d44dd9ecfcd13f890dd1a878f0cc8db5ccbc4cd887708ee6e4d918384456",
+        "armor_effect_source": "1565d425b8d5081451a99fdad83d55a7b9f1f2e4f6da00a1cf9067d2fd17c4ef"
     },
     {
         "affixes": [
@@ -219,18 +209,13 @@
         "affix_carrier_source": "partial:item:first:0f136658c02a7ef9c4084b9bae5ce68e29a29a0726d60266b703f0e26bc786ff"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50",
-        "affix_carrier_source": "partial:category:item:passive:8c8b395cb3ff30be9f08b08ae418adb0aecd28151e9066d1912f5f0ce1b75e14"
+        "affix_carrier_source": "partial:category:item:passive:8c8b395cb3ff30be9f08b08ae418adb0aecd28151e9066d1912f5f0ce1b75e14",
+        "armor_effect_source": "e2639f8c55be95127ed8c43e5e0b50be51b214a27608d2e5f9056b134b88bca9"
     },
     {
         "affixes": [],
