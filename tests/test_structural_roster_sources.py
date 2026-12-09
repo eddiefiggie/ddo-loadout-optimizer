@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 214 and owners.keys() == records.keys()
+    assert len(records) == 281 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 412
+    assert count == 483
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3537,3 +3537,151 @@ def test_wraith_mace_force_keeps_ghost_touch_in_residual():
     assert row["positions"] == [[2, 1]]
     with TestCase().assertRaises(ValueError):
         effects.restore(owner, dict(row, positions=[[1, 1]]), HM.load()["records"][name])
+
+
+def test_heavy_mace_critical_effects_reject_unprinted_qualifiers():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, label, unsupported in (
+        ("Hellstroke Heavy Mace", "Maiming 6", "Critical hits deal 6d8 Bludgeoning."),
+        ("Legendary Beacon of Night", "Sovereign Disruption", "Slays undead at exactly 3000 HP."),
+        ("Phosphor", "Sun Burst", "Blinds for six seconds."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={label: unsupported}), HM.load()["records"][name])
+
+
+def test_weapon_presence_effects_reject_unverified_amounts():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, effect, unsupported in (
+        ("Savior, the Breaker of Chains", "Memory of Chains Broken", "DC 100 negates paralysis."),
+        ("Grix's Gouger", "Electric Vulnerability", "Increases electric damage only."),
+        ("Legendary Planar Spike", "Maiming", "Deals piercing damage."),
+        ("Epic Midnight Greetings", "Clever Strike", "Use INT for attack and damage rolls."),
+        ("Tchurvul's Kukri", "Curse of Repulsiveness", "On hit lowers enemy Charisma."),
+        ("Legendary Midnight Greetings", "Utter Disintegration", "On hit 5% chance of 100 damage."),
+        ("The Labrythine Edge", "Identity Crisis", "Slows by 50% for 5 seconds."),
+        ("Calamity, a Brush with Death", "Crippling Flames", "Negative levels last one minute."),
+        ("Duergarcraft Khopesh", "Banishing", "At exactly 1880 HP deals 3d20 Bane."),
+        ("Ironwood Khopesh (level 25)", "Cosmic", "Critical hits deal 3d6 Force."),
+        ("Epic Crisis Claw", "Maiming", "Deals piercing damage."),
+        ("Legendary Maiming Rocksplitter", "Maiming", "Deals damage on every hit."),
+        ("Vampiric Rocksplitter", "Vampirism", "Heals two HP per second."),
+        ("Lightning Coil", "Static Attraction", "+10 Electric Spell Power per charge."),
+        ("Mori's Focus", "Soul Tear", "On hit, reduces PRR by 10."),
+        ("The Butcher's Tongue", "Legendary Vacuum", "Applies five stacks."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        meta = HM.load()["records"][name]
+        printed, coordinate = row["positions"][-1]
+        assert effects.restore(owners[name], row, meta)[coordinate] == dict(name=effect, type="Bool", value=1)
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], row["prefix"][printed]: unsupported}), meta)
+
+    name = "The Labrythine Edge"
+    row = effects.armor_effect_hosts()[name]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(row, positions=[[1, 1]]), HM.load()["records"][name])
+
+
+def test_great_axe_grants_reject_changed_scope_or_type():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, unsupported in (
+        ("Drysvayla's Axe", "3d8 bleeding on every hit."),
+        ("Legendary Drysvayla's Axe", "+21% Enhancement fortification bypass."),
+        ("Epic Riftmaker", "+6 Quality bonus to Melee Power."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={row["prefix"][-1]: unsupported}),
+                            HM.load()["records"][name])
+
+
+def test_tailara_and_untold_preserve_critical_and_fixed_scopes():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, label, incorrect in (
+        ("Axe of Savaran", "Dragon's Edge 3", "Bleeding damage on each hit."),
+        ("Legendary Axe of Savaran", "Dragon's Edge 7", "21% fortification bypass."),
+        ("Epic Riftmaker", "Bloodletter VII", "15d10 at every critical multiplier."),
+        ("Wing of Tailara", "Dragon's Edge 3", "Bleeding damage on each hit."),
+        ("Legendary Wing of Tailara", "Dragon's Edge 7", "21% fortification bypass."),
+        ("Untold, Crack in the Sky", "Greater Electric Storm", "On every critical hit."),
+        ("Untold, Crack in the Sky", "Electrifying 6", "6d6 Lightning only on critical hits."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], label: incorrect}),
+                            HM.load()["records"][name])
+    name = "Untold, Crack in the Sky"
+    row = effects.armor_effect_hosts()[name]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(row, positions=[[1, 0], [4, 1]]), HM.load()["records"][name])
+
+
+def test_blade_receipts_reject_changed_scope_and_identity():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, change in (
+        ("Savaran's Tooth", {"tooltips": {"Dragon's Edge 3": "3d8 Bleeding damage on hit."}}),
+        ("Legendary Savaran's Tooth", {"tooltips": {"Dragon's Edge 7": "21% fortification bypass."}}),
+        ("Epic Leopard's Chill", {"tooltips": {"Epic Freezing Ice": "Weapon freezes for nine seconds."}}),
+        ("Fang of Siberys", {"tooltips": {"Peals of Thunder": "Always triggers on hit."}}),
+        ("Legendary Mirage", {"tooltips": {"Legendary Cursespewing": "Deals negative energy damage."}}),
+        ("Legendary Envenomed Blade", {"tooltips": {"Enervation": "Drains two levels on each strike."}}),
+        ("The Willbreaker", {"tooltips": {"Shattermantle": "Stacks spell resistance reductions."}}),
+        ("Tiefling Assassin's Blade", {"tooltips": {"Poison": "Deals 1d6 damage only on critical hits."}}),
+        ("Sword of Pain", {"printed_minimum_level": "1"}),
+        ("Sword of Pain", {"tooltips": {"Acid Touch": "Deals 1d6 acid damage."}}),
+        ("Finality, the Fall of the Sun", {"tooltips": {"Legendary Negation": "Always inflicts three levels."}}),
+        ("Nightshard", {"tooltips": {"Byeshk": "Adds 3d6 against aberrations."}}),
+        ("Ancient Vulkoorim Dagger", {"positions": [[3, 0]]}),
+        ("Epic Ancient Vulkoorim Dagger", {"tooltips": {"Giant Slayer": "5% chance to slay a Giant."}}),
+        ("Legendary Ancient Vulkoorim Dagger", {"tooltips": {"Giant Slayer": "DC 25 Fortitude or die."}}),
+        ("Assassin's Kiss", {"tooltips": {"Greater Dispelling": "Dispels on any attack roll of 20."}}),
+        ("Epic Assassin's Kiss", {"tooltips": {"Greater Dispelling": "Casts at level 26."}}),
+        ("Cursed Shard", {"positions": [[3, 0]]}),
+        ("Cursed Shard", {"tooltips": {"Weakening 1": "Deals Strength damage only on critical hits."}}),
+        ("Epic Cursed Shard", {"positions": [[3, 0]]}),
+        ("Epic Cursed Shard", {"tooltips": {"Weakening 2": "Each hit deals 1 Strength damage."}}),
+        ("Grievous Blade", {"tooltips": {"Puncturing": "Critical hits deal 1d6 Strength damage."}}),
+        ("Whisperdoom's Fang", {"tooltips": {"Enfeebling": "Each hit deals 1d6 Strength damage."}}),
+        ("Fell Shiv (level 14)", {"positions": [[2, 0]]}),
+        ("Fell Shiv (level 15)", {"tooltips": {"Improved Vorpal": "Slays targets at or below 1500 HP."}}),
+        ("Fell Shiv (level 16)", {"tooltips": {"Improved Vorpal": "Deals 150 slashing damage above 1500 HP."}}),
+        ("Fell Shiv (level 25)", {"positions": [[2, 0]]}),
+        ("Fell Shiv (level 26)", {"tooltips": {"Greater Vorpal": "Slays targets at or below 2000 HP."}}),
+        ("Fell Shiv (level 27)", {"tooltips": {"Greater Vorpal": "Deals 200 piercing damage above 2000 HP."}}),
+        ("Risk", {"race": "None"}),
+        ("Risk", {"tooltips": {"Vicious": "Wielder takes 2d6, opponent takes 1d3."}}),
+        ("The Deep Father's Fang", {"tooltips": {"Legendary Ash": "Always reduces enemy MRR by 10."}}),
+        ("Hunter's Slayer (level 24)", {"positions": [[2, 0]]}),
+        ("Hunter's Slayer (level 25)", {"tooltips": {"Greater Bane of the Unnatural": "3d6 damage against all creatures."}}),
+        ("Hunter's Slayer (level 26)", {"tooltips": {"Greater Bane of the Unnatural": "+4 effective Enhancement against undead."}}),
+        ("Forgeblade", {"race": "None"}),
+        ("Forgeblade", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to all enemies."}}),
+        ("Retribution", {"positions": [[3, 0]]}),
+        ("Retribution", {"required_trait": "None"}),
+        ("Retribution", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to every target."}}),
+        ("Sting", {"positions": [[2, 0]]}),
+        ("Epic Sting", {"tooltips": {"Large Scorpion Poison": "Immediate second Constitution loss."}}),
+        ("Envenomed Blade", {"tooltips": {"Deadly Spider Venom": "Fortitude negates Poison damage."}}),
+        ("Turbulent Epee", {"tooltips": {"Treason": "Reduces all threat by 20%."}}),
+        ("Tyrzza's Bane", {"required_trait": "Lawful"}),
+        ("Tyrzza's Bane", {"tooltips": {"True Law": "Deals 1d6 Lawful damage."}}),
+        ("Vivace, the Dreamcarver", {"positions": [[4, 0]]}),
+        ("Bloody Bite", {"race": "None"}),
+        ("Bloody Bite", {"damage_infobox": "[1d6]+3 Pierce, Magic"}),
+        ("Bloody Bite", {"tooltips": {"Proficiency: Rapier": "Permanent rapier proficiency."}}),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, **change), HM.load()["records"][name])

@@ -6223,6 +6223,1769 @@
       "tooltips": {
         "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
       }
+    },
+    "Hellstroke Heavy Mace": {
+      "name": "Hellstroke Heavy Mace",
+      "url": "/page/Item:Hellstroke_Heavy_Mace",
+      "ml": 28,
+      "revision": 631408,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.60[1d8+3]+15 Bludgeon, Cold Iron, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Legendary Beacon of Night": {
+      "name": "Legendary Beacon of Night",
+      "url": "/page/Item:Legendary_Beacon_of_Night",
+      "ml": 29,
+      "revision": 631808,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.80[1d8+2]+15 Bludgeon, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Reverberating 6",
+        "Sovereign Disruption"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sovereign Disruption": "On hit, 4d6 Bane against Undead. On vorpal, an Undead target below 3000 HP is slain; above 3000 HP it takes 300 damage."
+      }
+    },
+    "Phosphor": {
+      "name": "Phosphor",
+      "url": "/page/Item:Phosphor",
+      "ml": 14,
+      "revision": 633954,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "wiki_type": "Heavy Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "1.80[2d4]+5 Bludgeon, Good, Magic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sun Burst"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sun Burst": "Any critical hit deals 6d6 Light damage and blinds the target. Oozes and Undead take 12d6 Light damage. A DC22 Reflex save halves damage and negates blindness."
+      }
+    },
+    "Lightning Coil": {
+      "name": "Lightning Coil",
+      "url": "/page/Item:Lightning_Coil",
+      "ml": 28,
+      "revision": 722368,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "wiki_type": "Light Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.60[1d6+3]+15 Bludgeon, Magic",
+      "prefix": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Static Attraction"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage rolls.",
+        "Static Attraction": "While held in the main hand, gains one charge every five seconds, maximum three. Provides +10 Exceptional Electric Spell Power and +5% Exceptional Electric Spell Lore. Casting an Electric spell consumes all stacks."
+      }
+    },
+    "Mori's Focus": {
+      "name": "Mori's Focus",
+      "url": "/page/Item:Mori%27s_Focus",
+      "ml": 29,
+      "revision": 633536,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "wiki_type": "Light Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.80[1d6+3]+15 Bludgeon, Magic",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Acid Vulnerability",
+        "Soul Tear"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage rolls.",
+        "Soul Tear": "This weapon reduces foes’ Physical Resistance Rating and Healing Amplification."
+      }
+    },
+    "The Butcher's Tongue": {
+      "name": "The Butcher's Tongue",
+      "url": "/page/Item:The_Butcher%27s_Tongue",
+      "ml": 35,
+      "revision": 714117,
+      "slot": "Weapon",
+      "type": "Light Maces",
+      "wiki_type": "Light Mace/Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "6[1d6+3]+16 Pierce, Bludgeon, Magic",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Vacuum"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Vacuum": "Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
+      }
+    },
+    "Epic Crisis Claw": {
+      "name": "Epic Crisis Claw",
+      "url": "/page/Item:Epic_Crisis_Claw",
+      "ml": 27,
+      "revision": 678686,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "4.40[1d6]+15 Pierce, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Entropic 6",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Legendary Maiming Rocksplitter": {
+      "name": "Legendary Maiming Rocksplitter",
+      "url": "/page/Item:Legendary_Maiming_Rocksplitter",
+      "ml": 31,
+      "revision": 632583,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "5.20[1d6+2]+15 Pierce, Adamantine, Magic",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Overwhelming Shockwave",
+        "Reverberating 6",
+        "Improved Destruction",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Vampiric Rocksplitter": {
+      "name": "Vampiric Rocksplitter",
+      "url": "/page/Item:Vampiric_Rocksplitter",
+      "ml": 12,
+      "revision": 635693,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "damage_infobox": "1.40[1d6]+5 Pierce, Adamantine, Magic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sonic Blast 3",
+        "Reverberating 3",
+        "Destruction",
+        "Vampirism 1"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Vampirism 1": "Heals the wielder 1d2 HP on each hit. Internal cooldown 1 second."
+      }
+    },
+    "Savior, the Breaker of Chains": {
+      "name": "Savior, the Breaker of Chains",
+      "url": "/page/Item:Savior,_the_Breaker_of_Chains",
+      "ml": 28,
+      "revision": 672578,
+      "slot": "Weapon",
+      "type": "Light Hammers",
+      "wiki_type": "Light Hammer",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Impactful 6",
+        "Bludgeoning 6",
+        "Reverberating 6",
+        "Memory of Chains Broken"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Memory of Chains Broken": "Hits have a 5% chance to paralyze enemies for 5 seconds."
+      }
+    },
+    "Grix's Gouger": {
+      "name": "Grix's Gouger",
+      "url": "/page/Item:Grix%27s_Gouger",
+      "ml": 29,
+      "revision": 631308,
+      "slot": "Weapon",
+      "type": "Heavy Picks",
+      "wiki_type": "Heavy Pick",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Sovereign Vorpal",
+        "Electric Vulnerability"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Electric Vulnerability": "On hit, applies a stack of Vulnerable: 1% more damage for 3 seconds, stacks up to 20, and loses one stack on expiration. May occur only once per second."
+      }
+    },
+    "Legendary Planar Spike": {
+      "name": "Legendary Planar Spike",
+      "url": "/page/Item:Legendary_Planar_Spike",
+      "ml": 29,
+      "revision": 672606,
+      "slot": "Weapon",
+      "type": "Light Picks",
+      "wiki_type": "Light Pick",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Trace of Madness",
+        "Piercing 6",
+        "Heartseeker VII",
+        "Screeching 14",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "Critical hits with this weapon deal an extra 6d8 damage."
+      }
+    },
+    "Epic Midnight Greetings": {
+      "name": "Epic Midnight Greetings",
+      "url": "/page/Item:Epic_Midnight_Greetings",
+      "ml": 20,
+      "revision": 672501,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Improved Deception +17",
+        "Disintegration",
+        "Improved Paralyzing",
+        "Assassinate +11",
+        "Finesse +9",
+        "Clever Strike"
+      ],
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Clever Strike": "While equipped, enhancement bonus equals Intelligence modifier, minimum 6 and maximum 10."
+      }
+    },
+    "Tchurvul's Kukri": {
+      "name": "Tchurvul's Kukri",
+      "url": "/page/Item:Tchurvul%27s_Kukri",
+      "ml": 8,
+      "revision": 672534,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Curse of Repulsiveness": "Passive -1 penalty to the wearer's Charisma. The curse lowers the minimum level required to equip the item."
+      }
+    },
+    "Legendary Midnight Greetings": {
+      "name": "Legendary Midnight Greetings",
+      "url": "/page/Item:Legendary_Midnight_Greetings",
+      "ml": 30,
+      "revision": 672523,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Deception +20",
+        "Utter Disintegration"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Utter Disintegration": "Weapon power occasionally lashes at enemies, attempting disintegration and destroying weaker foes."
+      }
+    },
+    "The Labrythine Edge": {
+      "name": "The Labrythine Edge",
+      "url": "/page/Item:The_Labrythine_Edge",
+      "ml": 29,
+      "revision": 722370,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "wiki_type": "Kukri",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Keen",
+        "Identity Crisis"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Identity Crisis": "Enemies hit with the weapon have significantly slowed movement.",
+        "Nearly Finished": "Nested entries: Purple augment slot, Fetters of Unreality, Completed Weapon."
+      }
+    },
+    "Calamity, a Brush with Death": {
+      "name": "Calamity, a Brush with Death",
+      "url": "/page/Item:Calamity,_a_Brush_with_Death",
+      "ml": 28,
+      "revision": 654107,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fetters of Unreality",
+        "Crippling Flames"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Crippling Flames": "On hit, 5% chance to apply two negative levels. On critical hit, deals 10d20+125 Fire damage."
+      }
+    },
+    "Duergarcraft Khopesh": {
+      "name": "Duergarcraft Khopesh",
+      "url": "/page/Item:Duergarcraft_Khopesh",
+      "ml": 11,
+      "revision": 701508,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Slashing 3",
+        "Gashing 7",
+        "Banishing 45"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Banishing 45": "On hit, deals 3d6 Bane damage to Outsiders. On a vorpal hit with this weapon, an Outsider below 1880 HP is instantly slain; above 1880 HP it takes 3d20 damage."
+      }
+    },
+    "Ironwood Khopesh (level 25)": {
+      "name": "Ironwood Khopesh (level 25)",
+      "url": "/page/Item:Ironwood_Khopesh_(level_25)",
+      "ml": 25,
+      "revision": 649658,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Stone Prison",
+        "Cosmic"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Cosmic": "A successful hit deals an extra 3d6 Force damage."
+      }
+    },
+    "Drysvayla's Axe": {
+      "name": "Drysvayla's Axe",
+      "url": "/page/Item:Drysvayla%27s_Axe",
+      "ml": 10,
+      "revision": 683312,
+      "slot": "Weapon",
+      "type": "Great Axes",
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Poisonous 3",
+        "Toxic 7",
+        "Limb Chopper",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Legendary Drysvayla's Axe": {
+      "name": "Legendary Drysvayla's Axe",
+      "url": "/page/Item:Legendary_Drysvayla%27s_Axe",
+      "ml": 34,
+      "revision": 683313,
+      "slot": "Weapon",
+      "type": "Great Axes",
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Poisonous 7",
+        "Toxic 16",
+        "Limb Chopper",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Epic Riftmaker": {
+      "name": "Epic Riftmaker",
+      "url": "/page/Item:Epic_Riftmaker",
+      "ml": 28,
+      "revision": 630321,
+      "slot": "Weapon",
+      "type": "Great Axes",
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Improved Banishing",
+        "Bloodletter VII",
+        "Melee Power +6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Melee Power +6": "+6 Enhancement bonus to Melee Power.",
+        "Bloodletter VII": "On a critical hit, deals extra Slashing damage: 15d6 at x2, 15d8 at x3, and 15d10 at x4 or higher."
+      }
+    },
+    "Wing of Tailara": {
+      "name": "Wing of Tailara",
+      "url": "/page/Item:Wing_of_Tailara",
+      "ml": 10,
+      "revision": 683738,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Chilling 3",
+        "Freezing 7",
+        "Banishing",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      },
+      "damage_infobox": "[1d8]+4 Slash, Magic"
+    },
+    "Legendary Wing of Tailara": {
+      "name": "Legendary Wing of Tailara",
+      "url": "/page/Item:Legendary_Wing_of_Tailara",
+      "ml": 34,
+      "revision": 683739,
+      "slot": "Weapon",
+      "type": "Khopeshes",
+      "wiki_type": "Khopesh",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Chilling 7",
+        "Freezing 16",
+        "Sovereign Banishing",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Untold, Crack in the Sky": {
+      "name": "Untold, Crack in the Sky",
+      "url": "/page/Item:Untold,_Crack_in_the_Sky",
+      "ml": 29,
+      "revision": 635677,
+      "slot": "Weapon",
+      "type": "Battle Axes",
+      "wiki_type": "Battle Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Fetters of Unreality",
+        "Greater Electric Storm",
+        "Electrifying 6"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Nearly Finished": "Nested entries: Purple augment slot, Armor-Piercing 21%, Completed Weapon.",
+        "Greater Electric Storm": "On a natural 20 confirmed critical hit, the target and nearby enemies take 30d3+90 Electric damage. DC 90 Reflex halves damage.",
+        "Electrifying 6": "Each hit deals 6d6 Lightning damage."
+      }
+    },
+    "Axe of Savaran": {
+      "name": "Axe of Savaran",
+      "url": "/page/Item:Axe_of_Savaran",
+      "ml": 10,
+      "revision": 683315,
+      "slot": "Weapon",
+      "type": "Throwing Axes",
+      "wiki_type": "Throwing Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Electrifying 3",
+        "Jolting 7",
+        "Limb Chopper",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Legendary Axe of Savaran": {
+      "name": "Legendary Axe of Savaran",
+      "url": "/page/Item:Legendary_Axe_of_Savaran",
+      "ml": 34,
+      "revision": 687101,
+      "slot": "Weapon",
+      "type": "Throwing Axes",
+      "wiki_type": "Throwing Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Electrifying 7",
+        "Jolting 16",
+        "Limb Chopper",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Savaran's Tooth": {
+      "name": "Savaran's Tooth",
+      "url": "/page/Item:Savaran%27s_Tooth",
+      "ml": 10,
+      "revision": 683741,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Electrifying 3",
+        "Jolting 7",
+        "Heartseeker III",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement fortification bypass. Critical hits deal 3d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Legendary Savaran's Tooth": {
+      "name": "Legendary Savaran's Tooth",
+      "url": "/page/Item:Legendary_Savaran%27s_Tooth",
+      "ml": 34,
+      "revision": 683736,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Electrifying 7",
+        "Jolting 16",
+        "Heartseeker VI",
+        "Dragon's Edge 7"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 7": "+23% Enhancement fortification bypass. Critical hits deal 7d8 Bleeding damage to susceptible targets."
+      }
+    },
+    "Bloody Bite": {
+      "name": "Bloody Bite",
+      "url": "/page/Item:Bloody_Bite",
+      "ml": 15,
+      "revision": 672640,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier/Piercing",
+      "race": "Dhampir Dark Bargainer",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Piercing 3",
+        "Shockwave",
+        "Proficiency: Rapier"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Proficiency: Rapier": "While equipped, grants the wielder knowledge to wield a Rapier without proficiency penalties."
+      },
+      "damage_infobox": "[1d6]+3 Slash, Magic"
+    },
+    "Turbulent Epee": {
+      "name": "Turbulent Epee",
+      "url": "/page/Item:Turbulent_Epee",
+      "ml": 14,
+      "revision": 672709,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Turbulent Burst",
+        "Treason"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Treason": "Reduces threat generated by melee damage by 20%."
+      }
+    },
+    "Tyrzza's Bane": {
+      "name": "Tyrzza's Bane",
+      "url": "/page/Item:Tyrzza%27s_Bane",
+      "ml": 10,
+      "revision": 672710,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "Good",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "True Law"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Law": "Deals an additional 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
+      }
+    },
+    "Vivace, the Dreamcarver": {
+      "name": "Vivace, the Dreamcarver",
+      "url": "/page/Item:Vivace,_the_Dreamcarver",
+      "ml": 29,
+      "revision": 691460,
+      "slot": "Weapon",
+      "type": "Rapiers",
+      "wiki_type": "Rapier",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Sound and Silence",
+        "Sonic Intensity +20%",
+        "Sonic Lore +22%"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sonic Intensity +20%": "+20% Enhancement bonus to critical damage with Sonic spells.",
+        "Sonic Lore +22%": "+22% Equipment Sonic spell critical chance."
+      }
+    },
+    "Epic Leopard's Chill": {
+      "name": "Epic Leopard's Chill",
+      "url": "/page/Item:Epic_Leopard%27s_Chill",
+      "ml": 26,
+      "revision": 700638,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Evil Outsider Bane",
+        "Silver, Alchemical",
+        "Epic Freezing Ice"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Epic Freezing Ice": "When using this weapon, occasionally attempts to freeze the target solid. The separate worn-item clause applies to melee, ranged and unarmed attacks and specifies nine seconds; no duration or proc rate is stated for weapon use."
+      }
+    },
+    "Fang of Siberys": {
+      "name": "Fang of Siberys",
+      "url": "/page/Item:Fang_of_Siberys",
+      "ml": 16,
+      "revision": 672748,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "Good",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Peals of Thunder"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Peals of Thunder": "Occasionally deals lasting 2d8 Sonic damage every two seconds for six seconds. Reapplication stacks and resets the duration, up to three stacks."
+      }
+    },
+    "Legendary Mirage": {
+      "name": "Legendary Mirage",
+      "url": "/page/Item:Legendary_Mirage",
+      "ml": 30,
+      "revision": 672773,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Deception +20",
+        "Enhanced Ghostly",
+        "Deception +11",
+        "Seeker +13",
+        "Legendary Cursespewing"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Cursespewing": "On a vorpal hit the enemy takes a -4 morale penalty to attacks, saves and skill checks, and 6d6+6 damage every two seconds for twelve seconds. An additional vorpal extends the effect another twelve seconds."
+      }
+    },
+    "Sting": {
+      "name": "Sting",
+      "url": "/page/Item:Sting",
+      "ml": 10,
+      "revision": 672892,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Large Scorpion Poison"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Large Scorpion Poison": "On a critical hit the target loses 1d4 Constitution and loses another 1d4 after one minute if the DC 14 Fortitude save fails."
+      }
+    },
+    "Epic Sting": {
+      "name": "Epic Sting",
+      "url": "/page/Item:Epic_Sting",
+      "ml": 20,
+      "revision": 672847,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Large Scorpion Poison"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Large Scorpion Poison": "On a critical hit the target loses 1d4 Constitution and loses another 1d4 after one minute if the DC 14 Fortitude save fails."
+      }
+    },
+    "Envenomed Blade": {
+      "name": "Envenomed Blade",
+      "url": "/page/Item:Envenomed_Blade",
+      "ml": 16,
+      "revision": 629814,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 4",
+        "Paralyzing",
+        "Armor-Piercing +12%",
+        "Deadly Spider Venom"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deadly Spider Venom": "On a natural 20 confirmed critical hit the target takes 10d6 Poison damage every two seconds for six seconds, followed by 3d6 Constitution damage. A DC 34 Fortitude save negates only the Constitution damage."
+      }
+    },
+    "Legendary Envenomed Blade": {
+      "name": "Legendary Envenomed Blade",
+      "url": "/page/Item:Legendary_Envenomed_Blade",
+      "ml": 30,
+      "revision": 632168,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Poison Blast 6",
+        "Legendary Paralysis",
+        "Armor-Piercing +21%",
+        "Legendary Virulent Poison",
+        "Enervation"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enervation": "Occasionally when using this weapon it drains enemy life force, giving negative levels."
+      }
+    },
+    "The Willbreaker": {
+      "name": "The Willbreaker",
+      "url": "/page/Item:The_Willbreaker",
+      "ml": 3,
+      "revision": 713487,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Shattermantle"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shattermantle": "On striking a foe with spell resistance, reduces its spell resistance by 3 for nine seconds. Only one Shattermantle effect can apply at once."
+      }
+    },
+    "Tiefling Assassin's Blade": {
+      "name": "Tiefling Assassin's Blade",
+      "url": "/page/Item:Tiefling_Assassin%27s_Blade",
+      "ml": 4,
+      "revision": 678012,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Keen",
+        "Wounding",
+        "Poison"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison": "A successful hit deals an additional 1d6 Poison damage."
+      }
+    },
+    "Sword of Pain": {
+      "name": "Sword of Pain",
+      "url": "/page/Item:Sword_of_Pain",
+      "ml": 1,
+      "revision": 672894,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Acid Touch"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Acid Touch": "On a successful hit deals +1 acid damage."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Finality, the Fall of the Sun": {
+      "name": "Finality, the Fall of the Sun",
+      "url": "/page/Item:Finality,_the_Fall_of_the_Sun",
+      "ml": 33,
+      "revision": 672851,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Flamescale",
+        "Legendary Slay Living",
+        "Legendary Negation"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Negation": "Attacks and offensive spells have a chance to inflict 1d3 Negative Levels. Cooldown 30 seconds."
+      }
+    },
+    "Nightshard": {
+      "name": "Nightshard",
+      "url": "/page/Item:Nightshard",
+      "ml": 28,
+      "revision": 687382,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "wiki_type": "Scimitar",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Identity Crisis",
+        "Keen",
+        "Utter Disintegration",
+        "Byeshk"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Byeshk": "Effective against Mind Flayers and other aberrations."
+      },
+      "damage_type": "Slash, Magic, Byeshk"
+    },
+    "Ancient Vulkoorim Dagger": {
+      "name": "Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Ancient_Vulkoorim_Dagger",
+      "ml": 10,
+      "revision": 671177,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 3",
+        "Giant Slayer",
+        "Giant Bane 3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Giant Slayer": "Small chance the target Giant must make a DC 25 Fortitude save or die instantly."
+      }
+    },
+    "Epic Ancient Vulkoorim Dagger": {
+      "name": "Epic Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Epic_Ancient_Vulkoorim_Dagger",
+      "ml": 20,
+      "revision": 671174,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Poison Blast 4",
+        "Giant Slayer",
+        "Giant Bane 4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Giant Slayer": "Small chance the target Giant must make a DC 25 Fortitude save or die instantly."
+      }
+    },
+    "Legendary Ancient Vulkoorim Dagger": {
+      "name": "Legendary Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Legendary_Ancient_Vulkoorim_Dagger",
+      "ml": 30,
+      "revision": 671229,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Poison Blast 6",
+        "Giant Slayer",
+        "Giant Bane 6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Giant Slayer": "Small chance a struck Giant dies instantly."
+      }
+    },
+    "Assassin's Kiss": {
+      "name": "Assassin's Kiss",
+      "url": "/page/Item:Assassin%27s_Kiss",
+      "ml": 7,
+      "revision": 700648,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Lesser Incorporeal Bane",
+        "Deception",
+        "Greater Dispelling"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Dispelling": "On a natural attack roll of 20 that is a confirmed critical hit, applies Greater Dispel Magic to the target, stripping protective spells."
+      }
+    },
+    "Epic Assassin's Kiss": {
+      "name": "Epic Assassin's Kiss",
+      "url": "/page/Item:Epic_Assassin%27s_Kiss",
+      "ml": 26,
+      "revision": 700649,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Incorporeal Bane",
+        "Improved Deception",
+        "Greater Dispelling"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Dispelling": "On a natural attack roll of 20 that is a confirmed critical hit, applies Greater Dispel Magic to the target, stripping protective spells."
+      }
+    },
+    "Cursed Shard": {
+      "name": "Cursed Shard",
+      "url": "/page/Item:Cursed_Shard",
+      "ml": 6,
+      "revision": 671124,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Bleeding 2",
+        "Weakening 1",
+        "Polycurse"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weakening 1": "Each hit deals 1 Strength damage."
+      }
+    },
+    "Epic Cursed Shard": {
+      "name": "Epic Cursed Shard",
+      "url": "/page/Item:Epic_Cursed_Shard",
+      "ml": 21,
+      "revision": 671192,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Bleeding 5",
+        "Weakening 2",
+        "Polycurse"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weakening 2": "Each hit deals 2 Strength damage."
+      }
+    },
+    "Grievous Blade": {
+      "name": "Grievous Blade",
+      "url": "/page/Item:Grievous_Blade",
+      "ml": 6,
+      "revision": 671116,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Puncturing"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Puncturing": "Critical hits deal 1d6 Constitution damage."
+      }
+    },
+    "Whisperdoom's Fang": {
+      "name": "Whisperdoom's Fang",
+      "url": "/page/Item:Whisperdoom%27s_Fang",
+      "ml": 6,
+      "revision": 691262,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Enfeebling"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enfeebling": "Critical hits deal 1d6 Strength damage."
+      }
+    },
+    "Fell Shiv (level 14)": {
+      "name": "Fell Shiv (level 14)",
+      "url": "/page/Item:Fell_Shiv_(level_14)",
+      "ml": 14,
+      "revision": 671154,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Improved Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
+      }
+    },
+    "Fell Shiv (level 15)": {
+      "name": "Fell Shiv (level 15)",
+      "url": "/page/Item:Fell_Shiv_(level_15)",
+      "ml": 15,
+      "revision": 671159,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Improved Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
+      }
+    },
+    "Fell Shiv (level 16)": {
+      "name": "Fell Shiv (level 16)",
+      "url": "/page/Item:Fell_Shiv_(level_16)",
+      "ml": 16,
+      "revision": 671165,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Improved Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 1500 HP is instantly slain; a target above 1500 HP takes 150 damage."
+      }
+    },
+    "Fell Shiv (level 25)": {
+      "name": "Fell Shiv (level 25)",
+      "url": "/page/Item:Fell_Shiv_(level_25)",
+      "ml": 25,
+      "revision": 671200,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Greater Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
+      }
+    },
+    "Fell Shiv (level 26)": {
+      "name": "Fell Shiv (level 26)",
+      "url": "/page/Item:Fell_Shiv_(level_26)",
+      "ml": 26,
+      "revision": 671202,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Greater Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
+      }
+    },
+    "Fell Shiv (level 27)": {
+      "name": "Fell Shiv (level 27)",
+      "url": "/page/Item:Fell_Shiv_(level_27)",
+      "ml": 27,
+      "revision": 671205,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Greater Vorpal"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Vorpal": "Passive +0.5[W]. On a Vorpal Hit a target with fewer than 2000 HP is instantly slain; a target above 2000 HP takes 200 damage."
+      }
+    },
+    "Risk": {
+      "name": "Risk",
+      "url": "/page/Item:Risk",
+      "ml": 15,
+      "revision": 671157,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "Shadar-Kai",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Vicious",
+        "Heartseeker III",
+        "Risk and Reward"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Vicious": "On a weapon strike the opponent receives 2d6 extra damage and the wielder receives 1d3 damage."
+      }
+    },
+    "The Deep Father's Fang": {
+      "name": "The Deep Father's Fang",
+      "url": "/page/Item:The_Deep_Father%27s_Fang",
+      "ml": 35,
+      "revision": 717020,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Ash",
+        "Revel in Blood (Piercing)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Ash": "Your attacks and offensive spells have a chance to reduce the enemy’s Magical Resistance Rating and Universal Spell Power."
+      }
+    },
+    "Retribution": {
+      "name": "Retribution",
+      "url": "/page/Item:Retribution",
+      "ml": 8,
+      "revision": 634214,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "wiki_type": "Long Sword",
+      "race": "None",
+      "required_trait": "Lawful",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Holy",
+        "True Law",
+        "Pure Good"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Law": "Deals an additional 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
+      }
+    },
+    "Hunter's Slayer (level 24)": {
+      "name": "Hunter's Slayer (level 24)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_24)",
+      "ml": 24,
+      "revision": 649978,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "wiki_type": "Great Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Silver, Alchemical",
+        "+7 Enhancement Bonus",
+        "Keen",
+        "Bane of the Unnatural",
+        "Orange Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Bane of the Unnatural": "Extra 2 to 12 damage against aberrations, monstrous humanoids and undead."
+      }
+    },
+    "Hunter's Slayer (level 25)": {
+      "name": "Hunter's Slayer (level 25)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_25)",
+      "ml": 25,
+      "revision": 649983,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "wiki_type": "Great Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Silver, Alchemical",
+        "+8 Enhancement Bonus",
+        "Keen",
+        "Greater Bane of the Unnatural",
+        "Orange Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Bane of the Unnatural": "Extra 3 to 18 damage against aberrations, monstrous humanoids and undead."
+      }
+    },
+    "Hunter's Slayer (level 26)": {
+      "name": "Hunter's Slayer (level 26)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_26)",
+      "ml": 26,
+      "revision": 649979,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "wiki_type": "Great Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Silver, Alchemical",
+        "+8 Enhancement Bonus",
+        "Keen",
+        "Greater Bane of the Unnatural",
+        "Orange Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Bane of the Unnatural": "Extra 3 to 18 damage against aberrations, monstrous humanoids and undead."
+      }
+    },
+    "Forgeblade": {
+      "name": "Forgeblade",
+      "url": "/page/Item:Forgeblade",
+      "ml": 15,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "revision": 630979,
+      "wiki_type": "Great Sword",
+      "race": "Bladeforged",
+      "required_trait": "Lawful",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "True Law",
+        "Bloodletter IV"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Law": "Extra 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
+      }
     }
   }
 }
