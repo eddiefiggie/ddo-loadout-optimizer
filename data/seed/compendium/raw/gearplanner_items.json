@@ -29444,18 +29444,13 @@
         "armor_effect_source": "ae73836bd137095ba93b034ee330dbaba5b91daac302a45f757971129fba107c"
     },
     {
-        "affixes": [
-            {
-                "name": "True Law",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Forgeblade",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:be4086ce55fe913b2f9f2eaa596f2a0611c8834601d78018357c4082e019425f",
-        "affix_carrier_source": "partial:category:item:passive:c15de3438f34032537f74723add1ce12a670f4200795f21514170ac28c1ef0e3"
+        "affix_carrier_source": "partial:category:item:passive:c15de3438f34032537f74723add1ce12a670f4200795f21514170ac28c1ef0e3",
+        "armor_effect_source": "beb2ebe94c197457bafec6081124591a4e3b02ecb45c71a870fe8772e1af35cc"
     },
     {
         "affixes": [],

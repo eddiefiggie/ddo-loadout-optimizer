@@ -7961,6 +7961,31 @@
       "tooltips": {
         "Greater Bane of the Unnatural": "Extra 3 to 18 damage against aberrations, monstrous humanoids and undead."
       }
+    },
+    "Forgeblade": {
+      "name": "Forgeblade",
+      "url": "/page/Item:Forgeblade",
+      "ml": 15,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "revision": 630979,
+      "wiki_type": "Great Sword",
+      "race": "Bladeforged",
+      "required_trait": "Lawful",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "True Law",
+        "Bloodletter IV"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "True Law": "Extra 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
+      }
     }
   }
 }

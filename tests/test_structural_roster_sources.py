@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 280 and owners.keys() == records.keys()
+    assert len(records) == 281 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 482
+    assert count == 483
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3666,6 +3666,8 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Hunter's Slayer (level 24)", {"positions": [[2, 0]]}),
         ("Hunter's Slayer (level 25)", {"tooltips": {"Greater Bane of the Unnatural": "3d6 damage against all creatures."}}),
         ("Hunter's Slayer (level 26)", {"tooltips": {"Greater Bane of the Unnatural": "+4 effective Enhancement against undead."}}),
+        ("Forgeblade", {"race": "None"}),
+        ("Forgeblade", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to all enemies."}}),
         ("Retribution", {"positions": [[3, 0]]}),
         ("Retribution", {"required_trait": "None"}),
         ("Retribution", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to every target."}}),
