@@ -1,22 +1,12 @@
 name: CI
 
-# Runs the required job on every pull request. Only reviewed administrative paths skip the full gate. Deploy (deploy.yml) repeats the dataset
-# build and both test suites on push to main; the Utility perf and directional stamp
-# checks below are PR CI-only.
-#
-# Until this existed, `main` was the first place a red suite could surface, and main
-# auto-deploys: a failure there blocks the live site rather than a branch.
-#
-# KEEP THE THREE GATE STEPS BELOW IN SYNC WITH deploy.yml's `build` job. They are
-# duplicated deliberately rather than factored into a reusable workflow, because the
-# deploy job needs the dataset it builds in its own workspace to upload the Pages
-# artifact, and restructuring that path can only be validated by merging to main.
 on:
   pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
 
 # A new push to a PR supersedes the run in flight.
 concurrency:
@@ -24,9 +14,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  verify:
-    name: Build dataset and run both suites
+  prepare:
+    name: Classify and build dataset
     runs-on: ubuntu-latest
+    outputs:
+      scope: ${{ steps.scope.outputs.scope || 'full' }}
+      dataset_sha: ${{ steps.dataset.outputs.sha }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -52,57 +45,172 @@ jobs:
         if: steps.scope.outputs.scope != 'docs'
         with:
           python-version: "3.12"
-
-      # web/data/items.json is generated and gitignored, so it must be built before
-      # either suite: several Python tests assert against the file on disk.
       - name: Build dataset (parse -> expand -> verify)
-        if: steps.scope.outputs.scope != 'docs'
-        run: python3 build_dataset.py
-
-      - name: Run Python tests
-        if: steps.scope.outputs.scope != 'docs'
-        run: python3 tests/run_tests.py
-
-      - uses: actions/setup-node@v5
-        if: steps.scope.outputs.scope != 'docs'
-        with:
-          node-version: "20"
-
-      # One file per invocation. `node a.js b.js` runs ONLY the first and silently
-      # skips the rest, which has hidden the golden solver check before.
-      - name: Run JS tests (one file per invocation)
+        id: dataset
         if: steps.scope.outputs.scope != 'docs'
         run: |
-          set -e
-          for t in tests/*.test.js; do echo "== $t =="; node "$t"; done
-
-      # #443 — the Utility perf gate, run BY PATH because it is deliberately
-      # outside the tests/*.test.js glob (it is a wall-clock measurement, not a
-      # unit test). Left to "run it by hand" it went unrun for four days while the
-      # counting roster widened from 20 names to 25 and the ratio drifted from
-      # 1.80x to 2.35x against a 2.00x budget. A guard nobody runs is not a guard:
-      # docs/solutions/conventions/a-guard-outside-the-ci-glob-is-not-a-guard.md.
-      #
-      # #466 — the verdict is now two checks on PAIRED per-fixture measurements:
-      # a cost-weighted total (sum(b)/sum(a) <= 1.75) and a worst-per-fixture
-      # ratio over fixtures above a 200 ms measurement floor (<= 5.00). The old
-      # across-fixture median was a coin flip near its budget AND blind to a
-      # regression concentrated in one fixture; see the header of the gate for
-      # the measurements behind both budgets. It exits 1 over either budget, so
-      # this step blocks the build.
-      - name: Run the Utility perf gate (outside the glob — invoked by path)
-        if: steps.scope.outputs.scope != 'docs'
-        run: node tests/perf_utility.js
-
-      # #467 — the build stamp must move FORWARD, not merely agree with itself.
-      # Outside tests/ and invoked BY PATH, same split as the perf gate above and
-      # for the same reason: it needs git history, and a unit test that reads git
-      # breaks in a shallow clone. tests/test_build_stamp.py keeps the tree-only
-      # half (the three values agree, and ?v= IS the stamp).
-      #
-      # Catches a reverted stamp AND — the variant that actually fired on
-      # 2026-08-24 — a stamp that did not move at all, which merges with NO
-      # conflict when two branches independently claim the same next value.
+          python3 build_dataset.py
+          echo "sha=$(sha256sum web/data/items.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Build stamp must advance (outside the suite — needs history)
         if: steps.scope.outputs.scope != 'docs'
         run: python3 scripts/check_stamp_advanced.py "${{ github.event.pull_request.base.sha }}" --release-ref "${{ github.event.pull_request.head.sha }}"
+
+  suites:
+    needs: prepare
+    if: needs.prepare.outputs.scope != 'docs'
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [javascript, performance]
+    name: Full gate (${{ matrix.suite }})
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Rebuild and verify the identical suite input
+        env:
+          EXPECTED_SHA: ${{ needs.prepare.outputs.dataset_sha }}
+        run: |
+          python3 build_dataset.py
+          echo "$EXPECTED_SHA  web/data/items.json" | sha256sum --check --strict
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - name: Run JS tests (one file per invocation)
+        if: matrix.suite == 'javascript'
+        run: |
+          set -e
+          for t in tests/*.test.js; do echo "== $t =="; node "$t"; done
+      - name: Run the Utility perf gate (outside the glob — invoked by path)
+        if: matrix.suite == 'performance'
+        run: node tests/perf_utility.js
+
+  shard:
+    needs: prepare
+    if: needs.prepare.outputs.scope == 'full'
+    env:
+      HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
+      INDEX: ${{ matrix.index }}
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [0, 1, 2]
+    runs-on: ubuntu-latest
+    name: Python shard ${{ matrix.index }}
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verify source and independently built input
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+      - name: Run assigned whole modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir receipt
+          python -u tests/shard_rehearsal.py run --count 3 --index "$INDEX" | tee receipt/tests.log
+      - name: Bind successful log to job and attempt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" > "$RUNNER_TEMP/jobs.json"
+          job=$(jq -er --arg name "Python shard $INDEX" '[.jobs[] | select(.name == $name)] | select(length == 1) | .[0].id' "$RUNNER_TEMP/jobs.json")
+          printf '%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$job" "$GITHUB_SHA" "$HEAD_SHA" "$EXPECTED_DATA" "$INDEX" > receipt/binding
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: python-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.index }}
+          path: receipt/
+          if-no-files-found: error
+          retention-days: 3
+
+  audit:
+    needs: [prepare, shard]
+    if: needs.prepare.outputs.scope == 'full'
+    env:
+      HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
+    runs-on: ubuntu-latest
+    name: Audit Python receipts
+    steps:
+      - name: Require successful matrix
+        env:
+          RESULT: ${{ needs.shard.result }}
+        run: test "$RESULT" = success
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python build_dataset.py
+          echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: python-${{ github.run_id }}-${{ github.run_attempt }}-*
+          path: receipts
+      - name: Check bindings, successful job IDs and independent serial discovery
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" > "$RUNNER_TEMP/jobs.json"
+          test "$(find receipts -mindepth 1 -maxdepth 1 | wc -l)" -eq 3
+          logs=()
+          for index in 0 1 2; do
+            job=$(jq -er --arg name "Python shard $index" '[.jobs[] | select(.name == $name and .conclusion == "success")] | select(length == 1) | .[0].id' "$RUNNER_TEMP/jobs.json")
+            dir="receipts/python-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$index"
+            printf '%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$job" "$GITHUB_SHA" "$HEAD_SHA" "$EXPECTED_DATA" "$index" | cmp - "$dir/binding"
+            logs+=("$dir/tests.log")
+          done
+          python tests/shard_rehearsal.py audit --count 3 "${logs[@]}"
+          PYTHONPATH=tests python - <<'PY'
+          from collections import Counter
+          import inspect, importlib, pathlib, re
+          import run_tests
+          expected = Counter(f"{m}.{n}" for m in run_tests.discover()
+                             for n, f in inspect.getmembers(importlib.import_module(m), callable)
+                             if n.startswith("test_"))
+          observed = Counter(name for log in pathlib.Path("receipts").glob("*/tests.log")
+                             for name in re.findall(r"^  PASS (\S+)$", log.read_text(), re.M))
+          if not expected or observed != expected or max(observed.values()) != 1:
+              raise SystemExit("incomplete or duplicated test receipts")
+          print(f"Verified {len(expected)} unique test IDs")
+          PY
+          jq '[.jobs[] | {id,name,started_at,completed_at,conclusion}]' "$RUNNER_TEMP/jobs.json" >> "$GITHUB_STEP_SUMMARY"
+
+  verify:
+    name: Build dataset and run both suites
+    needs: [prepare, suites, shard, audit]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require the expected result for this scope
+        env:
+          PREPARE: ${{ needs.prepare.result }}
+          SCOPE: ${{ needs.prepare.outputs.scope }}
+          SHARD: ${{ needs.shard.result }}
+          AUDIT: ${{ needs.audit.result }}
+          SUITES: ${{ needs.suites.result }}
+        run: |
+          case "$PREPARE/$SCOPE/$SUITES/$SHARD/$AUDIT" in
+            success/full/success/success/success|success/docs/skipped/skipped/skipped) exit 0 ;;
+            *) exit 1 ;;
+          esac

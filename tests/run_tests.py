@@ -28,7 +28,7 @@ def discover(filter_sub=None):
             yield mod
 
 
-def run(filter_sub=None):
+def run(filter_sub=None, *, modules=None):
     """Run every discovered test, isolating each one from the rest of the run.
 
     Both the import and the call catch `BaseException`, not `Exception`. This
@@ -49,7 +49,7 @@ def run(filter_sub=None):
         print(f"  FAIL {label}")
 
     try:
-        for mod_name in discover(filter_sub):
+        for mod_name in discover(filter_sub) if modules is None else modules:
             module_start = monotonic()
             try:
                 mod = importlib.import_module(mod_name)
