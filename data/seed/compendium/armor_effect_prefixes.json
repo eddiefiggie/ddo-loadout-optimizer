@@ -7582,6 +7582,80 @@
       "tooltips": {
         "Weakening 1": "Each hit deals 1 Strength damage."
       }
+    },
+    "Epic Cursed Shard": {
+      "name": "Epic Cursed Shard",
+      "url": "/page/Item:Epic_Cursed_Shard",
+      "ml": 21,
+      "revision": 671192,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Bleeding 5",
+        "Weakening 2",
+        "Polycurse"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weakening 2": "Each hit deals 2 Strength damage."
+      }
+    },
+    "Grievous Blade": {
+      "name": "Grievous Blade",
+      "url": "/page/Item:Grievous_Blade",
+      "ml": 6,
+      "revision": 671116,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Puncturing"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Puncturing": "Critical hits deal 1d6 Constitution damage."
+      }
+    },
+    "Whisperdoom's Fang": {
+      "name": "Whisperdoom's Fang",
+      "url": "/page/Item:Whisperdoom%27s_Fang",
+      "ml": 6,
+      "revision": 691262,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Enfeebling"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enfeebling": "Critical hits deal 1d6 Strength damage."
+      }
     }
   }
 }

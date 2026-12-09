@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Whisperdoom's Fang": {"Enfeebling": ("Enfeebling", "Bool", 1)},
+    "Grievous Blade": {"Puncturing": ("Puncturing", "Bool", 1)},
+    "Epic Cursed Shard": {"Weakening 2": ("Weakening", "Bool", 1)},
     "Cursed Shard": {"Weakening 1": ("Weakening", "Bool", 1)},
     "Epic Assassin's Kiss": {"Greater Dispelling": ("Greater Dispelling", "Bool", 1)},
     "Assassin's Kiss": {"Greater Dispelling": ("Greater Dispelling", "Bool", 1)},

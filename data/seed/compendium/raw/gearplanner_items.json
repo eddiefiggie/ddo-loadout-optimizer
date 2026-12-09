@@ -21081,19 +21081,14 @@
         "affix_carrier_source": "numeric:12e4baf263cbb637c60c2a22099b14d1a204df6c0809df568fefc9ab94224373"
     },
     {
-        "affixes": [
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cursed Shard",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6056d69af4da3e257500856358136906cabf220eca8551eaeff6676351dc858f"
+        "affix_carrier_source": "partial:category:0:0:6056d69af4da3e257500856358136906cabf220eca8551eaeff6676351dc858f",
+        "armor_effect_source": "9cde2e62a7d26e05131e86004078efe3f1aa7aced3854a5d1e7d94f3cdfa75a1"
     },
     {
         "affixes": [],
@@ -33274,19 +33269,14 @@
         "affix_carrier_source": "numeric:d71b99092e0f2ab12fd4e0ee116dc234a830d727625cfc17467dbe169fc89254"
     },
     {
-        "affixes": [
-            {
-                "name": "Puncturing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Grievous Blade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:11e9175ce7cc466b771469f82920c47a098b8084133cc124553ad1a409027052",
-        "affix_carrier_source": "partial:category:0:0:e6cd6b342684dba6310946381e3daa6509c09604f844c5902c69fb3d0a64b696"
+        "affix_carrier_source": "partial:category:0:0:e6cd6b342684dba6310946381e3daa6509c09604f844c5902c69fb3d0a64b696",
+        "armor_effect_source": "02db7d1f739525a25c463dc9682cbf5f5ad8110a83f90b952d3b76ea1646ebf8"
     },
     {
         "affixes": [],
@@ -88107,19 +88097,14 @@
         "affix_carrier_source": "partial:category:item:passive:217eaafd9b9e1ca35fb92f89a33ddc0cbbd618c4aff0b3660a8f6c0d726edc1d"
     },
     {
-        "affixes": [
-            {
-                "name": "Enfeebling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Whisperdoom's Fang",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8d2679c41ca985a3ed6c76491673dfbaf1eb60d8b4ee2d0dcd0a23d4041f4958",
-        "affix_carrier_source": "partial:category:0:0:d515ca1b826a38654834a8c3e029dd659ec7a6305b984a446f159e45b616c013"
+        "affix_carrier_source": "partial:category:0:0:d515ca1b826a38654834a8c3e029dd659ec7a6305b984a446f159e45b616c013",
+        "armor_effect_source": "548d24491175873549aea6e43650f594a6ee606796dedd71717d76cdc3b22c05"
     },
     {
         "affixes": [],
