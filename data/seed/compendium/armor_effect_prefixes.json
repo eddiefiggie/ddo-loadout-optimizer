@@ -8239,6 +8239,62 @@
         "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions.",
         "Shrieking": "A successful attack adds 2d6 sonic damage."
       }
+    },
+    "Windlasher (level 23)": {
+      "name": "Windlasher (level 23)",
+      "url": "/page/Item:Windlasher_(level_23)",
+      "ml": 23,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649877,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Shrieking",
+        "Cacophony",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shrieking": "A successful attack adds 2d6 sonic damage.",
+        "Cacophony": "Occasionally deals massive sonic damage.",
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Windlasher (level 24)": {
+      "name": "Windlasher (level 24)",
+      "url": "/page/Item:Windlasher_(level_24)",
+      "ml": 24,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649879,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Shrieking",
+        "Cacophony",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shrieking": "A successful attack adds 2d6 sonic damage.",
+        "Cacophony": "Occasionally deals massive sonic damage.",
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
     }
   }
 }

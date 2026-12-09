@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Windlasher (level 24)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
+    "Windlasher (level 23)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Windlasher (level 14)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Windlasher (level 13)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Windlasher (level 12)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},

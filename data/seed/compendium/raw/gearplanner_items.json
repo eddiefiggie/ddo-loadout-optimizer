@@ -88255,36 +88255,26 @@
         "armor_effect_source": "8ae0a44d6fc87956c5aafe85f43ce50695ef874ad4ef9a3da8920eb3d46c9e95"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2e97fb2b9d900bd08627b570b56ad3e398ac1544c4c69f9e2671346a499b27ea",
-        "affix_carrier_source": "partial:category:item:passive:e8d0a39525a1e8239eab187393d67b4f99cb04998b60b13e74bc3ed13f7c87b6"
+        "affix_carrier_source": "partial:category:item:passive:e8d0a39525a1e8239eab187393d67b4f99cb04998b60b13e74bc3ed13f7c87b6",
+        "armor_effect_source": "b3ac5ead84b8838345476694e354eb61168eb066b100ad5d50eb33e87e83eced"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1f008996ed72064a93fece20846844bd0d9390fbd0573e895a0d366489b157ee",
-        "affix_carrier_source": "partial:category:item:passive:cc3ea98546e9b6f32fa0ea6e654c6a6b7977b7baecce635f6834fcd568a6dd94"
+        "affix_carrier_source": "partial:category:item:passive:cc3ea98546e9b6f32fa0ea6e654c6a6b7977b7baecce635f6834fcd568a6dd94",
+        "armor_effect_source": "5cd0adec8649c1c7e1508d720d8c656e74c6faf56ff326421f4d9d2e3a10962f"
     },
     {
         "affixes": [],
