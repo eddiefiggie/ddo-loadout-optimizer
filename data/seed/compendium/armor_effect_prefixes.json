@@ -7426,6 +7426,84 @@
         "Byeshk": "Effective against Mind Flayers and other aberrations."
       },
       "damage_type": "Slash, Magic, Byeshk"
+    },
+    "Ancient Vulkoorim Dagger": {
+      "name": "Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Ancient_Vulkoorim_Dagger",
+      "ml": 10,
+      "revision": 671177,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 3",
+        "Giant Slayer",
+        "Giant Bane 3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Giant Slayer": "Small chance the target Giant must make a DC 25 Fortitude save or die instantly."
+      }
+    },
+    "Epic Ancient Vulkoorim Dagger": {
+      "name": "Epic Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Epic_Ancient_Vulkoorim_Dagger",
+      "ml": 20,
+      "revision": 671174,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Poison Blast 4",
+        "Giant Slayer",
+        "Giant Bane 4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Giant Slayer": "Small chance the target Giant must make a DC 25 Fortitude save or die instantly."
+      }
+    },
+    "Legendary Ancient Vulkoorim Dagger": {
+      "name": "Legendary Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Legendary_Ancient_Vulkoorim_Dagger",
+      "ml": 30,
+      "revision": 671229,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger/Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Poison Blast 6",
+        "Giant Slayer",
+        "Giant Bane 6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Giant Slayer": "Small chance a struck Giant dies instantly."
+      }
     }
   }
 }

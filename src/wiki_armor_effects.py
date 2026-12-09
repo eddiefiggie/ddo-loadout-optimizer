@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Ancient Vulkoorim Dagger": {"Giant Slayer": ("Giant Slayer", "Bool", 1)},
+    "Epic Ancient Vulkoorim Dagger": {"Giant Slayer": ("Giant Slayer", "Bool", 1)},
+    "Ancient Vulkoorim Dagger": {"Giant Slayer": ("Giant Slayer", "Bool", 1)},
     "Nightshard": {"Byeshk": ("Byeshk", "Bool", 1)},
     "Finality, the Fall of the Sun": {"Legendary Negation": ("Legendary Negation", "Bool", 1)},
     "Sword of Pain": {"Acid Touch": ("Acid Touch", "Bool", 1)},

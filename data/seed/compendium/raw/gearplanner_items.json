@@ -1604,20 +1604,15 @@
         "affix_carrier_source": "partial:category:item:passive:7e45b283e6344cbbaa8035c18fb445e4060ce0e46e027e3a0b360461672a9b12"
     },
     {
-        "affixes": [
-            {
-                "name": "Giant Slayer",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ancient Vulkoorim Dagger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:cd2d01127daa178e0bcfba4d302bb4f344dd2fb0966220bd860887a928499f0f"
+        "affix_carrier_source": "partial:category:item:passive:cd2d01127daa178e0bcfba4d302bb4f344dd2fb0966220bd860887a928499f0f",
+        "armor_effect_source": "3dc2ffdc2bc5033d244e742c29a1ebd769abdccef21a4789c155fb1390523f41"
     },
     {
         "affixes": [],
@@ -19785,19 +19780,14 @@
         "affix_carrier_source": "numeric:d8d526741ed37c3687de4d9558b13c4d436fa15adfcaff721631734f3dd52967"
     },
     {
-        "affixes": [
-            {
-                "name": "Giant Slayer",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ancient Vulkoorim Dagger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:f30b6c75cb881fdb0d49efd3483e9220ac3e70f9e0fd4e20104c1faba794a914"
+        "affix_carrier_source": "partial:category:item:passive:f30b6c75cb881fdb0d49efd3483e9220ac3e70f9e0fd4e20104c1faba794a914",
+        "armor_effect_source": "3f94628dbe967f67ebb3bcce1d71777b7afdde8001bf9ac6d596ad186dd7986e"
     },
     {
         "affixes": [],
@@ -38399,19 +38389,14 @@
         "affix_carrier_source": "numeric:e4b2eb57392c5b8e577fdc3a859e725e966f45a47cf09880806a8236976ff3a8"
     },
     {
-        "affixes": [
-            {
-                "name": "Giant Slayer",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ancient Vulkoorim Dagger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:0342c22554ecc3bad41efbd154f3274e1893af77f5004d950424329cc003290c"
+        "affix_carrier_source": "partial:category:item:passive:0342c22554ecc3bad41efbd154f3274e1893af77f5004d950424329cc003290c",
+        "armor_effect_source": "e661c92345a2396595a64dda7a784919ecc99eef7eca652ce9564f479155bf15"
     },
     {
         "affixes": [],
