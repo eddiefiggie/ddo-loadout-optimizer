@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Turbulent Epee": {"Treason": ("Treason", "Bool", 1)},
+    "Tyrzza's Bane": {"True Law": ("True Law", "Bool", 1)},
+    "Vivace, the Dreamcarver": {"Sonic Intensity +20%": ("Sonic Intensity", "Enhancement", "20")},
     "Savaran's Tooth": {"Dragon's Edge 3": ("Dragon's Edge", "Enhancement", "3")},
     "Legendary Savaran's Tooth": {"Dragon's Edge 7": ("Dragon's Edge", "Enhancement", "7")},
     "Bloody Bite": {"Proficiency: Rapier": ("Proficiency: Rapier", "Bool", 1)},

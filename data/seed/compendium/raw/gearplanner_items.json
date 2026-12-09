@@ -86414,19 +86414,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Treason",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Turbulent Epee",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:38702bcd8d1ff997fafd57cb80a5d46e3e8a95743419f519f6c4f4e63c9474a8"
+        "affix_carrier_source": "partial:category:item:passive:38702bcd8d1ff997fafd57cb80a5d46e3e8a95743419f519f6c4f4e63c9474a8",
+        "armor_effect_source": "f5f4f6eb40eeef3772caee9f64db1a2b2c92fb29b8b61384bc49d99d0c092d48"
     },
     {
         "affixes": [],
@@ -86550,19 +86545,14 @@
         "affix_carrier_source": "numeric:fbc562f56affaafa8ac5df6f67b4f090c5ac36eb3f5b5cbdd614129060d5c9ed"
     },
     {
-        "affixes": [
-            {
-                "name": "True Law",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tyrzza's Bane",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:58f7dba6e31303fcc301975b9bc1a1cea461535d7c38346623d806d347be9c04"
+        "affix_carrier_source": "partial:category:0:0:58f7dba6e31303fcc301975b9bc1a1cea461535d7c38346623d806d347be9c04",
+        "armor_effect_source": "ae3c866049e89765b24fe3e292849ac93bf717562a948a5923755e9d3c9fc73d"
     },
     {
         "affixes": [
@@ -87422,13 +87412,7 @@
         "affix_carrier_source": "numeric:8472ab218c2c6b5b110e92f5980f2c52c92aede29ac9c1b1b9cece8d4847e499"
     },
     {
-        "affixes": [
-            {
-                "name": "Sonic Intensity",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Vivace, the Dreamcarver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -87436,7 +87420,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "8ca7f7c33e7bcf38cb5c1e6de93cafed223a1d362ef4dba0efaed190f9ff9509"
+        "occurrence_source": "8ca7f7c33e7bcf38cb5c1e6de93cafed223a1d362ef4dba0efaed190f9ff9509",
+        "armor_effect_source": "1ce9bfcfc933d16f7da78f394150d375d13a6245c662d817847fcf72d64f1199"
     },
     {
         "affixes": [

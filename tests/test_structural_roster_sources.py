@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 244 and owners.keys() == records.keys()
+    assert len(records) == 247 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 446
+    assert count == 449
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3633,6 +3633,10 @@ def test_rapier_receipts_reject_changed_scope_and_identity():
     for name, change in (
         ("Savaran's Tooth", {"tooltips": {"Dragon's Edge 3": "3d8 Bleeding damage on hit."}}),
         ("Legendary Savaran's Tooth", {"tooltips": {"Dragon's Edge 7": "21% fortification bypass."}}),
+        ("Turbulent Epee", {"tooltips": {"Treason": "Reduces all threat by 20%."}}),
+        ("Tyrzza's Bane", {"required_trait": "Lawful"}),
+        ("Tyrzza's Bane", {"tooltips": {"True Law": "Deals 1d6 Lawful damage."}}),
+        ("Vivace, the Dreamcarver", {"positions": [[4, 0]]}),
         ("Bloody Bite", {"race": "None"}),
         ("Bloody Bite", {"damage_infobox": "[1d6]+3 Pierce, Magic"}),
         ("Bloody Bite", {"tooltips": {"Proficiency: Rapier": "Permanent rapier proficiency."}}),
