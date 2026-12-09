@@ -35102,49 +35102,34 @@
         "affix_carrier_source": "numeric:35cce769487b48f4cc82d8e765c51db669aafd03879fb666a00e8f9c89f9838d"
     },
     {
-        "affixes": [
-            {
-                "name": "Bane of the Unnatural",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hunter's Slayer (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9735e40baa49f4282fe50c261ea8b1ab226dccbaf2981f55dd2625b61368f14e",
-        "affix_carrier_source": "partial:item:passive:0ea6481fa27e435f3f20d5032fa23bdae5c68394348c6c0c078091122fe5d6cf"
+        "affix_carrier_source": "partial:item:passive:0ea6481fa27e435f3f20d5032fa23bdae5c68394348c6c0c078091122fe5d6cf",
+        "armor_effect_source": "f6bd2d5e33c9f08ecbe6d5f2d24399a896be3ca6e4b44e59d830264cdc055c34"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Bane of the Unnatural",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hunter's Slayer (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bcb2bb3a0bb9dd2899290bf79290327a1891cbc0976ead8668584efee56e2f81",
-        "affix_carrier_source": "partial:item:passive:08edae5fefc47e741071a1bcceb89d961f33808f343a385c9b73fcd14be3ce4a"
+        "affix_carrier_source": "partial:item:passive:08edae5fefc47e741071a1bcceb89d961f33808f343a385c9b73fcd14be3ce4a",
+        "armor_effect_source": "6d456c15872804bc4fc6b35f26fe95c5a00164a4a58887c6dfe5c30433b6e8ed"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Bane of the Unnatural",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hunter's Slayer (level 26)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:be5c4b146f29ce9fe57459d09c2136ca58a2762a5725bad51273db9f81fdec86",
-        "affix_carrier_source": "partial:item:passive:f0d2e13c4394a1ed8310c9e9f6f9b512fa04b5d9cb3ecaf75c768c34c64cd50f"
+        "affix_carrier_source": "partial:item:passive:f0d2e13c4394a1ed8310c9e9f6f9b512fa04b5d9cb3ecaf75c768c34c64cd50f",
+        "armor_effect_source": "eb88d8f1771b0dfa0e39ec227a78ccc7ac9bd3282387dd5f3bdf38ffd59fa763"
     },
     {
         "affixes": [],

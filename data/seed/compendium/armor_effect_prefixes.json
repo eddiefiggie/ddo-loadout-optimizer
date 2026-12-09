@@ -7877,6 +7877,90 @@
       "tooltips": {
         "True Law": "Deals an additional 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
       }
+    },
+    "Hunter's Slayer (level 24)": {
+      "name": "Hunter's Slayer (level 24)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_24)",
+      "ml": 24,
+      "revision": 649978,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "wiki_type": "Great Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Silver, Alchemical",
+        "+7 Enhancement Bonus",
+        "Keen",
+        "Bane of the Unnatural",
+        "Orange Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Bane of the Unnatural": "Extra 2 to 12 damage against aberrations, monstrous humanoids and undead."
+      }
+    },
+    "Hunter's Slayer (level 25)": {
+      "name": "Hunter's Slayer (level 25)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_25)",
+      "ml": 25,
+      "revision": 649983,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "wiki_type": "Great Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Silver, Alchemical",
+        "+8 Enhancement Bonus",
+        "Keen",
+        "Greater Bane of the Unnatural",
+        "Orange Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Bane of the Unnatural": "Extra 3 to 18 damage against aberrations, monstrous humanoids and undead."
+      }
+    },
+    "Hunter's Slayer (level 26)": {
+      "name": "Hunter's Slayer (level 26)",
+      "url": "/page/Item:Hunter%27s_Slayer_(level_26)",
+      "ml": 26,
+      "revision": 649979,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "wiki_type": "Great Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Silver, Alchemical",
+        "+8 Enhancement Bonus",
+        "Keen",
+        "Greater Bane of the Unnatural",
+        "Orange Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Bane of the Unnatural": "Extra 3 to 18 damage against aberrations, monstrous humanoids and undead."
+      }
     }
   }
 }
