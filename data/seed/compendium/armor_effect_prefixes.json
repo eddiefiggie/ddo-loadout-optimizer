@@ -7986,6 +7986,86 @@
       "tooltips": {
         "True Law": "Extra 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
       }
+    },
+    "Legendary Maiming Cleaver": {
+      "name": "Legendary Maiming Cleaver",
+      "url": "/page/Item:Legendary_Maiming_Cleaver",
+      "ml": 31,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 632580,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Bleeding 6",
+        "Humanoid Bane 6",
+        "Feeding 30",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "A critical hit with this item deals an additional 6d8 damage."
+      }
+    },
+    "Nightblade": {
+      "name": "Nightblade",
+      "url": "/page/Item:Nightblade",
+      "ml": 8,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 633717,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Keen",
+        "Byeshk"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Byeshk": "Effective against Mind Flayers and other aberrations."
+      },
+      "damage_type": "Slash, Magic, Byeshk"
+    },
+    "Vampiric Cleaver": {
+      "name": "Vampiric Cleaver",
+      "url": "/page/Item:Vampiric_Cleaver",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 635690,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Bleeding 3",
+        "Humanoid Bane 3",
+        "Bodyfeeder",
+        "Vampirism 1"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Vampirism 1": "Each hit heals the wielder for 1d2 HP. Internal cooldown: 1 second."
+      }
     }
   }
 }

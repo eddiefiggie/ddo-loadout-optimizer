@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Vampiric Cleaver": {"Vampirism 1": ("Vampirism", "Bool", 1)},
+    "Nightblade": {"Byeshk": ("Byeshk", "Bool", 1)},
+    "Legendary Maiming Cleaver": {"Maiming 6": ("Maiming", "Bool", 1)},
     "Forgeblade": {"True Law": ("True Law", "Bool", 1)},
     "Hunter's Slayer (level 26)": {"Greater Bane of the Unnatural": ("Greater Bane of the Unnatural", "Bool", 1)},
     "Hunter's Slayer (level 25)": {"Greater Bane of the Unnatural": ("Greater Bane of the Unnatural", "Bool", 1)},

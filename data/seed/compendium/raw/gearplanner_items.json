@@ -50650,19 +50650,14 @@
         "affix_carrier_source": "numeric:68ac442b0ca9748075db1786b25a54e1d337de3a95c69e841c5b62435bbabaca"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Maiming Cleaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c6eff0848f2ea573ae3f16cdfc98071e9ed785481ceaf5807850312fe1d1b3b1"
+        "affix_carrier_source": "partial:category:item:passive:c6eff0848f2ea573ae3f16cdfc98071e9ed785481ceaf5807850312fe1d1b3b1",
+        "armor_effect_source": "2ec79ea876afc7c090d0290af81201a4a32a1e87620850a52059bc19fc5e915c"
     },
     {
         "affixes": [],
@@ -64573,19 +64568,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Byeshk",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Nightblade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:351ebd5cdf35e78753add72609ef7a5c193924a736143efd1d4e64244cf0ffce",
-        "affix_carrier_source": "partial:category:item:passive:bc1e9391ca31b6d69616f602238a0d6730e7ffd7935d00c8bb8e9f99346adb46"
+        "affix_carrier_source": "partial:category:item:passive:bc1e9391ca31b6d69616f602238a0d6730e7ffd7935d00c8bb8e9f99346adb46",
+        "armor_effect_source": "ad4e73074641c5e82acb871d03e5d17d35423f1d797f37ecaab41970a15fd6d8"
     },
     {
         "affixes": [],
@@ -86822,19 +86812,14 @@
         "affix_carrier_source": "numeric:e940484b459972e9ca726b1132d4cabb76507e3c6cfce8884d7732b269ce9ac0"
     },
     {
-        "affixes": [
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vampiric Cleaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0d04f79708e02a847b9a6471b9afa13d8b702ad70bec8cbbf742ea62d2cb321a"
+        "affix_carrier_source": "partial:category:item:passive:0d04f79708e02a847b9a6471b9afa13d8b702ad70bec8cbbf742ea62d2cb321a",
+        "armor_effect_source": "845ac41f5449bf6ef0b71dc279f63038f5ea8999796f551324ffbe2b528dcb20"
     },
     {
         "affixes": [],
