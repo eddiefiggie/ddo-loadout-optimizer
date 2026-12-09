@@ -7194,6 +7194,81 @@
       "tooltips": {
         "Legendary Cursespewing": "On a vorpal hit the enemy takes a -4 morale penalty to attacks, saves and skill checks, and 6d6+6 damage every two seconds for twelve seconds. An additional vorpal extends the effect another twelve seconds."
       }
+    },
+    "Sting": {
+      "name": "Sting",
+      "url": "/page/Item:Sting",
+      "ml": 10,
+      "revision": 672892,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Large Scorpion Poison"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Large Scorpion Poison": "On a critical hit the target loses 1d4 Constitution and loses another 1d4 after one minute if the DC 14 Fortitude save fails."
+      }
+    },
+    "Epic Sting": {
+      "name": "Epic Sting",
+      "url": "/page/Item:Epic_Sting",
+      "ml": 20,
+      "revision": 672847,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Large Scorpion Poison"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Large Scorpion Poison": "On a critical hit the target loses 1d4 Constitution and loses another 1d4 after one minute if the DC 14 Fortitude save fails."
+      }
+    },
+    "Envenomed Blade": {
+      "name": "Envenomed Blade",
+      "url": "/page/Item:Envenomed_Blade",
+      "ml": 16,
+      "revision": 629814,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 4",
+        "Paralyzing",
+        "Armor-Piercing +12%",
+        "Deadly Spider Venom"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Deadly Spider Venom": "On a natural 20 confirmed critical hit the target takes 10d6 Poison damage every two seconds for six seconds, followed by 3d6 Constitution damage. A DC 34 Fortitude save negates only the Constitution damage."
+      }
     }
   }
 }

@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Envenomed Blade": {"Deadly Spider Venom": ("Deadly Spider Venom", "Bool", 1)},
+    "Epic Sting": {"Large Scorpion Poison": ("Large Scorpion Poison", "Bool", 1)},
+    "Sting": {"Large Scorpion Poison": ("Large Scorpion Poison", "Bool", 1)},
     "Legendary Mirage": {"Legendary Cursespewing": ("Legendary Cursespewing", "Bool", 1)},
     "Fang of Siberys": {"Peals of Thunder": ("Peals of Thunder", "Bool", 1)},
     "Epic Leopard's Chill": {"Epic Freezing Ice": ("Epic Freezing Ice", "Bool", 1)},

@@ -19701,18 +19701,13 @@
         "affix_carrier_source": "numeric:6244e036b5968f78c6fe212c4cbd04d6b02dcb9bff8da07cfabc3aabfb9765e8"
     },
     {
-        "affixes": [
-            {
-                "name": "Deadly Spider Venom",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Envenomed Blade",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:e9150ce472551dfbf75a854383b300a04def401c443a5ae65c9be1ae2f7ded46"
+        "affix_carrier_source": "partial:category:item:passive:e9150ce472551dfbf75a854383b300a04def401c443a5ae65c9be1ae2f7ded46",
+        "armor_effect_source": "bfa669008d80d4c6a8f71e0d0a363187956708bd7286e1a3e15de1506af1037f"
     },
     {
         "affixes": [],
@@ -25373,19 +25368,14 @@
         "affix_carrier_source": "numeric:4dd3909446b280f173118237eeeb4f41648ad3a16735ba5c31c14ce3ce9c8efc"
     },
     {
-        "affixes": [
-            {
-                "name": "Large Scorpion Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Sting",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:33fa6cd287047e306b7d264aa2c501cc53665d893aa9919a4f817f9c308c2096"
+        "affix_carrier_source": "partial:category:0:0:33fa6cd287047e306b7d264aa2c501cc53665d893aa9919a4f817f9c308c2096",
+        "armor_effect_source": "742c131d1cb12e4ad025aba5c5ca3f15b8e0f5d1aed0a2dcd9954c8e427f138a"
     },
     {
         "affixes": [
@@ -79350,19 +79340,14 @@
         "affix_carrier_source": "numeric:4f2ad8028335e987ce727c5af9d89d64663e7172ef4dcd6988110260382d34bf"
     },
     {
-        "affixes": [
-            {
-                "name": "Large Scorpion Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Sting",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:d3225117eb2db21286d5a35460cea13ed368f7464817dcd5d1f67f28d60b1715"
+        "affix_carrier_source": "partial:category:0:0:d3225117eb2db21286d5a35460cea13ed368f7464817dcd5d1f67f28d60b1715",
+        "armor_effect_source": "8bbd85a80c3102f568bd7ced2e638daa2616efc40fad7c3da9f162462cb0d827"
     },
     {
         "affixes": [
