@@ -8080,18 +8080,23 @@
       "prefix": [
         "+15 Enhancement Bonus",
         "Flamescale",
-        "Wrath of Zealot",
+        "Wrath of the Zealot",
         "Sovereign Vorpal",
         "Sealed in Fire",
         "Favored Weapon"
       ],
       "positions": [
         [
+          2,
+          0
+        ],
+        [
           5,
           1
         ]
       ],
       "tooltips": {
+        "Wrath of the Zealot": "Sacred bonus to Damage equal to half your Religious Lore feats.",
         "Favored Weapon": "Gains bonuses as a Favored Weapon regardless of Deity."
       },
       "printed_coordinate_note": "Position 4 is the separate Sealed in Fire crafting selection. Fixed Favored Weapon at printed position 5 is residual affix 1, after Wrath of the Zealot."

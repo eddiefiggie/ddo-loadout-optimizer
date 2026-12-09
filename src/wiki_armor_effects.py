@@ -194,7 +194,7 @@ SEEKER_TAP_GRANTS = {
 SCOPED_ITEM_GRANTS = {
     "Windlasher (level 25)": {"Wailing": ("Wailing", "Bool", 1), "Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Tail of Suulomades": {"Harnessed Lightning": ("Harnessed Lightning", "Bool", 1), "Aligned": ("Aligned", "Bool", 1)},
-    "Omen, Herald of the Fall": {"Favored Weapon": ("Favored Weapon", "Bool", 1)},
+    "Omen, Herald of the Fall": {"Wrath of the Zealot": ("Wrath of the Zealot", "Bool", 1), "Favored Weapon": ("Favored Weapon", "Bool", 1)},
     "Vampiric Cleaver": {"Vampirism 1": ("Vampirism", "Bool", 1)},
     "Nightblade": {"Byeshk": ("Byeshk", "Bool", 1)},
     "Legendary Maiming Cleaver": {"Maiming 6": ("Maiming", "Bool", 1)},

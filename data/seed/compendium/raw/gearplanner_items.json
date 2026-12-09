@@ -65631,13 +65631,7 @@
         "url_source": "wiki_receipt_path:6856052f4724fe3f178e33bc6d71a5044eb1abee0619e5634014a8fff4897dab"
     },
     {
-        "affixes": [
-            {
-                "name": "Wrath of the Zealot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Omen, Herald of the Fall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -65646,7 +65640,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a881d2d6e5d7f77d87aa620b626f0b11611af8d0129097fba79fbc3716dd2425",
         "affix_carrier_source": "partial:category:item:passive:154ecae5e77f3d2098802c2a30979e3a2529fd493b3f6f4d54f1840b38f6841f",
-        "armor_effect_source": "747002889f10c0423169d98287d08b27350203662f28194ba376900e923915fb"
+        "armor_effect_source": "0ee2f9cf3fa6fb5e521c54776bde71e10d45f1a6c6ef5b4f6b477d4057b04971"
     },
     {
         "affixes": [

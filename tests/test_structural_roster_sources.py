@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 491
+    assert count == 492
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3670,7 +3670,8 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Nightblade", {"tooltips": {"Byeshk": "Bypasses all damage reduction."}}),
         ("Vampiric Cleaver", {"positions": [[3, 0]]}),
         ("Vampiric Cleaver", {"tooltips": {"Vampirism 1": "On critical hit: 15 temporary HP."}}),
-        ("Omen, Herald of the Fall", {"positions": [[4, 1]]}),
+        ("Omen, Herald of the Fall", {"positions": [[2, 0], [4, 1]]}),
+        ("Omen, Herald of the Fall", {"tooltips": {"Wrath of the Zealot": "Sacred damage equal to all Religious Lore feats.", "Favored Weapon": "Gains bonuses as a Favored Weapon regardless of Deity."}}),
         ("Tail of Suulomades", {"tooltips": {"Harnessed Lightning": "12d6 Electric on every hit."}}),
         ("Tail of Suulomades", {"tooltips": {"Aligned": "Bypasses all physical DR."}}),
         ("Windlasher (level 25)", {"tooltips": {"Wailing": "3d6 Sonic on critical hits only."}}),
