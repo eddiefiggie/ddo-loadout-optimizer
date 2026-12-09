@@ -35,3 +35,23 @@ test("#1269 the Horn's Raptor text is display-only and its Dinosaur summon still
   assert.ok(!result.effective[marker] && !result.breakdown[marker]);
   assert.strictEqual(result.utilityCount, 0);
 });
+
+test("#1280 Skybreaker preserves tier upgrades and displays the fixed no-effect inscription", async () => {
+  const { dataset, vocab, highs } = await solveEnv();
+  const marker = "The Reaver's Resolve";
+  const sword = dataset.items.find(i => i.variant_id === "Skybreaker, Hand of the Stormreaver");
+  assert.ok(!resolvePriorityAdd(marker, vocab, []).ok);
+  const { changes, notice } = retireMetadataTargets({ priorities: [marker, "Attuned to Heroism"] });
+  assert.deepStrictEqual(changes.priorities, ["Attuned to Heroism"]);
+  assert.ok(notice.includes(marker));
+  assert.ok(affixText(sword).includes(marker + " — No effect."));
+  assert.ok(equippedBody(sword, -1, null, new Map()).includes("The Reaver&#39;s Resolve — No effect."));
+  const q = { mlCap: 25, style: "two-hand", weaponTypes: ["Great Swords"],
+    targets: [marker, "Attuned to Heroism"], slotConstraints: {
+      "Main Hand": { type: "pin", variant_id: sword.variant_id },
+    } };
+  const r = await solveLexicographic(buildModel([sword], q), highs);
+  assert.strictEqual(r.status, "optimal");
+  assert.ok(!r.effective[marker] && !r.breakdown[marker]);
+  assert.strictEqual(r.effective["Attuned to Heroism"], 1);
+});

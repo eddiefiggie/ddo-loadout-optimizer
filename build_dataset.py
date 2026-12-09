@@ -23,7 +23,7 @@ import re
 
 from src.variants import expand_dataset
 from src import verify as verify_mod
-from src import hunting_horn
+from src import hunting_horn, skybreaker
 from src import acquisition_origins
 from src import colors as colors_mod
 from src import set_parser as set_mod
@@ -242,7 +242,7 @@ def load_affix_vocabulary(path=None) -> tuple:
     # would make that baseline reject data it must accept. Filtering on the way out
     # keeps the frozen file intact as the integrity baseline while keeping the
     # noise out of the picker's free-typed `known` set.
-    registry = [n for n in registry if not is_noise_affix_name(n) and n != hunting_horn.MARKER]
+    registry = [n for n in registry if not is_noise_affix_name(n) and n not in (hunting_horn.MARKER, skybreaker.MARKER)]
     alias_map, _distinct = vocabulary_mod.load_affix_aliases()
     return registry, alias_map
 
@@ -1789,6 +1789,7 @@ def build() -> dict:
     membership_mod.attach_sovereign_slots(variants, membership_defs)
     acquisition_origins.expand(variants)
     _pack_coverage = packs_mod.check(variants, _pack_mapping)
+    skybreaker.separate_marker(variants, harvest_meta_mod.load()["records"])
     with hunting_horn.RECEIPT.open(encoding="utf-8") as receipt:
         hunting_horn.separate_marker(variants, harvest_meta_mod.load()["records"], json.load(receipt))
     variants, cov = verify_mod.apply(variants)          # per-affix verification gate
