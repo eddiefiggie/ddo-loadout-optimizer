@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Cursed Shard": {"Weakening 1": ("Weakening", "Bool", 1)},
+    "Epic Assassin's Kiss": {"Greater Dispelling": ("Greater Dispelling", "Bool", 1)},
+    "Assassin's Kiss": {"Greater Dispelling": ("Greater Dispelling", "Bool", 1)},
     "Legendary Ancient Vulkoorim Dagger": {"Giant Slayer": ("Giant Slayer", "Bool", 1)},
     "Epic Ancient Vulkoorim Dagger": {"Giant Slayer": ("Giant Slayer", "Bool", 1)},
     "Ancient Vulkoorim Dagger": {"Giant Slayer": ("Giant Slayer", "Bool", 1)},

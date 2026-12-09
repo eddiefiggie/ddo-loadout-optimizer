@@ -2413,19 +2413,14 @@
         "affix_carrier_source": "partial:category:0:0:72509ec2965dca3cc70c604395f5d7b0726efe5397a0b9d9a966374f51550514"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Dispelling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Assassin's Kiss",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:8d1c39b33f2b8f0dfd35d7ab044d5eae739c6a05e746ea57eef2e3b9bd6c0222"
+        "affix_carrier_source": "partial:category:item:passive:8d1c39b33f2b8f0dfd35d7ab044d5eae739c6a05e746ea57eef2e3b9bd6c0222",
+        "armor_effect_source": "3818721dace255ee155ddfcc54c6117a502356e07087bcb936a3a0418d7f86ed"
     },
     {
         "affixes": [],
@@ -13004,19 +12999,14 @@
         "affix_carrier_source": "numeric:afcdbb80a5c6594b19da00001cfd3c0e1b29a7d6d37c94d4ee08c2a942474e80"
     },
     {
-        "affixes": [
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cursed Shard",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:43b106b6dc8c1107a9755dd4f31196c251b4f033e4544ca2763f39a9c8d7fa63"
+        "affix_carrier_source": "partial:category:0:0:43b106b6dc8c1107a9755dd4f31196c251b4f033e4544ca2763f39a9c8d7fa63",
+        "armor_effect_source": "1f8e2bd2ea1c1c9de016dd8a8656adc94a03458a2f3362d062625e38cf414aeb"
     },
     {
         "affixes": [],
@@ -19844,19 +19834,14 @@
         "affix_carrier_source": "numeric:d1dc4636a4d5b38a5675961662b31fc513c4febb83de1bc81419e37ff499d8d7"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Dispelling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Assassin's Kiss",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:8977a3d9a3e036f4c7a2a6fec91bf51b1e76c9c88e18bf7f250e7ce1859f2c70"
+        "affix_carrier_source": "partial:category:item:passive:8977a3d9a3e036f4c7a2a6fec91bf51b1e76c9c88e18bf7f250e7ce1859f2c70",
+        "armor_effect_source": "d1fa3bd8e40c91e49b6ba25922d57022e640c8bf59785cbeccd97bdcdf89cb3a"
     },
     {
         "affixes": [],

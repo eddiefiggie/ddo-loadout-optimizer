@@ -7504,6 +7504,84 @@
       "tooltips": {
         "Giant Slayer": "Small chance a struck Giant dies instantly."
       }
+    },
+    "Assassin's Kiss": {
+      "name": "Assassin's Kiss",
+      "url": "/page/Item:Assassin%27s_Kiss",
+      "ml": 7,
+      "revision": 700648,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Lesser Incorporeal Bane",
+        "Deception",
+        "Greater Dispelling"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Dispelling": "On a natural attack roll of 20 that is a confirmed critical hit, applies Greater Dispel Magic to the target, stripping protective spells."
+      }
+    },
+    "Epic Assassin's Kiss": {
+      "name": "Epic Assassin's Kiss",
+      "url": "/page/Item:Epic_Assassin%27s_Kiss",
+      "ml": 26,
+      "revision": 700649,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Incorporeal Bane",
+        "Improved Deception",
+        "Greater Dispelling"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Dispelling": "On a natural attack roll of 20 that is a confirmed critical hit, applies Greater Dispel Magic to the target, stripping protective spells."
+      }
+    },
+    "Cursed Shard": {
+      "name": "Cursed Shard",
+      "url": "/page/Item:Cursed_Shard",
+      "ml": 6,
+      "revision": 671124,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Bleeding 2",
+        "Weakening 1",
+        "Polycurse"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weakening 1": "Each hit deals 1 Strength damage."
+      }
     }
   }
 }
