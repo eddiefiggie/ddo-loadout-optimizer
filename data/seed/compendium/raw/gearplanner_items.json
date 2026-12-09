@@ -40,46 +40,31 @@
         "armor_effect_source": "0318ee0a52406fecfda518f37bba424e096624ef0300a56ec03fa4644398ffce"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8",
-        "affix_carrier_source": "partial:item:passive:1588c59ad59e5b9edf6a71c274adfe16bee8acd6bc322d910dc90e6020be8a8b"
+        "affix_carrier_source": "partial:item:passive:1588c59ad59e5b9edf6a71c274adfe16bee8acd6bc322d910dc90e6020be8a8b",
+        "armor_effect_source": "9e8839f2b8f60c430a0957689792d1901c868652a4a1d9e8394709aa7c8f778b"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Greatsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d70ad73a5d688c76ef40f791861c8e2c5ac6d6c09cecd905038e92993abac5ec",
-        "affix_carrier_source": "partial:category:item:passive:21738689293e74f4201d2ff3f16e42e3d4f0f9d66e9c6a1ff3126acb8078b534"
+        "affix_carrier_source": "partial:category:item:passive:21738689293e74f4201d2ff3f16e42e3d4f0f9d66e9c6a1ff3126acb8078b534",
+        "armor_effect_source": "38e4255e1841ad4e25d3682afff709a8b0fdcdeafe24a353773db18c160f8f1f"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e712a3ba57a2b8ce710dff050b9817dcb40a6ae23f33d8b7ab4691b2c3eac28c",
-        "affix_carrier_source": "partial:category:item:passive:77c2f4f1fa736b00aca4966e52f6a1aef1157b3a762a05a7daa672effaf4cf2f"
+        "affix_carrier_source": "partial:category:item:passive:77c2f4f1fa736b00aca4966e52f6a1aef1157b3a762a05a7daa672effaf4cf2f",
+        "armor_effect_source": "8d6b03cd5397ed5369c38aedd13fe9a2ace1120ec07e913a985c87f9852cfb42"
     },
     {
         "affixes": [
@@ -127,18 +112,13 @@
         "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Kama",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c07517b0e710ac7cdffe58fc8a0cbe1338d365ae080bbf625dafd31dd25ec2fa",
-        "affix_carrier_source": "partial:category:item:passive:ad34a702b5374a3dfcb8f275a41c30dc88958f25c3771287a44b4c8b9c34edee"
+        "affix_carrier_source": "partial:category:item:passive:ad34a702b5374a3dfcb8f275a41c30dc88958f25c3771287a44b4c8b9c34edee",
+        "armor_effect_source": "e3bedf9d36a3784183bdb4b17857b294d529d6fc72fba8ab9a50526fa070c315"
     },
     {
         "affixes": [
@@ -169,60 +149,40 @@
         "affix_carrier_source": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:76874ac620e3fa0862c80a62c1fb7b066d81ee97f8d299646833485c5c6e4aba",
-        "affix_carrier_source": "partial:category:item:passive:c807878b889b9f2c6fb081250dde77624085a0bbb902c5adf7ada23bc78cf879"
+        "affix_carrier_source": "partial:category:item:passive:c807878b889b9f2c6fb081250dde77624085a0bbb902c5adf7ada23bc78cf879",
+        "armor_effect_source": "e3a8a74d62145fd0bffbcd50b391cfe3c6d327b062f3ef2bd9c9d3492a2ae6b4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:36ebfaf22e61d2b5cd84142290ecd4d35e60bb8d40d4ec2da4f194fde3b7f8da",
-        "affix_carrier_source": "partial:item:passive:d37b17c712f9487cb1ef7623aa044b79a4989bd15f820093c7c7d43dfa0c27b3"
+        "affix_carrier_source": "partial:item:passive:d37b17c712f9487cb1ef7623aa044b79a4989bd15f820093c7c7d43dfa0c27b3",
+        "armor_effect_source": "c990d66441531796dae4c9136da3275004fd795244109e09abd4cf789601c997"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dccb01319e9ce020f30137badd8768240427a55ebecf532134c3347b7c8d152e",
-        "affix_carrier_source": "partial:category:item:passive:195d59098744bd1864fed587433b578d3b0fb4d9e4fb72e88f01914dce56fecc"
+        "affix_carrier_source": "partial:category:item:passive:195d59098744bd1864fed587433b578d3b0fb4d9e4fb72e88f01914dce56fecc",
+        "armor_effect_source": "7d4dfeb2366a444a3d8450efb4f4afb30291c0eeb2d4fdc6e8bf4191e3e542ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Scimitar",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cc07c6d047ec61ceee98ea1c0c3e4948b026f96809f771e25eb80d7c7e573e5d",
-        "affix_carrier_source": "partial:category:item:passive:57a5d44dd9ecfcd13f890dd1a878f0cc8db5ccbc4cd887708ee6e4d918384456"
+        "affix_carrier_source": "partial:category:item:passive:57a5d44dd9ecfcd13f890dd1a878f0cc8db5ccbc4cd887708ee6e4d918384456",
+        "armor_effect_source": "1565d425b8d5081451a99fdad83d55a7b9f1f2e4f6da00a1cf9067d2fd17c4ef"
     },
     {
         "affixes": [
@@ -239,18 +199,13 @@
         "affix_carrier_source": "partial:item:first:0f136658c02a7ef9c4084b9bae5ce68e29a29a0726d60266b703f0e26bc786ff"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50",
-        "affix_carrier_source": "partial:category:item:passive:8c8b395cb3ff30be9f08b08ae418adb0aecd28151e9066d1912f5f0ce1b75e14"
+        "affix_carrier_source": "partial:category:item:passive:8c8b395cb3ff30be9f08b08ae418adb0aecd28151e9066d1912f5f0ce1b75e14",
+        "armor_effect_source": "e2639f8c55be95127ed8c43e5e0b50be51b214a27608d2e5f9056b134b88bca9"
     },
     {
         "affixes": [],
@@ -269,18 +224,13 @@
         "affix_carrier_source": "numeric:2fd670139fa6126e59294f7e65f680bf1b4e0206afd00e0b21fcdf7bc2cae9d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+2 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a",
-        "affix_carrier_source": "partial:item:passive:d49357a15306c18b67cb05eaa6480c3e1a075c6b7cce4b69a4a191edb76b47ff"
+        "affix_carrier_source": "partial:item:passive:d49357a15306c18b67cb05eaa6480c3e1a075c6b7cce4b69a4a191edb76b47ff",
+        "armor_effect_source": "6622a4823fb7ee59e6959d7d2151b6192dee1c35f005b71d68ae11e2224311ee"
     },
     {
         "affixes": [
@@ -3049,24 +2999,14 @@
         "affix_carrier_source": "numeric:fed2b0e881527c77b62b4dfc65a02d2b3e2551b30ab88c4ab86d822b697cb0ab"
     },
     {
-        "affixes": [
-            {
-                "name": "Life-Devouring",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Strength Sapping",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Axe of Famine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f19c16ddba38bd1911d8f32173752b12221ddc7e3f20d5c1003583fd2a77d947",
-        "affix_carrier_source": "partial:category:item:passive:ee13004b411566e324ca5d29c063f8da6490d5fa0e3cea68399f5c8b0cbbdd72"
+        "affix_carrier_source": "partial:category:item:passive:ee13004b411566e324ca5d29c063f8da6490d5fa0e3cea68399f5c8b0cbbdd72",
+        "armor_effect_source": "62abf85d340ae1a228aed47a3a7fb808dd86009e74c9a79a8799b86f2ee78198"
     },
     {
         "affixes": [],
@@ -9703,25 +9643,15 @@
         "affix_carrier_source": "partial:item:passive:c3b56866ad508ac4f28a390e551227e1ee8196140876bee6db8e8aa0ff069d0a"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dragonshard Focus: Sentinel",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Chimera's Fang",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:bfe7afd5ef9759840f7ae5797c16b5bca58e529dc97d881acf496746fed663fb"
+        "affix_carrier_source": "partial:category:item:passive:bfe7afd5ef9759840f7ae5797c16b5bca58e529dc97d881acf496746fed663fb",
+        "armor_effect_source": "fd913d6d9b291ec5bf8209daac9c861831453b5660a1f578944c7a622d5579b2"
     },
     {
         "affixes": [],
@@ -19187,32 +19117,22 @@
         "affix_carrier_source": "numeric:bcf2d4eab17cdb6215f0cf1023abd983e433f1ae41e9d5d895d9516106ffb242"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d18947de99ac0bca8e2830026b69216ba23870ec3df66d7f057d26c8622fc934",
-        "affix_carrier_source": "partial:item:passive:ad113337f80b03ea35ba3af9164306cfc34fb4bff2443ab774007ef7410177f5"
+        "affix_carrier_source": "partial:item:passive:ad113337f80b03ea35ba3af9164306cfc34fb4bff2443ab774007ef7410177f5",
+        "armor_effect_source": "5804696e8a7625b995c73fbcab8ab7eadf63b1f8994f73afc9306df7547b5c68"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:23ead14c1ea21e42a1bfc7caf5721e4c949efed667945c4dffde87ec12048401",
-        "affix_carrier_source": "partial:item:passive:1fd5113e5d77d665eb9805521b92238b483ec43e5bbdaadaf785fc477017bd8e"
+        "affix_carrier_source": "partial:item:passive:1fd5113e5d77d665eb9805521b92238b483ec43e5bbdaadaf785fc477017bd8e",
+        "armor_effect_source": "87641d5a1887dd6614b310f36508eca1959b2cc7b387a0453dc9941220774c82"
     },
     {
         "affixes": [
@@ -19243,74 +19163,49 @@
         "affix_carrier_source": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8e72deb6e084ae9cc6a480b537d51567c4a544cdd0fe57de8a21c008e9040f95",
-        "affix_carrier_source": "partial:item:passive:8e72c28a4d069e4b0e0a9117734528dbca7f2ddcab790182dae339e9b76f4557"
+        "affix_carrier_source": "partial:item:passive:8e72c28a4d069e4b0e0a9117734528dbca7f2ddcab790182dae339e9b76f4557",
+        "armor_effect_source": "5adc0f32418f26644979becdff49575df746c33a9568b472c68a7eaaac58402d"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dbcfe21dede4be15e32a51837e7b04467a509dd6dcb376f8d22cabc97d2981c9",
-        "affix_carrier_source": "partial:item:passive:83297a18ba4dba63cda7db9b946a29f6ef8c65be4e1ac46cef9da56077e2e289"
+        "affix_carrier_source": "partial:item:passive:83297a18ba4dba63cda7db9b946a29f6ef8c65be4e1ac46cef9da56077e2e289",
+        "armor_effect_source": "120dada2a17914ce579b579985469fd7fcbc2f16b1e79766fc658295d233b59a"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Repeating Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:607f2abdaf6458d900a6982c02eb645f34b2977ca36584feccaec3954ba83831",
-        "affix_carrier_source": "partial:item:passive:2935a2efb44aeeee904bfea9fe4c8bc894c2fb2cdbee3d4a16e6a06455818be0"
+        "affix_carrier_source": "partial:item:passive:2935a2efb44aeeee904bfea9fe4c8bc894c2fb2cdbee3d4a16e6a06455818be0",
+        "armor_effect_source": "c76fe5fa264b51336a46cf8b090e3ea4fc0115a56b223f0b2d4d4d711197d9b4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0aade9230271ad4d40c0fd2bf086726737a684c4e7c9b09cdef9c72ebc830511",
-        "affix_carrier_source": "partial:item:passive:725213c66ae832b43ef2e259219d162e6ee92ea51510242139a16a00c3c41f43"
+        "affix_carrier_source": "partial:item:passive:725213c66ae832b43ef2e259219d162e6ee92ea51510242139a16a00c3c41f43",
+        "armor_effect_source": "25405a388f40a0196f208abe608de307349877c05e9688d2aa5d921f228c9b76"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Sickle",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c6d651c00632f731eb76b211264bed441a9b6be1b176699fe223f8d4b6c7105f",
-        "affix_carrier_source": "partial:item:passive:9ed76fa2c39c038224a9d79609b448a6353e6d0dc206f69bb59e8a56c0cb59f7"
+        "affix_carrier_source": "partial:item:passive:9ed76fa2c39c038224a9d79609b448a6353e6d0dc206f69bb59e8a56c0cb59f7",
+        "armor_effect_source": "8ee5a764757c2d35a55b52308a98f700b3e2503b7802b3c099cb98103122c3e3"
     },
     {
         "affixes": [],
@@ -20672,19 +20567,14 @@
         "affix_carrier_source": "partial:item:passive:3d11057954ad311f8288a18e490348db9f100162c3ef67e70c3e5124ad707735"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Chimera's Ferocity",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Chimera's Fang",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5d508adc316d280e96517c4d35088e268da50663fd6c90466f8c2d16b0f10aa9"
+        "affix_carrier_source": "partial:category:item:passive:5d508adc316d280e96517c4d35088e268da50663fd6c90466f8c2d16b0f10aa9",
+        "armor_effect_source": "82545428cf9488553c6fb547ab395532ef4e070fab474c774649e20551f49b25"
     },
     {
         "affixes": [],
@@ -25251,24 +25141,14 @@
         "affix_carrier_source": "numeric:5328dab47abaa7ffbeeb42fa858daaa96faf45b32f3e11758f031dd0320ae32f"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Puncturing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Wounding",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Spinal Tap",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0ffee8ab3a4be68fa83cc9b30256e08cd2ca240bf17e077b94797bfac5bed9f4"
+        "affix_carrier_source": "partial:category:item:passive:0ffee8ab3a4be68fa83cc9b30256e08cd2ca240bf17e077b94797bfac5bed9f4",
+        "armor_effect_source": "e10e3c26ba1c5e2cbb34616000a817dad75cf34d87ca4f7ee4bc71ebcb2d9e09"
     },
     {
         "affixes": [],
@@ -41413,19 +41293,14 @@
         "affix_carrier_source": "partial:item:passive:7e6602657d7df4c0f9436c7dbd4240297246403849c18f7cbe08d641d1e5e039"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Chimera's Ferocity",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Chimera's Fang",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:4dd620ac18d79bbf184f39f7ca4d684536c36cb411907b1ec378cde2cedac309"
+        "affix_carrier_source": "partial:category:item:passive:4dd620ac18d79bbf184f39f7ca4d684536c36cb411907b1ec378cde2cedac309",
+        "armor_effect_source": "1cdc876761b027453d8fe50a443fbc8fa55297f43304762c8cf58611a383c707"
     },
     {
         "affixes": [],
@@ -50650,19 +50525,14 @@
         "affix_carrier_source": "numeric:68ac442b0ca9748075db1786b25a54e1d337de3a95c69e841c5b62435bbabaca"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Maiming Cleaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:c6eff0848f2ea573ae3f16cdfc98071e9ed785481ceaf5807850312fe1d1b3b1"
+        "affix_carrier_source": "partial:category:item:passive:c6eff0848f2ea573ae3f16cdfc98071e9ed785481ceaf5807850312fe1d1b3b1",
+        "armor_effect_source": "2ec79ea876afc7c090d0290af81201a4a32a1e87620850a52059bc19fc5e915c"
     },
     {
         "affixes": [],
@@ -62533,17 +62403,12 @@
         "pack_source": "wiki_quests_export:Ruins of Threnal"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moldy Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2a3c7c1f879acf257c0d87d968f698e008ad89dd2df562dd1d994fb3501ebae6"
+        "url_source": "wiki_receipt_path:2a3c7c1f879acf257c0d87d968f698e008ad89dd2df562dd1d994fb3501ebae6",
+        "armor_effect_source": "1ff2f06283b401e2d80e9062b039bc092db4ccc01fe2ff07cea94d7ddc8e5228"
     },
     {
         "affixes": [
@@ -62572,17 +62437,12 @@
         "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moldy Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5fd2e649b3c4e254b994a6fc56449fa8622e90dec2dff1c40d355f297e8f9ee3"
+        "url_source": "wiki_receipt_path:5fd2e649b3c4e254b994a6fc56449fa8622e90dec2dff1c40d355f297e8f9ee3",
+        "armor_effect_source": "a929794e73b921d7e4215177fa0479366c3c985628a1b52191d3a77c4ced1d51"
     },
     {
         "affix_carrier_source": "6d11607b7b386706ab786444b6f9db6ae42858356d34bcd18aa607af80911ae6",
@@ -64573,19 +64433,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Byeshk",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Nightblade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:351ebd5cdf35e78753add72609ef7a5c193924a736143efd1d4e64244cf0ffce",
-        "affix_carrier_source": "partial:category:item:passive:bc1e9391ca31b6d69616f602238a0d6730e7ffd7935d00c8bb8e9f99346adb46"
+        "affix_carrier_source": "partial:category:item:passive:bc1e9391ca31b6d69616f602238a0d6730e7ffd7935d00c8bb8e9f99346adb46",
+        "armor_effect_source": "ad4e73074641c5e82acb871d03e5d17d35423f1d797f37ecaab41970a15fd6d8"
     },
     {
         "affixes": [],
@@ -65641,18 +65496,7 @@
         "url_source": "wiki_receipt_path:6856052f4724fe3f178e33bc6d71a5044eb1abee0619e5634014a8fff4897dab"
     },
     {
-        "affixes": [
-            {
-                "name": "Wrath of the Zealot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Favored Weapon",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Omen, Herald of the Fall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -65660,7 +65504,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a881d2d6e5d7f77d87aa620b626f0b11611af8d0129097fba79fbc3716dd2425",
-        "affix_carrier_source": "partial:category:item:passive:154ecae5e77f3d2098802c2a30979e3a2529fd493b3f6f4d54f1840b38f6841f"
+        "affix_carrier_source": "partial:category:item:passive:154ecae5e77f3d2098802c2a30979e3a2529fd493b3f6f4d54f1840b38f6841f",
+        "armor_effect_source": "0ee2f9cf3fa6fb5e521c54776bde71e10d45f1a6c6ef5b4f6b477d4057b04971"
     },
     {
         "affixes": [
@@ -72207,56 +72052,36 @@
         "affix_carrier_source": "numeric:66f94e58b768a4bcfdfeca9a1ab83b16773571918d6e30ace368c2419cb400ea"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c485eaf2070abf399cbfa0cfebb7cf70a38568645dbaa8b9c7e635a62a163e80"
+        "url_source": "wiki_receipt_path:c485eaf2070abf399cbfa0cfebb7cf70a38568645dbaa8b9c7e635a62a163e80",
+        "armor_effect_source": "4954df118cddbf8ddceb8234c7a4df62e4ba5409ed84f0a241e491e581be1eb4"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1242257a94e5d550c41c496dbc495a991c1681da30918afc52167af5e425cc62"
+        "url_source": "wiki_receipt_path:1242257a94e5d550c41c496dbc495a991c1681da30918afc52167af5e425cc62",
+        "armor_effect_source": "0ba11327bfb3380c41fb2c197118997dbdabcda8564b563f2f84677c558d20bb"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0241a043bdcefd4c997e7a70ef1a8840280cf09565e4a7ef0a99e9e7cb832ed6"
+        "url_source": "wiki_receipt_path:0241a043bdcefd4c997e7a70ef1a8840280cf09565e4a7ef0a99e9e7cb832ed6",
+        "armor_effect_source": "a98a8acbf30d6b62affb12f5112ae94ea2c6cc42082d28c2d8e5ae235953b7ac"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rusty Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0c7b3705d86eba899086302216e1b1b8f6634f5e221e8330503c5289612f8124"
+        "url_source": "wiki_receipt_path:0c7b3705d86eba899086302216e1b1b8f6634f5e221e8330503c5289612f8124",
+        "armor_effect_source": "f1735331a423660cab1b2b4aeb8cb8f84622cd68cad38a3f25b0c68e38c07cdf"
     },
     {
         "affixes": [],
@@ -78495,19 +78320,14 @@
         "affix_carrier_source": "numeric:8fd3a43ea6ed56d9ac8f5b15a35c0ed45817e43b3ecb79caaa8fc21c31706ce1"
     },
     {
-        "affixes": [
-            {
-                "name": "Puncturing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spinal Tap",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:2e23f47ae9bec7ed5b59c8ff60977cd8ce40c1204499a10cb6f178012f847761"
+        "affix_carrier_source": "partial:category:item:passive:2e23f47ae9bec7ed5b59c8ff60977cd8ce40c1204499a10cb6f178012f847761",
+        "armor_effect_source": "29808aa0df182ae79e2a4772209e0bc2f5ba5cb761c609bac175de10d4c43bfb"
     },
     {
         "affixes": [],
@@ -81189,24 +81009,14 @@
         "affix_carrier_source": "numeric:96a0b2d912bcab34e80e6c850c04cebb34b42b597436b89d24b41b115ec76afd"
     },
     {
-        "affixes": [
-            {
-                "name": "Harnessed Lightning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tail of Suulomades",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4c1ad8abcd33dc0dbaae567929cb127ce4b7e8267af1903bda4873947bd6a98c",
-        "affix_carrier_source": "partial:category:item:passive:3dd894464a3c486491b3dc40380f7fdea830f3d4167b772437f663ce6cf4b489"
+        "affix_carrier_source": "partial:category:item:passive:3dd894464a3c486491b3dc40380f7fdea830f3d4167b772437f663ce6cf4b489",
+        "armor_effect_source": "e44a37cc18ea2762cbcda987d36d2f86d83eaf325a00c7571d1dbafa7d2ae06d"
     },
     {
         "affixes": [],
@@ -86822,19 +86632,14 @@
         "affix_carrier_source": "numeric:e940484b459972e9ca726b1132d4cabb76507e3c6cfce8884d7732b269ce9ac0"
     },
     {
-        "affixes": [
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vampiric Cleaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0d04f79708e02a847b9a6471b9afa13d8b702ad70bec8cbbf742ea62d2cb321a"
+        "affix_carrier_source": "partial:category:item:passive:0d04f79708e02a847b9a6471b9afa13d8b702ad70bec8cbbf742ea62d2cb321a",
+        "armor_effect_source": "845ac41f5449bf6ef0b71dc279f63038f5ea8999796f551324ffbe2b528dcb20"
     },
     {
         "affixes": [],
@@ -88257,105 +88062,70 @@
         "affix_carrier_source": "numeric:dcb70dad98e5019fb37a0e714eee0219c255411618949ca2a0b0a433a16ecc45"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7694c99a0068ebdef50ccecc08fd10fed7218b991745dc1f49a4d993b40670da",
-        "affix_carrier_source": "partial:category:item:passive:d00f339ff57f9c3dc28ec4738999ae8d16ffe73c922f966f6fa52b24eee42afd"
+        "affix_carrier_source": "partial:category:item:passive:d00f339ff57f9c3dc28ec4738999ae8d16ffe73c922f966f6fa52b24eee42afd",
+        "armor_effect_source": "3d70011ea5e8e4a1a8064f48a4449d38991aadf9b59a1a28ed93ea9b5c6a4b90"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:155cea4f058774fef3f964928f97ea22d28f5f8abefde9bdcd8d10abfbfde126",
-        "affix_carrier_source": "partial:category:item:passive:12c7ba70ca06685756fa4515e57441ce9b5f995ae79cea4d88cf59351c0d008e"
+        "affix_carrier_source": "partial:category:item:passive:12c7ba70ca06685756fa4515e57441ce9b5f995ae79cea4d88cf59351c0d008e",
+        "armor_effect_source": "a732e6888b9a227b455375afb1106e02d6df26abb8891ba03c00bb2558ff304f"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0d45e69b71c3854bcf905d8d42f523904b05dd34287e79c194c9685bca0d82df",
-        "affix_carrier_source": "partial:category:item:passive:a9babecaa1a5ed7995012a778ae77e56b81f3c9808682ce29b9e2c69ffd5f0ac"
+        "affix_carrier_source": "partial:category:item:passive:a9babecaa1a5ed7995012a778ae77e56b81f3c9808682ce29b9e2c69ffd5f0ac",
+        "armor_effect_source": "8ae0a44d6fc87956c5aafe85f43ce50695ef874ad4ef9a3da8920eb3d46c9e95"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2e97fb2b9d900bd08627b570b56ad3e398ac1544c4c69f9e2671346a499b27ea",
-        "affix_carrier_source": "partial:category:item:passive:e8d0a39525a1e8239eab187393d67b4f99cb04998b60b13e74bc3ed13f7c87b6"
+        "affix_carrier_source": "partial:category:item:passive:e8d0a39525a1e8239eab187393d67b4f99cb04998b60b13e74bc3ed13f7c87b6",
+        "armor_effect_source": "b3ac5ead84b8838345476694e354eb61168eb066b100ad5d50eb33e87e83eced"
     },
     {
-        "affixes": [
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1f008996ed72064a93fece20846844bd0d9390fbd0573e895a0d366489b157ee",
-        "affix_carrier_source": "partial:category:item:passive:cc3ea98546e9b6f32fa0ea6e654c6a6b7977b7baecce635f6834fcd568a6dd94"
+        "affix_carrier_source": "partial:category:item:passive:cc3ea98546e9b6f32fa0ea6e654c6a6b7977b7baecce635f6834fcd568a6dd94",
+        "armor_effect_source": "5cd0adec8649c1c7e1508d720d8c656e74c6faf56ff326421f4d9d2e3a10962f"
     },
     {
-        "affixes": [
-            {
-                "name": "Wailing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weapon Focus: Falchion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Windlasher (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:44decadd323ef0b44d1358ce1652fcd3c8a2db0ff1e8f31d05153af6a14d70c1",
-        "affix_carrier_source": "partial:category:item:passive:7236374d09f91a9098805f89a73e138efef95fc054711380cb8b4542faf41a15"
+        "affix_carrier_source": "partial:category:item:passive:7236374d09f91a9098805f89a73e138efef95fc054711380cb8b4542faf41a15",
+        "armor_effect_source": "16c6a167ed41cae295f18d678acae884c73e0ca1f570c549b66ddda537646f86"
     },
     {
         "affixes": [],

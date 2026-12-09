@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 281 and owners.keys() == records.keys()
+    assert len(records) == 321 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 483
+    assert count == 529
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3666,6 +3666,52 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Hunter's Slayer (level 24)", {"positions": [[2, 0]]}),
         ("Hunter's Slayer (level 25)", {"tooltips": {"Greater Bane of the Unnatural": "3d6 damage against all creatures."}}),
         ("Hunter's Slayer (level 26)", {"tooltips": {"Greater Bane of the Unnatural": "+4 effective Enhancement against undead."}}),
+        ("Legendary Maiming Cleaver", {"tooltips": {"Maiming 6": "On hit: 6d8 Slashing."}}),
+        ("Nightblade", {"tooltips": {"Byeshk": "Bypasses all damage reduction."}}),
+        ("Vampiric Cleaver", {"positions": [[3, 0]]}),
+        ("Vampiric Cleaver", {"tooltips": {"Vampirism 1": "On critical hit: 15 temporary HP."}}),
+        ("Omen, Herald of the Fall", {"positions": [[2, 0], [4, 1]]}),
+        ("Omen, Herald of the Fall", {"tooltips": {"Wrath of the Zealot": "Sacred damage equal to all Religious Lore feats.", "Favored Weapon": "Gains bonuses as a Favored Weapon regardless of Deity."}}),
+        ("Tail of Suulomades", {"tooltips": {"Harnessed Lightning": "12d6 Electric on every hit."}}),
+        ("Tail of Suulomades", {"tooltips": {"Aligned": "Bypasses all physical DR."}}),
+        ("Windlasher (level 25)", {"tooltips": {"Wailing": "3d6 Sonic on critical hits only."}}),
+        ("Windlasher (level 25)", {"tooltips": {"Weapon Focus: Falchion": "+1 attack with every slashing weapon."}}),
+        ("Windlasher (level 12)", {"positions": [[1, 0]]}),
+        ("Windlasher (level 13)", {"tooltips": {"Weapon Focus: Falchion": "+1 attack with all slashing weapons."}}),
+        ("Windlasher (level 14)", {"prefix": ["+5 Enhancement Bonus", "Shrieking 2", "Weapon Focus: Falchion"]}),
+        ("Windlasher (level 23)", {"positions": [[2, 0]]}),
+        ("Windlasher (level 24)", {"prefix": ["+7 Enhancement Bonus", "Shrieking 2", "Cacophony", "Weapon Focus: Falchion"]}),
+        ("Spinal Tap", {"positions": [[4, 0]]}),
+        ("Epic Spinal Tap", {"tooltips": {"Greater Puncturing": "3 Constitution on hit.", "Greater Wounding": "3d4 Constitution on critical hit."}}),
+        ("Chimera's Fang", {"tooltips": {"Maiming 2": "2d8 Slashing on hit.", "Dragonshard Focus: Sentinel": "Unconditional +25% Fortification."}}),
+        ("Epic Chimera's Fang", {"positions": [[5, 0]]}),
+        ("Epic Chimera's Fang", {"tooltips": {"Greater Chimera's Ferocity": "Grants all Dragonmark benefits."}}),
+        ("Legendary Chimera's Fang", {"dragonmark_options": {"Storm": "Immunity to knockback and contact."}}),
+        ("Axe of Famine", {"wiki_type": "Great Axe"}),
+        ("Axe of Famine", {"tooltips": {"Life-Devouring": "Restores the enemy.", "Strength Sapping": "Exhausts the wielder."}}),
+        ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
+        ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("+1 Starter Greatsword", {"positions": [[1, 0]]}),
+        ("+1 Starter Handwraps", {"weapon_group": "Slashing"}),
+        ("+1 Starter Kama", {"tooltips": {"Starter": "Can be traded and crafted."}}),
+        ("+1 Starter Rapier", {"positions": [[1, 0]]}),
+        ("+1 Starter Scimitar", {"weapon_group": "Piercing"}),
+        ("+1 Starter Shortsword", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("+1 Starter Longsword", {"positions": [[1, 0]]}),
+        ("+1 Starter Quarterstaff", {"positions": [[2, 0]]}),
+        ("Ember Great Axe", {"printed_minimum_level": "1"}),
+        ("Ember Repeating Light Crossbow", {"printed_minimum_level": "1"}),
+        ("Ember Shortbow", {"positions": [[1, 0]]}),
+        ("Ember Sickle", {"tooltips": {"Starter": "Can be traded."}}),
+        ("Rusty Great Axe", {"printed_minimum_level": "1"}),
+        ("Rusty Rapier", {"printed_minimum_level": "1"}),
+        ("Moldy Light Crossbow", {"positions": [[1, 0]]}),
+        ("Moldy Quarterstaff", {"tooltips": {"Starter": "Can be traded."}}),
+        ("Rusty Heavy Mace", {"positions": [[1, 0]]}),
+        ("Rusty Longsword", {"tooltips": {"Starter": "Can be traded."}}),
+        ("Ember Heavy Mace", {"printed_minimum_level": "1"}),
+        ("Ember Longsword", {"positions": [[1, 0]]}),
+        ("Ember Rapier", {"tooltips": {"Starter": "Can be traded."}}),
         ("Forgeblade", {"race": "None"}),
         ("Forgeblade", {"tooltips": {"True Law": "Deals 1d6 Lawful damage to all enemies."}}),
         ("Retribution", {"positions": [[3, 0]]}),

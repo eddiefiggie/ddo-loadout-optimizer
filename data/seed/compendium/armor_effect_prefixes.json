@@ -7986,6 +7986,1121 @@
       "tooltips": {
         "True Law": "Extra 1d6 damage to non-lawful targets. Only Lawful-aligned characters can wield it."
       }
+    },
+    "Legendary Maiming Cleaver": {
+      "name": "Legendary Maiming Cleaver",
+      "url": "/page/Item:Legendary_Maiming_Cleaver",
+      "ml": 31,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 632580,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Bleeding 6",
+        "Humanoid Bane 6",
+        "Feeding 30",
+        "Maiming 6"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maiming 6": "A critical hit with this item deals an additional 6d8 damage."
+      }
+    },
+    "Nightblade": {
+      "name": "Nightblade",
+      "url": "/page/Item:Nightblade",
+      "ml": 8,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 633717,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Keen",
+        "Byeshk"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Byeshk": "Effective against Mind Flayers and other aberrations."
+      },
+      "damage_type": "Slash, Magic, Byeshk"
+    },
+    "Vampiric Cleaver": {
+      "name": "Vampiric Cleaver",
+      "url": "/page/Item:Vampiric_Cleaver",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 635690,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Bleeding 3",
+        "Humanoid Bane 3",
+        "Bodyfeeder",
+        "Vampirism 1"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Vampirism 1": "Each hit heals the wielder for 1d2 HP. Internal cooldown: 1 second."
+      }
+    },
+    "Omen, Herald of the Fall": {
+      "name": "Omen, Herald of the Fall",
+      "url": "/page/Item:Omen,_Herald_of_the_Fall",
+      "ml": 33,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 679489,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Flamescale",
+        "Wrath of the Zealot",
+        "Sovereign Vorpal",
+        "Sealed in Fire",
+        "Favored Weapon"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Wrath of the Zealot": "Sacred bonus to Damage equal to half your Religious Lore feats.",
+        "Favored Weapon": "Gains bonuses as a Favored Weapon regardless of Deity."
+      },
+      "printed_coordinate_note": "Position 4 is the separate Sealed in Fire crafting selection. Fixed Favored Weapon at printed position 5 is residual affix 1, after Wrath of the Zealot."
+    },
+    "Tail of Suulomades": {
+      "name": "Tail of Suulomades",
+      "url": "/page/Item:Tail_of_Suulomades",
+      "ml": 29,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 635243,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Harnessed Lightning",
+        "Keen",
+        "Sovereign Vorpal",
+        "Aligned"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Harnessed Lightning": "Successful hit: 6d6 Electric damage. Critical hit: an additional 6d6 Electric damage.",
+        "Aligned": "Bypasses alignment-based damage reduction: Chaotic, Good, Evil and Lawful."
+      }
+    },
+    "Windlasher (level 25)": {
+      "name": "Windlasher (level 25)",
+      "url": "/page/Item:Windlasher_(level_25)",
+      "ml": 25,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649883,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Wailing",
+        "Cacophony",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Wailing": "A successful attack adds 3d6 Sonic damage.",
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus Slashing only for Falchions: +1 attack while using Falchions."
+      }
+    },
+    "Windlasher (level 12)": {
+      "name": "Windlasher (level 12)",
+      "url": "/page/Item:Windlasher_(level_12)",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649867,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Screaming",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Windlasher (level 13)": {
+      "name": "Windlasher (level 13)",
+      "url": "/page/Item:Windlasher_(level_13)",
+      "ml": 13,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649866,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Screaming",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Windlasher (level 14)": {
+      "name": "Windlasher (level 14)",
+      "url": "/page/Item:Windlasher_(level_14)",
+      "ml": 14,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649870,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shrieking",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions.",
+        "Shrieking": "A successful attack adds 2d6 sonic damage."
+      }
+    },
+    "Windlasher (level 23)": {
+      "name": "Windlasher (level 23)",
+      "url": "/page/Item:Windlasher_(level_23)",
+      "ml": 23,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649877,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Shrieking",
+        "Cacophony",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shrieking": "A successful attack adds 2d6 sonic damage.",
+        "Cacophony": "Occasionally deals massive sonic damage.",
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Windlasher (level 24)": {
+      "name": "Windlasher (level 24)",
+      "url": "/page/Item:Windlasher_(level_24)",
+      "ml": 24,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "revision": 649879,
+      "wiki_type": "Falchion",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Shrieking",
+        "Cacophony",
+        "Weapon Focus: Falchion"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shrieking": "A successful attack adds 2d6 sonic damage.",
+        "Cacophony": "Occasionally deals massive sonic damage.",
+        "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
+      }
+    },
+    "Spinal Tap": {
+      "name": "Spinal Tap",
+      "url": "/page/Item:Spinal_Tap",
+      "ml": 7,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 700633,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Lesser Human Bane",
+        "Hemorrhaging",
+        "Puncturing",
+        "Wounding"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Puncturing": "Critical hits add 1d6 Constitution damage."
+      }
+    },
+    "Epic Spinal Tap": {
+      "name": "Epic Spinal Tap",
+      "url": "/page/Item:Epic_Spinal_Tap",
+      "ml": 26,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 700640,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Human Bane",
+        "Greater Bleeding",
+        "Greater Puncturing",
+        "Greater Wounding"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Puncturing": "Critical hits deal 3d4 Constitution damage.",
+        "Greater Wounding": "On hit deals 3 Constitution damage. Creatures immune to critical hits are immune."
+      }
+    },
+    "Chimera's Fang": {
+      "name": "Chimera's Fang",
+      "url": "/page/Item:Chimera%27s_Fang",
+      "ml": 5,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 628973,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2",
+        "Stunning +4",
+        "Maiming 2",
+        "Dragonshard Focus: Sentinel"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Maiming 2": "On a critical hit, an additional 2d8 damage.",
+        "Dragonshard Focus: Sentinel": "Additional benefits for bearers of the Dragonmark of Sentinel. Least: Exotic Weapon Proficiency: Bastard Sword. Lesser: Parrying I, +1 Insight to AC and Fortitude, Reflex and Will saves. Greater: +25% Insightful Fortification."
+      }
+    },
+    "Epic Chimera's Fang": {
+      "name": "Epic Chimera's Fang",
+      "url": "/page/Item:Epic_Chimera%27s_Fang",
+      "ml": 20,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 640346,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Keen",
+        "Destruction",
+        "Shocking Blast 4",
+        "Shatter +11",
+        "Disintegration",
+        "Greater Chimera's Ferocity",
+        "Silver, Alchemical",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Greater Chimera's Ferocity": "If the wearer has a Dragonmark, grants Exotic Weapon Proficiency: Bastard Sword and one benefit corresponding to the Mark."
+      },
+      "dragonmark_options": {
+        "Finding": "+55% Insight Fortification",
+        "Healing": "+38 Competence Healing Amplification for incoming positive healing",
+        "Making": "+38 Enhancement Repair Amplification for incoming repair healing",
+        "Passage": "+8 Resistance to Fortitude, Reflex and Will saves",
+        "Scribing": "+9 Shield AC; does not stack with an equipped shield",
+        "Sentinel": "+91% Enhancement Incite to melee threat",
+        "Shadow": "Lesser Displacement: 25% concealment miss chance",
+        "Storm": "+27% Enhancement Electric Absorption after resistance. Whirlwind Ward prevents air elemental whirlwind knockdown; knockback and contact are excluded.",
+        "Warding": "+28 Enhancement Spell Resistance"
+      }
+    },
+    "Legendary Chimera's Fang": {
+      "name": "Legendary Chimera's Fang",
+      "url": "/page/Item:Legendary_Chimera%27s_Fang",
+      "ml": 30,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 640319,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Improved Destruction",
+        "Shocking Blast 6",
+        "Shatter +15",
+        "Utter Disintegration",
+        "Legendary Chimera's Ferocity",
+        "Silver, Alchemical",
+        "Red Augment Slot",
+        "Orange Augment Slot"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Chimera's Ferocity": "If the wearer has a Dragonmark, grants Exotic Weapon Proficiency: Bastard Sword and one benefit corresponding to the Mark."
+      },
+      "dragonmark_options": {
+        "Finding": "+73% Insight Fortification",
+        "Healing": "+54 Competence Healing Amplification for incoming positive healing",
+        "Making": "+54 Enhancement Repair Amplification for incoming repair healing",
+        "Passage": "+11 Resistance to Fortitude, Reflex and Will saves",
+        "Scribing": "+13 Shield AC; does not stack with an equipped shield",
+        "Sentinel": "+124% Enhancement Incite to melee threat",
+        "Shadow": "Lesser Displacement: 25% concealment miss chance",
+        "Storm": "+35% Enhancement Electric Absorption after resistance. Whirlwind Ward prevents air elemental whirlwind knockdown; knockback and contact are excluded.",
+        "Warding": "+39 Enhancement Spell Resistance"
+      }
+    },
+    "Axe of Famine": {
+      "name": "Axe of Famine",
+      "url": "/page/Item:Axe_of_Famine",
+      "ml": 14,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "revision": 628396,
+      "wiki_type": "Dwarven War Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Life-Devouring",
+        "Strength Sapping",
+        "Weakening",
+        "Incite +15"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Life-Devouring": "On an attack roll of 20, the enemy must make a DC 28 Fortitude save or take -6 to all stats. The wielder receives Greater Restoration: cures temporary ability damage, restores negative levels and removes fatigue, exhaustion, confusion and insanity.",
+        "Strength Sapping": "Each time this weapon damages the target, the target must make a DC 15 Fortitude save or become exhausted."
+      }
+    },
+    "+1 Starter Great Axe": {
+      "name": "+1 Starter Great Axe",
+      "url": "/page/Item:%2B1_Starter_Great_Axe",
+      "ml": 2,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 627665,
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+2 Starter Great Axe": {
+      "name": "+2 Starter Great Axe",
+      "url": "/page/Item:%2B2_Starter_Great_Axe",
+      "ml": 4,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 627686,
+      "wiki_type": "Great Axe",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Shock",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Greatsword": {
+      "name": "+1 Starter Greatsword",
+      "url": "/page/Item:%2B1_Starter_Greatsword",
+      "ml": 2,
+      "type": "Great Swords",
+      "slot": "Weapon",
+      "revision": 627666,
+      "wiki_type": "Great Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Handwraps": {
+      "name": "+1 Starter Handwraps",
+      "url": "/page/Item:%2B1_Starter_Handwraps",
+      "ml": 2,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "revision": 672410,
+      "wiki_type": "Handwrap",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Kama": {
+      "name": "+1 Starter Kama",
+      "url": "/page/Item:%2B1_Starter_Kama",
+      "ml": 2,
+      "type": "Kamas",
+      "slot": "Weapon",
+      "revision": 672436,
+      "wiki_type": "Kama",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Rapier": {
+      "name": "+1 Starter Rapier",
+      "url": "/page/Item:%2B1_Starter_Rapier",
+      "ml": 2,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "revision": 672635,
+      "wiki_type": "Rapier",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Scimitar": {
+      "name": "+1 Starter Scimitar",
+      "url": "/page/Item:%2B1_Starter_Scimitar",
+      "ml": 2,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "revision": 672713,
+      "wiki_type": "Scimitar",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Shortsword": {
+      "name": "+1 Starter Shortsword",
+      "url": "/page/Item:%2B1_Starter_Shortsword",
+      "ml": 2,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "revision": 672812,
+      "wiki_type": "Short Sword",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Longsword": {
+      "name": "+1 Starter Longsword",
+      "url": "/page/Item:%2B1_Starter_Longsword",
+      "ml": 2,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "revision": 627675,
+      "wiki_type": "Long Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "+1 Starter Quarterstaff": {
+      "name": "+1 Starter Quarterstaff",
+      "url": "/page/Item:%2B1_Starter_Quarterstaff",
+      "ml": 2,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "revision": 627676,
+      "wiki_type": "Quarterstaff",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Potency +20",
+        "Starter"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Great Axe": {
+      "name": "Ember Great Axe",
+      "url": "/page/Item:Ember_Great_Axe",
+      "ml": 1,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 629765,
+      "wiki_type": "Great Axe",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Ember Heavy Mace": {
+      "name": "Ember Heavy Mace",
+      "url": "/page/Item:Ember_Heavy_Mace",
+      "ml": 1,
+      "type": "Heavy Maces",
+      "slot": "Weapon",
+      "revision": 629766,
+      "printed_minimum_level": "None",
+      "wiki_type": "Heavy Mace",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Longsword": {
+      "name": "Ember Longsword",
+      "url": "/page/Item:Ember_Longsword",
+      "ml": 1,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "revision": 629768,
+      "printed_minimum_level": "None",
+      "wiki_type": "Long Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Rapier": {
+      "name": "Ember Rapier",
+      "url": "/page/Item:Ember_Rapier",
+      "ml": 1,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "revision": 672659,
+      "printed_minimum_level": "None",
+      "wiki_type": "Rapier",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Repeating Light Crossbow": {
+      "name": "Ember Repeating Light Crossbow",
+      "url": "/page/Item:Ember_Repeating_Light_Crossbow",
+      "ml": 1,
+      "type": "Repeating Light Crossbows",
+      "slot": "Weapon",
+      "revision": 666433,
+      "printed_minimum_level": "None",
+      "wiki_type": "Repeating Light Crossbow",
+      "weapon_group": "Ranged",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Shortbow": {
+      "name": "Ember Shortbow",
+      "url": "/page/Item:Ember_Shortbow",
+      "ml": 1,
+      "type": "Short Bows",
+      "slot": "Weapon",
+      "revision": 629772,
+      "printed_minimum_level": "None",
+      "wiki_type": "Short Bow",
+      "weapon_group": "Ranged",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Ember Sickle": {
+      "name": "Ember Sickle",
+      "url": "/page/Item:Ember_Sickle",
+      "ml": 1,
+      "type": "Sickles",
+      "slot": "Weapon",
+      "revision": 672919,
+      "printed_minimum_level": "None",
+      "wiki_type": "Sickle",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Masterwork",
+        "Fire Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Rusty Great Axe": {
+      "name": "Rusty Great Axe",
+      "url": "/page/Item:Rusty_Great_Axe",
+      "ml": 1,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "revision": 634414,
+      "wiki_type": "Great Axe",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Rusty Heavy Mace": {
+      "name": "Rusty Heavy Mace",
+      "url": "/page/Item:Rusty_Heavy_Mace",
+      "ml": 1,
+      "type": "Heavy Maces",
+      "slot": "Weapon",
+      "revision": 634415,
+      "printed_minimum_level": "None",
+      "wiki_type": "Heavy Mace",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Rusty Longsword": {
+      "name": "Rusty Longsword",
+      "url": "/page/Item:Rusty_Longsword",
+      "ml": 1,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "revision": 634416,
+      "printed_minimum_level": "None",
+      "wiki_type": "Long Sword",
+      "weapon_group": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Rusty Rapier": {
+      "name": "Rusty Rapier",
+      "url": "/page/Item:Rusty_Rapier",
+      "ml": 1,
+      "type": "Rapiers",
+      "slot": "Weapon",
+      "revision": 672698,
+      "printed_minimum_level": "None",
+      "wiki_type": "Rapier",
+      "weapon_group": "Piercing",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Moldy Light Crossbow": {
+      "name": "Moldy Light Crossbow",
+      "url": "/page/Item:Moldy_Light_Crossbow",
+      "ml": 1,
+      "type": "Light Crossbows",
+      "slot": "Weapon",
+      "revision": 666307,
+      "printed_minimum_level": "None",
+      "wiki_type": "Light Crossbow",
+      "weapon_group": "Ranged",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
+    },
+    "Moldy Quarterstaff": {
+      "name": "Moldy Quarterstaff",
+      "url": "/page/Item:Moldy_Quarterstaff",
+      "ml": 1,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "revision": 679762,
+      "printed_minimum_level": "None",
+      "wiki_type": "Quarterstaff",
+      "weapon_group": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      }
     }
   }
 }
