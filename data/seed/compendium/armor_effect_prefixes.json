@@ -8295,6 +8295,97 @@
         "Cacophony": "Occasionally deals massive sonic damage.",
         "Weapon Focus: Falchion": "While equipped, grants Weapon Focus: Slashing only for Falchions. +1 attack bonus while using Falchions."
       }
+    },
+    "Spinal Tap": {
+      "name": "Spinal Tap",
+      "url": "/page/Item:Spinal_Tap",
+      "ml": 7,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 700633,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Lesser Human Bane",
+        "Hemorrhaging",
+        "Puncturing",
+        "Wounding"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Puncturing": "Critical hits add 1d6 Constitution damage."
+      }
+    },
+    "Epic Spinal Tap": {
+      "name": "Epic Spinal Tap",
+      "url": "/page/Item:Epic_Spinal_Tap",
+      "ml": 26,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 700640,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Greater Human Bane",
+        "Greater Bleeding",
+        "Greater Puncturing",
+        "Greater Wounding"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Puncturing": "Critical hits deal 3d4 Constitution damage.",
+        "Greater Wounding": "On hit deals 3 Constitution damage. Creatures immune to critical hits are immune."
+      }
+    },
+    "Chimera's Fang": {
+      "name": "Chimera's Fang",
+      "url": "/page/Item:Chimera%27s_Fang",
+      "ml": 5,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "revision": 628973,
+      "wiki_type": "Bastard Sword",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2",
+        "Stunning +4",
+        "Maiming 2",
+        "Dragonshard Focus: Sentinel"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Maiming 2": "On a critical hit, an additional 2d8 damage.",
+        "Dragonshard Focus: Sentinel": "Additional benefits for bearers of the Dragonmark of Sentinel. Least: Exotic Weapon Proficiency: Bastard Sword. Lesser: Parrying I, +1 Insight to AC and Fortitude, Reflex and Will saves. Greater: +25% Insightful Fortification."
+      }
     }
   }
 }

@@ -192,6 +192,9 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Chimera's Fang": {"Maiming 2": ("Maiming", "Bool", 1), "Dragonshard Focus: Sentinel": ("Dragonshard Focus: Sentinel", "Bool", 1)},
+    "Epic Spinal Tap": {"Greater Puncturing": ("Greater Puncturing", "Bool", 1), "Greater Wounding": ("Greater Wounding", "Bool", 1)},
+    "Spinal Tap": {"Puncturing": ("Puncturing", "Bool", 1)},
     "Windlasher (level 24)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Windlasher (level 23)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},
     "Windlasher (level 14)": {"Weapon Focus: Falchion": ("Weapon Focus: Falchion", "Bool", 1)},

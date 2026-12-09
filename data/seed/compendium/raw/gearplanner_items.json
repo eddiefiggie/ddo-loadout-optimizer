@@ -9703,25 +9703,15 @@
         "affix_carrier_source": "partial:item:passive:c3b56866ad508ac4f28a390e551227e1ee8196140876bee6db8e8aa0ff069d0a"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dragonshard Focus: Sentinel",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Chimera's Fang",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:bfe7afd5ef9759840f7ae5797c16b5bca58e529dc97d881acf496746fed663fb"
+        "affix_carrier_source": "partial:category:item:passive:bfe7afd5ef9759840f7ae5797c16b5bca58e529dc97d881acf496746fed663fb",
+        "armor_effect_source": "fd913d6d9b291ec5bf8209daac9c861831453b5660a1f578944c7a622d5579b2"
     },
     {
         "affixes": [],
@@ -25251,24 +25241,14 @@
         "affix_carrier_source": "numeric:5328dab47abaa7ffbeeb42fa858daaa96faf45b32f3e11758f031dd0320ae32f"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Puncturing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Wounding",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Spinal Tap",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0ffee8ab3a4be68fa83cc9b30256e08cd2ca240bf17e077b94797bfac5bed9f4"
+        "affix_carrier_source": "partial:category:item:passive:0ffee8ab3a4be68fa83cc9b30256e08cd2ca240bf17e077b94797bfac5bed9f4",
+        "armor_effect_source": "e10e3c26ba1c5e2cbb34616000a817dad75cf34d87ca4f7ee4bc71ebcb2d9e09"
     },
     {
         "affixes": [],
@@ -78475,19 +78455,14 @@
         "affix_carrier_source": "numeric:8fd3a43ea6ed56d9ac8f5b15a35c0ed45817e43b3ecb79caaa8fc21c31706ce1"
     },
     {
-        "affixes": [
-            {
-                "name": "Puncturing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spinal Tap",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:2e23f47ae9bec7ed5b59c8ff60977cd8ce40c1204499a10cb6f178012f847761"
+        "affix_carrier_source": "partial:category:item:passive:2e23f47ae9bec7ed5b59c8ff60977cd8ce40c1204499a10cb6f178012f847761",
+        "armor_effect_source": "29808aa0df182ae79e2a4772209e0bc2f5ba5cb761c609bac175de10d4c43bfb"
     },
     {
         "affixes": [],
