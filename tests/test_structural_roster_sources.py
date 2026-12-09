@@ -1652,7 +1652,6 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 2178
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2496,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 174 and owners.keys() == records.keys()
+    assert len(records) == 214 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2511,7 +2510,10 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             effects.restore(dict(item, name="Other"), row, meta[name])
         with TestCase().assertRaises(ValueError):
             effects.restore(dict(item, affixes=[*restored]), row, meta[name])
-    assert count == 342
+    # Build .4 had 2,178 residual placements and 342 restored by this source.
+    # Each transfer between them must preserve their combined census.
+    assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
+    assert count == 412
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3320,3 +3322,218 @@ def test_elfcrafted_and_yeenoghu_keep_unverified_effects_in_residual():
         dict(name="Bloodrage", type="Bool", value=1), dict(name="Ram's Might", type="Bool", value=1)]
     with TestCase().assertRaises(ValueError):
         effects.restore(owners[name], dict(row, prefix=["Blood Rage", *row["prefix"][1:]]), HM.load()["records"][name])
+
+
+def test_starter_robe_receipts_preserve_literal_level_and_charged_spell_residual():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    assert "Apprentice's Robe" not in rows
+    for name, position in (("Alchemical Apprentice's Robe", 0), ("Disciple's Robe", 1)):
+        row = rows[name]
+        assert row["printed_minimum_level"] == "None" and row["ml"] == 1
+        assert row["positions"] == [[position, position], [2, 2]]
+        assert owners[name]["affixes"] == [dict(name="Mage Armor clicky", type="Bool", value=1)]
+        metadata = HM.load()["records"][name]
+        grants = effects.restore(owners[name], row, metadata)
+        assert grants[position] == dict(name="Concentration", type="Competence", value="1")
+        assert grants[2] == dict(name="Starter", type="Bool", value=1)
+        for changed in (dict(row, printed_minimum_level="1"), dict(row, positions=[[1-position, position], [2, 2]])):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(owners[name], changed, metadata)
+
+
+def test_weapon_menu_choices_stay_nested_and_wild_magic_stays_unverified():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, indices in (("Celestia, Brightest Star of Day", [2, 4, 5]),
+                          ("Nova, the Wild Star", [3, 5]), ("Waste, the Weak's End", [1, 2, 3])):
+        row = rows[name]
+        assert [i for i, _ in row["positions"]] == indices
+        assert len(effects.restore(owners[name], row, HM.load()["records"][name])) == 3
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, nested={}), HM.load()["records"][name])
+    assert owners["Nova, the Wild Star"]["affixes"] == [dict(name="Touched by Wild Magic", type="Bool", value=1)]
+
+
+def test_envenomed_craft_fixed_grants_pin_critical_damage_chance_and_dc():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    name = "Legendary Envenomed Craft"
+    row = effects.armor_effect_hosts()[name]
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    metadata = HM.load()["records"][name]
+    assert effects.restore(owner, row, metadata) == [
+        dict(name="Acid Intensity", type="Enhancement", value="24"),
+        dict(name="Spell Lore", type="Insight", value="5"),
+        dict(name="Rune Arm Focus", type="Insight", value="6")]
+    for changed in (dict(row, nested={}), dict(row, positions=[[2, 0], [3, 1], [5, 2]]),
+                    dict(row, tooltips={**row["tooltips"], "Acid Intensity +24%": "Acid critical chance."})):
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owner, changed, metadata)
+
+
+def test_rune_arm_equipped_effects_pin_alignment_and_item_charge_rate():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    records = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, label, unsupported in (
+        ("Animus", "Taint of Evil", "Lawful wearer loses a level."),
+        ("Chimera's Breath", "Diehard", "Always stabilizes, even after removal."),
+        ("Machination of Madness", "Rune Arm Charge Rate +30%", "30% Enhancement to all rune arms."),
+    ):
+        row = records[name]
+        assert row["positions"] == [[2, 0], [3, 1]]
+        assert row["required_feat"] == "Artificer Rune Arm Use"
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], label: unsupported}),
+                            HM.load()["records"][name])
+
+
+def test_rune_arm_procs_keep_their_printed_trigger_and_threshold():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    records = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, positions, label, unsupported in (
+        ("Glorious Obscenity", [4, 5], "Mind Turbulence", "Enemy loses 10 Concentration."),
+        ("Knives Eternal", [2, 5], "Spiked", "Triggers only on being hit in melee."),
+        ("Legendary Lucid Dreams", [4, 6], "Sovereign Nightmares", "Kills targets at exactly 5000 HP."),
+    ):
+        row = records[name]
+        assert [i for i, _ in row["positions"]] == positions
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], label: unsupported}),
+                            HM.load()["records"][name])
+
+
+def test_rune_arm_weapon_effects_and_enemy_debuff_scope():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    records = effects.armor_effect_hosts()
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    assert owners["Toven's Hammer"]["affixes"] == [dict(name="Missing Parts", type="Bool", value=1)]
+    for name, label, unsupported in (
+        ("Tira's Splendor", "Embodiment of Law", "Lawful wearer loses a level."),
+        ("Toven's Hammer", "Lightning Strike Weapons", "Always strikes on hit."),
+        ("The Unspeakable Maw", "Legendary Ash", "Reduces wearer spell power."),
+    ):
+        row = records[name]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={**row["tooltips"], label: unsupported}),
+                            HM.load()["records"][name])
+
+
+def test_giants_fist_impact_leaves_untyped_tactical_claims_in_residual():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for level in (26, 27, 28):
+        name = f"Giant's Fist (level {level})"
+        row = effects.armor_effect_hosts()[name]
+        assert row["positions"] == [[3, 2]]
+        assert [a["name"] for a in owners[name]["affixes"]] == ["Dazing", "Sundering"]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={"Impact": "Stacks with Improved Critical."}),
+                            HM.load()["records"][name])
+
+
+def test_ratkiller_base_grants_and_hammer_charges_stay_separate():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for level in (4, 8):
+        name = f"Ratkiller (legacy) (level {level})"
+        row = effects.armor_effect_hosts()[name]
+        assert row["positions"] == [[1, 0], [2, 1], [3, 2]]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, upgrades={}), HM.load()["records"][name])
+    assert owners["Legendary Hammer of Life"]["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
+
+
+def test_epic_ratkiller_stunning_upgrade_is_not_the_base_grant():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    name = "Epic Ratkiller (legacy) (level 20)"
+    row = effects.armor_effect_hosts()[name]
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    metadata = HM.load()["records"][name]
+    assert effects.restore(owner, row, metadata) == [dict(name="Stunning", type="Enhancement", value="8")]
+    assert "Stunning +8 to +10" in row["upgrades"]["Tier 2"]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owner, dict(row, prefix=[*row["prefix"][:2], "Stunning +10"]), metadata)
+
+
+def test_leaden_clouds_lore_rank_and_banhammer_construct_scope():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    rows = effects.armor_effect_hosts()
+    for level, rank, percent in ((13, "5", 15), (25, "6", 16)):
+        name = f"Hammer of the Leaden Clouds (level {level})"
+        row = rows[name]
+        assert row["tooltips"][row["prefix"][2]].startswith(f"{percent}% Equipment")
+        assert effects.restore(owners[name], row, HM.load()["records"][name])[1] == dict(
+            name="Sonic Lore", type="Equipment", value=rank)
+    name = "The Banhammer"
+    row = rows[name]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(row, positions=[[2, 0], [5, 1]]), HM.load()["records"][name])
+
+
+def test_wicked_pull_uses_printed_sirocco_and_scrag_requires_chaotic_wielder():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    rows = effects.armor_effect_hosts()
+    for name, dc in (("The Wicked Pull", 50), ("Legendary The Wicked Pull", 122)):
+        row = rows[name]
+        assert row["prefix"][2] == f"Sirocco +{dc}"
+        assert effects.restore(owners[name], row, HM.load()["records"][name])[0] == dict(name="Sirocco", type="Bool", value=1)
+    name = "Dampened Greatclub of the Scrag"
+    assert rows[name]["required_trait"] == "Chaotic"
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(rows[name], required_trait="None"), HM.load()["records"][name])
+
+
+def test_morningstar_smiting_threshold_and_unproven_clicky():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    assert owners["Epic Morningstar of the Heretic"]["affixes"] == [dict(name="Unholy Blight clicky", type="Bool", value=1)]
+    name = "Legendary Suncrusher"
+    row = effects.armor_effect_hosts()[name]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(row, tooltips={"Sovereign Smiting": "Slays at exactly 3000 HP."}),
+                        HM.load()["records"][name])
+
+
+def test_morningstar_receipts_bind_roaring_smiting_and_vacuum():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, index, effect, unsupported in (
+        ("Shrieking Star", 2, "Roaring", "On hit, shakes for six seconds."),
+        ("Suncrusher", 4, "Smiting", "Slays constructs at exactly 1000 HP."),
+        ("The Butcher's Mouth", 1, "Legendary Vacuum", "Applies five stacks."),
+    ):
+        row = effects.armor_effect_hosts()[name]
+        assert row["positions"] == [[index, 0]] and row["prefix"][index] == effect
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(row, tooltips={effect: unsupported}), HM.load()["records"][name])
+
+
+def test_wraith_mace_force_keeps_ghost_touch_in_residual():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    name = "Mace of the Wraith"
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    row = effects.armor_effect_hosts()[name]
+    assert owner["affixes"] == [dict(name="Ghost Touch", type="Bool", value=1)]
+    assert row["positions"] == [[2, 1]]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owner, dict(row, positions=[[1, 1]]), HM.load()["records"][name])

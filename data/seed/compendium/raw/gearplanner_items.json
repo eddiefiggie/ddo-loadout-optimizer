@@ -881,17 +881,7 @@
     {
         "affixes": [
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
                 "name": "Mage Armor clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Starter",
                 "type": "Bool",
                 "value": 1
             }
@@ -899,7 +889,9 @@
         "name": "Alchemical Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236"
+        "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "05fcf5ff72fcfd70cf622f14ec02204c640748447249b5a7bdb8b71fda09fa24"
     },
     {
         "affixes": [],
@@ -1659,23 +1651,14 @@
         "affix_carrier_source": "numeric:d5606c06c1b4d538ba1706c81dea8959da7509d63afe47e94d12cd77561393e0"
     },
     {
-        "affixes": [
-            {
-                "name": "Banishing Weapons",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Animus",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c58b268401f625e2c091d0513c9b6ea87d779b405cc7350fca13d08e1a6ecb51",
-        "rune_arm_essence_source": "3d5044a631e5ef338c5e778cb6f6cb841e6d8319072e942b871471fa9a456df9"
+        "rune_arm_essence_source": "3d5044a631e5ef338c5e778cb6f6cb841e6d8319072e942b871471fa9a456df9",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "4ae7c28b1577008265db19fd84dba520a13322fca28fb26c4446eb590d2f441a"
     },
     {
         "affixes": [],
@@ -8973,29 +8956,14 @@
         "affix_carrier_source": "numeric:7301ae885009019de44845e2b63047a2429a32150574941bf41a0a46525619f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Radiance (enchantment)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery Detonation",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Attuned to Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Celestia, Brightest Star of Day",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e044f499a658ffc5f6dbc75fc108a53f9e8459d4f1b1787b7f37f967fd27fcf5"
+        "affix_carrier_source": "partial:category:0:0:e044f499a658ffc5f6dbc75fc108a53f9e8459d4f1b1787b7f37f967fd27fcf5",
+        "armor_effect_source": "ac405669f2097fe5db85a453bd6cde81e7eff4b0d5af27466336d24ff62609b1"
     },
     {
         "affixes": [],
@@ -9730,18 +9698,7 @@
         "affix_carrier_source": "numeric:13b2cac3282bc612146e104c4b795741faeb2bdcbf6d0445055e82c38601b004"
     },
     {
-        "affixes": [
-            {
-                "name": "Proficiency: Bastard Sword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra"
         ],
@@ -9750,7 +9707,9 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:610d56b437091026c883e7df787a78e00558a286ff2b75fae68325a8cb6a49b1",
-        "rune_arm_essence_source": "755d532b3bba07c71b1500171d528f27683d6708bc0b763540f88a41561527d8"
+        "rune_arm_essence_source": "755d532b3bba07c71b1500171d528f27683d6708bc0b763540f88a41561527d8",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "f5942dac5b024c712bebfbd80c6dda8ab55315831341ada62e3c759f4355130d"
     },
     {
         "affixes": [
@@ -13395,24 +13354,14 @@
         "affix_carrier_source": "numeric:86c0137abd720940cb9d1860514aadc2b6ab90cdee0055eab66153b981ff6b7d"
     },
     {
-        "affixes": [
-            {
-                "name": "True Chaos",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dampened Greatclub of the Scrag",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:796b714c2946b694344b303c7baafc27c77f01da9075afb73af6b615b4690b61"
+        "affix_carrier_source": "partial:item:passive:796b714c2946b694344b303c7baafc27c77f01da9075afb73af6b615b4690b61",
+        "armor_effect_source": "7ffbd271171a523b3088740e488ed679f52315eeba547cdebb5bbc82092b3904"
     },
     {
         "affixes": [],
@@ -15871,22 +15820,14 @@
                 "name": "Mage Armor clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Disciple's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0368fff7e187884eec2d66a9e02b35e13aa76662698c143a592e3475d462751e"
+        "url_source": "wiki_receipt_path:0368fff7e187884eec2d66a9e02b35e13aa76662698c143a592e3475d462751e",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "45a3049201f7697e7bbd078634166984407080e9dd423dc0955d60f4e32d8aa0"
     },
     {
         "affixes": [
@@ -23506,11 +23447,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy Blight clicky",
                 "type": "Bool",
                 "value": 1
@@ -23522,7 +23458,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6c09c990336d11fdff8b1abbbfe8bdfcf79b48af314a765aeb3208535f32555d"
+        "affix_carrier_source": "partial:category:0:0:6c09c990336d11fdff8b1abbbfe8bdfcf79b48af314a765aeb3208535f32555d",
+        "armor_effect_source": "cd3250bc8caf8219a9e05301aabaf10598809e2c2bdcdac06b5d1f3f1ec916e6"
     },
     {
         "affixes": [],
@@ -23991,32 +23928,22 @@
         "armor_effect_source": "4d836ac0e967851e955c0cbca8bc28e3deb357fd863685774b51e092c6928240"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ratkiller (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:3442281213dcc663ab6bb3ac473fbc24760b93dd6f7617a9fa8829e0282f88be"
+        "affix_carrier_source": "partial:item:passive:3442281213dcc663ab6bb3ac473fbc24760b93dd6f7617a9fa8829e0282f88be",
+        "armor_effect_source": "e1329b9605718a82a8b06e785ce3428f186eae336d5e35d2eb79a2c8bf06672f"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ratkiller (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:7367eee56afab01875e2e9af8406f69bbab2f3aa262f22f52da0582b91ace8b3"
+        "affix_carrier_source": "partial:item:passive:7367eee56afab01875e2e9af8406f69bbab2f3aa262f22f52da0582b91ace8b3",
+        "armor_effect_source": "c3fcdcef9ae2d6f94e153096b1f6dca12fab039c0c1edfdd0fa3e83eae173057"
     },
     {
         "affixes": [],
@@ -30644,11 +30571,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 26)",
@@ -30657,7 +30579,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d469bf424ed9aa88fce5b8fc540ebd0aee5b0be24c660fbafcc21a9663af5536",
-        "affix_carrier_source": "partial:category:0:0:0c6d83ad2e8748db052f428b00b0fc9e2b3b7599855f17053e88eaa748fdfda6"
+        "affix_carrier_source": "partial:category:0:0:0c6d83ad2e8748db052f428b00b0fc9e2b3b7599855f17053e88eaa748fdfda6",
+        "armor_effect_source": "41812c6f74fdf80b2ea6499f50b523efb0632e15e900a0b7d2d86fa03e67698a"
     },
     {
         "affixes": [
@@ -30670,11 +30593,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 27)",
@@ -30683,7 +30601,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c02aeec8cddd7ecf65491db0b9aa9f26378a473172034035c912baf0fe6e24c4",
-        "affix_carrier_source": "partial:category:0:0:0915f5796e3af601a0e5e8791e7b9e4ccf8bd1028b87af746b9cbb072e9c74f2"
+        "affix_carrier_source": "partial:category:0:0:0915f5796e3af601a0e5e8791e7b9e4ccf8bd1028b87af746b9cbb072e9c74f2",
+        "armor_effect_source": "e203c24429eb8d403d16fef48a02ed5e153cd97d2578e3d8d28f0dd951adc475"
     },
     {
         "affixes": [
@@ -30696,11 +30615,6 @@
                 "name": "Sundering",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Giant's Fist (level 28)",
@@ -30709,7 +30623,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:43df34b73626a12dcc461cf9d3f4ad1395a97a35ee24f5a75fc264f487aa79e2",
-        "affix_carrier_source": "partial:category:0:0:ad322ff03867e358ad26f1b2a4dd544cf39d2eae1b47faf71c71156feaf3bc34"
+        "affix_carrier_source": "partial:category:0:0:ad322ff03867e358ad26f1b2a4dd544cf39d2eae1b47faf71c71156feaf3bc34",
+        "armor_effect_source": "874548ef85fc4548588e774b492135791c5146430a22e3b592499b3ef1fc958d"
     },
     {
         "affixes": [],
@@ -31379,24 +31294,15 @@
         "armor_effect_source": "7b38812a1d7596fdc9392199ecafd3bc2f0f0f54f017dc9b517b87f36f1161e6"
     },
     {
-        "affixes": [
-            {
-                "name": "Mind Turbulence",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Taint of Chaos",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Glorious Obscenity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d31ec4e2854b9502300c7c633724e6aeed70c1c173d517ef967567c898ff9fc2",
-        "rune_arm_essence_source": "22d61a0e4c8b9ce55e32fa5e845bff77f297b9c7b479b818e3c9d3e807f4abab"
+        "rune_arm_essence_source": "22d61a0e4c8b9ce55e32fa5e845bff77f297b9c7b479b818e3c9d3e807f4abab",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "25cc48300787edf73987d6f7fdce2219425e6ca6a41f2ff7acac29535bb90c3d"
     },
     {
         "affixes": [
@@ -34029,29 +33935,14 @@
         "armor_effect_source": "71ce2f540027b633b1871c070bc1547c9e8d4a7202d8766043a6a76ec8f8ed01"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Thundering",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:464e84a90b85648d681274bf3309f3ad90893e833efbf61dbfda563da366f751"
+        "affix_carrier_source": "partial:item:passive:464e84a90b85648d681274bf3309f3ad90893e833efbf61dbfda563da366f751",
+        "armor_effect_source": "f143eebc0ceaccfb71c6d58568631a6caf6486ac2f713499d73db522dadd8b2a"
     },
     {
         "affixes": [],
@@ -34079,28 +33970,13 @@
         "affix_carrier_source": "lore:61fdfad03b6d157ce3cacc7027c4a38d1da46cb40c435f3db6e77b4053e3ce85"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Wailing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of the Leaden Clouds (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:8a0219ecc21408ca30d0a836b76bd40cc11c5b67e9697492478b115313011d01"
+        "affix_carrier_source": "partial:item:passive:8a0219ecc21408ca30d0a836b76bd40cc11c5b67e9697492478b115313011d01",
+        "armor_effect_source": "a7200b57cd7bbeeb4daeba1cd28362538d5f072dde894a7e98b49dc82dac35c4"
     },
     {
         "affixes": [],
@@ -37432,25 +37308,15 @@
         "affix_carrier_source": "numeric:a44c5e2037f9a93faa4f425da2b730f8dd05e61368a6af6f1d5e84672071b5b4"
     },
     {
-        "affixes": [
-            {
-                "name": "Spike Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Spiked",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Knives Eternal",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
         "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:passive:94952200135442b7fc766813625a86512d90f481379f2e605298bfa6dc799213"
+        "affix_carrier_source": "partial:item:passive:94952200135442b7fc766813625a86512d90f481379f2e605298bfa6dc799213",
+        "armor_effect_source": "18e402b73f544f627224a2d07a7ed0ae0f7d6e023b47329fd63b9c83a175c260"
     },
     {
         "affixes": [
@@ -37934,24 +37800,14 @@
         "light_prefix_source": "07f61cf66f425e3168332cc780c5d10981531ec83c35a7530500fc87824f3495"
     },
     {
-        "affixes": [
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lights Out",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lamplighter",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7d175ea02535c50cafa111a235df8be5f01dfb420b871d7fccd2d17bcd2ad0bc"
+        "affix_carrier_source": "partial:category:item:passive:7d175ea02535c50cafa111a235df8be5f01dfb420b871d7fccd2d17bcd2ad0bc",
+        "armor_effect_source": "e6c57e189727ebe21b2ceb6a2df1ffbbe6aca79c81def17b332c005bf770fa20"
     },
     {
         "affixes": [
@@ -45549,30 +45405,16 @@
         "affix_carrier_source": "numeric:1676a6c24598093a94976fee84f5ab5545866c4191dc9684d64a8f2722321f66"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Rune Arm Focus",
-                "type": "Insight",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3610988e8f6de71662829566c07877b0ffa884c0189ff0665338ca152e43d469",
-        "runearm_prefix_source": "8b67f3f019b2defd0d02f6e9c22a34188a1e1f4d25f812245001cffa693aac61"
+        "runearm_prefix_source": "8b67f3f019b2defd0d02f6e9c22a34188a1e1f4d25f812245001cffa693aac61",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a6902d977e233bb0f71a330847b2adb2f133a6c94d43edb5a2524f504c5c7a57"
     },
     {
         "affixes": [],
@@ -48748,11 +48590,6 @@
                 "name": "Heal, Mass clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Hammer of Life",
@@ -48761,7 +48598,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "fc3a546d6329832061b42d74083c81b7d9114e3ac9b682850f7406675f81a2a5"
+        "occurrence_source": "fc3a546d6329832061b42d74083c81b7d9114e3ac9b682850f7406675f81a2a5",
+        "armor_effect_source": "e70a441455ff541f8b6f3c279896cea5b7311461a29060f28619f320db5950a7"
     },
     {
         "affixes": [],
@@ -50804,24 +50642,14 @@
         "affix_carrier_source": "numeric:85ff3428793e2e07921a6bcb0590dace6611869760c49483c32a5083f596146e"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Mind Drain",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Lucid Dreams",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:efa9b87d18093fda5bdffdf634c3e639429e5bd3651abd76cc3505331ba4cb5c"
+        "affix_carrier_source": "partial:lines:efa9b87d18093fda5bdffdf634c3e639429e5bd3651abd76cc3505331ba4cb5c",
+        "armor_effect_source": "1ce7bb46020f2a24f6ad0fc4cfc267e4c91f68bb73ea9b85dfc6f1f36833410e"
     },
     {
         "affixes": [
@@ -56551,20 +56379,15 @@
         "affix_carrier_source": "numeric:ac911b67a2cd6de482bca9fe3f74e1390af48e7db287d7039646f003419d87f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Smiting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Suncrusher",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d2d301f5033982c8f6c87570c1595d032f66d1fa5b0b0a662b50bff5fece486e",
-        "affix_carrier_source": "partial:category:item:passive:d52ae8388033f1cd77ac8305836b9bf59f67aa9cade6152b989cabd199b26f79"
+        "affix_carrier_source": "partial:category:item:passive:d52ae8388033f1cd77ac8305836b9bf59f67aa9cade6152b989cabd199b26f79",
+        "armor_effect_source": "9ee60e6484d93186ac7a2f18bd4b012f39aa7896671d771fbc3810a3dbfb6d4b"
     },
     {
         "affixes": [
@@ -57456,25 +57279,15 @@
         "light_prefix_source": "534b377c43de357d42938ee190b5be5a2d390025f721f2ffd3fa37f20ae413dd"
     },
     {
-        "affixes": [
-            {
-                "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Greatclub",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary The Wicked Pull",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:ea9d75434a16521d9da3005455591d422311598433c5cc728c2f4ad542622f94"
+        "affix_carrier_source": "partial:item:passive:ea9d75434a16521d9da3005455591d422311598433c5cc728c2f4ad542622f94",
+        "armor_effect_source": "6e5b7e1a8082a44f0b8385be651bb655937926666c50e0ac59b17f2652b1e282"
     },
     {
         "affixes": [],
@@ -60890,29 +60703,19 @@
         "affix_carrier_source": "numeric:01304a8f40af079e4f3b4ceaf414a7c828d23d607e91accd43b710a186103b84"
     },
     {
-        "affixes": [
-            {
-                "name": "Smiting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Mace of Smiting",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:43b45f4aca8006af04497a25743455724593c3edd6130bfa7e660cd630e858ff",
-        "affix_carrier_source": "partial:item:first:e44bed71348c1f56edc6e5493c328fd5632aa72abbdaca7048ff5393635d6375"
+        "affix_carrier_source": "partial:item:first:e44bed71348c1f56edc6e5493c328fd5632aa72abbdaca7048ff5393635d6375",
+        "armor_effect_source": "fdaf3796047c48acbc11523d63e91ddf2a7162e560a30cba5878a80e16d0b546"
     },
     {
         "affixes": [
             {
                 "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force",
                 "type": "Bool",
                 "value": 1
             }
@@ -60922,28 +60725,19 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a710f4666873a2c2862f732ba101e5f87acfb33f3e54c2c5c8cc4515a46580f4",
-        "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8"
+        "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8",
+        "armor_effect_source": "13c47233962c40f98feb72ba5d8dbbc20a31eac6bb5f08bfb312416fd308c0c7"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Chaos",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Machination of Madness",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aedae8b23cde4f57d0b59801caa93b7a33e8d8f3ffe1558cf50d6355e3666a34",
         "pack_source": "wiki_access:0cc13854a405dd1cc226df2654fc37ea828da4adbc5bd3c7b24d70cc24c39c0b",
-        "affix_carrier_source": "partial:item:passive:96e0b451ba61257e9af99911474c759b1db9439ab606cab1262049ce481963d9"
+        "affix_carrier_source": "partial:item:passive:96e0b451ba61257e9af99911474c759b1db9439ab606cab1262049ce481963d9",
+        "armor_effect_source": "bccb2d3f81d2c77a6369a0562ccc07bcff18e50b565207d8042ad85ec6b5f2f0"
     },
     {
         "affixes": [
@@ -65779,16 +65573,6 @@
                 "name": "Touched by Wild Magic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Steam",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Nova, the Wild Star",
@@ -65798,7 +65582,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3701019485324269c1e8631463a4b6779ce9a15c4252bdba31152a8f5a54aaa0",
-        "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8"
+        "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8",
+        "armor_effect_source": "459a78365921750cafbba81c8c9348b909f919359d3d01c28c54471a4d27541f"
     },
     {
         "affixes": [
@@ -69661,78 +69446,40 @@
         "affix_carrier_source": "numeric:ac37329eb5fda01181b329f6e836532f30dfbe94f80bd8afc06f28602bed94a6"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:4ffc414f91dc1050f28edc4b8a7f6481c2c37cd78a323f17e228be1ed702d01e"
+        "affix_carrier_source": "partial:item:passive:4ffc414f91dc1050f28edc4b8a7f6481c2c37cd78a323f17e228be1ed702d01e",
+        "armor_effect_source": "8e46630a5af32fd691a3c7cb632c36172bf39f8cb47f14f8b427aba73295b700"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:3b4d0ae7aed4a15cf8e5fbc40adc6d82f4e843a0220474b10df3f16c782e6df5"
+        "affix_carrier_source": "partial:item:passive:3b4d0ae7aed4a15cf8e5fbc40adc6d82f4e843a0220474b10df3f16c782e6df5",
+        "armor_effect_source": "1c0a865f4de70de2665ba349e87508d2eb816cb990736a3b6d1429ae86d2ba9f"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Lesser Animal Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "a46c450765840ed5379217e7748f5be73dadb8f450e03d733f698a40f7b73969"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ratkiller (legacy) (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "e4f90e370e2d294e7d6b9d5e0fdc5520aaefb49e649faba845c86d48a7280305"
     },
     {
         "affixes": [],
@@ -76346,20 +76093,15 @@
         "affix_carrier_source": "numeric:623ee5e41c1a44d2611750b00740e2a6d55b506271bbb23a74229901c19f9173"
     },
     {
-        "affixes": [
-            {
-                "name": "Roaring",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shrieking Star",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8dd04c7bcf5501e3e7b80588325e35c364f02bc15149cde07fccf3ff1ba77ee5",
-        "affix_carrier_source": "partial:category:item:passive:9b93676581695743adb31baa62140810addb9ff3a367d11f5f4fed31cd79d6fd"
+        "affix_carrier_source": "partial:category:item:passive:9b93676581695743adb31baa62140810addb9ff3a367d11f5f4fed31cd79d6fd",
+        "armor_effect_source": "6ffbde9642f5820c0e512f94f2bd99347eb01cf54ba4570d4eb979989d67fec8"
     },
     {
         "affixes": [],
@@ -80415,20 +80157,15 @@
         "url_source": "wiki_receipt_path:bbce2f6c984437b49a17cb4a0a5128077f5768541f98c238abd8fbb4f39fd522"
     },
     {
-        "affixes": [
-            {
-                "name": "Smiting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Suncrusher",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:af6a62542dd645fd70f580c48980b6ece08cbb1eb6807038afeddac533445f49",
-        "affix_carrier_source": "partial:category:item:passive:68f34101259ade6f508f766742586ee2ad30502f5dffd8466b58f8c8ca2bb1a9"
+        "affix_carrier_source": "partial:category:item:passive:68f34101259ade6f508f766742586ee2ad30502f5dffd8466b58f8c8ca2bb1a9",
+        "armor_effect_source": "ab21bc29f30abd6546fa088574e1e6c10826e94133bea165c720bfc260147fe8"
     },
     {
         "affixes": [
@@ -82357,24 +82094,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Smiting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Anchoring",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Banhammer",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:ae23702c8b8a5c643dd41fdf1d4270d74a789a61b489cc36c74516d5b4f0a840"
+        "affix_carrier_source": "partial:item:first:ae23702c8b8a5c643dd41fdf1d4270d74a789a61b489cc36c74516d5b4f0a840",
+        "armor_effect_source": "850fa84cf9724a8284589d0f976519433fa2ca4a8a95a8ccab0980575f3d75e9"
     },
     {
         "affixes": [
@@ -82605,36 +82332,26 @@
         "affix_carrier_source": "partial:lines:dfa1481c2a961f423775555ef28faac149a2c52a16443fd0ad53d2228f6cbc55"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Butcher's Mouth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:aa11b08f6aa16bf79c3844355605326621de4d6cab823cff13cb9c48775702c0"
+        "affix_carrier_source": "partial:category:0:0:aa11b08f6aa16bf79c3844355605326621de4d6cab823cff13cb9c48775702c0",
+        "armor_effect_source": "e2865c5dc3e3d0bba2d0bd346fe47bd8d64f494a21e0a883916d796fb81df320"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Butcher's Teeth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:8ba5d443158278c26db9e030c4456a4fa2ef2faa899949b8f9e1a3202888fa7b"
+        "affix_carrier_source": "partial:item:first:8ba5d443158278c26db9e030c4456a4fa2ef2faa899949b8f9e1a3202888fa7b",
+        "armor_effect_source": "2b88087dacea7d6cf0bf9a60c7ea41f158c48db263a1ddd284918859bc3c6df4"
     },
     {
         "affixes": [
@@ -84819,25 +84536,15 @@
         "affix_carrier_source": "partial:item:passive:14bc4f88478b58f01edf9ae349de2fca51f4ad1e689960dcc0cd2a9f713236d5"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Legendary Ash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Unspeakable Maw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4e2abfb43b0a940c4cb5244ccb29aafe8312b7ea13e11ba877306171394374e3",
-        "affix_carrier_source": "partial:lines:48e11b6f71f2b66b1acdd954792759b28acee65010fb0c7e91600ff5e87b1840"
+        "affix_carrier_source": "partial:lines:48e11b6f71f2b66b1acdd954792759b28acee65010fb0c7e91600ff5e87b1840",
+        "armor_effect_source": "3f66fad657d8993c4cc08a3eb0c4a4770b650fafd9153aa719df3052fb739c27"
     },
     {
         "affixes": [
@@ -84895,25 +84602,15 @@
         "affix_carrier_source": "numeric:5f97d0e414076af5c38453d0eafa6f0ebfce4b4a49d266c0dcbe17e819bf0ed6"
     },
     {
-        "affixes": [
-            {
-                "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Greatclub",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Wicked Pull",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:0a3d8a4d600b1394d150ee378d1e0117dede8dc75d5e80f2680d1ff5676f862e"
+        "affix_carrier_source": "partial:item:passive:0a3d8a4d600b1394d150ee378d1e0117dede8dc75d5e80f2680d1ff5676f862e",
+        "armor_effect_source": "93cbf5dfc1c78f230928a9940ae5860a79b67fa6a51d45f306e4d9bcfd76b202"
     },
     {
         "affixes": [],
@@ -86031,23 +85728,14 @@
         "affix_carrier_source": "numeric:e72939f6e1512c9032e5465e1628f66706f141bf2da9bd3c4412192816323382"
     },
     {
-        "affixes": [
-            {
-                "name": "Tira's Splendor",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Embodiment of Law",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tira's Splendor",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8631ea43a28111ed250696be940ffb9a6ab59c66659df6f75ab42b976a569ef0",
-        "rune_arm_essence_source": "c5a2ac74d9bc9dfb8ac8b4523d09d0f8d2ec1845324ed8edefad72548bfd826b"
+        "rune_arm_essence_source": "c5a2ac74d9bc9dfb8ac8b4523d09d0f8d2ec1845324ed8edefad72548bfd826b",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "6fe62cfcc0e91456638a0a4e1574635dc54eb859181f619c1c0246a02382157b"
     },
     {
         "affixes": [],
@@ -86374,11 +86062,6 @@
     {
         "affixes": [
             {
-                "name": "Lightning Strike Weapons",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Missing Parts",
                 "type": "Bool",
                 "value": 1
@@ -86389,7 +86072,9 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29",
-        "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34"
+        "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "decfc070bccc54b1ad6cc58f44037c5a2e08a5bb7a2e8270cb2a4927e8428c67"
     },
     {
         "affixes": [],
@@ -88385,30 +88070,15 @@
         "affix_carrier_source": "numeric:417d603d11da60854a9c52bedc2db5a21013d0c742450f6bc3732dddc97b910b"
     },
     {
-        "affixes": [
-            {
-                "name": "Grip of Venom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Venomscale",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Waste, the Weak's End",
         "quest_source": "wiki",
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7365877245ff75ca9a7272d3eacfcdffdb4dbde3fefb5b4cf8b57ef235257df8",
-        "affix_carrier_source": "partial:item:passive:584fbe4b6d46374a80fde9d64cfff4c3dd63f816e2d732e64f54514eb31fbf1b"
+        "affix_carrier_source": "partial:item:passive:584fbe4b6d46374a80fde9d64cfff4c3dd63f816e2d732e64f54514eb31fbf1b",
+        "armor_effect_source": "f4eb6bb5648ebc374bfac374f9b04ec29e6fcf25f481c64f04fa3fe9529b136b"
     },
     {
         "affixes": [],

@@ -192,6 +192,116 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Mace of Smiting": {"Smiting": ("Smiting", "Bool", 1)},
+    "Mace of the Wraith": {"Force": ("Force", "Bool", 1)},
+    "The Butcher's Teeth": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},
+    "Shrieking Star": {"Roaring": ("Roaring", "Bool", 1)},
+    "Suncrusher": {"Smiting": ("Smiting", "Bool", 1)},
+    "The Butcher's Mouth": {"Legendary Vacuum": ("Legendary Vacuum", "Bool", 1)},
+    "Epic Morningstar of the Heretic": {"Improved Quelling Strikes": ("Improved Quelling Strikes", "Bool", 1)},
+    "Lamplighter": {
+        "Flaming Blast 6": ("Flaming Blast", "Bool", 1),
+        "Lights Out": ("Lights Out", "Bool", 1),
+    },
+    "Legendary Suncrusher": {"Sovereign Smiting": ("Sovereign Smiting", "Bool", 1)},
+    "The Wicked Pull": {
+        "Sirocco +50": ("Sirocco", "Bool", 1),
+        "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
+    },
+    "Legendary The Wicked Pull": {
+        "Sirocco +122": ("Sirocco", "Bool", 1),
+        "Proficiency: Greatclub": ("Proficiency: Greatclub", "Bool", 1),
+    },
+    "Dampened Greatclub of the Scrag": {
+        "True Chaos": ("True Chaos", "Bool", 1),
+        "Regeneration": ("Regeneration", "Bool", 1),
+    },
+    "Hammer of the Leaden Clouds (level 13)": {
+        "+5 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+5"),
+        "Sonic Lore V": LEADEN_CLOUDS_GRANTS["Sonic Lore V"],
+        "Thundering": LEADEN_CLOUDS_GRANTS["Thundering"],
+    },
+    "Hammer of the Leaden Clouds (level 25)": {
+        "+7 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+7"),
+        "Sonic Lore VI": ("Sonic Lore", "Equipment", "6"),
+        "Wailing": ("Wailing", "Bool", 1),
+    },
+    "The Banhammer": {
+        "Improved Smiting": ("Improved Smiting", "Bool", 1),
+        "Anchoring": ("Anchoring", "Bool", 1),
+    },
+    "Ratkiller (legacy) (level 12)": {"Stunning +6": ("Stunning", "Enhancement", "6")},
+    "Ratkiller (legacy) (level 16)": {"Stunning +8": ("Stunning", "Enhancement", "8")},
+    "Epic Ratkiller (legacy) (level 20)": {"Stunning +8": ("Stunning", "Enhancement", "8")},
+    "Epic Ratkiller (legacy) (level 24)": {"Stunning +12": ("Stunning", "Enhancement", "12")},
+    "Ratkiller (legacy) (level 4)": {
+        "+1 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+1"),
+        "Stunning +2": ("Stunning", "Enhancement", "2"),
+        "Lesser Animal Bane": ("Lesser Animal Bane", "Bool", 1),
+    },
+    "Ratkiller (legacy) (level 8)": {
+        "+2 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+2"),
+        "Stunning +4": ("Stunning", "Enhancement", "4"),
+        "Animal Bane": ("Animal Bane", "Bool", 1),
+    },
+    "Legendary Hammer of Life": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+    },
+    "Giant's Fist (level 26)": {"Impact": ("Impact", "Bool", 1)},
+    "Giant's Fist (level 27)": {"Impact": ("Impact", "Bool", 1)},
+    "Giant's Fist (level 28)": {"Impact": ("Impact", "Bool", 1)},
+    "Tira's Splendor": {
+        "Tira's Splendor": ("Tira's Splendor", "Bool", 1),
+        "Embodiment of Law": ("Embodiment of Law", "Bool", 1),
+    },
+    "Toven's Hammer": {"Lightning Strike Weapons": ("Lightning Strike Weapons", "Bool", 1)},
+    "The Unspeakable Maw": {
+        "Rune Arm Charge Rate +30%": ("Rune Arm Charge Rate", "Enhancement", "30"),
+        "Legendary Ash": ("Legendary Ash", "Bool", 1),
+    },
+    "Glorious Obscenity": {
+        "Mind Turbulence": ("Mind Turbulence", "Bool", 1),
+        "Taint of Chaos": ("Taint of Chaos", "Bool", 1),
+    },
+    "Knives Eternal": {
+        "Spike Guard": ("Spike Guard", "Bool", 1),
+        "Spiked": ("Spiked", "Bool", 1),
+    },
+    "Legendary Lucid Dreams": {
+        "Sovereign Nightmares": ("Sovereign Nightmares", "Bool", 1),
+        "Mind Drain": ("Mind Drain", "Bool", 1),
+    },
+    "Animus": {
+        "Banishing Weapons": ("Banishing Weapons", "Bool", 1),
+        "Taint of Evil": ("Taint of Evil", "Bool", 1),
+    },
+    "Chimera's Breath": {
+        "Proficiency: Bastard Sword": ("Proficiency: Bastard Sword", "Bool", 1),
+        "Diehard": ("Diehard", "Bool", 1),
+    },
+    "Machination of Madness": {
+        "Taint of Chaos": ("Taint of Chaos", "Bool", 1),
+        "Rune Arm Charge Rate +30%": ("Rune Arm Charge Rate", "Enhancement", "30"),
+    },
+    "Legendary Envenomed Craft": {
+        "Acid Intensity +24%": ("Acid Intensity", "Enhancement", "24"),
+        "Insightful Spell Lore V": ("Spell Lore", "Insight", "5"),
+        "Insightful Rune Arm Focus +6": ("Rune Arm Focus", "Insight", "6"),
+    },
+    "Celestia, Brightest Star of Day": {
+        "Radiance": ("Radiance (enchantment)", "Bool", 1),
+        "Fiery Detonation": ("Fiery Detonation", "Bool", 1),
+        "Attuned to Heroism": ("Attuned to Heroism", "Bool", 1),
+    },
+    "Nova, the Wild Star": {
+        "Legendary Steam": ("Legendary Steam", "Bool", 1),
+        "Returning": ("Returning", "Bool", 1),
+    },
+    "Waste, the Weak's End": {
+        "Grip of Venom": ("Grip of Venom", "Bool", 1),
+        "Venomscale": ("Venomscale", "Bool", 1),
+        "Legendary Paralysis": ("Legendary Paralysis", "Bool", 1),
+    },
     "Staff of the Summer Solstice": {
         "Titania's Warmth": ("Titania's Warmth", "Bool", 1),
         "Purifying Flame Lore +22%": ("Purifying Flame Lore", "Equipment", "22"),
@@ -348,6 +458,8 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] == "Seeker Tap of Spellsight":
             grants = [SEEKER_TAP_GRANTS[label]]
+        elif row["name"] in ("Alchemical Apprentice's Robe", "Disciple's Robe") and label == "Concentration +1":
+            grants = [("Concentration", "Competence", "1")]
         elif row["name"] in SCOPED_ITEM_GRANTS:
             grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in FORGES_FLAME_VARIANTS:
