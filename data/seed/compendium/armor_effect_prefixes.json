@@ -9765,6 +9765,253 @@
         "Dodge +4%": "+4% Enhancement to Dodge.",
         "DR 5/Good": "Reduces physical damage by 5 except from Good attacks."
       }
+    },
+    "Epic Cloak of Night (level 24)": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 24,
+      "name": "Epic Cloak of Night (level 24)",
+      "url": "/page/Item:Epic_Cloak_of_Night_(level_24)",
+      "identity_revision": 722702,
+      "revision": 738690,
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Invisibility Guard",
+        "Ghostly",
+        "Deathblock",
+        "Nightmare Guard",
+        "Dodge +6%",
+        "DR 10/Good"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "While equipped: partial incorporeality; melee attacks bypass incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Nightmare Guard": "Chance to terrorize foes hitting the wearer. Mind Thrust deals 5d8 Force, Will against Enchantments negates; may act as Phantasmal Killer.",
+        "Invisibility Guard": "When foes hit the wearer, a chance to grant the wearer invisibility that persists through attack and damage for 10 seconds.",
+        "Dodge +6%": "+6% Enhancement to Dodge.",
+        "DR 10/Good": "Reduces physical damage by 10 except from Good attacks."
+      }
+    },
+    "Epic Cloak of Night (level 28)": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 28,
+      "name": "Epic Cloak of Night (level 28)",
+      "url": "/page/Item:Epic_Cloak_of_Night_(level_28)",
+      "identity_revision": 722701,
+      "revision": 738691,
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Invisibility Guard",
+        "Ghostly",
+        "Deathblock",
+        "Nightmare Guard",
+        "Dodge +12%",
+        "DR 15/Good"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "While equipped: partial incorporeality; melee attacks bypass incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Nightmare Guard": "Chance to terrorize foes hitting the wearer. Mind Thrust deals 5d8 Force, Will against Enchantments negates; may act as Phantasmal Killer.",
+        "Invisibility Guard": "When foes hit the wearer, a chance to grant the wearer invisibility that persists through attack and damage for 10 seconds.",
+        "Dodge +12%": "+12% Enhancement to Dodge.",
+        "DR 15/Good": "Reduces physical damage by 15 except from Good attacks."
+      }
+    },
+    "Epic Cape of the Roc": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 20,
+      "name": "Epic Cape of the Roc",
+      "url": "/page/Item:Epic_Cape_of_the_Roc",
+      "identity_revision": 629897,
+      "revision": 738709,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Roc's Strength",
+        "Feather Falling",
+        "Strength +9",
+        "Insightful Strength +4",
+        "Speed +30%",
+        "Colorless Augment Slot",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Roc's Strength": "Activated, caster level 8, three uses per day.",
+        "Feather Falling": "Slows wearer descent when falling.",
+        "Strength +9": "+9 Enhancement to Strength.",
+        "Insightful Strength +4": "+4 Insight to Strength.",
+        "Speed +30%": "+30% Enhancement movement speed; 15% attack speed."
+      }
+    },
+    "Epic Smuggler's Gear": {
+      "slot": "Armor",
+      "type": "Light armor",
+      "ml": 20,
+      "name": "Epic Smuggler's Gear",
+      "url": "/page/Item:Epic_Smuggler%27s_Gear",
+      "identity_revision": 630449,
+      "revision": 731010,
+      "armor_proficiency": "Light Armor Proficiency",
+      "race_excluded": "Warforged",
+      "body_armor_bonus": 16,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Displacement",
+        "Fortification +111%",
+        "Physical Sheltering +24",
+        "Haste Guard",
+        "Reflex Save +9",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Displacement": "Activated, caster level 15, three uses per day.",
+        "Fortification +111%": "+111% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Physical Sheltering +24": "+24 Enhancement to Physical Resistance Rating.",
+        "Haste Guard": "Chance to become Hasted when hit.",
+        "Reflex Save +9": "+9 Resistance to Reflex saves."
+      }
+    },
+    "Epic Diabolist's Docent": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 20,
+      "name": "Epic Diabolist's Docent",
+      "url": "/page/Item:Epic_Diabolist%27s_Docent",
+      "identity_revision": 689650,
+      "revision": 731631,
+      "race_required": "Warforged",
+      "feat_required": "None",
+      "body_armor_bonuses": {
+        "Adamantine": 20,
+        "Mithral": 9,
+        "Composite": 3
+      },
+      "prefix": [
+        "Summon Monster IX",
+        "+6 Enhancement Bonus",
+        "Intelligence +9",
+        "Charisma +9",
+        "Conjuration Focus +6",
+        "Spell Resistance +28"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Summon Monster IX": "Activated, caster level 20, three uses per day.",
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Intelligence +9": "+9 Enhancement to Intelligence.",
+        "Charisma +9": "+9 Enhancement to Charisma.",
+        "Conjuration Focus +6": "+6 Equipment to DC of Conjuration spells.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      }
     }
   }
 }

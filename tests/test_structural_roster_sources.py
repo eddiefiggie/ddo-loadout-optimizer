@@ -2502,7 +2502,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 344 and owners.keys() == records.keys()
+    assert len(records) == 349 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2520,7 +2520,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 572
+    assert count == 597
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3698,6 +3698,11 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Axe of Famine", {"tooltips": {"Life-Devouring": "Restores the enemy.", "Strength Sapping": "Exhausts the wielder."}}),
         ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
         ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("Epic Cloak of Night (level 24)", {"revision": 738691}),
+        ("Epic Cloak of Night (level 28)", {"positions": [[0, 0], [1, 1], [2, 2], [4, 3], [5, 4]]}),
+        ("Epic Cape of the Roc", {"tooltips": {"Speed +30%": "30% attack speed."}}),
+        ("Epic Smuggler's Gear", {"tooltips": {"Physical Sheltering +24": "Both PRR and MRR."}}),
+        ("Epic Diabolist's Docent", {"body_armor_bonuses": {"Composite": 6}}),
         ("Infested Chainmail", {"positions": [[1, 0], [3, 1], [5, 2]]}),
         ("Epic Cloak of Night (level 20)", {"revision": 738685}),
         ("Cloak of Night (level 16)", {"tooltips": {"Nightmare Guard": "Always triggers."}}),

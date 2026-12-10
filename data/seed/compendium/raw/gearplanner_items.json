@@ -20264,38 +20264,13 @@
         "affix_carrier_source": "numeric:fe1bd13113588a156620d2f43e76fa17fdc980aef5ebd50cefdb234c5b92db24"
     },
     {
-        "affixes": [
-            {
-                "name": "Roc's Strength clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cape of the Roc",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "f2bd68d78812ebf373bbba8c8ec71f7bf911c5b47bb266744b99d243e84c337f"
     },
     {
         "affixes": [],
@@ -20557,68 +20532,18 @@
         "armor_effect_source": "4d809e602ba7d933cda5bc9aae03f72de16f8e9333ae985ebe42cb94ab561581"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cloak of Night (level 24)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e9f979d6fab0fd6a2f16c5613215819297ae62675e4c935515d79389806299c3"
+        "url_source": "wiki_receipt_path:e9f979d6fab0fd6a2f16c5613215819297ae62675e4c935515d79389806299c3",
+        "armor_effect_source": "9579a94aa92dd6f68e800c12c18112866ed2f26701a261175dbb1522a3a2234e"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cloak of Night (level 28)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c289d5abea856df2cb32a7ec2c9bfc81db48f0a5d397e732852e73e98588a1fe"
+        "url_source": "wiki_receipt_path:c289d5abea856df2cb32a7ec2c9bfc81db48f0a5d397e732852e73e98588a1fe",
+        "armor_effect_source": "172769fbb8f680c4ecc956843b97f764c0a21763b38507f4c0bb84fd2d42e687"
     },
     {
         "affixes": [],
@@ -21059,42 +20984,12 @@
         "affix_carrier_source": "numeric:1aef5249fabee2c6e043af535a604e6f6d843fd0c801a2e1a877762c350642dc"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Monster IX clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Diabolist's Docent",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "03f21e518a048868c96852affb03eadca946e2ea2e4212e8fb20d36c93e93641"
     },
     {
         "affixes": [],
@@ -24871,34 +24766,14 @@
         "affix_carrier_source": "numeric:0c6f19b50094813ee724102db2f3cf700c0a8d4db4a33da4f1962d277de75c18"
     },
     {
-        "affixes": [
-            {
-                "name": "Displacement clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Smuggler's Gear",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:b7f7377acfc761a879e72f9fb392c9287ac16c9df52728e6c1c270e803f86278"
+        "affix_carrier_source": "partial:category:0:0:b7f7377acfc761a879e72f9fb392c9287ac16c9df52728e6c1c270e803f86278",
+        "armor_effect_source": "7eee88425403268f0d60f492667212abdefe4548f37208d2a0f4235034a1f4d5"
     },
     {
         "affixes": [],
