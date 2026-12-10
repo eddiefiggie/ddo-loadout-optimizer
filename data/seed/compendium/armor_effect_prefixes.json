@@ -11252,6 +11252,74 @@
         "Composite": 2
       },
       "identity_revision": 722710
+    },
+    "Docent of Shadow (level 4)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 4,
+      "name": "Docent of Shadow (level 4)",
+      "url": "/page/Item:Docent_of_Shadow_(level_4)",
+      "revision": 722708,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nullification +42",
+        "Void Lore II",
+        "Lesser False Life"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nullification +42": "+42 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore II": "12% Equipment critical chance to Negative Energy and Poison spells.",
+        "Lesser False Life": "+5 maximum health; no stacking type printed."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 8,
+        "Mithral": 4,
+        "Composite": 0
+      }
+    },
+    "Docent of Shadow (level 16)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 16,
+      "name": "Docent of Shadow (level 16)",
+      "url": "/page/Item:Docent_of_Shadow_(level_16)",
+      "revision": 722711,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nightshield",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, three charges per day.",
+        "Nullification +78": "+78 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore V": "15% Equipment critical chance to Negative Energy and Poison spells.",
+        "Greater False Life": "+30 maximum health; no stacking type printed.",
+        "Necromancy Focus I": "+1 Equipment DC of Necromancy spells."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 16,
+        "Mithral": 7,
+        "Composite": 2
+      }
     }
   }
 }

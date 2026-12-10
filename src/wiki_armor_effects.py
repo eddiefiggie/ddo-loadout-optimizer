@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Docent of Shadow (level 16)": {
+        "Void Lore V": ("Negative Lore", "Equipment", "5"),
+    },
+    "Docent of Shadow (level 4)": {
+        "Void Lore II": ("Negative Lore", "Equipment", "2"),
+    },
     "Docent of Shadow (level 12)": {
         "Nullification +66": ("Negative Spell Power", "Equipment", "66"),
         "Void Lore IV": ("Negative Lore", "Equipment", "4"),

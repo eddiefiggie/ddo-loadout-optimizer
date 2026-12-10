@@ -15661,11 +15661,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -15675,15 +15670,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f"
+        "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f",
+        "armor_effect_source": "298aaa1167c71f638038c0a24eaf627d0099dbeeac760098cdff39ff3c4cfcba"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "2"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -15694,7 +15685,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c",
-        "affix_carrier_source": "partial:item:passive:22d81d207dfb975e79feb824840aa32c5f67b0d1a448bdda3e4e60ccda94d36c"
+        "affix_carrier_source": "partial:item:passive:22d81d207dfb975e79feb824840aa32c5f67b0d1a448bdda3e4e60ccda94d36c",
+        "armor_effect_source": "b49e50f978e1a7fcce626e1fb636153d0271f75c562b042eaa6f8953b7ca8f5d"
     },
     {
         "affixes": [
