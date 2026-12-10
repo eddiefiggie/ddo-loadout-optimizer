@@ -6608,16 +6608,23 @@
       "required_trait": "None",
       "prefix": [
         "+1 Enhancement Bonus",
-        "Curse of Repulsiveness"
+        "Curse of Repulsiveness",
+        "Melee Alacrity 10%",
+        "Tchurvul's Touch"
       ],
       "positions": [
         [
           1,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
-        "Curse of Repulsiveness": "Passive -1 penalty to the wearer's Charisma. The curse lowers the minimum level required to equip the item."
+        "Curse of Repulsiveness": "Passive -1 penalty to the wearer's Charisma. The curse lowers the minimum level required to equip the item.",
+        "Tchurvul's Touch": "When hit, the target has a chance to suffer -1 Charisma."
       }
     },
     "Legendary Midnight Greetings": {

@@ -289,7 +289,10 @@ SCOPED_ITEM_GRANTS = {
     "Calamity, a Brush with Death": {"Crippling Flames": ("Crippling Flames", "Bool", 1)},
     "Duergarcraft Khopesh": {"Banishing 45": ("Banishing", "Bool", 1)},
     "Ironwood Khopesh (level 25)": {"Cosmic": ("Cosmic", "Bool", 1)},
-    "Tchurvul's Kukri": {"Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1)},
+    "Tchurvul's Kukri": {
+        "Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1),
+        "Tchurvul's Touch": ("Tchurvul's Touch", "Bool", 1),
+    },
     "Legendary Midnight Greetings": {"Utter Disintegration": ("Utter Disintegration", "Bool", 1)},
     "The Labrythine Edge": {"Identity Crisis": ("Identity Crisis", "Bool", 1)},
     "Legendary Planar Spike": {"Maiming 6": ("Maiming", "Bool", 1)},

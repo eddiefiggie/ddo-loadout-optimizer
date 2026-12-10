@@ -81100,19 +81100,13 @@
         "armor_effect_source": "3301b842d7c4d270efbc555ad1aec21a8117aeb529a5155d089dfc9e72b71424"
     },
     {
-        "affixes": [
-            {
-                "name": "Tchurvul's Touch",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tchurvul's Kukri",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754",
-        "armor_effect_source": "0cf8f9111d0aadd6bd0cabcf327ba18af736a553948bbb05360dead88362f790"
+        "armor_effect_source": "7c3bbbbb6e02bed610f0cfa8169ca906b92c47264bb6678e13b249248db712b0"
     },
     {
         "affixes": [],
