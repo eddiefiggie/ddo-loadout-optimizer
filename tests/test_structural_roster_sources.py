@@ -2618,8 +2618,19 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
         assert row["positions"] == [[1, 1, 1]]
         assert receipt["affixes"][:2] == [["Seeker", "Insight", seeker], ["Dodge", "Enhancement", dodge]]
         assert item["affixes"][0] == {"name": "Seeker", "type": "Exceptional", "value": str(seeker)}
-        assert c.restore_item_occurrences(item, receipt, row)[1] == {
-            "name": "Dodge", "type": "Enhancement", "value": str(dodge)}
+        if name == "Adamantine Cloak of the Wolf":
+            assert item["affixes"] == [item["affixes"][0]]
+            revision_from_armor, affixes = c.armor_effect_affixes(item)
+            assert revision_from_armor == revision
+            assert affixes == [
+                item["affixes"][0],
+                {"name": "Accuracy", "type": "Competence", "value": "4"},
+                {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1},
+            ]
+            item = dict(item, affixes=affixes)
+        restored = c.restore_item_occurrences(item, receipt, row)
+        dodge_grant = {"name": "Dodge", "type": "Enhancement", "value": str(dodge)}
+        assert restored == [item["affixes"][0], dodge_grant, *item["affixes"][1:]]
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(item, receipt, dict(row, positions=[[0, 0, 0], [1, 1, 1]]))
 
