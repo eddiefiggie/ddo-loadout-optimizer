@@ -192,6 +192,15 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Bard's Cloak": {
+        "Greater Command": ("Greater Command clicky", "Bool", 1),
+        "Charisma +6": ("Charisma", "Enhancement", "6"),
+        "Perform +15": ("Perform", "Competence", "15"),
+    },
+    "Adamantine Cloak of the Wolf": {
+        "Attack Bonus +4": ("Accuracy", "Competence", "4"),
+        "Diversion 20% (Insight)": ("Diversion 20% (Insight)", "Bool", 1),
+    },
     "Epic Seraphim": {
         "Sacred": ("Sacred", "Bool", 1),
         "Insightful Faith": ("Faith", "Bool", 1),
@@ -613,6 +622,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Bard's Cloak": (628428, 738703),
     "Legendary Null Blade": (719379, 739958),
     "Legendary Lantern of the Abyss": (699721, 730895),
     "Brine Shaman's Staff": (628794, 730801),

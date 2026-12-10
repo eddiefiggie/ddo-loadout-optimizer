@@ -456,16 +456,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "5"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Adamantine Cloak of the Wolf",
@@ -473,7 +463,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cd3736982d1c19fbaaec06fb412b5e395164966d19007fe7f1333d55e4559076",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "52489da1c432fe6273ad12c572f095547659edb88d9ae34f934add6a63952ada"
+        "occurrence_source": "52489da1c432fe6273ad12c572f095547659edb88d9ae34f934add6a63952ada",
+        "armor_effect_source": "4f632b938aa1dad6336aaf5e7aa128fbfd6353bc4eb4af1bf71387c0c2eb33f5"
     },
     {
         "affixes": [],
@@ -3415,28 +3406,13 @@
         "affix_carrier_source": "partial:item:passive:14e25acc1360a4d6d55f8c88df0a7a6de0c72bb63a83c1fd07afa776e685b8bc"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Command clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Bard's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3efca9b7cdb9b49280b2f1fac461c415dab0736de3af4ea94ec42c6d8a0f6cb9"
+        "url_source": "wiki_receipt_path:3efca9b7cdb9b49280b2f1fac461c415dab0736de3af4ea94ec42c6d8a0f6cb9",
+        "armor_effect_source": "31f57bdb1e921308bafe1676f8deae69fa92db07aa3861879c6da98beb59061a"
     },
     {
         "affixes": [
