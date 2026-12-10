@@ -1673,12 +1673,19 @@ def test_category_first_enhancement_receipts_and_negative_controls():
     restored = next(HM.resolve_structure([shield]))
     assert restored["slot"] == "Offhand"
     assert restored["affixes"][0] == {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+5"}
-    sample = next(r for r in owners if "armor_effect_source" not in r and r["affixes"])
-    name = sample["name"]
+    # Exercise the single category-prefix path; layered item receipts restore additional grants.
+    name = "Assassin Initiate's Leathers (level 13)"
+    sample = next(r for r in owners if r["name"] == name)
+    assert sample["affix_carrier_source"].startswith("partial:category:0:0:")
+    assert sample["affixes"] == [{"name": "Deception", "type": "Sneak Attack", "value": "2"}]
     evidence = hosts[name]
     typed = json.loads(carriers.SHARD.read_text())["records"][name]
     resolved = next(HM.resolve_structure([sample]))
-    assert resolved["affixes"][1:] == sample["affixes"]
+    assert evidence["item_revision"] == "708564" and evidence["line"] == "+4 Enhancement Bonus"
+    assert resolved["affixes"] == [
+        {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+4"},
+        *sample["affixes"],
+    ]
     raises = TestCase().assertRaises
     for field, value in (("category_revision", 1), ("item_revision", 1), ("line", "+1 Enhancement Bonus (Tier 1)"),
                          ("item", "another host"), ("path", "/page/Item:Other"), ("ml", 99)):
