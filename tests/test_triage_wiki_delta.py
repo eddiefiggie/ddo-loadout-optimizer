@@ -69,3 +69,34 @@ def test_the_report_names_every_bucket():
     body = T.report(_run(), "2026-10-13")
     for label in ("Sibling-buildable", "manual read", "Could not be read", "Cosmetic", "Already upstream"):
         assert label in body
+
+
+def test_failed_known_page_and_unknown_edit_do_not_create_drafts():
+    data = {"items": {"Old Ring": {"missing": True},
+                      "Spectral Axe (level 32)": {"created": False, "edits": 1, "ml": "32"}}}
+    result = T.triage(data, RAW, "2026-10-17")
+    assert result["missing"] == ["Old Ring"]
+    assert result["manual"] == ["Spectral Axe (level 32)"]
+    assert not result["sibling"]
+
+
+def test_complete_capture_requires_terminal_matching_receipts():
+    stamp = "2026-10-17T00:00:00.000Z"
+    dump = dict(done=True, state="done", since="2026-10-16", harvested=stamp, nextSince=stamp, items={}, expectedTitles=0)
+    assert T.complete_capture(dump)
+    page = dict(missing=False, revision=2, rawRevision=2, renderedRevision=2, created=False, edits=1)
+    dump.update(items={"Known": page}, expectedTitles=1)
+    assert T.complete_capture(dump)
+    for changes in [dict(done=False), dict(state="failed"), dict(expectedTitles=2), dict(nextSince=None), dict(diagnosticOnly=True)]:
+        assert not T.complete_capture(dict(dump, **changes))
+    for changes in [dict(missing=True), dict(rawRevision=3), dict(renderedRevision=None), dict(edits=0)]:
+        assert not T.complete_capture(dict(dump, items={"Known": dict(page, **changes)}))
+
+def test_capture_blocks_invalid_interval_and_boolean_title_counts():
+    stamp = "2026-10-17T00:00:00.000Z"
+    valid = dict(done=True, state="done", since=stamp, harvested=stamp,
+                 nextSince=stamp, items={}, expectedTitles=0)
+    assert T.complete_capture(valid)
+    for change in (dict(since=None), dict(since="2026-10-18"), dict(since="2026-02-30"),
+                   dict(harvested=1, nextSince=1), dict(expectedTitles=False)):
+        assert not T.complete_capture(dict(valid, **change))

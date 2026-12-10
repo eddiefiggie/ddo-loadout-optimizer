@@ -1,12 +1,4 @@
-// The wiki-delta snippet (scripts/browser/harvest_wiki_delta.js) under a throttled wiki.
-// Run: node tests/wiki-delta-snippet.test.js
-//
-// On 2026-10-24 ddowiki throttled the snippet's first RecentChanges read (HTTP 202,
-// empty body). The old `api()` swallowed it as `{}`, the loop saw no changes, and
-// the run finished `done: true` with 0 items, a clean-looking delta that had read
-// nothing. These tests run the snippet in a browser-shaped vm context against a
-// fake wiki and pin three rules: a throttled read refreshes clearance and retries,
-// an unreadable RecentChanges never reports done, and neither does an empty one.
+// Offline synthetic MediaWiki format-version-1 fixtures.
 const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
@@ -27,6 +19,7 @@ async function run(respond) {
     fetch: async (url, opts) => {
       const params = Object.fromEntries(opts.body);
       const body = respond(params, seen.calls++);
+      if (typeof body === "number") return {status: body};
       return { status: body ? 200 : 202, text: async () => body };
     },
     document: {
@@ -36,40 +29,75 @@ async function run(respond) {
     DOMParser: class { parseFromString() { return { querySelectorAll: () => [] }; } },
   });
   ctx.window = ctx;
+  ctx.__deltaSince = "2000-01-01";
   await vm.runInContext(SRC, ctx);
   return { D: ctx.window.__delta, seen };
 }
 
-const RC = (titles) => JSON.stringify({ query: { recentchanges: titles.map((t) => ({ type: "edit", title: "Item:" + t })) } });
-const PAGE = JSON.stringify({ query: { pages: { 1: { revisions: [{ slots: { main: { "*": "{{Named item\n| minimum level = 20\n}}" } } }] } } } });
-const PARSE = JSON.stringify({ parse: { text: { "*": "<p></p>" } } });
-const wiki = (rc) => (p) => (p.list === "recentchanges" ? rc : p.action === "parse" ? PARSE : PAGE);
+const change = { title: "Item:Test", type: "edit", revid: 7, timestamp: "2001-01-01T00:00:00Z" };
+const rc = rows => ({query: {recentchanges: rows}});
+const continuation = n => ({continue: "-||", rccontinue: String(n)});
+const raw = {query: {pages: {1: {title: change.title, revisions: [
+  {revid: 7, slots: {main: {"*": "{{Named item\n| minimum level = 20\n}}"}}}
+]}}}};
+const rendered = {parse: {title: change.title, revid: 7, text: {"*": "<p>Test</p>"}}};
+function incomplete(D) {
+  assert.strictEqual(D.done, false);
+  assert.strictEqual(D.nextSince, undefined);
+  assert.strictEqual(D.summaryText, undefined);
+}
 
 (async () => {
-  await atest("a RecentChanges read that stays throttled never reports done", async () => {
-    const { D, seen } = await run(() => "");
-    assert.strictEqual(D.done, false);
-    assert.match(D.state, /RecentChanges unreadable/);
-    assert.strictEqual(Object.keys(D.items).length, 0);
-    assert.ok(seen.iframes >= 1, "each throttled attempt should refresh clearance");
-    assert.strictEqual(D.summaryText, undefined, "no summary is offered for a failed run");
+  await atest("access denial or unreadable result stops after one request", async () => {
+    for (const body of [202, 403, 429, "<html>challenge</html>", "{}", '{"error":{}}']) {
+      const {D, seen} = await run(() => body);
+      incomplete(D);
+      assert.strictEqual(seen.calls, 1);
+      assert.strictEqual(seen.iframes, 0);
+    }
   });
-
-  await atest("a throttled RecentChanges read refreshes clearance, retries and finishes", async () => {
-    const answer = wiki(RC(["Hexblood Crown", "Spectral Dagger (level 36)"]));
-    const { D, seen } = await run((p, n) => (n === 0 ? "" : answer(p)));
+  await atest("terminal empty response completes with an empty checkpoint", async () => {
+    const {D} = await run(() => JSON.stringify(rc([])));
     assert.strictEqual(D.done, true);
-    assert.strictEqual(D.state, "done");
-    assert.strictEqual(D.throttles, 1);
-    assert.strictEqual(seen.iframes, 1);
-    assert.deepStrictEqual(Object.keys(D.items).sort(), ["Hexblood Crown", "Spectral Dagger (level 36)"]);
-    assert.strictEqual(D.items["Hexblood Crown"].missing, false);
-    assert.strictEqual(D.items["Hexblood Crown"].ml, "20");
+    assert.strictEqual(D.expectedTitles, 0);
+    assert.strictEqual(D.nextSince, D.harvested);
   });
-
-  await atest("a readable but empty RecentChanges never reports done", async () => {
-    const { D } = await run(wiki(RC([])));
-    assert.strictEqual(D.done, false);
-    assert.match(D.state, /0 Item: pages/);
+  await atest("continuation cap, malformed and repeated tokens keep checkpoint pending", async () => {
+    for (const [token, calls] of [[n => continuation(n), 20], [() => ({}), 1], [() => continuation(1), 2]]) {
+      const {D, seen} = await run((p, n) => JSON.stringify({...rc([]), continue: token(n)}));
+      incomplete(D);
+      assert.strictEqual(seen.calls, calls);
+    }
+  });
+  await atest("explicit create and edit events retain the newest matching raw/rendered revision", async () => {
+    const {D} = await run((p, n) => {
+      if (n === 0) return JSON.stringify({...rc([change]), continue: continuation(1)});
+      if (n === 1) {
+        assert.strictEqual(p.continue, "-||");
+        assert.strictEqual(p.rccontinue, "1");
+        return JSON.stringify(rc([{...change, type: "new", revid: 6}]));
+      }
+      if (n === 2) { assert.strictEqual(p.revids, "7"); return JSON.stringify(raw); }
+      assert.strictEqual(p.oldid, "7");
+      return JSON.stringify(rendered);
+    });
+    assert.strictEqual(D.done, true);
+    assert.strictEqual(D.items.Test.created, true);
+    assert.strictEqual(D.items.Test.edits, 1);
+    assert.strictEqual(D.items.Test.rawRevision, 7);
+    assert.strictEqual(D.items.Test.renderedRevision, 7);
+    assert.strictEqual(D.items.Test.ml, "20");
+  });
+  await atest("missing event identity, failed parse or mismatched evidence blocks completion", async () => {
+    for (const responses of [
+      [rc([{...change, type: "log"}])], [rc([{...change, revid: undefined}])],
+      [rc([change]), {}], [rc([change]), raw, {}],
+      [rc([change]), raw, {parse: {...rendered.parse, revid: 6}}],
+      [rc([change]), raw, {parse: {...rendered.parse, title: "Item:Other"}}]
+    ]) {
+      const {D} = await run((p, n) => JSON.stringify(responses[n]));
+      incomplete(D);
+      if (responses.length > 1) assert.strictEqual(D.items.Test.missing, true);
+    }
   });
 })();
