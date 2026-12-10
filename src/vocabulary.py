@@ -68,7 +68,26 @@ def _load(path):
         return json.load(f)
 
 
-def iter_affixes(obj):
+def _validated_grant(row, location):
+    if isinstance(row, dict):
+        if "stat" in row:
+            if "values_by_ml" in row and ("quarantined" in row or "magnitude_sourced" in row):
+                raise IntegrityError("Essence placement metadata supplied as assembled grants")
+            if "type" not in row and ("value" in row or "values_by_ml" in row):
+                return row
+        elif "name" in row and "value" in row and not {"bonus_type", "values_by_ml"}.intersection(row):
+            return row
+    raise IntegrityError(f"malformed {location}")
+
+
+def _explicit_grants(rows):
+    if not isinstance(rows, list):
+        raise IntegrityError("expected a list of explicit affixes")
+    for index, row in enumerate(rows):
+        yield _validated_grant(row, f"explicit affix at index {index}")
+
+
+def iter_affixes(obj, *, assembled=False):
     """Yield every affix dict found anywhere in a raw structure (items, crafting
     pools of either the ``"*"`` or per-item shape, and set defs).
 
@@ -98,19 +117,28 @@ def iter_affixes(obj):
     instead of recursing past it.
     """
     if isinstance(obj, dict):
+        if assembled and "wiki_groups" in obj and "groups" in obj:
+            raise IntegrityError("Essence placement metadata supplied as assembled grants")
         if "affix_carrier_source" in obj:
             from src.wiki_affix_carriers import carrier_affixes
-            yield from carrier_affixes(obj)[1]
-        if "name" in obj and "value" in obj:
+            rows = carrier_affixes(obj)[1]
+            yield from (_explicit_grants(rows) if assembled else rows)
+        if assembled and ("stat" in obj or "values_by_ml" in obj or
+                          "value" in obj and {"name", "type", "bonus_type"}.intersection(obj)):
+            yield _validated_grant(obj, "direct affix")
+        elif not assembled and "name" in obj and "value" in obj:
             yield obj
         else:
             for key, v in obj.items():
                 if key == "affixes" and "affix_carrier_source" in obj:
                     continue  # The resolved carrier already includes any retained affixes.
-                yield from iter_affixes(v)
+                if assembled and key == "affixes":
+                    yield from _explicit_grants(v)
+                else:
+                    yield from iter_affixes(v, assembled=assembled)
     elif isinstance(obj, list):
         for v in obj:
-            yield from iter_affixes(v)
+            yield from iter_affixes(v, assembled=assembled)
 
 
 def _sources(items=None, crafting=None, sets=None):
@@ -699,14 +727,16 @@ class IntegrityError(ValueError):
 
 
 def check_referential_integrity(items, crafting, sets, baseline, alias_map,
-                                registry_path=None):
+                                registry_path=None, *, complete_channels=False):
     """Fail (raise ``IntegrityError``) on any affix name/type absent from the FROZEN
     baseline registry (KTD9). Regenerating from the same raw would be tautological, so
     the gate validates against ``baseline`` — the checked-in prior registry — which is
     what gives "fails on unknown" teeth on re-import.
 
     ``baseline`` is a registries dict (as generated + checked in). Returns the number of
-    references validated. The first unresolved reference raises with the offending
+    references validated. With complete_channels, also recognize assembled stat/bonus_type
+    records and require every supplied population to contribute grants.
+    The first unresolved reference raises with the offending
     affix + a locator.
 
     #374/KTD5 — the accepted names are ``baseline`` UNIONED with the curated
@@ -725,8 +755,18 @@ def check_referential_integrity(items, crafting, sets, baseline, alias_map,
     types = set(baseline["bonus_types"])
     checked = 0
     for label, src in (("items", items), ("crafting", crafting), ("sets", sets)):
-        for a in iter_affixes(src):
-            nm, ty = a.get("name"), a.get("type")
+        before = checked
+        for a in iter_affixes(src, assembled=complete_channels):
+            if complete_channels and "stat" in a:
+                nm, ty = a["stat"], a.get("bonus_type")
+            else:
+                nm, ty = a["name"], a.get("type")
+            if complete_channels:
+                name_key, type_key = ("stat", "bonus_type") if "stat" in a else ("name", "type")
+                if not isinstance(nm, str) or not nm.strip():
+                    raise IntegrityError(f"invalid {name_key} in {label}: expected a nonempty string")
+                if type_key in a and (not isinstance(ty, str) or not ty.strip()):
+                    raise IntegrityError(f"invalid {type_key} in {label}: expected a nonempty string")
             if isinstance(nm, str):
                 if resolve_affix_name(nm, names, alias_map) is None:
                     raise IntegrityError(
@@ -738,6 +778,8 @@ def check_referential_integrity(items, crafting, sets, baseline, alias_map,
                     f"unknown bonus type {ty!r} in {label} not in the frozen registry"
                 )
             checked += 1
+        if complete_channels and before == checked:
+            raise IntegrityError(f"no affix references validated in {label}")
     return checked
 
 

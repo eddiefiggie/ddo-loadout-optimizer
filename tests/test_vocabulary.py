@@ -1247,3 +1247,34 @@ def test_retired_lgs_active_rows_only_supply_their_historical_registry_names():
     assert not names.intersection(a["name"] for a in V.iter_affixes(rows))
     assert names <= set(V.generate_registries()["affix_names"])
     assert not names.intersection(V.generate_registries([], {}, {})["affix_names"])
+
+
+def test_three_channel_vocabulary_checks_each_grant_and_requires_population():
+    """Exercise the two emitted grant shapes, including legitimate untyped grants."""
+    baseline = V._load(V.VOCAB_REGISTRIES_PATH)
+    aliases, _ = V.load_affix_aliases()
+
+    def validate(rows):
+        worn, choice, threshold = rows
+        return V.check_referential_integrity(
+            [{"affixes": worn}], {"Host": [{"affixes": choice}]},
+            {"Set": {"tiers": [{"pieces_required": 2, "affixes": threshold}]}},
+            baseline, aliases, complete_channels=True)
+
+    for index, channel in enumerate(("items", "crafting", "sets")):
+        rows = [[{"name": "Strength", "type": "Enhancement", "value": 1}],
+                [{"stat": "Strength", "bonus_type": "Enhancement", "value": 1}],
+                [{"stat": "Strength", "bonus_type": "Artifact", "value": 1}]]
+        assert validate(rows) == 3
+        grant = rows[index][0]
+        name, kind = ("name", "type") if index == 0 else ("stat", "bonus_type")
+        grant[kind] = "Unregistered fixture type"
+        assert channel in _raises_msg(V.IntegrityError, validate, rows)
+        del grant[kind]
+        assert validate(rows) == 3
+        grant[name] = "Unregistered fixture name"
+        assert channel in _raises_msg(V.IntegrityError, validate, rows)
+        grant[kind] = "Enhancement"
+        assert channel in _raises_msg(V.IntegrityError, validate, rows)
+        rows[index].clear()
+        assert channel in _raises_msg(V.IntegrityError, validate, rows)
