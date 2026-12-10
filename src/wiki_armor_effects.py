@@ -192,6 +192,39 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Restored Elfcraft Breastplate": {
+        "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+        "Spell Penetration III": ("Spell Penetration", "Equipment", "3"),
+        "Spell Lore VI": ("Spell Lore", "Equipment", "6"),
+        "Potency +72": ("Potency", "Equipment", "72"),
+        "Mithral": ("Mithral", "Bool", 1),
+    },
+    "Esper, the Shadowblade": {
+        "Spellcasting Implement +29": ("Universal Spell Power", "Implement", "29"),
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Shadowblade": ("Shadowblade", "Bool", 1),
+        "Impactful 6": ("Impactful", "Bool", 1),
+        "Force Blast 6": ("Force Blast", "Bool", 1),
+        "Constricting Nightmare": ("Constricting Nightmare", "Bool", 1),
+    },
+    "Legendary Twisted Missile": {
+        "Dragging of Depths 6": ("The Dragging of the Depths", "Bool", 1),
+        "Maiming 6": ("Maiming", "Bool", 1),
+        "Weaken Undead": ("Weaken Undead", "Bool", 1),
+        "Returning": ("Returning", "Bool", 1),
+    },
+    "Legendary Tinder": {
+        "Legendary Magma Surge": ("Legendary Magma Surge", "Bool", 1),
+        "Flaming Blast 6": ("Flaming Blast", "Bool", 1),
+        "Fire Lore +21%": ("Fire Lore", "Equipment", "21"),
+        "Combustion +146": ("Fire Spell Power", "Equipment", "146"),
+    },
+    "Drow Captain's Mask": {
+        "Teleport": ("Teleport clicky", "Bool", 1),
+        "Smoke Screen +22%": ("Smoke Screen", "Enhancement", "22"),
+        "Dodge +7%": ("Dodge", "Enhancement", "7"),
+        "Physical Sheltering +17": ("Physical Sheltering", "Enhancement", "17"),
+    },
     "Amulet of the Brute": {
         "Curse of Dullness": ("Curse of Dullness", "Bool", 1),
         "Curse of Foolishness": ("Curse of Foolishness", "Bool", 1),
@@ -533,6 +566,14 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Esper, the Shadowblade": (686434, 739187),
+    "Legendary Twisted Missile": (668213, 724194),
+    "Drow Captain's Mask": (702010, 730995),
+    "Epic Cloak of Night (level 24)": (722702, 738690),
+    "Epic Cloak of Night (level 28)": (722701, 738691),
+    "Epic Cape of the Roc": (629897, 738709),
+    "Epic Smuggler's Gear": (630449, 731010),
+    "Epic Diabolist's Docent": (689650, 731631),
     "Infested Chainmail": (708325, 731014),
     "Cloak of Night (level 16)": (722706, 738685),
     "Epic Cloak of Night (level 20)": (722703, 738687),
@@ -620,8 +661,26 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
+        elif row["name"] in SCOPED_ITEM_GRANTS:
+            grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in UPDATED_EFFECT_REVISIONS:
             grants = [{
+                "Dodge +6%": ("Dodge", "Enhancement", "6"),
+                "Dodge +12%": ("Dodge", "Enhancement", "12"),
+                "DR 10/Good": ("DR", "Good", "10"),
+                "Roc's Strength": ("Roc's Strength clicky", "Bool", 1),
+                "Feather Falling": ("Feather Falling", "Bool", 1),
+                "Strength +9": ("Strength", "Enhancement", "9"),
+                "Insightful Strength +4": ("Strength", "Insight", "4"),
+                "Speed +30%": ("Speed", "Enhancement", "30"),
+                "Displacement": ("Displacement clicky", "Bool", 1),
+                "Physical Sheltering +24": ("Physical Sheltering", "Enhancement", "24"),
+                "Reflex Save +9": ("Reflex Save", "Resistance", "9"),
+                "Summon Monster IX": ("Summon Monster IX clicky", "Bool", 1),
+                "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+                "Intelligence +9": ("Intelligence", "Enhancement", "9"),
+                "Charisma +9": ("Charisma", "Enhancement", "9"),
+                "Conjuration Focus +6": ("Conjuration Focus", "Equipment", "6"),
                 "Invisibility Guard": ("Invisibility Guard", "Bool", 1),
                 "Ghostly": ("Ghostly", "Bool", 1),
                 "Nightmare Guard": ("Nightmare Guard", "Bool", 1),
@@ -647,8 +706,6 @@ def restore(item, row, metadata):
             grants = [SEEKER_TAP_GRANTS[label]]
         elif row["name"] in ("Alchemical Apprentice's Robe", "Disciple's Robe") and label == "Concentration +1":
             grants = [("Concentration", "Competence", "1")]
-        elif row["name"] in SCOPED_ITEM_GRANTS:
-            grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in FORGES_FLAME_VARIANTS:
             damage, rank, chance, focus = FORGES_FLAME_VARIANTS[row["name"]]
             grants = [{

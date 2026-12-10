@@ -412,6 +412,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
+        structure_owner = item.get("structure_source")
         if "structure_source" in item and item["name"] in armor_hosts and "armor_effect_source" not in item:
             raise ValueError(f"{item['name']}: missing reviewed armor effect source")
         if "occurrence_source" in item and "affix_carrier_source" not in item:
@@ -514,7 +515,12 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             # Standalone reviewed prefixes pin a null carrier in their signature.
             metadata = (shard or load())["records"].get(item["name"], {})
             row = armor_hosts.get(item["name"])
-            item = dict(item, affixes=wiki_armor_effects.restore(item, row, metadata))
+            # Mithral structure receipts validate the exported equipment category.
+            # The affix receipt identifies the printed base armor type.
+            effect_item = item
+            if item["name"] in _MITHRAL_ITEM_STRUCTURE and structure_owner == f"wiki_equipment_category_{metadata['revid']}":
+                effect_item = dict(item, type=metadata["type"])
+            item = dict(item, affixes=wiki_armor_effects.restore(effect_item, row, metadata))
             del item["armor_effect_source"]
         if item["name"] == "Hyrsam's Fiddle":
             from src.fiddle_artifact import validate_artifact, load_evidence

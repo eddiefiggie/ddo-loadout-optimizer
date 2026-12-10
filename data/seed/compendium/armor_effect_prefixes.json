@@ -9765,6 +9765,497 @@
         "Dodge +4%": "+4% Enhancement to Dodge.",
         "DR 5/Good": "Reduces physical damage by 5 except from Good attacks."
       }
+    },
+    "Epic Cloak of Night (level 24)": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 24,
+      "name": "Epic Cloak of Night (level 24)",
+      "url": "/page/Item:Epic_Cloak_of_Night_(level_24)",
+      "identity_revision": 722702,
+      "revision": 738690,
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Invisibility Guard",
+        "Ghostly",
+        "Deathblock",
+        "Nightmare Guard",
+        "Dodge +6%",
+        "DR 10/Good"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "While equipped: partial incorporeality; melee attacks bypass incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Nightmare Guard": "Chance to terrorize foes hitting the wearer. Mind Thrust deals 5d8 Force, Will against Enchantments negates; may act as Phantasmal Killer.",
+        "Invisibility Guard": "When foes hit the wearer, a chance to grant the wearer invisibility that persists through attack and damage for 10 seconds.",
+        "Dodge +6%": "+6% Enhancement to Dodge.",
+        "DR 10/Good": "Reduces physical damage by 10 except from Good attacks."
+      }
+    },
+    "Epic Cloak of Night (level 28)": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 28,
+      "name": "Epic Cloak of Night (level 28)",
+      "url": "/page/Item:Epic_Cloak_of_Night_(level_28)",
+      "identity_revision": 722701,
+      "revision": 738691,
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Invisibility Guard",
+        "Ghostly",
+        "Deathblock",
+        "Nightmare Guard",
+        "Dodge +12%",
+        "DR 15/Good"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "While equipped: partial incorporeality; melee attacks bypass incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Nightmare Guard": "Chance to terrorize foes hitting the wearer. Mind Thrust deals 5d8 Force, Will against Enchantments negates; may act as Phantasmal Killer.",
+        "Invisibility Guard": "When foes hit the wearer, a chance to grant the wearer invisibility that persists through attack and damage for 10 seconds.",
+        "Dodge +12%": "+12% Enhancement to Dodge.",
+        "DR 15/Good": "Reduces physical damage by 15 except from Good attacks."
+      }
+    },
+    "Epic Cape of the Roc": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 20,
+      "name": "Epic Cape of the Roc",
+      "url": "/page/Item:Epic_Cape_of_the_Roc",
+      "identity_revision": 629897,
+      "revision": 738709,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Roc's Strength",
+        "Feather Falling",
+        "Strength +9",
+        "Insightful Strength +4",
+        "Speed +30%",
+        "Colorless Augment Slot",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Roc's Strength": "Activated, caster level 8, three uses per day.",
+        "Feather Falling": "Slows wearer descent when falling.",
+        "Strength +9": "+9 Enhancement to Strength.",
+        "Insightful Strength +4": "+4 Insight to Strength.",
+        "Speed +30%": "+30% Enhancement movement speed; 15% attack speed."
+      }
+    },
+    "Epic Smuggler's Gear": {
+      "slot": "Armor",
+      "type": "Light armor",
+      "ml": 20,
+      "name": "Epic Smuggler's Gear",
+      "url": "/page/Item:Epic_Smuggler%27s_Gear",
+      "identity_revision": 630449,
+      "revision": 731010,
+      "armor_proficiency": "Light Armor Proficiency",
+      "race_excluded": "Warforged",
+      "body_armor_bonus": 16,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Displacement",
+        "Fortification +111%",
+        "Physical Sheltering +24",
+        "Haste Guard",
+        "Reflex Save +9",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Displacement": "Activated, caster level 15, three uses per day.",
+        "Fortification +111%": "+111% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Physical Sheltering +24": "+24 Enhancement to Physical Resistance Rating.",
+        "Haste Guard": "Chance to become Hasted when hit.",
+        "Reflex Save +9": "+9 Resistance to Reflex saves."
+      }
+    },
+    "Epic Diabolist's Docent": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 20,
+      "name": "Epic Diabolist's Docent",
+      "url": "/page/Item:Epic_Diabolist%27s_Docent",
+      "identity_revision": 689650,
+      "revision": 731631,
+      "race_required": "Warforged",
+      "feat_required": "None",
+      "body_armor_bonuses": {
+        "Adamantine": 20,
+        "Mithral": 9,
+        "Composite": 3
+      },
+      "prefix": [
+        "Summon Monster IX",
+        "+6 Enhancement Bonus",
+        "Intelligence +9",
+        "Charisma +9",
+        "Conjuration Focus +6",
+        "Spell Resistance +28"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Summon Monster IX": "Activated, caster level 20, three uses per day.",
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Intelligence +9": "+9 Enhancement to Intelligence.",
+        "Charisma +9": "+9 Enhancement to Charisma.",
+        "Conjuration Focus +6": "+6 Equipment to DC of Conjuration spells.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      }
+    },
+    "Drow Captain's Mask": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 11,
+      "name": "Drow Captain's Mask",
+      "url": "/page/Item:Drow_Captain%27s_Mask",
+      "revision": 730995,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Teleport",
+        "Smoke Screen +22%",
+        "Wind Through The Trees",
+        "Dodge +7%",
+        "Physical Sheltering +17",
+        "Blue Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Teleport": "Caster level 9, three charges per day.",
+        "Smoke Screen +22%": "+22% Enhancement to Concealment Percentage.",
+        "Dodge +7%": "+7% Enhancement to Dodge.",
+        "Physical Sheltering +17": "+17 Enhancement to Physical Resistance Rating.",
+        "Wind Through The Trees": "On enemy hit or miss: 5% knockdown, no save, once per 12 seconds, sharing the feat cooldown."
+      },
+      "identity_revision": 702010
+    },
+    "Legendary Tinder": {
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "ml": 30,
+      "name": "Legendary Tinder",
+      "url": "/page/Item:Legendary_Tinder",
+      "revision": 645956,
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Legendary Magma Surge",
+        "Flaming Blast 6",
+        "Fire Lore +21%",
+        "Combustion +146",
+        "Legendary Magma Surge Guard",
+        "Overwhelming Incineration"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Legendary Magma Surge": "Weapon use occasionally slows the enemy and inflicts Fire damage over time.",
+        "Flaming Blast 6": "6d6 Fire on a successful hit and an additional 6d6 Fire on a critical hit.",
+        "Fire Lore +21%": "+21% Equipment critical chance of Fire spells.",
+        "Combustion +146": "+146 Equipment Fire Spell Power."
+      },
+      "trait_required": "None"
+    },
+    "Legendary Twisted Missile": {
+      "slot": "Weapon",
+      "type": "Darts",
+      "ml": 29,
+      "name": "Legendary Twisted Missile",
+      "url": "/page/Item:Legendary_Twisted_Missile",
+      "revision": 724194,
+      "wiki_type": "Dart/Thrown",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dragging of Depths 6",
+        "Sovereign Vorpal",
+        "Maiming 6",
+        "Weaken Undead",
+        "Returning",
+        "Red Augment Slot",
+        "Mythic Weapon Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Dragging of Depths 6": "Each hit deals 6d6 Evil damage; against a Good enemy, an additional 6d6 Cold.",
+        "Maiming 6": "A critical hit adds 6d8 damage.",
+        "Weaken Undead": "Each time damage is dealt to an undead target, it loses 20% Fortification for 20 seconds. Does not stack with itself.",
+        "Returning": "The missile returns to you."
+      },
+      "trait_required": "None",
+      "identity_revision": 668213
+    },
+    "Esper, the Shadowblade": {
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "ml": 29,
+      "name": "Esper, the Shadowblade",
+      "url": "/page/Item:Esper,_the_Shadowblade",
+      "revision": 739187,
+      "wiki_type": "Short Sword/Piercing",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Shadowblade",
+        "Impactful 6",
+        "Force Blast 6",
+        "Sovereign Nightmares",
+        "Constricting Nightmare",
+        "Red Augment Slot",
+        "Orange Augment Slot",
+        "Mythic Weapon Boost"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +29": "+29 Implement to Universal Spell Power.",
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Shadowblade": "Blade of pure force innately bypasses incorporeal chances of Ethereal monsters.",
+        "Impactful 6": "Each hit deals 6d6 Force damage.",
+        "Force Blast 6": "6d6 Force on successful hit, plus an additional 6d6 on critical hit.",
+        "Constricting Nightmare": "Enemies struck suffer -10 Physical and Magical Resistance."
+      },
+      "trait_required": "None",
+      "base_damage_type": "Force",
+      "identity_revision": 686434
+    },
+    "Restored Elfcraft Breastplate": {
+      "slot": "Armor",
+      "type": "Medium armor",
+      "ml": 23,
+      "name": "Restored Elfcraft Breastplate",
+      "url": "/page/Item:Restored_Elfcraft_Breastplate",
+      "revision": 708256,
+      "wiki_type": "Medium Armor",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Spell Penetration III",
+        "Spell Lore VI",
+        "Potency +72",
+        "Mithral"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Spell Penetration III": "Passive +3 Equipment bonus to Spell Penetration checks.",
+        "Spell Lore VI": "Passive 6% Equipment critical chance for all spells.",
+        "Potency +72": "Passive +72 Equipment to each Spell Power.",
+        "Mithral": "Armor counts as one type lighter; arcane spell failure decreases 10%, maximum Dexterity bonus increases by 2, armor check penalty decreases by 3."
+      },
+      "race_excluded": "Warforged",
+      "armor_proficiency": "Light Armor Proficiency",
+      "body_armor_bonus": 20,
+      "material": "Mithral"
     }
   }
 }

@@ -119,9 +119,9 @@ def iter_affixes(obj, *, assembled=False):
     if isinstance(obj, dict):
         if assembled and "wiki_groups" in obj and "groups" in obj:
             raise IntegrityError("Essence placement metadata supplied as assembled grants")
-        if "affix_carrier_source" in obj:
-            from src.wiki_affix_carriers import carrier_affixes
-            rows = carrier_affixes(obj)[1]
+        has_receipt = "affix_carrier_source" in obj or "armor_effect_source" in obj
+        if has_receipt:
+            rows = _item_affixes(obj)
             yield from (_explicit_grants(rows) if assembled else rows)
         if assembled and ("stat" in obj or "values_by_ml" in obj or
                           "value" in obj and {"name", "type", "bonus_type"}.intersection(obj)):
@@ -130,7 +130,7 @@ def iter_affixes(obj, *, assembled=False):
             yield obj
         else:
             for key, v in obj.items():
-                if key == "affixes" and "affix_carrier_source" in obj:
+                if key == "affixes" and has_receipt:
                     continue  # The resolved carrier already includes any retained affixes.
                 if assembled and key == "affixes":
                     yield from _explicit_grants(v)
@@ -901,6 +901,9 @@ def _item_affixes(item):
     if "affix_carrier_source" in item:
         from src.wiki_affix_carriers import carrier_affixes
         return carrier_affixes(item)[1]
+    if "armor_effect_source" in item:
+        from src.wiki_affix_carriers import armor_effect_affixes
+        return armor_effect_affixes(item)[1]
     return item.get("affixes") or []
 
 
