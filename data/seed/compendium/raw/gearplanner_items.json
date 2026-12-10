@@ -17,18 +17,13 @@
         "armor_effect_source": "78da53efac6e2ca3a7716183ac080ecf7a146be2baa11dd4ae16dd82e1698351"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2077c12aa0d2970bb928d0641d0a15d3ab296fa9c1abcfd1c7b5bd6d5ae9cfea",
-        "affix_carrier_source": "partial:category:0:0:a42f76c09a8a71842d5aedbec44b48c51cfd1f20b0142db8d1d5f70537a156fd"
+        "affix_carrier_source": "partial:category:0:0:a42f76c09a8a71842d5aedbec44b48c51cfd1f20b0142db8d1d5f70537a156fd",
+        "armor_effect_source": "717b84ec29b4932b590929d8579ca7ed344ad6e0448c2c61f239edfec4596cb1"
     },
     {
         "affixes": [],
@@ -86,30 +81,20 @@
         "affix_carrier_source": "partial:item:passive:0770c242927d7c91ac784470b7f2b9f1b68e7df9f9913cbdc4074100a6120931"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Heavy Steel Shield",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ff352aa9ffec1915169d5a37b882ccc701fa77c53d8046067a202442753928de",
-        "affix_carrier_source": "partial:category:0:0:2feab08d1586eb4a11a41fda8ea5ae4cb46bd7598e3c10d07329fcbd0621a2ce"
+        "affix_carrier_source": "partial:category:0:0:2feab08d1586eb4a11a41fda8ea5ae4cb46bd7598e3c10d07329fcbd0621a2ce",
+        "armor_effect_source": "7c1a72406410d4adfbe93e1c97027ed75bb37741eccfbc14c91262d07cf73fe9"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Heavy Wooden Shield",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6924c1055eb78a94925b67210473ea036d166133f044712b76912ac347658b5b",
-        "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c"
+        "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c",
+        "armor_effect_source": "33a45f5866fb8d847dfa06d726e634d42fce1f9929d8ce31186ffa4a889733a8"
     },
     {
         "affixes": [],

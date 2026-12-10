@@ -9432,6 +9432,85 @@
         "Hallowed +13",
         "Sacred +13"
       ]
+    },
+    "+1 Starter Dagger": {
+      "name": "+1 Starter Dagger",
+      "url": "/page/Item:%2B1_Starter_Dagger",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671095,
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "following": []
+    },
+    "+1 Starter Heavy Steel Shield": {
+      "name": "+1 Starter Heavy Steel Shield",
+      "url": "/page/Item:%2B1_Starter_Heavy_Steel_Shield",
+      "ml": 2,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 627669,
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "following": [
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4"
+      ]
+    },
+    "+1 Starter Heavy Wooden Shield": {
+      "name": "+1 Starter Heavy Wooden Shield",
+      "url": "/page/Item:%2B1_Starter_Heavy_Wooden_Shield",
+      "ml": 2,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 627670,
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "following": [
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4"
+      ]
     }
   }
 }
