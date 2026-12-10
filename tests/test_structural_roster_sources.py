@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 341 and owners.keys() == records.keys()
+    assert len(records) == 344 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 560
+    assert count == 572
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3691,6 +3691,9 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Axe of Famine", {"tooltips": {"Life-Devouring": "Restores the enemy.", "Strength Sapping": "Exhausts the wielder."}}),
         ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
         ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("Infested Chainmail", {"positions": [[1, 0], [3, 1], [5, 2]]}),
+        ("Epic Cloak of Night (level 20)", {"revision": 738685}),
+        ("Cloak of Night (level 16)", {"tooltips": {"Nightmare Guard": "Always triggers."}}),
         ("Epic Infested Chainmail", {"revision": 708305}),
         ("Epic Infested Scalemail", {"identity_revision": 708305}),
         ("Epic Infested Chainmail", {"positions": [[1, 0], [3, 1], [4, 2], [6, 3]]}),

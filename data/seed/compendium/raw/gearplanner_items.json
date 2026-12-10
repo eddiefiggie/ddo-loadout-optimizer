@@ -10107,31 +10107,11 @@
         "url_source": "wiki_receipt_path:eaec8a0ec258e423e8682e92d688739e7add651a60a5d1388af490b1eb1814ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of Night (level 16)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:30a95b5c58a66848d72f2fe25525e35b38208aec3964aa295683ad0fcf71a7d1"
+        "url_source": "wiki_receipt_path:30a95b5c58a66848d72f2fe25525e35b38208aec3964aa295683ad0fcf71a7d1",
+        "armor_effect_source": "69c56a9f3f89db2fe32c983cb26e94481237d42f7ae43bff79298c0bad0202d0"
     },
     {
         "affixes": [
@@ -20570,36 +20550,11 @@
         "affix_carrier_source": "partial:item:passive:e3139de8e1634530f242609bb65bd4da474fa484cbc7285f048817addd4fc11a"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cloak of Night (level 20)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:157dac603d328a072853a8bd1e7da7fea3235ebbcbfcbc94c18dff2fccd21b31"
+        "url_source": "wiki_receipt_path:157dac603d328a072853a8bd1e7da7fea3235ebbcbfcbc94c18dff2fccd21b31",
+        "armor_effect_source": "4d809e602ba7d933cda5bc9aae03f72de16f8e9333ae985ebe42cb94ab561581"
     },
     {
         "affixes": [
@@ -35482,30 +35437,15 @@
         "armor_effect_source": "c7b1f1f8de9ab61609683fa9b0f60cfc8234e30c736a8544208d670972e0ee74"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Infested Chainmail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:05155fbf6abe6692145b29ba5b9c673fba433d5f2f766d2ed8f8e8f48fd3a0df"
+        "affix_carrier_source": "partial:category:0:0:05155fbf6abe6692145b29ba5b9c673fba433d5f2f766d2ed8f8e8f48fd3a0df",
+        "armor_effect_source": "8ab7d8682beb920bec60f899d5ebd2e149171a0ae60c9ea195cee6e52d37e1a4"
     },
     {
         "affixes": [],

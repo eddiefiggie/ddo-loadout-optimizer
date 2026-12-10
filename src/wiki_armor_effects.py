@@ -532,7 +532,10 @@ SACRED_TURNING_OCCURRENCES = {
 
 
 # Separate the retained structural identity from the newly observed effect revision.
-INFESTED_EFFECT_REVISIONS = {
+UPDATED_EFFECT_REVISIONS = {
+    "Infested Chainmail": (708325, 731014),
+    "Cloak of Night (level 16)": (722706, 738685),
+    "Epic Cloak of Night (level 20)": (722703, 738687),
     "Epic Infested Chainmail": (708305, 731015),
     "Epic Infested Scalemail": (664358, 731016),
 }
@@ -542,8 +545,8 @@ def restore(item, row, metadata):
     tail = list(item["affixes"])
     identity_revision = metadata.get("revid")
     effect_revision = identity_revision
-    if item["name"] in INFESTED_EFFECT_REVISIONS:
-        expected_identity, effect_revision = INFESTED_EFFECT_REVISIONS[item["name"]]
+    if item["name"] in UPDATED_EFFECT_REVISIONS:
+        expected_identity, effect_revision = UPDATED_EFFECT_REVISIONS[item["name"]]
         if identity_revision != expected_identity or not row or row.get("identity_revision") != expected_identity:
             raise ValueError(f"{item['name']}: changed structural revision")
     if (not row or row["revision"] != effect_revision
@@ -617,8 +620,16 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
-        elif row["name"] in INFESTED_EFFECT_REVISIONS:
+        elif row["name"] in UPDATED_EFFECT_REVISIONS:
             grants = [{
+                "Invisibility Guard": ("Invisibility Guard", "Bool", 1),
+                "Ghostly": ("Ghostly", "Bool", 1),
+                "Nightmare Guard": ("Nightmare Guard", "Bool", 1),
+                "Dodge +2%": ("Dodge", "Enhancement", "2"),
+                "Dodge +4%": ("Dodge", "Enhancement", "4"),
+                "Fortification +56%": ("Fortification", "Enhancement", "56"),
+                "Sheltering +8": ("Sheltering", "Enhancement", "8"),
+                "DR 5/Good": ("DR", "Good", "5"),
                 "Fortification +111%": ("Fortification", "Enhancement", "111"),
                 "Sheltering +24": ("Sheltering", "Enhancement", "24"),
                 "DR 15/Good": ("DR", "Good", "15"),
