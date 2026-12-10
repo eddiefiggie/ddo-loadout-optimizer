@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12102026.3 ties 48 fixed effects across ten items to revision-pinned DDO Wiki receipts, including the Epic Cloaks of Night, Esper and the Restored Elfcraft Breastplate. [#911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12102026.2 ties 26 fixed item effects to revision-pinned DDO Wiki receipts for starter equipment, Infested armor, the Amulet of the Brute and two Cloaks of Night. [#911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12102026.1 adds offline checks for item, crafting and set vocabulary. The checks identify unresolved source fields for review. [#910](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/910)
@@ -164,7 +166,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12102026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12102026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

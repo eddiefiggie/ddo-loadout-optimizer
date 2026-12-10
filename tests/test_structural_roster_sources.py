@@ -2502,7 +2502,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 352 and owners.keys() == records.keys()
+    assert len(records) == 354 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2520,7 +2520,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 609
+    assert count == 620
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3699,6 +3699,11 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
         ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
         ("Drow Captain's Mask", {"positions": [[0, 0], [1, 1], [2, 2], [4, 3]]}),
+        ("Esper, the Shadowblade", {"revision": 686434}),
+        ("Esper, the Shadowblade", {"positions": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4], [5, 5]]}),
+        ("Esper, the Shadowblade", {"tooltips": {"Constricting Nightmare": "-10 Physical Resistance only."}}),
+        ("Restored Elfcraft Breastplate", {"armor_proficiency": "Medium Armor Proficiency"}),
+        ("Restored Elfcraft Breastplate", {"tooltips": {"Spell Penetration III": "Third-level spells only."}}),
         ("Drow Captain's Mask", {"revision": 702010}),
         ("Legendary Tinder", {"tooltips": {"Legendary Magma Surge": "When enemies hit the wearer."}}),
         ("Legendary Twisted Missile", {"tooltips": {"Maiming 6": "6d8 Cold damage."}}),

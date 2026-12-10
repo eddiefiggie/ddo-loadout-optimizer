@@ -192,6 +192,21 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Restored Elfcraft Breastplate": {
+        "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+        "Spell Penetration III": ("Spell Penetration", "Equipment", "3"),
+        "Spell Lore VI": ("Spell Lore", "Equipment", "6"),
+        "Potency +72": ("Potency", "Equipment", "72"),
+        "Mithral": ("Mithral", "Bool", 1),
+    },
+    "Esper, the Shadowblade": {
+        "Spellcasting Implement +29": ("Universal Spell Power", "Implement", "29"),
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Shadowblade": ("Shadowblade", "Bool", 1),
+        "Impactful 6": ("Impactful", "Bool", 1),
+        "Force Blast 6": ("Force Blast", "Bool", 1),
+        "Constricting Nightmare": ("Constricting Nightmare", "Bool", 1),
+    },
     "Legendary Twisted Missile": {
         "Dragging of Depths 6": ("The Dragging of the Depths", "Bool", 1),
         "Maiming 6": ("Maiming", "Bool", 1),
@@ -551,6 +566,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Esper, the Shadowblade": (686434, 739187),
     "Legendary Twisted Missile": (668213, 724194),
     "Drow Captain's Mask": (702010, 730995),
     "Epic Cloak of Night (level 24)": (722702, 738690),

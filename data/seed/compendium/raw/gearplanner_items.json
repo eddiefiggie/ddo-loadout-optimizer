@@ -25895,44 +25895,14 @@
         "affix_carrier_source": "numeric:caf2ce35a61b36faeea4fa9ef7521be8d70701e6e80e1f18c60a63efefa6bc7f"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Constricting Nightmare",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Esper, the Shadowblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "457fc04a946a3b840b0e438017a5e713e098cd3991d5b75941debedc8b8ec720"
     },
     {
         "affixes": [],
@@ -69320,37 +69290,12 @@
         "affix_carrier_source": "numeric:cd6e43b69e84fc0bacedb5256b0a48abb1c255762331c67a3c95c639eedbf01b"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Restored Elfcraft Breastplate",
         "quest_source": "wiki",
         "url_source": "wiki_receipt_path:e9996b80d70b2ce0c0feba344ec6a6ef60fe2c0be56c0fb472b70f8562b49ba4",
-        "structure_source": "wiki_equipment_category_708256"
+        "structure_source": "wiki_equipment_category_708256",
+        "armor_effect_source": "0bed598fbc4db4f77a6bc64260b698325daafe4984dd10fb1ef15f748b806c18"
     },
     {
         "affixes": [],
