@@ -480,3 +480,30 @@ def test_the_built_augment_carries_the_wiki_magnitude():
            if v["source_item"] == "Facet of Condensed Power" for a in v["affixes"]]
     assert got == [("Magical Efficiency", "Enhancement", "10%")], got
     assert data["metadata"]["value_corrections_coverage_augments"]["hit_names"] == []
+
+
+def test_legendary_null_blade_exported_weapon_bonus():
+    with open(DATASET, encoding="utf-8") as source:
+        items = json.load(source)["items"]
+    blade, = (item for item in items if item["source_item"] == "Legendary Null Blade")
+    assert blade["affixes"][0] == {
+        "name": "Enhancement Bonus (Weapon)", "type": "Enhancement",
+        "value": "16", "eligible": True,
+    }
+
+
+def test_null_blade_correction_rejects_stale_identity_position_type_and_value():
+    from unittest import TestCase
+    check = TestCase()
+    affix = {"name": "Enhancement Bonus (Weapon)", "type": "Enhancement", "value": "+5"}
+    host = {"name": "Legendary Null Blade", "url": "/page/Item:Legendary_Null_Blade",
+            "ml": 35, "type": "Short Swords", "slot": "Weapon", "affixes": [affix]}
+    for changes in ({"ml": 34}, {"affixes": [affix, affix]},
+                    {"affixes": [{"name": "Other"}, affix]},
+                    {"affixes": [{**affix, "type": "Insight"}]},
+                    {"affixes": [{**affix, "value": "16"}]}):
+        with check.assertRaises(ValueError):
+            value_corrections.correct_legendary_null_blade([{**host, **changes}])
+    with check.assertRaises(ValueError):
+        value_corrections.correct_legendary_null_blade([host, host])
+    assert affix["value"] == "+5"
