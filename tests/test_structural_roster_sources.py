@@ -1459,7 +1459,9 @@ def test_corrected_level_rejects_historical_level_and_wrong_url_receipt():
 def test_category_exceptions_require_exact_host_revision_and_excluded_index():
     shard = HM.load()
     name = "Restored Elfcraft Breastplate"
-    base = {"name": name, "structure_source": "wiki_equipment_category_708256"}
+    rows = json.loads(Path(planner_items.RAW_PATH).read_text())
+    base = next(item for item in rows if item["name"] == name)
+    assert base["structure_source"] == "wiki_equipment_category_708256"
     assert next(HM.resolve_structure([base], shard))["type"] == "Light armor"
     index = {"name": "Leaves of the Forest", "structure_source": "excluded_index_714483"}
     assert next(HM.resolve_structure([index], shard))["ml"] == 1
