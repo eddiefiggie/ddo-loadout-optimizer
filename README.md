@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12102026.4 sources 39 fixed item placements and corrects Legendary Null Blade’s weapon enhancement from +5 to +16. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911) · [Weapon correction #1297](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1297)
+Build 12102026.5 sources 43 fixed placements across 15 items, including Crystallized Eternity and Docent of Shadow variants. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12102026.2 ties 26 fixed item effects to revision-pinned DDO Wiki receipts for starter equipment, Infested armor, the Amulet of the Brute and two Cloaks of Night. [#911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
@@ -166,7 +166,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12102026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12102026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
