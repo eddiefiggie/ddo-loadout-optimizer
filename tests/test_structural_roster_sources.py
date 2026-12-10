@@ -630,6 +630,27 @@ def test_back_category_receipts_and_level_holds():
         assert sorted(labels) == sorted(receipt["printed_choices"].split("|"))
 
 
+def test_vocabulary_walk_restores_standalone_and_mixed_effect_receipts_once():
+    from unittest import TestCase
+    from src import vocabulary
+
+    items = json.loads(Path(planner_items.RAW_PATH).read_text())
+    for name, mixed, target in (
+        ("Esper, the Shadowblade", False, "Constricting Nightmare"),
+        ("Epic Cloak of Night (level 24)", False, "Nightmare Guard"),
+        ("Legendary Twisted Missile", True, "Weaken Undead"),
+    ):
+        item = next(row for row in items if row["name"] == name)
+        assert ("affix_carrier_source" in item) == mixed
+        expected = next(HM.resolve_structure([item]))["affixes"]
+        assert target in [grant["name"] for grant in expected]
+        assert list(vocabulary.iter_affixes(item)) == expected
+        for changed in (dict(item, armor_effect_source="stale"),
+                        dict(item, affixes=[{"name": "Invented grant", "value": 1}])):
+            with TestCase().assertRaises(ValueError):
+                list(vocabulary.iter_affixes(changed))
+
+
 def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift():
     from unittest.mock import patch
     from src import vocabulary as vocab, wiki_affix_carriers as carriers

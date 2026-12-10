@@ -2778,6 +2778,16 @@ def restore_item_occurrences(item, receipt, row):
     return tail
 
 
+def armor_effect_affixes(item):
+    name = item["name"]
+    from src import harvest_meta, wiki_armor_effects
+    meta_path = Path(harvest_meta.SHARD_PATH)
+    metadata = _records(meta_path, meta_path.stat().st_mtime_ns).get(name, {})
+    row = wiki_armor_effects.armor_effect_hosts().get(name)
+    restored = wiki_armor_effects.restore(item, row, metadata)
+    return row["revision"], restored
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -2786,13 +2796,10 @@ def carrier_affixes(item):
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
     if "armor_effect_source" in item:
-        from src import harvest_meta, wiki_armor_effects
-        meta_path = Path(harvest_meta.SHARD_PATH)
-        metadata = _records(meta_path, meta_path.stat().st_mtime_ns).get(name, {})
-        row = wiki_armor_effects.armor_effect_hosts().get(name)
-        item = dict(item, affixes=wiki_armor_effects.restore(item, row, metadata))
+        revision, restored = armor_effect_affixes(item)
+        item = dict(item, affixes=restored)
         if token == "partial:item:armor":
-            return row["revision"], item["affixes"]
+            return revision, restored
     row = item_occurrence_hosts().get(name)
     if row is not None or "occurrence_source" in item:
         item = dict(item, affixes=restore_item_occurrences(item, receipt, row))
