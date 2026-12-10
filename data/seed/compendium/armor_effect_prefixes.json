@@ -10256,6 +10256,119 @@
       "armor_proficiency": "Light Armor Proficiency",
       "body_armor_bonus": 20,
       "material": "Mithral"
+    },
+    "Brine Shaman's Staff": {
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "ml": 6,
+      "name": "Brine Shaman's Staff",
+      "url": "/page/Item:Brine_Shaman%27s_Staff",
+      "revision": 730801,
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +6",
+        "+2 Enhancement Bonus",
+        "Glaciation +48",
+        "Magnetism +48",
+        "Ice Lore I",
+        "Lightning Lore I",
+        "Tidal",
+        "Gust of Wind"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +6": "+6 Implement Universal Spell Power.",
+        "+2 Enhancement Bonus": "+2 Enhancement weapon attack and damage.",
+        "Tidal": "Successful hit deals 1d4 extra damage, doubled against Fire trait; damage type unspecified.",
+        "Gust of Wind": "Caster level 3, three charges, zero per day. Charges recover over time, not on rest.",
+        "Ice Lore I": "11% Equipment critical chance with Cold spells.",
+        "Lightning Lore I": "11% Equipment critical chance with Electricity spells."
+      },
+      "trait_required": "None",
+      "identity_revision": 628794
+    },
+    "Epic Cavalry Plate (legacy) (level 24)": {
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "ml": 24,
+      "name": "Epic Cavalry Plate (legacy) (level 24)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(legacy)_(level_24)",
+      "revision": 708443,
+      "wiki_type": "Heavy Armor",
+      "prefix": [
+        "Upgradeable Tier 1",
+        "+6 Enhancement Bonus",
+        "Demonic Shield",
+        "Greater False Life",
+        "DR 13/Chaotic",
+        "Resistance +7",
+        "Mithral"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Demonic Shield": "When hit in melee, chance to gain +30 Profane temporary HP.",
+        "DR 13/Chaotic": "Reduces physical damage by 13 except from Chaotic aligned attacks.",
+        "Resistance +7": "+7 Resistance to Fortitude, Reflex and Will saves.",
+        "Mithral": "Armor counts as one category lighter; arcane spell failure decreases 10%, maximum Dexterity bonus increases 2 and armor check penalty decreases 3.",
+        "Greater False Life": "+30 maximum health."
+      },
+      "race_excluded": "Warforged",
+      "armor_proficiency": "Medium Armor Proficiency",
+      "body_armor_bonus": 30,
+      "material": "Mithral",
+      "maximum_dexterity_bonus": 3,
+      "armor_check_penalty": -2,
+      "arcane_spell_failure_percent": 25,
+      "upgrade_tiers": {
+        "2": [
+          "+7 Enhancement Bonus",
+          "Superior False Life: +40 maximum health",
+          "DR 14/Chaotic"
+        ],
+        "3": [
+          "Blue Augment Slot"
+        ]
+      }
     }
   }
 }

@@ -192,6 +192,19 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Epic Cavalry Plate (legacy) (level 24)": {
+        "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+        "Demonic Shield": ("Demonic Shield", "Bool", 1),
+        "DR 13/Chaotic": ("DR", "Chaotic", "13"),
+        "Resistance +7": ("Resistance", "Resistance", "7"),
+        "Mithral": ("Mithral", "Bool", 1),
+    },
+    "Brine Shaman's Staff": {
+        "Spellcasting Implement +6": ("Universal Spell Power", "Implement", "6"),
+        "+2 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+2"),
+        "Tidal": ("Tidal", "Bool", 1),
+        "Gust of Wind": ("Gust of Wind clicky", "Bool", 1),
+    },
     "Restored Elfcraft Breastplate": {
         "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
         "Spell Penetration III": ("Spell Penetration", "Equipment", "3"),
@@ -566,6 +579,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Brine Shaman's Staff": (628794, 730801),
     "Esper, the Shadowblade": (686434, 739187),
     "Legendary Twisted Missile": (668213, 724194),
     "Drow Captain's Mask": (702010, 730995),

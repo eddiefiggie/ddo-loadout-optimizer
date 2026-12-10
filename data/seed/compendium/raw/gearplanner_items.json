@@ -7096,16 +7096,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "1"
@@ -7114,23 +7104,14 @@
                 "name": "Lightning Lore",
                 "type": "Equipment",
                 "value": "1"
-            },
-            {
-                "name": "Tidal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Gust of Wind clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Brine Shaman's Staff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0cd1abf89dcd7877d2e58d8b44cb60a43ce5bdeeb32671e7daef5686d0ac88f6",
-        "affix_carrier_source": "partial:lines:7ebcd4e922e4a08a652ae2d8d6ccb27df53720e85e4f26af29b092a9e87f3e44"
+        "affix_carrier_source": "partial:lines:7ebcd4e922e4a08a652ae2d8d6ccb27df53720e85e4f26af29b092a9e87f3e44",
+        "armor_effect_source": "b7db58a2094552dea0b2c526fe742b8a9a880956e72075456956ed401073c02c"
     },
     {
         "affixes": [
@@ -20322,40 +20303,16 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "13"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Cavalry Plate (legacy) (level 24)",
         "quest_source": "wiki",
         "url_source": "wiki_receipt_path:851c4cc8b37c4ccdc629f1345e4e9e8d6dda9abfd9f57cdd62ef76542e216bcb",
-        "structure_source": "wiki_equipment_category_708443"
+        "structure_source": "wiki_equipment_category_708443",
+        "armor_effect_source": "bbc4532c2f9f74b7edf90630410464477bf7ca929dd9cafbdf850c5cf6c7bfd8"
     },
     {
         "affixes": [],
