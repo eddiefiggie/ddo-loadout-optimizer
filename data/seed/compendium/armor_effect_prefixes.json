@@ -9432,6 +9432,339 @@
         "Hallowed +13",
         "Sacred +13"
       ]
+    },
+    "+1 Starter Dagger": {
+      "name": "+1 Starter Dagger",
+      "url": "/page/Item:%2B1_Starter_Dagger",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671095,
+      "wiki_type": "Dagger",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "following": []
+    },
+    "+1 Starter Heavy Steel Shield": {
+      "name": "+1 Starter Heavy Steel Shield",
+      "url": "/page/Item:%2B1_Starter_Heavy_Steel_Shield",
+      "ml": 2,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 627669,
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "following": [
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4"
+      ]
+    },
+    "+1 Starter Heavy Wooden Shield": {
+      "name": "+1 Starter Heavy Wooden Shield",
+      "url": "/page/Item:%2B1_Starter_Heavy_Wooden_Shield",
+      "ml": 2,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 627670,
+      "wiki_type": "Large Shield",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
+      },
+      "following": [
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4"
+      ]
+    },
+    "Epic Infested Chainmail": {
+      "name": "Epic Infested Chainmail",
+      "url": "/page/Item:Epic_Infested_Chainmail",
+      "ml": 20,
+      "type": "Light armor",
+      "slot": "Armor",
+      "revision": 731015,
+      "identity_revision": 708305,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good",
+        "Spell Resistance +28",
+        "Blue Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Fortification +111%": "+111% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Sheltering +24": "+24 Enhancement to both Physical and Magical Resistance Ratings.",
+        "DR 15/Good": "Reduces physical damage by 15 except from Good attacks.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      },
+      "race_excluded": "Warforged",
+      "armor_proficiency": "Light Armor Proficiency",
+      "body_armor_bonus": 14
+    },
+    "Epic Infested Scalemail": {
+      "name": "Epic Infested Scalemail",
+      "url": "/page/Item:Epic_Infested_Scalemail",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "revision": 731016,
+      "identity_revision": 664358,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good",
+        "Spell Resistance +28",
+        "Blue Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Fortification +111%": "+111% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Sheltering +24": "+24 Enhancement to both Physical and Magical Resistance Ratings.",
+        "DR 15/Good": "Reduces physical damage by 15 except from Good attacks.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      }
+    },
+    "Amulet of the Brute": {
+      "name": "Amulet of the Brute",
+      "url": "/page/Item:Amulet_of_the_Brute",
+      "ml": 1,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "revision": 628245,
+      "wiki_type": "Jewelry/Necklace",
+      "race": "None",
+      "printed_minimum_level": "None",
+      "prefix": [
+        "Curse of Dullness",
+        "Curse of Foolishness",
+        "Constitution +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Curse of Dullness": "Passive -1 Penalty to Intelligence; lowers item minimum level.",
+        "Curse of Foolishness": "Passive -1 Penalty to Wisdom; lowers item minimum level.",
+        "Constitution +1": "+1 Enhancement bonus to wearer Constitution."
+      }
+    },
+    "Infested Chainmail": {
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Light armor",
+      "name": "Infested Chainmail",
+      "url": "/page/Item:Infested_Chainmail",
+      "identity_revision": 708325,
+      "revision": 731014,
+      "race_excluded": "Warforged",
+      "armor_proficiency": "Light Armor Proficiency",
+      "body_armor_bonus": 8,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Fortification +56%",
+        "Disease Guard",
+        "Sheltering +8",
+        "DR 5/Good",
+        "Blue Augment Slot",
+        "Mythic Armor Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Fortification +56%": "+56% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Sheltering +8": "+8 Enhancement to both Physical and Magical Resistance Ratings.",
+        "DR 5/Good": "Reduces physical damage by 5 except from Good attacks."
+      }
+    },
+    "Cloak of Night (level 16)": {
+      "ml": 16,
+      "slot": "Cloak",
+      "type": "Back items",
+      "name": "Cloak of Night (level 16)",
+      "url": "/page/Item:Cloak_of_Night_(level_16)",
+      "identity_revision": 722706,
+      "revision": 738685,
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Invisibility Guard",
+        "Ghostly",
+        "Deathblock",
+        "Nightmare Guard",
+        "Dodge +2%"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Invisibility Guard": "When foes hit the wearer, a chance to grant the wearer invisibility that persists through attack and damage for 10 seconds.",
+        "Ghostly": "While equipped: partial incorporeality; melee attacks bypass incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Nightmare Guard": "Chance to terrorize foes hitting the wearer. Mind Thrust deals 5d8 Force, Will against Enchantments negates; may act as Phantasmal Killer.",
+        "Dodge +2%": "+2% Enhancement to Dodge."
+      }
+    },
+    "Epic Cloak of Night (level 20)": {
+      "ml": 20,
+      "slot": "Cloak",
+      "type": "Back items",
+      "name": "Epic Cloak of Night (level 20)",
+      "url": "/page/Item:Epic_Cloak_of_Night_(level_20)",
+      "identity_revision": 722703,
+      "revision": 738687,
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Invisibility Guard",
+        "Ghostly",
+        "Deathblock",
+        "Nightmare Guard",
+        "Dodge +4%",
+        "DR 5/Good"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Invisibility Guard": "When foes hit the wearer, a chance to grant the wearer invisibility that persists through attack and damage for 10 seconds.",
+        "Ghostly": "While equipped: partial incorporeality; melee attacks bypass incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Nightmare Guard": "Chance to terrorize foes hitting the wearer. Mind Thrust deals 5d8 Force, Will against Enchantments negates; may act as Phantasmal Killer.",
+        "Dodge +4%": "+4% Enhancement to Dodge.",
+        "DR 5/Good": "Reduces physical damage by 5 except from Good attacks."
+      }
     }
   }
 }

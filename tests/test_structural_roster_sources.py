@@ -1673,12 +1673,19 @@ def test_category_first_enhancement_receipts_and_negative_controls():
     restored = next(HM.resolve_structure([shield]))
     assert restored["slot"] == "Offhand"
     assert restored["affixes"][0] == {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+5"}
-    sample = next(r for r in owners if "armor_effect_source" not in r and r["affixes"])
-    name = sample["name"]
+    # Exercise the single category-prefix path; layered item receipts restore additional grants.
+    name = "Assassin Initiate's Leathers (level 13)"
+    sample = next(r for r in owners if r["name"] == name)
+    assert sample["affix_carrier_source"].startswith("partial:category:0:0:")
+    assert sample["affixes"] == [{"name": "Deception", "type": "Sneak Attack", "value": "2"}]
     evidence = hosts[name]
     typed = json.loads(carriers.SHARD.read_text())["records"][name]
     resolved = next(HM.resolve_structure([sample]))
-    assert resolved["affixes"][1:] == sample["affixes"]
+    assert evidence["item_revision"] == "708564" and evidence["line"] == "+4 Enhancement Bonus"
+    assert resolved["affixes"] == [
+        {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+4"},
+        *sample["affixes"],
+    ]
     raises = TestCase().assertRaises
     for field, value in (("category_revision", 1), ("item_revision", 1), ("line", "+1 Enhancement Bonus (Tier 1)"),
                          ("item", "another host"), ("path", "/page/Item:Other"), ("ml", 99)):
@@ -2495,7 +2502,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 335 and owners.keys() == records.keys()
+    assert len(records) == 344 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2520,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 546
+    assert count == 572
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3691,6 +3698,18 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Axe of Famine", {"tooltips": {"Life-Devouring": "Restores the enemy.", "Strength Sapping": "Exhausts the wielder."}}),
         ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
         ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("Infested Chainmail", {"positions": [[1, 0], [3, 1], [5, 2]]}),
+        ("Epic Cloak of Night (level 20)", {"revision": 738685}),
+        ("Cloak of Night (level 16)", {"tooltips": {"Nightmare Guard": "Always triggers."}}),
+        ("Epic Infested Chainmail", {"revision": 708305}),
+        ("Epic Infested Scalemail", {"identity_revision": 708305}),
+        ("Epic Infested Chainmail", {"positions": [[1, 0], [3, 1], [4, 2], [6, 3]]}),
+        ("Epic Infested Scalemail", {"tooltips": {"Sheltering +24": "Physical resistance only."}}),
+        ("Amulet of the Brute", {"printed_minimum_level": "1"}),
+        ("Amulet of the Brute", {"tooltips": {"Curse of Dullness": "Penalty to Wisdom."}}),
+        ("+1 Starter Dagger", {"positions": [[2, 0]]}),
+        ("+1 Starter Heavy Steel Shield", {"revision": 627670}),
+        ("+1 Starter Heavy Wooden Shield", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
         ("+1 Starter Greatsword", {"positions": [[1, 0]]}),
         ("+1 Starter Handwraps", {"weapon_group": "Slashing"}),
         ("+1 Starter Kama", {"tooltips": {"Starter": "Can be traded and crafted."}}),

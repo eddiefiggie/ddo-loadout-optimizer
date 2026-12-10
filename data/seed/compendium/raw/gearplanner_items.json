@@ -17,18 +17,13 @@
         "armor_effect_source": "78da53efac6e2ca3a7716183ac080ecf7a146be2baa11dd4ae16dd82e1698351"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2077c12aa0d2970bb928d0641d0a15d3ab296fa9c1abcfd1c7b5bd6d5ae9cfea",
-        "affix_carrier_source": "partial:category:0:0:a42f76c09a8a71842d5aedbec44b48c51cfd1f20b0142db8d1d5f70537a156fd"
+        "affix_carrier_source": "partial:category:0:0:a42f76c09a8a71842d5aedbec44b48c51cfd1f20b0142db8d1d5f70537a156fd",
+        "armor_effect_source": "717b84ec29b4932b590929d8579ca7ed344ad6e0448c2c61f239edfec4596cb1"
     },
     {
         "affixes": [],
@@ -86,30 +81,20 @@
         "affix_carrier_source": "partial:item:passive:0770c242927d7c91ac784470b7f2b9f1b68e7df9f9913cbdc4074100a6120931"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Heavy Steel Shield",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ff352aa9ffec1915169d5a37b882ccc701fa77c53d8046067a202442753928de",
-        "affix_carrier_source": "partial:category:0:0:2feab08d1586eb4a11a41fda8ea5ae4cb46bd7598e3c10d07329fcbd0621a2ce"
+        "affix_carrier_source": "partial:category:0:0:2feab08d1586eb4a11a41fda8ea5ae4cb46bd7598e3c10d07329fcbd0621a2ce",
+        "armor_effect_source": "7c1a72406410d4adfbe93e1c97027ed75bb37741eccfbc14c91262d07cf73fe9"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Heavy Wooden Shield",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6924c1055eb78a94925b67210473ea036d166133f044712b76912ac347658b5b",
-        "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c"
+        "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c",
+        "armor_effect_source": "33a45f5866fb8d847dfa06d726e634d42fce1f9929d8ce31186ffa4a889733a8"
     },
     {
         "affixes": [],
@@ -1406,27 +1391,12 @@
         "affix_carrier_source": "numeric:3ab61ff502cd6068ecdea6c71758d55f5a7010273567e42f5596afa88e65dd9f"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Amulet of the Brute",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5a7e87c4cb0de4b78e7f66c8bb72ab1eaec16c8e18ef9c45c9e0bf807fa567a9"
+        "url_source": "wiki_receipt_path:5a7e87c4cb0de4b78e7f66c8bb72ab1eaec16c8e18ef9c45c9e0bf807fa567a9",
+        "armor_effect_source": "131f70d5fca8ab2eb5576f1dd1d5e95d1002f2e59a2fddb65a66043d1c4d5a20"
     },
     {
         "affixes": [],
@@ -10137,31 +10107,11 @@
         "url_source": "wiki_receipt_path:eaec8a0ec258e423e8682e92d688739e7add651a60a5d1388af490b1eb1814ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of Night (level 16)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:30a95b5c58a66848d72f2fe25525e35b38208aec3964aa295683ad0fcf71a7d1"
+        "url_source": "wiki_receipt_path:30a95b5c58a66848d72f2fe25525e35b38208aec3964aa295683ad0fcf71a7d1",
+        "armor_effect_source": "69c56a9f3f89db2fe32c983cb26e94481237d42f7ae43bff79298c0bad0202d0"
     },
     {
         "affixes": [
@@ -20600,36 +20550,11 @@
         "affix_carrier_source": "partial:item:passive:e3139de8e1634530f242609bb65bd4da474fa484cbc7285f048817addd4fc11a"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cloak of Night (level 20)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:157dac603d328a072853a8bd1e7da7fea3235ebbcbfcbc94c18dff2fccd21b31"
+        "url_source": "wiki_receipt_path:157dac603d328a072853a8bd1e7da7fea3235ebbcbfcbc94c18dff2fccd21b31",
+        "armor_effect_source": "4d809e602ba7d933cda5bc9aae03f72de16f8e9333ae985ebe42cb94ab561581"
     },
     {
         "affixes": [
@@ -22727,62 +22652,22 @@
         "armor_effect_source": "a65af10648fa542410acca9c1413203443ed84a39271babf4b8d27f7fa372f6f"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Infested Chainmail",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:22320ff8b4f218ee92b2842985e505488e49e5ae9e267d1f3212898dbb4962cb"
+        "affix_carrier_source": "partial:category:0:0:22320ff8b4f218ee92b2842985e505488e49e5ae9e267d1f3212898dbb4962cb",
+        "armor_effect_source": "d008de1c48a0f806084e889c157a19277cd757dc198bcbffd6cfa8852918c43f"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Infested Scalemail",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:60b2289c1c722a7adda9562916b20035e5d4db3cfc751f13e3fc34a5544d6b92"
+        "affix_carrier_source": "partial:category:0:0:60b2289c1c722a7adda9562916b20035e5d4db3cfc751f13e3fc34a5544d6b92",
+        "armor_effect_source": "ede8813e5bcf3862099b88de3a4983647e80fbfbca4f4352a0e701d330140a0d"
     },
     {
         "affixes": [],
@@ -35552,30 +35437,15 @@
         "armor_effect_source": "c7b1f1f8de9ab61609683fa9b0f60cfc8234e30c736a8544208d670972e0ee74"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "56"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Infested Chainmail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:05155fbf6abe6692145b29ba5b9c673fba433d5f2f766d2ed8f8e8f48fd3a0df"
+        "affix_carrier_source": "partial:category:0:0:05155fbf6abe6692145b29ba5b9c673fba433d5f2f766d2ed8f8e8f48fd3a0df",
+        "armor_effect_source": "8ab7d8682beb920bec60f899d5ebd2e149171a0ae60c9ea195cee6e52d37e1a4"
     },
     {
         "affixes": [],
