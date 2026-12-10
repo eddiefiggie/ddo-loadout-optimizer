@@ -133,3 +133,41 @@ def test_malformed_explicit_siblings_cannot_hide_among_valid_grants():
                 assert str(exc) == "malformed explicit affix at index 2"
             else:
                 raise AssertionError((channel, bad))
+
+
+def test_direct_and_nested_grants_share_shape_validation_in_each_channel():
+    baseline = {"affix_names": ["Strength"], "bonus_types": ["Enhancement"]}
+    valid = [
+        {"name": "Strength", "value": 1},
+        {"stat": "Strength", "value": 1},
+        {"name": "Strength", "type": "Enhancement", "value": 1},
+        {"stat": "Strength", "bonus_type": "Enhancement", "value": 1},
+        {"name": "display label", "stat": "Strength", "values_by_ml": [1]},
+    ]
+    malformed = [
+        {**valid[0], "bonus_type": "Unexpected"},
+        {**valid[1], "type": "Unexpected"},
+        {**valid[2], "bonus_type": "Enhancement"},
+        {**valid[3], "type": "Enhancement"},
+        {**valid[4], "type": "Unexpected"},
+        {"type": "Enhancement", "value": 1},
+        {"bonus_type": "Enhancement", "value": 1},
+    ]
+    for channel in range(3):
+        for nested in (False, True):
+            rows = valid.copy()
+            populations = [[valid[0]] for _ in range(3)]
+            populations[channel] = {"affixes": rows} if nested else rows
+            assert vocabulary.check_referential_integrity(
+                *populations, baseline, {}, complete_channels=True) == len(valid) + 2
+            for bad in malformed:
+                rows.append(bad)
+                try:
+                    vocabulary.check_referential_integrity(
+                        *populations, baseline, {}, complete_channels=True)
+                except vocabulary.IntegrityError as exc:
+                    expected = f"explicit affix at index {len(valid)}" if nested else "direct affix"
+                    assert str(exc) == f"malformed {expected}"
+                else:
+                    raise AssertionError((channel, nested, bad))
+                rows.pop()

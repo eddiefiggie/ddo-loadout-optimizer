@@ -68,20 +68,23 @@ def _load(path):
         return json.load(f)
 
 
+def _validated_grant(row, location):
+    if isinstance(row, dict):
+        if "stat" in row:
+            if "values_by_ml" in row and ("quarantined" in row or "magnitude_sourced" in row):
+                raise IntegrityError("Essence placement metadata supplied as assembled grants")
+            if "type" not in row and ("value" in row or "values_by_ml" in row):
+                return row
+        elif "name" in row and "value" in row and not {"bonus_type", "values_by_ml"}.intersection(row):
+            return row
+    raise IntegrityError(f"malformed {location}")
+
+
 def _explicit_grants(rows):
-    """Validate every entry in an explicit affix list, including malformed siblings."""
     if not isinstance(rows, list):
         raise IntegrityError("expected a list of explicit affixes")
     for index, row in enumerate(rows):
-        if isinstance(row, dict):
-            if "stat" in row and "type" not in row and ("value" in row or "values_by_ml" in row):
-                yield from iter_affixes(row, assembled=True)
-                continue
-            if ("name" in row and "value" in row and
-                    not {"bonus_type", "values_by_ml", "stat"}.intersection(row)):
-                yield row
-                continue
-        raise IntegrityError(f"malformed explicit affix at index {index}")
+        yield _validated_grant(row, f"explicit affix at index {index}")
 
 
 def iter_affixes(obj, *, assembled=False):
@@ -114,16 +117,16 @@ def iter_affixes(obj, *, assembled=False):
     instead of recursing past it.
     """
     if isinstance(obj, dict):
-        if assembled and ("wiki_groups" in obj and "groups" in obj or
-                          "stat" in obj and "values_by_ml" in obj and
-                          ("magnitude_sourced" in obj or "quarantined" in obj)):
+        if assembled and "wiki_groups" in obj and "groups" in obj:
             raise IntegrityError("Essence placement metadata supplied as assembled grants")
         if "affix_carrier_source" in obj:
             from src.wiki_affix_carriers import carrier_affixes
             rows = carrier_affixes(obj)[1]
             yield from (_explicit_grants(rows) if assembled else rows)
-        if (("name" in obj and "value" in obj) or
-                (assembled and "stat" in obj and ("value" in obj or "values_by_ml" in obj))):
+        if assembled and ("stat" in obj or "values_by_ml" in obj or
+                          "value" in obj and {"name", "type", "bonus_type"}.intersection(obj)):
+            yield _validated_grant(obj, "direct affix")
+        elif not assembled and "name" in obj and "value" in obj:
             yield obj
         else:
             for key, v in obj.items():
