@@ -285,6 +285,8 @@ python3 tests/run_tests.py        # Python suite (stdlib only; pytest also works
 ./scripts/run_js_tests.sh         # JS suite — one file at a time, stops on first failure
 ```
 
+For an opt-in parallel Python run on a clean committed checkout, build the dataset first, then run `python3 tests/run_local_shards.py` with Python 3.11 or newer. It rebuilds and verifies the dataset from HEAD, runs the same full suite in three detached worktrees with separate temporary directories, and audits every successful test ID. It prints the path to the retained shard logs. The serial command above also supports work in progress. Run JS, isolated performance and stamp checks separately.
+
 Run the JS suite through **`scripts/run_js_tests.sh`** rather than a bare loop. It invokes one file at a time (`node a.js b.js` executes only the first, which has silently skipped the golden solver check before), exits non-zero on the first red file, and builds the gitignored `web/data/items.json` if it is missing — otherwise `dataset.test.js` and `browse.test.js` throw on require and a bare loop swallows the exit code.
 
 `web/data/items.json` is a **generated artifact** (gitignored) — edit the pipeline (`build_dataset.py`, `src/`) and the seed data, never the JSON. `web/` is a self-contained static site deployed to GitHub Pages by `.github/workflows/deploy.yml`, which rebuilds the dataset and runs the full suite on every push to `main` before deploying.
