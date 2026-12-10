@@ -9511,6 +9511,132 @@
       "following": [
         "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4"
       ]
+    },
+    "Epic Infested Chainmail": {
+      "name": "Epic Infested Chainmail",
+      "url": "/page/Item:Epic_Infested_Chainmail",
+      "ml": 20,
+      "type": "Light armor",
+      "slot": "Armor",
+      "revision": 731015,
+      "identity_revision": 708305,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good",
+        "Spell Resistance +28",
+        "Blue Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Fortification +111%": "+111% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Sheltering +24": "+24 Enhancement to both Physical and Magical Resistance Ratings.",
+        "DR 15/Good": "Reduces physical damage by 15 except from Good attacks.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      },
+      "race_excluded": "Warforged",
+      "armor_proficiency": "Light Armor Proficiency",
+      "body_armor_bonus": 14
+    },
+    "Epic Infested Scalemail": {
+      "name": "Epic Infested Scalemail",
+      "url": "/page/Item:Epic_Infested_Scalemail",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "revision": 731016,
+      "identity_revision": 664358,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good",
+        "Spell Resistance +28",
+        "Blue Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Fortification +111%": "+111% Enhancement to chance of reducing critical damage on a critical hit.",
+        "Sheltering +24": "+24 Enhancement to both Physical and Magical Resistance Ratings.",
+        "DR 15/Good": "Reduces physical damage by 15 except from Good attacks.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      }
+    },
+    "Amulet of the Brute": {
+      "name": "Amulet of the Brute",
+      "url": "/page/Item:Amulet_of_the_Brute",
+      "ml": 1,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "revision": 628245,
+      "wiki_type": "Jewelry/Necklace",
+      "race": "None",
+      "printed_minimum_level": "None",
+      "prefix": [
+        "Curse of Dullness",
+        "Curse of Foolishness",
+        "Constitution +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Curse of Dullness": "Passive -1 Penalty to Intelligence; lowers item minimum level.",
+        "Curse of Foolishness": "Passive -1 Penalty to Wisdom; lowers item minimum level.",
+        "Constitution +1": "+1 Enhancement bonus to wearer Constitution."
+      }
     }
   }
 }

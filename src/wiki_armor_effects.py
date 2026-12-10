@@ -192,6 +192,11 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Amulet of the Brute": {
+        "Curse of Dullness": ("Curse of Dullness", "Bool", 1),
+        "Curse of Foolishness": ("Curse of Foolishness", "Bool", 1),
+        "Constitution +1": ("Constitution", "Enhancement", "1"),
+    },
     "Moldy Quarterstaff": {"Starter": ("Starter", "Bool", 1)},
     "Moldy Light Crossbow": {"Starter": ("Starter", "Bool", 1)},
     "Rusty Rapier": {"Starter": ("Starter", "Bool", 1)},
@@ -526,9 +531,22 @@ SACRED_TURNING_OCCURRENCES = {
 }
 
 
+# Separate the retained structural identity from the newly observed effect revision.
+INFESTED_EFFECT_REVISIONS = {
+    "Epic Infested Chainmail": (708305, 731015),
+    "Epic Infested Scalemail": (664358, 731016),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
-    if (not row or row["revision"] != metadata.get("revid")
+    identity_revision = metadata.get("revid")
+    effect_revision = identity_revision
+    if item["name"] in INFESTED_EFFECT_REVISIONS:
+        expected_identity, effect_revision = INFESTED_EFFECT_REVISIONS[item["name"]]
+        if identity_revision != expected_identity or not row or row.get("identity_revision") != expected_identity:
+            raise ValueError(f"{item['name']}: changed structural revision")
+    if (not row or row["revision"] != effect_revision
             or any(key in item and row[key] != item[key] for key in ("name", "url", "ml", "slot", "type"))
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
@@ -598,6 +616,13 @@ def restore(item, row, metadata):
                 "Proficiency: Longbow": ("Proficiency: Longbow", "Bool", 1),
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
+            }[label]]
+        elif row["name"] in INFESTED_EFFECT_REVISIONS:
+            grants = [{
+                "Fortification +111%": ("Fortification", "Enhancement", "111"),
+                "Sheltering +24": ("Sheltering", "Enhancement", "24"),
+                "DR 15/Good": ("DR", "Good", "15"),
+                "Spell Resistance +28": ("Spell Resistance", "Enhancement", "28"),
             }[label]]
         elif row["name"] in WHIRLING_BELT_VALUES:
             duration, doublestrike, deception, mastery = WHIRLING_BELT_VALUES[row["name"]]

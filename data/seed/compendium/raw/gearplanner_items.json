@@ -1391,27 +1391,12 @@
         "affix_carrier_source": "numeric:3ab61ff502cd6068ecdea6c71758d55f5a7010273567e42f5596afa88e65dd9f"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Dullness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Amulet of the Brute",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5a7e87c4cb0de4b78e7f66c8bb72ab1eaec16c8e18ef9c45c9e0bf807fa567a9"
+        "url_source": "wiki_receipt_path:5a7e87c4cb0de4b78e7f66c8bb72ab1eaec16c8e18ef9c45c9e0bf807fa567a9",
+        "armor_effect_source": "131f70d5fca8ab2eb5576f1dd1d5e95d1002f2e59a2fddb65a66043d1c4d5a20"
     },
     {
         "affixes": [],
@@ -22712,62 +22697,22 @@
         "armor_effect_source": "a65af10648fa542410acca9c1413203443ed84a39271babf4b8d27f7fa372f6f"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Infested Chainmail",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:22320ff8b4f218ee92b2842985e505488e49e5ae9e267d1f3212898dbb4962cb"
+        "affix_carrier_source": "partial:category:0:0:22320ff8b4f218ee92b2842985e505488e49e5ae9e267d1f3212898dbb4962cb",
+        "armor_effect_source": "d008de1c48a0f806084e889c157a19277cd757dc198bcbffd6cfa8852918c43f"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Infested Scalemail",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:60b2289c1c722a7adda9562916b20035e5d4db3cfc751f13e3fc34a5544d6b92"
+        "affix_carrier_source": "partial:category:0:0:60b2289c1c722a7adda9562916b20035e5d4db3cfc751f13e3fc34a5544d6b92",
+        "armor_effect_source": "ede8813e5bcf3862099b88de3a4983647e80fbfbca4f4352a0e701d330140a0d"
     },
     {
         "affixes": [],
