@@ -142,3 +142,25 @@ def correct_legendary_madness(records):
     if len(readings) != 1 or readings[0]["type"] != "Enhancement" or str(readings[0]["value"]) not in ("5", "+5"):
         raise ValueError(f"{name}: recheck enhancement against the individual item and damage row")
     readings[0]["value"] = str(magnitude)
+
+
+def correct_legendary_null_blade(records):
+    """Item:Legendary_Null_Blade, revision 739958, first enchantment (#1297).
+
+    The +16 enhancement applies to this weapon's attack and damage rolls.
+    https://ddowiki.com/index.php?title=Item:Legendary_Null_Blade&oldid=739958
+    """
+    name = "Legendary Null Blade"
+    hosts = [record for record in records if record["name"] == name]
+    if len(hosts) != 1:
+        raise ValueError(f"{name}: expected one verified item")
+    host = hosts[0]
+    if (host["url"], host["ml"], host["type"], host["slot"]) != (
+            "/page/Item:Legendary_Null_Blade", 35, "Short Swords", "Weapon"):
+        raise ValueError(f"{name}: changed item identity")
+    affixes = host["affixes"]
+    matches = [a for a in affixes if a["name"] == "Enhancement Bonus (Weapon)"]
+    if (len(matches) != 1 or matches[0] is not affixes[0]
+            or matches[0]["type"] != "Enhancement" or str(matches[0]["value"]) not in ("5", "+5")):
+        raise ValueError(f"{name}: recheck first enchantment against item revision 739958")
+    matches[0]["value"] = "16"

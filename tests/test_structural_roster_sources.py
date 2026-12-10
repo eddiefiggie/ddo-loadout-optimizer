@@ -2525,7 +2525,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 354 and owners.keys() == records.keys()
+    assert len(records) == 364 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2543,7 +2543,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 620
+    assert count == 659
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2618,8 +2618,19 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
         assert row["positions"] == [[1, 1, 1]]
         assert receipt["affixes"][:2] == [["Seeker", "Insight", seeker], ["Dodge", "Enhancement", dodge]]
         assert item["affixes"][0] == {"name": "Seeker", "type": "Exceptional", "value": str(seeker)}
-        assert c.restore_item_occurrences(item, receipt, row)[1] == {
-            "name": "Dodge", "type": "Enhancement", "value": str(dodge)}
+        if name == "Adamantine Cloak of the Wolf":
+            assert item["affixes"] == [item["affixes"][0]]
+            revision_from_armor, affixes = c.armor_effect_affixes(item)
+            assert revision_from_armor == revision
+            assert affixes == [
+                item["affixes"][0],
+                {"name": "Accuracy", "type": "Competence", "value": "4"},
+                {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1},
+            ]
+            item = dict(item, affixes=affixes)
+        restored = c.restore_item_occurrences(item, receipt, row)
+        dodge_grant = {"name": "Dodge", "type": "Enhancement", "value": str(dodge)}
+        assert restored == [item["affixes"][0], dodge_grant, *item["affixes"][1:]]
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(item, receipt, dict(row, positions=[[0, 0, 0], [1, 1, 1]]))
 
@@ -3722,6 +3733,22 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
         ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
         ("Drow Captain's Mask", {"positions": [[0, 0], [1, 1], [2, 2], [4, 3]]}),
+        ("Legendary Lantern of the Abyss", {"tooltips": {"Power of Firestorm +169": "Fire only."}}),
+        ("Adamantine Cloak of the Wolf", {"positions": [[0, 1], [3, 2]]}),
+        ("Bard's Cloak", {"revision": 628428}),
+        ("Epic Golden Guile", {"positions": [[0, 0], [1, 1], [2, 2], [3, 4]]}),
+        ("Legendary Null Blade", {"revision": 719379}),
+        ("Legendary Null Blade", {"tooltips": {"Unholy 7": "Damages Evil-aligned enemies."}}),
+        ("Epic Seraphim", {"positions": [[0, 0], [1, 1], [4, 2]]}),
+        ("Epic Seraphim", {"tooltips": {"Deathblock VII": "Immunity only."}}),
+        ("Legendary Lantern of the Abyss", {"revision": 699721}),
+        ("Legendary Mycelic Mauler", {"tooltips": {"Corroding 16": "Every hit deals 16d6 acid."}}),
+        ("The Brass Admiral", {"artifact_tips": {"minor_artifact": True, "maximum_filigree_slots": 4}}),
+        ("The Brass Admiral", {"tooltips": {"Tendon Slice 11": "11% chance for 6 seconds."}}),
+        ("Brine Shaman's Staff", {"positions": [[0, 0], [1, 1], [4, 4], [7, 5]]}),
+        ("Brine Shaman's Staff", {"tooltips": {"Gust of Wind": "Three per rest."}}),
+        ("Epic Cavalry Plate (legacy) (level 24)", {"prefix": ["Upgradeable Tier 2", "+7 Enhancement Bonus"]}),
+        ("Epic Cavalry Plate (legacy) (level 24)", {"positions": [[1, 0], [2, 1], [3, 2], [5, 4], [6, 5]]}),
         ("Esper, the Shadowblade", {"revision": 686434}),
         ("Esper, the Shadowblade", {"positions": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4], [5, 5]]}),
         ("Esper, the Shadowblade", {"tooltips": {"Constricting Nightmare": "-10 Physical Resistance only."}}),

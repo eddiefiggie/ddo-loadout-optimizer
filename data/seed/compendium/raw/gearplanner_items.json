@@ -456,16 +456,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "5"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Adamantine Cloak of the Wolf",
@@ -473,7 +463,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cd3736982d1c19fbaaec06fb412b5e395164966d19007fe7f1333d55e4559076",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "52489da1c432fe6273ad12c572f095547659edb88d9ae34f934add6a63952ada"
+        "occurrence_source": "52489da1c432fe6273ad12c572f095547659edb88d9ae34f934add6a63952ada",
+        "armor_effect_source": "4f632b938aa1dad6336aaf5e7aa128fbfd6353bc4eb4af1bf71387c0c2eb33f5"
     },
     {
         "affixes": [],
@@ -3415,28 +3406,13 @@
         "affix_carrier_source": "partial:item:passive:14e25acc1360a4d6d55f8c88df0a7a6de0c72bb63a83c1fd07afa776e685b8bc"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Command clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Perform",
-                "type": "Competence",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Bard's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3efca9b7cdb9b49280b2f1fac461c415dab0736de3af4ea94ec42c6d8a0f6cb9"
+        "url_source": "wiki_receipt_path:3efca9b7cdb9b49280b2f1fac461c415dab0736de3af4ea94ec42c6d8a0f6cb9",
+        "armor_effect_source": "31f57bdb1e921308bafe1676f8deae69fa92db07aa3861879c6da98beb59061a"
     },
     {
         "affixes": [
@@ -7096,16 +7072,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "1"
@@ -7114,23 +7080,14 @@
                 "name": "Lightning Lore",
                 "type": "Equipment",
                 "value": "1"
-            },
-            {
-                "name": "Tidal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Gust of Wind clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Brine Shaman's Staff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0cd1abf89dcd7877d2e58d8b44cb60a43ce5bdeeb32671e7daef5686d0ac88f6",
-        "affix_carrier_source": "partial:lines:7ebcd4e922e4a08a652ae2d8d6ccb27df53720e85e4f26af29b092a9e87f3e44"
+        "affix_carrier_source": "partial:lines:7ebcd4e922e4a08a652ae2d8d6ccb27df53720e85e4f26af29b092a9e87f3e44",
+        "armor_effect_source": "b7db58a2094552dea0b2c526fe742b8a9a880956e72075456956ed401073c02c"
     },
     {
         "affixes": [
@@ -20322,40 +20279,16 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "13"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Cavalry Plate (legacy) (level 24)",
         "quest_source": "wiki",
         "url_source": "wiki_receipt_path:851c4cc8b37c4ccdc629f1345e4e9e8d6dda9abfd9f57cdd62ef76542e216bcb",
-        "structure_source": "wiki_equipment_category_708443"
+        "structure_source": "wiki_equipment_category_708443",
+        "armor_effect_source": "bbc4532c2f9f74b7edf90630410464477bf7ca929dd9cafbdf850c5cf6c7bfd8"
     },
     {
         "affixes": [],
@@ -22151,34 +22084,15 @@
     {
         "affixes": [
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Improved Deception +17 (Bug: Provides +5 to bluff, not",
                 "value": "17"
-            },
-            {
-                "name": "Alluring Skills Bonus",
-                "type": "Exceptional",
-                "value": "8"
             }
         ],
         "name": "Epic Golden Guile",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bf5080e7ba685de1c2efc6166aa65e0e2176cfa7efbd8eb6dc2c8830bde08778"
+        "url_source": "wiki_socket_path:bf5080e7ba685de1c2efc6166aa65e0e2176cfa7efbd8eb6dc2c8830bde08778",
+        "armor_effect_source": "8a56f871ef81040faa779178a4da8e8db46fc5bd11d94442b37dccff32d123ba"
     },
     {
         "affixes": [
@@ -24297,35 +24211,15 @@
         "affix_carrier_source": "numeric:6b1b6ed74146d0598ea8d0a91c28c8bc9954987b963cc2abca67379f32033844"
     },
     {
-        "affixes": [
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "upgrade_host_source": "aa376c4d94c85235e092c63e0a14152b665d3de648e49e1dcca557a1ab94ea80",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "3302fc39ae4c2bd092c1684b614c4ad481d3357227777d942e52e74ea7d92f1f"
+        "occurrence_source": "3302fc39ae4c2bd092c1684b614c4ad481d3357227777d942e52e74ea7d92f1f",
+        "armor_effect_source": "2e411af9a142cfe85393ca94dcbfe120a9f4a76d985c83b76b55f31321c4d4fe"
     },
     {
         "affixes": [],
@@ -49404,33 +49298,14 @@
         "light_prefix_source": "79becc1510c16b6fbce3c83881a8db2f0457483459731ed54d429f1d64e832c9"
     },
     {
-        "affixes": [
-            {
-                "name": "Power of the Firestorm",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
-                "name": "Firestorm Lore",
-                "type": "Equipment",
-                "value": "25"
-            },
-            {
-                "name": "Burning Glory",
-                "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "16"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Lantern of the Abyss",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:05b32e2f207a787e1bbc880a7496df1d069792a3b1ec0728fbc7b74bd2074954"
+        "url_source": "wiki_socket_path:05b32e2f207a787e1bbc880a7496df1d069792a3b1ec0728fbc7b74bd2074954",
+        "armor_effect_source": "9983c579f280f49a94ba21bec7cada8d02f256c29fbba153afafdd8e6548fd7b"
     },
     {
         "affixes": [
@@ -50833,34 +50708,15 @@
         "slavers_set_source": "5bb8e719aa08b56d2ec947334d977a12b6d7d9307458e9a7635252d15ed18dca"
     },
     {
-        "affixes": [
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Corroding",
-                "value": "16"
-            },
-            {
-                "name": "Staggering",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Mycelic Mauler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b72edb3d598c07587e8391e9620f8c0a1a13627cd16b88844e2133a377621f89",
-        "affix_carrier_source": "partial:category:0:0:f105f02f53025905a5965091d2928a330e99b54f3c114e891e9dc8d06d3024aa"
+        "affix_carrier_source": "partial:category:0:0:f105f02f53025905a5965091d2928a330e99b54f3c114e891e9dc8d06d3024aa",
+        "armor_effect_source": "d75d9fef894862f76fd41e48a0981c5bb997199333c320e41498fb980083c9f8"
     },
     {
         "affixes": [],
@@ -51026,26 +50882,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Unholy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Murderous Edge",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lawful Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Null Blade",
@@ -51053,7 +50889,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "f03d8865749333de93012c243741c9826ffb9637c6bd0ca2dcde4fa5eadffc8b"
     },
     {
         "affixes": [],
@@ -81348,40 +81185,15 @@
         "unique_weapon_prefix_source": "22f2fd7ae1134b104647a7f09da72bbe00540eb1194593ef1a732463cf0e8720"
     },
     {
-        "affixes": [
-            {
-                "name": "Max Filigree Slots",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Command",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "11"
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "The Brass Admiral",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "eb75367953eefb2221df8886e2f29d152ace5c3406e1bdc89aaab2a81541b602"
     },
     {
         "affixes": [],

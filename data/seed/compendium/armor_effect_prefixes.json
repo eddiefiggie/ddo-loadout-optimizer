@@ -10256,6 +10256,453 @@
       "armor_proficiency": "Light Armor Proficiency",
       "body_armor_bonus": 20,
       "material": "Mithral"
+    },
+    "Brine Shaman's Staff": {
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "ml": 6,
+      "name": "Brine Shaman's Staff",
+      "url": "/page/Item:Brine_Shaman%27s_Staff",
+      "revision": 730801,
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +6",
+        "+2 Enhancement Bonus",
+        "Glaciation +48",
+        "Magnetism +48",
+        "Ice Lore I",
+        "Lightning Lore I",
+        "Tidal",
+        "Gust of Wind"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +6": "+6 Implement Universal Spell Power.",
+        "+2 Enhancement Bonus": "+2 Enhancement weapon attack and damage.",
+        "Tidal": "Successful hit deals 1d4 extra damage, doubled against Fire trait; damage type unspecified.",
+        "Gust of Wind": "Caster level 3, three charges, zero per day. Charges recover over time, not on rest.",
+        "Ice Lore I": "11% Equipment critical chance with Cold spells.",
+        "Lightning Lore I": "11% Equipment critical chance with Electricity spells."
+      },
+      "trait_required": "None",
+      "identity_revision": 628794
+    },
+    "Epic Cavalry Plate (legacy) (level 24)": {
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "ml": 24,
+      "name": "Epic Cavalry Plate (legacy) (level 24)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(legacy)_(level_24)",
+      "revision": 708443,
+      "wiki_type": "Heavy Armor",
+      "prefix": [
+        "Upgradeable Tier 1",
+        "+6 Enhancement Bonus",
+        "Demonic Shield",
+        "Greater False Life",
+        "DR 13/Chaotic",
+        "Resistance +7",
+        "Mithral"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Demonic Shield": "When hit in melee, chance to gain +30 Profane temporary HP.",
+        "DR 13/Chaotic": "Reduces physical damage by 13 except from Chaotic aligned attacks.",
+        "Resistance +7": "+7 Resistance to Fortitude, Reflex and Will saves.",
+        "Mithral": "Armor counts as one category lighter; arcane spell failure decreases 10%, maximum Dexterity bonus increases 2 and armor check penalty decreases 3.",
+        "Greater False Life": "+30 maximum health."
+      },
+      "race_excluded": "Warforged",
+      "armor_proficiency": "Medium Armor Proficiency",
+      "body_armor_bonus": 30,
+      "material": "Mithral",
+      "maximum_dexterity_bonus": 3,
+      "armor_check_penalty": -2,
+      "arcane_spell_failure_percent": 25,
+      "upgrade_tiers": {
+        "2": [
+          "+7 Enhancement Bonus",
+          "Superior False Life: +40 maximum health",
+          "DR 14/Chaotic"
+        ],
+        "3": [
+          "Blue Augment Slot"
+        ]
+      }
+    },
+    "Legendary Lantern of the Abyss": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 35,
+      "name": "Legendary Lantern of the Abyss",
+      "url": "/page/Item:Legendary_Lantern_of_the_Abyss",
+      "revision": 730895,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "Power of Firestorm +169",
+        "Firestorm Lore +25%",
+        "Burning Glory 6",
+        "Rough Hide +16",
+        "Green Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Power of Firestorm +169": "Passive +169 Equipment Fire and Electric Spell Power.",
+        "Firestorm Lore +25%": "25% Equipment critical chance for Fire and Lightning spells.",
+        "Burning Glory 6": "On harmful spellcast, additional 6d6 Fire damage.",
+        "Rough Hide +16": "+16 Primal natural armor."
+      },
+      "identity_revision": 699721
+    },
+    "Legendary Mycelic Mauler": {
+      "slot": "Weapon",
+      "type": "Mauls",
+      "ml": 35,
+      "name": "Legendary Mycelic Mauler",
+      "url": "/page/Item:Legendary_Mycelic_Mauler",
+      "revision": 700108,
+      "wiki_type": "Maul/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Acidic 7",
+        "Corroding 16",
+        "Staggering 117",
+        "Crippling",
+        "Orange Augment Slot",
+        "Purple Augment Slot",
+        "Mythic Weapon Boost"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Acidic 7": "Each hit deals 7d6 Acid damage.",
+        "Corroding 16": "Each critical hit deals 16d6 Acid damage.",
+        "Staggering 117": "On melee attack roll 20, target is knocked down unless it passes DC 117 Balance.",
+        "Crippling": "Critical hits slow movement. Tooltip describes half speed and notes actual slowdown of 25%. Only effect presence is represented."
+      },
+      "trait_required": "None",
+      "proficiency": "Martial"
+    },
+    "The Brass Admiral": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 29,
+      "name": "The Brass Admiral",
+      "url": "/page/Item:The_Brass_Admiral",
+      "revision": 635304,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Strength +14",
+        "Insightful Command +7",
+        "Insightful Combat Mastery +6",
+        "Tendon Slice 11",
+        "Yellow Augment Slot",
+        "Green Augment Slot",
+        "Blue Augment Slot",
+        "Legendary Saltmarsh Explorer",
+        "Mythic Head Boost"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Strength +14": "+14 Enhancement to Strength.",
+        "Insightful Command +7": "+7 Insight to Charisma skill checks. The generic Hide penalty refers to armor and shields.",
+        "Insightful Combat Mastery +6": "+6 Insight DC to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist.",
+        "Tendon Slice 11": "On hit, 6% chance to slow target movement by 50% for 11 seconds."
+      },
+      "artifact_tips": {
+        "minor_artifact": true,
+        "maximum_filigree_slots": 3
+      }
+    },
+    "Epic Golden Guile": {
+      "slot": "Necklace",
+      "type": "Neck items",
+      "ml": 20,
+      "name": "Epic Golden Guile",
+      "url": "/page/Item:Epic_Golden_Guile",
+      "revision": 630146,
+      "wiki_type": "Jewelry/Necklace",
+      "race_required": "None",
+      "prefix": [
+        "Ghostly",
+        "Bluff +17",
+        "Diplomacy +17",
+        "Improved Deception +17",
+        "Exceptional Alluring Skills +8",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "Partial incorporeality: melee bypasses incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Bluff +17": "+17 Competence Bluff.",
+        "Diplomacy +17": "+17 Competence Diplomacy.",
+        "Exceptional Alluring Skills +8": "+8 Exceptional to Bluff, Diplomacy, Haggle, Intimidate and Perform.",
+        "Improved Deception +17": "Printed +17 Enhancement Bluff and chance of darkness briefly making target vulnerable to sneak attacks. Bug note: actual Bluff bonus +5."
+      }
+    },
+    "Legendary Null Blade": {
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "ml": 35,
+      "name": "Legendary Null Blade",
+      "url": "/page/Item:Legendary_Null_Blade",
+      "revision": 739958,
+      "wiki_type": "Short Sword/Slashing",
+      "race_required": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Unholy 7",
+        "Revel in Blood (Slashing)",
+        "Murderous Edge",
+        "Lawful Outsider Bane 7",
+        "Taint of Evil",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Unholy 7": "On hit 7–42 Evil damage; Evil-aligned targets immune. Good wielder receives one negative level while equipped.",
+        "Murderous Edge": "On hit 16d6 Slashing, Metalline bypasses material-based damage reduction.",
+        "Lawful Outsider Bane 7": "Additional 7d10 Bane damage against lawful outsiders.",
+        "Taint of Evil": "Good wearer suffers a negative level until removed.",
+        "+16 Enhancement Bonus": "+16 Enhancement to weapon attack and damage."
+      },
+      "trait_required": "None",
+      "proficiency": "Martial",
+      "base_damage_type": "Evil",
+      "identity_revision": 719379
+    },
+    "Epic Seraphim": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 27,
+      "name": "Epic Seraphim",
+      "url": "/page/Item:Epic_Seraphim",
+      "revision": 694000,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Sacred",
+        "Hallowed +2",
+        "Insightful Faith",
+        "Devotion +144",
+        "Deathblock VII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Sacred": "+2 Enhancement to effective turning level for wearers who can turn undead.",
+        "Insightful Faith": "For wearers able to turn undead: Insight +2 effective turning check level, +2 maximum HD, +4 total HD.",
+        "Deathblock VII": "21% Enhancement Negative Energy Absorption and immunity to magical instant-death effects.",
+        "Hallowed +2": "+2 Enhancement to maximum HD turned for wearers who can turn undead.",
+        "Devotion +144": "+144 Equipment Positive Healing Spell Power."
+      }
+    },
+    "Adamantine Cloak of the Wolf": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 24,
+      "name": "Adamantine Cloak of the Wolf",
+      "url": "/page/Item:Adamantine_Cloak_of_the_Wolf",
+      "revision": 628152,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Exceptional Seeker +5",
+        "Dodge +8%",
+        "Attack Bonus +4",
+        "Diversion 20% (Insight)"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence to attack rolls.",
+        "Diversion 20% (Insight)": "Reduces threat generated by melee damage by 20%.",
+        "Exceptional Seeker +5": "Printed Exceptional Seeker; tooltip says +5 Insight to critical confirmation and critical damage before multipliers."
+      }
+    },
+    "Bard's Cloak": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 13,
+      "name": "Bard's Cloak",
+      "url": "/page/Item:Bard%27s_Cloak",
+      "revision": 738703,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Greater Command",
+        "Charisma +6",
+        "Perform +15"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Greater Command": "Caster level 9, two charges, two charges recharged per day.",
+        "Charisma +6": "+6 Enhancement to Charisma.",
+        "Perform +15": "+15 Competence to Perform."
+      },
+      "identity_revision": 628428
     }
   }
 }
