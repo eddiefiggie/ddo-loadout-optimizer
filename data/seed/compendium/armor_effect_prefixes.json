@@ -10012,6 +10012,142 @@
         "Conjuration Focus +6": "+6 Equipment to DC of Conjuration spells.",
         "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
       }
+    },
+    "Drow Captain's Mask": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 11,
+      "name": "Drow Captain's Mask",
+      "url": "/page/Item:Drow_Captain%27s_Mask",
+      "revision": 730995,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Teleport",
+        "Smoke Screen +22%",
+        "Wind Through The Trees",
+        "Dodge +7%",
+        "Physical Sheltering +17",
+        "Blue Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Teleport": "Caster level 9, three charges per day.",
+        "Smoke Screen +22%": "+22% Enhancement to Concealment Percentage.",
+        "Dodge +7%": "+7% Enhancement to Dodge.",
+        "Physical Sheltering +17": "+17 Enhancement to Physical Resistance Rating.",
+        "Wind Through The Trees": "On enemy hit or miss: 5% knockdown, no save, once per 12 seconds, sharing the feat cooldown."
+      },
+      "identity_revision": 702010
+    },
+    "Legendary Tinder": {
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "ml": 30,
+      "name": "Legendary Tinder",
+      "url": "/page/Item:Legendary_Tinder",
+      "revision": 645956,
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Legendary Magma Surge",
+        "Flaming Blast 6",
+        "Fire Lore +21%",
+        "Combustion +146",
+        "Legendary Magma Surge Guard",
+        "Overwhelming Incineration"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Legendary Magma Surge": "Weapon use occasionally slows the enemy and inflicts Fire damage over time.",
+        "Flaming Blast 6": "6d6 Fire on a successful hit and an additional 6d6 Fire on a critical hit.",
+        "Fire Lore +21%": "+21% Equipment critical chance of Fire spells.",
+        "Combustion +146": "+146 Equipment Fire Spell Power."
+      },
+      "trait_required": "None"
+    },
+    "Legendary Twisted Missile": {
+      "slot": "Weapon",
+      "type": "Darts",
+      "ml": 29,
+      "name": "Legendary Twisted Missile",
+      "url": "/page/Item:Legendary_Twisted_Missile",
+      "revision": 724194,
+      "wiki_type": "Dart/Thrown",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Dragging of Depths 6",
+        "Sovereign Vorpal",
+        "Maiming 6",
+        "Weaken Undead",
+        "Returning",
+        "Red Augment Slot",
+        "Mythic Weapon Boost +2 or +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Dragging of Depths 6": "Each hit deals 6d6 Evil damage; against a Good enemy, an additional 6d6 Cold.",
+        "Maiming 6": "A critical hit adds 6d8 damage.",
+        "Weaken Undead": "Each time damage is dealt to an undead target, it loses 20% Fortification for 20 seconds. Does not stack with itself.",
+        "Returning": "The missile returns to you."
+      },
+      "trait_required": "None",
+      "identity_revision": 668213
     }
   }
 }

@@ -192,6 +192,24 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Twisted Missile": {
+        "Dragging of Depths 6": ("The Dragging of the Depths", "Bool", 1),
+        "Maiming 6": ("Maiming", "Bool", 1),
+        "Weaken Undead": ("Weaken Undead", "Bool", 1),
+        "Returning": ("Returning", "Bool", 1),
+    },
+    "Legendary Tinder": {
+        "Legendary Magma Surge": ("Legendary Magma Surge", "Bool", 1),
+        "Flaming Blast 6": ("Flaming Blast", "Bool", 1),
+        "Fire Lore +21%": ("Fire Lore", "Equipment", "21"),
+        "Combustion +146": ("Fire Spell Power", "Equipment", "146"),
+    },
+    "Drow Captain's Mask": {
+        "Teleport": ("Teleport clicky", "Bool", 1),
+        "Smoke Screen +22%": ("Smoke Screen", "Enhancement", "22"),
+        "Dodge +7%": ("Dodge", "Enhancement", "7"),
+        "Physical Sheltering +17": ("Physical Sheltering", "Enhancement", "17"),
+    },
     "Amulet of the Brute": {
         "Curse of Dullness": ("Curse of Dullness", "Bool", 1),
         "Curse of Foolishness": ("Curse of Foolishness", "Bool", 1),
@@ -533,6 +551,8 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Legendary Twisted Missile": (668213, 724194),
+    "Drow Captain's Mask": (702010, 730995),
     "Epic Cloak of Night (level 24)": (722702, 738690),
     "Epic Cloak of Night (level 28)": (722701, 738691),
     "Epic Cape of the Roc": (629897, 738709),
@@ -625,6 +645,8 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
+        elif row["name"] in SCOPED_ITEM_GRANTS:
+            grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in UPDATED_EFFECT_REVISIONS:
             grants = [{
                 "Dodge +6%": ("Dodge", "Enhancement", "6"),
@@ -668,8 +690,6 @@ def restore(item, row, metadata):
             grants = [SEEKER_TAP_GRANTS[label]]
         elif row["name"] in ("Alchemical Apprentice's Robe", "Disciple's Robe") and label == "Concentration +1":
             grants = [("Concentration", "Competence", "1")]
-        elif row["name"] in SCOPED_ITEM_GRANTS:
-            grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in FORGES_FLAME_VARIANTS:
             damage, rank, chance, focus = FORGES_FLAME_VARIANTS[row["name"]]
             grants = [{

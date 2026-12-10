@@ -17057,34 +17057,14 @@
         "affix_carrier_source": "numeric:cdfbf9c4248b978e5234189b52ff94d1ad4956684a7dac388024a3535933b842"
     },
     {
-        "affixes": [
-            {
-                "name": "Teleport clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Smoke Screen",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "17"
-            }
-        ],
+        "affixes": [],
         "name": "Drow Captain's Mask",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "3072375a64fbebf3b08c169eb97a37df11c275c14a4bbe90307fa50277e23af9"
     },
     {
         "affixes": [],
@@ -56829,34 +56809,14 @@
         "affix_carrier_source": "numeric:6a293063d7827c6614726742f6a6268a1dbf21451519b67d37473343ff9c0e7b"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Magma Surge",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Tinder",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:b72887856b8f3912a862d175246b4ff56cf09d409eb63734c53db8e93d092358"
+        "affix_carrier_source": "partial:lines:b72887856b8f3912a862d175246b4ff56cf09d409eb63734c53db8e93d092358",
+        "armor_effect_source": "b3795755fea7c6c755e77c1b14cf21c38dcf1d31735c835c85e47c7c3a4048a1"
     },
     {
         "affixes": [],
@@ -57074,34 +57034,14 @@
         "greataxe_prefix_source": "7e9fdbd433f5093b54c342c93667bb07fffab53a8951ee3d80e847a085f2f2c4"
     },
     {
-        "affixes": [
-            {
-                "name": "The Dragging of the Depths",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weaken Undead",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Twisted Missile",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fc60eaac071d9a402b812727c10e5f0d3cd7cac4e7043b54301602d8a697aef4",
-        "affix_carrier_source": "partial:category:0:0:44aa79a4767f178ca8d2eeb530c9a9654c32504df5f22c25506db0d4f1bfdddc"
+        "affix_carrier_source": "partial:category:0:0:44aa79a4767f178ca8d2eeb530c9a9654c32504df5f22c25506db0d4f1bfdddc",
+        "armor_effect_source": "0ec7fa180d3a005781addd1ce93e389bb830cef09058575fbe0d8ae7451f5467"
     },
     {
         "affixes": [],
