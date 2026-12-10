@@ -10369,6 +10369,144 @@
           "Blue Augment Slot"
         ]
       }
+    },
+    "Legendary Lantern of the Abyss": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 35,
+      "name": "Legendary Lantern of the Abyss",
+      "url": "/page/Item:Legendary_Lantern_of_the_Abyss",
+      "revision": 730895,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "Power of Firestorm +169",
+        "Firestorm Lore +25%",
+        "Burning Glory 6",
+        "Rough Hide +16",
+        "Green Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Power of Firestorm +169": "Passive +169 Equipment Fire and Electric Spell Power.",
+        "Firestorm Lore +25%": "25% Equipment critical chance for Fire and Lightning spells.",
+        "Burning Glory 6": "On harmful spellcast, additional 6d6 Fire damage.",
+        "Rough Hide +16": "+16 Primal natural armor."
+      },
+      "identity_revision": 699721
+    },
+    "Legendary Mycelic Mauler": {
+      "slot": "Weapon",
+      "type": "Mauls",
+      "ml": 35,
+      "name": "Legendary Mycelic Mauler",
+      "url": "/page/Item:Legendary_Mycelic_Mauler",
+      "revision": 700108,
+      "wiki_type": "Maul/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Acidic 7",
+        "Corroding 16",
+        "Staggering 117",
+        "Crippling",
+        "Orange Augment Slot",
+        "Purple Augment Slot",
+        "Mythic Weapon Boost"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Acidic 7": "Each hit deals 7d6 Acid damage.",
+        "Corroding 16": "Each critical hit deals 16d6 Acid damage.",
+        "Staggering 117": "On melee attack roll 20, target is knocked down unless it passes DC 117 Balance.",
+        "Crippling": "Critical hits slow movement. Tooltip describes half speed and notes actual slowdown of 25%. Only effect presence is represented."
+      },
+      "trait_required": "None",
+      "proficiency": "Martial"
+    },
+    "The Brass Admiral": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 29,
+      "name": "The Brass Admiral",
+      "url": "/page/Item:The_Brass_Admiral",
+      "revision": 635304,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Strength +14",
+        "Insightful Command +7",
+        "Insightful Combat Mastery +6",
+        "Tendon Slice 11",
+        "Yellow Augment Slot",
+        "Green Augment Slot",
+        "Blue Augment Slot",
+        "Legendary Saltmarsh Explorer",
+        "Mythic Head Boost"
+      ],
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Strength +14": "+14 Enhancement to Strength.",
+        "Insightful Command +7": "+7 Insight to Charisma skill checks. The generic Hide penalty refers to armor and shields.",
+        "Insightful Combat Mastery +6": "+6 Insight DC to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist.",
+        "Tendon Slice 11": "On hit, 6% chance to slow target movement by 50% for 11 seconds."
+      },
+      "artifact_tips": {
+        "minor_artifact": true,
+        "maximum_filigree_slots": 3
+      }
     }
   }
 }

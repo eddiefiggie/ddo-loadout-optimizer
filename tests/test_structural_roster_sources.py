@@ -2525,7 +2525,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 356 and owners.keys() == records.keys()
+    assert len(records) == 359 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2543,7 +2543,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 629
+    assert count == 642
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3722,6 +3722,11 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("+1 Starter Great Axe", {"positions": [[1, 0]]}),
         ("+2 Starter Great Axe", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
         ("Drow Captain's Mask", {"positions": [[0, 0], [1, 1], [2, 2], [4, 3]]}),
+        ("Legendary Lantern of the Abyss", {"tooltips": {"Power of Firestorm +169": "Fire only."}}),
+        ("Legendary Lantern of the Abyss", {"revision": 699721}),
+        ("Legendary Mycelic Mauler", {"tooltips": {"Corroding 16": "Every hit deals 16d6 acid."}}),
+        ("The Brass Admiral", {"artifact_tips": {"minor_artifact": True, "maximum_filigree_slots": 4}}),
+        ("The Brass Admiral", {"tooltips": {"Tendon Slice 11": "11% chance for 6 seconds."}}),
         ("Brine Shaman's Staff", {"positions": [[0, 0], [1, 1], [4, 4], [7, 5]]}),
         ("Brine Shaman's Staff", {"tooltips": {"Gust of Wind": "Three per rest."}}),
         ("Epic Cavalry Plate (legacy) (level 24)", {"prefix": ["Upgradeable Tier 2", "+7 Enhancement Bonus"]}),

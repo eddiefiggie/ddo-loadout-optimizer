@@ -192,6 +192,24 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Brass Admiral": {
+        "Strength +14": ("Strength", "Enhancement", "14"),
+        "Insightful Command +7": ("Command", "Insight", "7"),
+        "Insightful Combat Mastery +6": ("Combat Mastery", "Insight", "6"),
+        "Tendon Slice 11": ("Tendon Slice", "Untyped", "11"),
+    },
+    "Legendary Mycelic Mauler": {
+        "Acidic 7": ("Acidic", "Bool", 1),
+        "Corroding 16": ("Corroding", None, "16"),
+        "Staggering 117": ("Staggering", "Bool", 1),
+        "Crippling": ("Crippling", "Bool", 1),
+    },
+    "Legendary Lantern of the Abyss": {
+        "Power of Firestorm +169": ("Power of the Firestorm", "Equipment", "169"),
+        "Firestorm Lore +25%": ("Firestorm Lore", "Equipment", "25"),
+        "Burning Glory 6": ("Burning Glory", None, "6"),
+        "Rough Hide +16": ("Armor Class", "Primal Natural", "16"),
+    },
     "Epic Cavalry Plate (legacy) (level 24)": {
         "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
         "Demonic Shield": ("Demonic Shield", "Bool", 1),
@@ -579,6 +597,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Legendary Lantern of the Abyss": (699721, 730895),
     "Brine Shaman's Staff": (628794, 730801),
     "Esper, the Shadowblade": (686434, 739187),
     "Legendary Twisted Missile": (668213, 724194),
@@ -641,6 +660,11 @@ def restore(item, row, metadata):
     sacred = SACRED_TURNING_OCCURRENCES.get(row["name"])
     if sacred and sum(printed == sacred[1] for printed, _ in row["positions"]) != 1:
         raise ValueError(f"{item['name']}: missing Sacred occurrence")
+    if row["name"] == "The Brass Admiral":
+        if (row["revision"] != 635304 or row.get("artifact_tips") !=
+                {"minor_artifact": True, "maximum_filigree_slots": 3} or tail):
+            raise ValueError("The Brass Admiral: changed artifact capacity receipt")
+        tail.append(dict(name="Max Filigree Slots", type="Untyped", value="3"))
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
@@ -762,7 +786,7 @@ def restore(item, row, metadata):
         else:
             grants = [DETHEK_GRANTS[label]] if dethek else printed_grants(label, cloth_armor=row["type"] == "Cloth armor")
         for name, bonus, value in grants:
-            affix = dict(name=name, type=bonus, value=value)
+            affix = dict(name=name, value=value) if bonus is None else dict(name=name, type=bonus, value=value)
             if affix in tail:
                 raise ValueError(f"{item['name']}: duplicate armor effect")
             tail.insert(raw, affix)
