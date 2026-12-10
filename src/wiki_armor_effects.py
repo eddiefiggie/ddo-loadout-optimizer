@@ -289,7 +289,10 @@ SCOPED_ITEM_GRANTS = {
     "Calamity, a Brush with Death": {"Crippling Flames": ("Crippling Flames", "Bool", 1)},
     "Duergarcraft Khopesh": {"Banishing 45": ("Banishing", "Bool", 1)},
     "Ironwood Khopesh (level 25)": {"Cosmic": ("Cosmic", "Bool", 1)},
-    "Tchurvul's Kukri": {"Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1)},
+    "Tchurvul's Kukri": {
+        "Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1),
+        "Tchurvul's Touch": ("Tchurvul's Touch", "Bool", 1),
+    },
     "Legendary Midnight Greetings": {"Utter Disintegration": ("Utter Disintegration", "Bool", 1)},
     "The Labrythine Edge": {"Identity Crisis": ("Identity Crisis", "Bool", 1)},
     "Legendary Planar Spike": {"Maiming 6": ("Maiming", "Bool", 1)},
@@ -503,6 +506,26 @@ WAVE_STAFF_GRANTS = {
 }
 
 
+SACRED_TURNING_OCCURRENCES = {
+    'Chainmail Coif': (628931, 2, 6),
+    'Epic Chainmail Coif': (629923, 2, 9),
+    'Legendary Chainmail Coif': (631924, 2, 13),
+    "Alaric's Grim Gauntlets": (628179, 4, 14),
+    'Epic Pillar of Light': (630275, 6, 11),
+    "Glory's Guard": (631131, 2, 1),
+    'Hallowed Gauntlets': (631348, 1, 10),
+    'Tattered Scrolls of the Broken One': (681153, 1, 13),
+    "Storna's Pendant": (685535, 0, 3),
+    "Legendary Storna's Pendant": (685433, 0, 14),
+    'Band of the Holy Way': (628424, 1, 7),
+    'Legendary Band of the Holy Way': (631799, 1, 14),
+    'Epic Sacred Helm': (630352, 3, 9),
+    'Legendary Sacred Helm': (632809, 2, 13),
+    'The Dark Six-Fingered Glove': (682160, 3, 9),
+    'Legendary The Dark Six-Fingered Glove': (682161, 3, 14),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     if (not row or row["revision"] != metadata.get("revid")
@@ -539,13 +562,22 @@ def restore(item, row, metadata):
                 or row["prefix"] != ["Spellcasting Implement +12", "+4 Enhancement Bonus", "Sonic Lore V", *suffix]
                 or row["positions"] != [[i, i] for i in range(5)]):
             raise ValueError("Changed Hammer of the Leaden Clouds variant or effect order")
+    sacred = SACRED_TURNING_OCCURRENCES.get(row["name"])
+    if sacred and sum(printed == sacred[1] for printed, _ in row["positions"]) != 1:
+        raise ValueError(f"{item['name']}: missing Sacred occurrence")
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
         label = row["prefix"][printed]
-        if row["name"] in ("Epic Staff of Arcane Power", "Legendary Staff of Arcane Power"):
+        if sacred and printed == sacred[1]:
+            revision, _, rank = sacred
+            if (row["revision"] != revision or label != f"Sacred +{rank}"
+                    or row["tooltips"].get(label) != f"Wearers able to turn undead: +{rank} Enhancement to effective turning level."):
+                raise ValueError(f"{item['name']}: changed Sacred effective turning level occurrence")
+            grants = [("Turn Undead", "Enhancement", str(rank))]
+        elif row["name"] in ("Epic Staff of Arcane Power", "Legendary Staff of Arcane Power"):
             if label == "Arcane Augmentation IX":
                 grants = [("Arcane Augmentation", "Untyped", "9")]
             elif label == "Staff of Arcane Power: Spell Selection":

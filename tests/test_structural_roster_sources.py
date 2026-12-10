@@ -2495,7 +2495,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 321 and owners.keys() == records.keys()
+    assert len(records) == 335 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2513,7 +2513,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 529
+    assert count == 546
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2911,7 +2911,7 @@ def test_brawns_spirits_curses_remain_two_distinct_passive_flags():
             effects.restore(raw[name], dict(row, prefix=[*prefix, dullness, foolishness]), meta[name])
 
 
-def test_dark_six_fingered_glove_claim_covers_only_activation():
+def test_dark_six_fingered_glove_claim_preserves_activation_and_separate_sacred_level():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
 
@@ -2922,15 +2922,15 @@ def test_dark_six_fingered_glove_claim_covers_only_activation():
         ("Legendary The Dark Six-Fingered Glove", 682161, "3", "14"),
     ):
         row, item = effects.armor_effect_hosts()[name], raw[name]
-        assert row["revision"] == revision and row["positions"] == [[0, 0]]
-        assert row["prefix"] == ["Dark Discorporation"]
-        assert row["tooltips"] == {"Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."}
+        assert row["revision"] == revision and row["positions"] == [[0, 0], [3, 2]]
+        assert row["prefix"] == ["Dark Discorporation", "Extra Smites " + uses, "Temperance of Belief", "Sacred +" + level]
+        assert row["tooltips"]["Dark Discorporation"] == "Caster level: 29, Charges: 6 (6/day)."
         assert item["affixes"] == [
             dict(name="Smite Evil Charges", type="Untyped", value=uses),
-            dict(name="Turn Undead", type="Enhancement", value=level),
         ]
         assert effects.restore(item, row, meta[name]) == [
-            dict(name="Dark Discorporation clicky", type="Bool", value=1), *item["affixes"]
+            dict(name="Dark Discorporation clicky", type="Bool", value=1), *item["affixes"],
+            dict(name="Turn Undead", type="Enhancement", value=level),
         ]
         with TestCase().assertRaises(ValueError):
             effects.restore(item, dict(row, prefix=["Extra Smites " + uses]), meta[name])
@@ -3562,7 +3562,7 @@ def test_weapon_presence_effects_reject_unverified_amounts():
         ("Grix's Gouger", "Electric Vulnerability", "Increases electric damage only."),
         ("Legendary Planar Spike", "Maiming", "Deals piercing damage."),
         ("Epic Midnight Greetings", "Clever Strike", "Use INT for attack and damage rolls."),
-        ("Tchurvul's Kukri", "Curse of Repulsiveness", "On hit lowers enemy Charisma."),
+
         ("Legendary Midnight Greetings", "Utter Disintegration", "On hit 5% chance of 100 damage."),
         ("The Labrythine Edge", "Identity Crisis", "Slows by 50% for 5 seconds."),
         ("Calamity, a Brush with Death", "Crippling Flames", "Negative levels last one minute."),
@@ -3731,3 +3731,47 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         row = effects.armor_effect_hosts()[name]
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, **change), HM.load()["records"][name])
+
+
+def test_sacred_turning_occurrences_reject_equal_hallowed_and_wrong_scope():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    meta = HM.load()["records"]
+    for name, (revision, printed, rank) in effects.SACRED_TURNING_OCCURRENCES.items():
+        item, row = raw[name], effects.armor_effect_hosts()[name]
+        label = f"Sacred +{rank}"
+        assert row["revision"] == revision and row["prefix"][printed] == label
+        result = effects.restore(item, row, meta[name])
+        assert result.count(dict(name="Turn Undead", type="Enhancement", value=str(rank))) == 1
+        if "Chainmail Coif" in name:
+            assert row["prefix"][printed - 1] == f"Hallowed +{rank}"
+            assert item["affixes"] == [dict(name="Turning", type="Enhancement", value="3")]
+        swapped = row["prefix"].copy()
+        swapped[printed] = f"Hallowed +{rank}"
+        for bad in (dict(row, prefix=swapped), dict(row, positions=[]),
+                    dict(row, tooltips={**row["tooltips"], label: f"+{rank} Enhancement to maximum HD turned."})):
+            # Re-sign the bad row to exercise semantic checks independently of the digest.
+            signed = dict(item, armor_effect_source=effects.signature(bad, item["affixes"], item.get("affix_carrier_source")))
+            with TestCase().assertRaises(ValueError):
+                effects.restore(signed, bad, meta[name])
+
+def test_tchurvul_touch_is_separate_from_the_wearer_curse():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+
+    name = "Tchurvul's Kukri"
+    owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    row = effects.armor_effect_hosts()[name]
+    meta = HM.load()["records"][name]
+    curse, touch = "Curse of Repulsiveness", "Tchurvul's Touch"
+    assert row["revision"] == 672534 and row["ml"] == 8 and row["wiki_type"] == "Kukri"
+    assert row["prefix"] == ["+1 Enhancement Bonus", curse, "Melee Alacrity 10%", touch]
+    assert row["positions"] == [[1, 0], [3, 1]] and owner["affixes"] == []
+    assert effects.restore(owner, row, meta) == [dict(name=n, type="Bool", value=1) for n in (curse, touch)]
+    for change in (dict(prefix=["+1 Enhancement Bonus", touch, "Melee Alacrity 10%", curse]),
+                   dict(tooltips={curse: row["tooltips"][touch], touch: row["tooltips"][curse]}),
+                   dict(tooltips={**row["tooltips"], touch: "5% chance for six seconds."})):
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owner, dict(row, **change), meta)

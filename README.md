@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12092026.5 sources 16 Sacred bonuses to effective turning level and Tchurvul’s Touch from retained item revisions. [#911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12092026.4 sources 46 fixed item effects from revision-pinned DDO Wiki records, including conditional Dragonmark benefits and Starter equipment restrictions. [#911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12092026.3 counts a legal second copy of a ring when checking whether a required set can be equipped. [#1282](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1282)
@@ -158,7 +160,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12092026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12092026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

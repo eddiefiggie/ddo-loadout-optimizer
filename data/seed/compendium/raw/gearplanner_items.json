@@ -793,20 +793,15 @@
         "url_source": "wiki_receipt_path:6e8c1c6e7c0a689e8b6b47406c172ff9eb6c6bbc815f6ac2c56f656d99e2e801"
     },
     {
-        "affixes": [
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "14"
-            }
-        ],
+        "affixes": [],
         "name": "Alaric's Grim Gauntlets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:7b8befe6085fef4f5f87286c4b33e8e40606448f560cbef83e46338f7639b67d"
+        "affix_carrier_source": "partial:lines:7b8befe6085fef4f5f87286c4b33e8e40606448f560cbef83e46338f7639b67d",
+        "armor_effect_source": "f446daed321c5c597debbe94e08fc07ce8cffacc46b10fa307805f6e0516ad45"
     },
     {
         "affixes": [
@@ -3355,11 +3350,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "7"
             }
         ],
         "name": "Band of the Holy Way",
@@ -3367,7 +3357,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "43280dc055ba98717ac9208e70848f6af77cb26a0901b2fc5dce72bf81a4a730"
     },
     {
         "affixes": [],
@@ -9110,11 +9101,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Turning",
                 "type": "Enhancement",
                 "value": "3"
@@ -9125,7 +9111,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:522a439538d2ed10d9531bfda6f360676197574edb0594267a76b324e8635ea4"
+        "affix_carrier_source": "partial:item:passive:522a439538d2ed10d9531bfda6f360676197574edb0594267a76b324e8635ea4",
+        "armor_effect_source": "777ab753c8d7740309a187b8f4a82eff73c6f4cedf93e2f6ca241680db287410"
     },
     {
         "affixes": [],
@@ -20514,11 +20501,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Turning",
                 "type": "Enhancement",
                 "value": "3"
@@ -20528,7 +20510,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:31008799ed9d9a37fe6f360d19091911d02b761b4e56b0bb8bb23b443836dee2"
+        "affix_carrier_source": "partial:item:passive:31008799ed9d9a37fe6f360d19091911d02b761b4e56b0bb8bb23b443836dee2",
+        "armor_effect_source": "12dd6d9a2f9aca92f8a95e7454bc8eaab7d4490944c131b38815064ee51d0557"
     },
     {
         "affixes": [],
@@ -23622,11 +23605,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Searing Light clicky",
                 "type": "Bool",
                 "value": 1
@@ -23638,7 +23616,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:ec1f7ab1925ffb3a1d73aa178144ce17609ec21ab750e701426f7e7122965c61"
+        "affix_carrier_source": "partial:lines:ec1f7ab1925ffb3a1d73aa178144ce17609ec21ab750e701426f7e7122965c61",
+        "armor_effect_source": "dfcd6339e4dc929e5e557a74d01ba1371674de9d512fb2f1e31817b490fb041a"
     },
     {
         "affixes": [],
@@ -24284,18 +24263,14 @@
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "name": "Epic Sacred Helm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "8781ae408196b091d9b0c2bf1b2ab70861e6cce1e21932d25156f6cf10524bc7"
     },
     {
         "affixes": [],
@@ -31051,19 +31026,14 @@
         "armor_effect_source": "25cc48300787edf73987d6f7fdce2219425e6ca6a41f2ff7acac29535bb90c3d"
     },
     {
-        "affixes": [
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Glory's Guard",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:06dd9e9adabb70cd1cfdf0a76ec55115a1f2a83d4c78a6374cbbbf434653db06"
+        "affix_carrier_source": "partial:category:0:0:06dd9e9adabb70cd1cfdf0a76ec55115a1f2a83d4c78a6374cbbbf434653db06",
+        "armor_effect_source": "0a181bb8558318e4589f2fbd160bf659a76b0938b52c055216e37976ff555962"
     },
     {
         "affixes": [],
@@ -33596,19 +33566,14 @@
         "affix_carrier_source": "partial:lines:904c117c784b23a363d0df2553129852a6073c14483bac04ee0cd5cda16139d8"
     },
     {
-        "affixes": [
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Hallowed Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:ecb452418d5ffa2089831d6e507eed028760b53206b5b902b33f8a4efb5bef37"
+        "affix_carrier_source": "partial:item:passive:ecb452418d5ffa2089831d6e507eed028760b53206b5b902b33f8a4efb5bef37",
+        "armor_effect_source": "d18af921944ea58063befd1f4646e3eb82eee565b0ee8697df9b5e5c9cf80047"
     },
     {
         "affixes": [],
@@ -38538,11 +38503,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "14"
             }
         ],
         "name": "Legendary Band of the Holy Way",
@@ -38550,7 +38510,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "984c9c7cf7495d07ddcd9351380936c6270c14e98e27c5ffded3ac8675638d27"
     },
     {
         "affixes": [],
@@ -41144,11 +41105,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Turning",
                 "type": "Enhancement",
                 "value": "3"
@@ -41158,7 +41114,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:ae00861e3785a431ef4b80fd2545af0665990a05f4da9b9ff03953b6cfeabfcf"
+        "affix_carrier_source": "partial:item:passive:ae00861e3785a431ef4b80fd2545af0665990a05f4da9b9ff03953b6cfeabfcf",
+        "armor_effect_source": "51a5ed32e96b22604a2eecbe9a711460253b735ec63a1c77384ee41840ca4587"
     },
     {
         "affixes": [],
@@ -53512,11 +53469,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -53525,7 +53477,8 @@
         "name": "Legendary Sacred Helm",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "2f1643af98c6ca0d9a300f07a4b6e2dd6303fa486d70c2cf831a63ec15169a5c"
     },
     {
         "affixes": [],
@@ -55947,11 +55900,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
@@ -55962,7 +55910,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f50f185d77817938d37bca2eca814a00aa80e5e00e73a0332e4a20bbd55204c4",
-        "affix_carrier_source": "partial:item:passive:88d43492f810d08d0f350fdb0e5325e8b255ffcc3a186d5d73507060dd0bdec9"
+        "affix_carrier_source": "partial:item:passive:88d43492f810d08d0f350fdb0e5325e8b255ffcc3a186d5d73507060dd0bdec9",
+        "armor_effect_source": "0bb7a5ef361864264e908a882d6015931d3f1c24e3176ed54a9b02041f121b95"
     },
     {
         "affixes": [],
@@ -56843,11 +56792,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "14"
             }
         ],
         "name": "Legendary The Dark Six-Fingered Glove",
@@ -56857,7 +56801,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "e1bec2940425a20429e831128630c4c8bf92203652f563aa63b5264ee50f0063"
+        "armor_effect_source": "672f1f9d65e77a9a89b300bd3f9c707717392b1c3f30a478b8f043323311870d"
     },
     {
         "affixes": [
@@ -79506,11 +79450,6 @@
     {
         "affixes": [
             {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
@@ -79521,7 +79460,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a126de94c0eeb6b954e9cd95168604e331e5d5a670c031a4247423a624d68aef",
-        "affix_carrier_source": "partial:item:passive:4917f7cc2d7bbb0fe0ddbaa187822c7c432bd50843dd2312264d19a963a9b938"
+        "affix_carrier_source": "partial:item:passive:4917f7cc2d7bbb0fe0ddbaa187822c7c432bd50843dd2312264d19a963a9b938",
+        "armor_effect_source": "275f41a22b9a0438bf11113f850962e38901cb7c46eb5ee84415619113635b2e"
     },
     {
         "affixes": [],
@@ -81149,35 +81089,24 @@
         "url_source": "wiki_receipt_path:6f21fb1b3b79fa52be241922309beb7bfb64b98f22890ace1c9f63669026d2f2"
     },
     {
-        "affixes": [
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "13"
-            }
-        ],
+        "affixes": [],
         "name": "Tattered Scrolls of the Broken One",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4861a5a20ef17d140292898a724d236734f051511e5ab63f552a4fb1f4d6c97e"
+        "affix_carrier_source": "partial:item:passive:4861a5a20ef17d140292898a724d236734f051511e5ab63f552a4fb1f4d6c97e",
+        "armor_effect_source": "3301b842d7c4d270efbc555ad1aec21a8117aeb529a5155d089dfc9e72b71424"
     },
     {
-        "affixes": [
-            {
-                "name": "Tchurvul's Touch",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tchurvul's Kukri",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:first:0d11c550e51d5dc66cbf06ea8099e358e871df8adb0d1012957b4f1778b9a754",
-        "armor_effect_source": "0cf8f9111d0aadd6bd0cabcf327ba18af736a553948bbb05360dead88362f790"
+        "armor_effect_source": "7c3bbbbb6e02bed610f0cfa8169ca906b92c47264bb6678e13b249248db712b0"
     },
     {
         "affixes": [],
@@ -82051,11 +81980,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "name": "The Dark Six-Fingered Glove",
@@ -82065,7 +81989,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "5bfc3ca4d211b1ae6d813788768bd47399c53932a080affe63b9da7695da0c89"
+        "armor_effect_source": "2a5c0fa59f946d0c81dec8d65e8ec5d9187e956b77d969b69b78b0130249095d"
     },
     {
         "affixes": [

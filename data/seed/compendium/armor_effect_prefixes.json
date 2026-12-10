@@ -2729,16 +2729,24 @@
       "slot": "Gloves",
       "type": "Hand items",
       "prefix": [
-        "Dark Discorporation"
+        "Dark Discorporation",
+        "Extra Smites 2",
+        "Temperance of Belief",
+        "Sacred +9"
       ],
       "positions": [
         [
           0,
           0
+        ],
+        [
+          3,
+          2
         ]
       ],
       "tooltips": {
-        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."
+        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day).",
+        "Sacred +9": "Wearers able to turn undead: +9 Enhancement to effective turning level."
       },
       "wiki_type": "Clothing/Gloves",
       "required_race": null
@@ -2751,16 +2759,24 @@
       "slot": "Gloves",
       "type": "Hand items",
       "prefix": [
-        "Dark Discorporation"
+        "Dark Discorporation",
+        "Extra Smites 3",
+        "Temperance of Belief",
+        "Sacred +14"
       ],
       "positions": [
         [
           0,
           0
+        ],
+        [
+          3,
+          2
         ]
       ],
       "tooltips": {
-        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day)."
+        "Dark Discorporation": "Caster level: 29, Charges: 6 (6/day).",
+        "Sacred +14": "Wearers able to turn undead: +14 Enhancement to effective turning level."
       },
       "wiki_type": "Clothing/Gloves",
       "required_race": null
@@ -6592,16 +6608,23 @@
       "required_trait": "None",
       "prefix": [
         "+1 Enhancement Bonus",
-        "Curse of Repulsiveness"
+        "Curse of Repulsiveness",
+        "Melee Alacrity 10%",
+        "Tchurvul's Touch"
       ],
       "positions": [
         [
           1,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
-        "Curse of Repulsiveness": "Passive -1 penalty to the wearer's Charisma. The curse lowers the minimum level required to equip the item."
+        "Curse of Repulsiveness": "Passive -1 penalty to the wearer's Charisma. The curse lowers the minimum level required to equip the item.",
+        "Tchurvul's Touch": "When hit, the target has a chance to suffer -1 Charisma."
       }
     },
     "Legendary Midnight Greetings": {
@@ -9101,6 +9124,314 @@
       "tooltips": {
         "Starter": "Cannot be traded, sold, crafted or fed to sentient jewels."
       }
+    },
+    "Chainmail Coif": {
+      "name": "Chainmail Coif",
+      "url": "/page/Item:Chainmail_Coif",
+      "revision": 628931,
+      "ml": 11,
+      "type": "Head items",
+      "slot": "Helm",
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +6": "Wearers able to turn undead: +6 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Potency +49",
+        "Hallowed +6",
+        "Sacred +6"
+      ]
+    },
+    "Epic Chainmail Coif": {
+      "name": "Epic Chainmail Coif",
+      "url": "/page/Item:Epic_Chainmail_Coif",
+      "revision": 629923,
+      "ml": 20,
+      "type": "Head items",
+      "slot": "Helm",
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +9": "Wearers able to turn undead: +9 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Potency +73",
+        "Hallowed +9",
+        "Sacred +9"
+      ]
+    },
+    "Legendary Chainmail Coif": {
+      "name": "Legendary Chainmail Coif",
+      "url": "/page/Item:Legendary_Chainmail_Coif",
+      "revision": 631924,
+      "ml": 30,
+      "type": "Head items",
+      "slot": "Helm",
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +13": "Wearers able to turn undead: +13 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Potency +100",
+        "Hallowed +13",
+        "Sacred +13"
+      ]
+    },
+    "Alaric's Grim Gauntlets": {
+      "name": "Alaric's Grim Gauntlets",
+      "url": "/page/Item:Alaric%27s_Grim_Gauntlets",
+      "revision": 628179,
+      "ml": 31,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +14": "Wearers able to turn undead: +14 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Wisdom +14",
+        "Dark Restoration Lore +23%",
+        "Power of the Dark Restoration +155",
+        "Hallowed +14",
+        "Sacred +14"
+      ]
+    },
+    "Epic Pillar of Light": {
+      "name": "Epic Pillar of Light",
+      "url": "/page/Item:Epic_Pillar_of_Light",
+      "revision": 630275,
+      "ml": 23,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +11": "Wearers able to turn undead: +11 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Spellcasting Implement +23",
+        "+6 Enhancement Bonus",
+        "Silver Flame Lore +18%",
+        "Power of the Silver Flame +122",
+        "Holy 5",
+        "Hallowed +11",
+        "Sacred +11"
+      ]
+    },
+    "Glory's Guard": {
+      "name": "Glory's Guard",
+      "url": "/page/Item:Glory%27s_Guard",
+      "revision": 631131,
+      "ml": 1,
+      "type": "Large shields",
+      "slot": "Offhand",
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +1": "Wearers able to turn undead: +1 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Hallowed +1",
+        "Sacred +1"
+      ],
+      "printed_ml": "None"
+    },
+    "Hallowed Gauntlets": {
+      "name": "Hallowed Gauntlets",
+      "url": "/page/Item:Hallowed_Gauntlets",
+      "revision": 631348,
+      "ml": 21,
+      "type": "Hand items",
+      "slot": "Gloves",
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +10": "Wearers able to turn undead: +10 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Hallowed +10",
+        "Sacred +10"
+      ]
+    },
+    "Tattered Scrolls of the Broken One": {
+      "name": "Tattered Scrolls of the Broken One",
+      "url": "/page/Item:Tattered_Scrolls_of_the_Broken_One",
+      "revision": 681153,
+      "ml": 29,
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +13": "Wearers able to turn undead: +13 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Hallowed +13",
+        "Sacred +13"
+      ]
+    },
+    "Storna's Pendant": {
+      "name": "Storna's Pendant",
+      "url": "/page/Item:Storna%27s_Pendant",
+      "revision": 685535,
+      "ml": 4,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +3": "Wearers able to turn undead: +3 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Sacred +3"
+      ]
+    },
+    "Legendary Storna's Pendant": {
+      "name": "Legendary Storna's Pendant",
+      "url": "/page/Item:Legendary_Storna%27s_Pendant",
+      "revision": 685433,
+      "ml": 33,
+      "type": "Neck items",
+      "slot": "Necklace",
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +14": "Wearers able to turn undead: +14 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Sacred +14"
+      ]
+    },
+    "Band of the Holy Way": {
+      "name": "Band of the Holy Way",
+      "url": "/page/Item:Band_of_the_Holy_Way",
+      "revision": 628424,
+      "ml": 13,
+      "type": "Finger items",
+      "slot": "Ring",
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sacred +7": "Wearers able to turn undead: +7 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Extra Smites 2",
+        "Sacred +7"
+      ]
+    },
+    "Legendary Band of the Holy Way": {
+      "name": "Legendary Band of the Holy Way",
+      "url": "/page/Item:Legendary_Band_of_the_Holy_Way",
+      "revision": 631799,
+      "ml": 33,
+      "type": "Finger items",
+      "slot": "Ring",
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sacred +14": "Wearers able to turn undead: +14 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Extra Smites 3",
+        "Sacred +14"
+      ]
+    },
+    "Epic Sacred Helm": {
+      "name": "Epic Sacred Helm",
+      "url": "/page/Item:Epic_Sacred_Helm",
+      "revision": 630352,
+      "ml": 20,
+      "type": "Head items",
+      "slot": "Helm",
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sacred +9": "Wearers able to turn undead: +9 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Negative Energy Absorption",
+        "Lifesealed +27",
+        "Hallowed +9",
+        "Sacred +9"
+      ]
+    },
+    "Legendary Sacred Helm": {
+      "name": "Legendary Sacred Helm",
+      "url": "/page/Item:Legendary_Sacred_Helm",
+      "revision": 632809,
+      "ml": 30,
+      "type": "Head items",
+      "slot": "Helm",
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sacred +13": "Wearers able to turn undead: +13 Enhancement to effective turning level."
+      },
+      "prefix": [
+        "Lifesealed +35",
+        "Hallowed +13",
+        "Sacred +13"
+      ]
     }
   }
 }
