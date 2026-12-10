@@ -2525,7 +2525,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 364 and owners.keys() == records.keys()
+    assert len(records) == 377 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2543,7 +2543,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 659
+    assert count == 700
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3736,6 +3736,10 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Legendary Lantern of the Abyss", {"tooltips": {"Power of Firestorm +169": "Fire only."}}),
         ("Adamantine Cloak of the Wolf", {"positions": [[0, 1], [3, 2]]}),
         ("Bard's Cloak", {"revision": 628428}),
+        ("Crystallized Eternity (level 28)", {"tooltips": {"Tendon Slice 10": "10% chance."}}),
+        ("Dream Cloak", {"revision": 690603}),
+        ("Divinity, the Morninglord's Goal", {"tooltips": {"Metalline": "Always bypasses metal DR."}}),
+        ("Docent of Shadow (level 12)", {"positions": [[1, 0], [2, 1], [3, 2]]}),
         ("Epic Golden Guile", {"positions": [[0, 0], [1, 1], [2, 2], [3, 4]]}),
         ("Legendary Null Blade", {"revision": 719379}),
         ("Legendary Null Blade", {"tooltips": {"Unholy 7": "Damages Evil-aligned enemies."}}),

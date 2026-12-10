@@ -192,6 +192,73 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Docent of Shadow (level 12)": {
+        "Nullification +66": ("Negative Spell Power", "Equipment", "66"),
+        "Void Lore IV": ("Negative Lore", "Equipment", "4"),
+        "Necromancy Focus I": ("Necromancy Focus", "Equipment", "1"),
+    },
+    "Docent of Shadow (level 8)": {
+        "Nullification +54": ("Negative Spell Power", "Equipment", "54"),
+        "Void Lore III": ("Negative Lore", "Equipment", "3"),
+    },
+    "Crystallized Eternity (level 36)": {
+        "Tendon Slice 12": ("Tendon Slice", "Untyped", "12"),
+        "Electrifying 7": ("Electrifying", "Bool", 1),
+        "Freezing 16": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 32)": {
+        "Tendon Slice 11": ("Tendon Slice", "Untyped", "11"),
+        "Electrifying 6": ("Electrifying", "Bool", 1),
+        "Freezing 15": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 28)": {
+        "Tendon Slice 10": ("Tendon Slice", "Untyped", "10"),
+        "Electrifying 6": ("Electrifying", "Bool", 1),
+        "Freezing 13": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 24)": {
+        "Tendon Slice 9": ("Tendon Slice", "Untyped", "9"),
+        "Electrifying 5": ("Electrifying", "Bool", 1),
+        "Freezing 12": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 20)": {
+        "Tendon Slice 8": ("Tendon Slice", "Untyped", "8"),
+        "Electrifying 4": ("Electrifying", "Bool", 1),
+        "Freezing 10": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 16)": {
+        "Tendon Slice 6": ("Tendon Slice", "Untyped", "6"),
+        "Electrifying 4": ("Electrifying", "Bool", 1),
+        "Freezing 9": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 12)": {
+        "Tendon Slice 5": ("Tendon Slice", "Untyped", "5"),
+        "Electrifying 3": ("Electrifying", "Bool", 1),
+        "Freezing 7": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 8)": {
+        "Tendon Slice 4": ("Tendon Slice", "Untyped", "4"),
+        "Electrifying 2": ("Electrifying", "Bool", 1),
+        "Freezing 6": ("Freezing", "Bool", 1),
+    },
+    "Crystallized Eternity (level 4)": {
+        "Tendon Slice 3": ("Tendon Slice", "Untyped", "3"),
+        "Electrifying 2": ("Electrifying", "Bool", 1),
+        "Freezing 4": ("Freezing", "Bool", 1),
+    },
+    "Dream Cloak": {
+        "Deep Slumber": ("Deep Slumber clicky", "Bool", 1),
+        "Enchantment Focus I": ("Enchantment Focus", "Equipment", "1"),
+        "Charisma +5": ("Charisma", "Enhancement", "5"),
+    },
+    "Divinity, the Morninglord's Goal": {
+        "Holy 6": ("Holy", "Bool", 1),
+        "Axiomatic 6": ("Axiomatic", "Bool", 1),
+        "Cold Iron": ("Cold Iron", "Bool", 1),
+        "Ghostbane 6": ("Ghostbane", "Bool", 1),
+        "Coruscating 6": ("Coruscating", "Bool", 1),
+        "Metalline": ("Metalline", "Bool", 1),
+    },
     "Bard's Cloak": {
         "Greater Command": ("Greater Command clicky", "Bool", 1),
         "Charisma +6": ("Charisma", "Enhancement", "6"),
@@ -622,6 +689,17 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Docent of Shadow (level 12)": (722710, 730310),
+    "Crystallized Eternity (level 36)": (722723, 729856),
+    "Crystallized Eternity (level 32)": (722722, 729857),
+    "Crystallized Eternity (level 28)": (722721, 729858),
+    "Crystallized Eternity (level 24)": (722720, 729859),
+    "Crystallized Eternity (level 20)": (722719, 729860),
+    "Crystallized Eternity (level 16)": (722718, 729861),
+    "Crystallized Eternity (level 12)": (722717, 729862),
+    "Crystallized Eternity (level 8)": (722716, 729863),
+    "Crystallized Eternity (level 4)": (722715, 729864),
+    "Dream Cloak": (690603, 738707),
     "Bard's Cloak": (628428, 738703),
     "Legendary Null Blade": (719379, 739958),
     "Legendary Lantern of the Abyss": (699721, 730895),
