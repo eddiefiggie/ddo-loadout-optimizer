@@ -119,16 +119,31 @@ def report(result: dict, since: str) -> str:
     return "\n".join(lines)
 
 
+def _capture_time(value, *, allow_date=False):
+    if not isinstance(value, str):
+        return None
+    if allow_date and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        value += "T00:00:00Z"
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]{3})?Z", value):
+        return None
+    try:
+        return dt.datetime.fromisoformat(value[:-1] + "+00:00")
+    except ValueError:
+        return None
+
+
 def complete_capture(dump):
     """Validate the collector's completion receipt before producing review drafts."""
     if not isinstance(dump, dict) or dump.get("done") is not True or dump.get("state") != "done":
         return False
     if dump.get("diagnosticOnly"):
         return False
-    if not dump.get("nextSince") or dump["nextSince"] != dump.get("harvested"):
+    start = _capture_time(dump.get("since"), allow_date=True)
+    end = _capture_time(dump.get("harvested"))
+    if start is None or end is None or start > end or dump.get("nextSince") != dump.get("harvested"):
         return False
     pages = dump.get("items")
-    if not isinstance(pages, dict) or dump.get("expectedTitles") != len(pages):
+    if not isinstance(pages, dict) or type(dump.get("expectedTitles")) is not int or dump["expectedTitles"] != len(pages):
         return False
     for page in pages.values():
         if not isinstance(page, dict) or page.get("missing") is not False:
