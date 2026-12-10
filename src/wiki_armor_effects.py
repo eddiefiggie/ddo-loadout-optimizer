@@ -192,6 +192,22 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Epic Seraphim": {
+        "Sacred": ("Sacred", "Bool", 1),
+        "Insightful Faith": ("Faith", "Bool", 1),
+    },
+    "Legendary Null Blade": {
+        "Unholy 7": ("Unholy", "Bool", 1),
+        "Murderous Edge": ("Murderous Edge", "Bool", 1),
+        "Lawful Outsider Bane 7": ("Lawful Outsider Bane", "Bool", 1),
+        "Taint of Evil": ("Taint of Evil", "Bool", 1),
+    },
+    "Epic Golden Guile": {
+        "Ghostly": ("Ghostly", "Bool", 1),
+        "Bluff +17": ("Bluff", "Competence", "17"),
+        "Diplomacy +17": ("Diplomacy", "Competence", "17"),
+        "Exceptional Alluring Skills +8": ("Alluring Skills Bonus", "Exceptional", "8"),
+    },
     "The Brass Admiral": {
         "Strength +14": ("Strength", "Enhancement", "14"),
         "Insightful Command +7": ("Command", "Insight", "7"),
@@ -597,6 +613,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Legendary Null Blade": (719379, 739958),
     "Legendary Lantern of the Abyss": (699721, 730895),
     "Brine Shaman's Staff": (628794, 730801),
     "Esper, the Shadowblade": (686434, 739187),
@@ -699,6 +716,8 @@ def restore(item, row, metadata):
                 "Proficiency: Shortbow": ("Proficiency: Shortbow", "Bool", 1),
                 "Deception +5": ("Deception", "Enhancement", "5"),
             }[label]]
+        elif row["name"] == "Epic Seraphim" and label == "Deathblock VII":
+            grants = printed_grants(label)
         elif row["name"] in SCOPED_ITEM_GRANTS:
             grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in UPDATED_EFFECT_REVISIONS:

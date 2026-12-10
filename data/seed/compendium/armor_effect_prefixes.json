@@ -10507,6 +10507,136 @@
         "minor_artifact": true,
         "maximum_filigree_slots": 3
       }
+    },
+    "Epic Golden Guile": {
+      "slot": "Necklace",
+      "type": "Neck items",
+      "ml": 20,
+      "name": "Epic Golden Guile",
+      "url": "/page/Item:Epic_Golden_Guile",
+      "revision": 630146,
+      "wiki_type": "Jewelry/Necklace",
+      "race_required": "None",
+      "prefix": [
+        "Ghostly",
+        "Bluff +17",
+        "Diplomacy +17",
+        "Improved Deception +17",
+        "Exceptional Alluring Skills +8",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "Partial incorporeality: melee bypasses incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
+        "Bluff +17": "+17 Competence Bluff.",
+        "Diplomacy +17": "+17 Competence Diplomacy.",
+        "Exceptional Alluring Skills +8": "+8 Exceptional to Bluff, Diplomacy, Haggle, Intimidate and Perform.",
+        "Improved Deception +17": "Printed +17 Enhancement Bluff and chance of darkness briefly making target vulnerable to sneak attacks. Bug note: actual Bluff bonus +5."
+      }
+    },
+    "Legendary Null Blade": {
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "ml": 35,
+      "name": "Legendary Null Blade",
+      "url": "/page/Item:Legendary_Null_Blade",
+      "revision": 739958,
+      "wiki_type": "Short Sword/Slashing",
+      "race_required": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Unholy 7",
+        "Revel in Blood (Slashing)",
+        "Murderous Edge",
+        "Lawful Outsider Bane 7",
+        "Taint of Evil",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "tooltips": {
+        "Unholy 7": "On hit 7–42 Evil damage; Evil-aligned targets immune. Good wielder receives one negative level while equipped.",
+        "Murderous Edge": "On hit 16d6 Slashing, Metalline bypasses material-based damage reduction.",
+        "Lawful Outsider Bane 7": "Additional 7d10 Bane damage against lawful outsiders.",
+        "Taint of Evil": "Good wearer suffers a negative level until removed.",
+        "+16 Enhancement Bonus": "+16 Enhancement to weapon attack and damage."
+      },
+      "trait_required": "None",
+      "proficiency": "Martial",
+      "base_damage_type": "Evil",
+      "identity_revision": 719379
+    },
+    "Epic Seraphim": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 27,
+      "name": "Epic Seraphim",
+      "url": "/page/Item:Epic_Seraphim",
+      "revision": 694000,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Sacred",
+        "Hallowed +2",
+        "Insightful Faith",
+        "Devotion +144",
+        "Deathblock VII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Sacred": "+2 Enhancement to effective turning level for wearers who can turn undead.",
+        "Insightful Faith": "For wearers able to turn undead: Insight +2 effective turning check level, +2 maximum HD, +4 total HD.",
+        "Deathblock VII": "21% Enhancement Negative Energy Absorption and immunity to magical instant-death effects.",
+        "Hallowed +2": "+2 Enhancement to maximum HD turned for wearers who can turn undead.",
+        "Devotion +144": "+144 Equipment Positive Healing Spell Power."
+      }
     }
   }
 }

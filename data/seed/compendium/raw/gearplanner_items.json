@@ -22108,34 +22108,15 @@
     {
         "affixes": [
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Diplomacy",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Improved Deception +17 (Bug: Provides +5 to bluff, not",
                 "value": "17"
-            },
-            {
-                "name": "Alluring Skills Bonus",
-                "type": "Exceptional",
-                "value": "8"
             }
         ],
         "name": "Epic Golden Guile",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bf5080e7ba685de1c2efc6166aa65e0e2176cfa7efbd8eb6dc2c8830bde08778"
+        "url_source": "wiki_socket_path:bf5080e7ba685de1c2efc6166aa65e0e2176cfa7efbd8eb6dc2c8830bde08778",
+        "armor_effect_source": "8a56f871ef81040faa779178a4da8e8db46fc5bd11d94442b37dccff32d123ba"
     },
     {
         "affixes": [
@@ -24254,35 +24235,15 @@
         "affix_carrier_source": "numeric:6b1b6ed74146d0598ea8d0a91c28c8bc9954987b963cc2abca67379f32033844"
     },
     {
-        "affixes": [
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "upgrade_host_source": "aa376c4d94c85235e092c63e0a14152b665d3de648e49e1dcca557a1ab94ea80",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "3302fc39ae4c2bd092c1684b614c4ad481d3357227777d942e52e74ea7d92f1f"
+        "occurrence_source": "3302fc39ae4c2bd092c1684b614c4ad481d3357227777d942e52e74ea7d92f1f",
+        "armor_effect_source": "2e411af9a142cfe85393ca94dcbfe120a9f4a76d985c83b76b55f31321c4d4fe"
     },
     {
         "affixes": [],
@@ -50945,26 +50906,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Unholy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Murderous Edge",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lawful Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Null Blade",
@@ -50972,7 +50913,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "f03d8865749333de93012c243741c9826ffb9637c6bd0ca2dcde4fa5eadffc8b"
     },
     {
         "affixes": [],
