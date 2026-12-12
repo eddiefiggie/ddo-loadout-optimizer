@@ -192,6 +192,39 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Staff of Arcane Power": {"Staff of Arcane Power: Spell Selection": ("Staff of Arcane Power: Spell Selection clicky", "Bool", 1)},
+    "Staff of Fleshshaping": {
+        "Healing Lore V": ("Healing Lore", "Equipment", "5"),
+        "Void Lore V": ("Negative Lore", "Equipment", "5"),
+    },
+    "Spiral, the Voice of the Elements": {"Elemental Spiral": ("Elemental Spiral", "Bool", 1)},
+    "St. Mu'Ray's Fire": {
+        "Rune Arm Charge Rate: 25%": ("Rune Arm Charge Rate", "Enhancement", "25"),
+        # Preserve the Roman rank consumed by the existing lore normalization.
+        "Lightning Lore VII": ("Lightning Lore", "Equipment", "7"),
+    },
+    "Spite, the Fractured Shards": {
+        "Sovereign Disruption": ("Sovereign Disruption", "Bool", 1),
+        "Hemorrhaging": ("Hemorrhaging", "Bool", 1),
+    },
+    "Spear of the Mournlands": {"Touch of the Mournlands": ("Touch of the Mournlands", "Bool", 1)},
+    "Spider Silk Robe": {"Move Silently +5": ("Move Silently", "Competence", "5")},
+    "Spear of the Hunter": {
+        "The Falling Star": ("The Falling Star", "Bool", 1),
+        "Thrill of the Hunt": ("Thrill of the Hunt", "Bool", 1),
+    },
+    "Smuggler's Gear": {"Blur": ("Blur clicky", "Bool", 1)},
+    "Song-Chime Locket": {"Melody: Bulwark": ("Melody: Bulwark", "Bool", 1)},
+    "Sly Gloves": {"Attack Bonus +2": ("Accuracy", "Competence", "2")},
+    "Small Shard Trinket": {"Cure Serious Wounds": ("Cure Serious Wounds clicky", "Bool", 1)},
+    "Sinister Handaxe": {
+        "+5 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+5"),
+        "Bleed": ("Bleed", "Bool", 1),
+        "Keen": ("Keen", "Bool", 1),
+    },
+    "Sir Squilliam V, Esq.": {
+        "Legendary Ice Shards Guard": ("Legendary Ice Shards Guard", "Bool", 1),
+    },
     "Signet of the Prince of Pleasure": {
         "Healing Intensity +12%": ("Healing Intensity", "Enhancement", "12"),
     },
@@ -1074,6 +1107,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Sinister Handaxe": (671282, 724198),
     "Signet of Caustic Persuasion": (634755, 731233),
     "Scepter of the Fleshweaver": (689645, 731240),
     "Ruby Encrusted Gauntlets": (634396, 738683),

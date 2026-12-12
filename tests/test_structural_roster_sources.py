@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 480 and owners.keys() == records.keys()
+    assert len(records) == 497 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 879
+    assert count == 903
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3806,6 +3806,47 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Signet of Caustic Persuasion", {"tooltips": {"Corrosion +66": "+66 Enhancement Acid Spell Power."}}),
         ("Signet of the Prince of Pleasure", {"positions": [[0, 0], [2, 1]]}),
         ("Signet of the Prince of Pleasure", {"tooltips": {"Healing Intensity +12%": "+12% Equipment critical chance."}}),
+        ("Sinister Handaxe", {"positions": [[0, 0], [1, 1], [4, 2]]}),
+        ("Sinister Handaxe", {"tooltips": {"Bleed": "Unconditional bleeding damage."}}),
+        ("Sir Squilliam V, Esq.", {"tooltips": {"Legendary Ice Shards Guard": "On ranged attack, deals 10 Cold damage to wearer."}}),
+        ("Small Shield of the Fallen Age", {"positions": [[2, 0], [4, 1]]}),
+        ("Small Shield of the Fallen Age", {"tooltips": {"Rough Hide +7": "+7 Shield bonus to Armor Class."}}),
+        ("Small Shield of the Golden Age", {"positions": [[4, 0]]}),
+        ("Small Shield of the Golden Age", {"tooltips": {"Legendary Conditioning +10%": "+10 Legendary Hit Points."}}),
+        ("Smuggler's Gear", {"race_excluded": "None"}),
+        ("Smuggler's Gear", {"tooltips": {"Blur": "Permanent passive concealment."}}),
+        ("Song-Chime Locket", {"positions": [[1, 0]]}),
+        ("Song-Chime Locket", {"tooltips": {"Melody: Bulwark": "Unconditional +3 Enhancement PRR."}}),
+        ("Soren's Handwraps", {"positions": [[0, 0]]}),
+        ("Soren's Handwraps", {"printed_minimum_level": "1"}),
+        ("Soren's Handwraps", {"accepts_sentience": "Yes"}),
+        ("Soren's Handwraps", {"tooltips": {"Starter": "Can be fed to sentient jewels."}}),
+        ("Spear of the Hunter", {"revision": 634916}),
+        ("Spear of the Hunter", {"positions": [[2, 0], [1, 1]]}),
+        ("Spear of the Hunter", {"tooltips": {"The Falling Star": "Always knocks down the target."}}),
+        ("Spear of the Hunter", {"tooltips": {"Thrill of the Hunt": "+5 Will saves for wearer."}}),
+        ("Spear of the Mournlands", {"positions": [[0, 1]]}),
+        ("Spear of the Mournlands", {"tooltips": {"Touch of the Mournlands": "Requires Lord of Blades."}}),
+        ("Spider Silk Robe", {"positions": [[1, 1]]}),
+        ("Spider Silk Robe", {"tooltips": {"Move Silently +5": "+5 Enhancement bonus."}}),
+        ("Spite, the Fractured Shards", {"revision": 634916}),
+        ("Spite, the Fractured Shards", {"positions": [[2, 0], [1, 1]]}),
+        ("Spite, the Fractured Shards", {"tooltips": {"Sovereign Disruption": "Instantly slays Undead at exactly 3000 HP."}}),
+        ("Spite, the Fractured Shards", {"tooltips": {"Hemorrhaging": "Only triggers on critical hits."}}),
+        ("Spiral, the Voice of the Elements", {"linked_mechanics": {"revision": 664388}}),
+        ("Spiral, the Voice of the Elements", {"tooltips": {"Elemental Spiral": "Always active for every element."}}),
+        ("St. Mu'Ray's Fire", {"positions": [[4, 0], [6, 1]]}),
+        ("St. Mu'Ray's Fire", {"tooltips": {"Lightning Lore VII": "+7% to all spells."}}),
+        ("Staff of Arcane Power", {"positions": [[3, 1]]}),
+        ("Staff of Arcane Power", {"tooltips": {"Staff of Arcane Power: Spell Selection": "25 charges recharged every day."}}),
+        ("Staff of Fleshshaping", {"positions": [[5, 0], [3, 1]]}),
+        ("Staff of Fleshshaping", {"tooltips": {"Void Lore V": "+5% Equipment for Negative spells only."}}),
+        ("Sly Gloves", {"race_required": "None"}),
+        ("Sly Gloves", {"positions": [[0, 0]]}),
+        ("Sly Gloves", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),
+        ("Small Shard Trinket", {"printed_minimum_level": "1"}),
+        ("Small Shard Trinket", {"tooltips": {"Cure Serious Wounds": "Twenty charges, replenishes daily."}}),
+        ("Sir Squilliam V, Esq.", {"required_feat": "None"}),
         ("Silence of the Tasty Hams", {"printed_minimum_level": "1"}),
         ("Silence of the Tasty Hams", {"tooltips": {"Shadow Weapons": "Three charges per day."}}),
         ("Shard of Xoriat", {"positions": [[0, 0]]}),
