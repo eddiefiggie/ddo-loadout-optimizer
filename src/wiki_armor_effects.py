@@ -1302,3 +1302,17 @@ def correct_palisade_absorption(records, receipts):
     if (affix["name"], affix["type"], str(affix["value"])) != ("Curse Absorption clicky", "Bool", "1"):
         raise ValueError("Palisade absorption projection changed")
     affix["name"] = "Curse Absorption"
+
+
+def correct_reflecting_absorption(records, metadata):
+    """Shield of Reflecting revision 634637, printed enchantment 3 (#1323)."""
+    name = "Shield of Reflecting"
+    host, = [r for r in records if r["name"] == name]
+    if (metadata[name]["revid"], host["url"], host["ml"], host["slot"], host["type"]) != (
+            634637, "/page/Item:Shield_of_Reflecting", 10, "Off Hand", "Large shields"):
+        raise ValueError("Recheck Shield of Reflecting identity and revision")
+    matches = [a for a in host["affixes"] if a["name"] in ("Absorb Petrification clicky", "Absorb Petrification")]
+    if (len(matches) != 1 or matches[0]["name"] != "Absorb Petrification clicky"
+            or matches[0]["type"] != "Bool" or str(matches[0]["value"]) != "1"):
+        raise ValueError("Recheck Shield of Reflecting absorption occurrence")
+    matches[0]["name"] = "Absorb Petrification"
