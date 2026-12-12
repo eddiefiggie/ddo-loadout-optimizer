@@ -72959,13 +72959,7 @@
         "affix_carrier_source": "numeric:ecff9a6b37251b3fe5eb5d3160f1ff1079cb25cadf9117d1adf0357dc7f93f60"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Lesser Sunburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -72975,7 +72969,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:57e4a500117166004304935ac4bd62f85489ced505b89346e5b2f3a40f8d9cf8"
+        "affix_carrier_source": "partial:item:passive:57e4a500117166004304935ac4bd62f85489ced505b89346e5b2f3a40f8d9cf8",
+        "armor_effect_source": "4a6434292ae8b6636447acfbd0b464f7a229b1edc5dac8b9349f8792de6beb36"
     },
     {
         "affixes": [
@@ -73016,13 +73011,7 @@
         "affix_carrier_source": "partial:item:passive:0ca67fa330d422a1a5ffca14705be33d2f341fa8a74d936d6c4c33b676c408b6"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Greater Sunburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -73032,7 +73021,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:5b18ba7a945fe70690aed85c085bb76f38ecd7f8c98713a5367ab88f84720a34"
+        "affix_carrier_source": "partial:item:passive:5b18ba7a945fe70690aed85c085bb76f38ecd7f8c98713a5367ab88f84720a34",
+        "armor_effect_source": "6d379b2f38179f8726024cb9be320cea3a3533e3bd927fc0c28426d527d5ad49"
     },
     {
         "affixes": [

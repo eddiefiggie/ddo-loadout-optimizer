@@ -14436,6 +14436,54 @@
         "Hide +15": "+15 Competence to Hide, passive.",
         "Jump +15": "+15 Competence to Jump, passive."
       }
+    },
+    "Shield of Morning (level 17)": {
+      "name": "Shield of Morning (level 17)",
+      "url": "/page/Item:Shield_of_Morning_(level_17)",
+      "ml": 17,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "wiki_type": "Small Shield",
+      "revision": 649744,
+      "prefix": [
+        "Shield of Lesser Sunburst",
+        "+3 Enhancement Bonus",
+        "Solar Guard III"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shield of Lesser Sunburst": "Occasional nova blinds the struck enemy and deals Light damage to that enemy and nearby foes.",
+        "Solar Guard III": "When hit in melee, deals 3–12 Light damage to the attacker."
+      }
+    },
+    "Shield of Morning (level 26)": {
+      "name": "Shield of Morning (level 26)",
+      "url": "/page/Item:Shield_of_Morning_(level_26)",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "wiki_type": "Small Shield",
+      "revision": 649754,
+      "prefix": [
+        "Shield of Greater Sunburst",
+        "+6 Enhancement Bonus",
+        "Solar Guard VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shield of Greater Sunburst": "Occasional nova blinds the struck enemy and deals Light damage to that enemy and nearby foes.",
+        "Solar Guard VI": "When hit in melee, deals 6–24 Light damage to the attacker."
+      }
     }
   }
 }

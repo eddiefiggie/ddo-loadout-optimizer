@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 474 and owners.keys() == records.keys()
+    assert len(records) == 476 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 871
+    assert count == 873
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3797,6 +3797,9 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Shen's Robe", {"printed_minimum_level": "1"}),
         ("Shen's Robe", {"positions": [[1, 0]]}),
         ("Shen's Robe", {"tooltips": {"Solid Fog": "Caster level 3, seven charges."}}),
+        ("Shield of Morning (level 17)", {"revision": 649754}),
+        ("Shield of Morning (level 17)", {"positions": [[2, 0]]}),
+        ("Shield of Morning (level 26)", {"tooltips": {"Shield of Greater Sunburst": "On every critical bash."}}),
         ("Shard of Xoriat", {"positions": [[0, 0]]}),
         ("Shard of Xoriat", {"tooltips": {"Summon Xoriat Horror": "Caster level 3, twenty charges."}}),
         ("Shimmering Arrowhead", {"positions": [[1, 0]]}),

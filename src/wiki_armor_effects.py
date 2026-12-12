@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Shield of Morning (level 17)": {
+        "Shield of Lesser Sunburst": ("Shield of Lesser Sunburst", "Bool", 1),
+    },
+    "Shield of Morning (level 26)": {
+        "Shield of Greater Sunburst": ("Shield of Greater Sunburst", "Bool", 1),
+    },
     "Shen's Robe": {
         "Solid Fog": ("Solid Fog clicky", "Bool", 1),
     },
