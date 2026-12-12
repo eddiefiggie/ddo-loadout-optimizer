@@ -42,6 +42,53 @@ def _load():
         return json.load(fh)
 
 
+# Exact passive charge receipts from #1322 and #1323.
+_PASSIVE_SHIELD_CHARGES = {
+    "Palisade, the Ward of Karliath": (33, "Curse Absorption", 10, 10),
+    "Shield of Reflecting": (10, "Absorb Petrification", 5, 5),
+}
+
+
+def _verified_passive_charge_affix(item):
+    receipt = _PASSIVE_SHIELD_CHARGES.get(item["variant_id"])
+    if receipt is None:
+        return None
+    level, effect, charges, daily = receipt
+    assert item["source_item"] == item["variant_id"]
+    assert item["ml"] == item["minimum_level"] == level
+    assert item["slot"] == "Off Hand"
+    matching = [affix for affix in item["affixes"]
+                if affix["name"] in (effect, effect + " clicky")]
+    assert len(matching) == 1
+    affix = matching[0]
+    assert affix == {"name": effect, "type": "Bool", "value": "1", "eligible": True,
+                     "charges": charges, "recharge_per_day": daily}
+    assert affix["eligible"] is True
+    assert type(affix["charges"]) is int and type(affix["recharge_per_day"]) is int
+    return affix
+
+
+def test_passive_shield_charge_receipts_reject_drift():
+    from unittest import TestCase
+
+    hosts = {item["variant_id"]: item for item in _load()["items"]
+             if item["variant_id"] in _PASSIVE_SHIELD_CHARGES}
+    assert hosts.keys() == _PASSIVE_SHIELD_CHARGES.keys()
+    for host in hosts.values():
+        affix = _verified_passive_charge_affix(host)
+        assert _verified_passive_charge_affix(dict(host, variant_id="Other shield")) is None
+        for field in ("ml", "minimum_level", "source_item", "slot"):
+            with TestCase().assertRaises(AssertionError):
+                _verified_passive_charge_affix(dict(host, **{field: None}))
+        for change in ({"charges": 1}, {"recharge_per_day": 0}, {"name": affix["name"] + " clicky"},
+                       {"type": "Enhancement"}, {"value": "5"}, {"activation": "clicky"}):
+            with TestCase().assertRaises(AssertionError):
+                _verified_passive_charge_affix(dict(host, affixes=[dict(affix, **change)]))
+        for effects in ([], [affix, affix]):
+            with TestCase().assertRaises(AssertionError):
+                _verified_passive_charge_affix(dict(host, affixes=effects))
+
+
 def test_no_legacy_affix_keys_at_rest():
     """Every item affix carries only native keys; no stat/bonus_type/unit."""
     data = _load()
@@ -117,11 +164,14 @@ def test_no_legacy_affix_keys_at_rest():
     offenders = []
     extra = set()
     for it in items:
+        passive_charge_affix = _verified_passive_charge_affix(it)
         for a in it.get("affixes") or []:
             keys = set(a.keys())
             if keys & _LEGACY_AFFIX_KEYS:
                 offenders.append((it.get("source_item"), sorted(keys)))
             allowed = _ALLOWED_AFFIX_KEYS
+            if a is passive_charge_affix:
+                allowed = allowed | {"charges", "recharge_per_day"}
             if (a.get("name") == "Absorb Enchantment Spells" and it["variant_id"] in {
                     "Battered Phiarlan Shield (angular)", "Battered Phiarlan Shield (round)",
                     "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}):
