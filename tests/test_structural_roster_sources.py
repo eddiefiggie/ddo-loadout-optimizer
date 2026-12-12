@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 497 and owners.keys() == records.keys()
+    assert len(records) == 524 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 903
+    assert count == 935
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3841,6 +3841,65 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Staff of Arcane Power", {"tooltips": {"Staff of Arcane Power: Spell Selection": "25 charges recharged every day."}}),
         ("Staff of Fleshshaping", {"positions": [[5, 0], [3, 1]]}),
         ("Staff of Fleshshaping", {"tooltips": {"Void Lore V": "+5% Equipment for Negative spells only."}}),
+        ("Staff of Irian", {"positions": [[2, 0], [6, 2], [5, 3]]}),
+        ("Staff of Irian", {"tooltips": {"Deific Focus III": "Always +3 to every school."}}),
+        ("Staff of Irian", {"tooltips": {"Irian's Might": "Always active on equip."}}),
+        ("Starter Heavy Wooden Shield", {"positions": [[1, 0]]}),
+        ("Starter Heavy Wooden Shield", {"race": "Druid"}),
+        ("Starter Rags", {"race_excluded": "None"}),
+        ("Starter Rags", {"printed_minimum_level": "1"}),
+        ("Starter Rags", {"tooltips": {"Starter": "Can be crafted."}}),
+        ("Statica, the Concentrated Charge", {"positions": [[1, 0]]}),
+        ("Statica, the Concentrated Charge", {"tooltips": {"Lightning Lash": "Every attack deals 10 Electric damage."}}),
+        ("Steady Handed Armbands (level 12)", {"ml": 13}),
+        ("Steady Handed Armbands (level 12)", {"tooltips": {"Attack Bonus +1": "+1 Enhancement to attack rolls."}}),
+        ("Steady Handed Armbands (level 13)", {"ml": 14}),
+        ("Steady Handed Armbands (level 13)", {"positions": [[1, 0]]}),
+        ("Steady Handed Armbands (level 14)", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),
+        ("Steady Handed Armbands (level 14)", {"revision": 649820}),
+        ("Steady Handed Armbands (level 23)", {"ml": 24}),
+        ("Steady Handed Armbands (level 23)", {"positions": [[1, 0]]}),
+        ("Steady Handed Armbands (level 24)", {"tooltips": {"Attack Bonus +4": "+4 Enhancement to attack rolls."}}),
+        ("Steady Handed Armbands (level 24)", {"revision": 649381}),
+        ("Steady Handed Armbands (level 25)", {"ml": 24}),
+        ("Steady Handed Armbands (level 25)", {"positions": [[1, 0]]}),
+        ("Steel-Toed Steps", {"tooltips": {"Diehard": "Grants a permanent feat."}}),
+        ("Steel-Toed Steps", {"positions": [[2, 0]]}),
+        ("Steps' Lenses of Seein' Hidden Hand Secrets", {"printed_minimum_level": "1"}),
+        ("Steps' Lenses of Seein' Hidden Hand Secrets", {"tooltips": {"Hidden Hand Secret Visibility": "While equipped, the wearer sees selected hidden chests in The Hand and the Eyes, The Evil We Know, Taken in Hand, Vecna Denied, and Dust of Vile Darkness."}}),
+        ("Steps' Lenses of Seein' Hidden Hand Secrets", {"tooltips": {"Hidden Hand Secret Visibility": "Reveals every chest."}}),
+        ("Stinkpelt's Hide", {"positions": [[4, 0]]}),
+        ("Stinkpelt's Hide", {"tooltips": {"Curse of Repulsiveness": "+1 Enhancement Charisma."}}),
+        ("Stone Shoes", {"positions": [[1, 0]]}),
+        ("Stone Shoes", {"tooltips": {"Weighty Asset": "+100 Enhancement to hit points."}}),
+        ("Stonework Beam", {"positions": [[0, 0]]}),
+        ("Stonework Beam", {"tooltips": {"Percussive Maintenance 2": "Adds 2 Wisdom to the wearer."}}),
+        ("Storm in a Bottle", {"positions": [[1, 0]]}),
+        ("Storm in a Bottle", {"tooltips": {"Stormrage": "Permanent passive; recharge 1 per day."}}),
+        ("Storm's Harness", {"positions": [[3, 1], [4, 2], [6, 3]]}),
+        ("Storm's Harness", {"tooltips": {"Shocking Blast": "12d120 on every hit."}}),
+        ("Storna's Pendant", {"tooltips": {"Insightful Faith": "Always grants four effective turning levels."}}),
+        ("Stygian Wrath", {"positions": [[4, 0]]}),
+        ("Stygian Wrath", {"tooltips": {"Sinister Chill": "Passive +50 maximum spell points."}}),
+        ("Sun Blade", {"positions": [[2, 1]]}),
+        ("Sun Blade", {"tooltips": {"Extra damage vs Undead": "All weapons deal 1d10+45 Light damage."}}),
+        ("Syne, the Way of the Melody", {"positions": [[1, 0]]}),
+        ("Syne, the Way of the Melody", {"tooltips": {"Melody: Imperial Resonance": "Always grants Sonic Spell Power."}}),
+        ("Templar's Bastion", {"positions": [[1, 0]]}),
+        ("Templar's Bastion", {"tooltips": {"DR 5/Evil": "Reduces damage only from Evil attacks."}}),
+        ("Tenderizer", {"positions": [[4, 0]]}),
+        ("Tenderizer", {"tooltips": {"Maladroit": "Wearer loses one Dexterity while equipped."}}),
+        ("Terror", {"positions": [[2, 1]]}),
+        ("Terror", {"tooltips": {"Phantasmal Killer": "Automatic vorpal proc, no activation or charges."}}),
+        ("Terrorweb Chitin Breastplate", {"positions": [[2, 0]]}),
+        ("Terrorweb Chitin Breastplate", {"listed_maximum_dexterity_bonus": 14}),
+        ("Terrorweb Chitin Breastplate", {"listed_armor_check_penalty": -4}),
+        ("Thaarak Wraps", {"positions": [[5, 0]]}),
+        ("Thaarak Wraps", {"tooltips": {"Phantasmal Killer": "Only triggers on a vorpal hit."}}),
+        ("Thayan Pactmage's Bangle", {"positions": [[1, 0]]}),
+        ("Thayan Pactmage's Bangle", {"tooltips": {"Power in Pact +3": "Grants +3 Enhancement to all Imbue Dice."}}),
+        ("The Baron's Bandolier", {"positions": [[1, 0]]}),
+        ("The Baron's Bandolier", {"tooltips": {"Blood Rage": "Wearer always gains +8 Strength and Constitution."}}),
         ("Sly Gloves", {"race_required": "None"}),
         ("Sly Gloves", {"positions": [[0, 0]]}),
         ("Sly Gloves", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),

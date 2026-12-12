@@ -9317,13 +9317,19 @@
         [
           0,
           0
+        ],
+        [
+          1,
+          1
         ]
       ],
       "tooltips": {
-        "Sacred +3": "Wearers able to turn undead: +3 Enhancement to effective turning level."
+        "Sacred +3": "Wearers able to turn undead: +3 Enhancement to effective turning level.",
+        "Insightful Faith": "Only for a wearer with Turn Undead: +2 Insight effective level for the turning check, +2 Insight maximum HD turned and +4 Insight total HD turned."
       },
       "prefix": [
-        "Sacred +3"
+        "Sacred +3",
+        "Insightful Faith"
       ]
     },
     "Legendary Storna's Pendant": {
@@ -15086,6 +15092,725 @@
         "Healing Lore V": "+15% Equipment critical chance for Positive Energy spells.",
         "Void Lore V": "+15% Equipment critical chance for Negative Energy and Poison spells."
       }
+    },
+    "Staff of Irian": {
+      "name": "Staff of Irian",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Staff_of_Irian",
+      "revision": 690675,
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Deific Focus III",
+        "Purifying Flame Lore +21%",
+        "Power of the Flames of Purity +145",
+        "Irian's Fury",
+        "Irian's Might"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Deific Focus III": "+1 Sacred DC to the cast spell school per cast for 5 seconds, up to three stacks. Casting another school clears all stacks.",
+        "Irian's Fury": "Requires a favored quarterstaff and projecting Aura of Menace. Ten spell absorptions per rest.",
+        "Irian's Might": "Requires a favored quarterstaff and triggering Turn Undead. Grants +5% Quality Fire and Light spell critical damage for 20 seconds."
+      }
+    },
+    "Starter Heavy Wooden Shield": {
+      "name": "Starter Heavy Wooden Shield",
+      "url": "/page/Item:Starter_Heavy_Wooden_Shield",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "revision": 653025,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "binding": "Bound to Character on Acquire",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted, or fed to sentient jewels."
+      },
+      "wiki_type": "Large Shield",
+      "proficiency": "Shield Proficiency (General)",
+      "race": "None",
+      "required_trait": "None",
+      "acquisition_note": "Non-Veteran Druid via The Grotto."
+    },
+    "Starter Rags": {
+      "name": "Starter Rags",
+      "url": "/page/Item:Starter_Rags",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "revision": 708457,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "binding": "Bound to Character on Acquire",
+      "prefix": [
+        "Starter"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Starter": "Cannot be traded, sold, crafted, or fed to sentient jewels."
+      },
+      "wiki_type": "Clothing",
+      "race_excluded": "Warforged",
+      "required_feat": "None",
+      "disjunction_note": "Disjunction converts this item into separate craftable bound-to-character Rags."
+    },
+    "Statica, the Concentrated Charge": {
+      "name": "Statica, the Concentrated Charge",
+      "url": "/page/Item:Statica,_the_Concentrated_Charge",
+      "ml": 33,
+      "revision": 691105,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "race": "None",
+      "prefix": [
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Lightning Lash"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Lightning Lash": "Attacks and offensive spells have a high chance to deal strong Electric damage over time to opponents."
+      },
+      "proficiency": "Exotic",
+      "required_trait": "None"
+    },
+    "Steady Handed Armbands (level 12)": {
+      "name": "Steady Handed Armbands (level 12)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_12)",
+      "ml": 12,
+      "revision": 649807,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "race": "None",
+      "prefix": [
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "+1 Competence bonus to attack rolls."
+      }
+    },
+    "Steady Handed Armbands (level 13)": {
+      "name": "Steady Handed Armbands (level 13)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_13)",
+      "ml": 13,
+      "revision": 649820,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "race": "None",
+      "binding": "Bound to Character on Equip",
+      "prefix": [
+        "Attack Bonus +1",
+        "Colorless Augment Slot",
+        "Mythic Wrist Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "+1 Competence bonus to attack rolls."
+      }
+    },
+    "Steady Handed Armbands (level 14)": {
+      "name": "Steady Handed Armbands (level 14)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_14)",
+      "ml": 14,
+      "revision": 649816,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "race": "None",
+      "binding": "Bound to Character on Equip",
+      "prefix": [
+        "Attack Bonus +2",
+        "Colorless Augment Slot",
+        "Mythic Wrist Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence bonus to attack rolls."
+      }
+    },
+    "Steady Handed Armbands (level 23)": {
+      "name": "Steady Handed Armbands (level 23)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_23)",
+      "ml": 23,
+      "revision": 649381,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "race": "None",
+      "binding": "Bound to Character on Equip",
+      "prefix": [
+        "Attack Bonus +4",
+        "Exceptional Seeker +3",
+        "Colorless Augment Slot",
+        "Yellow Augment Slot",
+        "Mythic Wrist Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      }
+    },
+    "Steady Handed Armbands (level 24)": {
+      "name": "Steady Handed Armbands (level 24)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_24)",
+      "ml": 24,
+      "revision": 649366,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "race": "None",
+      "binding": "Bound to Character on Equip",
+      "prefix": [
+        "Attack Bonus +4",
+        "Exceptional Seeker +4",
+        "Colorless Augment Slot",
+        "Yellow Augment Slot",
+        "Mythic Wrist Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      }
+    },
+    "Steady Handed Armbands (level 25)": {
+      "name": "Steady Handed Armbands (level 25)",
+      "url": "/page/Item:Steady_Handed_Armbands_(level_25)",
+      "ml": 25,
+      "revision": 689487,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "race": "None",
+      "binding": "Bound to Character on Equip",
+      "prefix": [
+        "Attack Bonus +4",
+        "Exceptional Seeker +5",
+        "Colorless Augment Slot",
+        "Yellow Augment Slot",
+        "Mythic Wrist Boost +1 or +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      }
+    },
+    "Steel-Toed Steps": {
+      "name": "Steel-Toed Steps",
+      "url": "/page/Item:Steel-Toed_Steps",
+      "ml": 18,
+      "revision": 635049,
+      "slot": "Boots",
+      "type": "Feet items",
+      "race": "None",
+      "binding": "Bound to Account on Acquire",
+      "prefix": [
+        "Insightful Strength +4",
+        "Quality Combat Mastery +2",
+        "Speed +28%",
+        "Diehard"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Diehard": "Automatically stabilizes the wearer as if they had the feat when incapacitated while this item is equipped."
+      }
+    },
+    "Steps' Lenses of Seein' Hidden Hand Secrets": {
+      "name": "Steps' Lenses of Seein' Hidden Hand Secrets",
+      "url": "/page/Item:Steps%27_Lenses_of_Seein%27_Hidden_Hand_Secrets",
+      "ml": 1,
+      "revision": 635051,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "binding": "Bound to Account on Acquire",
+      "prefix": [
+        "Hidden Hand Secret Visibility"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Hidden Hand Secret Visibility": "While equipped, the wearer sees selected hidden chests in The Hand and the Eyes, The Evil We Know, Taken in Hand, and Vecna Denied."
+      },
+      "printed_minimum_level": "None",
+      "race": "None"
+    },
+    "Stinkpelt's Hide": {
+      "name": "Stinkpelt's Hide",
+      "url": "/page/Item:Stinkpelt%27s_Hide",
+      "ml": 10,
+      "revision": 635054,
+      "slot": "Armor",
+      "type": "Light armor",
+      "binding": "Bound to Account on Acquire",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Constitution +6",
+        "Proof Against Poison +5",
+        "Poison Resistance +21",
+        "Reflex +6",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Curse of Repulsiveness": "Passive -1 Penalty to the wearer’s Charisma. The curse lowers the minimum level relative to normal."
+      },
+      "proficiency": "Light Armor",
+      "race_excluded": "Warforged"
+    },
+    "Stone Shoes": {
+      "name": "Stone Shoes",
+      "url": "/page/Item:Stone_Shoes",
+      "ml": 15,
+      "revision": 635065,
+      "slot": "Boots",
+      "type": "Feet items",
+      "binding": "Bound to Account on Acquire",
+      "prefix": [
+        "Insightful Corrosion +47",
+        "Quality Corrosion +23",
+        "Weighty Asset"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Weighty Asset": "+100 Enhancement bonus to increased unconsciousness range."
+      },
+      "race": "None"
+    },
+    "Stonework Beam": {
+      "name": "Stonework Beam",
+      "url": "/page/Item:Stonework_Beam",
+      "ml": 15,
+      "revision": 679864,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "binding": "Bound to Account on Acquire",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Percussive Maintenance 2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Percussive Maintenance 2": "Each hit with this weapon deals 2 Wisdom damage to the target."
+      },
+      "race": "None",
+      "required_trait": "None",
+      "proficiency": "Simple",
+      "accepts_sentience": "No"
+    },
+    "Storm in a Bottle": {
+      "name": "Storm in a Bottle",
+      "url": "/page/Item:Storm_in_a_Bottle",
+      "ml": 28,
+      "revision": 635080,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "binding": "Bound to Character on Acquire",
+      "prefix": [
+        "Stormrage"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Stormrage": "Activated clicky, caster level 29, 10 charges, recharges 10 per day."
+      },
+      "race": "None",
+      "exclusive": true
+    },
+    "Storm's Harness": {
+      "name": "Storm's Harness",
+      "url": "/page/Item:Storm%27s_Harness",
+      "revision": 699528,
+      "ml": 27,
+      "type": "Handwraps",
+      "slot": "Weapon",
+      "proficiency": "Exotic",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Character on Acquire",
+      "accepts_sentience": "Yes",
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Deadly +10",
+        "Quality Stunning +3",
+        "Shocking",
+        "Shocking Burst",
+        "Shocking Blast",
+        "Greater Reinforced Fists"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Shocking": "12d6 Electric on hits with these handwraps.",
+        "Shocking Burst": "Electric burst on critical hits, increasing with weapon critical multiplier. Amount unspecified.",
+        "Shocking Blast": "12d120 Electric on vorpal hits with these handwraps.",
+        "Greater Reinforced Fists": "Increases unarmed damage by one die."
+      }
+    },
+    "Stygian Wrath": {
+      "name": "Stygian Wrath",
+      "url": "/page/Item:Stygian_Wrath",
+      "revision": 635101,
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "Orb Bonus +5",
+        "Nearly Finished",
+        "Insightful Nullification +47",
+        "Insightful Void Lore +9%",
+        "Sinister Chill"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sinister Chill": "Casting a Negative or Cold spell grants the wearer 50 temporary spell points for 30 seconds; can trigger once every 45 seconds."
+      },
+      "proficiency": "Magical Training",
+      "binding": "Bound to Account on Acquire"
+    },
+    "Sun Blade": {
+      "name": "Sun Blade",
+      "url": "/page/Item:Sun_Blade",
+      "revision": 695256,
+      "ml": 6,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Flametouched Iron",
+        "+2 vs Evil",
+        "Extra damage vs Undead"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Extra damage vs Undead": "This weapon deals an additional 1d10+4 Light damage against Undead (5–14)."
+      },
+      "proficiency": "Martial",
+      "damage_type": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No"
+    },
+    "Syne, the Way of the Melody": {
+      "name": "Syne, the Way of the Melody",
+      "url": "/page/Item:Syne,_the_Way_of_the_Melody",
+      "revision": 691393,
+      "ml": 33,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "prefix": [
+        "Melody: Imperial Resonance"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Melody: Imperial Resonance": "If the wearer has 15 or more bonus effective Bard levels from feats, additional Bard songs or enhancements, grants +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Spell Lore."
+      },
+      "race": "None",
+      "binding": "Bound to Character on Acquire"
+    },
+    "Templar's Bastion": {
+      "name": "Templar's Bastion",
+      "url": "/page/Item:Templar%27s_Bastion",
+      "revision": 708411,
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Mithral",
+        "DR 5/Evil"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Evil": "Reduces physical damage by 5 except from Evil attacks."
+      },
+      "race_excluded": "Warforged",
+      "binding": "Bound to Account on Acquire"
+    },
+    "Tenderizer": {
+      "name": "Tenderizer",
+      "url": "/page/Item:Tenderizer",
+      "revision": 635265,
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Adamantine",
+        "Impact",
+        "Stunning +10",
+        "Bleed",
+        "Maladroit"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Maladroit": "On a successful hit with this weapon, the enemy suffers −1 Dexterity."
+      },
+      "proficiency": "Simple",
+      "race": "None",
+      "required_trait": "None",
+      "damage_type": "Bludgeoning",
+      "binding": "Bound to Character on Acquire",
+      "accepts_sentience": "No"
+    },
+    "Terror": {
+      "name": "Terror",
+      "url": "/page/Item:Terror",
+      "revision": 705514,
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Fearsome",
+        "Nightmares",
+        "Phantasmal Killer"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Phantasmal Killer": "Activated clicky: caster level 18, three charges, recharges three per day. Separate from the Nightmares on-hit and vorpal effect."
+      },
+      "proficiency": "Martial",
+      "damage_type": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Account on Acquire",
+      "exclusive": true
+    },
+    "Terrorweb Chitin Breastplate": {
+      "name": "Terrorweb Chitin Breastplate",
+      "url": "/page/Item:Terrorweb_Chitin_Breastplate",
+      "revision": 708257,
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "One of the following ability scores",
+        "Vitality +20",
+        "Superior Nimbleness"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior Nimbleness": "This armor has a maximum Dexterity bonus four higher than normal and its armor check penalty is reduced by 4."
+      },
+      "proficiency": "Medium Armor Proficiency",
+      "race_excluded": "Warforged",
+      "binding": "Bound to Character on Equip",
+      "listed_maximum_dexterity_bonus": 10,
+      "listed_armor_class": 21,
+      "listed_arcane_spell_failure_percent": 25,
+      "listed_armor_check_penalty": null
+    },
+    "Thaarak Wraps": {
+      "name": "Thaarak Wraps",
+      "url": "/page/Item:Thaarak_Wraps",
+      "revision": 672417,
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Phantasmal Killer"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Phantasmal Killer": "Activated clicky, caster level 18, three charges, recharges three per day. Nightmares at position 5 is a separate on-hit Mind Thrust and vorpal effect."
+      },
+      "proficiency": "Exotic",
+      "damage_type": "Bludgeoning",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Character on Acquire"
+    },
+    "Thayan Pactmage's Bangle": {
+      "name": "Thayan Pactmage's Bangle",
+      "url": "/page/Item:Thayan_Pactmage%27s_Bangle",
+      "revision": 685540,
+      "ml": 33,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Impulse +162",
+        "Kinetic Lore +24%",
+        "Power in Pact +3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Power in Pact +3": "Grants +3 Enhancement to Pact Dice."
+      },
+      "race": "None",
+      "binding": "Bound to Character on Acquire"
+    },
+    "The Baron's Bandolier": {
+      "name": "The Baron's Bandolier",
+      "url": "/page/Item:The_Baron%27s_Bandolier",
+      "revision": 685541,
+      "ml": 8,
+      "slot": "Belt",
+      "type": "Waist items",
+      "prefix": [
+        "Blood Rage"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Blood Rage": "When hit, the wearer has a chance to enter Blood Rage, gaining up to +8 Strength and Constitution, followed by short periods of lethargy when sated."
+      },
+      "race": "None",
+      "binding": "Bound to Account on Acquire"
     }
   }
 }
