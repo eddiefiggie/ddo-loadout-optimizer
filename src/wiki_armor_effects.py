@@ -1276,3 +1276,23 @@ def restore(item, row, metadata):
             last_raw = raw
             raw += 1
     return tail
+
+
+def correct_palisade_absorption(records, receipts):
+    """Correct the classification of the held raw occurrence, issue #1322."""
+    name = "Palisade, the Ward of Karliath"
+    host, = [item for item in records if item["name"] == name]
+    receipt = receipts[name]
+    identity = (name, "/page/Item:Palisade,_the_Ward_of_Karliath", 33, "Offhand", "Large shields")
+    keys = ("name", "url", "ml", "slot", "type")
+    if (tuple(receipt.get(k) for k in keys) != identity
+            or tuple(host.get(k) for k in keys) != (*identity[:3], "Off Hand", identity[4])):
+        raise ValueError("Palisade absorption host changed")
+    if (receipt["revision"] != 633870 or receipt["prefix"][3] != "Curse Absorption"
+            or receipt["tooltips"]["Curse Absorption"] !=
+            "Absorbs curses targeting the wearer. Ten charges, ten recharged per day."):
+        raise ValueError("Palisade absorption receipt changed")
+    affix, = [a for a in host["affixes"] if a["name"] in ("Curse Absorption clicky", "Curse Absorption")]
+    if (affix["name"], affix["type"], str(affix["value"])) != ("Curse Absorption clicky", "Bool", "1"):
+        raise ValueError("Palisade absorption projection changed")
+    affix["name"] = "Curse Absorption"

@@ -942,6 +942,7 @@ def build() -> dict:
     value_corrections_mod.correct_legendary_null_blade(planner_records)
     value_corrections_mod.restore_quiver_sneak_damage(planner_records, harvest_meta_mod.load()["records"])
     rahl_bluff.restore(planner_records, wiki_armor_effects.armor_effect_hosts().get(rahl_bluff.NAME))
+    wiki_armor_effects.correct_palisade_absorption(planner_records, wiki_armor_effects.armor_effect_hosts())
     # #227 — wiki-sourced NAME corrections. gear-planner stores some enchantments
     # under a shortened name (`Ki` for the wiki's `Enhanced Ki`). Rename here, before
     # variant expansion and before rankable_affixes, so the corrected name reaches the
@@ -2973,6 +2974,10 @@ def _serialize_item(it: dict) -> dict:
     other pools (dino_inserts, membership set defs, legendary_green_steel, …) keep their
     legacy structured shape and their own consumers, so they are untouched."""
     affixes = [_native_affix(a) for a in (it.get("affixes") or [])]
+    if it.get("variant_id") == "Palisade, the Ward of Karliath":
+        passive, = [a for a in affixes if a["name"] == "Curse Absorption"]
+        passive.update(charges=10, recharge_per_day=10)
+        return {**it, "affixes": affixes, "effect_note": "Curse Absorption absorbs curses targeting the wearer."}
     if it.get("variant_id") in harvest_affixes_mod.PHIARLAN_SHIELDS:
         for affix in affixes:
             if affix["name"] == harvest_affixes_mod.ABSORB_ENCHANTMENTS:
