@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 524 and owners.keys() == records.keys()
+    assert len(records) == 526 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 935
+    assert count == 937
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3900,6 +3900,10 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Thayan Pactmage's Bangle", {"tooltips": {"Power in Pact +3": "Grants +3 Enhancement to all Imbue Dice."}}),
         ("The Baron's Bandolier", {"positions": [[1, 0]]}),
         ("The Baron's Bandolier", {"tooltips": {"Blood Rage": "Wearer always gains +8 Strength and Constitution."}}),
+        ("The Big Top", {"positions": [[1, 0]]}),
+        ("The Big Top", {"tooltips": {"Otto's Resistible Dance": "Caster level 6, unlimited charges."}}),
+        ("The Blood of Demons", {"positions": [[0, 0]]}),
+        ("The Blood of Demons", {"tooltips": {"Blood Rage": "Wearer always gains +8 Strength and Constitution."}}),
         ("Sly Gloves", {"race_required": "None"}),
         ("Sly Gloves", {"positions": [[0, 0]]}),
         ("Sly Gloves", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),

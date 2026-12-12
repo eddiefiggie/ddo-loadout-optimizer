@@ -15811,6 +15811,52 @@
       },
       "race": "None",
       "binding": "Bound to Account on Acquire"
+    },
+    "The Big Top": {
+      "name": "The Big Top",
+      "url": "/page/Item:The_Big_Top",
+      "revision": 635296,
+      "ml": 4,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Otto's Resistible Dance"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Otto's Resistible Dance": "Activated clicky, caster level 3, one charge, recharges one per day."
+      },
+      "race": "None",
+      "binding": "Bound to Account on Acquire",
+      "exclusive": true
+    },
+    "The Blood of Demons": {
+      "name": "The Blood of Demons",
+      "url": "/page/Item:The_Blood_of_Demons",
+      "revision": 699723,
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "prefix": [
+        "Taint of Evil",
+        "Blood Rage"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Blood Rage": "On being hit, the wearer has a chance to enter Blood Rage, gaining up to +8 Strength and Constitution and experiencing brief periods of lethargy when sated."
+      },
+      "race": "None",
+      "binding": "Bound to Account on Acquire"
     }
   }
 }

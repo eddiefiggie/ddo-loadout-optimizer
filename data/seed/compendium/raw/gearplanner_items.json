@@ -79746,19 +79746,14 @@
         "affix_carrier_source": "numeric:25adc6e99027135f3fd86737b54dbc489bca90c9e46a0d80c42848ed09fe691b"
     },
     {
-        "affixes": [
-            {
-                "name": "Otto's Resistible Dance clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Big Top",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a",
-        "affix_carrier_source": "partial:item:activated:de6a718504099d49bf66222400365fd7069f520e193e43df9ae82a8d7b9d36bf"
+        "affix_carrier_source": "partial:item:activated:de6a718504099d49bf66222400365fd7069f520e193e43df9ae82a8d7b9d36bf",
+        "armor_effect_source": "cf81a28c705fe242864536764a2827f3763862a73d87264b54f1bb797c9c6123"
     },
     {
         "affixes": [],
@@ -79821,11 +79816,6 @@
     {
         "affixes": [
             {
-                "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "1"
@@ -79837,7 +79827,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:fe682918b41ecf85d4050568d27c51c0e82ecd0c8632d73fc90eb6c12c2f33cb"
+        "affix_carrier_source": "partial:item:passive:fe682918b41ecf85d4050568d27c51c0e82ecd0c8632d73fc90eb6c12c2f33cb",
+        "armor_effect_source": "a4faede5dd996f08b47d1ac75997e1d45261d5ac111b798ecc05b5752b592eaa"
     },
     {
         "affixes": [],

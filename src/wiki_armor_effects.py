@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Big Top": {"Otto's Resistible Dance": ("Otto's Resistible Dance clicky", "Bool", 1)},
+    "The Blood of Demons": {"Blood Rage": ("Blood Rage", "Bool", 1)},
     "Thayan Pactmage's Bangle": {"Power in Pact +3": ("Power in Pact", "Enhancement", "3")},
     "The Baron's Bandolier": {"Blood Rage": ("Blood Rage", "Bool", 1)},
     "Terrorweb Chitin Breastplate": {"Superior Nimbleness": ("Superior Nimbleness", "Bool", 1)},
