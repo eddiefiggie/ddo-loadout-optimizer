@@ -14588,6 +14588,289 @@
         "Shadow Weapons": "Caster level 1, one charge, one recharged per day. Listed in Shadow Weapons clicky items."
       },
       "printed_minimum_level": "None"
+    },
+    "Sinister Handaxe": {
+      "name": "Sinister Handaxe",
+      "url": "/page/Item:Sinister_Handaxe",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Hand Axes",
+      "wiki_type": "Hand Axe",
+      "revision": 724198,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Bleed",
+        "Keen",
+        "Maiming",
+        "Better Offhanded"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+        "Bleed": "Extra 1–8 damage against targets vulnerable to bleeding.",
+        "Keen": "Doubles base threat range, does not stack with Improved Critical, and this weapon ignores Fortification on a vorpal strike.",
+        "Maiming": "Confirmed weapon critical deals extra untyped damage: ×2 1–6, ×3 2–12, ×4 3–18.",
+        "Better Offhanded": "Only while in the off hand, this weapon gains +2[W]."
+      },
+      "identity_revision": 671282
+    },
+    "Sir Squilliam V, Esq.": {
+      "name": "Sir Squilliam V, Esq.",
+      "url": "/page/Item:Sir_Squilliam_V,_Esq.",
+      "ml": 30,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "wiki_type": "Rune Arm",
+      "revision": 634801,
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Rune Arm Imbue: Tidal Shot VI",
+        "Salt Shot",
+        "Natural Armor +13",
+        "Cold Resistance +51",
+        "Spell Resistance +39",
+        "Legendary Ice Shards Guard"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Ice Shards Guard": "Occasionally deals Cold damage to the attacker when the wearer is successfully attacked in melee."
+      },
+      "required_feat": "Artificer Rune Arm Use"
+    },
+    "Sly Gloves": {
+      "name": "Sly Gloves",
+      "url": "/page/Item:Sly_Gloves",
+      "ml": 15,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "revision": 634872,
+      "prefix": [
+        "Doublestrike 3%",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Doublestrike 3%": "3% melee Doublestrike.",
+        "Attack Bonus +2": "+2 Competence bonus to attack rolls."
+      },
+      "race_required": "Shadar-Kai"
+    },
+    "Small Shard Trinket": {
+      "name": "Small Shard Trinket",
+      "url": "/page/Item:Small_Shard_Trinket",
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "revision": 634873,
+      "prefix": [
+        "Cure Serious Wounds"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Cure Serious Wounds": "Cure Serious Wounds clicky, caster level 7, twenty charges. Recharge frequency and count not stated."
+      },
+      "printed_minimum_level": "None",
+      "race": "None"
+    },
+    "Small Shield of the Fallen Age": {
+      "name": "Small Shield of the Fallen Age",
+      "url": "/page/Item:Small_Shield_of_the_Fallen_Age",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "wiki_type": "Small Shield",
+      "revision": 634874,
+      "race": "None",
+      "required_trait": "None",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Shield Spikes",
+        "Rough Hide +7",
+        "Legendary Conditioning +10%"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Legendary Conditioning +10%": "+10% Legendary bonus to maximum Hit Points.",
+        "Rough Hide +7": "+7 Primal bonus to natural armor."
+      }
+    },
+    "Small Shield of the Golden Age": {
+      "name": "Small Shield of the Golden Age",
+      "url": "/page/Item:Small_Shield_of_the_Golden_Age",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "wiki_type": "Small Shield",
+      "revision": 678598,
+      "race": "None",
+      "required_trait": "None",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Legendary Conditioning +10%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Conditioning +10%": "+10% Legendary bonus to maximum Hit Points."
+      }
+    },
+    "Smuggler's Gear": {
+      "name": "Smuggler's Gear",
+      "url": "/page/Item:Smuggler%27s_Gear",
+      "ml": 3,
+      "slot": "Armor",
+      "type": "Light armor",
+      "wiki_type": "Light Armor",
+      "revision": 634892,
+      "prefix": [
+        "Blur"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Blur": "Blur clicky, caster level 5, three charges, three recharged per day."
+      },
+      "race_excluded": "Warforged",
+      "proficiency": "Light Armor Proficiency"
+    },
+    "Song-Chime Locket": {
+      "name": "Song-Chime Locket",
+      "url": "/page/Item:Song-Chime_Locket",
+      "ml": 18,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "wiki_type": "Jewelry/Necklace",
+      "revision": 634902,
+      "prefix": [
+        "Sonic Absorption +26%",
+        "Insightful Magical Sheltering +10",
+        "Will Save +8",
+        "Melody: Bulwark"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Melody: Bulwark": "Your Inspire Greatness grants you and allies an additional +3 Physical Resistance Rating."
+      },
+      "race": "None"
+    },
+    "Soren's Handwraps": {
+      "name": "Soren's Handwraps",
+      "url": "/page/Item:Soren%27s_Handwraps",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "revision": 672409,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "wiki_type": "Handwrap",
+      "damage_type": "Bludgeoning",
+      "proficiency": "Exotic",
+      "race": "None",
+      "required_trait": "None",
+      "accepts_sentience": "No",
+      "prefix": [
+        "Acid Touch",
+        "Starter"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Acid Touch": "+1 acid damage on a successful hit.",
+        "Starter": "Cannot be traded, sold, crafted, or fed to sentient jewels."
+      }
+    },
+    "Spear of the Hunter": {
+      "name": "Spear of the Hunter",
+      "url": "/page/Item:Spear_of_the_Hunter",
+      "ml": 29,
+      "revision": 634917,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "wiki_type": "Quarterstaff",
+      "damage_type": "Bludgeoning",
+      "proficiency": "Simple",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "The Falling Star",
+        "Thrill of the Hunt"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "The Falling Star": "On hit, a chance of a blast dealing 90d6 Fire and 30d6 Bludgeoning to enemies caught, with a chance to knock nearby enemies down.",
+        "Thrill of the Hunt": "On hit, a small chance to attempt to hold a monster. Even if the hold fails, the monster’s Will saves are reduced by 5."
+      }
     }
   }
 }

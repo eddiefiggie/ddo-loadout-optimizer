@@ -74729,21 +74729,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Better Offhanded",
                 "type": "Bool",
                 "value": 1
@@ -74754,7 +74739,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0fc0b560a4fbb82eddbbcf343e91f33c761f898f844ebdf75c6b04405a7bdba9"
+        "url_source": "wiki_socket_path:0fc0b560a4fbb82eddbbcf343e91f33c761f898f844ebdf75c6b04405a7bdba9",
+        "armor_effect_source": "ac20687563c8dd01dac71967adcaa799cd6ec8f3e68f4467d9512a3dca510cf0"
     },
     {
         "affixes": [],
@@ -74787,20 +74773,15 @@
         "affix_carrier_source": "numeric:a2ee6726d5a1c15fce616b3d14f189a0f25218c6833cf5b238521dba5faf5c9e"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Ice Shards Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Sir Squilliam V, Esq.",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:d514d69ef23b8725e1d3d4ac9297bd247af3f068c5fd15a1aeaec9a4db0ddd63"
+        "affix_carrier_source": "partial:lines:d514d69ef23b8725e1d3d4ac9297bd247af3f068c5fd15a1aeaec9a4db0ddd63",
+        "armor_effect_source": "4a133bd9cd5f3bc1305488ae7a3f5bf3dcebf53b7de92b297e55d61d7bbb236d"
     },
     {
         "affixes": [],
@@ -75498,61 +75479,35 @@
         "affix_carrier_source": "numeric:0729d5fd9d9cbc455774cb8fad336c00de699377cce9f74ba9d27299817237f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Sly Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:98e78d0c6c1d713d1fe32fdd65f06a81a42688e3d954b9bffdfab476db7d6d60",
-        "affix_carrier_source": "partial:item:passive:17b8902d1b59cfb53aece3d56635db0a2748f22122dde96ba7e7686c1105bd00"
+        "affix_carrier_source": "partial:item:passive:17b8902d1b59cfb53aece3d56635db0a2748f22122dde96ba7e7686c1105bd00",
+        "armor_effect_source": "e163449a77612fb22230840d9e77fcb45cd36b10a87995701d37ac72b34ae366"
     },
     {
-        "affixes": [
-            {
-                "name": "Cure Serious Wounds clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Small Shard Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:25be3db6aaa7f406ec98cf3836264794e515d4dd99b3634f74d351fb35dfe784"
+        "url_source": "wiki_receipt_path:25be3db6aaa7f406ec98cf3836264794e515d4dd99b3634f74d351fb35dfe784",
+        "armor_effect_source": "be84135c209d5827341ea3e134d1f68d51123e770b62687683befe543f4e6244"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "7"
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Small Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2c12d1fb336f9eab4f8f27f285954d2e04eb3c524c77012dd611d01c09a68c9b",
-        "affix_carrier_source": "partial:category:item:passive:f8e9eb24c72bb4ba845b2fc3572348b91c169841d351b7480a67eb8d587bd895"
+        "affix_carrier_source": "partial:category:item:passive:f8e9eb24c72bb4ba845b2fc3572348b91c169841d351b7480a67eb8d587bd895",
+        "armor_effect_source": "8128f4552869f290ffde8ea9ea96f4321e4e89b6c95c9e2aec3f561a04b5794b"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Small Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75560,7 +75515,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:db2f28a368c3e33019db49cb2d9ef101fae99348c429b78360d0bd9785a6733e",
-        "affix_carrier_source": "partial:category:item:passive:2470889d64eb6d374324832cc4687e7a21f94c1dfbdeb8b6d81e816528c77385"
+        "affix_carrier_source": "partial:category:item:passive:2470889d64eb6d374324832cc4687e7a21f94c1dfbdeb8b6d81e816528c77385",
+        "armor_effect_source": "94c276a282d92b88592d3e5118b8064b8d6ba2b2d17042a95d8ea5531f9b40e3"
     },
     {
         "affixes": [],
@@ -75619,13 +75575,7 @@
         "affix_carrier_source": "numeric:1cb79efa753f5f17c12a6ebab002a5965d8bd0edd563a41ddb61337857f41691"
     },
     {
-        "affixes": [
-            {
-                "name": "Blur clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Smuggler's Gear",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75633,7 +75583,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "624e7206dc21d70e355cc06a1cb19688bbd5911b5b2f7c6333469519795b0ade"
+        "occurrence_source": "624e7206dc21d70e355cc06a1cb19688bbd5911b5b2f7c6333469519795b0ade",
+        "armor_effect_source": "b958bdd5d3188ab605f2483e72103e46ec7c6f92bd0cc2740e6823853b11c501"
     },
     {
         "affixes": [],
@@ -75741,20 +75692,15 @@
         "affix_carrier_source": "numeric:884a7e4f9c24182322a4dd888d14df7e6082c9a0d063e5e9d8689fc7aac6e682"
     },
     {
-        "affixes": [
-            {
-                "name": "Melody: Bulwark",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Song-Chime Locket",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:06b016fda2ec5f5565ff5eaae80700d39172345fa6872793ea0f80f8f6c980df"
+        "affix_carrier_source": "partial:lines:06b016fda2ec5f5565ff5eaae80700d39172345fa6872793ea0f80f8f6c980df",
+        "armor_effect_source": "68196fd18a40198e941c33a1387d87e96f96a6fb24d1391e26a724688a7be701"
     },
     {
         "affixes": [],
@@ -75767,17 +75713,12 @@
         "affix_carrier_source": "numeric:23bddca5feb80b8d4af540f437aac10374f0d4a2bcfe85faa890b53e547119c2"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Soren's Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "096537e0295d3bb6c9c72b769466149fc80db88b5d3aa62452675ecfdde0d4c3"
     },
     {
         "affixes": [],
@@ -75905,24 +75846,14 @@
         "url_source": "wiki_receipt_path:5c429a29993baa8cbc59cce8315488aeae8b480e69c473126ba775a536cafd40"
     },
     {
-        "affixes": [
-            {
-                "name": "The Falling Star",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Thrill of the Hunt",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spear of the Hunter",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:888fd86fe8758a404e9a1eb9f211d31ad867383e9e8bf427294347bb2fc1562f"
+        "affix_carrier_source": "partial:category:0:0:888fd86fe8758a404e9a1eb9f211d31ad867383e9e8bf427294347bb2fc1562f",
+        "armor_effect_source": "da50fd4f0aba415682fc8400bfd02aa151a5dbbc6f1baa08bb63a086c840c1bf"
     },
     {
         "affixes": [
