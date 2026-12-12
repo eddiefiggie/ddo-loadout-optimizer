@@ -14541,6 +14541,53 @@
         "Corrosion +66": "Passive +66 Equipment bonus to Acid Spell Power."
       },
       "identity_revision": 634755
+    },
+    "Signet of the Prince of Pleasure": {
+      "name": "Signet of the Prince of Pleasure",
+      "url": "/page/Item:Signet_of_the_Prince_of_Pleasure",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 707454,
+      "prefix": [
+        "Healing Intensity +12%",
+        "Healing Lore +12%",
+        "Efficient Metamagic - Empower Healing I"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Healing Intensity +12%": "+12% Enhancement bonus to critical damage with Positive (Healing) spells.",
+        "Healing Lore +12%": "Passive +12% Equipment critical chance for Positive Energy spells.",
+        "Efficient Metamagic - Empower Healing I": "Reduces the additional spell point cost of Empower Healing by 1 SP."
+      }
+    },
+    "Silence of the Tasty Hams": {
+      "name": "Silence of the Tasty Hams",
+      "url": "/page/Item:Silence_of_the_Tasty_Hams",
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "wiki_type": "Clothing/Helm",
+      "revision": 720799,
+      "prefix": [
+        "Shadow Weapons"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Weapons": "Caster level 1, one charge, one recharged per day. Listed in Shadow Weapons clicky items."
+      },
+      "printed_minimum_level": "None"
     }
   }
 }

@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Signet of the Prince of Pleasure": {
+        "Healing Intensity +12%": ("Healing Intensity", "Enhancement", "12"),
+    },
+    "Silence of the Tasty Hams": {
+        "Shadow Weapons": ("Shadow Weapons clicky", "Bool", 1),
+    },
     "Sightless": {
         "Ranged Power +6": ("Ranged Power", "Enhancement", "6"),
         "Melee Power +6": ("Melee Power", "Enhancement", "6"),

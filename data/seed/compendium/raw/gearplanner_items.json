@@ -74391,11 +74391,6 @@
     {
         "affixes": [
             {
-                "name": "Healing Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "1"
@@ -74407,7 +74402,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "5708b04b01666b9b4c616e059307e04b08338c4623995a23e58e35cd198f000d"
     },
     {
         "affixes": [
@@ -74438,17 +74434,12 @@
         "affix_carrier_source": "numeric:e47e673cc985075da771ffc3c3c258b89d311b6345a7847b64d0991d822530e9"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Weapons clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Silence of the Tasty Hams",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:203a94575fc41ffb132dbff06af96ed10841b1b3aaa4924d2c002272ebf9f6e9"
+        "url_source": "wiki_receipt_path:203a94575fc41ffb132dbff06af96ed10841b1b3aaa4924d2c002272ebf9f6e9",
+        "armor_effect_source": "7dfb317e8b3099794ee2d276406983f66af7a05b3beb82e6f90f69d6c4c08152"
     },
     {
         "affixes": [],
