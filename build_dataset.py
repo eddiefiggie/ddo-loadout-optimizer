@@ -22,6 +22,14 @@ import os
 import re
 
 from src.variants import expand_dataset
+from src import locus_manslayer
+from src import wizardry_ranks
+from src import fixed_power
+from src import null_sickle
+from src import perfected_helm
+from src import cold_of_night
+from src import qualifying_damage
+from src import avithoul_bluff
 from src import verify as verify_mod
 from src import hunting_horn, skybreaker
 from src import acquisition_origins
@@ -932,6 +940,7 @@ def build() -> dict:
     _value_coverage = value_corrections_mod.apply(planner_records, _value_corrections)
     value_corrections_mod.correct_legendary_madness(planner_records)
     value_corrections_mod.correct_legendary_null_blade(planner_records)
+    value_corrections_mod.restore_quiver_sneak_damage(planner_records, harvest_meta_mod.load()["records"])
     # #227 — wiki-sourced NAME corrections. gear-planner stores some enchantments
     # under a shortened name (`Ki` for the wiki's `Enhanced Ki`). Rename here, before
     # variant expansion and before rankable_affixes, so the corrected name reaches the
@@ -954,6 +963,7 @@ def build() -> dict:
     # renamed-record silent-no-op gap.
     _type_corrections = type_corrections_mod.load(TYPE_CORRECTIONS_PATH)
     _type_coverage_items = type_corrections_mod.apply(planner_records, _type_corrections)
+    qualifying_damage.restore(planner_records, harvest_meta_mod.load()["records"])
     # #287 — fold the five 'Legendary <stat>' display names into base stat +
     # Legendary bonus type (wiki: {{Accuracy|2|Legendary}} et al.), stamping the
     # engraved name as the provenance receipt. Runs at the correction stage so
@@ -996,7 +1006,8 @@ def build() -> dict:
     # and same reasons as the splits below: before variant expansion and before
     # rankable_affixes, so one corrected affix block flows everywhere downstream.
     # Ruling: docs/wiki-evidence/damage-reduction-stacking.md.
-    _dr_coverage = dr_qualifiers_mod.apply(planner_records)
+    marilith_row = dr_qualifiers_mod.marilith_dr_row(planner_records, harvest_meta_mod.load()["records"])
+    _dr_coverage = dr_qualifiers_mod.apply(planner_records, marilith_row=marilith_row)
 
     # U3 (#154) — split the folded `Speed` affix back into the two mechanics
     # upstream merged. BEFORE variant expansion and before rankable_affixes, so the
@@ -1791,6 +1802,13 @@ def build() -> dict:
     acquisition_origins.expand(variants)
     _pack_coverage = packs_mod.check(variants, _pack_mapping)
     skybreaker.separate_marker(variants, harvest_meta_mod.load()["records"])
+    avithoul_bluff.restore(variants, harvest_meta_mod.load()["records"])
+    locus_manslayer.separate_marker(variants, harvest_meta_mod.load()["records"])
+    wizardry_ranks.correct_fixed_ranks(variants, harvest_meta_mod.load()["records"])
+    fixed_power.correct_power(variants, harvest_meta_mod.load()["records"])
+    null_sickle.bind_hands(variants, harvest_meta_mod.load()["records"])
+    perfected_helm.separate_augmentation(variants, harvest_meta_mod.load()["records"])
+    cold_of_night.apply_presence(variants, harvest_meta_mod.load()["records"])
     with hunting_horn.RECEIPT.open(encoding="utf-8") as receipt:
         hunting_horn.separate_marker(variants, harvest_meta_mod.load()["records"], json.load(receipt))
     variants, cov = verify_mod.apply(variants)          # per-affix verification gate

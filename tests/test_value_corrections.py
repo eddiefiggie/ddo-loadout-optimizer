@@ -507,3 +507,35 @@ def test_null_blade_correction_rejects_stale_identity_position_type_and_value():
     with check.assertRaises(ValueError):
         value_corrections.correct_legendary_null_blade([host, host])
     assert affix["value"] == "+5"
+
+
+def test_quiver_sneak_damage_requires_exact_host_revision_and_existing_attack():
+    from copy import deepcopy
+    from unittest import TestCase
+
+    name = "Epic Quiver of Alacrity"
+    meta = {name: {"revid": 717902}}
+    attack = {"name": "Deception", "type": "Insight", "value": "4"}
+    damage = {"name": "Sneak Attack Damage", "type": "Insight", "value": "6",
+                       "via": "Insightful Sneak Attack Bonus +4"}
+    host = {"name": name, "url": "/page/Item:Epic_Quiver_of_Alacrity", "ml": 20,
+            "slot": "Quiver", "type": "Quiver items",
+            "affixes": [{"name": "Concentration"}, {"name": "Speed"}, {"name": "Stealth Strike"},
+                        attack, {"name": "Doubleshot"}]}
+    restore = value_corrections.restore_quiver_sneak_damage
+    check = TestCase()
+    other = {**host, "name": "Other quiver"}
+    rows = [deepcopy(host), deepcopy(other)]
+    restore(rows, meta)
+    assert rows[0]["affixes"] == host["affixes"][:4] + [damage] + host["affixes"][4:]
+    assert rows[1] == other
+    for changes in ({"ml": 19}, {"slot": "Trinket"}, {"type": "Trinket items"}, {"url": "/other"},
+                    {"affixes": [*host["affixes"], damage]},
+                    {"affixes": [attack, *host["affixes"][:3], host["affixes"][4]]},
+                    {"affixes": [*host["affixes"][:3], {**attack, "type": "Equipment"}, host["affixes"][4]]},
+                    {"affixes": [*host["affixes"][:3], {**attack, "value": "6"}, host["affixes"][4]]}):
+        with check.assertRaises(ValueError):
+            restore([{**host, **changes}], meta)
+    for population, metadata in (([other], meta), ([host, host], meta), ([host], {name: {"revid": 717901}})):
+        with check.assertRaises(ValueError):
+            restore(population, metadata)

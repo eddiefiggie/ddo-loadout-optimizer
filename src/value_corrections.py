@@ -164,3 +164,25 @@ def correct_legendary_null_blade(records):
             or matches[0]["type"] != "Enhancement" or str(matches[0]["value"]) not in ("5", "+5")):
         raise ValueError(f"{name}: recheck first enchantment against item revision 739958")
     matches[0]["value"] = "16"
+
+
+def restore_quiver_sneak_damage(records, item_meta):
+    """#1300: Insightful Sneak Attack Bonus +4 grants +4 attack and +6 damage
+    on qualifying sneak attacks, including those made by non-Rogues.
+    https://ddowiki.com/index.php?title=Item:Epic_Quiver_of_Alacrity&oldid=717902
+    """
+    name = "Epic Quiver of Alacrity"
+    hosts = [row for row in records if row["name"] == name]
+    if len(hosts) != 1 or item_meta.get(name, {}).get("revid") != 717902:
+        raise ValueError(f"{name}: recheck the unique host and source revision")
+    host = hosts[0]
+    if (host["url"], host["ml"], host["type"], host["slot"]) != (
+            "/page/Item:Epic_Quiver_of_Alacrity", 20, "Quiver items", "Quiver"):
+        raise ValueError(f"{name}: changed item identity")
+    affixes = host["affixes"]
+    if ([affix["name"] for affix in affixes] !=
+            ["Concentration", "Speed", "Stealth Strike", "Deception", "Doubleshot"]
+            or (affixes[3]["type"], str(affixes[3]["value"])) != ("Insight", "4")):
+        raise ValueError(f"{name}: recheck the printed qualifying bonus and existing grants")
+    affixes.insert(4, {"name": "Sneak Attack Damage", "type": "Insight", "value": "6",
+                       "via": "Insightful Sneak Attack Bonus +4"})

@@ -114,3 +114,26 @@ def test_non_dr_affixes_pass_through_untouched():
     dr.apply([rec])
     strength = rec["affixes"][0]
     assert strength == {"name": "Strength", "type": "Enhancement", "value": "8"}
+
+
+def test_marilith_dr_source_guards():
+    name = "Marilith Chain"
+    identity = {"ml": 12, "slot": "Armor", "type": "Light armor"}
+    meta = {name: {**identity, "revid": 708314}}
+    host = {**identity, "name": name, "url": "/page/Item:Marilith_Chain", "affixes": [
+        {"name": "Sheltering"}, _dr("Good", 5), {"name": "Taint of Evil"}]}
+    for patch in ({"ml": 20}, {"slot": "Offhand"}, {"url": "/page/Item:Epic_Marilith_Chain"},
+                  {"affixes": list(reversed(host["affixes"]))},
+                  {"affixes": [*host["affixes"], _dr("Good", 5)]},
+                  {"affixes": [host["affixes"][0], _dr("Good", 10), host["affixes"][2]]},
+                  {"affixes": [host["affixes"][0], _dr("Lawful", 5), host["affixes"][2]]}):
+        _raises(ValueError, dr.marilith_dr_row, [{**host, **patch}], meta)
+    _raises(ValueError, dr.marilith_dr_row, [], meta)
+    _raises(ValueError, dr.marilith_dr_row, [host, host], meta)
+    _raises(ValueError, dr.marilith_dr_row, [host], {name: {**identity, "revid": 708315}})
+    other = _rec("Other armor", _dr("Good", 5))
+    records = [host, other]
+    stats = dr.apply(records, marilith_row=dr.marilith_dr_row(records, meta))
+    assert stats["demoted_names"] == ["DR 5/Good", "DR 5/Good or Lawful"]
+    assert host["affixes"][1] == {"name": "DR 5/Good or Lawful", "type": "Bool", "value": 1}
+    assert other["affixes"][0]["name"] == "DR 5/Good"

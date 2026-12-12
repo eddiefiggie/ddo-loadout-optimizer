@@ -192,6 +192,347 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Shadow Dragonhide Armor": {
+        "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
+    },
+    "Sanctity, the Morninglord's Keep": {
+        "Holy 6": ("Holy", "Bool", 1),
+        "Axiomatic 6": ("Axiomatic", "Bool", 1),
+        "Cold Iron": ("Cold Iron", "Bool", 1),
+        "Ghostbane 6": ("Ghostbane", "Bool", 1),
+        "Coruscating 6": ("Coruscating", "Bool", 1),
+        "Metalline": ("Metalline", "Bool", 1),
+    },
+    "Scepter of the Fleshweaver": {
+        "Spellcasting Implement +10": ("Universal Spell Power", "Implement", "10"),
+        "+4 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+4"),
+        "Stone to Flesh": ("Stone to Flesh clicky", "Bool", 1),
+    },
+    "Ruby Encrusted Gauntlets": {
+        "Flame Strike": ("Flame Strike clicky", "Bool", 1),
+        "Combustion +73": ("Fire Spell Power", "Equipment", "73"),
+        "Radiance +73": ("Radiance", "Equipment", "73"),
+    },
+    "Sacrificial Dagger": {
+        "Poison Burst": ("Poison Burst", "Bool", 1),
+        "Negative Energy Spike": ("Negative Energy Spike", "Bool", 1),
+        "Life Stealing": ("Life Stealing", "Bool", 1),
+        "Lesser Vampirism": ("Lesser Vampirism", "Bool", 1),
+    },
+    "Epic Robe of Shadow (level 20)": {
+        "Void Lore VI": ("Negative Lore", "Equipment", "6"),
+    },
+    "Epic Robe of Shadow (level 24)": {
+        "Void Lore VI": ("Negative Lore", "Equipment", "6"),
+    },
+    "Robe of Shadow (level 12)": {
+        "Void Lore IV": ("Negative Lore", "Equipment", "4"),
+    },
+    "Robe of Shadow (level 16)": {
+        "Void Lore V": ("Negative Lore", "Equipment", "5"),
+    },
+    "Robe of Shadow (level 4)": {
+        "Nullification +42": ("Negative Spell Power", "Equipment", "42"),
+        "Void Lore II": ("Negative Lore", "Equipment", "2"),
+    },
+    "Robe of Shadow (level 8)": {
+        "Nullification +54": ("Negative Spell Power", "Equipment", "54"),
+        "Void Lore III": ("Negative Lore", "Equipment", "3"),
+    },
+    "Ring of the High Priest": {
+        "Greater Command": ("Greater Command clicky", "Bool", 1),
+        "Wisdom +6": ("Wisdom", "Enhancement", "6"),
+    },
+    "Ring of Prowess": {
+        "Melee Power +2": ("Melee Power", "Enhancement", "2"),
+        "Ranged Power +2": ("Ranged Power", "Enhancement", "2"),
+    },
+    "Ring of Baphomet": {
+        "Bestow Curse": ("Bestow Curse clicky", "Bool", 1),
+        "Strength +6": ("Strength", "Enhancement", "6"),
+        "Physical Sheltering +15": ("Physical Sheltering", "Enhancement", "15"),
+        "Alignment Absorption +15%": ("Alignment Absorption", "Enhancement", "15"),
+        "Curse of Foolishness": ("Curse of Foolishness", "Bool", 1),
+        "Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1),
+    },
+    "Ring of Balance": {
+        "Dismissal": ("Dismissal clicky", "Bool", 1),
+        "Balance +13": ("Balance", "Competence", "13"),
+    },
+    "Rebellion": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+    },
+    "Drow Piwafwi": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+    },
+    "Bravo's Sword": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+    },
+    "Shard of the Shadowfell": {
+        "Sneak Attack Bonus +4": ("Deception", "Sneak Attack", "4"),
+    },
+    "Backstabber's Gloves (level 25)": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+        "Insightful Sneak Attack Bonus +3": ("Deception", "Insight", "3"),
+    },
+    "Backstabber's Gloves (level 24)": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+        "Insightful Sneak Attack Bonus +2": ("Deception", "Insight", "2"),
+    },
+    "Backstabber's Gloves (level 23)": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+        "Insightful Sneak Attack Bonus +1": ("Deception", "Insight", "1"),
+    },
+    "Backstabber's Gloves (level 14)": {
+        "Sneak Attack Bonus +4": ("Deception", "Sneak Attack", "4"),
+    },
+    "Backstabber's Gloves (level 13)": {
+        "Sneak Attack Bonus +4": ("Deception", "Sneak Attack", "4"),
+    },
+    "Backstabber's Gloves (level 12)": {
+        "Sneak Attack Bonus +3": ("Deception", "Sneak Attack", "3"),
+    },
+    "Assassin Initiate's Leathers (level 15)": {
+        "Sneak Attack Bonus +3": ("Deception", "Sneak Attack", "3"),
+    },
+    "Assassin Initiate's Leathers (level 13)": {
+        "Sneak Attack Bonus +2": ("Deception", "Sneak Attack", "2"),
+    },
+    "Assassin Initiate's Leathers (level 14)": {
+        "Sneak Attack Bonus +2": ("Deception", "Sneak Attack", "2"),
+    },
+    "Lenses of Opportunity": {
+        "Sneak Attack Bonus +3": ("Deception", "Sneak Attack", "3"),
+    },
+    "Goggles of Intuition": {
+        "Sneak Attack Bonus +2": ("Deception", "Sneak Attack", "2"),
+    },
+    "Tharne's Goggles": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+    },
+    "Treason": {
+        "Sneak Attack Bonus +3": ("Deception", "Sneak Attack", "3"),
+    },
+    "Seal of House Avithoul": {
+        "Sneak Attack Bonus +5": ("Deception", "Sneak Attack", "5"),
+        "Insightful Sneak Attack Bonus +3": ("Deception", "Insight", "3"),
+    },
+    "Wretched Twilight": {
+        "Sneak Attack Bonus +4": ("Deception", "Sneak Attack", "4"),
+    },
+    "Purple Dragon Armor": {
+        "DR 5/-": ("DR", "-", "5"),
+    },
+    "Purging the Pantheon": {
+        "Quell": ("Quell clicky", "Bool", 1),
+        "Fortification +75%": ("Fortification", "Enhancement", "75"),
+        "Protection +5": ("Armor Class", "Deflection", "5"),
+    },
+    "Precision Lenses": {
+        "Manslayer": ("Manslayer", "Bool", 1),
+    },
+    "Poniard of Pain": {
+        "Freezing 4": ("Freezing", "Bool", 1),
+    },
+    "Polycurse Dagger": {
+        "Corrosive Salt": ("Corrosive Salt", "Bool", 1),
+    },
+    "Epic Helm of the Red Dragon": {
+        "Fire Shield (fire version)": ("Fire Shield (fire version) clicky", "Bool", 1),
+    },
+    "Planar Lariat": {
+        "Greater Heroism": ("Greater Heroism clicky", "Bool", 1),
+        "Quality Shield +1": ("Armor Class", "Quality", "1"),
+    },
+    "Perfected Helm of the Red Dragon": {
+        "Fire Shield (fire version)": ("Fire Shield (fire version) clicky", "Bool", 1),
+    },
+    "Palisade, the Ward of Karliath": {
+        "Legendary Conditioning +15%": ("False Life (%)", "Legendary", "15"),
+    },
+    "Official Kobold Union Buckle": {
+        "Carrying Capacity +5": ("Carrying Capacity", "Enhancement", "5"),
+    },
+    "Null, the Darkness Without": {
+        "Spellcasting Implement +28": ("Universal Spell Power", "Implement", "28"),
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+    },
+    "Noxious Embers": {
+        "Lesser Maximize": ("Lesser Maximize clicky", "Bool", 1),
+    },
+    "Nightforge Armbands": {
+        "Heroism": ("Heroism clicky", "Bool", 1),
+    },
+    "Nicked Kama": {
+        "Tendon Slice +3": ("Tendon Slice", "Untyped", "3"),
+        "Deadly +3": ("Deadly", "Competence", "3"),
+    },
+    "Nether Grasps (level 16)": {
+        "Diversion 20% (Insight)": ("Diversion 20% (Insight)", "Bool", 1),
+    },
+    "Necklace of Contemplation": {
+        "Attack Bonus +1": ("Accuracy", "Competence", "1"),
+    },
+    "Mysterious Bauble": {
+        "Major Mnemonic Aid": ("Major Mnemonic Aid clicky", "Bool", 1),
+    },
+    "Mycelic Mauler": {
+        "Acidic 3": ("Acidic", "Bool", 1),
+        "Corroding 7": ("Corroding", None, "7"),
+        "Staggering 45": ("Staggering", "Bool", 1),
+        "Crippling": ("Crippling", "Bool", 1),
+    },
+    "Mummy Wrappings": {
+        "Fearsome": ("Fearsome", "Bool", 1),
+    },
+    "Mithral Cloak of the Wolf": {
+        "Dodge +6%": ("Dodge", "Enhancement", "6"),
+        "Attack Bonus +3": ("Accuracy", "Competence", "3"),
+        "Diversion 20% (Insight)": ("Diversion 20% (Insight)", "Bool", 1),
+    },
+    "Marilith Chain": {
+        "Taint of Evil": ("Taint of Evil", "Bool", 1),
+    },
+    "Litany of the Dead": {
+        "Turn the Page": ("Turn the Page clicky", "Bool", 1),
+        "Litany of the Dead - Ability Bonus": ("Litany of the Dead - Ability Bonus", None, "1"),
+        "Litany of the Dead - Combat Bonus": ("Litany of the Dead - Combat Bonus", "Profane", "1"),
+    },
+    "Lenses of the Woodsman": {
+        "Attack Bonus +3": ("Accuracy", "Competence", "3"),
+        "Seeker +6": ("Seeker", "Enhancement", "6"),
+    },
+    "Legendary Wind Howler Bracers": {
+        "Cyclonic Blast": ("Cyclonic Blast clicky", "Bool", 1),
+    },
+    "Legendary Tower Shield of the Fallen Age": {
+        "Rough Hide +14": ("Armor Class", "Primal Natural", "14"),
+        "Legendary Conditioning 20%": ("False Life (%)", "Legendary", "20"),
+    },
+    "Legendary Sunken Radiance": {
+        "Sovereign Banishing": ("Sovereign Banishing", "Bool", 1),
+    },
+    "Legendary Stinkpelt's Hide": {
+        "Cloudkill": ("Cloudkill clicky", "Bool", 1),
+        "Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1),
+    },
+    "Legendary Small Shield of the Fallen Age": {
+        "Rough Hide +14": ("Armor Class", "Primal Natural", "14"),
+        "Conditioning 10%": ("False Life (%)", "Legendary", "10"),
+    },
+    "Legendary Sinister Handaxe": {
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Keen": ("Keen", "Bool", 1),
+        "Better Offhanded": ("Better Offhanded", "Bool", 1),
+    },
+    "Legendary Severed Tentacle": {
+        "Titan's Grip": ("Titan's Grip clicky", "Bool", 1),
+    },
+    "Legendary Ring of Unbridled Might": {
+        "Insightful Stunning +7": ("Stunning", "Insight", "7"),
+        "Insightful Accuracy +10": ("Accuracy", "Insight", "10"),
+    },
+    "Legendary Ring of Prowess": {
+        "Melee Power +8": ("Melee Power", "Enhancement", "8"),
+        "Ranged Power +8": ("Ranged Power", "Enhancement", "8"),
+    },
+    "Legendary Ring of Baphomet": {
+        "Bestow Curse": ("Bestow Curse clicky", "Bool", 1),
+        "Curse of Foolishness": ("Curse of Foolishness", "Bool", 1),
+        "Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1),
+    },
+    "Legendary Resplendant Fury": {
+        "Insightful Radiance +71": ("Radiance", "Insight", "71"),
+        "Coalesced Flame": ("Coalesced Flame", "Bool", 1),
+    },
+    "Legendary Precision Lenses": {
+        "Manslayer": ("Manslayer", "Bool", 1),
+    },
+    "Legendary Planar Lariat": {
+        "Greater Heroism": ("Greater Heroism clicky", "Bool", 1),
+        "Quality Shield +3": ("Armor Class", "Quality", "3"),
+    },
+    "Legendary Immaculate Globe": {
+        "Permanent Efficacy": ("Permanent Efficacy", "Bool", 1),
+    },
+    "Legendary Helm of the Red Dragon": {
+        "Fire Shield (fire version)": ("Fire Shield (fire version) clicky", "Bool", 1),
+    },
+    "Legendary Flamewhip Belt": {
+        "Fire Intensity +24%": ("Fire Intensity", "Enhancement", "24"),
+        "Quality Wizardry +79": ("Wizardry", "Quality", "79"),
+    },
+    "Legendary Dwarven Brawler's Wraps": {
+        "Greater Reinforced Fists": ("Greater Reinforced Fists", "Bool", 1),
+        "Glass Jaw Strike": ("Glass Jaw Strike", "Bool", 1),
+    },
+    "Legendary Dusk Heart": {
+        "Mass Death Ward": ("Death Ward, Mass clicky", "Bool", 1),
+        "Dusk": ("Dusk", "Bool", 1),
+    },
+    "Legendary Duergarcraft Buckler": {
+        "Legendary Conditioning": ("False Life (%)", "Legendary", "5"),
+    },
+    "Legendary Drow Captain's Mask": {
+        "Teleport": ("Teleport clicky", "Bool", 1),
+        "Smoke Screen +40%": ("Smoke Screen", "Enhancement", "40"),
+        "Physical Sheltering +41": ("Physical Sheltering", "Enhancement", "41"),
+    },
+    "Legendary Bracers of the Spider Queen": {
+        "Necromancy Focus +13": ("Necromancy Focus", "Equipment", "13"),
+        "Insightful Necromancy Focus +6": ("Necromancy Focus", "Insight", "6"),
+    },
+    "Legendary Book of Spirits": {
+        "Ghostly": ("Ghostly", "Bool", 1),
+        "Diversion +20%": ("Diversion", "Enhancement", "20"),
+    },
+    "Lash, the Arbalest of Arcs": {
+        "Lightning Lash": ("Lightning Lash", "Bool", 1),
+        "Sparkscale": ("Sparkscale", "Bool", 1),
+        "Legendary Armor-Piercing 5%": ("Armor-Piercing", "Legendary", "5"),
+    },
+    "Lantern of the Abyss": {
+        "Firestorm Lore +13%": ("Firestorm Lore", "Equipment", "13"),
+        "Burning Glory 1": ("Burning Glory", None, "1"),
+        "Rough Hide +7": ("Armor Class", "Primal Natural", "7"),
+    },
+    "Kelas' Volatile Mixture": {
+        "Legendary Virulent Poison Guard": ("Legendary Virulent Poison Guard", "Bool", 1),
+        "Legendary Air Guard": ("Legendary Air Guard", "Bool", 1),
+        "The Golden Curse": ("The Golden Curse", "Bool", 1),
+    },
+    "Keeper of the Crimson Covenant": {
+        "First Litany of the Crimson Covenant": ("First Litany of the Crimson Covenant", "Bool", 1),
+        "Second Litany of the Crimson Covenant": ("Second Litany of the Crimson Covenant", "Bool", 1),
+        "Third Litany of the Crimson Covenant": ("Third Litany of the Crimson Covenant", "Bool", 1),
+        "Final Litany of the Crimson Covenant": ("Final Litany of the Crimson Covenant", "Bool", 1),
+        "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
+        "Keen": ("Keen", "Bool", 1),
+    },
+    "Implement of the Deep Woods": {
+        "Fire Lore VI": ("Fire Lore", "Equipment", "6"),
+        "Lightning Lore VI": ("Lightning Lore", "Equipment", "6"),
+        "Restoration": ("Restoration clicky", "Bool", 1),
+    },
+    "Epic Quiver of Alacrity": {
+        "Concentration -50": ("Concentration", "Penalty", "-50"),
+        "Stealth Strike": ("Stealth Strike", "Bool", 1),
+    },
+    "Epic Locus of Vol": {
+        "Fearsome": ("Fearsome", "Bool", 1),
+        "Blood Rage": ("Blood Rage", "Bool", 1),
+    },
+    "Epic Litany of the Dead": {
+        "Turn the Page": ("Turn the Page clicky", "Bool", 1),
+        "Litany of the Dead II - Ability Bonus": ("Litany of the Dead II - Ability Bonus", "Profane", "2"),
+        "Litany of the Dead II - Combat Bonus": ("Litany of the Dead II - Combat Bonus", "Profane", "4"),
+    },
+    "Epic Docent of Shadow (level 24)": {
+        "Void Lore VI": ("Negative Lore", "Equipment", "6"),
+    },
+    "Epic Docent of Shadow (level 20)": {
+        "Void Lore VI": ("Negative Lore", "Equipment", "6"),
+    },
     "Docent of Shadow (level 16)": {
         "Void Lore V": ("Negative Lore", "Equipment", "5"),
     },
@@ -695,6 +1036,17 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Scepter of the Fleshweaver": (689645, 731240),
+    "Ruby Encrusted Gauntlets": (634396, 738683),
+    "Ring of the High Priest": (634296, 731235),
+    "Ring of Baphomet": (712586, 731232),
+    "Ring of Balance": (634226, 731230),
+    "Purging the Pantheon": (634068, 731216),
+    "Legendary Sinister Handaxe": (671299, 724199),
+    "Legendary Drow Captain's Mask": (710276, 730994),
+    "Legendary Bracers of the Spider Queen": (707260, 723038),
+    "Legendary Book of Spirits": (631852, 730987),
+    "Keeper of the Crimson Covenant": (722376, 730464),
     "Docent of Shadow (level 12)": (722710, 730310),
     "Crystallized Eternity (level 36)": (722723, 729856),
     "Crystallized Eternity (level 32)": (722722, 729857),

@@ -11320,6 +11320,2955 @@
         "Mithral": 7,
         "Composite": 2
       }
+    },
+    "Epic Docent of Shadow (level 20)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 20,
+      "name": "Epic Docent of Shadow (level 20)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_20)",
+      "revision": 722712,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nightshield",
+        "Nullification +90",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus II",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, five charges/day.",
+        "Nullification +90": "+90 Equipment to Negative and Poison spell power.",
+        "Void Lore VI": "16% Equipment critical chance for Negative Energy and Poison spells.",
+        "Superior False Life": "+40 maximum health, no type printed.",
+        "Necromancy Focus II": "+2 Equipment to Necromancy spell DCs.",
+        "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 20,
+        "Mithral": 9,
+        "Composite": 3
+      }
+    },
+    "Epic Docent of Shadow (level 24)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 24,
+      "name": "Epic Docent of Shadow (level 24)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_24)",
+      "revision": 722713,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nightshield",
+        "Nullification +114",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus III",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, five charges/day.",
+        "Nullification +114": "+114 Equipment to Negative and Poison spell power.",
+        "Void Lore VI": "16% Equipment critical chance for Negative Energy and Poison spells.",
+        "Superior False Life": "+40 maximum health, no type printed.",
+        "Necromancy Focus III": "+3 Equipment to Necromancy spell DCs.",
+        "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 24,
+        "Mithral": 12,
+        "Composite": 4
+      }
+    },
+    "Epic Litany of the Dead": {
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "ml": 26,
+      "name": "Epic Litany of the Dead",
+      "url": "/page/Item:Epic_Litany_of_the_Dead",
+      "revision": 684826,
+      "wiki_type": "Jewelry/Trinket",
+      "race_required": "None",
+      "prefix": [
+        "Turn the Page",
+        "Taint of Evil",
+        "Litany of the Dead II - Ability Bonus",
+        "Litany of the Dead II - Combat Bonus",
+        "Light of Dawn"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Turn the Page": "Caster level 12, five charges/day.",
+        "Taint of Evil": "Good wearer suffers a temporary negative level until removed.",
+        "Litany of the Dead II - Ability Bonus": "+2 Profane to all abilities.",
+        "Litany of the Dead II - Combat Bonus": "+4 Profane to attack bonus and damage.",
+        "Light of Dawn": "When hit or missed in combat, chance to deal 10–60 Light to attacker."
+      }
+    },
+    "Epic Locus of Vol": {
+      "slot": "Necklace",
+      "type": "Neck items",
+      "ml": 27,
+      "name": "Epic Locus of Vol",
+      "url": "/page/Item:Epic_Locus_of_Vol",
+      "revision": 693990,
+      "wiki_type": "Jewelry/Necklace",
+      "race_required": "None",
+      "prefix": [
+        "Taint of Evil",
+        "Fearsome",
+        "Blood Rage",
+        "Manslayer"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Taint of Evil": "Taint of Evil.",
+        "Fearsome": "Those who strike the wearer suffer fear as the spell.",
+        "Blood Rage": "When hit, chance of up to +8 Strength and Constitution with lethargy periods.",
+        "Manslayer": "Generic weapon tooltip; direct item Tips report that the weapon version does not work on this necklace."
+      }
+    },
+    "Epic Quiver of Alacrity": {
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "ml": 20,
+      "name": "Epic Quiver of Alacrity",
+      "url": "/page/Item:Epic_Quiver_of_Alacrity",
+      "revision": 717902,
+      "wiki_type": "Quiver/Quiver",
+      "race_required": null,
+      "prefix": [
+        "Concentration -50",
+        "Speed XV",
+        "Stealth Strike",
+        "Insightful Sneak Attack Bonus +4",
+        "Doubleshot +8%"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Concentration -50": "Passive -50 penalty to Concentration.",
+        "Speed XV": "+30% Enhancement movement and +15% Enhancement ranged attack speed.",
+        "Stealth Strike": "Reduces threat from ranged attacks and spells by 15%.",
+        "Insightful Sneak Attack Bonus +4": "+4 Insight attack and +6 Insight damage on any qualifying sneak attack, including non-Rogues.",
+        "Doubleshot +8%": "8% Enhancement ranged extra hit chance."
+      }
+    },
+    "Implement of the Deep Woods": {
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "ml": 20,
+      "name": "Implement of the Deep Woods",
+      "url": "/page/Item:Implement_of_the_Deep_Woods",
+      "revision": 631529,
+      "wiki_type": "Quarterstaff/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Devotion +90",
+        "Magnetism +90",
+        "Combustion +90",
+        "Fire Lore VI",
+        "Lightning Lore VI",
+        "Elemental Resistance +5",
+        "Restoration"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +18": "+18 Implement to Universal Spell Power; visible after creation.",
+        "+6 Enhancement Bonus": "+6 Enhancement to weapon attack and damage.",
+        "Devotion +90": "+90 Equipment Positive Spell Power.",
+        "Magnetism +90": "+90 Equipment Electricity Spell Power.",
+        "Combustion +90": "+90 Equipment Fire Spell Power.",
+        "Fire Lore VI": "16% Equipment Fire spell critical chance.",
+        "Lightning Lore VI": "16% Equipment Electricity spell critical chance.",
+        "Elemental Resistance +5": "+5 Competence to Acid, Cold, Fire and Electricity resistance.",
+        "Restoration": "Caster level 7, one charge, one per day."
+      },
+      "trait_required": "Cleric/Druid/Favored Soul",
+      "proficiency": "Simple",
+      "accepts_sentience": true
+    },
+    "Keeper of the Crimson Covenant": {
+      "slot": "Weapon",
+      "type": "Daggers",
+      "ml": 29,
+      "name": "Keeper of the Crimson Covenant",
+      "url": "/page/Item:Keeper_of_the_Crimson_Covenant",
+      "revision": 730464,
+      "wiki_type": "Dagger/Piercing",
+      "race_required": "None",
+      "prefix": [
+        "First Litany of the Crimson Covenant",
+        "Second Litany of the Crimson Covenant",
+        "Third Litany of the Crimson Covenant",
+        "Final Litany of the Crimson Covenant",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Cold Iron"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "First Litany of the Crimson Covenant": "On hit, 6d6 Evil damage and 6d8 bleeding damage to vulnerable targets.",
+        "Second Litany of the Crimson Covenant": "On hit, heals the wielder for 3d2 HP.",
+        "Third Litany of the Crimson Covenant": "On hit, deals 3 Constitution damage to the enemy and reduces enemy PRR and MRR by 10.",
+        "Final Litany of the Crimson Covenant": "On hit, chance of instant death without a save.",
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Keen": "Doubles base threat range, does not stack with Improved Critical. Vorpal strikes bypass all Fortification.",
+        "Cold Iron": "Cold Iron."
+      },
+      "trait_required": "None",
+      "proficiency": "Simple",
+      "identity_revision": 722376
+    },
+    "Kelas' Volatile Mixture": {
+      "slot": "Offhand",
+      "type": "Orbs",
+      "ml": 31,
+      "name": "Kelas' Volatile Mixture",
+      "url": "/page/Item:Kelas%27_Volatile_Mixture",
+      "revision": 681162,
+      "wiki_type": "Orb",
+      "race_required": "None",
+      "prefix": [
+        "+15 Orb Bonus",
+        "Utter Disintegration Guard",
+        "Legendary Nightmare Guard",
+        "Legendary Virulent Poison Guard",
+        "Legendary Air Guard",
+        "The Golden Curse"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+15 Orb Bonus": "While actively blocking, +15 to all saves and Acid, Cold, Electricity, Fire and Sonic resistances.",
+        "Utter Disintegration Guard": "When an enemy strikes the wearer, chance of a powerful disintegrate.",
+        "Legendary Nightmare Guard": "When hit or missed, chance of Fear (DC 100 Will) or Death (DC 100 Fortitude); fear remains possible on a successful Death save.",
+        "Legendary Virulent Poison Guard": "When an enemy hits the wearer, chance of 5d6 Constitution damage on a failed DC 100 Fortitude save.",
+        "Legendary Air Guard": "On a successful melee attack against the wearer, chance to knock the enemy down or increase wearer speed.",
+        "The Golden Curse": "On a successful attack against the wearer, chance of protective gold shielding."
+      },
+      "trait_required": "None",
+      "proficiency": "Magical Training"
+    },
+    "Lantern of the Abyss": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 11,
+      "name": "Lantern of the Abyss",
+      "url": "/page/Item:Lantern_of_the_Abyss",
+      "revision": 699720,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "Power of Firestorm +86",
+        "Firestorm Lore +13%",
+        "Burning Glory 1",
+        "Rough Hide +7"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Power of Firestorm +86": "+86 Equipment Fire and Electric Spell Power.",
+        "Firestorm Lore +13%": "13% Equipment Fire and Lightning spell critical chance.",
+        "Burning Glory 1": "On harmful spellcast adds 1d6 Fire damage.",
+        "Rough Hide +7": "+7 Primal natural armor."
+      }
+    },
+    "Lash, the Arbalest of Arcs": {
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "ml": 33,
+      "name": "Lash, the Arbalest of Arcs",
+      "url": "/page/Item:Lash,_the_Arbalest_of_Arcs",
+      "revision": 666426,
+      "wiki_type": "Repeating Heavy Crossbow/Ranged",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Lightning Lash",
+        "Sparkscale",
+        "Legendary Armor-Piercing 5%",
+        "Sealed in Mist"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Lightning Lash": "Attacks and offensive spells have a chance to deal very strong Electric damage over time.",
+        "Sparkscale": "Adds Silver material and deals 15d6 Electric damage on hit.",
+        "Legendary Armor-Piercing 5%": "Passive +5% Legendary Fortification Bypass.",
+        "Sealed in Mist": "One selected effect replaces the previous effect."
+      },
+      "trait_required": "None",
+      "proficiency": "Exotic",
+      "accepts_sentience": true
+    },
+    "Legendary Book of Spirits": {
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "ml": 29,
+      "name": "Legendary Book of Spirits",
+      "url": "/page/Item:Legendary_Book_of_Spirits",
+      "revision": 730987,
+      "wiki_type": "Jewelry/Trinket",
+      "race_required": "None",
+      "prefix": [
+        "Ghostly",
+        "Diversion +20%",
+        "True Seeing",
+        "Protection from Evil +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "While equipped, melee attacks bypass the incorporeal miss roll, enemy attacks have a 10% incorporeal miss chance, and Hide and Move Silently gain +5 Enhancement.",
+        "Diversion +20%": "20% Enhancement reduction to threat generated by melee damage.",
+        "True Seeing": "Passive benefit of the True Seeing spell.",
+        "Protection from Evil +6": "Against Evil Monsters, +6 Deflection AC and +6 Resistance saves."
+      },
+      "identity_revision": 631852
+    },
+    "Legendary Bracers of the Spider Queen": {
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "ml": 35,
+      "name": "Legendary Bracers of the Spider Queen",
+      "url": "/page/Item:Legendary_Bracers_of_the_Spider_Queen",
+      "revision": 723038,
+      "wiki_type": "Jewelry/Bracers",
+      "race_required": "None",
+      "prefix": [
+        "Necromancy Focus +13",
+        "Insightful Necromancy Focus +6",
+        "Efficient Metamagic - Empower II",
+        "Nearly Complete Ability Score"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Necromancy Focus +13": "+13 Equipment to Necromancy spell DCs.",
+        "Insightful Necromancy Focus +6": "+6 Insight to Necromancy spell DCs.",
+        "Efficient Metamagic - Empower II": "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed.",
+        "Nearly Complete Ability Score": "One choice of Charisma, Constitution, Dexterity, Intelligence, Strength or Wisdom +15 Enhancement."
+      },
+      "identity_revision": 707260
+    },
+    "Legendary Drow Captain's Mask": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 35,
+      "name": "Legendary Drow Captain's Mask",
+      "url": "/page/Item:Legendary_Drow_Captain%27s_Mask",
+      "revision": 730994,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Teleport",
+        "Smoke Screen +40%",
+        "Wind Through The Trees",
+        "Elusive Target",
+        "Physical Sheltering +41"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Teleport": "Caster level 9, three charges, three recharged per day.",
+        "Smoke Screen +40%": "+40% Enhancement to Concealment Percentage.",
+        "Wind Through The Trees": "When enemies hit or miss the wearer, 5% chance to knock them down without a save, at most once per 12 seconds, sharing the feat cooldown.",
+        "Elusive Target": "5% chance to completely ignore physical damage from attacks and spells.",
+        "Physical Sheltering +41": "+41 Enhancement to Physical Resistance Rating."
+      },
+      "identity_revision": 710276
+    },
+    "Legendary Duergarcraft Buckler": {
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "ml": 35,
+      "name": "Legendary Duergarcraft Buckler",
+      "url": "/page/Item:Legendary_Duergarcraft_Buckler",
+      "revision": 719248,
+      "wiki_type": "Buckler",
+      "race_required": "None",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning",
+        "Guardbreaking",
+        "Insightful Diversion +11%"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+16 Enhancement Bonus": "+16 Enhancement to AC, attack and damage.",
+        "Shield Bashing +24%": "+24% Enhancement secondary shield bash chance, stacks with relevant feats.",
+        "Legendary Conditioning": "+5% Legendary maximum hit points.",
+        "Guardbreaking": "On melee critical hit, dazes target.",
+        "Insightful Diversion +11%": "Insightful label; tooltip explicitly gives +11% Enhancement reduction to threat generated by melee damage. Stacking type unresolved."
+      },
+      "trait_required": "None",
+      "proficiency": "Shield Proficiency (General)"
+    },
+    "Legendary Dusk Heart": {
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "ml": 30,
+      "name": "Legendary Dusk Heart",
+      "url": "/page/Item:Legendary_Dusk_Heart",
+      "revision": 632141,
+      "wiki_type": "Jewelry/Trinket",
+      "race_required": "None",
+      "prefix": [
+        "Mass Death Ward",
+        "Dusk",
+        "False Life +51",
+        "Dodge +13%",
+        "Protection +11"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Mass Death Ward": "Caster level 15, five charges, five recharged per day.",
+        "Dusk": "While equipped, enemy attacks have a 10% miss chance due to concealment.",
+        "False Life +51": "+51 Enhancement hit points.",
+        "Dodge +13%": "+13% Enhancement Dodge.",
+        "Protection +11": "+11 Deflection Armor Class."
+      }
+    },
+    "Legendary Dwarven Brawler's Wraps": {
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "ml": 28,
+      "name": "Legendary Dwarven Brawler's Wraps",
+      "url": "/page/Item:Legendary_Dwarven_Brawler%27s_Wraps",
+      "revision": 672377,
+      "wiki_type": "Handwrap/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+13 Enhancement Bonus",
+        "Greater Reinforced Fists",
+        "Evil Outsider Bane 6",
+        "Sovereign Banishing",
+        "Glass Jaw Strike"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+13 Enhancement Bonus": "+13 Enhancement to weapon attack and damage.",
+        "Greater Reinforced Fists": "Tooltip titled Reinforced Fists: boosts unarmed damage by one die.",
+        "Evil Outsider Bane 6": "+6d10 Bane damage against Evil Outsiders.",
+        "Sovereign Banishing": "On hit 4d6 Bane against outsiders; on vorpal hit below 3000 HP instantly slain, above 3000 HP takes 300 damage.",
+        "Glass Jaw Strike": "While wearing, an unarmed attack roll of 20 dazes as Sap and may knock down."
+      },
+      "trait_required": "None",
+      "proficiency": "Exotic",
+      "accepts_sentience": true
+    },
+    "Legendary Flamewhip Belt": {
+      "slot": "Belt",
+      "type": "Waist items",
+      "ml": 35,
+      "name": "Legendary Flamewhip Belt",
+      "url": "/page/Item:Legendary_Flamewhip_Belt",
+      "revision": 707443,
+      "wiki_type": "Clothing/Belt",
+      "race_required": "None",
+      "prefix": [
+        "Fire Intensity +24%",
+        "Fire Lore +24%",
+        "Quality Wizardry +79",
+        "Nearly Complete Spell Focus"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Fire Intensity +24%": "+24% Enhancement critical damage with Fire spells.",
+        "Fire Lore +24%": "+24% Equipment Fire spell critical chance.",
+        "Quality Wizardry +79": "+79 Quality spell points.",
+        "Nearly Complete Spell Focus": "Choice of school focus, each +13 Equipment to that school’s spell DCs."
+      }
+    },
+    "Legendary Helm of the Red Dragon": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 30,
+      "name": "Legendary Helm of the Red Dragon",
+      "url": "/page/Item:Legendary_Helm_of_the_Red_Dragon",
+      "revision": 632461,
+      "wiki_type": "Clothing/Helmet",
+      "race_required": "None",
+      "prefix": [
+        "Fire Shield (fire version)",
+        "Strength +14",
+        "Legendary Magma Surge Guard",
+        "Improved Fire Augmentation IX",
+        "Fortification +151%"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Fire Shield (fire version)": "Caster level 7, three charges, three recharged per day.",
+        "Strength +14": "+14 Enhancement Strength.",
+        "Legendary Magma Surge Guard": "Occasional fire damage to the attacker on a successful melee attack against the wearer.",
+        "Improved Fire Augmentation IX": "Increases caster level by three for spells of level nine or lower that produce fire effects. No stacking type printed.",
+        "Fortification +151%": "+151% Enhancement Fortification."
+      }
+    },
+    "Legendary Immaculate Globe": {
+      "slot": "Offhand",
+      "type": "Orbs",
+      "ml": 30,
+      "name": "Legendary Immaculate Globe",
+      "url": "/page/Item:Legendary_Immaculate_Globe",
+      "revision": 632481,
+      "wiki_type": "Orb",
+      "race_required": "None",
+      "prefix": [
+        "+15 Orb Bonus",
+        "Permanent Efficacy",
+        "Superior Stability",
+        "Elemental Resistance +45",
+        "Spell Penetration +9"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+15 Orb Bonus": "When equipped and actively blocking, +15 Orb to saves and Acid, Cold, Electric, Fire and Sonic resistances.",
+        "Permanent Efficacy": "Passive +20 Alchemical to each Spell Power.",
+        "Superior Stability": "Tooltip refers to armor and specifies True Neutral alignment for +6 Deflection AC and +6 Resistance saves; the host is an orb.",
+        "Elemental Resistance +45": "+45 Enhancement Acid, Cold, Electric and Fire resistances.",
+        "Spell Penetration +9": "+9 Equipment Spell Penetration."
+      },
+      "trait_required": "None",
+      "proficiency": "Magical Training"
+    },
+    "Legendary Planar Lariat": {
+      "slot": "Belt",
+      "type": "Waist items",
+      "ml": 35,
+      "name": "Legendary Planar Lariat",
+      "url": "/page/Item:Legendary_Planar_Lariat",
+      "revision": 707218,
+      "wiki_type": "Clothing/Belt",
+      "race_required": "None",
+      "prefix": [
+        "Greater Heroism",
+        "Chaos Absorption +25%",
+        "Quality Shield +3",
+        "Nearly Complete Ability Score",
+        "Riposte +7"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Heroism": "Caster level 11, three charges, three recharged per day.",
+        "Chaos Absorption +25%": "Passive +25% Enhancement Chaos Absorption.",
+        "Quality Shield +3": "+3 Quality Armor Class.",
+        "Nearly Complete Ability Score": "One choice of ability score +16 Enhancement.",
+        "Riposte +7": "+7 Insight Armor Class and saves."
+      }
+    },
+    "Legendary Precision Lenses": {
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 29,
+      "name": "Legendary Precision Lenses",
+      "url": "/page/Item:Legendary_Precision_Lenses",
+      "revision": 632709,
+      "wiki_type": "Jewelry/Goggles",
+      "race_required": "None",
+      "prefix": [
+        "Manslayer",
+        "Insightful Strength +6",
+        "Melee Alacrity +15%",
+        "Action Boost Enhancement"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Manslayer": "While wearing this item, a weapon attack roll of 20 confirmed as a critical against a humanoid kills it. Powerful humanoids instead take 100 damage until sufficiently weakened.",
+        "Insightful Strength +6": "+6 Insight Strength.",
+        "Melee Alacrity +15%": "+15% Enhancement melee attack speed; does not stack with Haste.",
+        "Action Boost Enhancement": "Three additional Action Boost uses take effect only after the wielder rests. No stacking type printed."
+      }
+    },
+    "Legendary Resplendant Fury": {
+      "slot": "Offhand",
+      "type": "Orbs",
+      "ml": 29,
+      "name": "Legendary Resplendant Fury",
+      "url": "/page/Item:Legendary_Resplendant_Fury",
+      "revision": 632743,
+      "wiki_type": "Orb",
+      "race_required": "None",
+      "prefix": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Radiance +71",
+        "Insightful Radiance Lore +13%",
+        "Coalesced Flame"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +29": "+29 Implement Universal Spell Power.",
+        "+15 Orb Bonus": "While actively blocking, +15 Orb to saves and Acid, Cold, Electric, Fire and Sonic resistances.",
+        "Nearly Finished": "Choice of +6 Insight Intelligence, Wisdom or Charisma.",
+        "Insightful Radiance +71": "Passive +71 Insight Light and Alignment Spell Power.",
+        "Insightful Radiance Lore +13%": "13% Insight Light and Aligned spell critical chance.",
+        "Coalesced Flame": "When the wearer casts a Fire or Light spell, the wearer gains 50 temporary spell points for 30 seconds, once per 45 seconds."
+      },
+      "trait_required": "None",
+      "proficiency": "Magical Training"
+    },
+    "Legendary Ring of Baphomet": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 30,
+      "name": "Legendary Ring of Baphomet",
+      "url": "/page/Item:Legendary_Ring_of_Baphomet",
+      "revision": 632744,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "Bestow Curse",
+        "Strength +13",
+        "Physical Sheltering +34",
+        "Alignment Absorption +22%",
+        "Improved Demonic Shield",
+        "Curse of Foolishness",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Bestow Curse": "Caster level 5, five charges, five recharged per day.",
+        "Strength +13": "+13 Enhancement Strength.",
+        "Physical Sheltering +34": "+34 Enhancement Physical Resistance Rating.",
+        "Alignment Absorption +22%": "+22% Enhancement Alignment Absorption.",
+        "Improved Demonic Shield": "On a melee hit against the wearer, chance to gain 120 Profane temporary hit points.",
+        "Curse of Foolishness": "Passive -1 Penalty to wearer Wisdom. The item has a lower than normal minimum level due to the curse.",
+        "Curse of Repulsiveness": "Passive -1 Penalty to wearer Charisma. The item has a lower than normal minimum level due to the curse."
+      }
+    },
+    "Legendary Ring of Prowess": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 28,
+      "name": "Legendary Ring of Prowess",
+      "url": "/page/Item:Legendary_Ring_of_Prowess",
+      "revision": 632757,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "Deadly +10",
+        "Accuracy +20",
+        "Melee Power +8",
+        "Ranged Power +8"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Deadly +10": "+10 Competence weapon damage.",
+        "Accuracy +20": "+20 Competence attack rolls.",
+        "Melee Power +8": "+8 Enhancement Melee Power.",
+        "Ranged Power +8": "+8 Enhancement Ranged Power."
+      }
+    },
+    "Legendary Ring of Unbridled Might": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 32,
+      "name": "Legendary Ring of Unbridled Might",
+      "url": "/page/Item:Legendary_Ring_of_Unbridled_Might",
+      "revision": 632762,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "Quality Strength +3",
+        "Shatter +7",
+        "Insightful Stunning +7",
+        "Insightful Accuracy +10"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Quality Strength +3": "+3 Quality Strength.",
+        "Shatter +7": "+7 Insight to Sunder and Improved Sunder DCs.",
+        "Insightful Stunning +7": "+7 Insight to the DC of Stunning Blow and Stunning Fist attempts.",
+        "Insightful Accuracy +10": "Passive +10 Insight to attack rolls."
+      }
+    },
+    "Legendary Severed Tentacle": {
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "ml": 32,
+      "name": "Legendary Severed Tentacle",
+      "url": "/page/Item:Legendary_Severed_Tentacle",
+      "revision": 632836,
+      "wiki_type": "Jewelry/Trinket",
+      "race_required": "None",
+      "prefix": [
+        "Titan's Grip",
+        "Quality Strength +3",
+        "Quality Doublestrike +3%",
+        "Raging Strength 3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Titan's Grip": "Caster level 18, five charges, five recharged per day.",
+        "Quality Strength +3": "+3 Quality Strength.",
+        "Quality Doublestrike +3%": "+3% Quality Doublestrike.",
+        "Raging Strength 3": "The wearer’s Rage abilities grant an extra +3 Strength. No stacking type printed."
+      }
+    },
+    "Legendary Sinister Handaxe": {
+      "slot": "Weapon",
+      "type": "Hand Axes",
+      "ml": 29,
+      "name": "Legendary Sinister Handaxe",
+      "url": "/page/Item:Legendary_Sinister_Handaxe",
+      "revision": 724199,
+      "wiki_type": "Hand Axe/Slashing",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Greater Bleeding",
+        "Keen",
+        "Greater Maiming",
+        "Better Offhanded"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Greater Bleeding": "Greater Bleeding.",
+        "Keen": "Doubles this weapon’s base critical threat range; does not stack with Improved Critical. Vorpal strikes bypass all Fortification.",
+        "Greater Maiming": "Greater Maiming.",
+        "Better Offhanded": "This item gains +2[W] while wielded in the offhand."
+      },
+      "trait_required": "None",
+      "proficiency": "Martial",
+      "accepts_sentience": false,
+      "identity_revision": 671299
+    },
+    "Legendary Small Shield of the Fallen Age": {
+      "slot": "Offhand",
+      "type": "Small shields",
+      "ml": 33,
+      "name": "Legendary Small Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Small_Shield_of_the_Fallen_Age",
+      "revision": 632951,
+      "wiki_type": "Small Shield",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Shield Spikes",
+        "Rough Hide +14",
+        "Conditioning 10%"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to AC, attack and damage.",
+        "Shield Bashing +23%": "+23% Enhancement secondary shield bash chance; stacks with relevant feats.",
+        "Shield Spikes": "Shield Spikes.",
+        "Rough Hide +14": "+14 Primal natural armor.",
+        "Conditioning 10%": "+10% Legendary maximum hit points."
+      },
+      "trait_required": "None",
+      "proficiency": "Shield Proficiency (General)",
+      "shield_bonus": 34
+    },
+    "Legendary Stinkpelt's Hide": {
+      "slot": "Armor",
+      "type": "Medium armor",
+      "ml": 30,
+      "name": "Legendary Stinkpelt's Hide",
+      "url": "/page/Item:Legendary_Stinkpelt%27s_Hide",
+      "revision": 632982,
+      "wiki_type": "Medium Armor",
+      "race_required": "Warforged excluded",
+      "prefix": [
+        "Cloudkill",
+        "+15 Enhancement Bonus",
+        "Constitution +13",
+        "Proof Against Poison +11",
+        "Poison Resistance +51",
+        "Reflex +12",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Cloudkill": "Caster level 20, two charges, two recharged per day.",
+        "+15 Enhancement Bonus": "+15 Enhancement Armor Class.",
+        "Constitution +13": "+13 Enhancement Constitution.",
+        "Proof Against Poison +11": "Proof Against Poison +11.",
+        "Poison Resistance +51": "+51 Enhancement Poison Resistance.",
+        "Reflex +12": "+12 Resistance Reflex saves.",
+        "Curse of Repulsiveness": "Passive -1 Penalty to wearer Charisma. The curse lowers the minimum level required to equip the item."
+      },
+      "proficiency": "Medium Armor"
+    },
+    "Legendary Sunken Radiance": {
+      "slot": "Weapon",
+      "type": "Kamas",
+      "ml": 29,
+      "name": "Legendary Sunken Radiance",
+      "url": "/page/Item:Legendary_Sunken_Radiance",
+      "revision": 672471,
+      "wiki_type": "Kama/Slashing",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Coruscating 6",
+        "Keen",
+        "Sovereign Banishing",
+        "Flametouched Iron",
+        "Red Augment Slot",
+        "Legendary Inevitable Balance"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Coruscating 6": "6d6 Light on each hit.",
+        "Keen": "Keen.",
+        "Sovereign Banishing": "On hit 4d6 Bane damage against Outsiders. On a vorpal hit an Outsider below 3000 HP is slain, and one above 3000 HP takes 300 damage.",
+        "Flametouched Iron": "+1 saves against evil outsiders.",
+        "Red Augment Slot": "Red socket.",
+        "Legendary Inevitable Balance": "Tooltip gives +10 Melee Power, 10% Doublestrike and extra Bane damage on sneak attacks. Tips describe a set and give 10% Melee Power. Individual benefit and duplicate behavior unresolved."
+      },
+      "trait_required": "None",
+      "proficiency": "Exotic",
+      "accepts_sentience": true
+    },
+    "Legendary Tower Shield of the Fallen Age": {
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "ml": 33,
+      "name": "Legendary Tower Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Tower_Shield_of_the_Fallen_Age",
+      "revision": 633098,
+      "wiki_type": "Tower Shield",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Insightful Incite +59%",
+        "Rough Hide +14",
+        "Profane Lifeforce +49",
+        "Legendary Conditioning 20%"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to AC, attack and damage.",
+        "Insightful Incite +59%": "+59% Insight to threat generated by melee damage.",
+        "Rough Hide +14": "+14 Primal natural armor.",
+        "Profane Lifeforce +49": "+49 Profane hit points.",
+        "Legendary Conditioning 20%": "+20% Legendary maximum hit points."
+      },
+      "trait_required": "None",
+      "proficiency": "Tower Shield",
+      "shield_bonus": 40
+    },
+    "Legendary Wind Howler Bracers": {
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "ml": 31,
+      "name": "Legendary Wind Howler Bracers",
+      "url": "/page/Item:Legendary_Wind_Howler_Bracers",
+      "revision": 633187,
+      "wiki_type": "Jewelry/Bracers",
+      "race_required": "None",
+      "prefix": [
+        "Cyclonic Blast",
+        "Greater Marksmanship",
+        "Insightful Doubleshot +5%",
+        "Wind Through the Trees",
+        "Greater Shrieking Bolt",
+        "Deception +11"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Cyclonic Blast": "Caster level 9, three charges, three recharged per day.",
+        "Greater Marksmanship": "+3 Competence ranged attack and +2 Competence ranged damage.",
+        "Insightful Doubleshot +5%": "+5% Insight Doubleshot.",
+        "Wind Through the Trees": "When an enemy hits or misses the wearer, 5% chance of knockdown without a save, once per 12 seconds on the shared feat cooldown.",
+        "Greater Shrieking Bolt": "On a ranged attack roll of 20 confirmed as a critical, deals 20d6 Sonic damage.",
+        "Deception +11": "+11 Enhancement to hit and +17 damage on any qualifying sneak attack. No separate proc printed."
+      }
+    },
+    "Lenses of the Woodsman": {
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 20,
+      "name": "Lenses of the Woodsman",
+      "url": "/page/Item:Lenses_of_the_Woodsman",
+      "revision": 633206,
+      "wiki_type": "Jewelry/Goggles",
+      "race_required": "None",
+      "prefix": [
+        "True Seeing",
+        "Attack Bonus +3",
+        "Seeker +6",
+        "Woodsman's Guile"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "True Seeing": "Passive benefit of the True Seeing spell.",
+        "Attack Bonus +3": "+3 Competence to attack rolls.",
+        "Seeker +6": "+6 Enhancement to confirm critical hits and to critical damage before multipliers.",
+        "Woodsman's Guile": "Requires all three set items. Grants +4 to hit and +6 damage on qualifying sneak attacks. No stacking types printed."
+      }
+    },
+    "Litany of the Dead": {
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "ml": 13,
+      "name": "Litany of the Dead",
+      "url": "/page/Item:Litany_of_the_Dead",
+      "revision": 633265,
+      "wiki_type": "Jewelry/Trinket",
+      "race_required": "None",
+      "prefix": [
+        "Turn the Page",
+        "Litany of the Dead - Ability Bonus",
+        "Taint of Evil",
+        "Litany of the Dead - Combat Bonus"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Turn the Page": "Caster level 12, three charges, three recharged per day.",
+        "Litany of the Dead - Ability Bonus": "+1 Profane to all abilities.",
+        "Taint of Evil": "A Good-aligned wearer gains a temporary negative level until removed. The Black Abbot upgrade removes Taint of Evil.",
+        "Litany of the Dead - Combat Bonus": "+1 Profane to attack bonus and damage."
+      }
+    },
+    "Marilith Chain": {
+      "slot": "Armor",
+      "type": "Light armor",
+      "ml": 12,
+      "name": "Marilith Chain",
+      "url": "/page/Item:Marilith_Chain",
+      "revision": 708314,
+      "wiki_type": "Light Armor",
+      "race_required": "Warforged excluded",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Seeker +6",
+        "Shatter +7",
+        "Sheltering +16",
+        "DR 5/Good or Lawful",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement Armor Class.",
+        "Seeker +6": "+6 Enhancement Seeker.",
+        "Shatter +7": "+7 Enhancement Shatter.",
+        "Sheltering +16": "+16 Enhancement physical and magical resistance ratings.",
+        "DR 5/Good or Lawful": "Reduces physical damage by 5 except from Good or Lawful aligned attacks.",
+        "Taint of Evil": "A Good-aligned wearer gains a temporary negative level until the item is removed."
+      }
+    },
+    "Mithral Cloak of the Wolf": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 20,
+      "name": "Mithral Cloak of the Wolf",
+      "url": "/page/Item:Mithral_Cloak_of_the_Wolf",
+      "revision": 633509,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Exceptional Seeker +4",
+        "Dodge +6%",
+        "Attack Bonus +3",
+        "Diversion 20% (Insight)"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Exceptional Seeker +4": "+4 Insight to critical confirmation and critical damage before multipliers.",
+        "Dodge +6%": "+6% Enhancement to Dodge.",
+        "Attack Bonus +3": "+3 Competence to attack rolls.",
+        "Diversion 20% (Insight)": "Reduces threat generated by melee damage by 20%."
+      }
+    },
+    "Mummy Wrappings": {
+      "slot": "Armor",
+      "type": "Light armor",
+      "ml": 10,
+      "name": "Mummy Wrappings",
+      "url": "/page/Item:Mummy_Wrappings",
+      "revision": 664586,
+      "wiki_type": "Light Armor",
+      "race_required": "Warforged excluded",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Proof Against Disease +5",
+        "Negative Energy Absorption +20%",
+        "Immunity to Fear",
+        "Fearsome"
+      ],
+      "positions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to Armor Class.",
+        "Proof Against Disease +5": "Disease proof 5.",
+        "Negative Energy Absorption +20%": "Absorbs 20% of negative damage after all other protections have been penetrated.",
+        "Immunity to Fear": "Immunity to fear.",
+        "Fearsome": "Those who strike the wearer are overcome with terror as the Fear spell."
+      }
+    },
+    "Mycelic Mauler": {
+      "slot": "Weapon",
+      "type": "Mauls",
+      "ml": 11,
+      "name": "Mycelic Mauler",
+      "url": "/page/Item:Mycelic_Mauler",
+      "revision": 700107,
+      "wiki_type": "Maul",
+      "race_required": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Acidic 3",
+        "Corroding 7",
+        "Staggering 45",
+        "Crippling"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+        "Acidic 3": "Each hit deals 3d6 Acid damage (3–18).",
+        "Corroding 7": "Each critical hit deals 7d6 Acid damage.",
+        "Staggering 45": "On a melee attack roll of 20, knocks down the target unless it makes a DC 45 Balance check.",
+        "Crippling": "On a critical hit, slows target movement. Tooltip says half; note says actual slowdown is 25%. No magnitude is projected."
+      }
+    },
+    "Mysterious Bauble": {
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "ml": 18,
+      "name": "Mysterious Bauble",
+      "url": "/page/Item:Mysterious_Bauble",
+      "revision": 633640,
+      "wiki_type": "Jewelry/Trinket",
+      "race_required": "None",
+      "prefix": [
+        "Major Mnemonic Aid",
+        "Wizardry VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Major Mnemonic Aid": "Restores 105–600 Spell Points. Caster level 15, one charge, one recharged per day.",
+        "Wizardry VI": "+150 maximum Spell Points. Sorcerers and Favored Souls gain up to double Spell Points from items."
+      }
+    },
+    "Necklace of Contemplation": {
+      "slot": "Necklace",
+      "type": "Neck items",
+      "ml": 1,
+      "name": "Necklace of Contemplation",
+      "url": "/page/Item:Necklace_of_Contemplation",
+      "revision": 633665,
+      "wiki_type": "Jewelry/Necklace",
+      "race_required": "None",
+      "prefix": [
+        "Concentration +5",
+        "False Life",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Concentration +5": "+5 Competence to Concentration.",
+        "False Life": "+10 maximum health.",
+        "Attack Bonus +1": "+1 Competence to attack rolls."
+      },
+      "printed_minimum_level": "None"
+    },
+    "Nether Grasps (level 16)": {
+      "slot": "Gloves",
+      "type": "Hand items",
+      "ml": 16,
+      "name": "Nether Grasps (level 16)",
+      "url": "/page/Item:Nether_Grasps_(level_16)",
+      "revision": 649299,
+      "wiki_type": "Jewelry/Gloves",
+      "race_required": "None",
+      "prefix": [
+        "Diversion 20% (Insight)",
+        "Lesser Arcane Casting Dexterity"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Diversion 20% (Insight)": "Reduces threat generated by melee damage by 20%.",
+        "Lesser Arcane Casting Dexterity": "Reduces arcane spell failure chance by 5%."
+      }
+    },
+    "Nicked Kama": {
+      "slot": "Weapon",
+      "type": "Kamas",
+      "ml": 2,
+      "name": "Nicked Kama",
+      "url": "/page/Item:Nicked_Kama",
+      "revision": 672476,
+      "wiki_type": "Kama",
+      "race_required": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2",
+        "Tendon Slice +3",
+        "Deadly +3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+2 Enhancement Bonus": "+2 Enhancement to weapon attack and damage.",
+        "Electrifying 2": "On hit deals 2d6 Lightning damage.",
+        "Tendon Slice +3": "On hit, 6% chance to slow target movement by 50% for 3 seconds.",
+        "Deadly +3": "+3 Competence to weapon damage."
+      },
+      "required_trait": "None"
+    },
+    "Nightforge Armbands": {
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "ml": 9,
+      "name": "Nightforge Armbands",
+      "url": "/page/Item:Nightforge_Armbands",
+      "revision": 633720,
+      "wiki_type": "Jewelry/Bracers",
+      "race_required": "None",
+      "prefix": [
+        "Heroism",
+        "Improved False Life"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Heroism": "Caster level 5, three charges, three recharged per day.",
+        "Improved False Life": "+20 maximum health."
+      }
+    },
+    "Noxious Embers": {
+      "slot": "Necklace",
+      "type": "Neck items",
+      "ml": 13,
+      "name": "Noxious Embers",
+      "url": "/page/Item:Noxious_Embers",
+      "revision": 633792,
+      "wiki_type": "Jewelry/Necklace",
+      "race_required": "None",
+      "prefix": [
+        "Lesser Maximize",
+        "Combustion +78",
+        "Efficient Metamagic - Enlarge I"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Lesser Maximize": "Caster level 12, three charges per day. Black Abbot upgrade separately increases this to five per day.",
+        "Combustion +78": "+78 Equipment Fire Spell Power.",
+        "Efficient Metamagic - Enlarge I": "Reduces the additional spell point cost of Enlarge by 1."
+      }
+    },
+    "Null, the Darkness Without": {
+      "slot": "Weapon",
+      "type": "Sickles",
+      "ml": 28,
+      "name": "Null, the Darkness Without",
+      "url": "/page/Item:Null,_the_Darkness_Without",
+      "revision": 690666,
+      "wiki_type": "Sickle",
+      "race_required": "None",
+      "prefix": [
+        "Nullification +145",
+        "Insightful Nullification +72",
+        "Void Lore 21%",
+        "Insightful Necromancy Focus +3",
+        "Devotion +145",
+        "Insightful Devotion +72",
+        "Healing Lore 21%",
+        "Efficient Metamagic - Empower Healing II",
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus"
+      ],
+      "positions": [
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "tooltips": {
+        "Nullification +145": "Main hand: +145 Equipment Negative and Poison Spell Power.",
+        "Insightful Nullification +72": "Main hand: +72 Insightful Negative and Poison Spell Power.",
+        "Void Lore 21%": "Main hand: +21% Equipment Negative and Poison spell critical chance.",
+        "Insightful Necromancy Focus +3": "Main hand: +3 Insight DC of Necromancy spells.",
+        "Devotion +145": "Off hand: +145 Equipment Positive Spell Power.",
+        "Insightful Devotion +72": "Off hand: +72 Insightful Positive Spell Power.",
+        "Healing Lore 21%": "Off hand: +21% Equipment Positive spell critical chance.",
+        "Efficient Metamagic - Empower Healing II": "Off hand: additional Empower Healing cost reduced by 2 SP.",
+        "Spellcasting Implement +28": "Either hand: +28 Implement Universal Spell Power.",
+        "+15 Enhancement Bonus": "Either hand: +15 Enhancement to weapon attack and damage."
+      },
+      "required_trait": "None"
+    },
+    "Official Kobold Union Buckle": {
+      "slot": "Belt",
+      "type": "Waist items",
+      "ml": 3,
+      "name": "Official Kobold Union Buckle",
+      "url": "/page/Item:Official_Kobold_Union_Buckle",
+      "revision": 685479,
+      "wiki_type": "Clothing/Belt",
+      "race_required": "None",
+      "prefix": [
+        "Speed +15%",
+        "Haggle +6",
+        "Tumble +6",
+        "Carrying Capacity +5"
+      ],
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Speed +15%": "+15% Enhancement movement speed and 5% attack speed.",
+        "Haggle +6": "+6 Competence Haggle.",
+        "Tumble +6": "+6 Competence Tumble.",
+        "Carrying Capacity +5": "+5 Enhancement to carrying capacity, as if Strength were five points higher for carrying capacity."
+      }
+    },
+    "Palisade, the Ward of Karliath": {
+      "slot": "Offhand",
+      "type": "Large shields",
+      "ml": 33,
+      "name": "Palisade, the Ward of Karliath",
+      "url": "/page/Item:Palisade,_the_Ward_of_Karliath",
+      "revision": 633870,
+      "wiki_type": "Large Shield",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Legendary Conditioning +15%",
+        "Mobility",
+        "Curse Absorption",
+        "Sealed in Fire"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to Armor Class, attack and damage.",
+        "Legendary Conditioning +15%": "+15% Legendary maximum Hit Points.",
+        "Mobility": "Grants the Mobility feat.",
+        "Curse Absorption": "Absorbs curses targeting the wearer. Ten charges, ten recharged per day.",
+        "Sealed in Fire": "Selectable crafting alternatives."
+      },
+      "required_trait": "None"
+    },
+    "Perfected Helm of the Red Dragon": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 30,
+      "name": "Perfected Helm of the Red Dragon",
+      "url": "/page/Item:Perfected_Helm_of_the_Red_Dragon",
+      "revision": 633922,
+      "wiki_type": "Clothing/Helmet",
+      "race_required": "None",
+      "prefix": [
+        "Fire Shield (fire version)",
+        "Strength +14",
+        "Legendary Magma Surge Guard",
+        "Improved Fire Augmentation IX"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Fire Shield (fire version)": "Caster level 7, three charges, three recharged per day.",
+        "Strength +14": "+14 Enhancement Strength.",
+        "Legendary Magma Surge Guard": "Triggers when successfully attacked in melee.",
+        "Improved Fire Augmentation IX": "Adds three caster levels when casting spells of level nine or lower that produce fire effects."
+      }
+    },
+    "Planar Lariat": {
+      "slot": "Belt",
+      "type": "Waist items",
+      "ml": 11,
+      "name": "Planar Lariat",
+      "url": "/page/Item:Planar_Lariat",
+      "revision": 707284,
+      "wiki_type": "Clothing/Belt",
+      "race_required": "None",
+      "prefix": [
+        "Greater Heroism",
+        "Chaos Absorption 16%",
+        "Quality Shield +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Heroism": "Caster level 11, three charges, three recharged per day.",
+        "Chaos Absorption 16%": "16% Enhancement Chaos Absorption.",
+        "Quality Shield +1": "+1 Quality to Armor Class."
+      }
+    },
+    "Epic Helm of the Red Dragon": {
+      "slot": "Helm",
+      "type": "Head items",
+      "ml": 20,
+      "name": "Epic Helm of the Red Dragon",
+      "url": "/page/Item:Epic_Helm_of_the_Red_Dragon",
+      "revision": 630161,
+      "wiki_type": "Clothing/Helm",
+      "race_required": "None",
+      "prefix": [
+        "Fire Shield (fire version)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Fire Shield (fire version)": "Caster level 20, one charge, one recharged per day."
+      }
+    },
+    "Polycurse Dagger": {
+      "slot": "Weapon",
+      "type": "Daggers",
+      "ml": 14,
+      "name": "Polycurse Dagger",
+      "url": "/page/Item:Polycurse_Dagger",
+      "revision": 713098,
+      "wiki_type": "Dagger/Piercing",
+      "race_required": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Polycurse",
+        "Sneak Attack Bonus +3",
+        "Deception",
+        "Curse Vector",
+        "Corrosive Salt"
+      ],
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+        "Polycurse": "Chance on a critical hit to apply Blindness, Exhaustion, Bestow Curse, or Enervation to the enemy at random.",
+        "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, including for non-Rogues.",
+        "Deception": "+3 Enhancement Bluff and a small chance to envelop the target in darkness, briefly enabling sneak attacks.",
+        "Curse Vector": "Chance to cast Bestow Curse on the wearer when damaged. Sustaining Symbiont removes the penalty.",
+        "Corrosive Salt": "When this weapon is used, there is a chance for the power of corrosive salt to surface."
+      },
+      "required_trait": "None"
+    },
+    "Poniard of Pain": {
+      "slot": "Weapon",
+      "type": "Daggers",
+      "ml": 4,
+      "name": "Poniard of Pain",
+      "url": "/page/Item:Poniard_of_Pain",
+      "revision": 678677,
+      "wiki_type": "Dagger/Piercing",
+      "race_required": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Metalline",
+        "Aligned",
+        "Maiming 2",
+        "Freezing 4"
+      ],
+      "positions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "+2 Enhancement Bonus": "+2 Enhancement to weapon attack and damage.",
+        "Metalline": "Bypasses metal-based damage reduction: Adamantine, Alchemical Silver, Byeshk, Cold Iron and Mithral.",
+        "Aligned": "Unknown Material.",
+        "Maiming 2": "Adds 2d8 damage on a critical hit.",
+        "Freezing 4": "Deals 4d6 (4–24) Cold damage per critical hit."
+      },
+      "required_trait": "None"
+    },
+    "Precision Lenses": {
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 9,
+      "name": "Precision Lenses",
+      "url": "/page/Item:Precision_Lenses",
+      "revision": 634008,
+      "wiki_type": "Jewelry/Goggles",
+      "race_required": "None",
+      "prefix": [
+        "Manslayer",
+        "Insightful Strength +2",
+        "Melee Alacrity 6%",
+        "Minor Action Boost Enhancement"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Manslayer": "While wearing this item, a natural 20 confirmed critical weapon attack kills a humanoid. Powerful humanoids take 100 damage until sufficiently weakened.",
+        "Insightful Strength +2": "+2 Insight Strength.",
+        "Melee Alacrity 6%": "+6% Enhancement melee attack speed. Does not stack with Haste.",
+        "Minor Action Boost Enhancement": "Increases total Action Boosts by one. Takes effect only after the wielder rests."
+      }
+    },
+    "Purging the Pantheon": {
+      "slot": "Belt",
+      "type": "Waist items",
+      "ml": 13,
+      "name": "Purging the Pantheon",
+      "url": "/page/Item:Purging_the_Pantheon",
+      "revision": 731216,
+      "wiki_type": "Clothing/Belt",
+      "race_required": "None",
+      "prefix": [
+        "Quell",
+        "Fortification +75%",
+        "Protection +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Quell": "Caster level 12, three charges, three recharged per day.",
+        "Fortification +75%": "75% Enhancement Fortification reduces the chance of taking critical damage.",
+        "Protection +5": "+5 Deflection to Armor Class."
+      },
+      "upgrade_note": "The Black Abbot upgrade at the Fountain of Necrotic Might requires a Seal. It changes Quell to five uses per day at caster level 12 and Fortification to 100% Enhancement.",
+      "identity_revision": 634068
+    },
+    "Purple Dragon Armor": {
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "ml": 20,
+      "name": "Purple Dragon Armor",
+      "url": "/page/Item:Purple_Dragon_Armor",
+      "revision": 708418,
+      "wiki_type": "Heavy Armor",
+      "race_required": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Superior False Life",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Fortification +100%": "Protects against critical hits and sneak attacks, converting them to ordinary damage.",
+        "Superior False Life": "+40 maximum health.",
+        "DR 5/-": "Reduces all physical damage by 5 with no bypass exception."
+      },
+      "race_absolutely_excluded": "Warforged",
+      "proficiency": "Heavy Armor Proficiency"
+    },
+    "Wretched Twilight": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 13,
+      "name": "Wretched Twilight",
+      "url": "/page/Item:Wretched_Twilight",
+      "revision": 677098,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Ghostly",
+        "Nullification +72",
+        "Stealth Strike",
+        "Sneak Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Ghostly": "Equipped Ghostly.",
+        "Nullification +72": "+72 Equipment Negative and Poison Spell Power.",
+        "Stealth Strike": "Reduces ranged attack and spell threat by 15%.",
+        "Sneak Attack Bonus +4": "+4 Enhancement attack and +6 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Hit component only. #1311 separately restores qualifying damage. Black Abbot upgrade replaces the base occurrence."
+    },
+    "Seal of House Avithoul": {
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 21,
+      "name": "Seal of House Avithoul",
+      "url": "/page/Item:Seal_of_House_Avithoul",
+      "revision": 677131,
+      "wiki_type": "Jewelry/Ring",
+      "race_required": "None",
+      "prefix": [
+        "One of the following",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +3"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "One of the following": "One selectable Dexterity or Wisdom bonus: +7 Enhancement or +2 Insight.",
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Insightful Sneak Attack Bonus +3": "+3 Insight attack and +5 Insight damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Hit components only. #1311 separately restores both qualifying damage components."
+    },
+    "Treason": {
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "ml": 14,
+      "name": "Treason",
+      "url": "/page/Item:Treason",
+      "revision": 677097,
+      "wiki_type": "Short Sword/Piercing",
+      "race_required": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Deception",
+        "Sneak Attack Bonus +3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement weapon attack and damage.",
+        "Deception": "+3 Enhancement Bluff and a chance to envelop the target in darkness, briefly enabling sneak attacks.",
+        "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "required_trait": "None",
+      "projection_scope": "Base qualifying hit component only. #1311 supplies damage separately. The Stormreaver upgrade replaces the pair with +4 hit and +6 damage."
+    },
+    "Tharne's Goggles": {
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 13,
+      "name": "Tharne's Goggles",
+      "url": "/page/Item:Tharne%27s_Goggles",
+      "revision": 677096,
+      "wiki_type": "Jewelry/Goggles",
+      "race_required": "None",
+      "prefix": [
+        "Tharne's Wrath",
+        "Sneak Attack Bonus +5"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Tharne's Wrath": "Set: two pieces provide Ghost Touch and reduce melee threat by 20%; three provide Feather Falling.",
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Goggles of Intuition": {
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 5,
+      "name": "Goggles of Intuition",
+      "url": "/page/Item:Goggles_of_Intuition",
+      "revision": 677093,
+      "wiki_type": "Jewelry/Goggles",
+      "race_required": "None",
+      "prefix": [
+        "Sneak Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +2": "+2 Enhancement attack and +3 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Lenses of Opportunity": {
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 15,
+      "name": "Lenses of Opportunity",
+      "url": "/page/Item:Lenses_of_Opportunity",
+      "revision": 677094,
+      "wiki_type": "Jewelry/Goggles",
+      "race_required": "None",
+      "prefix": [
+        "Seeker +4",
+        "Sneak Attack Bonus +3"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Seeker +4": "+4 Enhancement to critical confirmation and critical damage before multipliers.",
+        "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Assassin Initiate's Leathers (level 14)": {
+      "name": "Assassin Initiate's Leathers (level 14)",
+      "url": "/page/Item:Assassin_Initiate%27s_Leathers_(level_14)",
+      "revision": 708568,
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Light armor",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sneak Attack Bonus +2",
+        "Armor-Piercing 10%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +2": "+2 Enhancement attack and +3 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Assassin Initiate's Leathers (level 13)": {
+      "name": "Assassin Initiate's Leathers (level 13)",
+      "url": "/page/Item:Assassin_Initiate%27s_Leathers_(level_13)",
+      "revision": 708564,
+      "ml": 13,
+      "slot": "Armor",
+      "type": "Light armor",
+      "race_excluded": "Warforged",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Sneak Attack Bonus +2",
+        "Armor-Piercing 10%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +2": "+2 Enhancement attack and +3 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Assassin Initiate's Leathers (level 15)": {
+      "name": "Assassin Initiate's Leathers (level 15)",
+      "url": "/page/Item:Assassin_Initiate%27s_Leathers_(level_15)",
+      "revision": 708569,
+      "ml": 15,
+      "slot": "Armor",
+      "type": "Light armor",
+      "race_excluded": "Warforged",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sneak Attack Bonus +3",
+        "Armor-Piercing 10%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Backstabber's Gloves (level 12)": {
+      "name": "Backstabber's Gloves (level 12)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_12)",
+      "revision": 677087,
+      "ml": 12,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "prefix": [
+        "Bluff +10",
+        "Sneak Attack Bonus +3",
+        "Deception"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Bluff +10": "+10 Competence to Bluff.",
+        "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Deception": "+3 Enhancement Bluff and a small chance to envelop the target in darkness, briefly enabling sneak attacks."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Backstabber's Gloves (level 13)": {
+      "name": "Backstabber's Gloves (level 13)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_13)",
+      "revision": 677088,
+      "ml": 13,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "prefix": [
+        "Bluff +11",
+        "Sneak Attack Bonus +4",
+        "Deception"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Bluff +11": "+11 Competence to Bluff.",
+        "Sneak Attack Bonus +4": "+4 Enhancement attack and +6 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Deception": "+3 Enhancement Bluff and a small chance to envelop the target in darkness, briefly enabling sneak attacks."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Backstabber's Gloves (level 14)": {
+      "name": "Backstabber's Gloves (level 14)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_14)",
+      "revision": 677089,
+      "ml": 14,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "prefix": [
+        "Bluff +13",
+        "Sneak Attack Bonus +4",
+        "Deception"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Bluff +13": "+13 Competence to Bluff.",
+        "Sneak Attack Bonus +4": "+4 Enhancement attack and +6 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Deception": "+3 Enhancement Bluff and brief darkness enabling sneak attacks."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Backstabber's Gloves (level 23)": {
+      "name": "Backstabber's Gloves (level 23)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_23)",
+      "revision": 677128,
+      "ml": 23,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "prefix": [
+        "Bluff +17",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +1",
+        "Improved Deception"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Bluff +17": "+17 Competence to Bluff.",
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Insightful Sneak Attack Bonus +1": "+1 Insightful attack and +2 Insightful damage on qualifying sneak attacks, even for non-Rogues.",
+        "Improved Deception": "+5 Enhancement Bluff and brief darkness enabling sneak attacks."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Backstabber's Gloves (level 24)": {
+      "name": "Backstabber's Gloves (level 24)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_24)",
+      "revision": 677124,
+      "ml": 24,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "prefix": [
+        "Bluff +20",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +2",
+        "Improved Deception"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Bluff +20": "+20 Competence to Bluff.",
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Insightful Sneak Attack Bonus +2": "+2 Insightful attack and +3 Insightful damage on qualifying sneak attacks, even for non-Rogues.",
+        "Improved Deception": "+5 Enhancement Bluff and brief darkness enabling sneak attacks."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Backstabber's Gloves (level 25)": {
+      "name": "Backstabber's Gloves (level 25)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_25)",
+      "revision": 677121,
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "wiki_type": "Clothing/Gloves",
+      "prefix": [
+        "Bluff +20",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +3",
+        "Improved Deception"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Bluff +20": "+20 Competence to Bluff.",
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Insightful Sneak Attack Bonus +3": "+3 Insightful attack and +5 Insightful damage on qualifying sneak attacks, even for non-Rogues.",
+        "Improved Deception": "+5 Enhancement Bluff and brief darkness enabling sneak attacks."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Shard of the Shadowfell": {
+      "name": "Shard of the Shadowfell",
+      "url": "/page/Item:Shard_of_the_Shadowfell",
+      "revision": 634626,
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "prefix": [
+        "Sneak Attack Bonus +4",
+        "Dodge +4%"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +4": "+4 Enhancement attack and +6 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Dodge +4%": "+4% Enhancement Dodge."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately.",
+      "race_required": "Shadar-Kai"
+    },
+    "Bravo's Sword": {
+      "name": "Bravo's Sword",
+      "url": "/page/Item:Bravo%27s_Sword",
+      "revision": 677091,
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Sneak Attack Bonus +5"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "+3 Enhancement Bonus": "+3 Enhancement to weapon attack and damage."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Drow Piwafwi": {
+      "name": "Drow Piwafwi",
+      "url": "/page/Item:Drow_Piwafwi",
+      "revision": 693731,
+      "ml": 20,
+      "slot": "Cloak",
+      "type": "Back items",
+      "wiki_type": "Clothing/Cloak",
+      "prefix": [
+        "Hide +15",
+        "Move Silently +15",
+        "Invisibility Guard",
+        "Sneak Attack Bonus +5"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "Hide +15": "+15 Competence to Hide.",
+        "Move Silently +15": "+15 Competence to Move Silently.",
+        "Invisibility Guard": "When foes hit the wearer, a chance to gain invisibility for ten seconds."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately.",
+      "race_required": "None"
+    },
+    "Rebellion": {
+      "name": "Rebellion",
+      "url": "/page/Item:Rebellion",
+      "revision": 677095,
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "wiki_type": "Short Sword",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Rebellion",
+        "Sneak Attack Bonus +5",
+        "Armor-Piercing 15%",
+        "Improved Deception"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+        "+7 Enhancement Bonus": "+7 Enhancement to weapon attack and damage.",
+        "Rebellion": "Passively reduces threat by 25% and deals piercing damage on critical hits.",
+        "Armor-Piercing 15%": "+15% Enhancement Fortification Bypass.",
+        "Improved Deception": "+5 Enhancement Bluff and a brief darkness proc."
+      },
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+    },
+    "Ring of Balance": {
+      "name": "Ring of Balance",
+      "url": "/page/Item:Ring_of_Balance",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 731230,
+      "identity_revision": 634226,
+      "prefix": [
+        "Dismissal",
+        "Balance +13",
+        "Stability"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Dismissal": "Caster level 7; three charges, three recharged per day.",
+        "Balance +13": "+13 Competence to Balance.",
+        "Stability": "Only for True Neutral wearers: +2 Deflection Armor Class and +2 Resistance to saves."
+      },
+      "sockets": [
+        "Green"
+      ]
+    },
+    "Ring of Baphomet": {
+      "name": "Ring of Baphomet",
+      "url": "/page/Item:Ring_of_Baphomet",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 731232,
+      "identity_revision": 712586,
+      "prefix": [
+        "Bestow Curse",
+        "Strength +6",
+        "Physical Sheltering +15",
+        "Alignment Absorption +15%",
+        "Improved Demonic Shield",
+        "Curse of Foolishness",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Bestow Curse": "Caster level 5; three charges, three recharged per day.",
+        "Strength +6": "+6 Enhancement Strength.",
+        "Physical Sheltering +15": "+15 Enhancement Physical Resistance Rating.",
+        "Alignment Absorption +15%": "+15% Enhancement Alignment Absorption.",
+        "Improved Demonic Shield": "When hit in melee, a chance to gain 120 Profane temporary hit points.",
+        "Curse of Foolishness": "Passive -1 Penalty to wearer Wisdom.",
+        "Curse of Repulsiveness": "Passive -1 Penalty to wearer Charisma."
+      },
+      "sockets": [
+        "Green",
+        "Yellow"
+      ],
+      "set": "Desert's Starless Nights"
+    },
+    "Ring of Prowess": {
+      "name": "Ring of Prowess",
+      "url": "/page/Item:Ring_of_Prowess",
+      "ml": 17,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 634253,
+      "prefix": [
+        "Deadly +7",
+        "Accuracy +14",
+        "Melee Power +2",
+        "Ranged Power +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Deadly +7": "+7 Competence to weapon damage.",
+        "Accuracy +14": "+14 Competence to attack rolls.",
+        "Melee Power +2": "+2 Enhancement Melee Power.",
+        "Ranged Power +2": "+2 Enhancement Ranged Power."
+      },
+      "sockets": [
+        "Green"
+      ]
+    },
+    "Ring of the High Priest": {
+      "name": "Ring of the High Priest",
+      "url": "/page/Item:Ring_of_the_High_Priest",
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 731235,
+      "prefix": [
+        "Greater Command",
+        "Green Augment Slot",
+        "Wisdom +6"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Greater Command": "Caster level 9; three charges, three recharged per day.",
+        "Wisdom +6": "+6 Enhancement Wisdom."
+      },
+      "sockets": [
+        "Green"
+      ],
+      "identity_revision": 634296
+    },
+    "Robe of Shadow (level 4)": {
+      "name": "Robe of Shadow (level 4)",
+      "url": "/page/Item:Robe_of_Shadow_(level_4)",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722205,
+      "acquisition": "Joe Candymaker, The Night Revels",
+      "prefix": [
+        "Nullification +42",
+        "Void Lore II",
+        "Lesser False Life"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Nullification +42": "+42 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore II": "12% Equipment critical chance for Negative Energy and Poison spells.",
+        "Lesser False Life": "+5 maximum HP. No stacking type printed."
+      }
+    },
+    "Robe of Shadow (level 8)": {
+      "name": "Robe of Shadow (level 8)",
+      "url": "/page/Item:Robe_of_Shadow_(level_8)",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722206,
+      "acquisition": "Joe Candymaker, The Night Revels",
+      "prefix": [
+        "Nightshield",
+        "Nullification +54",
+        "Void Lore III",
+        "False Life"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Nullification +54": "+54 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore III": "13% Equipment critical chance for Negative Energy and Poison spells.",
+        "False Life": "+10 maximum HP. No stacking type printed.",
+        "Nightshield": "Caster level 8, one charge, one recharged per day."
+      }
+    },
+    "Robe of Shadow (level 12)": {
+      "name": "Robe of Shadow (level 12)",
+      "url": "/page/Item:Robe_of_Shadow_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722207,
+      "acquisition": "Joe Candymaker, The Night Revels",
+      "prefix": [
+        "Nightshield",
+        "Nullification +66",
+        "Void Lore IV",
+        "Improved False Life",
+        "Necromancy Focus I"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 8, 2 charges, 2 recharged per day.",
+        "Nullification +66": "+66 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore IV": "14% Equipment critical chance for Negative Energy and Poison spells.",
+        "Improved False Life": "+20 maximum HP. No stacking type printed.",
+        "Necromancy Focus I": "+1 Equipment to the DC of Necromancy spells."
+      }
+    },
+    "Robe of Shadow (level 16)": {
+      "name": "Robe of Shadow (level 16)",
+      "url": "/page/Item:Robe_of_Shadow_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722754,
+      "acquisition": "Joe Candymaker, The Night Revels",
+      "prefix": [
+        "Nightshield",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, 3 charges, 3 recharged per day.",
+        "Nullification +78": "+78 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore V": "15% Equipment critical chance for Negative Energy and Poison spells.",
+        "Greater False Life": "+30 maximum HP. No stacking type printed.",
+        "Necromancy Focus I": "+1 Equipment to the DC of Necromancy spells."
+      }
+    },
+    "Epic Robe of Shadow (level 20)": {
+      "name": "Epic Robe of Shadow (level 20)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722756,
+      "acquisition": "Joe Candymaker, The Night Revels",
+      "prefix": [
+        "Nightshield",
+        "Nullification +90",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus II",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, five charges, five recharged per day.",
+        "Nullification +90": "+90 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore VI": "Passive 16% Equipment critical chance for Negative Energy and Poison spells.",
+        "Superior False Life": "+40 maximum HP. No stacking type printed.",
+        "Necromancy Focus II": "+2 Equipment to the DC of Necromancy spells.",
+        "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
+      }
+    },
+    "Epic Robe of Shadow (level 24)": {
+      "name": "Epic Robe of Shadow (level 24)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722757,
+      "acquisition": "Joe Candymaker, The Night Revels",
+      "prefix": [
+        "Nightshield",
+        "Nullification +114",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus III",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, five charges, five recharged per day.",
+        "Nullification +114": "+114 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore VI": "Passive 16% Equipment critical chance for Negative Energy and Poison spells.",
+        "Superior False Life": "+40 maximum HP. No stacking type printed.",
+        "Necromancy Focus III": "+3 Equipment to the DC of Necromancy spells.",
+        "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
+      }
+    },
+    "Ruby Encrusted Gauntlets": {
+      "name": "Ruby Encrusted Gauntlets",
+      "url": "/page/Item:Ruby_Encrusted_Gauntlets",
+      "ml": 9,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 738683,
+      "prefix": [
+        "Flame Strike",
+        "Fire Lore +11%",
+        "Radiance Lore +11%",
+        "Combustion +73",
+        "Radiance +73",
+        "Mythic Hands Boost"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Flame Strike": "Caster level 9, five charges and five recharged per day.",
+        "Fire Lore +11%": "11% Equipment critical chance for Fire spells.",
+        "Radiance Lore +11%": "11% Equipment critical chance for Light and Aligned spells.",
+        "Combustion +73": "+73 Equipment Fire Spell Power.",
+        "Radiance +73": "+73 Equipment Light and Alignment Spell Power.",
+        "Mythic Hands Boost": "Optional."
+      },
+      "identity_revision": 634396
+    },
+    "Sacrificial Dagger": {
+      "name": "Sacrificial Dagger",
+      "url": "/page/Item:Sacrificial_Dagger",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671182,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Poison Burst",
+        "Virulent Poison choice",
+        "Negative Energy Spike",
+        "Life Stealing",
+        "Lesser Vampirism",
+        "Mythic Weapon Boost"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "+6 Enhancement to weapon attack and damage.",
+        "Poison Burst": "This weapon deals 1d6 Poison each hit, plus 1d10, 2d10 or 3d10 on critical hits at x2, x3 or x4 respectively.",
+        "Virulent Poison choice": "One of Constitution, Dexterity or Strength Poison.",
+        "Negative Energy Spike": "This weapon deals an additional 2d6 Negative Energy damage on a successful hit.",
+        "Life Stealing": "Chance on this weapon's critical hit for the target to lose 1d3 levels. Probability unspecified.",
+        "Lesser Vampirism": "On damage; item notes describe 1 HP healing per hit.",
+        "Mythic Weapon Boost": "Optional."
+      }
+    },
+    "Sanctity, the Morninglord's Keep": {
+      "name": "Sanctity, the Morninglord's Keep",
+      "url": "/page/Item:Sanctity,_the_Morninglord%27s_Keep",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "revision": 654045,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Holy 6",
+        "Axiomatic 6",
+        "Cold Iron",
+        "Ghostbane 6",
+        "Coruscating 6",
+        "Metalline",
+        "Orange socket",
+        "Red socket",
+        "Mythic Weapon Boost"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Holy 6": "Each hit deals 6d6 Good. Weapon is Good-aligned; an Evil wielder receives one negative level.",
+        "Axiomatic 6": "Each hit deals 6d6 Law. Weapon is Lawful-aligned; a Chaotic wielder receives one negative level.",
+        "Cold Iron": "Cold Iron material, also listed in damage types. Combined with Good, can bypass the damage reduction of most demons.",
+        "Ghostbane 6": "Extra 6d10 bane versus Undead. The weapon has passive Ghost Touch and bypasses ethereal monsters’ 50% bane evasion.",
+        "Coruscating 6": "Requires 20 Paladin levels. Adds 6d6 Light each hit.",
+        "Metalline": "Requires 20 Paladin levels. Bypasses metal-based damage reduction.",
+        "Orange socket": "Augment socket.",
+        "Red socket": "Augment socket.",
+        "Mythic Weapon Boost": "Optional."
+      }
+    },
+    "Scepter of the Fleshweaver": {
+      "name": "Scepter of the Fleshweaver",
+      "url": "/page/Item:Scepter_of_the_Fleshweaver",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 731240,
+      "prefix": [
+        "Spellcasting Implement +10",
+        "+4 Enhancement Bonus",
+        "Intelligence +6",
+        "Transmutation Focus +4",
+        "Devotion +77",
+        "Fragmented",
+        "Stone to Flesh",
+        "Mythic Weapon Boost"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Spellcasting Implement +10": "Passive +10 Implement Universal Spell Power.",
+        "+4 Enhancement Bonus": "+4 Enhancement to weapon attack and damage.",
+        "Intelligence +6": "+6 Enhancement Intelligence.",
+        "Transmutation Focus +4": "+4 Equipment to Transmutation spell DC.",
+        "Devotion +77": "+77 Equipment Positive (Healing) Spell Power.",
+        "Fragmented": "Separate printed effect.",
+        "Stone to Flesh": "Caster level 5, three charges and three recharged per day.",
+        "Mythic Weapon Boost": "Optional."
+      },
+      "identity_revision": 689645
+    },
+    "Shadow Dragonhide Armor": {
+      "name": "Shadow Dragonhide Armor",
+      "url": "/page/Item:Shadow_Dragonhide_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 708602,
+      "prefix": [
+        "Shadow Phase",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows",
+        "Blue slot",
+        "Flawed Shadowscale Armor"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Phase": "Caster level 30, three charges and three recharged per day.",
+        "Flawed Shadowscale Armor": "A further forge pass can improve this armor. Possible upgrades are Shadow Caster, Shadow Disciple or Shadow Killer, with 50 Shadow Dragon Scales and 240 Commendations of Valor."
+      }
     }
   }
 }

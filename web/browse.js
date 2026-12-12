@@ -312,6 +312,16 @@ function affixEntries(v) {
     // "renders as a presence tick" meaning for any caller that wants it.
     return { text: turningLabel || `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
   });
+  if (v.hand_effects) {
+    const effects = v.hand_effects;
+    for (const entry of entries) {
+      const hand = effects.main.includes(entry.markName) ? "Main hand"
+        : effects.off.includes(entry.markName) ? "Off hand" : "Either hand";
+      entry.text = hand + ": " + entry.text;
+    }
+    entries.push({text: "Off hand: " + effects.off_note, presenceName: null, markName: null});
+    entries.push({text: effects.scope, presenceName: null, markName: null});
+  }
   for (const tier of v.upgrade_tiers || []) entries.push({text: "Upgradeable - Tier " + tier, presenceName: null, markName: null});
   if (v.printed_effect_note) entries.push({text: v.printed_effect_note, presenceName: null, markName: null});
   if (v.effect_note) entries.push({ text: v.effect_note, presenceName: null, markName: null });
