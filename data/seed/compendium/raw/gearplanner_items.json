@@ -76643,20 +76643,15 @@
         "slavers_set_source": "a780ef171ecdfd404618d9ff02a689817985cda564ba268ec6359a93e126c4a0"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Spiral",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spiral, the Voice of the Elements",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:407ec63ad713a13249cf2e0286138502dab44067cab49eff6d0cf3a5207c5bd4",
-        "affix_carrier_source": "partial:item:passive:4d8338d231eca0e59c066dfe66d54a260d3c8706c5aa488ca166e1bf64015032"
+        "affix_carrier_source": "partial:item:passive:4d8338d231eca0e59c066dfe66d54a260d3c8706c5aa488ca166e1bf64015032",
+        "armor_effect_source": "db49caaa660eeda216e8538a9d3a02ed57ba8402dbe4b4bb5333d1bd36ccabee"
     },
     {
         "affixes": [],
@@ -76755,25 +76750,15 @@
         "affix_carrier_source": "numeric:26c08cdd576e0d2047649408a610ea5c750c4da790473b2d0902bd0d5f78bc9f"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "St. Mu'Ray's Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9b16af395cdcf34e78776effbdc48d38edd25aa1484fada642d6809ae16c35bb",
-        "affix_carrier_source": "partial:lines:9c8bef1520c3709e34ac9b384973acae467dd71b15b9a1a6d62e5e27c8405c8a"
+        "affix_carrier_source": "partial:lines:9c8bef1520c3709e34ac9b384973acae467dd71b15b9a1a6d62e5e27c8405c8a",
+        "armor_effect_source": "c14b74f16026f50284707bd8605bb8170f7454ac404935d1236690ac23178707"
     },
     {
         "affixes": [

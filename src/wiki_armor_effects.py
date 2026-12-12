@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Spiral, the Voice of the Elements": {"Elemental Spiral": ("Elemental Spiral", "Bool", 1)},
+    "St. Mu'Ray's Fire": {
+        "Rune Arm Charge Rate: 25%": ("Rune Arm Charge Rate", "Enhancement", "25"),
+        # Preserve the Roman rank consumed by the existing lore normalization.
+        "Lightning Lore VII": ("Lightning Lore", "Equipment", "7"),
+    },
     "Spite, the Fractured Shards": {
         "Sovereign Disruption": ("Sovereign Disruption", "Bool", 1),
         "Hemorrhaging": ("Hemorrhaging", "Bool", 1),

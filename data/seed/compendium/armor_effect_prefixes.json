@@ -14959,6 +14959,71 @@
         "Sovereign Disruption": "On hit deals 4d6 Bane damage to Undead. A Vorpal strike slays Undead below 3000 HP; above 3000 HP they take 300 damage.",
         "Hemorrhaging": "Deals an extra 2d8 damage to targets vulnerable to bleeding."
       }
+    },
+    "Spiral, the Voice of the Elements": {
+      "name": "Spiral, the Voice of the Elements",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Spiral,_the_Voice_of_the_Elements",
+      "revision": 654048,
+      "wiki_type": "Club",
+      "damage_type": "Bludgeoning",
+      "proficiency": "Simple",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Elemental Spiral"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "linked_mechanics": {
+        "url": "/page/Elemental_Spiral",
+        "revision": 664389,
+        "source_note": "UPDATE ME",
+        "description": "Rotating 12-second buff to one of Fire, Cold, Acid or Electric: +50 Exceptional matching spell power, +20% Exceptional matching spell lore and +5 matching spell caster levels."
+      },
+      "tooltips": {
+        "Elemental Spiral": "Named presence only; item tooltip provides flavor text."
+      }
+    },
+    "St. Mu'Ray's Fire": {
+      "name": "St. Mu'Ray's Fire",
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:St._Mu%27Ray%27s_Fire",
+      "revision": 699676,
+      "required_feat": "Artificer Rune Arm Use",
+      "prefix": [
+        "Rune Arm Imbue: Electrical VI",
+        "Electrical Storm",
+        "Magnetism +114",
+        "Inherent Electric Resistance - 10",
+        "Spell Lore VIII",
+        "Rune Arm Charge Rate: 25%",
+        "Lightning Lore VII"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Rune Arm Charge Rate: 25%": "+25% Enhancement bonus to the charge rate of this Rune Arm.",
+        "Lightning Lore VII": "+17% Equipment bonus to the critical chance of Electricity spells."
+      }
     }
   }
 }
