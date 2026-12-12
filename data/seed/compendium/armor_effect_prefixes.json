@@ -14269,6 +14269,325 @@
         "Shadow Phase": "Caster level 30, three charges and three recharged per day.",
         "Flawed Shadowscale Armor": "A further forge pass can improve this armor. Possible upgrades are Shadow Caster, Shadow Disciple or Shadow Killer, with 50 Shadow Dragon Scales and 240 Commendations of Valor."
       }
+    },
+    "Shadow Dragonplate Armor": {
+      "name": "Shadow Dragonplate Armor",
+      "url": "/page/Item:Shadow_Dragonplate_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708437,
+      "prefix": [
+        "Shadow Phase",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows",
+        "Blue slot",
+        "Flawed Shadowscale Armor"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Phase": "Caster level 30, three charges and three recharged per day. Self-targeted Abjuration: invisibility and movement through monsters as if ethereal for 20 seconds.",
+        "Flawed Shadowscale Armor": "Forge status. Possible upgrades: Shadow Caster, Shadow Disciple, Shadow Killer, Shadow Striker, Shadow Guardian."
+      },
+      "effect_revisions": {
+        "Shadow Phase": 599424,
+        "Flawed Shadowscale Armor": 612687
+      }
+    },
+    "Shadow Dragonscale Armor": {
+      "name": "Shadow Dragonscale Armor",
+      "url": "/page/Item:Shadow_Dragonscale_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708496,
+      "prefix": [
+        "Shadow Phase",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows",
+        "Blue slot",
+        "Flawed Shadowscale Armor"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Phase": "Caster level 30, three charges and three recharged per day. Self-targeted Abjuration: invisibility and movement through monsters as if ethereal for 20 seconds.",
+        "Flawed Shadowscale Armor": "Forge status. Possible upgrades: Shadow Caster, Shadow Disciple, Shadow Killer, Shadow Striker."
+      },
+      "effect_revisions": {
+        "Shadow Phase": 599424,
+        "Flawed Shadowscale Armor": 612687
+      }
+    },
+    "Rahl's Might": {
+      "name": "Rahl's Might",
+      "url": "/page/Item:Rahl%27s_Might",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 678008,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Strength +6",
+        "Improved Destruction",
+        "Deception",
+        "One of the following",
+        "Hidden threat increase"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+        "Strength +6": "+6 Enhancement Strength.",
+        "Improved Destruction": "On hit, apply one stack to the target. Each stack reduces Armor Class by 1 and Fortification by 1% for 20 seconds. Maximum 15 stacks, at most one application per second.",
+        "Deception": "+3 Enhancement Bluff and a small chance of brief darkness on the target.",
+        "One of the following": "One of Axiomatic, Bleed, Force, Impact or Shock.",
+        "Hidden threat increase": "+15% all generated threat. No stacking type printed."
+      },
+      "upgrade_scope": "Separate upgrade block."
+    },
+    "Shard of Xoriat": {
+      "name": "Shard of Xoriat",
+      "url": "/page/Item:Shard_of_Xoriat",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "revision": 634625,
+      "prefix": [
+        "Exceptional Charisma +1",
+        "Summon Xoriat Horror",
+        "Enchantment Focus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Summon Xoriat Horror": "Caster level 20. Three charges, three recharged per day. Item categorized as a Summon Xoriat Horror clicky."
+      }
+    },
+    "Shimmering Arrowhead": {
+      "name": "Shimmering Arrowhead",
+      "url": "/page/Item:Shimmering_Arrowhead",
+      "ml": 18,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "revision": 634645,
+      "prefix": [
+        "Crippling",
+        "Seeker +4",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence bonus to attack rolls."
+      }
+    },
+    "Shen's Robe": {
+      "name": "Shen's Robe",
+      "url": "/page/Item:Shen%27s_Robe",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "revision": 708615,
+      "prefix": [
+        "Solid Fog",
+        "Hide +15",
+        "Jump +15"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Solid Fog": "Caster level 7. Three charges, three recharged per day. Listed in Solid Fog clicky items.",
+        "Hide +15": "+15 Competence to Hide, passive.",
+        "Jump +15": "+15 Competence to Jump, passive."
+      }
+    },
+    "Shield of Morning (level 17)": {
+      "name": "Shield of Morning (level 17)",
+      "url": "/page/Item:Shield_of_Morning_(level_17)",
+      "ml": 17,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "wiki_type": "Small Shield",
+      "revision": 649744,
+      "prefix": [
+        "Shield of Lesser Sunburst",
+        "+3 Enhancement Bonus",
+        "Solar Guard III"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shield of Lesser Sunburst": "Occasional nova blinds the struck enemy and deals Light damage to that enemy and nearby foes.",
+        "Solar Guard III": "When hit in melee, deals 3–12 Light damage to the attacker."
+      }
+    },
+    "Shield of Morning (level 26)": {
+      "name": "Shield of Morning (level 26)",
+      "url": "/page/Item:Shield_of_Morning_(level_26)",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "wiki_type": "Small Shield",
+      "revision": 649754,
+      "prefix": [
+        "Shield of Greater Sunburst",
+        "+6 Enhancement Bonus",
+        "Solar Guard VI"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shield of Greater Sunburst": "Occasional nova blinds the struck enemy and deals Light damage to that enemy and nearby foes.",
+        "Solar Guard VI": "When hit in melee, deals 6–24 Light damage to the attacker."
+      }
+    },
+    "Sightless": {
+      "name": "Sightless",
+      "url": "/page/Item:Sightless",
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "wiki_type": "Clothing/Helm",
+      "revision": 634745,
+      "prefix": [
+        "True Seeing",
+        "Lifesealed",
+        "Ranged Power +6",
+        "Melee Power +6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Ranged Power +6": "+6 Enhancement bonus to Ranged Power.",
+        "Melee Power +6": "+6 Enhancement bonus to Melee Power."
+      }
+    },
+    "Signet of Caustic Persuasion": {
+      "name": "Signet of Caustic Persuasion",
+      "url": "/page/Item:Signet_of_Caustic_Persuasion",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 731233,
+      "prefix": [
+        "Melf's Acid Arrow",
+        "Corrosion +66"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Melf's Acid Arrow": "Caster level 3. Three charges, three recharged per day. Categorized as a clicky.",
+        "Corrosion +66": "Passive +66 Equipment bonus to Acid Spell Power."
+      },
+      "identity_revision": 634755
+    },
+    "Signet of the Prince of Pleasure": {
+      "name": "Signet of the Prince of Pleasure",
+      "url": "/page/Item:Signet_of_the_Prince_of_Pleasure",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 707454,
+      "prefix": [
+        "Healing Intensity +12%",
+        "Healing Lore +12%",
+        "Efficient Metamagic - Empower Healing I"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Healing Intensity +12%": "+12% Enhancement bonus to critical damage with Positive (Healing) spells.",
+        "Healing Lore +12%": "Passive +12% Equipment critical chance for Positive Energy spells.",
+        "Efficient Metamagic - Empower Healing I": "Reduces the additional spell point cost of Empower Healing by 1 SP."
+      }
+    },
+    "Silence of the Tasty Hams": {
+      "name": "Silence of the Tasty Hams",
+      "url": "/page/Item:Silence_of_the_Tasty_Hams",
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "wiki_type": "Clothing/Helm",
+      "revision": 720799,
+      "prefix": [
+        "Shadow Weapons"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Weapons": "Caster level 1, one charge, one recharged per day. Listed in Shadow Weapons clicky items."
+      },
+      "printed_minimum_level": "None"
     }
   }
 }

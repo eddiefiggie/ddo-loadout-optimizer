@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12122026.1 sources 14 fixed placements from DDO Wiki, restores the Bluff bonus on Rahl’s Might, and corrects passive protection on Palisade and the Shield of Reflecting.
+
 Build 12112026.1 sources 163 fixed placements and includes eleven scoped corrections to item scoring, equipped-hand effects, and Essence crafting. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12102026.5 sources 43 fixed placements across 15 items, including Crystallized Eternity and Docent of Shadow variants. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -168,7 +170,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12112026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12122026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

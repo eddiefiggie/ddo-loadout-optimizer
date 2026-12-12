@@ -192,6 +192,44 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Signet of the Prince of Pleasure": {
+        "Healing Intensity +12%": ("Healing Intensity", "Enhancement", "12"),
+    },
+    "Silence of the Tasty Hams": {
+        "Shadow Weapons": ("Shadow Weapons clicky", "Bool", 1),
+    },
+    "Sightless": {
+        "Ranged Power +6": ("Ranged Power", "Enhancement", "6"),
+        "Melee Power +6": ("Melee Power", "Enhancement", "6"),
+    },
+    "Signet of Caustic Persuasion": {
+        "Melf's Acid Arrow": ("Melf's Acid Arrow clicky", "Bool", 1),
+        "Corrosion +66": ("Acid Spell Power", "Equipment", "66"),
+    },
+    "Shield of Morning (level 17)": {
+        "Shield of Lesser Sunburst": ("Shield of Lesser Sunburst", "Bool", 1),
+    },
+    "Shield of Morning (level 26)": {
+        "Shield of Greater Sunburst": ("Shield of Greater Sunburst", "Bool", 1),
+    },
+    "Shen's Robe": {
+        "Solid Fog": ("Solid Fog clicky", "Bool", 1),
+    },
+    "Shard of Xoriat": {
+        "Summon Xoriat Horror": ("Summon Xoriat Horror clicky", "Bool", 1),
+    },
+    "Shimmering Arrowhead": {
+        "Attack Bonus +2": ("Accuracy", "Competence", "2"),
+    },
+    "Rahl's Might": {
+        "Improved Destruction": ("Improved Destruction", "Bool", 1),
+    },
+    "Shadow Dragonplate Armor": {
+        "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
+    },
+    "Shadow Dragonscale Armor": {
+        "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
+    },
     "Shadow Dragonhide Armor": {
         "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
     },
@@ -1036,6 +1074,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Signet of Caustic Persuasion": (634755, 731233),
     "Scepter of the Fleshweaver": (689645, 731240),
     "Ruby Encrusted Gauntlets": (634396, 738683),
     "Ring of the High Priest": (634296, 731235),
@@ -1258,3 +1297,37 @@ def restore(item, row, metadata):
             last_raw = raw
             raw += 1
     return tail
+
+
+def correct_palisade_absorption(records, receipts):
+    """Correct the classification of the held raw occurrence, issue #1322."""
+    name = "Palisade, the Ward of Karliath"
+    host, = [item for item in records if item["name"] == name]
+    receipt = receipts[name]
+    identity = (name, "/page/Item:Palisade,_the_Ward_of_Karliath", 33, "Offhand", "Large shields")
+    keys = ("name", "url", "ml", "slot", "type")
+    if (tuple(receipt.get(k) for k in keys) != identity
+            or tuple(host.get(k) for k in keys) != (*identity[:3], "Off Hand", identity[4])):
+        raise ValueError("Palisade absorption host changed")
+    if (receipt["revision"] != 633870 or receipt["prefix"][3] != "Curse Absorption"
+            or receipt["tooltips"]["Curse Absorption"] !=
+            "Absorbs curses targeting the wearer. Ten charges, ten recharged per day."):
+        raise ValueError("Palisade absorption receipt changed")
+    affix, = [a for a in host["affixes"] if a["name"] in ("Curse Absorption clicky", "Curse Absorption")]
+    if (affix["name"], affix["type"], str(affix["value"])) != ("Curse Absorption clicky", "Bool", "1"):
+        raise ValueError("Palisade absorption projection changed")
+    affix["name"] = "Curse Absorption"
+
+
+def correct_reflecting_absorption(records, metadata):
+    """Shield of Reflecting revision 634637, printed enchantment 3 (#1323)."""
+    name = "Shield of Reflecting"
+    host, = [r for r in records if r["name"] == name]
+    if (metadata[name]["revid"], host["url"], host["ml"], host["slot"], host["type"]) != (
+            634637, "/page/Item:Shield_of_Reflecting", 10, "Off Hand", "Large shields"):
+        raise ValueError("Recheck Shield of Reflecting identity and revision")
+    matches = [a for a in host["affixes"] if a["name"] in ("Absorb Petrification clicky", "Absorb Petrification")]
+    if (len(matches) != 1 or matches[0]["name"] != "Absorb Petrification clicky"
+            or matches[0]["type"] != "Bool" or str(matches[0]["value"]) != "1"):
+        raise ValueError("Recheck Shield of Reflecting absorption occurrence")
+    matches[0]["name"] = "Absorb Petrification"
