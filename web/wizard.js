@@ -2734,8 +2734,8 @@ const PRESET_BUNDLES = {
   // for, so each button adds exactly itself (same shape as the tactics singles).
   Strength: ["Strength"], Dexterity: ["Dexterity"], Constitution: ["Constitution"],
   Intelligence: ["Intelligence"], Wisdom: ["Wisdom"], Charisma: ["Charisma"],
-  // tactics (revealed by Melee) — each is a single presence affix
-  Stunning: ["Stunning"], Sundering: ["Sundering"], Vertigo: ["Vertigo"],
+  // tactics (revealed by Melee) — each adds one affix
+  Shatter: ["Shatter"], Stunning: ["Stunning"], Sundering: ["Sundering"], Vertigo: ["Vertigo"],
   // spell schools (revealed by Caster) — the button label is the school, the affix is "<School> Focus"
   Evocation: ["Evocation Focus"], Transmutation: ["Transmutation Focus"], Abjuration: ["Abjuration Focus"],
   Conjuration: ["Conjuration Focus"], Enchantment: ["Enchantment Focus"], Illusion: ["Illusion Focus"], Necromancy: ["Necromancy Focus"],
@@ -2756,7 +2756,7 @@ const PRESET_BUNDLES = {
 const BUNDLE_GROUPS = {
   packages: ["Basic", "Melee", "Ranged", "Caster", "Trapping", "Warlock"],
   attributes: ["Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"],
-  tactics: ["Stunning", "Sundering", "Vertigo"],
+  tactics: ["Shatter", "Stunning", "Sundering", "Vertigo"],
   schools: ["Evocation", "Transmutation", "Abjuration", "Conjuration", "Enchantment", "Illusion", "Necromancy"],
   spellpower: ["Healing", "Kinetic", "Fire", "Cold", "Electric", "Acid", "Sonic", "Negative", "Light", "Repair", "Poison"],
 };

@@ -998,13 +998,28 @@ test("U4: presets still APPEND — the two verbs stay separate", () => {
   const rv = buildPickerVocabulary(realData);
   const base = ["Constitution"];
   // A real bundle KEY, not a group name — "Tactics" is the container's heading,
-  // and the keys inside it are Stunning / Sundering / Vertigo.
+  // and Stunning is one of its individual choices.
   const out = addBundle("Stunning", base, rv);
   assert.strictEqual(out[0], "Constitution", "the existing ranking survives a preset");
   assert.ok(out.length > 1, "and the preset's affixes are added to it");
   const region = srcBetween(WIZARD_SRC, "root.querySelectorAll(\"[data-saved-bundle]\")",
     "data-rename-bundle", "apply handler");
   assert.ok(!/addBundle\(/.test(region), "the apply handler never calls the append path");
+});
+
+test("#1317: Tactics appends Shatter independently of Sundering and preserves saved ranks", () => {
+  const html = bundleContainerHTML("tactics", "Tactics", BUNDLE_GROUPS.tactics);
+  assert.ok(html.includes('data-bundle="Shatter"'));
+  const vocab = buildPickerVocabulary(realData);
+  const expected = ["Constitution", "Sundering", "Shatter"];
+  const ranked = addBundle("Shatter", ["Constitution", "Sundering"], vocab);
+  assert.deepStrictEqual(ranked, expected);
+  assert.deepStrictEqual(addBundle("Shatter", ranked, vocab), expected);
+  const persist = require("../web/persist.js");
+  const values = new Map();
+  const storage = { getItem: key => values.get(key) || null, setItem: (key, value) => values.set(key, value) };
+  persist.saveCharacter(persist.serializeCharacter("Tactics", { priorities: ranked }, null, "test"), storage);
+  assert.deepStrictEqual(persist.loadCharacter("Tactics", storage).inputs.priorities, expected);
 });
 
 test("U5: rename and delete ride with a saved chip, and presets carry neither", () => {
