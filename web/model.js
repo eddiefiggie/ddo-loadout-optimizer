@@ -537,6 +537,16 @@ function scaledValue(s, mlCap) {
 }
 
 /** Map of "stat||type" -> best value this variant provides for a target stat. */
+// Keep one physical identity while scoring only inscriptions active in this hand.
+function weaponForHand(variant, hand) {
+  const effects = variant.hand_effects;
+  if (!effects) return variant;
+  const excluded = hand === "Main Hand" ? effects.off : effects.main;
+  const affixes = variant.affixes.filter(a => !excluded.includes(a.name));
+  const notes = hand === "Off Hand" ? [effects.off_note, effects.scope] : [effects.scope];
+  return { ...variant, affixes, printed_effect_note: notes.join(" ") };
+}
+
 function variantBuckets(variant, targetSet, mlCap) {
   const b = new Map();
   const put = (stat, type, val) => {
@@ -2508,7 +2518,7 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
     blockEmptiedSlots.push("Main Hand");
   }
   const mainHand = dominanceFilter(
-    mainHandPool,
+    mainHandPool.map(v => weaponForHand(v, "Main Hand")),
     targetSet, mlCap, 1, pinnedIds, withArt, true,   // handMutex: a both-hands weapon must not prune a 1H peer (KTD2)
     ncPerItemLive, essencePool);
   if (mainHand.length) worn.push({ slot: "Main Hand", cardinality: 1, variants: mainHand });
@@ -2533,7 +2543,8 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
   }
   if (offWeaponAllow != null) {
     offHandPool = offHandPool.concat(
-      elig.filter((v) => v.category === "weapon" && offHandWeaponOk(v, offWeaponAllow)));
+      elig.filter((v) => v.category === "weapon" && offHandWeaponOk(v, offWeaponAllow))
+        .map(v => weaponForHand(v, "Off Hand")));
   }
   // #110 (U8, review fix) — the capture mirrors the pool's own feeds: off-hand
   // ITEMS count only when the declaration has not excluded them, and off-hand

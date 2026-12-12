@@ -466,3 +466,44 @@ def test_u81_scoped_saves_and_unprinted_proc_quantities():
     assert poison["descriptive_craft"] and poison["parts"][-1]["evidence_status"] == "unknown"
     assert "values_by_ml" not in poison["parts"][-1]
     assert poison["parts"][0]["values_by_ml"][-1] == 12
+
+
+def test_1313_qualifying_damage_shares_one_prefix_with_hit_and_paired_stat():
+    root = Path(__file__).resolve().parents[1]
+    groups = json.loads((root / "web/data/items.json").read_text())["essence_placements"]["groups"]
+    recipes = {
+        "Assassin's": ("Doublestrike", {"Belts", "Boots", "Gloves", "Rings"}),
+        "Outlander's": ("Doubleshot", {"Gloves", "Necklaces", "Rings"}),
+        "Relentless": ("Deadly", {"Belts", "Boots", "Rings"}),
+        "Sabotaging": ("Seeker", {"Gloves", "Goggles", "Rings"}),
+        "Thieving": ("Accuracy", {"Gloves", "Necklaces", "Rings"}),
+    }
+    hit = [7,8,8,8,9,9,9,10,10,10,11,11,11,12,12,12,13]
+    damage = [11,12,12,13,13,14,14,15,15,16,16,17,17,18,18,19,19]
+    assert all(row["effect"] != "Deception" for row in groups["Goggles"]["Prefix"])
+    for recipe, (paired_stat, hosts) in recipes.items():
+        found = []
+        for host, menus in groups.items():
+            for menu, rows in menus.items():
+                for row in rows:
+                    if row.get("recipe") != recipe:
+                        continue
+                    found.append(host)
+                    assert menu == "Prefix" and row["min_ml"] == 20
+                    parts = {p["stat"]: p for p in row["parts"]}
+                    assert len(row["parts"]) == 3
+                    assert set(parts) == {paired_stat, "Deception", "Sneak Attack Damage"}
+                    for stat, curve in (("Deception", hit), ("Sneak Attack Damage", damage)):
+                        p = parts[stat]
+                        assert p["sourced"] and not p["quarantined"]
+                        assert (p["bonus_type"], p["unit"]) == ("Enhancement", "flat")
+                        assert p["values_by_ml"] == [None] * 19 + curve
+        assert sorted(found) == sorted(hosts)
+    options = json.loads((root / "web/data/items.json").read_text())["essence_crafting"]
+    ring_options = [o for o in options if o["effect"] in recipes]
+    assert sorted(o["effect"] for o in ring_options) == sorted(recipes)
+    for option in ring_options:
+        assert (option["family"], option["menu"], option["compound"]) == ("Ring", "Prefix", True)
+        assert len(option["affixes"]) == 3
+        part = next(a for a in option["affixes"] if a["stat"] == "Sneak Attack Damage")
+        assert (part["bonus_type"], part["values_by_ml"]) == ("Enhancement", [None] * 19 + damage)

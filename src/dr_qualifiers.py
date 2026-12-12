@@ -71,7 +71,35 @@ def enchantment_label(value, qualifier: str) -> str:
     return f"DR {value}/{qualifier}"
 
 
-def apply(records) -> dict:
+def marilith_dr_row(records, meta):
+    """Identify the truncated DR line on the ML12 base armor (#1302).
+
+    Item revision 708314, enchantment position 4: 5 physical damage reduction,
+    bypassed by either Good or Lawful attacks.
+    https://ddowiki.com/index.php?title=Item:Marilith_Chain&oldid=708314
+    """
+    name = "Marilith Chain"
+    hosts = [record for record in records if record["name"] == name]
+    identity = {"ml": 12, "slot": "Armor", "type": "Light armor"}
+    evidence = meta.get(name, {})
+    if len(hosts) != 1 or evidence.get("revid") != 708314:
+        raise ValueError("Review Marilith Chain identity and DR source revision")
+    host = hosts[0]
+    if (host.get("url") != "/page/Item:Marilith_Chain"
+            or any(host.get(k) != v or evidence.get(k) != v for k, v in identity.items())):
+        raise ValueError("Review Marilith Chain armor identity")
+    affixes = host["affixes"]
+    names = [a["name"] for a in affixes]
+    if names.count(STAT) != 1:
+        raise ValueError("Review Marilith Chain DR occurrence")
+    index = names.index(STAT)
+    if (names[index-1:index+2] != ["Sheltering", STAT, "Taint of Evil"]
+            or (affixes[index]["type"], str(affixes[index]["value"])) != ("Good", "5")):
+        raise ValueError("Review Marilith Chain DR position, magnitude and qualifier")
+    return affixes[index]
+
+
+def apply(records, *, marilith_row=None) -> dict:
     """Rewrite every ``DR`` affix on the planner records, in place.
 
     Returns coverage counts for the metadata block. Raises on an unclassified
@@ -99,6 +127,8 @@ def apply(records) -> dict:
                     affix["type"] = CANONICAL_TYPE
                     receipts += 1
             elif qualifier in CONDITIONAL_QUALIFIERS:
+                if affix is marilith_row:
+                    qualifier = "Good or Lawful"
                 name = enchantment_label(affix.get("value"), qualifier)
                 affix["name"] = name
                 affix["type"] = "Bool"

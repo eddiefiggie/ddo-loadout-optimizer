@@ -979,16 +979,20 @@ WIKI_FRACTION_COMPONENTS.update({("Aiming", "Doubleshot"), ("Irksome", "Melee Th
                                 ("Flame Absorbing", "Fire Absorption"), ("Flame Absorbing", "Light Absorption"),
                                 ("Frost Absorbing", "Cold Absorption"), ("Frost Absorbing", "Force Absorption")})
 
-# Deception is already a combined, conditional scoring target keyed to its
-# qualifying to-hit bonus. Preserve that target and disclose its damage curve.
+# The U81 tooltip (rev722515) gives separate Enhancement hit and damage
+# curves for qualifying sneak attacks. Each belongs to its existing target.
 U81_PREFIX_CURVES["Deception hit"] = (7,8,8,8,9,9,9,10,10,10,11,11,11,12,12,12,13)
 U81_DECEPTION_DAMAGE = (11,12,12,13,13,14,14,15,15,16,16,17,17,18,18,19,19)
-DECEPTION_COMPONENT = ("Sneak Attack Attack", "Enhancement", "Deception hit")
+U81_PREFIX_CURVES["Deception damage"] = U81_DECEPTION_DAMAGE
+DECEPTION_COMPONENTS = (
+    ("Sneak Attack Attack", "Enhancement", "Deception hit"),
+    ("Sneak Attack Damage", "Enhancement", "Deception damage"),
+)
 WIKI_DEFENSE_RECIPES.update({
-    "Outlander's": (20, (DECEPTION_COMPONENT, ("Doubleshot", "Enhancement", "Doubleshot"))),
-    "Relentless": (20, (("Damage", "Competence", "Deadly"), DECEPTION_COMPONENT)),
-    "Sabotaging": (20, (("Critical Confirmation", "Enhancement", "Seeker"), DECEPTION_COMPONENT)),
-    "Thieving": (20, (("Attack", "Competence", "Accuracy"), DECEPTION_COMPONENT)),
+    "Outlander's": (20, (*DECEPTION_COMPONENTS, ("Doubleshot", "Enhancement", "Doubleshot"))),
+    "Relentless": (20, (("Damage", "Competence", "Deadly"), *DECEPTION_COMPONENTS)),
+    "Sabotaging": (20, (("Critical Confirmation", "Enhancement", "Seeker"), *DECEPTION_COMPONENTS)),
+    "Thieving": (20, (("Attack", "Competence", "Accuracy"), *DECEPTION_COMPONENTS)),
 })
 WIKI_FRACTION_COMPONENTS.add(("Outlander's", "Doubleshot"))
 for recipe, target in (("Insightful Shatter", "Sunder DC"), ("Insightful Stunning", "Stunning DC"),
@@ -1026,7 +1030,7 @@ WIKI_DEFENSE_RECIPES.update({
     "Ranged Alacrity": (1, (("Ranged Alacrity", "Enhancement", "Alacrity Ranged/Melee"),)),
     "Fletching": (20, (("Doubleshot", "Enhancement", "Doubleshot"), ("Ranged Alacrity", "Enhancement", "Alacrity Ranged/Melee"))),
     "Aware": (20, (("Search", "Competence", "Skill"), ("Spot", "Competence", "Skill"))),
-    "Assassin's": (20, (("Doublestrike", "Enhancement", "Doublestrike"), DECEPTION_COMPONENT)),
+    "Assassin's": (20, (("Doublestrike", "Enhancement", "Doublestrike"), *DECEPTION_COMPONENTS)),
     "Acid Resistant": (20, (("Acid Resistance", "Enhancement", "Resistance"), *WIKI_SAVE_COMPONENTS)),
 })
 for recipe in ("Champion's", "Swift", "Flowing"):
