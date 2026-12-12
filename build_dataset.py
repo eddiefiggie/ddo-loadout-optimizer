@@ -31,7 +31,7 @@ from src import cold_of_night
 from src import qualifying_damage
 from src import avithoul_bluff
 from src import verify as verify_mod
-from src import hunting_horn, skybreaker
+from src import hunting_horn, skybreaker, rahl_bluff, wiki_armor_effects
 from src import acquisition_origins
 from src import colors as colors_mod
 from src import set_parser as set_mod
@@ -941,6 +941,7 @@ def build() -> dict:
     value_corrections_mod.correct_legendary_madness(planner_records)
     value_corrections_mod.correct_legendary_null_blade(planner_records)
     value_corrections_mod.restore_quiver_sneak_damage(planner_records, harvest_meta_mod.load()["records"])
+    rahl_bluff.restore(planner_records, wiki_armor_effects.armor_effect_hosts().get(rahl_bluff.NAME))
     # #227 — wiki-sourced NAME corrections. gear-planner stores some enchantments
     # under a shortened name (`Ki` for the wiki's `Enhanced Ki`). Rename here, before
     # variant expansion and before rankable_affixes, so the corrected name reaches the

@@ -446,7 +446,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1280 also moves Skybreaker’s no-effect inscription to display metadata.
   // #1299 and #1300 offset. #1307 removes one row and #1308 removes three.
   // #1311 adds twenty-five derived damage components; #1312 attributes one Bluff component.
-  assert.strictEqual(total, 46391, "post-normalize pool size");
+  // #1321 adds the printed Bluff component on Rahl's Might.
+  assert.strictEqual(total, 46392, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
