@@ -1696,30 +1696,34 @@ def test_category_first_enhancement_receipts_and_negative_controls():
     restored = next(HM.resolve_structure([shield]))
     assert restored["slot"] == "Offhand"
     assert restored["affixes"][0] == {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+5"}
-    # Exercise the single category-prefix path; layered item receipts restore additional grants.
+    # Production restores the separately sourced qualifying hit before the category prefix.
     name = "Assassin Initiate's Leathers (level 13)"
     sample = next(r for r in owners if r["name"] == name)
     assert sample["affix_carrier_source"].startswith("partial:category:0:0:")
-    assert sample["affixes"] == [{"name": "Deception", "type": "Sneak Attack", "value": "2"}]
+    assert sample["affixes"] == []
+    revision, tail = carriers.armor_effect_affixes(sample)
+    assert revision == 708564
+    assert tail == [{"name": "Deception", "type": "Sneak Attack", "value": "2"}]
+    category_input = dict(sample, affixes=tail)
     evidence = hosts[name]
     typed = json.loads(carriers.SHARD.read_text())["records"][name]
     resolved = next(HM.resolve_structure([sample]))
     assert evidence["item_revision"] == "708564" and evidence["line"] == "+4 Enhancement Bonus"
     assert resolved["affixes"] == [
         {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+4"},
-        *sample["affixes"],
+        *tail,
     ]
     raises = TestCase().assertRaises
     for field, value in (("category_revision", 1), ("item_revision", 1), ("line", "+1 Enhancement Bonus (Tier 1)"),
                          ("item", "another host"), ("path", "/page/Item:Other"), ("ml", 99)):
         with raises(ValueError):
-            carriers.category_first_enhancement(dict(resolved, affixes=sample["affixes"]), typed,
+            carriers.category_first_enhancement(dict(resolved, affixes=tail), typed,
                                                 dict(evidence, **{field: value}))
     for grants in ([*typed["affixes"], typed["affixes"][0]],
                    [*typed["affixes"], ["Universal Spell Power", "Implement", 3]]):
         with raises(ValueError):
-            carriers.category_first_enhancement(sample, dict(typed, affixes=grants), evidence)
-    for patch in ({"affixes": resolved["affixes"]}, {"affixes": sample["affixes"] + sample["affixes"]},
+            carriers.category_first_enhancement(category_input, dict(typed, affixes=grants), evidence)
+    for patch in ({"affixes": resolved["affixes"]}, {"affixes": tail + tail},
                   {"affix_carrier_source": sample["affix_carrier_source"].replace("0:0:", "0:1:")}):
         with raises(ValueError):
             carriers.carrier_affixes(dict(sample, **patch))
