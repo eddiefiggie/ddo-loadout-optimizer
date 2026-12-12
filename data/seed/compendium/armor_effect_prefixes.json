@@ -15024,6 +15024,68 @@
         "Rune Arm Charge Rate: 25%": "+25% Enhancement bonus to the charge rate of this Rune Arm.",
         "Lightning Lore VII": "+17% Equipment bonus to the critical chance of Electricity spells."
       }
+    },
+    "Staff of Arcane Power": {
+      "name": "Staff of Arcane Power",
+      "ml": 12,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Staff_of_Arcane_Power",
+      "revision": 689939,
+      "required_traits": [
+        "Wizard",
+        "Sorcerer",
+        "Bard"
+      ],
+      "umd": 26,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Spell Focus Mastery +3",
+        "Wizardry +129",
+        "Lesser Arcane Augmentation IX",
+        "Good Luck +2",
+        "Staff of Arcane Power: Spell Selection"
+      ],
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Staff of Arcane Power: Spell Selection": "Caster level 12, capacity 25 charges, one recharged per day. Choose Magic Missile, Ray of Enfeeblement, Lightning Bolt, Fireball, Cone of Cold, Hold Monster or Globe of Invulnerability."
+      }
+    },
+    "Staff of Fleshshaping": {
+      "name": "Staff of Fleshshaping",
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Staff_of_Fleshshaping",
+      "revision": 635010,
+      "required_trait": "None",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Devotion +72",
+        "Healing Lore V",
+        "Nullification +72",
+        "Void Lore V"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Healing Lore V": "+15% Equipment critical chance for Positive Energy spells.",
+        "Void Lore V": "+15% Equipment critical chance for Negative Energy and Poison spells."
+      }
     }
   }
 }

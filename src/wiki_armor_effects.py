@@ -192,6 +192,11 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Staff of Arcane Power": {"Staff of Arcane Power: Spell Selection": ("Staff of Arcane Power: Spell Selection clicky", "Bool", 1)},
+    "Staff of Fleshshaping": {
+        "Healing Lore V": ("Healing Lore", "Equipment", "5"),
+        "Void Lore V": ("Negative Lore", "Equipment", "5"),
+    },
     "Spiral, the Voice of the Elements": {"Elemental Spiral": ("Elemental Spiral", "Bool", 1)},
     "St. Mu'Ray's Fire": {
         "Rune Arm Charge Rate: 25%": ("Rune Arm Charge Rate", "Enhancement", "25"),

@@ -76766,11 +76766,6 @@
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Staff of Arcane Power: Spell Selection clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Staff of Arcane Power",
@@ -76778,20 +76773,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:3d99036cf1459f5b6d22ce62f1272d855f76e4d073a623fc50e6f659b2d4f9c1"
+        "affix_carrier_source": "partial:category:item:passive:3d99036cf1459f5b6d22ce62f1272d855f76e4d073a623fc50e6f659b2d4f9c1",
+        "armor_effect_source": "9aa1975488a3a061c12cadfaf7fbda17c3f727ef793d9190eeba3bebf06bd786"
     },
     {
         "affixes": [
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
@@ -76803,7 +76789,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:08569cbf2fe0a2e17fcba1e1a9b70e8cb0f89a33699de36ce76695193aca8fc8",
-        "affix_carrier_source": "partial:lines:b9084b1568305b931cbc045717ef94cbf20d4add06fa9c82a035aad20f0149ca"
+        "affix_carrier_source": "partial:lines:b9084b1568305b931cbc045717ef94cbf20d4add06fa9c82a035aad20f0149ca",
+        "armor_effect_source": "9088f0de0e54cd90b2c351fa70ac974f8175a62a42fbc06893961c59c6d33905"
     },
     {
         "affixes": [],
