@@ -192,6 +192,24 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Shen's Robe": {
+        "Solid Fog": ("Solid Fog clicky", "Bool", 1),
+    },
+    "Shard of Xoriat": {
+        "Summon Xoriat Horror": ("Summon Xoriat Horror clicky", "Bool", 1),
+    },
+    "Shimmering Arrowhead": {
+        "Attack Bonus +2": ("Accuracy", "Competence", "2"),
+    },
+    "Rahl's Might": {
+        "Improved Destruction": ("Improved Destruction", "Bool", 1),
+    },
+    "Shadow Dragonplate Armor": {
+        "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
+    },
+    "Shadow Dragonscale Armor": {
+        "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
+    },
     "Shadow Dragonhide Armor": {
         "Shadow Phase": ("Shadow Phase clicky", "Bool", 1),
     },

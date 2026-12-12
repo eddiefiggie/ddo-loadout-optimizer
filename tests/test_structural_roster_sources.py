@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 468 and owners.keys() == records.keys()
+    assert len(records) == 474 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 865
+    assert count == 871
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3794,6 +3794,19 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Sanctity, the Morninglord's Keep", {"tooltips": {"Cold Iron": "Bypasses all damage reduction."}}),
         ("Scepter of the Fleshweaver", {"revision": 689645}),
         ("Scepter of the Fleshweaver", {"positions": [[0, 0], [1, 1], [5, 2]]}),
+        ("Shen's Robe", {"printed_minimum_level": "1"}),
+        ("Shen's Robe", {"positions": [[1, 0]]}),
+        ("Shen's Robe", {"tooltips": {"Solid Fog": "Caster level 3, seven charges."}}),
+        ("Shard of Xoriat", {"positions": [[0, 0]]}),
+        ("Shard of Xoriat", {"tooltips": {"Summon Xoriat Horror": "Caster level 3, twenty charges."}}),
+        ("Shimmering Arrowhead", {"positions": [[1, 0]]}),
+        ("Shimmering Arrowhead", {"tooltips": {"Attack Bonus +2": "+2 Enhancement bonus to attack rolls."}}),
+        ("Rahl's Might", {"positions": [[4, 0]]}),
+        ("Rahl's Might", {"tooltips": {"Improved Destruction": "On each critical hit, reduce wearer AC by 15."}}),
+        ("Rahl's Might", {"tooltips": {"Hidden threat increase": "15% Enhancement melee threat."}}),
+        ("Shadow Dragonplate Armor", {"positions": [[7, 0]]}),
+        ("Shadow Dragonscale Armor", {"revision": 708437}),
+        ("Shadow Dragonscale Armor", {"tooltips": {"Flawed Shadowscale Armor": "Shadow Guardian is fixed."}}),
         ("Shadow Dragonhide Armor", {"positions": [[7, 0]]}),
         ("Shadow Dragonhide Armor", {"tooltips": {"Shadow Phase": "Caster level 30, one charge per day."}}),
         ("Shadow Dragonhide Armor", {"tooltips": {"Flawed Shadowscale Armor": "All three upgrades are fixed effects."}}),

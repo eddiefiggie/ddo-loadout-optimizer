@@ -14269,6 +14269,173 @@
         "Shadow Phase": "Caster level 30, three charges and three recharged per day.",
         "Flawed Shadowscale Armor": "A further forge pass can improve this armor. Possible upgrades are Shadow Caster, Shadow Disciple or Shadow Killer, with 50 Shadow Dragon Scales and 240 Commendations of Valor."
       }
+    },
+    "Shadow Dragonplate Armor": {
+      "name": "Shadow Dragonplate Armor",
+      "url": "/page/Item:Shadow_Dragonplate_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 708437,
+      "prefix": [
+        "Shadow Phase",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows",
+        "Blue slot",
+        "Flawed Shadowscale Armor"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Phase": "Caster level 30, three charges and three recharged per day. Self-targeted Abjuration: invisibility and movement through monsters as if ethereal for 20 seconds.",
+        "Flawed Shadowscale Armor": "Forge status. Possible upgrades: Shadow Caster, Shadow Disciple, Shadow Killer, Shadow Striker, Shadow Guardian."
+      },
+      "effect_revisions": {
+        "Shadow Phase": 599424,
+        "Flawed Shadowscale Armor": 612687
+      }
+    },
+    "Shadow Dragonscale Armor": {
+      "name": "Shadow Dragonscale Armor",
+      "url": "/page/Item:Shadow_Dragonscale_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708496,
+      "prefix": [
+        "Shadow Phase",
+        "+11 Enhancement Bonus",
+        "Deathblock",
+        "Fortification +130%",
+        "Ghostly",
+        "From The Shadows",
+        "Blue slot",
+        "Flawed Shadowscale Armor"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Phase": "Caster level 30, three charges and three recharged per day. Self-targeted Abjuration: invisibility and movement through monsters as if ethereal for 20 seconds.",
+        "Flawed Shadowscale Armor": "Forge status. Possible upgrades: Shadow Caster, Shadow Disciple, Shadow Killer, Shadow Striker."
+      },
+      "effect_revisions": {
+        "Shadow Phase": 599424,
+        "Flawed Shadowscale Armor": 612687
+      }
+    },
+    "Rahl's Might": {
+      "name": "Rahl's Might",
+      "url": "/page/Item:Rahl%27s_Might",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 678008,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Strength +6",
+        "Improved Destruction",
+        "Deception",
+        "One of the following",
+        "Hidden threat increase"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+        "Strength +6": "+6 Enhancement Strength.",
+        "Improved Destruction": "On hit, apply one stack to the target. Each stack reduces Armor Class by 1 and Fortification by 1% for 20 seconds. Maximum 15 stacks, at most one application per second.",
+        "Deception": "+3 Enhancement Bluff and a small chance of brief darkness on the target.",
+        "One of the following": "One of Axiomatic, Bleed, Force, Impact or Shock.",
+        "Hidden threat increase": "+15% all generated threat. No stacking type printed."
+      },
+      "upgrade_scope": "Separate upgrade block."
+    },
+    "Shard of Xoriat": {
+      "name": "Shard of Xoriat",
+      "url": "/page/Item:Shard_of_Xoriat",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "revision": 634625,
+      "prefix": [
+        "Exceptional Charisma +1",
+        "Summon Xoriat Horror",
+        "Enchantment Focus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Summon Xoriat Horror": "Caster level 20. Three charges, three recharged per day. Item categorized as a Summon Xoriat Horror clicky."
+      }
+    },
+    "Shimmering Arrowhead": {
+      "name": "Shimmering Arrowhead",
+      "url": "/page/Item:Shimmering_Arrowhead",
+      "ml": 18,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "wiki_type": "Jewelry/Trinket",
+      "revision": 634645,
+      "prefix": [
+        "Crippling",
+        "Seeker +4",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence bonus to attack rolls."
+      }
+    },
+    "Shen's Robe": {
+      "name": "Shen's Robe",
+      "url": "/page/Item:Shen%27s_Robe",
+      "ml": 1,
+      "printed_minimum_level": "None",
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "revision": 708615,
+      "prefix": [
+        "Solid Fog",
+        "Hide +15",
+        "Jump +15"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Solid Fog": "Caster level 7. Three charges, three recharged per day. Listed in Solid Fog clicky items.",
+        "Hide +15": "+15 Competence to Hide, passive.",
+        "Jump +15": "+15 Competence to Jump, passive."
+      }
     }
   }
 }
