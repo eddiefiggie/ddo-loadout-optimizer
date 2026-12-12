@@ -14871,6 +14871,60 @@
         "The Falling Star": "On hit, a chance of a blast dealing 90d6 Fire and 30d6 Bludgeoning to enemies caught, with a chance to knock nearby enemies down.",
         "Thrill of the Hunt": "On hit, a small chance to attempt to hold a monster. Even if the hold fails, the monster’s Will saves are reduced by 5."
       }
+    },
+    "Spear of the Mournlands": {
+      "name": "Spear of the Mournlands",
+      "url": "/page/Item:Spear_of_the_Mournlands",
+      "ml": 29,
+      "revision": 690183,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "wiki_type": "Quarterstaff",
+      "damage_type": "Piercing",
+      "proficiency": "Simple",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "If your character's deity is the Lord of Blades",
+        "+15 Enhancement Bonus",
+        "Touch of the Mournlands"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "If your character's deity is the Lord of Blades": "Only the nested Favor of the Lord of Blades makes this a Favored Weapon for followers of that deity.",
+        "Touch of the Mournlands": "Wounds reduce enemy healing and repair amplification. Occasionally Quells enemies on a Vorpal strike."
+      }
+    },
+    "Spider Silk Robe": {
+      "name": "Spider Silk Robe",
+      "url": "/page/Item:Spider_Silk_Robe",
+      "ml": 6,
+      "revision": 708634,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "wiki_type": "Clothing",
+      "race_excluded": "Warforged",
+      "required_feat": "None",
+      "prefix": [
+        "+5 Armor Bonus",
+        "Axeblock II",
+        "Move Silently +5"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Axeblock II": "Passive damage reduction 4 except against Bludgeoning or Piercing weapons.",
+        "Move Silently +5": "+5 Competence bonus to Move Silently."
+      }
     }
   }
 }

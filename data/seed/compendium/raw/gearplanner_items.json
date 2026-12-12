@@ -75861,11 +75861,6 @@
                 "name": "If your character's deity is the Lord of Blades",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Touch of the Mournlands",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Spear of the Mournlands",
@@ -75874,7 +75869,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "4a51d33913be0f3d08b316d0032b9bb1a40287f4ac3f4f56160f64ab1597471a"
+        "occurrence_source": "4a51d33913be0f3d08b316d0032b9bb1a40287f4ac3f4f56160f64ab1597471a",
+        "armor_effect_source": "42cab28c7bdfde973fd40fe44e11f44ffe0cc50e432c2054cb9958492af702bd"
     },
     {
         "affixes": [],
@@ -76476,18 +76472,14 @@
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Move Silently",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Spider Silk Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2e3100b5e8e5952f33589d13a3d2aa5c0f9df9ea8e232205bc5841de78566525"
+        "url_source": "wiki_socket_path:2e3100b5e8e5952f33589d13a3d2aa5c0f9df9ea8e232205bc5841de78566525",
+        "armor_effect_source": "8a1e0567eb4858d3806c185ff4bef549d075a6a430b5e73185f4ae544606604f"
     },
     {
         "affixes": [],

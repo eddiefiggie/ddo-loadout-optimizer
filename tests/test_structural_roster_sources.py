@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 490 and owners.keys() == records.keys()
+    assert len(records) == 492 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 893
+    assert count == 895
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3825,6 +3825,10 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Spear of the Hunter", {"positions": [[2, 0], [1, 1]]}),
         ("Spear of the Hunter", {"tooltips": {"The Falling Star": "Always knocks down the target."}}),
         ("Spear of the Hunter", {"tooltips": {"Thrill of the Hunt": "+5 Will saves for wearer."}}),
+        ("Spear of the Mournlands", {"positions": [[0, 1]]}),
+        ("Spear of the Mournlands", {"tooltips": {"Touch of the Mournlands": "Requires Lord of Blades."}}),
+        ("Spider Silk Robe", {"positions": [[1, 1]]}),
+        ("Spider Silk Robe", {"tooltips": {"Move Silently +5": "+5 Enhancement bonus."}}),
         ("Sly Gloves", {"race_required": "None"}),
         ("Sly Gloves", {"positions": [[0, 0]]}),
         ("Sly Gloves", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),

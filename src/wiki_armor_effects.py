@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Spear of the Mournlands": {"Touch of the Mournlands": ("Touch of the Mournlands", "Bool", 1)},
+    "Spider Silk Robe": {"Move Silently +5": ("Move Silently", "Competence", "5")},
     "Spear of the Hunter": {
         "The Falling Star": ("The Falling Star", "Bool", 1),
         "Thrill of the Hunt": ("Thrill of the Hunt", "Bool", 1),
