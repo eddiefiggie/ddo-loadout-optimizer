@@ -10703,6 +10703,623 @@
         "Perform +15": "+15 Competence to Perform."
       },
       "identity_revision": 628428
+    },
+    "Divinity, the Morninglord's Goal": {
+      "slot": "Weapon",
+      "type": "Bastard Swords",
+      "ml": 28,
+      "name": "Divinity, the Morninglord's Goal",
+      "url": "/page/Item:Divinity,_the_Morninglord%27s_Goal",
+      "revision": 654106,
+      "wiki_type": "Bastard Sword/Slashing",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Holy 6",
+        "Axiomatic 6",
+        "Cold Iron",
+        "Ghostbane 6",
+        "Coruscating 6",
+        "Metalline"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to attack and damage.",
+        "Holy 6": "Each hit deals 6d6 Good; Good-aligned weapon, Evil wielder receives a negative level.",
+        "Axiomatic 6": "Each hit deals 6d6 Law; Law-aligned weapon, Chaotic wielder receives a negative level.",
+        "Cold Iron": "With Good can bypass most demons’ damage reduction.",
+        "Ghostbane 6": "Extra 6d10 Bane versus Undead; passive Ghost Touch bypasses the 50% ethereal miss chance.",
+        "Coruscating 6": "Only if Paladin: each hit deals 6d6 Light.",
+        "Metalline": "Only with 20 Paladin levels: bypasses metal-based DR including Adamantine, Alchemical Silver, Byeshk, Cold Iron and Mithral."
+      },
+      "trait_required": "None",
+      "proficiency": "Exotic"
+    },
+    "Dream Cloak": {
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 11,
+      "name": "Dream Cloak",
+      "url": "/page/Item:Dream_Cloak",
+      "revision": 738707,
+      "wiki_type": "Clothing/Cloak",
+      "race_required": "None",
+      "prefix": [
+        "Deep Slumber",
+        "Enchantment Focus I",
+        "Charisma +5",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Deep Slumber": "Caster level 5; 3 charges, 3 recharged per day.",
+        "Enchantment Focus I": "+1 Equipment DC of Enchantment spells.",
+        "Charisma +5": "+5 Enhancement Charisma."
+      },
+      "identity_revision": 690603
+    },
+    "Crystallized Eternity (level 4)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 4,
+      "name": "Crystallized Eternity (level 4)",
+      "url": "/page/Item:Crystallized_Eternity_(level_4)",
+      "revision": 729864,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Tendon Slice 3",
+        "Electrifying 2",
+        "Freezing 4",
+        "Armor-Piercing +5%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+2 Enhancement Bonus": "+2 Enhancement to weapon attack and damage.",
+        "Tendon Slice 3": "On hit, 6% chance to slow target movement 50% for 3 seconds.",
+        "Electrifying 2": "Each hit deals 2d6 Lightning.",
+        "Freezing 4": "Critical hits deal 4d6 Cold.",
+        "Armor-Piercing +5%": "5% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "accepts_sentience": false,
+      "identity_revision": 722715
+    },
+    "Crystallized Eternity (level 8)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 8,
+      "name": "Crystallized Eternity (level 8)",
+      "url": "/page/Item:Crystallized_Eternity_(level_8)",
+      "revision": 729863,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Tendon Slice 4",
+        "Electrifying 2",
+        "Freezing 6",
+        "Armor-Piercing +8%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+3 Enhancement Bonus": "+3 Enhancement to weapon attack and damage.",
+        "Tendon Slice 4": "On hit, 6% chance to slow target movement 50% for 4 seconds.",
+        "Electrifying 2": "Each hit deals 2d6 Lightning.",
+        "Freezing 6": "Critical hits deal 6d6 Cold.",
+        "Armor-Piercing +8%": "8% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "accepts_sentience": false,
+      "identity_revision": 722716
+    },
+    "Crystallized Eternity (level 12)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 12,
+      "name": "Crystallized Eternity (level 12)",
+      "url": "/page/Item:Crystallized_Eternity_(level_12)",
+      "revision": 729862,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Tendon Slice 5",
+        "Electrifying 3",
+        "Freezing 7",
+        "Armor-Piercing +10%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+4 Enhancement Bonus": "+4 Enhancement to weapon attack and damage.",
+        "Tendon Slice 5": "On hit, 6% chance to slow target movement 50% for 5 seconds.",
+        "Electrifying 3": "Each hit deals 3d6 Lightning.",
+        "Freezing 7": "Critical hits deal 7d6 Cold.",
+        "Armor-Piercing +10%": "10% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "identity_revision": 722717
+    },
+    "Crystallized Eternity (level 16)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 16,
+      "name": "Crystallized Eternity (level 16)",
+      "url": "/page/Item:Crystallized_Eternity_(level_16)",
+      "revision": 729861,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Tendon Slice 6",
+        "Electrifying 4",
+        "Freezing 9",
+        "Armor-Piercing +12%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+        "Tendon Slice 6": "On hit, 6% chance to slow target movement 50% for 6 seconds.",
+        "Electrifying 4": "Each hit deals 4d6 Lightning.",
+        "Freezing 9": "Critical hits deal 9d6 Cold.",
+        "Armor-Piercing +12%": "12% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "identity_revision": 722718
+    },
+    "Crystallized Eternity (level 20)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 20,
+      "name": "Crystallized Eternity (level 20)",
+      "url": "/page/Item:Crystallized_Eternity_(level_20)",
+      "revision": 729860,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Tendon Slice 8",
+        "Electrifying 4",
+        "Freezing 10",
+        "Armor-Piercing +15%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+6 Enhancement Bonus": "+6 Enhancement to weapon attack and damage.",
+        "Tendon Slice 8": "On hit, 6% chance to slow target movement 50% for 8 seconds.",
+        "Electrifying 4": "Each hit deals 4d6 Lightning.",
+        "Freezing 10": "Critical hits deal 10d6 Cold.",
+        "Armor-Piercing +15%": "15% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "identity_revision": 722719
+    },
+    "Crystallized Eternity (level 24)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 24,
+      "name": "Crystallized Eternity (level 24)",
+      "url": "/page/Item:Crystallized_Eternity_(level_24)",
+      "revision": 729859,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Tendon Slice 9",
+        "Electrifying 5",
+        "Freezing 12",
+        "Armor-Piercing +17%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+7 Enhancement Bonus": "+7 Enhancement to weapon attack and damage.",
+        "Tendon Slice 9": "On hit, 6% chance to slow target movement 50% for 9 seconds.",
+        "Electrifying 5": "Each hit deals 5d6 Lightning.",
+        "Freezing 12": "Critical hits deal 12d6 Cold.",
+        "Armor-Piercing +17%": "17% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "identity_revision": 722720
+    },
+    "Crystallized Eternity (level 28)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 28,
+      "name": "Crystallized Eternity (level 28)",
+      "url": "/page/Item:Crystallized_Eternity_(level_28)",
+      "revision": 729858,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Tendon Slice 10",
+        "Electrifying 6",
+        "Freezing 13",
+        "Armor-Piercing +20%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+12 Enhancement Bonus": "+12 Enhancement to weapon attack and damage.",
+        "Tendon Slice 10": "On hit, 6% chance to slow target movement 50% for 10 seconds.",
+        "Electrifying 6": "Each hit deals 6d6 Lightning.",
+        "Freezing 13": "Critical hits deal 13d6 Cold.",
+        "Armor-Piercing +20%": "20% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "accepts_sentience": true,
+      "identity_revision": 722721
+    },
+    "Crystallized Eternity (level 32)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 32,
+      "name": "Crystallized Eternity (level 32)",
+      "url": "/page/Item:Crystallized_Eternity_(level_32)",
+      "revision": 729857,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Tendon Slice 11",
+        "Electrifying 6",
+        "Freezing 15",
+        "Armor-Piercing +22%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Tendon Slice 11": "On hit, 6% chance to slow target movement 50% for 11 seconds.",
+        "Electrifying 6": "Each hit deals 6d6 Lightning.",
+        "Freezing 15": "Critical hits deal 15d6 Cold.",
+        "Armor-Piercing +22%": "22% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "accepts_sentience": true,
+      "identity_revision": 722722
+    },
+    "Crystallized Eternity (level 36)": {
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "ml": 36,
+      "name": "Crystallized Eternity (level 36)",
+      "url": "/page/Item:Crystallized_Eternity_(level_36)",
+      "revision": 729856,
+      "wiki_type": "Great Club/Bludgeoning",
+      "race_required": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Tendon Slice 12",
+        "Electrifying 7",
+        "Freezing 16",
+        "Armor-Piercing +24%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+15 Enhancement Bonus": "+15 Enhancement to weapon attack and damage.",
+        "Tendon Slice 12": "On hit, 6% chance to slow target movement 50% for 12 seconds.",
+        "Electrifying 7": "Each hit deals 7d6 Lightning.",
+        "Freezing 16": "Critical hits deal 16d6 Cold.",
+        "Armor-Piercing +24%": "24% Enhancement Fortification Bypass."
+      },
+      "proficiency": "Martial",
+      "trait_required": "None",
+      "accepts_sentience": true,
+      "identity_revision": 722723
+    },
+    "Docent of Shadow (level 8)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 8,
+      "name": "Docent of Shadow (level 8)",
+      "url": "/page/Item:Docent_of_Shadow_(level_8)",
+      "revision": 722709,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nightshield",
+        "Nullification +54",
+        "Void Lore III",
+        "False Life"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 8, 1 charges/day.",
+        "Nullification +54": "+54 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore III": "13% Equipment critical chance for Negative Energy and Poison spells.",
+        "False Life": "+10 maximum HP. No stacking type printed."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 12,
+        "Mithral": 5,
+        "Composite": 1
+      }
+    },
+    "Docent of Shadow (level 12)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 12,
+      "name": "Docent of Shadow (level 12)",
+      "url": "/page/Item:Docent_of_Shadow_(level_12)",
+      "revision": 730310,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nightshield",
+        "Nullification +66",
+        "Void Lore IV",
+        "Improved False Life",
+        "Necromancy Focus I"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 8, 2 charges/day.",
+        "Nullification +66": "+66 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore IV": "14% Equipment critical chance for Negative Energy and Poison spells.",
+        "Improved False Life": "+20 maximum HP. No stacking type printed.",
+        "Necromancy Focus I": "+1 Equipment to Necromancy spell DCs."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 16,
+        "Mithral": 7,
+        "Composite": 2
+      },
+      "identity_revision": 722710
+    },
+    "Docent of Shadow (level 4)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 4,
+      "name": "Docent of Shadow (level 4)",
+      "url": "/page/Item:Docent_of_Shadow_(level_4)",
+      "revision": 722708,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nullification +42",
+        "Void Lore II",
+        "Lesser False Life"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nullification +42": "+42 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore II": "12% Equipment critical chance to Negative Energy and Poison spells.",
+        "Lesser False Life": "+5 maximum health; no stacking type printed."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 8,
+        "Mithral": 4,
+        "Composite": 0
+      }
+    },
+    "Docent of Shadow (level 16)": {
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 16,
+      "name": "Docent of Shadow (level 16)",
+      "url": "/page/Item:Docent_of_Shadow_(level_16)",
+      "revision": 722711,
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "prefix": [
+        "Nightshield",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Nightshield": "Caster level 14, three charges per day.",
+        "Nullification +78": "+78 Equipment to Negative (Necrotic) and Poison Spell Power.",
+        "Void Lore V": "15% Equipment critical chance to Negative Energy and Poison spells.",
+        "Greater False Life": "+30 maximum health; no stacking type printed.",
+        "Necromancy Focus I": "+1 Equipment DC of Necromancy spells."
+      },
+      "feat_required": "None",
+      "body_armor_bonus": {
+        "Adamantine": 16,
+        "Mithral": 7,
+        "Composite": 2
+      }
     }
   }
 }

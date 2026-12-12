@@ -12532,220 +12532,85 @@
         "affix_carrier_source": "numeric:e0f02c1b093e7d2a6d50b76fc440cc1c26ffd3f40fef2925f8f124f1b9f09b2b"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:2d8b2296d1a7ddd6203b0b52e213b2174196bf62b697b2b032c91b07d54b798a"
+        "affix_carrier_source": "partial:category:0:0:2d8b2296d1a7ddd6203b0b52e213b2174196bf62b697b2b032c91b07d54b798a",
+        "armor_effect_source": "71ab69b3bd7e0c225e17cff8271f972a83fe6dcf30d6365c6b77007c9107ae8b"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:645f7f5ece4d27d720e4986d1c7e7f58f1e1d503cafbe9c5b9d087a285ccfecb"
+        "affix_carrier_source": "partial:category:0:0:645f7f5ece4d27d720e4986d1c7e7f58f1e1d503cafbe9c5b9d087a285ccfecb",
+        "armor_effect_source": "e9333635a434dfce994c2718de33d604f619eb6acb58f74b8e1071aeffa9a71c"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "8"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:a2a64d604614407eaf4fb20a97babff5a5f35ee5b5244807761313f89b3aa887"
+        "affix_carrier_source": "partial:category:0:0:a2a64d604614407eaf4fb20a97babff5a5f35ee5b5244807761313f89b3aa887",
+        "armor_effect_source": "3d566e36413ea764230f3b86252ba785ab400224a5ff6037f58a2f6b784a1718"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "9"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:0d3c6c70deeee13837f7007f81ca81b4c17aedcd530ed205f8ee5092f46f1946"
+        "affix_carrier_source": "partial:category:0:0:0d3c6c70deeee13837f7007f81ca81b4c17aedcd530ed205f8ee5092f46f1946",
+        "armor_effect_source": "5f5cb2405fa0b09bc73978cc73b1035700d208045df2f95efc3769319b127ee1"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "10"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:732b0a64798373dc4148a9840fdd2574f66709680f975eea2aacdf20e89aba83"
+        "affix_carrier_source": "partial:category:0:0:732b0a64798373dc4148a9840fdd2574f66709680f975eea2aacdf20e89aba83",
+        "armor_effect_source": "54aea4373c07d60a1479b80466b2a8a690ce7597d217f7b867d094aa350dd824"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "11"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:40e1b3b4a2cae1ce40ea6de3c10de3c3af5f4d1cf098c2835908e885961ce778"
+        "affix_carrier_source": "partial:category:0:0:40e1b3b4a2cae1ce40ea6de3c10de3c3af5f4d1cf098c2835908e885961ce778",
+        "armor_effect_source": "a5d7ed9579dae5f8d88e8b859557a29776fd6dc6084439a70d8c96b487dcc381"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "12"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:98d8b54564e7eeb8be580c3ece96900703f5a6db9b9f15eb3faebe179ee2c8ad"
+        "affix_carrier_source": "partial:category:0:0:98d8b54564e7eeb8be580c3ece96900703f5a6db9b9f15eb3faebe179ee2c8ad",
+        "armor_effect_source": "c8d6710a586287123a745613884b15676ff18afe1b41e808885431ca985d0de6"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:3dfca97c84bfa46d96be5f045d951611a44ed949ae44ca8cd16cb7930d69bbb6"
+        "affix_carrier_source": "partial:category:0:0:3dfca97c84bfa46d96be5f045d951611a44ed949ae44ca8cd16cb7930d69bbb6",
+        "armor_effect_source": "fb67eafbc8bd45a12a36a6359e43d4fc17bd21edeb28039aea385680c7fe9cd5"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystallized Eternity (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:65d8d7eb694e0bc96bba2d6c96dd739fa5790d66e9273777b587385ec2ce7807"
+        "affix_carrier_source": "partial:category:0:0:65d8d7eb694e0bc96bba2d6c96dd739fa5790d66e9273777b587385ec2ce7807",
+        "armor_effect_source": "4260cb529fd5ecc36ec2a67753fe8557018f24a09bf7903002f092a84377c5da"
     },
     {
         "affixes": [
@@ -15675,45 +15540,15 @@
         "affix_carrier_source": "numeric:b400a6a35a0d5c30a83caed83d3bd13e91becb656e5a64ce4322f9891bd6bc43"
     },
     {
-        "affixes": [
-            {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Axiomatic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Divinity, the Morninglord's Goal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:722f02a40e9eb1924a8c412c66b0036ef65446987f562faab923d6458d7acaec",
-        "affix_carrier_source": "partial:item:first:71d07a783f9eac68f4b681fcb4c8db1e751a85998bd656b0a66aaa5e5c5381bc"
+        "affix_carrier_source": "partial:item:first:71d07a783f9eac68f4b681fcb4c8db1e751a85998bd656b0a66aaa5e5c5381bc",
+        "armor_effect_source": "1757843aad1934d1ed2dea6b2c3924d2c8f9925e6a0530cd1afe27c814de1e0e"
     },
     {
         "affixes": [],
@@ -15812,38 +15647,19 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "4"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Docent of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3e3a64bee342f174ffd5984c49108efbc199a0aa507d97718e67c131ff91e45f"
+        "url_source": "wiki_receipt_path:3e3a64bee342f174ffd5984c49108efbc199a0aa507d97718e67c131ff91e45f",
+        "armor_effect_source": "c54ac8ff2512af2ea024b02c4398f14651f6dada0240b3f095f414f9c8fc618b"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -15854,15 +15670,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f"
+        "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f",
+        "armor_effect_source": "298aaa1167c71f638038c0a24eaf627d0099dbeeac760098cdff39ff3c4cfcba"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "2"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -15873,20 +15685,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c",
-        "affix_carrier_source": "partial:item:passive:22d81d207dfb975e79feb824840aa32c5f67b0d1a448bdda3e4e60ccda94d36c"
+        "affix_carrier_source": "partial:item:passive:22d81d207dfb975e79feb824840aa32c5f67b0d1a448bdda3e4e60ccda94d36c",
+        "armor_effect_source": "b49e50f978e1a7fcce626e1fb636153d0271f75c562b042eaa6f8953b7ca8f5d"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "54"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "3"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -15896,7 +15699,8 @@
         "name": "Docent of Shadow (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "f2538d43abc648cf476cf504b9fada639043a1672702282b2b156a404eee5cfd"
     },
     {
         "affixes": [],
@@ -16773,29 +16577,14 @@
         "affix_carrier_source": "numeric:9c6ecae9f8f736a1c921cfa06170c4c532b25e6a310e82edba09248e90d384a2"
     },
     {
-        "affixes": [
-            {
-                "name": "Deep Slumber clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Dream Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:acaf49a55537c4cab8744395297d225a90c44f787f2cd534eb6e62657b51c8e3"
+        "url_source": "wiki_socket_path:acaf49a55537c4cab8744395297d225a90c44f787f2cd534eb6e62657b51c8e3",
+        "armor_effect_source": "e362df3489fcadcdcf9cd5c2fa6db89adcbb2cf41ed37e8a801a09d71fa116ea"
     },
     {
         "affixes": [],
