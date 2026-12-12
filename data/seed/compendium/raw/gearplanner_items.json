@@ -74212,18 +74212,7 @@
         "affix_carrier_source": "numeric:caa00fb34400522e0a26d8a828c7f2cd9424b4fec575de3663f4f495b1c88d0c"
     },
     {
-        "affixes": [
-            {
-                "name": "Ranged Power",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Melee Power",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Sightless",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74231,7 +74220,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "9b48f7e0ecaa421252ab7767353b3700338c691bee7521b2ad82c2c7fba62ace"
+        "occurrence_source": "9b48f7e0ecaa421252ab7767353b3700338c691bee7521b2ad82c2c7fba62ace",
+        "armor_effect_source": "00b6ff4fbf568e162f8e450dc6a8551d9df169571374e280e5a95a80f0762f35"
     },
     {
         "affixes": [],
@@ -74335,24 +74325,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Melf's Acid Arrow clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            }
-        ],
+        "affixes": [],
         "name": "Signet of Caustic Persuasion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f42360fbdce1a150cfd5805b74537d6d3d912c9da45e81f53de3c6d6ab2dc680"
+        "url_source": "wiki_receipt_path:f42360fbdce1a150cfd5805b74537d6d3d912c9da45e81f53de3c6d6ab2dc680",
+        "armor_effect_source": "0e97567d83277c2d121936f8365968c53f2aee677d30919b170341f55b709c9b"
     },
     {
         "affixes": [],

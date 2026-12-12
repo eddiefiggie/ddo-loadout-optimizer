@@ -192,6 +192,14 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Sightless": {
+        "Ranged Power +6": ("Ranged Power", "Enhancement", "6"),
+        "Melee Power +6": ("Melee Power", "Enhancement", "6"),
+    },
+    "Signet of Caustic Persuasion": {
+        "Melf's Acid Arrow": ("Melf's Acid Arrow clicky", "Bool", 1),
+        "Corrosion +66": ("Acid Spell Power", "Equipment", "66"),
+    },
     "Shield of Morning (level 17)": {
         "Shield of Lesser Sunburst": ("Shield of Lesser Sunburst", "Bool", 1),
     },
@@ -1060,6 +1068,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Signet of Caustic Persuasion": (634755, 731233),
     "Scepter of the Fleshweaver": (689645, 731240),
     "Ruby Encrusted Gauntlets": (634396, 738683),
     "Ring of the High Priest": (634296, 731235),

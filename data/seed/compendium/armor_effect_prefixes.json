@@ -14484,6 +14484,63 @@
         "Shield of Greater Sunburst": "Occasional nova blinds the struck enemy and deals Light damage to that enemy and nearby foes.",
         "Solar Guard VI": "When hit in melee, deals 6–24 Light damage to the attacker."
       }
+    },
+    "Sightless": {
+      "name": "Sightless",
+      "url": "/page/Item:Sightless",
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "wiki_type": "Clothing/Helm",
+      "revision": 634745,
+      "prefix": [
+        "True Seeing",
+        "Lifesealed",
+        "Ranged Power +6",
+        "Melee Power +6"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Ranged Power +6": "+6 Enhancement bonus to Ranged Power.",
+        "Melee Power +6": "+6 Enhancement bonus to Melee Power."
+      }
+    },
+    "Signet of Caustic Persuasion": {
+      "name": "Signet of Caustic Persuasion",
+      "url": "/page/Item:Signet_of_Caustic_Persuasion",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 731233,
+      "prefix": [
+        "Melf's Acid Arrow",
+        "Corrosion +66"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Melf's Acid Arrow": "Caster level 3. Three charges, three recharged per day. Categorized as a clicky.",
+        "Corrosion +66": "Passive +66 Equipment bonus to Acid Spell Power."
+      },
+      "identity_revision": 634755
     }
   }
 }
