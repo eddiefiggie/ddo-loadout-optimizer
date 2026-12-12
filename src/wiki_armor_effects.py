@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Spite, the Fractured Shards": {
+        "Sovereign Disruption": ("Sovereign Disruption", "Bool", 1),
+        "Hemorrhaging": ("Hemorrhaging", "Bool", 1),
+    },
     "Spear of the Mournlands": {"Touch of the Mournlands": ("Touch of the Mournlands", "Bool", 1)},
     "Spider Silk Robe": {"Move Silently +5": ("Move Silently", "Competence", "5")},
     "Spear of the Hunter": {

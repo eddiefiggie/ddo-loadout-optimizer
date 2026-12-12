@@ -76659,18 +76659,7 @@
         "affix_carrier_source": "partial:item:passive:4d8338d231eca0e59c066dfe66d54a260d3c8706c5aa488ca166e1bf64015032"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spite, the Fractured Shards",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -76678,7 +76667,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:e78db3898d6b0acc6948f007a535f35d8168844f70bc987c54ec238a02efc49f",
-        "occurrence_source": "c58cf01b3e8942363a5de9abdece4e253b989725ae922d82e5052c8e300c46f7"
+        "occurrence_source": "c58cf01b3e8942363a5de9abdece4e253b989725ae922d82e5052c8e300c46f7",
+        "armor_effect_source": "0b2e4114de4dbae21f574432abc332b04fd6965d80674fc31907ef01a82e8cb8"
     },
     {
         "affixes": [],

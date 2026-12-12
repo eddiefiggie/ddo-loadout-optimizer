@@ -14925,6 +14925,40 @@
         "Axeblock II": "Passive damage reduction 4 except against Bludgeoning or Piercing weapons.",
         "Move Silently +5": "+5 Competence bonus to Move Silently."
       }
+    },
+    "Spite, the Fractured Shards": {
+      "name": "Spite, the Fractured Shards",
+      "url": "/page/Item:Spite,_the_Fractured_Shards",
+      "ml": 28,
+      "revision": 668738,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "wiki_type": "Shuriken",
+      "damage_type": "Thrown",
+      "race": "None",
+      "required_trait": "None",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Glass Shards",
+        "Keen",
+        "Sovereign Disruption",
+        "Hemorrhaging",
+        "Returning"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Sovereign Disruption": "On hit deals 4d6 Bane damage to Undead. A Vorpal strike slays Undead below 3000 HP; above 3000 HP they take 300 damage.",
+        "Hemorrhaging": "Deals an extra 2d8 damage to targets vulnerable to bleeding."
+      }
     }
   }
 }

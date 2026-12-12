@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 492 and owners.keys() == records.keys()
+    assert len(records) == 493 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 895
+    assert count == 897
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3829,6 +3829,10 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Spear of the Mournlands", {"tooltips": {"Touch of the Mournlands": "Requires Lord of Blades."}}),
         ("Spider Silk Robe", {"positions": [[1, 1]]}),
         ("Spider Silk Robe", {"tooltips": {"Move Silently +5": "+5 Enhancement bonus."}}),
+        ("Spite, the Fractured Shards", {"revision": 634916}),
+        ("Spite, the Fractured Shards", {"positions": [[2, 0], [1, 1]]}),
+        ("Spite, the Fractured Shards", {"tooltips": {"Sovereign Disruption": "Instantly slays Undead at exactly 3000 HP."}}),
+        ("Spite, the Fractured Shards", {"tooltips": {"Hemorrhaging": "Only triggers on critical hits."}}),
         ("Sly Gloves", {"race_required": "None"}),
         ("Sly Gloves", {"positions": [[0, 0]]}),
         ("Sly Gloves", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),
