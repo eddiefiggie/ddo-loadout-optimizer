@@ -4,7 +4,9 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12112026.1 sources 43 fixed placements across 15 items, including Crystallized Eternity and Docent of Shadow variants. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+Build 12112026.1 sources 163 fixed placements and includes eleven scoped corrections to item scoring, equipped-hand effects, and Essence crafting. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
+Build 12102026.5 sources 43 fixed placements across 15 items, including Crystallized Eternity and Docent of Shadow variants. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12102026.2 ties 26 fixed item effects to revision-pinned DDO Wiki receipts for starter equipment, Infested armor, the Amulet of the Brute and two Cloaks of Night. [#911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
