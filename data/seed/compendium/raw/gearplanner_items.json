@@ -84627,18 +84627,13 @@
         "url_source": "wiki_receipt_path:dcc9e8d4c3b0fe1bc43727ee5d8c9f8feddc3e5be9ec8b76d01770691af47f12"
     },
     {
-        "affixes": [
-            {
-                "name": "Sleep clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vial of Slumberdust",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:39bb4a08ce25bb618dc1c472b614913a89949cc42c2fb379705a22396f5e5b94"
+        "url_source": "wiki_receipt_path:39bb4a08ce25bb618dc1c472b614913a89949cc42c2fb379705a22396f5e5b94",
+        "armor_effect_source": "1c03ca4f324c07c48e923a030dee6a71c90b571e146d70b39a7df8c86f9de2df"
     },
     {
         "affixes": [],
@@ -84668,20 +84663,15 @@
         "eye_prefix_source": "16de9f28447a24048dd125e5b6a5b0e523465c7ff2a3d351305afc220ac39fee"
     },
     {
-        "affixes": [
-            {
-                "name": "Power Drain clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vile Blasphemy",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
         "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:activated:2c8e67a12da26fc20e8fbd39d8c8d6f5eefcf8e2134739a053e543c4526af224"
+        "affix_carrier_source": "partial:item:activated:2c8e67a12da26fc20e8fbd39d8c8d6f5eefcf8e2134739a053e543c4526af224",
+        "armor_effect_source": "a572fdbeb190a2832cc74e5023dce37a1b32f787a29ec02bc63092cd8a384950"
     },
     {
         "affixes": [

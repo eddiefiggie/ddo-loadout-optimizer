@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Vile Blasphemy": {"Power Drain — 1 Charges": ("Power Drain clicky", "Bool", 1)},
+    "Vial of Slumberdust": {"Sleep — 3 Charges": ("Sleep clicky", "Bool", 1)},
     "Vestments of Light": {"Cure Light Wounds — 3 Charges": ("Cure Light Wounds clicky", "Bool", 1)},
     "Undying Gaze": {"Fear — 1 Charges": ("Fear clicky", "Bool", 1)},
     "Twisted Talisman": {"Blood Sacrifice — 3 Charges (Recharged/Day:1)": ("Blood Sacrifice clicky", "Bool", 1)},
@@ -1219,6 +1221,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Vile Blasphemy": (635720, 739969),
     "Tourney Armor": (635576, 740931),
     "Thorn Blade (level 30)": (707100, 739681),
     "Thorn Blade (level 20)": (707098, 739686),
