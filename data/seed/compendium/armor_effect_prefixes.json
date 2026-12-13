@@ -17716,6 +17716,44 @@
       },
       "shield_bonus": 15,
       "shield_stat_damage_reduction": 14
+    },
+    "Weathered Targe": {
+      "name": "Weathered Targe",
+      "url": "/page/Item:Weathered_Targe",
+      "ml": 10,
+      "revision": 635789,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Whirling Ozann's rare chest in the Sands of Menechtarun undead area or Masei Mkembe for 625 Antique Bronze Tokens",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Densewood"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Densewood": "Hardy wood used for shields, heavier than normal wood and with higher hardness. No amount printed."
+      },
+      "printed_material": "Darkwood",
+      "shield_sheet": {
+        "shield_bonus": 8,
+        "damage_reduction": 8,
+        "arcane_spell_failure_percent": 5,
+        "hardness": 21,
+        "weight_lb": 5,
+        "durability": 145
+      }
     }
   }
 }

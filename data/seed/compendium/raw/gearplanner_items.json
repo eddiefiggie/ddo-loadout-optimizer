@@ -85303,19 +85303,14 @@
         "affix_carrier_source": "numeric:502550aa9bb891a813c61e93fc81a97e4e9860718b8aacb74ac7a2ce37971b93"
     },
     {
-        "affixes": [
-            {
-                "name": "Densewood",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Weathered Targe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:b73e749333a11ab4d5ea84c7149f90b9ffa24765385a119d9ba90157b09ac762"
+        "affix_carrier_source": "partial:category:item:passive:b73e749333a11ab4d5ea84c7149f90b9ffa24765385a119d9ba90157b09ac762",
+        "armor_effect_source": "fe65a77bb77944c97159a487bf49c6729f6b1ac38d48f53a84fbfa658fdf239e"
     },
     {
         "affixes": [
