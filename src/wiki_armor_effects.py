@@ -192,6 +192,41 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Trapsmith's Crossbow (level 16)": {"Poison V": ("Poison", "Bool", 1)},
+    "Trapsmith's Crossbow (level 25)": {"Poison VII": ("Poison", "Bool", 1)},
+    "Trapsmith's Crossbow (level 14)": {"Poison IV": ("Poison", "Bool", 1)},
+    "Trapsmith's Crossbow (level 15)": {"Poison V": ("Poison", "Bool", 1)},
+    "Tower Shield of the Fallen Age": {'Rough Hide +7': ('Armor Class', 'Primal Natural', '7'), 'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    "Tower Shield of the Golden Age": {'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    "Tourney Armor": {"DR 5/Adamantine": ("DR", "Adamantine", "5")},
+    "Topaz of the Twelve": {"Heal — 1 Charges": ("Heal clicky", "Bool", 1)},
+    "Totemic Staff of Splinterskull": {"Summon Monster III — 3 Charges": ("Summon Monster III clicky", "Bool", 1)},
+    "Token of the Proven": {"Feather Fall — 3 Charges": ("Feather Fall clicky", "Bool", 1)},
+    "Thunderstorm Crescent (level 17)": {"Voltaic": ("Voltaic", "Bool", 1)},
+    "Thunderstorm Crescent (level 22)": {"Voltaic": ("Voltaic", "Bool", 1)},
+    "Thorn Blade (level 30)": {
+        "Critical Wounding 3": ("Critical Wounding", "Bool", 1),
+        "Legendary Cursespewing": ("Legendary Cursespewing", "Bool", 1),
+    },
+    "Thorn Boots": {"Rough Hide +3": ("Armor Class", "Primal Natural", "3")},
+    "Thorn Blade (level 20)": {
+        "Critical Wounding 2": ("Critical Wounding", "Bool", 1),
+    },
+    "Thorn Blade (level 25)": {
+        "Critical Wounding 3": ("Critical Wounding", "Bool", 1),
+        "Cursespewing": ("Cursespewing", "Bool", 1),
+    },
+    "Thorn Blade (level 10)": {
+        "Critical Wounding 2": ("Critical Wounding", "Bool", 1),
+    },
+    "Thorn Blade (level 15)": {
+        "Critical Wounding 2": ("Critical Wounding", "Bool", 1),
+        "Cursespewing": ("Cursespewing", "Bool", 1),
+    },
+    "The Unbreakable Divinity": {"Temperance of Spirit": ("Temperance of Spirit", "Bool", 1)},
+    "The Unspeakable Power": {"Legendary Ash": ("Legendary Ash", "Bool", 1)},
+    "The Volley's Aria": {"Shadow Striker": ("Shadow Striker", "Bool", 1)},
+    "The Wide Open Sky": {"Soul Tear": ("Soul Tear", "Bool", 1)},
     "The Turmoil Within (level 25)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Turmoil Within (level 23)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Turmoil Within (level 24)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
@@ -1177,6 +1212,12 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Tourney Armor": (635576, 740931),
+    "Thorn Blade (level 30)": (707100, 739681),
+    "Thorn Blade (level 20)": (707098, 739686),
+    "Thorn Blade (level 25)": (707099, 739687),
+    "Thorn Blade (level 10)": (707096, 739684),
+    "Thorn Blade (level 15)": (707097, 739685),
     "Sinister Handaxe": (671282, 724198),
     "Signet of Caustic Persuasion": (634755, 731233),
     "Scepter of the Fleshweaver": (689645, 731240),

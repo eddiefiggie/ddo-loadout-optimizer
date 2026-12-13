@@ -16613,6 +16613,616 @@
       "binding": "Bound to Character on Equip",
       "acquisition": "Return to Gianthold Tor Black Dragon chest, Epic Elite",
       "required_feat": "Artificer Rune Arm Use"
+    },
+    "The Unbreakable Divinity": {
+      "name": "The Unbreakable Divinity",
+      "url": "/page/Item:The_Unbreakable_Divinity",
+      "revision": 715900,
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "prefix": [
+        "Extra Smites 3",
+        "Temperance of Spirit"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Temperance of Spirit": "+1 Quality Physical Resistance Rating per Religious Lore feat the wearer has."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Unspeakable Power": {
+      "name": "The Unspeakable Power",
+      "url": "/page/Item:The_Unspeakable_Power",
+      "revision": 714110,
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "prefix": [
+        "+16 Orb Bonus",
+        "Necromancy Focus +14",
+        "Insightful Nullification +84",
+        "Legendary Ash"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Ash": "Attacks and offensive spells have a chance to reduce the target’s Magical Resistance Rating and Universal Spell Power."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Volley's Aria": {
+      "name": "The Volley's Aria",
+      "url": "/page/Item:The_Volley%27s_Aria",
+      "revision": 715899,
+      "ml": 35,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "prefix": [
+        "Shadow Striker"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Striker": "Passively grants +3% Profane Doublestrike and Doubleshot, +15% Enhancement melee attack speed and +20% Enhancement ranged attack speed."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Wide Open Sky": {
+      "name": "The Wide Open Sky",
+      "url": "/page/Item:The_Wide_Open_Sky",
+      "revision": 667680,
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Soul Tear"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Soul Tear": "Reduces foes’ Physical Resistance Rating and Healing Amplification."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Project Nemesis warded chest"
+    },
+    "Thorn Blade (level 10)": {
+      "name": "Thorn Blade (level 10)",
+      "url": "/page/Item:Thorn_Blade_(level_10)",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707096,
+      "revision": 739684,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 3",
+        "Poison Blast 3",
+        "Critical Wounding 2"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 2": "On each critical hit the enemy takes 2 Constitution damage."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 15)": {
+      "name": "Thorn Blade (level 15)",
+      "url": "/page/Item:Thorn_Blade_(level_15)",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707097,
+      "revision": 739685,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 4",
+        "Poison Blast 4",
+        "Critical Wounding 2",
+        "Cursespewing"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 2": "On each critical hit the enemy takes 2 Constitution damage.",
+        "Cursespewing": "On a vorpal hit the enemy takes a −4 Morale penalty to attack rolls, saving throws and skill checks, plus 1–6 damage every 2 seconds for 12 seconds. Additional vorpal strikes while active extend the curse by 12 seconds."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 20)": {
+      "name": "Thorn Blade (level 20)",
+      "url": "/page/Item:Thorn_Blade_(level_20)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707098,
+      "revision": 739686,
+      "prefix": [
+        "+8 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 4",
+        "Poison Blast 4",
+        "Critical Wounding 2"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 2": "On each critical hit the enemy takes 2 Constitution damage."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 25)": {
+      "name": "Thorn Blade (level 25)",
+      "url": "/page/Item:Thorn_Blade_(level_25)",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707099,
+      "revision": 739687,
+      "prefix": [
+        "+10 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 5",
+        "Poison Blast 5",
+        "Critical Wounding 3",
+        "Cursespewing"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 3": "On each critical hit the enemy takes 3 Constitution damage.",
+        "Cursespewing": "On a vorpal hit the enemy takes a −4 Morale penalty to attack rolls, saving throws and skill checks, plus 1–6 damage every 2 seconds for 12 seconds. Additional vorpal strikes while active extend the curse by 12 seconds."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 30)": {
+      "name": "Thorn Blade (level 30)",
+      "url": "/page/Item:Thorn_Blade_(level_30)",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707100,
+      "revision": 739681,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 6",
+        "Poison Blast 6",
+        "Critical Wounding 3",
+        "Legendary Cursespewing"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 3": "On each critical hit the enemy takes 3 Constitution damage.",
+        "Legendary Cursespewing": "On a vorpal hit the enemy takes a −4 Morale penalty to attack rolls, saves and skill checks, plus 6d6+6 (12–42) damage every 2 seconds for 12 seconds. Additional vorpal strikes during the effect extend its duration by 12 seconds."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Boots": {
+      "name": "Thorn Boots",
+      "url": "/page/Item:Thorn_Boots",
+      "ml": 5,
+      "slot": "Boots",
+      "type": "Feet items",
+      "revision": 635466,
+      "prefix": [
+        "Bloody Thorns",
+        "Wisdom +4",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +3": "+3 Primal bonus to natural armor."
+      },
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Witch Hunt end chest"
+    },
+    "Thunderstorm Crescent (level 17)": {
+      "name": "Thunderstorm Crescent (level 17)",
+      "url": "/page/Item:Thunderstorm_Crescent_(level_17)",
+      "ml": 17,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "revision": 672977,
+      "proficiency": "Simple",
+      "weapon_class": "Slashing",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Outbreak optional chest",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Voltaic"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Voltaic": "This weapon deals an extra 2d6 (2–12) Electricity damage on a successful hit."
+      }
+    },
+    "Thunderstorm Crescent (level 22)": {
+      "name": "Thunderstorm Crescent (level 22)",
+      "url": "/page/Item:Thunderstorm_Crescent_(level_22)",
+      "ml": 22,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "revision": 672978,
+      "proficiency": "Simple",
+      "weapon_class": "Slashing",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Outbreak optional chest",
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Voltaic"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Voltaic": "This weapon deals an extra 2d6 (2–12) Electricity damage on a successful hit."
+      }
+    },
+    "Token of the Proven": {
+      "name": "Token of the Proven",
+      "url": "/page/Item:Token_of_the_Proven",
+      "revision": 635557,
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Feather Fall — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Feather Fall — 3 Charges": "Feather Fall, caster level 1, charges 3 (3/day)."
+      },
+      "caster_level": 1,
+      "charges": 3,
+      "recharge_per_day": 3,
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "The Archons' Trial end chest"
+    },
+    "Topaz of the Twelve": {
+      "name": "Topaz of the Twelve",
+      "url": "/page/Item:Topaz_of_the_Twelve",
+      "revision": 635560,
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Heal — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Heal — 1 Charges": "Heal, caster level 14, one charge."
+      },
+      "caster_level": 14,
+      "charges": 1,
+      "exclusive": true,
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Marketplace reward for 50 Planar Shards from The Subterrane",
+      "category": "Heal clicky items"
+    },
+    "Totemic Staff of Splinterskull": {
+      "name": "Totemic Staff of Splinterskull",
+      "url": "/page/Item:Totemic_Staff_of_Splinterskull",
+      "revision": 635574,
+      "ml": 6,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Summon Monster III — 3 Charges"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Summon Monster III — 3 Charges": "Summon Monster III, caster level 5, three charges (3/day)."
+      },
+      "caster_level": 5,
+      "charges": 3,
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Assault on Splinterskull end reward",
+      "weapon_class": "Bludgeoning",
+      "recharge_per_day": 3
+    },
+    "Tourney Armor": {
+      "name": "Tourney Armor",
+      "url": "/page/Item:Tourney_Armor",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Light armor",
+      "identity_revision": 635576,
+      "revision": 740931,
+      "race_excluded": "Warforged",
+      "proficiency": "Light Armor Proficiency",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Commander Errulf's chest in Firebrand Sands of Menechtarun or Masei Mkembe for 625 Antique Bronze Tokens",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sheltering +14",
+        "Protection +5",
+        "Parrying +2",
+        "DR 5/Adamantine"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Adamantine": "Reduces physical damage by 5 except from Adamantine-aligned attacks."
+      }
+    },
+    "Tower Shield of the Fallen Age": {
+      "name": "Tower Shield of the Fallen Age",
+      "url": "/page/Item:Tower_Shield_of_the_Fallen_Age",
+      "revision": 635579,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "proficiency": "Tower Shield Proficiency",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Portal to Below end chest",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Insightful Incite +27",
+        "Rough Hide +7",
+        "Profane Lifeforce +23",
+        "Legendary Conditioning +20%"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +7": "+7 Primal bonus to natural armor on the wearer.",
+        "Legendary Conditioning +20%": "+20% Legendary bonus to Maximum Hit Points."
+      }
+    },
+    "Tower Shield of the Golden Age": {
+      "name": "Tower Shield of the Golden Age",
+      "url": "/page/Item:Tower_Shield_of_the_Golden_Age",
+      "revision": 678600,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "proficiency": "Tower Shield Proficiency",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Portal to Below rare end-chest drop",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Legendary Conditioning +20%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Conditioning +20%": "+20% Legendary bonus to Maximum Hit Points."
+      }
+    },
+    "Trapsmith's Crossbow (level 14)": {
+      "name": "Trapsmith's Crossbow (level 14)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_14)",
+      "ml": 14,
+      "revision": 666384,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "attack_stat": "DEX",
+      "damage_stat": "DEX",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Heroic Normal end chest or Shadow Over Wheloon heroic chain reward",
+      "prefix": [
+        "Poison IV"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison IV": "On hit this weapon deals 4d3 Poison damage (4–12). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Trapsmith's Crossbow (level 15)": {
+      "name": "Trapsmith's Crossbow (level 15)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_15)",
+      "ml": 15,
+      "revision": 666386,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "attack_stat": "DEX",
+      "damage_stat": "DEX",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Heroic Hard end chest",
+      "prefix": [
+        "Poison V"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison V": "On hit this weapon deals 5d3 Poison damage (5–15). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Trapsmith's Crossbow (level 16)": {
+      "name": "Trapsmith's Crossbow (level 16)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_16)",
+      "ml": 16,
+      "revision": 666391,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Heroic Elite end chest",
+      "prefix": [
+        "Poison V"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison V": "On hit this weapon deals 5d3 Poison damage (5–15). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Trapsmith's Crossbow (level 25)": {
+      "name": "Trapsmith's Crossbow (level 25)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_25)",
+      "ml": 25,
+      "revision": 666402,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Epic Normal end chest or Shadow Over Wheloon Epic chain end reward",
+      "prefix": [
+        "Poison VII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison VII": "On hit this weapon deals 7d3 Poison damage (7–21). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
     }
   }
 }
