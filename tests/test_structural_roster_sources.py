@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 588 and owners.keys() == records.keys()
+    assert len(records) == 589 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1005
+    assert count == 1007
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4074,6 +4074,12 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Twisted Talisman", {"charges": 1}),
         ("Twisted Talisman", {"recharge_per_day": 3}),
         ("Twisted Talisman", {"prefix": ["Blood Sacrifice"]}),
+        ("Volley, Arbalest of the Damned", {"revision": 666234}),
+        ("Volley, Arbalest of the Damned", {"positions": [[1, 0], [4, 1]]}),
+        ("Volley, Arbalest of the Damned", {"type": "Heavy Crossbows"}),
+        ("Volley, Arbalest of the Damned", {"tooltips": {"Nightmares": "On every hit cast Phantasmal Killer.", "Blunted Ammunition": "Ammunition fired by this weapon deals blunt damage in addition to its other damage types."}}),
+        ("Volley, Arbalest of the Damned", {"tooltips": {"Nightmares": "On hit deal 5d40 Force damage.", "Blunted Ammunition": "Ammunition fired by this weapon deals blunt damage in addition to its other damage types."}}),
+        ("Volley, Arbalest of the Damned", {"tooltips": {"Nightmares": "On successful hits this weapon applies Mind Thrust to foes for 5d8 Force damage; Will vs Enchantments negates. On vorpal hits it applies a Phantasmal Killer spell effect.", "Blunted Ammunition": "All weapons gain extra blunt damage."}}),
         ("Visions of Precision", {"revision": 635729}),
         ("Visions of Precision", {"positions": [[0, 0]]}),
         ("Visions of Precision", {"prefix": [None, "Enhanced Ki +4"]}),

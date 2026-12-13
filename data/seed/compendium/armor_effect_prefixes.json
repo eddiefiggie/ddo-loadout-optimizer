@@ -17499,6 +17499,37 @@
       "tooltips": {
         "Enhanced Ki +3": "Increases Ki by 3 with each successful attack. No stacking type printed."
       }
+    },
+    "Volley, Arbalest of the Damned": {
+      "name": "Volley, Arbalest of the Damned",
+      "url": "/page/Item:Volley,_Arbalest_of_the_Damned",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Great Crossbows",
+      "revision": 666233,
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Old Baba's Hut raid chest",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Identity Crisis",
+        "Nightmares",
+        "Fetters of Unreality",
+        "Blunted Ammunition"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Nightmares": "On successful hits this weapon applies Mind Thrust to foes for 5d8 Force damage; Will vs Enchantments negates. On vorpal hits it applies a Phantasmal Killer spell effect.",
+        "Blunted Ammunition": "Ammunition fired by this weapon deals blunt damage in addition to its other damage types."
+      }
     }
   }
 }

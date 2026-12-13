@@ -84841,25 +84841,15 @@
         "affix_carrier_source": "partial:category:item:passive:b92f475948c6f535f08a7bd711cf7a2a9f1c6463805ee6b2f58617c6136a68df"
     },
     {
-        "affixes": [
-            {
-                "name": "Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blunted Ammunition",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Volley, Arbalest of the Damned",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5c5b584047d57874d40637023167eb46e544e3e70f881658258cb837a312d3e3"
+        "affix_carrier_source": "partial:category:item:passive:5c5b584047d57874d40637023167eb46e544e3e70f881658258cb837a312d3e3",
+        "armor_effect_source": "0e64b520383899be425ed279b450d2e589f1210fabe98ccde0ab7fb4f2b78394"
     },
     {
         "affixes": [

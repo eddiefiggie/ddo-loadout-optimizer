@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Volley, Arbalest of the Damned": {
+        "Nightmares": ("Nightmares", "Bool", 1),
+        "Blunted Ammunition": ("Blunted Ammunition", "Bool", 1),
+    },
     "Visions of Precision": {"Enhanced Ki +3": ("Ki", "Untyped", "3")},
     "Vile Blasphemy": {"Power Drain — 1 Charges": ("Power Drain clicky", "Bool", 1)},
     "Vial of Slumberdust": {"Sleep — 3 Charges": ("Sleep clicky", "Bool", 1)},
