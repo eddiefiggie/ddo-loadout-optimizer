@@ -17223,6 +17223,180 @@
       "tooltips": {
         "Poison VII": "On hit this weapon deals 7d3 Poison damage (7–21). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
       }
+    },
+    "Trapsmith's Crossbow (level 26)": {
+      "name": "Trapsmith's Crossbow (level 26)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_26)",
+      "ml": 26,
+      "revision": 666403,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Epic Hard end chest",
+      "prefix": [
+        "Poison VIII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison VIII": "On hit this weapon deals 8d3 Poison damage. On critical hit it deals 1d4 Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Trapsmith's Crossbow (level 27)": {
+      "name": "Trapsmith's Crossbow (level 27)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_27)",
+      "ml": 27,
+      "revision": 666404,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Epic Elite end chest",
+      "prefix": [
+        "Poison VIII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison VIII": "On hit this weapon deals 8d3 Poison damage. On critical hit it deals 1d4 Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Treasure Hunter's Spyglass (level 4)": {
+      "name": "Treasure Hunter's Spyglass (level 4)",
+      "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_4)",
+      "ml": 4,
+      "revision": 718905,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Treasure of Crystal Cove at Euphonia's Barter Box",
+      "prefix": [
+        "Detect Secret Doors — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Detect Secret Doors — 1 Charges": "Detect Secret Doors clicky, caster level 10, one charge, one recharged per day."
+      },
+      "caster_level": 10,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Treasure Hunter's Spyglass (level 8)": {
+      "name": "Treasure Hunter's Spyglass (level 8)",
+      "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_8)",
+      "ml": 8,
+      "revision": 718912,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Treasure of Crystal Cove at Euphonia's Barter Box",
+      "prefix": [
+        "Detect Secret Doors — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Detect Secret Doors — 1 Charges": "Detect Secret Doors clicky, caster level 10, one charge, one recharged per day."
+      },
+      "caster_level": 10,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Tumbleweed": {
+      "name": "Tumbleweed",
+      "url": "/page/Item:Tumbleweed",
+      "ml": 13,
+      "revision": 635625,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence bonus to your attack rolls."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Hound of Xoriat raid warded chest"
+    },
+    "Twisted Talisman": {
+      "name": "Twisted Talisman",
+      "url": "/page/Item:Twisted_Talisman",
+      "ml": 7,
+      "revision": 635639,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "prefix": [
+        "Blood Sacrifice — 3 Charges (Recharged/Day:1)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Blood Sacrifice — 3 Charges (Recharged/Day:1)": "Blood Sacrifice clicky, caster level 1, three charges, one recharged per day."
+      },
+      "caster_level": 1,
+      "charges": 3,
+      "recharge_per_day": 1,
+      "exclusive": true,
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "The Last Stand end chest",
+      "adjacent_note": "Position 1 separately describes exchanging 25 HP for 50 SP and says this enchantment has no effect."
+    },
+    "Undying Gaze": {
+      "name": "Undying Gaze",
+      "url": "/page/Item:Undying_Gaze",
+      "ml": 11,
+      "revision": 635652,
+      "slot": "Helm",
+      "type": "Head items",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Turn in 20 Tattered Tapestries",
+      "prefix": [
+        "Fear — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Fear — 1 Charges": "Fear activated spell, caster level 7, one charge, one recharged per day."
+      },
+      "caster_level": 7,
+      "charges": 1,
+      "recharge_per_day": 1
     }
   }
 }

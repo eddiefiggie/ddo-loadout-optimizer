@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 577 and owners.keys() == records.keys()
+    assert len(records) == 584 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 994
+    assert count == 1001
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4041,6 +4041,45 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Trapsmith's Crossbow (level 25)", {"prefix": ["Poison V"]}),
         ("Trapsmith's Crossbow (level 25)", {"tooltips": {"Poison VII": "Grants Poison Spell Power."}}),
         ("Trapsmith's Crossbow (level 25)", {"tooltips": {"Poison VII": "Deals ability damage on every hit."}}),
+        ("Trapsmith's Crossbow (level 26)", {"revision": 666404}),
+        ("Trapsmith's Crossbow (level 26)", {"positions": [[1, 0]]}),
+        ("Trapsmith's Crossbow (level 26)", {"prefix": ["Poison VII"]}),
+        ("Trapsmith's Crossbow (level 26)", {"tooltips": {"Poison VIII": "Grants Poison Spell Power."}}),
+        ("Trapsmith's Crossbow (level 26)", {"tooltips": {"Poison VIII": "Deals ability damage on every hit."}}),
+        ("Trapsmith's Crossbow (level 27)", {"revision": 666403}),
+        ("Trapsmith's Crossbow (level 27)", {"positions": [[1, 0]]}),
+        ("Trapsmith's Crossbow (level 27)", {"prefix": ["Poison VII"]}),
+        ("Trapsmith's Crossbow (level 27)", {"tooltips": {"Poison VIII": "Grants Poison Spell Power."}}),
+        ("Trapsmith's Crossbow (level 27)", {"tooltips": {"Poison VIII": "Deals ability damage on every hit."}}),
+        ("Treasure Hunter's Spyglass (level 4)", {"revision": 718912}),
+        ("Treasure Hunter's Spyglass (level 4)", {"positions": [[1, 0]]}),
+        ("Treasure Hunter's Spyglass (level 4)", {"caster_level": 1}),
+        ("Treasure Hunter's Spyglass (level 4)", {"charges": 5}),
+        ("Treasure Hunter's Spyglass (level 4)", {"recharge_per_day": 5}),
+        ("Treasure Hunter's Spyglass (level 4)", {"tooltips": {"Detect Secret Doors \u2014 1 Charges": "Permanent detection."}}),
+        ("Treasure Hunter's Spyglass (level 8)", {"revision": 718905}),
+        ("Treasure Hunter's Spyglass (level 8)", {"positions": [[1, 0]]}),
+        ("Treasure Hunter's Spyglass (level 8)", {"caster_level": 1}),
+        ("Treasure Hunter's Spyglass (level 8)", {"charges": 5}),
+        ("Treasure Hunter's Spyglass (level 8)", {"recharge_per_day": 5}),
+        ("Treasure Hunter's Spyglass (level 8)", {"tooltips": {"Detect Secret Doors \u2014 1 Charges": "Permanent detection."}}),
+        ("Tumbleweed", {"revision": 635626}),
+        ("Tumbleweed", {"positions": [[1, 0]]}),
+        ("Tumbleweed", {"tooltips": {"Attack Bonus +2": "Grants +2 Enhancement Accuracy."}}),
+        ("Tumbleweed", {"prefix": ["Attack Bonus +3"]}),
+        ("Twisted Talisman", {"revision": 635640}),
+        ("Twisted Talisman", {"positions": [[1, 0]]}),
+        ("Twisted Talisman", {"tooltips": {"Blood Sacrifice — 3 Charges (Recharged/Day:1)": "Passive 50 spell points."}}),
+        ("Twisted Talisman", {"caster_level": 3}),
+        ("Twisted Talisman", {"charges": 1}),
+        ("Twisted Talisman", {"recharge_per_day": 3}),
+        ("Twisted Talisman", {"prefix": ["Blood Sacrifice"]}),
+        ("Undying Gaze", {"revision": 635653}),
+        ("Undying Gaze", {"positions": [[1, 0]]}),
+        ("Undying Gaze", {"caster_level": 1}),
+        ("Undying Gaze", {"charges": 3}),
+        ("Undying Gaze", {"recharge_per_day": 3}),
+        ("Undying Gaze", {"tooltips": {"Fear — 1 Charges": "Permanent Fear."}}),
         ("Tourney Armor", {"positions": [[3, 0]]}),
         ("Tourney Armor", {"revision": 635576}),
         ("Tourney Armor", {"identity_revision": 740931}),
