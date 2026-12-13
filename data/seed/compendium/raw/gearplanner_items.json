@@ -83396,34 +83396,18 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "7"
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Tower Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:471cf99ae919b69afe8b47a7030731056a3982b377bd77fe7593758a33f5f4c3",
-        "affix_carrier_source": "partial:category:item:passive:cc9e62d2ad028f392e5e62d21199c7237c8bc1a6d8f73ae9c35da5c61127cf59"
+        "affix_carrier_source": "partial:category:item:passive:cc9e62d2ad028f392e5e62d21199c7237c8bc1a6d8f73ae9c35da5c61127cf59",
+        "armor_effect_source": "a60cb0f145aa29976c8ffeb84e89ced2794e75650c2154c1531dcddc58b80bbf"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Tower Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -83431,7 +83415,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:50d00e80203bd830dfd28b73b0ca8c3e091f289380357cb7ed5919bdd0f1c137",
-        "affix_carrier_source": "partial:category:item:passive:ee4612efc967acf3072e4a563c85931acbb4c66c7e0d17ac8e1409f0f6306e8f"
+        "affix_carrier_source": "partial:category:item:passive:ee4612efc967acf3072e4a563c85931acbb4c66c7e0d17ac8e1409f0f6306e8f",
+        "armor_effect_source": "68bebea622902aefa304bf8119786cffc65e3c1ab26d811a3abcff4e1757a5f8"
     },
     {
         "affixes": [],

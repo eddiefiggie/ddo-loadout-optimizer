@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 571 and owners.keys() == records.keys()
+    assert len(records) == 573 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 987
+    assert count == 990
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4012,6 +4012,15 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Totemic Staff of Splinterskull", {"caster_level": 6}),
         ("Totemic Staff of Splinterskull", {"charges": 4}),
         ("Totemic Staff of Splinterskull", {"recharge_per_day": 1}),
+        ("Tower Shield of the Fallen Age", {"positions": [[0, 0]]}),
+        ("Tower Shield of the Fallen Age", {"revision": 635580}),
+        ("Tower Shield of the Fallen Age", {"type": "Small shields"}),
+        ("Tower Shield of the Fallen Age", {"tooltips": {"Rough Hide +7": "+7 Primal bonus to natural armor on the wearer.", "Legendary Conditioning +20%": "While blocking, +20 hit points."}}),
+        ("Tower Shield of the Fallen Age", {"tooltips": {"Rough Hide +7": "+7 Natural Armor bonus.", "Legendary Conditioning +20%": "+20% Legendary bonus to Maximum Hit Points."}}),
+        ("Tower Shield of the Golden Age", {"positions": [[0, 0]]}),
+        ("Tower Shield of the Golden Age", {"revision": 678601}),
+        ("Tower Shield of the Golden Age", {"type": "Small shields"}),
+        ("Tower Shield of the Golden Age", {"tooltips": {"Legendary Conditioning +20%": "While blocking, +20 hit points."}}),
         ("Tourney Armor", {"positions": [[3, 0]]}),
         ("Tourney Armor", {"revision": 635576}),
         ("Tourney Armor", {"identity_revision": 740931}),

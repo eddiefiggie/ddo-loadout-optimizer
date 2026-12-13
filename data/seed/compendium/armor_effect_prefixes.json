@@ -17063,6 +17063,62 @@
       "tooltips": {
         "DR 5/Adamantine": "Reduces physical damage by 5 except from Adamantine-aligned attacks."
       }
+    },
+    "Tower Shield of the Fallen Age": {
+      "name": "Tower Shield of the Fallen Age",
+      "url": "/page/Item:Tower_Shield_of_the_Fallen_Age",
+      "revision": 635579,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "proficiency": "Tower Shield Proficiency",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Portal to Below end chest",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Insightful Incite +27",
+        "Rough Hide +7",
+        "Profane Lifeforce +23",
+        "Legendary Conditioning +20%"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +7": "+7 Primal bonus to natural armor on the wearer.",
+        "Legendary Conditioning +20%": "+20% Legendary bonus to Maximum Hit Points."
+      }
+    },
+    "Tower Shield of the Golden Age": {
+      "name": "Tower Shield of the Golden Age",
+      "url": "/page/Item:Tower_Shield_of_the_Golden_Age",
+      "revision": 678600,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "proficiency": "Tower Shield Proficiency",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Portal to Below rare end-chest drop",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Legendary Conditioning +20%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Conditioning +20%": "+20% Legendary bonus to Maximum Hit Points."
+      }
     }
   }
 }

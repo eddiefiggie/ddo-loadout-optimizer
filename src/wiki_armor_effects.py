@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Tower Shield of the Fallen Age": {'Rough Hide +7': ('Armor Class', 'Primal Natural', '7'), 'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
+    "Tower Shield of the Golden Age": {'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},
     "Tourney Armor": {"DR 5/Adamantine": ("DR", "Adamantine", "5")},
     "Topaz of the Twelve": {"Heal — 1 Charges": ("Heal clicky", "Bool", 1)},
     "Totemic Staff of Splinterskull": {"Summon Monster III — 3 Charges": ("Summon Monster III clicky", "Bool", 1)},
