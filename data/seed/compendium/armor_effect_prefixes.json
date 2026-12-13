@@ -16981,6 +16981,59 @@
       "recharge_per_day": 3,
       "binding": "Bound to Account on Acquire",
       "acquisition": "The Archons' Trial end chest"
+    },
+    "Topaz of the Twelve": {
+      "name": "Topaz of the Twelve",
+      "url": "/page/Item:Topaz_of_the_Twelve",
+      "revision": 635560,
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Heal — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Heal — 1 Charges": "Heal, caster level 14, one charge."
+      },
+      "caster_level": 14,
+      "charges": 1,
+      "exclusive": true,
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Marketplace reward for 50 Planar Shards from The Subterrane",
+      "category": "Heal clicky items"
+    },
+    "Totemic Staff of Splinterskull": {
+      "name": "Totemic Staff of Splinterskull",
+      "url": "/page/Item:Totemic_Staff_of_Splinterskull",
+      "revision": 635574,
+      "ml": 6,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Summon Monster III — 3 Charges"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Summon Monster III — 3 Charges": "Summon Monster III, caster level 5, three charges (3/day)."
+      },
+      "caster_level": 5,
+      "charges": 3,
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Assault on Splinterskull end reward",
+      "weapon_class": "Bludgeoning",
+      "recharge_per_day": 3
     }
   }
 }

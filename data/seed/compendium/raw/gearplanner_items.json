@@ -83152,17 +83152,12 @@
         "pack_source": "wiki_quests_export:The Reaver's Reach"
     },
     {
-        "affixes": [
-            {
-                "name": "Heal clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Topaz of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:da5acee4a8df18c584df46ca5a78106771c8145c3d2862b4a96958fadd7dcde9"
+        "url_source": "wiki_receipt_path:da5acee4a8df18c584df46ca5a78106771c8145c3d2862b4a96958fadd7dcde9",
+        "armor_effect_source": "1839f5658c4ddae88ec50f909473bdcd6466da61710594452d03d1b607a72244"
     },
     {
         "affixes": [],
@@ -83349,19 +83344,14 @@
         "affix_carrier_source": "numeric:0d5622f804b17504055c28e25364d1f9262e8818ef84cd1086ba5cd16819a73d"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Monster III clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Totemic Staff of Splinterskull",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4497140d7546883bb4bbf2e7f1be8dac635f41606733e7a4d91475d8c3850177",
-        "affix_carrier_source": "partial:category:0:0:9c7ee6eab943f151d07fbc50533bf519a019c277fc4fa35a66388f6b181763d8"
+        "affix_carrier_source": "partial:category:0:0:9c7ee6eab943f151d07fbc50533bf519a019c277fc4fa35a66388f6b181763d8",
+        "armor_effect_source": "4f34fc6e638ccbd78adcd40b1c02089c759f711db0e40725d82318de7f2178d4"
     },
     {
         "affixes": [],

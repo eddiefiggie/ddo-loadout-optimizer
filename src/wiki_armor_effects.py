@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Topaz of the Twelve": {"Heal — 1 Charges": ("Heal clicky", "Bool", 1)},
+    "Totemic Staff of Splinterskull": {"Summon Monster III — 3 Charges": ("Summon Monster III clicky", "Bool", 1)},
     "Token of the Proven": {"Feather Fall — 3 Charges": ("Feather Fall clicky", "Bool", 1)},
     "Thunderstorm Crescent (level 17)": {"Voltaic": ("Voltaic", "Bool", 1)},
     "Thunderstorm Crescent (level 22)": {"Voltaic": ("Voltaic", "Bool", 1)},
