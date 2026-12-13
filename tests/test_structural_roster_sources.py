@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 573 and owners.keys() == records.keys()
+    assert len(records) == 575 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 990
+    assert count == 992
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4021,6 +4021,16 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Tower Shield of the Golden Age", {"revision": 678601}),
         ("Tower Shield of the Golden Age", {"type": "Small shields"}),
         ("Tower Shield of the Golden Age", {"tooltips": {"Legendary Conditioning +20%": "While blocking, +20 hit points."}}),
+        ("Trapsmith's Crossbow (level 14)", {"revision": 666385}),
+        ("Trapsmith's Crossbow (level 14)", {"positions": [[1, 0]]}),
+        ("Trapsmith's Crossbow (level 14)", {"prefix": ["Poison V"]}),
+        ("Trapsmith's Crossbow (level 14)", {"tooltips": {"Poison IV": "Grants Poison Spell Power."}}),
+        ("Trapsmith's Crossbow (level 14)", {"tooltips": {"Poison IV": "Does 1d4 Constitution damage on every hit."}}),
+        ("Trapsmith's Crossbow (level 15)", {"revision": 666387}),
+        ("Trapsmith's Crossbow (level 15)", {"positions": [[1, 0]]}),
+        ("Trapsmith's Crossbow (level 15)", {"prefix": ["Poison IV"]}),
+        ("Trapsmith's Crossbow (level 15)", {"tooltips": {"Poison V": "Grants Poison Spell Power."}}),
+        ("Trapsmith's Crossbow (level 15)", {"tooltips": {"Poison V": "Does 1d4 Constitution damage on every hit."}}),
         ("Tourney Armor", {"positions": [[3, 0]]}),
         ("Tourney Armor", {"revision": 635576}),
         ("Tourney Armor", {"identity_revision": 740931}),

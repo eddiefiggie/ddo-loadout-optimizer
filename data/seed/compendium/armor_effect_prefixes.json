@@ -17119,6 +17119,60 @@
       "tooltips": {
         "Legendary Conditioning +20%": "+20% Legendary bonus to Maximum Hit Points."
       }
+    },
+    "Trapsmith's Crossbow (level 14)": {
+      "name": "Trapsmith's Crossbow (level 14)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_14)",
+      "ml": 14,
+      "revision": 666384,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "attack_stat": "DEX",
+      "damage_stat": "DEX",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Heroic Normal end chest or Shadow Over Wheloon heroic chain reward",
+      "prefix": [
+        "Poison IV"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison IV": "On hit this weapon deals 4d3 Poison damage (4–12). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Trapsmith's Crossbow (level 15)": {
+      "name": "Trapsmith's Crossbow (level 15)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_15)",
+      "ml": 15,
+      "revision": 666386,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "attack_stat": "DEX",
+      "damage_stat": "DEX",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Heroic Hard end chest",
+      "prefix": [
+        "Poison V"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison V": "On hit this weapon deals 5d3 Poison damage (5–15). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
     }
   }
 }
