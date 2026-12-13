@@ -17530,6 +17530,68 @@
         "Nightmares": "On successful hits this weapon applies Mind Thrust to foes for 5d8 Force damage; Will vs Enchantments negates. On vorpal hits it applies a Phantasmal Killer spell effect.",
         "Blunted Ammunition": "Ammunition fired by this weapon deals blunt damage in addition to its other damage types."
       }
+    },
+    "Wall of Wood (level 15)": {
+      "name": "Wall of Wood (level 15)",
+      "url": "/page/Item:Wall_of_Wood_(level_15)",
+      "ml": 15,
+      "revision": 635745,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Overgrowth Wood Woads chest, Heroic Normal; The Druid’s Deep chain end reward",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Healing Amplification +20",
+        "Devotion +78",
+        "DR 5/Slashing"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Slashing": "Reduces physical damage by 5, except from Slashing attacks."
+      },
+      "shield_bonus": 10,
+      "shield_stat_damage_reduction": 10
+    },
+    "Wall of Wood (level 16)": {
+      "name": "Wall of Wood (level 16)",
+      "url": "/page/Item:Wall_of_Wood_(level_16)",
+      "ml": 16,
+      "revision": 635746,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Overgrowth Wood Woad’s chest, Heroic Hard",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Healing Amplification +20",
+        "Devotion +78",
+        "DR 5/Slashing"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Slashing": "Reduces physical damage by 5, except from Slashing attacks."
+      },
+      "shield_bonus": 11,
+      "shield_stat_damage_reduction": 11
     }
   }
 }
