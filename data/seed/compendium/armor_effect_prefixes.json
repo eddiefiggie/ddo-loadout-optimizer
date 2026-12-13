@@ -16904,6 +16904,58 @@
       },
       "binding": "Bound to Account on Acquire",
       "acquisition": "Witch Hunt end chest"
+    },
+    "Thunderstorm Crescent (level 17)": {
+      "name": "Thunderstorm Crescent (level 17)",
+      "url": "/page/Item:Thunderstorm_Crescent_(level_17)",
+      "ml": 17,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "revision": 672977,
+      "proficiency": "Simple",
+      "weapon_class": "Slashing",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Outbreak optional chest",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Voltaic"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Voltaic": "This weapon deals an extra 2d6 (2–12) Electricity damage on a successful hit."
+      }
+    },
+    "Thunderstorm Crescent (level 22)": {
+      "name": "Thunderstorm Crescent (level 22)",
+      "url": "/page/Item:Thunderstorm_Crescent_(level_22)",
+      "ml": 22,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "revision": 672978,
+      "proficiency": "Simple",
+      "weapon_class": "Slashing",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Outbreak optional chest",
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Voltaic"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Voltaic": "This weapon deals an extra 2d6 (2–12) Electricity damage on a successful hit."
+      }
     }
   }
 }

@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Thunderstorm Crescent (level 17)": {"Voltaic": ("Voltaic", "Bool", 1)},
+    "Thunderstorm Crescent (level 22)": {"Voltaic": ("Voltaic", "Bool", 1)},
     "Thorn Blade (level 30)": {
         "Critical Wounding 3": ("Critical Wounding", "Bool", 1),
         "Legendary Cursespewing": ("Legendary Cursespewing", "Bool", 1),

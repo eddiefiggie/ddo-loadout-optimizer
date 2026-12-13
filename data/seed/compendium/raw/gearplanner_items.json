@@ -82912,34 +82912,24 @@
         "affix_carrier_source": "numeric:bbc6c0d1a5fa4a468b7c28360af0dc2de5bbc1f49f74c6f3b684b87efbd7a957"
     },
     {
-        "affixes": [
-            {
-                "name": "Voltaic",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thunderstorm Crescent (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:26d04710518e895f4d462ea1dde175195d0a001bc02c4d95d75d0a687cfc631a"
+        "affix_carrier_source": "partial:item:passive:26d04710518e895f4d462ea1dde175195d0a001bc02c4d95d75d0a687cfc631a",
+        "armor_effect_source": "4f8bfe49b6f961d6e1f7386b97d71b529456ab7313620fa53a247bac8bb55054"
     },
     {
-        "affixes": [
-            {
-                "name": "Voltaic",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thunderstorm Crescent (level 22)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:04ecb659b735f1d0fd1d7a6381a0c3294c1b81c512af7a3e5fcc1340ee39e1dc"
+        "affix_carrier_source": "partial:item:passive:04ecb659b735f1d0fd1d7a6381a0c3294c1b81c512af7a3e5fcc1340ee39e1dc",
+        "armor_effect_source": "e23b2d23af8e1710944122d1a5b12ca0758170cf9d4ddbb667726f290acd0962"
     },
     {
         "affixes": [],
