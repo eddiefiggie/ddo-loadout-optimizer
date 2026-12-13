@@ -85315,11 +85315,6 @@
     {
         "affixes": [
             {
-                "name": "Ki",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -85333,7 +85328,8 @@
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "0f1afdd3e18032914d4a03f51e69e4d1e0e9de1498d08bfd7b9a8da66b79ada6",
         "affix_carrier_source": "partial:category:0:0:97bcea3301f4b14ce066aa195aa89faee785bffa7f29fb0c533ae2da5fb105d4",
-        "occurrence_source": "a22e19743982e106cf93c15a10ac112371c772e93e2e034070a3f17b315364b9"
+        "occurrence_source": "a22e19743982e106cf93c15a10ac112371c772e93e2e034070a3f17b315364b9",
+        "armor_effect_source": "bfe12048428a0253ffec5c1c52079e9829ea0e60150acbbe005e0a6ee2c67987"
     },
     {
         "affixes": [],

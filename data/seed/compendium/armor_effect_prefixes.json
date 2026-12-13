@@ -17754,6 +17754,32 @@
         "weight_lb": 5,
         "durability": 145
       }
+    },
+    "Webs of the Drow Penitent": {
+      "name": "Webs of the Drow Penitent",
+      "url": "/page/Item:Webs_of_the_Drow_Penitent",
+      "ml": 11,
+      "revision": 708330,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Strange Catalyst Forge: Spider-spun Caparison, its Deep Catalyst and 50 Abyssal Gems",
+      "race_excluded": "Warforged",
+      "prefix": [
+        null,
+        null,
+        null,
+        "Enhanced Ki +1"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enhanced Ki +1": "Increases Ki by 1 with each successful attack."
+      }
     }
   }
 }

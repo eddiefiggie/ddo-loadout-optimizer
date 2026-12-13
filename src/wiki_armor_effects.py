@@ -192,6 +192,7 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Webs of the Drow Penitent": {"Enhanced Ki +1": ("Ki", "Untyped", "1")},
     "Weathered Targe": {"Densewood": ("Densewood", "Bool", 1)},
     "Wall of Wood (level 24)": {"DR 15/Slashing": ("DR", "Slashing", "15")},
     "Wall of Wood (level 23)": {"DR 10/Slashing": ("DR", "Slashing", "10")},
