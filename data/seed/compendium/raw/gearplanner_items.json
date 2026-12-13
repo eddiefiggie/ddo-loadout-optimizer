@@ -83542,34 +83542,24 @@
         "armor_effect_source": "dabb04acc752a5d2f2c59461c149cb8f8106c9941f89f014ac7c9821bc6154c4"
     },
     {
-        "affixes": [
-            {
-                "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Trapsmith's Crossbow (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:2e4cdb3950427c57beccec31697cbe6445195cb83de49548c915129f660a80b9"
+        "affix_carrier_source": "partial:item:passive:2e4cdb3950427c57beccec31697cbe6445195cb83de49548c915129f660a80b9",
+        "armor_effect_source": "0a6290da1c95f78b5fcb6206a015557afec24701b940d80847cec88f27d0925b"
     },
     {
-        "affixes": [
-            {
-                "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Trapsmith's Crossbow (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:9dcc53593f8cb5cdd771bb89f0297dfcd6c1a7b9c6606558912fc1935c1a9a18"
+        "affix_carrier_source": "partial:item:passive:9dcc53593f8cb5cdd771bb89f0297dfcd6c1a7b9c6606558912fc1935c1a9a18",
+        "armor_effect_source": "4128cecd78bd1e635645b86db179cdb5022945449290bbfaa6d44c7070dd0aa0"
     },
     {
         "affixes": [

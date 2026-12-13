@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Trapsmith's Crossbow (level 16)": {"Poison V": ("Poison", "Bool", 1)},
+    "Trapsmith's Crossbow (level 25)": {"Poison VII": ("Poison", "Bool", 1)},
     "Trapsmith's Crossbow (level 14)": {"Poison IV": ("Poison", "Bool", 1)},
     "Trapsmith's Crossbow (level 15)": {"Poison V": ("Poison", "Bool", 1)},
     "Tower Shield of the Fallen Age": {'Rough Hide +7': ('Armor Class', 'Primal Natural', '7'), 'Legendary Conditioning +20%': ('False Life (%)', 'Legendary', '20')},

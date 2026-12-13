@@ -17173,6 +17173,56 @@
       "tooltips": {
         "Poison V": "On hit this weapon deals 5d3 Poison damage (5–15). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
       }
+    },
+    "Trapsmith's Crossbow (level 16)": {
+      "name": "Trapsmith's Crossbow (level 16)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_16)",
+      "ml": 16,
+      "revision": 666391,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Heroic Elite end chest",
+      "prefix": [
+        "Poison V"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison V": "On hit this weapon deals 5d3 Poison damage (5–15). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
+    },
+    "Trapsmith's Crossbow (level 25)": {
+      "name": "Trapsmith's Crossbow (level 25)",
+      "url": "/page/Item:Trapsmith%27s_Crossbow_(level_25)",
+      "ml": 25,
+      "revision": 666402,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "proficiency": "Exotic",
+      "weapon_class": "Piercing",
+      "binding": "Bound to Character on Equip",
+      "accepts_sentience": "No",
+      "acquisition": "Through a Mirror Darkly Epic Normal end chest or Shadow Over Wheloon Epic chain end reward",
+      "prefix": [
+        "Poison VII"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Poison VII": "On hit this weapon deals 7d3 Poison damage (7–21). On critical hit it deals 1d4 (1–4) Strength, Dexterity, or Constitution damage."
+      }
     }
   }
 }
