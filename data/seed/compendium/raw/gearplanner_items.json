@@ -79896,13 +79896,7 @@
         "affix_carrier_source": "numeric:5aff904e1534fb320bdb0dac0e281088cf0f63f7bf3c6f5c41c85611591dec42"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Ash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Butcher's Mind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79910,7 +79904,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "orb_prefix_source": "5825c3456d2e8ed25408bd07fda4408871f4ed2564b60d1cc8b1987925ec3e3e",
-        "affix_carrier_source": "partial:lines:dfa1481c2a961f423775555ef28faac149a2c52a16443fd0ad53d2228f6cbc55"
+        "affix_carrier_source": "partial:lines:dfa1481c2a961f423775555ef28faac149a2c52a16443fd0ad53d2228f6cbc55",
+        "armor_effect_source": "df916ba5567e00c587ec7640814c70eb5b0b51319bd5b5e1e4940c47d87bc967"
     },
     {
         "affixes": [],
@@ -80121,19 +80116,14 @@
         "armor_effect_source": "2a5c0fa59f946d0c81dec8d65e8ec5d9187e956b77d969b69b78b0130249095d"
     },
     {
-        "affixes": [
-            {
-                "name": "Darkwood",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Darkwood Skull",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:75affa3cf68dfdf861fce79c5bf8ee766e9f7a008102ad4b25cf4ea9062277c8"
+        "affix_carrier_source": "partial:category:item:passive:75affa3cf68dfdf861fce79c5bf8ee766e9f7a008102ad4b25cf4ea9062277c8",
+        "armor_effect_source": "25edd51cf71a9c9bf4a431dde556b6dc3bf78ba1f8aab409381894d8333e01aa"
     },
     {
         "affixes": [],
@@ -80254,13 +80244,7 @@
         "affix_carrier_source": "numeric:86f4f0be65790b536cdcc7e8a1774e99f10b454e17355188da814a0e5aa95f82"
     },
     {
-        "affixes": [
-            {
-                "name": "Smiting Weapons",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra"
         ],
@@ -80269,22 +80253,18 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b245c7adcd5dde7f53c8974cc169dd92f6cd34f5c2fb044384fe3aa4046daba",
         "rune_arm_essence_source": "912e7ac479d5a2f30f583bca8d636eda4bed4250b2732d350a19bd054bc9adfd",
-        "pack_source": "wiki_quests_export:Vault of Night"
+        "pack_source": "wiki_quests_export:Vault of Night",
+        "armor_effect_source": "d2906f238e227ac464ccd234fcfa096c3e2a593f3c298eebcc342750e62c6eec"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragon's Edge",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "The Dragon Dagger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:511f571dfa325ce5a1199f133a3c6005541e9e0833049882de4ad2fe78e5eaac"
+        "affix_carrier_source": "partial:category:item:passive:511f571dfa325ce5a1199f133a3c6005541e9e0833049882de4ad2fe78e5eaac",
+        "armor_effect_source": "64d1031cfc125caaa4399530ccba033f79c1f84e2f1727c693928336bd8b6b6e"
     },
     {
         "affixes": [],
@@ -80341,20 +80321,15 @@
         "affix_carrier_source": "numeric:1bab8e2c7c57f0edd0cf8d431b6ec00b44d9fb2db4393dbb54c2749e59f40d81"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "The Dumpster Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:66f90d84d2f4a87d93d1e29434f6566d1df993c8197322b4286c9cc12be6b1e5",
-        "affix_carrier_source": "partial:lines:8b96cae8e8133253ffbc4e2b07cadb47b21bf2534c1c2799eaf5317986c2d4e8"
+        "affix_carrier_source": "partial:lines:8b96cae8e8133253ffbc4e2b07cadb47b21bf2534c1c2799eaf5317986c2d4e8",
+        "armor_effect_source": "abd2a67d6db1d8068da70d03eb94b0783e5a0e61472f21308843fa8ce0949c44"
     },
     {
         "affixes": [],
@@ -80622,13 +80597,7 @@
         "affix_carrier_source": "numeric:7fc77687ab127626b18effe5074142689a29094171bba4629e0d33dcb871aaf2"
     },
     {
-        "affixes": [
-            {
-                "name": "Mind Tear",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Nearly Finished"
         ],
@@ -80639,7 +80608,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a00b0a6a95ad297443b3d33693a514a6fbeea1baa925cb6010a14cf712fa41f9",
         "affix_carrier_source": "partial:item:passive:ce19c412e8983ec6715d395820dc98e733d597b26fca8611ca59d6501675c49e",
-        "occurrence_source": "7f8891edb3f86b56be8e4c604de108b01cbef7557f3c45218d21edddfa9f6132"
+        "occurrence_source": "7f8891edb3f86b56be8e4c604de108b01cbef7557f3c45218d21edddfa9f6132",
+        "armor_effect_source": "ebcd2d9c64512b231bf7eb6e04216cd1ccc9c275e7014d1a8452e454123b9776"
     },
     {
         "affixes": [],
@@ -80679,29 +80649,18 @@
         "affix_carrier_source": "partial:lines:456dca24154653c0c67d35e52e5a727c6e38f2139d722f2e936e80ddc4e42de0"
     },
     {
-        "affixes": [
-            {
-                "name": "Lifeblood of the Undead Prince",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Heart of the Prince",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:a094a747a29fa7658affd61a97ebb9fe08c5c12bae9469a6e7f784533b643b02"
+        "affix_carrier_source": "partial:item:passive:a094a747a29fa7658affd61a97ebb9fe08c5c12bae9469a6e7f784533b643b02",
+        "armor_effect_source": "c1f05f195440a0a8e505552be5a6f65e8b4a2faf67840698192357509e9bec06"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "The Heart's Walls",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -80709,7 +80668,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "tower_shield_prefix_source": "fe50ec40f82574eee5ea23a2f408ed70623dfd4359b3607ad12a9cb934470d81",
-        "affix_carrier_source": "partial:category:0:0:f86858837f43724b89d1fb39363331fd54b8e5ccfc87eb9fb93e4992c069eed0"
+        "affix_carrier_source": "partial:category:0:0:f86858837f43724b89d1fb39363331fd54b8e5ccfc87eb9fb93e4992c069eed0",
+        "armor_effect_source": "ea7f57f00bf45c89afebe861ea34f2bf539408b28448a68fbbd6921298636149"
     },
     {
         "affixes": [],
@@ -80787,50 +80747,35 @@
         "affix_carrier_source": "numeric:b58cbbdda3555ea432852af8798790fdf37ee568f66a5bb12f68d12f3052218e"
     },
     {
-        "affixes": [
-            {
-                "name": "Brilliance of the Shattered Sun",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Immortal Sun Flask",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1c37f1912ba5549b201971c0127806140a01458235b87961fd56ac1e4c7ea86c",
-        "affix_carrier_source": "partial:category:item:passive:2808fe01f8a26660e351e66a99003ca17d564a2d6ab7cc405d633ace9e497070"
+        "affix_carrier_source": "partial:category:item:passive:2808fe01f8a26660e351e66a99003ca17d564a2d6ab7cc405d633ace9e497070",
+        "armor_effect_source": "e54494d8564c1861d12079e169224ed0a82e44eb6186b84992a9489ddff41e9c"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Vulnerability",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Inferno's Demands",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2e4daa4e8660bdb0036ceae77afb33ebc39c226c99352750ff8c01a5f37c6501",
         "affix_carrier_source": "partial:item:passive:3a8505206864db244668ef72fb8b7d555c78268297249ab4bc2b77a9a3f2187e",
-        "occurrence_source": "e9ae5633ecda7ad59b75a995b85ebeca0d95bda5e5e66eaf80a0bd769e2d0ec2"
+        "occurrence_source": "e9ae5633ecda7ad59b75a995b85ebeca0d95bda5e5e66eaf80a0bd769e2d0ec2",
+        "armor_effect_source": "90e7f27a0391247e19c5cc540c2bd4e63b7751974f1e4fc669c74a7368d4e37c"
     },
     {
-        "affixes": [
-            {
-                "name": "Mind Tear",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Inferno's Desire",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:192432e6e2bcabd365376b3907f4788b4ea6a2a18d7f032e8fdfff2bb0b47f05"
+        "affix_carrier_source": "partial:item:passive:192432e6e2bcabd365376b3907f4788b4ea6a2a18d7f032e8fdfff2bb0b47f05",
+        "armor_effect_source": "1e879bc13b8851922078cfda8c2762c09f8846b343924b3747d81db1fd3d13fd"
     },
     {
         "affixes": [],
@@ -80843,19 +80788,15 @@
         "affix_carrier_source": "numeric:f216c1dc062f1f995bec58a1105db3725ede17a9d4be14aa002332b1e785a4ea"
     },
     {
-        "affixes": [
-            {
-                "name": "Sunburst",
-                "value": "45"
-            }
-        ],
+        "affixes": [],
         "name": "The Iron Tabernacle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:afd84bb5a09f08c8d577f66f7e05736928ed7bc14aa998d1b149fe214a39d1c4",
-        "affix_carrier_source": "partial:category:item:passive:7a3de28ad395ed6c50c5b3b27ff2e76b3fe3ad9048b4c9186c06da2b763ebf26"
+        "affix_carrier_source": "partial:category:item:passive:7a3de28ad395ed6c50c5b3b27ff2e76b3fe3ad9048b4c9186c06da2b763ebf26",
+        "armor_effect_source": "b3df930a69a6d060179c82d3e2be140714f57c42326478a79a70b1a8549ecc60"
     },
     {
         "affixes": [],
@@ -80870,11 +80811,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Bloodrage",
                 "type": "Bool",
@@ -80891,7 +80827,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0f72f811009d10d7719f3e74ffe96a34fb6cd7e161da0c8efa75aab47ecceaf0",
         "affix_carrier_source": "partial:item:passive:fd1bd0cbdc1ba1e593747fce3736758738a87ec7e9554b06d2ce36cd13d2f24a",
-        "armor_effect_source": "4a231d6158b37d2b473f9c54a6115f0924448417ab7d2347cd4ec7236f132c21"
+        "armor_effect_source": "0f545bdad788f171742415bea59dcc6313da126e675b1914247e4182fe020cd9"
     },
     {
         "affixes": [],
@@ -80952,20 +80888,15 @@
         "named_scale_source": 668746
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            }
-        ],
+        "affixes": [],
         "name": "The Legendary Dumpster Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d050b08172284a4ed937c54fd71a22d2a4cb076ef2f93411e9fa7a6aa08c2f3d",
-        "affix_carrier_source": "partial:lines:a08de4fbfccd699c581ce2f1c3e4b8d21b18357032d12e1fe5bc78debf68aa49"
+        "affix_carrier_source": "partial:lines:a08de4fbfccd699c581ce2f1c3e4b8d21b18357032d12e1fe5bc78debf68aa49",
+        "armor_effect_source": "2f55c4f3b90f6b796ee22ea47c008865710d6786fc4ab4fd12e4a0ba03b76520"
     },
     {
         "affixes": [],
@@ -81024,19 +80955,15 @@
         "affix_carrier_source": "numeric:1c1b20683cd4f624aab165f2ca9e0a7bdf210cebd97111b438bd3b17875ccb59"
     },
     {
-        "affixes": [
-            {
-                "name": "Sunburst",
-                "value": "117"
-            }
-        ],
+        "affixes": [],
         "name": "The Legendary Iron Tabernacle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1fa23d8e460a1df9c7639030e7a0918e8015e46420471ccf5276ef3ffb7c4e2a",
-        "affix_carrier_source": "partial:category:item:passive:e03e1ac7d6c539fa4cd4072b52b0468e844a006b8fd0b15295487a52fe397ff4"
+        "affix_carrier_source": "partial:category:item:passive:e03e1ac7d6c539fa4cd4072b52b0468e844a006b8fd0b15295487a52fe397ff4",
+        "armor_effect_source": "51f7db94ee4c1c8c9527bb280432fb6a0eb379998999d5f346b379258a5f0177"
     },
     {
         "affixes": [],
@@ -81059,19 +80986,14 @@
         "affix_carrier_source": "numeric:68cea0688f0e9dfac13c35d58123a197d2c3f31ec61f85517a6a12cef0305aa7"
     },
     {
-        "affixes": [
-            {
-                "name": "Horn of Thunder clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Legendary Magic Conch",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:84f4da1c7254ff6843b2b01000b7a6b3e7adcd274c238be4b65b901418851ebb",
-        "affix_carrier_source": "partial:item:activated:25a7f2b96b975398421ab689ed5e66e76730b491d2358978bca351c65f058041"
+        "affix_carrier_source": "partial:item:activated:25a7f2b96b975398421ab689ed5e66e76730b491d2358978bca351c65f058041",
+        "armor_effect_source": "f90b9e388f53706b4516dc69b4640d3479ad1629bb9b2038a05b146fe15d3799"
     },
     {
         "affixes": [],
@@ -81086,10 +81008,6 @@
     {
         "affixes": [
             {
-                "name": "Illusory Death",
-                "value": "3"
-            },
-            {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
@@ -81101,7 +81019,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:462f49dc072c2e40a2e79b2b2133b1074c8c344adbf2cb4a0986cf546817a62c"
+        "affix_carrier_source": "partial:lines:462f49dc072c2e40a2e79b2b2133b1074c8c344adbf2cb4a0986cf546817a62c",
+        "armor_effect_source": "4dbd51c00db0fe8d46a05ae85ce2e9f842fffde7f4f7b94f2114b8e072abe769"
     },
     {
         "affixes": [],
@@ -81137,11 +81056,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Shattermantle",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Critical Bewildering",
                 "value": "3"
             },
@@ -81157,7 +81071,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1a3d752a807d443ca2ecff9caaa8995656eaea281bf51ee83d4d6eee24d39b35",
         "affix_carrier_source": "partial:category:0:0:620578f879a7b7d1f44cecc8c84757c482b2aa490403f985856c57edf8ab28dc",
-        "occurrence_source": "4cc38a125fe93887a225be386b5489bc5defad4b92291325cdedc0fc61e3fa34"
+        "occurrence_source": "4cc38a125fe93887a225be386b5489bc5defad4b92291325cdedc0fc61e3fa34",
+        "armor_effect_source": "acdbddb1b6af78c83342e987bf056e83513048520e177beb00dfb3511a435cb0"
     },
     {
         "affixes": [],
@@ -81202,19 +81117,14 @@
         "armor_effect_source": "b054fc9b684f966ba5ffd3e2be3eab5eb84688be2cac8d403995c59f96e376b3"
     },
     {
-        "affixes": [
-            {
-                "name": "Horn of Thunder clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Magic Conch",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:bcc7f3ad502fc4107b0d8d88f23a68d303098f89d0533d9067b1650028b7f9ff"
+        "affix_carrier_source": "partial:item:activated:bcc7f3ad502fc4107b0d8d88f23a68d303098f89d0533d9067b1650028b7f9ff",
+        "armor_effect_source": "088d7ae6525945c9e633d7c6f4598ead952e663fda37dd0d7467c6846cece3e2"
     },
     {
         "affixes": [],
@@ -81258,13 +81168,7 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Howl of Terror clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Masque",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81272,14 +81176,11 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "8c6e5122b04358b49c1af125b8877aba260f140d79d72b17d5df6889b1057c75"
+        "occurrence_source": "8c6e5122b04358b49c1af125b8877aba260f140d79d72b17d5df6889b1057c75",
+        "armor_effect_source": "20d393062a6ff51e7204e1129d45cdb87a679d664ef59b5b4a8fc6346b71caaf"
     },
     {
         "affixes": [
-            {
-                "name": "Illusory Death",
-                "value": "1"
-            },
             {
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
@@ -81292,7 +81193,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:b0fbdf662dd89c546335ee8083b4a6496c1dc633d57b47d4561d567dfc74224f"
+        "affix_carrier_source": "partial:lines:b0fbdf662dd89c546335ee8083b4a6496c1dc633d57b47d4561d567dfc74224f",
+        "armor_effect_source": "63d77518fb6607a2dc90a0f9952c903ce3dc8afc8cc52d760829448f8098fa10"
     },
     {
         "affixes": [],
@@ -81647,20 +81549,15 @@
         "affix_carrier_source": "numeric:63e5b2a0807ddaffe9ae0ba7348d46b1139bb2fc64537d61bde053894de26704"
     },
     {
-        "affixes": [
-            {
-                "name": "Jet Propulsion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Repulsor Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9197e6e0273efb704facaf40c1acc200f80935dcaefead854a7b7fe107c0cba7",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "4c08223c72e65690eed94162497898f4ba21ca41c3d533a0e69c076adfa47c09"
+        "occurrence_source": "4c08223c72e65690eed94162497898f4ba21ca41c3d533a0e69c076adfa47c09",
+        "armor_effect_source": "33be9008bbc47c894c2c87aee35194fe6b57454d612b95cb979fcd27ac19fa02"
     },
     {
         "affixes": [],
@@ -81771,13 +81668,7 @@
         "affix_carrier_source": "numeric:2a20aa70eb2b92160bcfbbc427e78438b2441b67d3a32f2a767c4bcd02631db8"
     },
     {
-        "affixes": [
-            {
-                "name": "Smoke Screen",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "The Sixth Toe of the Shadow King",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81785,16 +81676,11 @@
         "structure_source": "wiki",
         "trinket_prefix_source": "184150a59e483097500924f34d22853cc9b3b14eb69d3299ced2582f6c35d98e",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:a60cd3b17b4d421e16a91b52aab17251d7b9a938856ccc4c3db55a53390e7d1c"
+        "affix_carrier_source": "partial:item:passive:a60cd3b17b4d421e16a91b52aab17251d7b9a938856ccc4c3db55a53390e7d1c",
+        "armor_effect_source": "4dc58969e0a412d1adf1863f607be84e93d4aeb0a0dc1f4bd209b1a5d3c147a6"
     },
     {
-        "affixes": [
-            {
-                "name": "Bloodrage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "head_prefix_source": "a58c4493086f7841a97dc9de232a6f1ba07c5766958e373cc896cca11e2907ab",
         "name": "The Skull of the Horned King",
         "pack_source": "wiki_quests",
@@ -81803,7 +81689,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "eef851d921fc067fb2de0fdb3f87afce51c2140fbc91d7cd553cca76669338a7"
+        "occurrence_source": "eef851d921fc067fb2de0fdb3f87afce51c2140fbc91d7cd553cca76669338a7",
+        "armor_effect_source": "97c1b17c8e1aa85e7a3d263fe711dd061c1498f10dafc0e5bf3e1782b3afa6fd"
     },
     {
         "affixes": [],
@@ -81817,13 +81704,7 @@
         "unique_weapon_prefix_source": "296fcb6df0c730712578615665427fc89be1c4423c794733e9d596d382cad9f1"
     },
     {
-        "affixes": [
-            {
-                "name": "Revel in Blood (Magic)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Slayer of the Living",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81831,28 +81712,19 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa",
         "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c",
-        "affix_carrier_source": "partial:item:passive:2fe629b04879262493942828b56e70261b5c52b5c38bf85a9ff9e5c6ce8dc433"
+        "affix_carrier_source": "partial:item:passive:2fe629b04879262493942828b56e70261b5c52b5c38bf85a9ff9e5c6ce8dc433",
+        "armor_effect_source": "73d6c62f7f789143c98acad2ec8245891ad03c95fb38e4a987b686bd59475933"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Bludgeoning)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Slime Father's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ad3e3ecec12f81505bd7bd138a58c67852421b700a75cdae8e33866f906b88a7",
-        "affix_carrier_source": "partial:category:item:passive:8d130d422e71eb34b883bf8082210258572e2f2c95ec57febeef2a8e326f11b4"
+        "affix_carrier_source": "partial:category:item:passive:8d130d422e71eb34b883bf8082210258572e2f2c95ec57febeef2a8e326f11b4",
+        "armor_effect_source": "573b87964b3889962e262de851fd6f246a4524ac00a2a16288b8ec52a7d3d9a0"
     },
     {
         "affixes": [],
@@ -81976,13 +81848,7 @@
         "affix_carrier_source": "numeric:f98ab65ec5cdfb2f2d70a5e0cf9a25668299ec6e2948417111ca334760423885"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81990,47 +81856,33 @@
         "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6",
         "rune_arm_essence_source": "d9b6352bdb060a6eb8ff89f2354e8ef3ec6b53d8d07bd7932f1e1bfce85a885f",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "0463590aaa8989c0c26bfbd2071fecd62882d781937562d6a767695107e6c183"
+        "occurrence_source": "0463590aaa8989c0c26bfbd2071fecd62882d781937562d6a767695107e6c183",
+        "armor_effect_source": "a8ceecbe73e5a8ffa4b6db278addc0968d2e8faf66a59268b4dd31c8ccebb2dd"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:696061e48c9aad839613bb3ffd5eb0912ef7204bcc705deeabab2bea038838f7",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "0330ea27c66d8267f0d7c5080767398f018026f3fe80675db84a543a8151ced8"
+        "occurrence_source": "0330ea27c66d8267f0d7c5080767398f018026f3fe80675db84a543a8151ced8",
+        "armor_effect_source": "192213600d58ab15628b005fcf47eb4572b4921e167bb706439121fca3c4a081"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2a5070968e353861dbe368f0a59946e064d7e8f262186baea12426b9da243f1a",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "e711594a8bcdfa0824db32986a24cc1aa6db6e1030da4208ce0ce5627afce10f"
+        "occurrence_source": "e711594a8bcdfa0824db32986a24cc1aa6db6e1030da4208ce0ce5627afce10f",
+        "armor_effect_source": "1c5f79ddd4aa980919d677230dc78449f98c19bdc3f5597717cdbac3b5dd8f75"
     },
     {
         "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
             {
                 "name": "Acid Resistance",
                 "type": "Competence",
@@ -82046,7 +81898,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:15ab42d377738097364aba268d5149339a543a755c20568cb6f3782bd5303410"
+        "url_source": "wiki_socket_path:15ab42d377738097364aba268d5149339a543a755c20568cb6f3782bd5303410",
+        "armor_effect_source": "2326032b82c850ca4d62a3720a2f51286a4fc1f7332cebd4303301b5c4df4c23"
     },
     {
         "affixes": [

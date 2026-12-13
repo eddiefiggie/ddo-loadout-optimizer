@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 526 and owners.keys() == records.keys()
+    assert len(records) == 555 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 937
+    assert count == 968
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3904,6 +3904,66 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("The Big Top", {"tooltips": {"Otto's Resistible Dance": "Caster level 6, unlimited charges."}}),
         ("The Blood of Demons", {"positions": [[0, 0]]}),
         ("The Blood of Demons", {"tooltips": {"Blood Rage": "Wearer always gains +8 Strength and Constitution."}}),
+        ("The Butcher's Mind", {"positions": [[2, 0]]}),
+        ("The Butcher's Mind", {"tooltips": {"Legendary Ash": "Passive personal Magical Resistance Rating and Universal Spell Power."}}),
+        ("The Darkwood Skull", {"positions": [[2, 0]]}),
+        ("The Darkwood Skull", {"sheet": {"armor_check_penalty": -5}}),
+        ("The Disciplinator", {"positions": [[1, 0]]}),
+        ("The Disciplinator", {"tooltips": {"Smiting Weapons": "Deals 4d6 Bane on every hit."}}),
+        ("The Dragon Dagger", {"positions": [[3, 0]]}),
+        ("The Dragon Dagger", {"tooltips": {"Dragon's Edge 3": "3% bypass and bleeding on each hit."}}),
+        ("The Dumpster Fire", {"positions": [[3, 0]]}),
+        ("The Dumpster Fire", {"tooltips": {"Shield +8": "+8 Enhancement AC while blocking."}}),
+        ("The Hallowed Splinters", {"positions": [[1, 0]]}),
+        ("The Hallowed Splinters", {"tooltips": {"Mind Tear": "On critical hits increase wearer MRR."}}),
+        ("The Heart of the Prince", {"positions": [[2, 0]]}),
+        ("The Heart of the Prince", {"tooltips": {"Lifeblood of the Undead Prince": "+53 Competence Repair Amplification."}}),
+        ("The Heart's Walls", {"positions": [[0, 0]]}),
+        ("The Heart's Walls", {"tooltips": {"Legendary Conditioning +20%": "While blocking gain 20 hit points."}}),
+        ("The Immortal Sun Flask", {"positions": [[0, 0]]}),
+        ("The Immortal Sun Flask", {"tooltips": {"Brilliance of the Shattered Sun": "Activated Light spell, one charge daily."}}),
+        ("The Inferno's Demands", {"positions": [[2, 0]]}),
+        ("The Inferno's Demands", {"tooltips": {"Fire Vulnerability": "Target takes 1% more fire damage only."}}),
+        ("The Inferno's Desire", {"positions": [[2, 0]]}),
+        ("The Inferno's Desire", {"tooltips": {"Mind Tear": "On critical hit grant personal spell power."}}),
+        ("The Iron Tabernacle", {"tooltips": {"Sunburst 45": "Caster level 45."}}),
+        ("The Iron Tabernacle", {"positions": [[2, 0]]}),
+        ("The Labrythine Edge", {"tooltips": {"Keen": "Permanent Fortification bypass."}}),
+        ("The Legendary Dumpster Fire", {"positions": [[3, 0]]}),
+        ("The Legendary Dumpster Fire", {"tooltips": {"Shield +13": "While blocking gain +13 Enhancement AC."}}),
+        ("The Legendary Iron Tabernacle", {"revision": 699181}),
+        ("The Legendary Iron Tabernacle", {"tooltips": {"Sunburst 117": "Caster level 117."}}),
+        ("The Legendary Magic Conch", {"caster_level": 3}),
+        ("The Legendary Magic Conch", {"recharge_per_day": 30}),
+        ("The Legendary Mistfallen", {"positions": [[2, 0]]}),
+        ("The Legendary Mistfallen", {"tooltips": {"Illusory Death 3": "Increases maximum caster level for all spells by 3."}}),
+        ("The Legendary Willbreaker", {"positions": [[2, 0]]}),
+        ("The Legendary Willbreaker", {"tooltips": {"Improved Shattermantle": "+6 personal Spell Penetration."}}),
+        ("The Magic Conch", {"caster_level": 30}),
+        ("The Magic Conch", {"recharge_per_day": 5}),
+        ("The Masque", {"caster_level": 28}),
+        ("The Masque", {"recharge_per_day": 29}),
+        ("The Mistfallen", {"revision": 689876}),
+        ("The Mistfallen", {"tooltips": {"Illusory Death 1": "Raises maximum caster level for all spells."}}),
+        ("The Sixth Toe of the Shadow King", {"positions": [[2, 0]]}),
+        ("The Sixth Toe of the Shadow King", {"tooltips": {"Smoke Screen +40%": "+40% Insight bonus to Concealment Percentage."}}),
+        ("The Skull of the Horned King", {"positions": [[2, 0]]}),
+        ("The Skull of the Horned King", {"tooltips": {"Enhanced Bloodrage": "Passively increases Constitution."}}),
+        ("The Slayer of the Living", {"positions": [[2, 0]]}),
+        ("The Slayer of the Living", {"tooltips": {"Revel in Blood (Magic)": "Every weapon strike deals 2d6 Force damage."}}),
+        ("The Slime Father's Staff", {"positions": [[2, 0], [1, 1]]}),
+        ("The Slime Father's Staff", {"tooltips": {"Legendary Slime": "Grants the wearer PRR and MRR."}}),
+        ("The Slime Father's Staff", {"tooltips": {"Revel in Blood (Bludgeoning)": "On every hit: 16d6 Bludgeoning."}}),
+        ("The Turmoil Within (level 13)", {"positions": [[1, 0]]}),
+        ("The Turmoil Within (level 13)", {"tooltips": {"Attack Bonus +2": "+2 Insight bonus to attack rolls."}}),
+        ("The Turmoil Within (level 23)", {"positions": [[1, 0]]}),
+        ("The Turmoil Within (level 23)", {"tooltips": {"Attack Bonus +4": "+4 Insight bonus to attack rolls."}}),
+        ("The Turmoil Within (level 24)", {"positions": [[1, 0]]}),
+        ("The Turmoil Within (level 24)", {"tooltips": {"Attack Bonus +4": "+4 Insight bonus to attack rolls."}}),
+        ("The Turmoil Within (level 25)", {"positions": [[3, 0]]}),
+        ("The Turmoil Within (level 25)", {"tooltips": {"Attack Bonus +4": "+4 Insight bonus to attack rolls."}}),
+        ("The Repulsor Boots", {"positions": [[1, 0]]}),
+        ("The Repulsor Boots", {"tooltips": {"Enhanced Jet Propulsion": "Passively increases movement speed by 30%."}}),
         ("Sly Gloves", {"race_required": "None"}),
         ("Sly Gloves", {"positions": [[0, 0]]}),
         ("Sly Gloves", {"tooltips": {"Attack Bonus +2": "+2 Enhancement to attack rolls."}}),
