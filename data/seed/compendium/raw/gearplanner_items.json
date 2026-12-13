@@ -81680,13 +81680,7 @@
         "armor_effect_source": "4dc58969e0a412d1adf1863f607be84e93d4aeb0a0dc1f4bd209b1a5d3c147a6"
     },
     {
-        "affixes": [
-            {
-                "name": "Bloodrage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "head_prefix_source": "a58c4493086f7841a97dc9de232a6f1ba07c5766958e373cc896cca11e2907ab",
         "name": "The Skull of the Horned King",
         "pack_source": "wiki_quests",
@@ -81695,7 +81689,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "eef851d921fc067fb2de0fdb3f87afce51c2140fbc91d7cd553cca76669338a7"
+        "occurrence_source": "eef851d921fc067fb2de0fdb3f87afce51c2140fbc91d7cd553cca76669338a7",
+        "armor_effect_source": "97c1b17c8e1aa85e7a3d263fe711dd061c1498f10dafc0e5bf3e1782b3afa6fd"
     },
     {
         "affixes": [],
@@ -81709,13 +81704,7 @@
         "unique_weapon_prefix_source": "296fcb6df0c730712578615665427fc89be1c4423c794733e9d596d382cad9f1"
     },
     {
-        "affixes": [
-            {
-                "name": "Revel in Blood (Magic)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Slayer of the Living",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81723,7 +81712,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa",
         "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c",
-        "affix_carrier_source": "partial:item:passive:2fe629b04879262493942828b56e70261b5c52b5c38bf85a9ff9e5c6ce8dc433"
+        "affix_carrier_source": "partial:item:passive:2fe629b04879262493942828b56e70261b5c52b5c38bf85a9ff9e5c6ce8dc433",
+        "armor_effect_source": "73d6c62f7f789143c98acad2ec8245891ad03c95fb38e4a987b686bd59475933"
     },
     {
         "affixes": [

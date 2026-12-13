@@ -16435,6 +16435,56 @@
       },
       "binding": "Bound to Character on Acquire",
       "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Skull of the Horned King": {
+      "name": "The Skull of the Horned King",
+      "url": "/page/Item:The_Skull_of_the_Horned_King",
+      "revision": 714102,
+      "ml": 35,
+      "slot": "Helm",
+      "type": "Head items",
+      "prefix": [
+        "Relentless Fury",
+        "Armor-Piercing 25%",
+        "Doublestrike 18%",
+        "Enhanced Bloodrage"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enhanced Bloodrage": "Small chance on taking damage or killing an enemy: the wearer gains Melee Power, Constitution and damage while Armor Class is reduced."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Slayer of the Living": {
+      "name": "The Slayer of the Living",
+      "url": "/page/Item:The_Slayer_of_the_Living",
+      "revision": 665376,
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "prefix": [
+        "Spellcasting Implement +34",
+        "+15 Enhancement Bonus",
+        "Potency +116",
+        "Revel in Blood (Magic)"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Revel in Blood (Magic)": "Attacks and offensive spells can deal Bane damage over time to creatures vulnerable to Bleeding. On offensive spellcast: 2d6 Force Damage."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Relentless end chest"
     }
   }
 }

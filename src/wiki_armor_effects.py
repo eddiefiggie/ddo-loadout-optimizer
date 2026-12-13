@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Skull of the Horned King": {"Enhanced Bloodrage": ("Bloodrage", "Bool", 1)},
+    "The Slayer of the Living": {"Revel in Blood (Magic)": ("Revel in Blood (Magic)", "Bool", 1)},
     "The Sixth Toe of the Shadow King": {"Smoke Screen +40%": ("Smoke Screen", "Enhancement", "40")},
     "The Inferno's Demands": {"Fire Vulnerability": ("Fire Vulnerability", "Bool", 1)},
     "The Inferno's Desire": {"Mind Tear": ("Mind Tear", "Bool", 1)},
