@@ -6670,13 +6670,18 @@
       ],
       "positions": [
         [
+          2,
+          0
+        ],
+        [
           3,
           1
         ]
       ],
       "tooltips": {
         "Identity Crisis": "Enemies hit with the weapon have significantly slowed movement.",
-        "Nearly Finished": "Nested entries: Purple augment slot, Fetters of Unreality, Completed Weapon."
+        "Nearly Finished": "Nested entries: Purple augment slot, Fetters of Unreality, Completed Weapon.",
+        "Keen": "Passively doubles this weapon's base critical threat range. Does not stack with Improved Critical. This weapon's vorpal strikes bypass all Fortification."
       }
     },
     "Calamity, a Brush with Death": {
@@ -15857,6 +15862,579 @@
       },
       "race": "None",
       "binding": "Bound to Account on Acquire"
+    },
+    "The Butcher's Mind": {
+      "name": "The Butcher's Mind",
+      "url": "/page/Item:The_Butcher%27s_Mind",
+      "revision": 714109,
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "prefix": [
+        "+16 Orb Bonus",
+        "Power of the Moonlit Haunt +169",
+        "Moonlit Haunt Lore +25%",
+        "Legendary Ash"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Ash": "Attacks and offensive spells have a chance to reduce enemy Magical Resistance Rating and Universal Spell Power."
+      },
+      "race": "None",
+      "required_trait": "None",
+      "proficiency": "Magical Training",
+      "binding": "Bound to Character on Acquire"
+    },
+    "The Darkwood Skull": {
+      "name": "The Darkwood Skull",
+      "url": "/page/Item:The_Darkwood_Skull",
+      "revision": 716593,
+      "ml": 4,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Sheltering +8",
+        "Heroism",
+        "Darkwood"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Darkwood": "Half the weight of normal wood, +1 hardness, and armor check penalty reduced by 2."
+      },
+      "proficiency": "Tower Shield Proficiency",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Account on Acquire",
+      "material": "Darkwood",
+      "sheet": {
+        "weight_lb": 50,
+        "hardness": 30,
+        "armor_check_penalty": -7,
+        "shield_bonus": 12,
+        "maximum_dexterity_bonus": 2,
+        "damage_reduction": 10,
+        "arcane_spell_failure_percent": 50
+      }
+    },
+    "The Disciplinator": {
+      "name": "The Disciplinator",
+      "url": "/page/Item:The_Disciplinator",
+      "revision": 682843,
+      "ml": 9,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier III",
+        "Electrical Lash",
+        "Smiting Weapons"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Smiting Weapons": "While wearing this rune arm, melee and ranged weapons destroy a construct on an attack roll of 20 confirmed as a critical hit. Red-named constructs and constructs above 1,000 HP are excluded. No ordinary Smiting 4d6 Bane on hit or 100 fallback damage."
+      },
+      "required_feat": "Artificer Rune Arm Use",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Plane of Night raid warded chest"
+    },
+    "The Dragon Dagger": {
+      "name": "The Dragon Dagger",
+      "url": "/page/Item:The_Dragon_Dagger",
+      "revision": 718181,
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Reverberating 3",
+        "Screeching 7",
+        "Paralyzing",
+        "Dragon's Edge 3"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Dragon's Edge 3": "+9% Enhancement bonus to bypass enemy Fortification. On critical hits, 3d8 Bleeding damage to vulnerable targets."
+      },
+      "wiki_type": "Martial Dagger",
+      "weapon_class": "Piercing",
+      "listed_base_damage": "Slash/Magic",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Going Rogue end chest"
+    },
+    "The Dumpster Fire": {
+      "name": "The Dumpster Fire",
+      "url": "/page/Item:The_Dumpster_Fire",
+      "revision": 635332,
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Trash Shot",
+        "Combustion +94",
+        "Fire Lore +14%",
+        "Shield +8"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shield +8": "While equipped, magical force grants +8 Shield bonus to Armor Class. Does not stack with an equipped shield."
+      },
+      "required_feat": "Artificer Rune Arm Use",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Scavenger Hunt end chest"
+    },
+    "The Hallowed Splinters": {
+      "name": "The Hallowed Splinters",
+      "url": "/page/Item:The_Hallowed_Splinters",
+      "revision": 667157,
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Heavy Crossbows",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Mind Tear"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Mind Tear": "This weapon reduces foes' Magical Resistance Rating and Spell Power."
+      },
+      "proficiency": "Simple",
+      "race": "None",
+      "required_trait": "None",
+      "accepts_sentience": "Yes",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Project Nemesis end chest"
+    },
+    "The Heart of the Prince": {
+      "name": "The Heart of the Prince",
+      "url": "/page/Item:The_Heart_of_the_Prince",
+      "revision": 707886,
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "prefix": [
+        "+15 Orb Bonus",
+        "Lifeblood of the Undead Prince"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Lifeblood of the Undead Prince": "The wearer gains +53 Competence Positive Healing Amplification, +53 Enhancement Repair Healing Amplification and +53 Profane Negative Healing Amplification. The separate entries at positions 2 through 4 describe the same benefits. The in-game Repair tooltip incorrectly calls its bonus Competence."
+      },
+      "required_trait": "None",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Feywild Feytwisted chests"
+    },
+    "The Heart's Walls": {
+      "name": "The Heart's Walls",
+      "url": "/page/Item:The_Heart%27s_Walls",
+      "revision": 665643,
+      "ml": 34,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Legendary Conditioning +20%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Conditioning +20%": "+20% Legendary bonus to maximum hit points."
+      },
+      "proficiency": "Tower Shield Proficiency",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Relentless end chest"
+    },
+    "The Immortal Sun Flask": {
+      "name": "The Immortal Sun Flask",
+      "url": "/page/Item:The_Immortal_Sun_Flask",
+      "revision": 713315,
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Darts",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Brilliance of the Shattered Sun"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Brilliance of the Shattered Sun": "While equipped, offensive attacks and spells have a chance for a burst of Light damage and enemy Blinding."
+      },
+      "required_trait": "None",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Too Cold to Continue optional path on floor"
+    },
+    "The Inferno's Demands": {
+      "name": "The Inferno's Demands",
+      "url": "/page/Item:The_Inferno%27s_Demands",
+      "revision": 690211,
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "prefix": [
+        "+29 Implement Bonus",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Fire Vulnerability"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Fire Vulnerability": "On hit applies a stack of Vulnerable: the target takes 1% more damage for 3 seconds, up to 20 stacks; it loses one stack on expiration. May occur once per second on hit."
+      },
+      "proficiency": "Exotic",
+      "weapon_class": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Hunt or Be Hunted end chest"
+    },
+    "The Inferno's Desire": {
+      "name": "The Inferno's Desire",
+      "url": "/page/Item:The_Inferno%27s_Desire",
+      "revision": 672490,
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "prefix": [
+        "+29 Implement Bonus",
+        "+15 Enhancement Bonus",
+        "Overwhelming Incineration",
+        "Mind Tear"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Mind Tear": "This weapon reduces foes' Magical Resistance Rating and Spell Power."
+      },
+      "proficiency": "Exotic",
+      "weapon_class": "Slashing",
+      "race": "None",
+      "required_trait": "None",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Hunt or Be Hunted end chest"
+    },
+    "The Iron Tabernacle": {
+      "name": "The Iron Tabernacle",
+      "url": "/page/Item:The_Iron_Tabernacle",
+      "revision": 699181,
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Dwarven War Axes",
+      "race": "None",
+      "required_trait": "None",
+      "proficiency": "Exotic",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Coruscating 3",
+        "Blazing 7",
+        "Sunburst 45"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sunburst 45": "An occasional nova of light blinds the struck enemy for 6 seconds unless it succeeds on a DC 45 Reflex save."
+      }
+    },
+    "The Legendary Dumpster Fire": {
+      "name": "The Legendary Dumpster Fire",
+      "url": "/page/Item:The_Legendary_Dumpster_Fire",
+      "revision": 635373,
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier V",
+        "Trash Shot",
+        "Combustion +142",
+        "Fire Lore +21%",
+        "Shield +13"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shield +13": "While equipped, magical force grants +13 Shield bonus to Armor Class. Does not stack with an equipped shield."
+      },
+      "required_feat": "Artificer Rune Arm Use"
+    },
+    "The Legendary Iron Tabernacle": {
+      "name": "The Legendary Iron Tabernacle",
+      "url": "/page/Item:The_Legendary_Iron_Tabernacle",
+      "revision": 699983,
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Dwarven War Axes",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Coruscating 7",
+        "Blazing 16",
+        "Sunburst 117"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Sunburst 117": "An occasional nova blinds the struck enemy for six seconds unless it succeeds on a DC 117 Reflex save."
+      },
+      "required_trait": "None"
+    },
+    "The Legendary Magic Conch": {
+      "name": "The Legendary Magic Conch",
+      "url": "/page/Item:The_Legendary_Magic_Conch",
+      "revision": 635380,
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Horn of Thunder"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Horn of Thunder": "Activated Horn of Thunder, caster level 30, three charges, three recharged per day."
+      },
+      "race": "None",
+      "caster_level": 30,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "The Legendary Mistfallen": {
+      "name": "The Legendary Mistfallen",
+      "url": "/page/Item:The_Legendary_Mistfallen",
+      "revision": 689876,
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "prefix": [
+        "+15 Orb Bonus",
+        "Insightful Mystic Diversion +9%",
+        "Insightful Spell Focus Mastery +3",
+        "Illusory Death 3"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Illusory Death 3": "Increases caster level for Illusion and Necromancy spells by 3."
+      },
+      "race": "None",
+      "required_trait": "None"
+    },
+    "The Legendary Willbreaker": {
+      "name": "The Legendary Willbreaker",
+      "url": "/page/Item:The_Legendary_Willbreaker",
+      "revision": 713490,
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Improved Shattermantle"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Improved Shattermantle": "When this weapon strikes a foe with Spell Resistance, it reduces that foe's Spell Resistance by 6 for 9 seconds. Only one Shattermantle effect at a time."
+      },
+      "proficiency": "Martial",
+      "race": "None",
+      "required_trait": "None"
+    },
+    "The Magic Conch": {
+      "name": "The Magic Conch",
+      "url": "/page/Item:The_Magic_Conch",
+      "revision": 635390,
+      "ml": 6,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Horn of Thunder"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Horn of Thunder": "Activated Horn of Thunder, caster level 5, three charges, three recharged per day."
+      },
+      "race": "None",
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "The Masque": {
+      "name": "The Masque",
+      "url": "/page/Item:The_Masque",
+      "revision": 681135,
+      "ml": 28,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "prefix": [
+        "Howl of Terror"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Howl of Terror": "Activated Howl of Terror, caster level 29, three charges, three recharged per day."
+      },
+      "race": "None",
+      "caster_level": 29,
+      "charges": 3,
+      "recharge_per_day": 3,
+      "exclusive": true,
+      "acquisition": "Curse of Strahd warded chest"
+    },
+    "The Mistfallen": {
+      "name": "The Mistfallen",
+      "url": "/page/Item:The_Mistfallen",
+      "revision": 690667,
+      "ml": 10,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "prefix": [
+        "+5 Orb Bonus",
+        "Insightful Mystic Diversion +4%",
+        "Insightful Spell Focus Mastery +1",
+        "Illusory Death 1"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Illusory Death 1": "Increases caster level by 1 when casting Illusion and Necromancy spells."
+      },
+      "race": "None",
+      "required_trait": "None"
+    },
+    "The Repulsor Boots": {
+      "name": "The Repulsor Boots",
+      "url": "/page/Item:The_Repulsor_Boots",
+      "revision": 647685,
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "race": "None",
+      "acquisition": "Legendary Lord of Blades end chest",
+      "prefix": [
+        "Enhanced Jet Propulsion"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enhanced Jet Propulsion": "Activated on the wearer to propel them forward. Five-minute recharge between uses."
+      }
+    },
+    "The Sixth Toe of the Shadow King": {
+      "name": "The Sixth Toe of the Shadow King",
+      "url": "/page/Item:The_Sixth_Toe_of_the_Shadow_King",
+      "revision": 715901,
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Shielded by Moonlight",
+        "Smoke Screen +40%"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Smoke Screen +40%": "+40% Enhancement bonus to Concealment Percentage."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
     }
   }
 }
