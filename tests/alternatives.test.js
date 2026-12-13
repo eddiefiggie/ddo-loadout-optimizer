@@ -367,6 +367,44 @@ const tradeModel = () => ({
     assert.strictEqual(A.craftCount(sol), 2, "one TF + one GS placement count as two crafting steps");
   });
 
+  function essenceAlternative(before, after, gainAxis, meta) {
+    function solution(prefix, placements) {
+      return {
+        chosen: ["Ring", "Neck"].map((slot) => ({ slot, variant: item(prefix + slot, slot, []) })),
+        effective: { Intelligence: 10 }, ...placements,
+      };
+    }
+    const optimum = solution("original", before);
+    const candidate = { sol: solution("alternative", after), gainAxis, meta };
+    const analyzed = A.analyzeAlternative(optimum, candidate, { targets: ["Intelligence"] });
+    const ranked = A.rankAlternatives([analyzed], optimum);
+    assert.strictEqual(ranked.length, 1);
+    assert.strictEqual(ranked[0].totalCost, 0);
+    return { alternative: ranked[0], html: R.renderAltCards(ranked) };
+  }
+
+  await test("#1330: three placements to two saves one crafting step on the ranked card", () => {
+    const { alternative, html } = essenceAlternative(
+      { essPlaced: [{}, {}], augmentsPlaced: [{}] }, { essPlaced: [{}, {}] }, "crafts", { optCrafts: 3 });
+    assert.strictEqual(alternative.gainMag, 1);
+    assert.strictEqual(alternative.gainText, "1 fewer crafting step");
+    assert.ok(html.includes("1 fewer crafting step<"));
+  });
+
+  await test("#1330: two augments to two Essence placements earns no secondary crafting badge", () => {
+    const { alternative, html } = essenceAlternative(
+      { augmentsPlaced: [{}, {}] }, { essPlaced: [{}, {}] }, "unranked", { stat: "Dodge", zeroCost: true });
+    assert.ok(!alternative.tags.includes("cheaper crafting"));
+    assert.ok(!html.includes("cheaper crafting"));
+  });
+
+  await test("#1330: removing two Essence placements earns the secondary crafting badge", () => {
+    const { alternative, html } = essenceAlternative(
+      { essPlaced: [{}, {}] }, {}, "unranked", { stat: "Dodge", zeroCost: true });
+    assert.ok(alternative.tags.includes("cheaper crafting"));
+    assert.ok(html.includes("cheaper crafting"));
+  });
+
   // ---- #91 U7 (KTD7/R11): the "more utility effects" family ----
 
   const SENT = require("../web/model.js").UTILITY_SENTINEL;

@@ -2,13 +2,13 @@
 // (no DOM); the card rendering lives in results.js (U4). Consumes the raw candidates
 // from solver.js generateAlternatives.
 
-// #321 — counts the seven grindable craft families, in lockstep with the
+// #321 — counts the grindable craft families, in lockstep with the
 // craftVars/optCrafts/solCrafts sites in solver.js generateAlternatives. Roll
 // groups and set-membership picks are excluded as intended (see the comment there).
 function craftCount(sol) {
   return (sol.augmentsPlaced || []).length + (sol.dinoPlaced || []).length
     + (sol.ncPlaced || []).length + (sol.vikPlaced || []).length + (sol.sealPlaced || []).length
-    + (sol.lgsPlaced || []).length + (sol.slaversPlaced || []).length;
+    + (sol.lgsPlaced || []).length + (sol.slaversPlaced || []).length + (sol.essPlaced || []).length;
 }
 
 function buildKey(sol) {
@@ -71,7 +71,10 @@ function analyzeAlternative(optimum, candidate, query) {
     gainText = g ? `+${g.delta} ${g.stat}` : `${meta.stat} capped at ${meta.cap}`;
   }
   else if (gainAxis === "unranked") gainText = `${meta.zeroCost ? "free " : ""}+${meta.stat}`;
-  else gainText = `${meta.optCrafts - craftCount(sol)} fewer crafting steps`;
+  else {
+    const saved = meta.optCrafts - craftCount(sol);
+    gainText = `${saved} fewer crafting step${saved === 1 ? "" : "s"}`;
+  }
 
   // Sets this candidate newly activates vs the optimum (U7): the render layer
   // expands these to their granted affixes so an alternative names the concrete
