@@ -192,6 +192,29 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Thorn Blade (level 30)": {
+        "Critical Wounding 3": ("Critical Wounding", "Bool", 1),
+        "Legendary Cursespewing": ("Legendary Cursespewing", "Bool", 1),
+    },
+    "Thorn Boots": {"Rough Hide +3": ("Armor Class", "Primal Natural", "3")},
+    "Thorn Blade (level 20)": {
+        "Critical Wounding 2": ("Critical Wounding", "Bool", 1),
+    },
+    "Thorn Blade (level 25)": {
+        "Critical Wounding 3": ("Critical Wounding", "Bool", 1),
+        "Cursespewing": ("Cursespewing", "Bool", 1),
+    },
+    "Thorn Blade (level 10)": {
+        "Critical Wounding 2": ("Critical Wounding", "Bool", 1),
+    },
+    "Thorn Blade (level 15)": {
+        "Critical Wounding 2": ("Critical Wounding", "Bool", 1),
+        "Cursespewing": ("Cursespewing", "Bool", 1),
+    },
+    "The Unbreakable Divinity": {"Temperance of Spirit": ("Temperance of Spirit", "Bool", 1)},
+    "The Unspeakable Power": {"Legendary Ash": ("Legendary Ash", "Bool", 1)},
+    "The Volley's Aria": {"Shadow Striker": ("Shadow Striker", "Bool", 1)},
+    "The Wide Open Sky": {"Soul Tear": ("Soul Tear", "Bool", 1)},
     "The Turmoil Within (level 25)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Turmoil Within (level 23)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Turmoil Within (level 24)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
@@ -1177,6 +1200,11 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Thorn Blade (level 30)": (707100, 739681),
+    "Thorn Blade (level 20)": (707098, 739686),
+    "Thorn Blade (level 25)": (707099, 739687),
+    "Thorn Blade (level 10)": (707096, 739684),
+    "Thorn Blade (level 15)": (707097, 739685),
     "Sinister Handaxe": (671282, 724198),
     "Signet of Caustic Persuasion": (634755, 731233),
     "Scepter of the Fleshweaver": (689645, 731240),

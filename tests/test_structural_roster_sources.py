@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 555 and owners.keys() == records.keys()
+    assert len(records) == 565 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 968
+    assert count == 981
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3962,6 +3962,38 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("The Turmoil Within (level 24)", {"tooltips": {"Attack Bonus +4": "+4 Insight bonus to attack rolls."}}),
         ("The Turmoil Within (level 25)", {"positions": [[3, 0]]}),
         ("The Turmoil Within (level 25)", {"tooltips": {"Attack Bonus +4": "+4 Insight bonus to attack rolls."}}),
+        ("The Unbreakable Divinity", {"positions": [[2, 1]]}),
+        ("The Unbreakable Divinity", {"tooltips": {"Temperance of Spirit": "+1 Quality Physical Resistance Rating for all wearers."}}),
+        ("The Unspeakable Power", {"positions": [[4, 0]]}),
+        ("The Unspeakable Power", {"tooltips": {"Legendary Ash": "Grants the wearer Magical Resistance Rating and Universal Spell Power."}}),
+        ("The Volley's Aria", {"positions": [[1, 0]]}),
+        ("The Volley's Aria", {"tooltips": {"Shadow Striker": "Passively grants +3% Enhancement Doublestrike and Doubleshot."}}),
+        ("The Wide Open Sky", {"positions": [[3, 0]]}),
+        ("The Wide Open Sky", {"tooltips": {"Soul Tear": "Grants the wearer Physical Resistance Rating and Healing Amplification."}}),
+        ("Thorn Blade (level 10)", {"identity_revision": 739684}),
+        ("Thorn Blade (level 10)", {"revision": 707096}),
+        ("Thorn Blade (level 10)", {"positions": [[3, 0]]}),
+        ("Thorn Blade (level 10)", {"tooltips": {"Critical Wounding 2": "Wearer gains 2 Constitution."}}),
+        ("Thorn Blade (level 15)", {"identity_revision": 739685}),
+        ("Thorn Blade (level 15)", {"revision": 707097}),
+        ("Thorn Blade (level 15)", {"positions": [[3, 0]]}),
+        ("Thorn Blade (level 15)", {"tooltips": {"Critical Wounding 2": "Wearer gains 2 Constitution."}}),
+        ("Thorn Blade (level 15)", {"tooltips": {"Cursespewing": "Every hit grants the wearer +4 Morale."}}),
+        ("Thorn Blade (level 20)", {"revision": 707098}),
+        ("Thorn Blade (level 20)", {"identity_revision": 739686}),
+        ("Thorn Blade (level 20)", {"positions": [[3, 0]]}),
+        ("Thorn Blade (level 20)", {"tooltips": {"Critical Wounding 2": "Wearer gains Constitution."}}),
+        ("Thorn Blade (level 25)", {"revision": 707099}),
+        ("Thorn Blade (level 25)", {"identity_revision": 739687}),
+        ("Thorn Blade (level 25)", {"positions": [[3, 0]]}),
+        ("Thorn Blade (level 25)", {"tooltips": {"Critical Wounding 3": "Wearer gains Constitution."}}),
+        ("Thorn Blade (level 25)", {"tooltips": {"Cursespewing": "Every hit grants the wearer +4 Morale."}}),
+        ("Thorn Blade (level 30)", {"revision": 707100}),
+        ("Thorn Blade (level 30)", {"positions": [[3, 0], [5, 1]]}),
+        ("Thorn Blade (level 30)", {"tooltips": {"Critical Wounding 3": "Grants wearer Constitution."}}),
+        ("Thorn Blade (level 30)", {"tooltips": {"Legendary Cursespewing": "Deals 1–6 damage."}}),
+        ("Thorn Boots", {"positions": [[3, 0]]}),
+        ("Thorn Boots", {"tooltips": {"Rough Hide +3": "+3 Natural Armor bonus."}}),
         ("The Repulsor Boots", {"positions": [[1, 0]]}),
         ("The Repulsor Boots", {"tooltips": {"Enhanced Jet Propulsion": "Passively increases movement speed by 30%."}}),
         ("Sly Gloves", {"race_required": "None"}),

@@ -16613,6 +16613,297 @@
       "binding": "Bound to Character on Equip",
       "acquisition": "Return to Gianthold Tor Black Dragon chest, Epic Elite",
       "required_feat": "Artificer Rune Arm Use"
+    },
+    "The Unbreakable Divinity": {
+      "name": "The Unbreakable Divinity",
+      "url": "/page/Item:The_Unbreakable_Divinity",
+      "revision": 715900,
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "prefix": [
+        "Extra Smites 3",
+        "Temperance of Spirit"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Temperance of Spirit": "+1 Quality Physical Resistance Rating per Religious Lore feat the wearer has."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Unspeakable Power": {
+      "name": "The Unspeakable Power",
+      "url": "/page/Item:The_Unspeakable_Power",
+      "revision": 714110,
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "prefix": [
+        "+16 Orb Bonus",
+        "Necromancy Focus +14",
+        "Insightful Nullification +84",
+        "Legendary Ash"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Legendary Ash": "Attacks and offensive spells have a chance to reduce the target’s Magical Resistance Rating and Universal Spell Power."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Volley's Aria": {
+      "name": "The Volley's Aria",
+      "url": "/page/Item:The_Volley%27s_Aria",
+      "revision": 715899,
+      "ml": 35,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "prefix": [
+        "Shadow Striker"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Shadow Striker": "Passively grants +3% Profane Doublestrike and Doubleshot, +15% Enhancement melee attack speed and +20% Enhancement ranged attack speed."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Wide Open Sky": {
+      "name": "The Wide Open Sky",
+      "url": "/page/Item:The_Wide_Open_Sky",
+      "revision": 667680,
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Soul Tear"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Soul Tear": "Reduces foes’ Physical Resistance Rating and Healing Amplification."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Project Nemesis warded chest"
+    },
+    "Thorn Blade (level 10)": {
+      "name": "Thorn Blade (level 10)",
+      "url": "/page/Item:Thorn_Blade_(level_10)",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707096,
+      "revision": 739684,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 3",
+        "Poison Blast 3",
+        "Critical Wounding 2"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 2": "On each critical hit the enemy takes 2 Constitution damage."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 15)": {
+      "name": "Thorn Blade (level 15)",
+      "url": "/page/Item:Thorn_Blade_(level_15)",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707097,
+      "revision": 739685,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 4",
+        "Poison Blast 4",
+        "Critical Wounding 2",
+        "Cursespewing"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 2": "On each critical hit the enemy takes 2 Constitution damage.",
+        "Cursespewing": "On a vorpal hit the enemy takes a −4 Morale penalty to attack rolls, saving throws and skill checks, plus 1–6 damage every 2 seconds for 12 seconds. Additional vorpal strikes while active extend the curse by 12 seconds."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 20)": {
+      "name": "Thorn Blade (level 20)",
+      "url": "/page/Item:Thorn_Blade_(level_20)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707098,
+      "revision": 739686,
+      "prefix": [
+        "+8 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 4",
+        "Poison Blast 4",
+        "Critical Wounding 2"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 2": "On each critical hit the enemy takes 2 Constitution damage."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 25)": {
+      "name": "Thorn Blade (level 25)",
+      "url": "/page/Item:Thorn_Blade_(level_25)",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707099,
+      "revision": 739687,
+      "prefix": [
+        "+10 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 5",
+        "Poison Blast 5",
+        "Critical Wounding 3",
+        "Cursespewing"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 3": "On each critical hit the enemy takes 3 Constitution damage.",
+        "Cursespewing": "On a vorpal hit the enemy takes a −4 Morale penalty to attack rolls, saving throws and skill checks, plus 1–6 damage every 2 seconds for 12 seconds. Additional vorpal strikes while active extend the curse by 12 seconds."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Blade (level 30)": {
+      "name": "Thorn Blade (level 30)",
+      "url": "/page/Item:Thorn_Blade_(level_30)",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "identity_revision": 707100,
+      "revision": 739681,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 6",
+        "Poison Blast 6",
+        "Critical Wounding 3",
+        "Legendary Cursespewing"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Critical Wounding 3": "On each critical hit the enemy takes 3 Constitution damage.",
+        "Legendary Cursespewing": "On a vorpal hit the enemy takes a −4 Morale penalty to attack rolls, saves and skill checks, plus 6d6+6 (12–42) damage every 2 seconds for 12 seconds. Additional vorpal strikes during the effect extend its duration by 12 seconds."
+      },
+      "weapon_class": "Slashing",
+      "attack_modifier": "Wisdom",
+      "damage_modifier": "Wisdom",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Spell-created",
+      "lifetime_note": "Expires in 30 minutes; destroyed on exiting the adventure, death or logout. Cannot be banked."
+    },
+    "Thorn Boots": {
+      "name": "Thorn Boots",
+      "url": "/page/Item:Thorn_Boots",
+      "ml": 5,
+      "slot": "Boots",
+      "type": "Feet items",
+      "revision": 635466,
+      "prefix": [
+        "Bloody Thorns",
+        "Wisdom +4",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Rough Hide +3": "+3 Primal bonus to natural armor."
+      },
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Witch Hunt end chest"
     }
   }
 }

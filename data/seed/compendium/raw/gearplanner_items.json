@@ -81934,11 +81934,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Temperance of Spirit",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Unbreakable Divinity",
@@ -81948,7 +81943,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:36d49a8865fbd9c2b4497729efd9d857cc17bb6789bca699c032d1c6ed687776",
-        "affix_carrier_source": "partial:item:passive:14bc4f88478b58f01edf9ae349de2fca51f4ad1e689960dcc0cd2a9f713236d5"
+        "affix_carrier_source": "partial:item:passive:14bc4f88478b58f01edf9ae349de2fca51f4ad1e689960dcc0cd2a9f713236d5",
+        "armor_effect_source": "1bb145f3fd1b2adb4268969436691e7237c855bf6cdda5ca955d6e910cc714af"
     },
     {
         "affixes": [],
@@ -81962,13 +81958,7 @@
         "armor_effect_source": "3f66fad657d8993c4cc08a3eb0c4a4770b650fafd9153aa719df3052fb739c27"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Ash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Unspeakable Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81976,7 +81966,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "orb_prefix_source": "80626fe9858eda25cf09b81d527449e5514b05eae3426832d5514f44f87f7819",
-        "affix_carrier_source": "partial:lines:5abdc0bcc6d2cba859754e85325e4fa5205c0349ba36a2a4ac62541d0f7b8af6"
+        "affix_carrier_source": "partial:lines:5abdc0bcc6d2cba859754e85325e4fa5205c0349ba36a2a4ac62541d0f7b8af6",
+        "armor_effect_source": "8d97a1c17a51d3804624f02284b66ebfd4ed0f1db61929b7f78470bf51ee9b82"
     },
     {
         "affixes": [],
@@ -81990,13 +81981,7 @@
         "large_shield_prefix_source": "923473a7bf5dd1e07cd739925beadc62accdef0af5647be5457b18aaf2bbb5da"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "hand_prefix_source": "07f61e2fcbded704c604a651295266a0616e19a3acaa63c3465daac5e60ed65d",
         "name": "The Volley's Aria",
         "pack_source": "wiki_quests",
@@ -82004,7 +81989,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:a6cd5534a06d870e02892adc12c6ba5d0fbbd3e63eea1969518df32daf8b6c5a"
+        "affix_carrier_source": "partial:item:passive:a6cd5534a06d870e02892adc12c6ba5d0fbbd3e63eea1969518df32daf8b6c5a",
+        "armor_effect_source": "c210205b98c3bd0c1d44762cc94f0d6aaaee8b3323ea6e5591ce016ab7e58c92"
     },
     {
         "affixes": [],
@@ -82038,13 +82024,7 @@
         "wrist_prefix_source": "319215889695416e009aa22deb0c004a91d68bdb71e5970201affd1ad6c5f602"
     },
     {
-        "affixes": [
-            {
-                "name": "Soul Tear",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Nearly Finished"
         ],
@@ -82055,7 +82035,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c0247b38abb8c536d514f99a97178d5a2ffc18954999291d658b4563c0acf84c",
         "affix_carrier_source": "partial:category:0:0:01f9ddeed6034e9f9c159a708566762d710ee78b954bd169ce273e49e9ac9ca9",
-        "occurrence_source": "0416df62316b5bc0a5e2546b00edff7da2275b1b9d09e9205179efb3791b1986"
+        "occurrence_source": "0416df62316b5bc0a5e2546b00edff7da2275b1b9d09e9205179efb3791b1986",
+        "armor_effect_source": "428e8865405c03da99790092297210a4f91b3023cec950efc0fbded7f563176b"
     },
     {
         "affixes": [],
@@ -82199,84 +82180,44 @@
         "url_source": "wiki_receipt_path:6ba45b19282c98f8105149f33200182f7b0af07d4adc137bc9e63ca7fa5783d7"
     },
     {
-        "affixes": [
-            {
-                "name": "Critical Wounding",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thorn Blade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dbed43c4a7a14dd930ccfb558b9a022b492ea9cc51e5f9cb8818fc291d156378",
-        "affix_carrier_source": "partial:category:item:passive:0bd5634082cc8fb32ced8fcd46b9316aaeca026e58b5c7d3bb46225e4bee0d4a"
+        "affix_carrier_source": "partial:category:item:passive:0bd5634082cc8fb32ced8fcd46b9316aaeca026e58b5c7d3bb46225e4bee0d4a",
+        "armor_effect_source": "ef79d6a122ad175ee3eebcdb25582d9c9fa2fb5ff0f8801999fb6071655325e0"
     },
     {
-        "affixes": [
-            {
-                "name": "Critical Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cursespewing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thorn Blade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c08da157cb5716c886da570cab7d3b7ec78a1bdfa849a22b97d2616458a9024",
-        "affix_carrier_source": "partial:category:item:passive:524b728deb802566d337f5bf5b63c41fc5517123224eb1fd3c13663b3938f776"
+        "affix_carrier_source": "partial:category:item:passive:524b728deb802566d337f5bf5b63c41fc5517123224eb1fd3c13663b3938f776",
+        "armor_effect_source": "a710e07611bcdcf62a7ed5d36ceaf4730986a1123e2119c0a7f0ffa76d151518"
     },
     {
-        "affixes": [
-            {
-                "name": "Critical Wounding",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thorn Blade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c930339fbc3329a11f04a1e7d05f8cb27af4c9d688935228776b61392fbf1b9d",
-        "affix_carrier_source": "partial:category:item:passive:ab251157f1cfb122672c3e12b3f9b56dc1a08eae93a96cfd8d15602f3344dd04"
+        "affix_carrier_source": "partial:category:item:passive:ab251157f1cfb122672c3e12b3f9b56dc1a08eae93a96cfd8d15602f3344dd04",
+        "armor_effect_source": "31e419dd2f0381b2ebe6ea3b6b84f11cd8a660678c516de8a467cf9585a58a4e"
     },
     {
-        "affixes": [
-            {
-                "name": "Critical Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cursespewing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thorn Blade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9115a5ac4191406e07be03cb2827d0c7c6302619f9d5e073ba1eda60d3b8c745",
-        "affix_carrier_source": "partial:category:item:passive:1696b8fba11907564065ddb08988eded879144dba4219fda4125f62b681ffc05"
+        "affix_carrier_source": "partial:category:item:passive:1696b8fba11907564065ddb08988eded879144dba4219fda4125f62b681ffc05",
+        "armor_effect_source": "2ccb8cfe020ef87ef3d5acf78e727499c6d549197556ac98d949c8e48071bffb"
     },
     {
-        "affixes": [
-            {
-                "name": "Critical Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Cursespewing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thorn Blade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0ad40dc65e068c6a0da65a0be52e4ee1f252a62e580408cb6b510718de94d7c2",
-        "affix_carrier_source": "partial:category:item:passive:88438c2d35871c7e4d225e136d8839816752617703419d11053b7d09e80b611c"
+        "affix_carrier_source": "partial:category:item:passive:88438c2d35871c7e4d225e136d8839816752617703419d11053b7d09e80b611c",
+        "armor_effect_source": "2beb8aaa6276fc6b30e545e0c7397703185e9890b9b923266fea9ac297d9208e"
     },
     {
         "affixes": [],
@@ -82286,20 +82227,15 @@
         "url_source": "wiki_receipt_path:6e436ebb40b0280a718a472819842cd261dc9d41437051fe3dbfe5c9d320fe23"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Thorn Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:227520ec33b4fdd8ca7423f4608eabeab168cb9a09c51cea48f600cc9e14813a"
+        "affix_carrier_source": "partial:item:passive:227520ec33b4fdd8ca7423f4608eabeab168cb9a09c51cea48f600cc9e14813a",
+        "armor_effect_source": "e2f48a41bbc5e68ad4219062d4c72c6b0a77b77fe838ce61487d86e67c48ff4e"
     },
     {
         "affixes": [],
