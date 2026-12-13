@@ -17397,6 +17397,31 @@
       "caster_level": 7,
       "charges": 1,
       "recharge_per_day": 1
+    },
+    "Vestments of Light": {
+      "name": "Vestments of Light",
+      "url": "/page/Item:Vestments_of_Light",
+      "ml": 2,
+      "revision": 708509,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "The Smuggler's Warehouse, Witch Doctor Chiku's Chest",
+      "prefix": [
+        "Cure Light Wounds — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Cure Light Wounds — 3 Charges": "Activated Cure Light Wounds, caster level 1, three charges, three recharged per day."
+      },
+      "caster_level": 1,
+      "charges": 3,
+      "recharge_per_day": 3
     }
   }
 }

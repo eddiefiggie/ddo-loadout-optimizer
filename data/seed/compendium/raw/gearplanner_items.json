@@ -84571,18 +84571,13 @@
         "affix_carrier_source": "numeric:2c8b6102f03a160bbabfa43f737fcd4f224df6c3f4c0adb25fb7d4aeb58c25ad"
     },
     {
-        "affixes": [
-            {
-                "name": "Cure Light Wounds clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vestments of Light",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:01a7455f4e833c303b9c1fe67e1e8d0e16f295994ad47da595f5d766c67ac498"
+        "url_source": "wiki_socket_path:01a7455f4e833c303b9c1fe67e1e8d0e16f295994ad47da595f5d766c67ac498",
+        "armor_effect_source": "fc7e28c4dcf7b73b1b554102bed5f00595ed7d7d3918205f6adca9463a7b25d8"
     },
     {
         "affixes": [],

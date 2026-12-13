@@ -192,6 +192,7 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Vestments of Light": {"Cure Light Wounds — 3 Charges": ("Cure Light Wounds clicky", "Bool", 1)},
     "Undying Gaze": {"Fear — 1 Charges": ("Fear clicky", "Bool", 1)},
     "Twisted Talisman": {"Blood Sacrifice — 3 Charges (Recharged/Day:1)": ("Blood Sacrifice clicky", "Bool", 1)},
     "Treasure Hunter's Spyglass (level 4)": {"Detect Secret Doors — 1 Charges": ("Detect Secret Doors clicky", "Bool", 1)},
