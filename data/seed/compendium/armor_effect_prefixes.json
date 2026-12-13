@@ -16485,6 +16485,59 @@
       },
       "binding": "Bound to Character on Acquire",
       "acquisition": "Relentless end chest"
+    },
+    "The Slime Father's Staff": {
+      "name": "The Slime Father's Staff",
+      "url": "/page/Item:The_Slime_Father%27s_Staff",
+      "revision": 714120,
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Legendary Slime",
+        "Revel in Blood (Bludgeoning)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Legendary Slime": "Attacks and offensive spells reduce enemy PRR and MRR by 10 each. Does not stack; refreshes on each hit.",
+        "Revel in Blood (Bludgeoning)": "Attacks and offensive spells can deal Bane damage over time to creatures vulnerable to Bleeding. On weapon critical: 16d6 Bludgeoning damage."
+      },
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Terror of the Demon Lords end chest"
+    },
+    "The Turmoil Within (level 13)": {
+      "name": "The Turmoil Within (level 13)",
+      "url": "/page/Item:The_Turmoil_Within_(level_13)",
+      "revision": 699740,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Acid Shot",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence bonus to attack rolls."
+      },
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Gianthold Tor Black Dragon chest"
     }
   }
 }

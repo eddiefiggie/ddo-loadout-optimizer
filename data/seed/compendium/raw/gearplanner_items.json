@@ -81716,25 +81716,15 @@
         "armor_effect_source": "73d6c62f7f789143c98acad2ec8245891ad03c95fb38e4a987b686bd59475933"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Bludgeoning)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Slime Father's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ad3e3ecec12f81505bd7bd138a58c67852421b700a75cdae8e33866f906b88a7",
-        "affix_carrier_source": "partial:category:item:passive:8d130d422e71eb34b883bf8082210258572e2f2c95ec57febeef2a8e326f11b4"
+        "affix_carrier_source": "partial:category:item:passive:8d130d422e71eb34b883bf8082210258572e2f2c95ec57febeef2a8e326f11b4",
+        "armor_effect_source": "573b87964b3889962e262de851fd6f246a4524ac00a2a16288b8ec52a7d3d9a0"
     },
     {
         "affixes": [],
@@ -81858,13 +81848,7 @@
         "affix_carrier_source": "numeric:f98ab65ec5cdfb2f2d70a5e0cf9a25668299ec6e2948417111ca334760423885"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -81872,7 +81856,8 @@
         "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6",
         "rune_arm_essence_source": "d9b6352bdb060a6eb8ff89f2354e8ef3ec6b53d8d07bd7932f1e1bfce85a885f",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "0463590aaa8989c0c26bfbd2071fecd62882d781937562d6a767695107e6c183"
+        "occurrence_source": "0463590aaa8989c0c26bfbd2071fecd62882d781937562d6a767695107e6c183",
+        "armor_effect_source": "a8ceecbe73e5a8ffa4b6db278addc0968d2e8faf66a59268b4dd31c8ccebb2dd"
     },
     {
         "affixes": [

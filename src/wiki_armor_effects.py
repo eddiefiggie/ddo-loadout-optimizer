@@ -192,6 +192,13 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Slime Father's Staff": {
+        "Legendary Slime": ("Legendary Slime", "Bool", 1),
+        "Revel in Blood (Bludgeoning)": ("Revel in Blood (Bludgeoning)", "Bool", 1),
+    },
+    "The Turmoil Within (level 13)": {
+        "Attack Bonus +2": ("Accuracy", "Competence", "2"),
+    },
     "The Skull of the Horned King": {"Enhanced Bloodrage": ("Bloodrage", "Bool", 1)},
     "The Slayer of the Living": {"Revel in Blood (Magic)": ("Revel in Blood (Magic)", "Bool", 1)},
     "The Sixth Toe of the Shadow King": {"Smoke Screen +40%": ("Smoke Screen", "Enhancement", "40")},

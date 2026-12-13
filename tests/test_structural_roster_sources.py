@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 550 and owners.keys() == records.keys()
+    assert len(records) == 552 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 962
+    assert count == 965
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3951,6 +3951,11 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("The Skull of the Horned King", {"tooltips": {"Enhanced Bloodrage": "Passively increases Constitution."}}),
         ("The Slayer of the Living", {"positions": [[2, 0]]}),
         ("The Slayer of the Living", {"tooltips": {"Revel in Blood (Magic)": "Every weapon strike deals 2d6 Force damage."}}),
+        ("The Slime Father's Staff", {"positions": [[2, 0], [1, 1]]}),
+        ("The Slime Father's Staff", {"tooltips": {"Legendary Slime": "Grants the wearer PRR and MRR."}}),
+        ("The Slime Father's Staff", {"tooltips": {"Revel in Blood (Bludgeoning)": "On every hit: 16d6 Bludgeoning."}}),
+        ("The Turmoil Within (level 13)", {"positions": [[1, 0]]}),
+        ("The Turmoil Within (level 13)", {"tooltips": {"Attack Bonus +2": "+2 Insight bonus to attack rolls."}}),
         ("The Repulsor Boots", {"positions": [[1, 0]]}),
         ("The Repulsor Boots", {"tooltips": {"Enhanced Jet Propulsion": "Passively increases movement speed by 30%."}}),
         ("Sly Gloves", {"race_required": "None"}),
