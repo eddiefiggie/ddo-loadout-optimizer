@@ -84719,11 +84719,6 @@
     {
         "affixes": [
             {
-                "name": "Ki",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "15"
@@ -84736,7 +84731,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50383919db66287016d550d3f6df9695386684235b0d7abe8724eee875ac9108",
         "affix_carrier_source": "partial:item:passive:05b35414f547508a3c4447316da6dd014c9b509c7c55ab422288f64025ac77a7",
-        "occurrence_source": "1e7b35a9ebb1e70379bb23a65c0f738aae9e6534d9dc50012444de0fb76acbff"
+        "occurrence_source": "1e7b35a9ebb1e70379bb23a65c0f738aae9e6534d9dc50012444de0fb76acbff",
+        "armor_effect_source": "6329d0c2cdffc874ef9e2f4cfd269e7597a445ad40d38870baec80ba1ddd5a90"
     },
     {
         "affixes": [],

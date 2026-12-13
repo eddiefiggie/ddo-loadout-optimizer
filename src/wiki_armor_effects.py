@@ -192,6 +192,7 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Visions of Precision": {"Enhanced Ki +3": ("Ki", "Untyped", "3")},
     "Vile Blasphemy": {"Power Drain — 1 Charges": ("Power Drain clicky", "Bool", 1)},
     "Vial of Slumberdust": {"Sleep — 3 Charges": ("Sleep clicky", "Bool", 1)},
     "Vestments of Light": {"Cure Light Wounds — 3 Charges": ("Cure Light Wounds clicky", "Bool", 1)},

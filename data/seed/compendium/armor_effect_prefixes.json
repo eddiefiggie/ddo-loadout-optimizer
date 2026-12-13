@@ -17476,6 +17476,29 @@
       "recharge_per_day": 1,
       "identity_revision": 635720,
       "adjacent_note": "The separate Black Abbot upgrade at index 3 raises the charges to three and adds Greater Dispelling Guard."
+    },
+    "Visions of Precision": {
+      "name": "Visions of Precision",
+      "url": "/page/Item:Visions_of_Precision",
+      "revision": 635728,
+      "ml": 26,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Defiler of the Just warded chest",
+      "prefix": [
+        null,
+        "Enhanced Ki +3"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Enhanced Ki +3": "Increases Ki by 3 with each successful attack. No stacking type printed."
+      }
     }
   }
 }
