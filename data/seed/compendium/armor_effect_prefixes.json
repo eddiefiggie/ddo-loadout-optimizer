@@ -16538,6 +16538,56 @@
       },
       "binding": "Bound to Account on Acquire",
       "acquisition": "Gianthold Tor Black Dragon chest"
+    },
+    "The Turmoil Within (level 23)": {
+      "name": "The Turmoil Within (level 23)",
+      "url": "/page/Item:The_Turmoil_Within_(level_23)",
+      "revision": 699743,
+      "ml": 23,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      },
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Return to Gianthold Tor Black Dragon chest, Epic Normal",
+      "required_feat": "Artificer Rune Arm Use"
+    },
+    "The Turmoil Within (level 24)": {
+      "name": "The Turmoil Within (level 24)",
+      "url": "/page/Item:The_Turmoil_Within_(level_24)",
+      "revision": 699744,
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      },
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Return to Gianthold Tor Black Dragon chest, Epic Hard",
+      "required_feat": "Artificer Rune Arm Use"
     }
   }
 }

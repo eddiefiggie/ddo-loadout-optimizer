@@ -81860,36 +81860,26 @@
         "armor_effect_source": "a8ceecbe73e5a8ffa4b6db278addc0968d2e8faf66a59268b4dd31c8ccebb2dd"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:696061e48c9aad839613bb3ffd5eb0912ef7204bcc705deeabab2bea038838f7",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "0330ea27c66d8267f0d7c5080767398f018026f3fe80675db84a543a8151ced8"
+        "occurrence_source": "0330ea27c66d8267f0d7c5080767398f018026f3fe80675db84a543a8151ced8",
+        "armor_effect_source": "192213600d58ab15628b005fcf47eb4572b4921e167bb706439121fca3c4a081"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2a5070968e353861dbe368f0a59946e064d7e8f262186baea12426b9da243f1a",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "e711594a8bcdfa0824db32986a24cc1aa6db6e1030da4208ce0ce5627afce10f"
+        "occurrence_source": "e711594a8bcdfa0824db32986a24cc1aa6db6e1030da4208ce0ce5627afce10f",
+        "armor_effect_source": "1c5f79ddd4aa980919d677230dc78449f98c19bdc3f5597717cdbac3b5dd8f75"
     },
     {
         "affixes": [
