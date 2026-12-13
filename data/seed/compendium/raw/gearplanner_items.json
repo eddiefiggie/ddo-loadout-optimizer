@@ -81884,11 +81884,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Competence",
                 "value": "5"
@@ -81903,7 +81898,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:15ab42d377738097364aba268d5149339a543a755c20568cb6f3782bd5303410"
+        "url_source": "wiki_socket_path:15ab42d377738097364aba268d5149339a543a755c20568cb6f3782bd5303410",
+        "armor_effect_source": "2326032b82c850ca4d62a3720a2f51286a4fc1f7332cebd4303301b5c4df4c23"
     },
     {
         "affixes": [

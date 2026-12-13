@@ -192,6 +192,7 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "The Turmoil Within (level 25)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Turmoil Within (level 23)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Turmoil Within (level 24)": {"Attack Bonus +4": ("Accuracy", "Competence", "4")},
     "The Slime Father's Staff": {
