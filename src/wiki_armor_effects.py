@@ -192,6 +192,7 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Tourney Armor": {"DR 5/Adamantine": ("DR", "Adamantine", "5")},
     "Topaz of the Twelve": {"Heal — 1 Charges": ("Heal clicky", "Bool", 1)},
     "Totemic Staff of Splinterskull": {"Summon Monster III — 3 Charges": ("Summon Monster III clicky", "Bool", 1)},
     "Token of the Proven": {"Feather Fall — 3 Charges": ("Feather Fall clicky", "Bool", 1)},
@@ -1205,6 +1206,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Tourney Armor": (635576, 740931),
     "Thorn Blade (level 30)": (707100, 739681),
     "Thorn Blade (level 20)": (707098, 739686),
     "Thorn Blade (level 25)": (707099, 739687),

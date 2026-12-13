@@ -17034,6 +17034,35 @@
       "acquisition": "Assault on Splinterskull end reward",
       "weapon_class": "Bludgeoning",
       "recharge_per_day": 3
+    },
+    "Tourney Armor": {
+      "name": "Tourney Armor",
+      "url": "/page/Item:Tourney_Armor",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Light armor",
+      "identity_revision": 635576,
+      "revision": 740931,
+      "race_excluded": "Warforged",
+      "proficiency": "Light Armor Proficiency",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Commander Errulf's chest in Firebrand Sands of Menechtarun or Masei Mkembe for 625 Antique Bronze Tokens",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Sheltering +14",
+        "Protection +5",
+        "Parrying +2",
+        "DR 5/Adamantine"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 5/Adamantine": "Reduces physical damage by 5 except from Adamantine-aligned attacks."
+      }
     }
   }
 }

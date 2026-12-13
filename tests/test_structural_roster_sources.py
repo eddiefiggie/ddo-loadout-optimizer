@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 570 and owners.keys() == records.keys()
+    assert len(records) == 571 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 986
+    assert count == 987
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4012,6 +4012,12 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Totemic Staff of Splinterskull", {"caster_level": 6}),
         ("Totemic Staff of Splinterskull", {"charges": 4}),
         ("Totemic Staff of Splinterskull", {"recharge_per_day": 1}),
+        ("Tourney Armor", {"positions": [[3, 0]]}),
+        ("Tourney Armor", {"revision": 635576}),
+        ("Tourney Armor", {"identity_revision": 740931}),
+        ("Tourney Armor", {"tooltips": {"DR 5/Adamantine": "Reduces all damage by 5."}}),
+        ("Tourney Armor", {"race_excluded": "None"}),
+        ("Tourney Armor", {"prefix": ["+5 Enhancement Bonus", "Sheltering +14", "Protection +5", "Parrying +2", "DR 5/Evil"]}),
         ("Token of the Proven", {"positions": [[1, 0]]}),
         ("Token of the Proven", {"revision": 635558}),
         ("Token of the Proven", {"prefix": ["Feather Falling"]}),

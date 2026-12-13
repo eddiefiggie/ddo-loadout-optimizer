@@ -83361,19 +83361,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Adamantine",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Tourney Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:b27e9e28e3c09fe00127cdba881d4fcf185f6f649a0e6aa425625f712d2ee901"
+        "affix_carrier_source": "partial:category:item:passive:b27e9e28e3c09fe00127cdba881d4fcf185f6f649a0e6aa425625f712d2ee901",
+        "armor_effect_source": "4356cefbf29601c27702487223443c450b611f1f72e7d5ba1862e9bee7580b19"
     },
     {
         "affixes": [
