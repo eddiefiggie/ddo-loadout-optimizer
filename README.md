@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12132026.1 sources 31 additional fixed item placements from revision-pinned DDO Wiki evidence. This brings fixed-affix coverage to 24,976 of 26,528 placements (94.15%). [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12122026.5 counts Essence placements in Results when comparing crafting steps between alternative loadouts. [Issue #1330](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1330)
 
 Build 12122026.4 sources 34 additional fixed item placements from revision-pinned DDO Wiki evidence. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -178,7 +180,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12122026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12132026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
