@@ -76805,24 +76805,9 @@
     {
         "affixes": [
             {
-                "name": "Deific Focus",
-                "type": "Sacred",
-                "value": "3"
-            },
-            {
                 "name": "Purifying Flame Lore",
                 "type": "Equipment",
                 "value": "21"
-            },
-            {
-                "name": "Irian's Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Irian's Might",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Staff of Irian",
@@ -76831,7 +76816,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:be2cb6064cecb12dfb20782161ad62404abb623938e4734cb8d73829284bf38d"
+        "affix_carrier_source": "partial:item:passive:be2cb6064cecb12dfb20782161ad62404abb623938e4734cb8d73829284bf38d",
+        "armor_effect_source": "b8df60216a78f325204c01f3fc0c4cf4efc9c1bb89293297ed5e4456107aaee3"
     },
     {
         "affixes": [],
@@ -77085,17 +77071,12 @@
         "affix_carrier_source": "numeric:fb29b3b08c6fc01a33cbd9f7c6a25c7c00a696c77d1c08ecafd82d1ee903f794"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Starter Heavy Wooden Shield",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aec444e8ec89e4046778488ab4d967d01fecd27ad178310a345ed77c469efdd2"
+        "url_source": "wiki_receipt_path:aec444e8ec89e4046778488ab4d967d01fecd27ad178310a345ed77c469efdd2",
+        "armor_effect_source": "35b16791cfd2e180da9f04e5687aeafd073472c690d528073ff31f322015e366"
     },
     {
         "affixes": [],
@@ -77107,26 +77088,15 @@
         "affix_carrier_source": "partial:item:armor"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Starter Rags",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:60219318632c2c1bb16c973f395c45952182b7146fd5c9463974a32c8e892832"
+        "url_source": "wiki_receipt_path:60219318632c2c1bb16c973f395c45952182b7146fd5c9463974a32c8e892832",
+        "armor_effect_source": "8b719b2332042d1ac19d755487e68ff0d22cab255a756c58e823a5edbff9d683"
     },
     {
-        "affixes": [
-            {
-                "name": "Lightning Lash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Statica, the Concentrated Charge",
         "quest_source": "wiki",
         "seal_source": 626547,
@@ -77134,7 +77104,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:8ee51075d15a9c1b0b3955598f313a3d97ba77128d15c4400e86cbc2f55d1406",
-        "occurrence_source": "7480beb3d92170bb87bb4fae7fc91fa4ac289476517541549408cb993c9dbf44"
+        "occurrence_source": "7480beb3d92170bb87bb4fae7fc91fa4ac289476517541549408cb993c9dbf44",
+        "armor_effect_source": "10ee87972bf684483ff6b426b0d7f01ca5f878eb7ec666712d654a2f0955561a"
     },
     {
         "affixes": [],
@@ -77156,57 +77127,37 @@
         "affix_carrier_source": "numeric:da92c094dee740170f64c01154aceffab0beffd1418391b641dd0ae1f19c7e1f"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Steady Handed Armbands (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:610ed79cb0d5f350fffb7ec34ff9e5aeda12bdc35ff6397e3ba2e53b0331972f",
-        "affix_carrier_source": "partial:item:passive:c9d1fb3c6ac1bdc4a1d39aa20440017a33a1d57881790841c12240e49a1be8cf"
+        "affix_carrier_source": "partial:item:passive:c9d1fb3c6ac1bdc4a1d39aa20440017a33a1d57881790841c12240e49a1be8cf",
+        "armor_effect_source": "9e1e2b3a901a8af49867d3f863df95c2777245624403096e9154d1603d8960dd"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Steady Handed Armbands (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c38e5cf070aa4f364cf804a75cdc793bb57c1e98612891215cdf19fc1584cb9f"
+        "url_source": "wiki_socket_path:c38e5cf070aa4f364cf804a75cdc793bb57c1e98612891215cdf19fc1584cb9f",
+        "armor_effect_source": "b52ca6500ac05e7199343ba7e6c84eb84641696d39b6705a3bcfe34551413cbb"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Steady Handed Armbands (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:194121c9ed02d8d78e0c0970e480f2669d3b9a8a59b49abcd7f89d8563a4fc75"
+        "url_source": "wiki_socket_path:194121c9ed02d8d78e0c0970e480f2669d3b9a8a59b49abcd7f89d8563a4fc75",
+        "armor_effect_source": "0b9e4177b68c56610ecbcfb7094d4c02c5d9601b65b4bbe27417c038d7610e10"
     },
     {
         "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
             {
                 "name": "Seeker",
                 "type": "Exceptional",
@@ -77217,15 +77168,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:813f5acdec5d6fbfe239dad6a8201a0365af7d971e73a478b28fa8385f50d321"
+        "url_source": "wiki_receipt_path:813f5acdec5d6fbfe239dad6a8201a0365af7d971e73a478b28fa8385f50d321",
+        "armor_effect_source": "431f4928b7b9b79fdfa09bb992f1d0d59e1f50b02df1ed381bc4a6d4a6af6c36"
     },
     {
         "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
             {
                 "name": "Seeker",
                 "type": "Exceptional",
@@ -77236,15 +77183,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:632b61e204cd12ae11ae95ca760ce7ba44b5f8cb0b6ef73dde50bacda2a64b9d"
+        "url_source": "wiki_receipt_path:632b61e204cd12ae11ae95ca760ce7ba44b5f8cb0b6ef73dde50bacda2a64b9d",
+        "armor_effect_source": "e3e2bfbf27f9e26a527a143acc4e122ad7ed584cd0902da457110346c78a65d1"
     },
     {
         "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            },
             {
                 "name": "Seeker",
                 "type": "Exceptional",
@@ -77255,23 +77198,19 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:97e70b46a43e66c24a0ed30d3276547ecd1135c2feffefca53c6a316d72f984d"
+        "url_source": "wiki_receipt_path:97e70b46a43e66c24a0ed30d3276547ecd1135c2feffefca53c6a316d72f984d",
+        "armor_effect_source": "9620484d0bf4ca15d3dd6158c90f89fa043463c01edb197384f8c1318919b66c"
     },
     {
-        "affixes": [
-            {
-                "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Steel-Toed Steps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:6adc6c6690637afe151551a48f13ac2bc821f1a9a0f3a10b6e079d90b0229a0a"
+        "affix_carrier_source": "partial:lines:6adc6c6690637afe151551a48f13ac2bc821f1a9a0f3a10b6e079d90b0229a0a",
+        "armor_effect_source": "1fa5ba32bfe28fe400e5d7ac58b0ebd34aa9ce468547bb6d1bba20f182533989"
     },
     {
         "affixes": [],
@@ -77283,17 +77222,12 @@
         "affix_carrier_source": "numeric:f4d26b6079df3a96ef32d96d5475fd96fadbc87f3132bb0f8bd74edc151bf114"
     },
     {
-        "affixes": [
-            {
-                "name": "Hidden Hand Secret Visibility",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Steps' Lenses of Seein' Hidden Hand Secrets",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "54ecf43c0c438b1a16bd8cba2c6b374c50d514e3ba2b5b338df846e92b1091c4"
     },
     {
         "affixes": [],
@@ -77319,20 +77253,15 @@
         "armor_effect_source": "8bbd85a80c3102f568bd7ced2e638daa2616efc40fad7c3da9f162462cb0d827"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Repulsiveness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Stinkpelt's Hide",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:category:lines:fe6a422c64883bda582621e42ef1ccb5ef881edad8c452327aa9c1a15409cca7",
-        "occurrence_source": "cb2897c8de3e20abdc625b8204cc83e64b61e8070089dd33a7e243da69ef88b0"
+        "occurrence_source": "cb2897c8de3e20abdc625b8204cc83e64b61e8070089dd33a7e243da69ef88b0",
+        "armor_effect_source": "aa6d628a23c7b60aec4ed39ae8faad0b431b57a9230462ea9bc55ce1dadeb1fc"
     },
     {
         "affixes": [],
@@ -77482,20 +77411,15 @@
         "affix_carrier_source": "numeric:6f4ad8f8f2f8ed687a7200f8f465339a466d4c8be0cfd0c8663a79f8959dfd20"
     },
     {
-        "affixes": [
-            {
-                "name": "Weighty Asset",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Stone Shoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:4cc2e5b95f6917288932f69bb5033a59e89064602655e049b820d59e83893053"
+        "affix_carrier_source": "partial:item:passive:4cc2e5b95f6917288932f69bb5033a59e89064602655e049b820d59e83893053",
+        "armor_effect_source": "6a8d9471ae62b9ce56e6e7576a9dd5822a853c31d3317b481e90fec5addbd48e"
     },
     {
         "affixes": [],
@@ -77593,19 +77517,14 @@
         "affix_carrier_source": "numeric:dc2e6e576b8d8c53d9fc31e9ec9ece075e7626c627d422816f33ef813f45c143"
     },
     {
-        "affixes": [
-            {
-                "name": "Percussive Maintenance",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Stonework Beam",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:3031571e6cf61c2c1ed68b507f0707e65eaeb8794d7e53dc3385c6c07a8b4a80"
+        "affix_carrier_source": "partial:category:item:passive:3031571e6cf61c2c1ed68b507f0707e65eaeb8794d7e53dc3385c6c07a8b4a80",
+        "armor_effect_source": "5856b825acd07ad4f953faea3121c0cd5b7c8600c873a8324faf415a97c0bed8"
     },
     {
         "affixes": [],
@@ -77640,20 +77559,15 @@
         "affix_carrier_source": "partial:lines:04adcc1a79218559a1db235932ed37c50612c03fc064526d9a967db47790c22f"
     },
     {
-        "affixes": [
-            {
-                "name": "Stormrage clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Storm in a Bottle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:52feed071b4638d332803cb761ba0867327f54d6672d533be66407303fe7e8d6"
+        "affix_carrier_source": "partial:item:activated:52feed071b4638d332803cb761ba0867327f54d6672d533be66407303fe7e8d6",
+        "armor_effect_source": "d4a8208a1eef0c1f07973fecc8143bda02d2fcb6a16ea7d1ba5a79d3ef232fa5"
     },
     {
         "affixes": [
@@ -77661,21 +77575,6 @@
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Shocking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Storm's Harness",
@@ -77683,7 +77582,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:446cd8c343c4434456ee414e5bae76bd32bf4db7a131bf184f67ea8b7664493d"
+        "affix_carrier_source": "partial:category:item:passive:446cd8c343c4434456ee414e5bae76bd32bf4db7a131bf184f67ea8b7664493d",
+        "armor_effect_source": "82116940e7993b26228e6bb08594926972be754923d79e21c42da9b3c1c01ad7"
     },
     {
         "affixes": [],
@@ -77768,20 +77668,14 @@
         "affix_carrier_source": "numeric:ede33c22b6f97439cba0eed20c656035da5e4d3a30575aed347cd4648ee2ac84"
     },
     {
-        "affixes": [
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Storna's Pendant",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a126de94c0eeb6b954e9cd95168604e331e5d5a670c031a4247423a624d68aef",
         "affix_carrier_source": "partial:item:passive:4917f7cc2d7bbb0fe0ddbaa187822c7c432bd50843dd2312264d19a963a9b938",
-        "armor_effect_source": "275f41a22b9a0438bf11113f850962e38901cb7c46eb5ee84415619113635b2e"
+        "armor_effect_source": "d60b5595aa4855d1591d77fdb73c1a106c27209b0a7a5c8d3775cc73f69d6aa1"
     },
     {
         "affixes": [],
@@ -77877,13 +77771,7 @@
         "affix_carrier_source": "numeric:2b58b2f8a121ef5c43b5964badc7d3aa53ee17856ba559ad86007b75118201b1"
     },
     {
-        "affixes": [
-            {
-                "name": "Sinister Chill",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "finish_source": 635101,
         "name": "Stygian Wrath",
         "pack_source": "wiki_quests",
@@ -77891,7 +77779,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6771b1c266aba6e7d83e31d5df26f77207c793b4cc98be092f3185b5f94164dc",
-        "affix_carrier_source": "partial:lines:93da7159fd8bfa6814ad832fd504f354eed8abb361ecf42c9858f99f771f62b4"
+        "affix_carrier_source": "partial:lines:93da7159fd8bfa6814ad832fd504f354eed8abb361ecf42c9858f99f771f62b4",
+        "armor_effect_source": "27ca64a27c6d8d9166a230cadce87f71023ca85836b98bc45511a1b6bc69b8b9"
     },
     {
         "affixes": [],
@@ -77937,11 +77826,6 @@
                 "name": "+2 vs Evil",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Extra damage vs Undead",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Sun Blade",
@@ -77949,7 +77833,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:367e2a97280e8fa2bf92fb1731a94c777c59cb2fb3ef850171e727ca2092a117",
-        "affix_carrier_source": "partial:category:0:0:c6310c8181385d7c9769d90e0d6d1555c6bcac719e03d77e692b088d383665ef"
+        "affix_carrier_source": "partial:category:0:0:c6310c8181385d7c9769d90e0d6d1555c6bcac719e03d77e692b088d383665ef",
+        "armor_effect_source": "63105d1d609d4b52d417da4e8ba1c42c6fbc57e1c087aa14f24af51d24570928"
     },
     {
         "affix_carrier_source": "404b9b51b4652015656dbf041c548cf0776ea5bd462478cd445b383d1dc042af",
@@ -78872,11 +78757,6 @@
     {
         "affixes": [
             {
-                "name": "Melody: Imperial Resonance",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Anthem Melody: La Victoria!",
                 "type": "Bool",
                 "value": 1
@@ -78888,7 +78768,8 @@
         "seal_source": 626548,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "0f5b133a2dd5b760fcf42980afa1196f364a9b66627ee158c57e7d1c9d411e9f"
     },
     {
         "affixes": [],
@@ -79448,18 +79329,13 @@
         "affix_carrier_source": "numeric:0192ed271af1f3a1d8f476f8cf99a3edfafcf9bf05b6dbc221b60e10e09d7e99"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Templar's Bastion",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7b613f0f82b5866ca604c39a19e7fc6939c19c2d6a2a546540ff41e30d40a0d2"
+        "affix_carrier_source": "partial:category:item:passive:7b613f0f82b5866ca604c39a19e7fc6939c19c2d6a2a546540ff41e30d40a0d2",
+        "armor_effect_source": "e0cd8cf0f94a5b97591332af5d791668462e9da1a2254101f58f6a210ab6a160"
     },
     {
         "affixes": [],
@@ -79526,13 +79402,7 @@
         "affix_carrier_source": "numeric:1a8524b1ba47b0723db2a93628a6d04cc762d66a5532275f1ab6fc246178a74b"
     },
     {
-        "affixes": [
-            {
-                "name": "Maladroit",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tenderizer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79540,7 +79410,8 @@
         "url_source": "wiki_item_revision",
         "fixed_raid_source": "f9e6333969150cbf5353bc48b639b170e34430540a22a5c0b8e4ac1fe2036eac",
         "affix_carrier_source": "partial:category:0:0:e822e0dad0cee3e68d84b7060cd2485ea5dcb9ae692063a5c889408e34a28ed8",
-        "occurrence_source": "891e0e0c0823ea62b502f04ed3db3027324961b517136439e5dc5349e83ccf33"
+        "occurrence_source": "891e0e0c0823ea62b502f04ed3db3027324961b517136439e5dc5349e83ccf33",
+        "armor_effect_source": "98491df0b2f5126a9bdc08ed6f2fa06b1df7b071fcf0215f6befe268b40ab246"
     },
     {
         "affixes": [],
@@ -79585,11 +79456,6 @@
                 "name": "Fearsome",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Phantasmal Killer clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Terror",
@@ -79597,15 +79463,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:01999470309040cbece03a290e63de34f0c12c3cf44ee34f78d84400320900cf"
+        "affix_carrier_source": "partial:category:0:0:01999470309040cbece03a290e63de34f0c12c3cf44ee34f78d84400320900cf",
+        "armor_effect_source": "f2676b04eb6825f032ca0824ee5760f71cd79f603fc66755bd742af67e415a10"
     },
     {
         "affixes": [
-            {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Upgrades",
                 "type": "Bool",
@@ -79619,7 +79481,8 @@
         "url_source": "wiki_receipt_path:869810f6364a5b6a47a6e90f2965df16cf25b5a5922f5ee38bcbe6d3f228dbbc",
         "ordered_roll_source": "d9cd029215f953f976a56f7e949780cf10e1c6de2c87830aa7420c35ddb9f18a",
         "affix_carrier_source": "partial:category:0:0:8db6ac7d0aac91db57780544b01b59b5f2abf94149d857806e18f01524634365",
-        "occurrence_source": "9db29c746d83db7122333a6dc513c78822cbee7dd6f722c5da66c9307b232038"
+        "occurrence_source": "9db29c746d83db7122333a6dc513c78822cbee7dd6f722c5da66c9307b232038",
+        "armor_effect_source": "918812b77f62ac4fc24486af4564ac7f3b8d7b5d6a34424ea1d22c9575550642"
     },
     {
         "affixes": [],
@@ -79641,19 +79504,14 @@
         "affix_carrier_source": "numeric:1d4f207a6f9298e6c8c9dc7e740254722252f27f55e446750cdd00109d7c439e"
     },
     {
-        "affixes": [
-            {
-                "name": "Phantasmal Killer clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thaarak Wraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:91986c886a3248c4c5d4c71a46d52be0b8290e94de1cf065a35c62f01d24ef23"
+        "affix_carrier_source": "partial:category:item:passive:91986c886a3248c4c5d4c71a46d52be0b8290e94de1cf065a35c62f01d24ef23",
+        "armor_effect_source": "a090b5e4ad0d8864e004cbd8f62f5da5fd6dbca5530dd27b0860a76d6c194ae6"
     },
     {
         "affixes": [
@@ -79724,13 +79582,7 @@
         "armor_effect_source": "4da3a657f5ed3cf2a167248930a7b5d4573ba4142d002c85801625cc73c040a7"
     },
     {
-        "affixes": [
-            {
-                "name": "Power in Pact",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Thayan Pactmage's Bangle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79738,7 +79590,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:7f780e3941fef0d583350d720d61dc6274ee830c19bb47cfd65b825e0918c371"
+        "affix_carrier_source": "partial:item:passive:7f780e3941fef0d583350d720d61dc6274ee830c19bb47cfd65b825e0918c371",
+        "armor_effect_source": "041cae8cae2b958744002c52254e62db3434ef7f58e739008539a05280f57e45"
     },
     {
         "affixes": [
@@ -79871,13 +79724,7 @@
         "armor_effect_source": "850fa84cf9724a8284589d0f976519433fa2ca4a8a95a8ccab0980575f3d75e9"
     },
     {
-        "affixes": [
-            {
-                "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Baron's Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79885,7 +79732,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a8e65a4cfc9e17c6cfbebf7f9858a446ec9e920e7ad257f279918c645f1bed7b",
         "waist_prefix_source": "d360025d5fda62764ca5b36a8b3efc4b1cd9826bac4eadb8ec9c7c2c42ba7413",
-        "affix_carrier_source": "partial:item:passive:e0128bb4591916ba01709d4ffc80b2840027a48c167ef154c179a69547e64791"
+        "affix_carrier_source": "partial:item:passive:e0128bb4591916ba01709d4ffc80b2840027a48c167ef154c179a69547e64791",
+        "armor_effect_source": "d1d0b57ed644348c415a9f3f3680ff0b705e9ced982203a67a4eb859de4888f7"
     },
     {
         "affixes": [],
@@ -79898,19 +79746,14 @@
         "affix_carrier_source": "numeric:25adc6e99027135f3fd86737b54dbc489bca90c9e46a0d80c42848ed09fe691b"
     },
     {
-        "affixes": [
-            {
-                "name": "Otto's Resistible Dance clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Big Top",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a",
-        "affix_carrier_source": "partial:item:activated:de6a718504099d49bf66222400365fd7069f520e193e43df9ae82a8d7b9d36bf"
+        "affix_carrier_source": "partial:item:activated:de6a718504099d49bf66222400365fd7069f520e193e43df9ae82a8d7b9d36bf",
+        "armor_effect_source": "cf81a28c705fe242864536764a2827f3763862a73d87264b54f1bb797c9c6123"
     },
     {
         "affixes": [],
@@ -79973,11 +79816,6 @@
     {
         "affixes": [
             {
-                "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "1"
@@ -79989,7 +79827,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:fe682918b41ecf85d4050568d27c51c0e82ecd0c8632d73fc90eb6c12c2f33cb"
+        "affix_carrier_source": "partial:item:passive:fe682918b41ecf85d4050568d27c51c0e82ecd0c8632d73fc90eb6c12c2f33cb",
+        "armor_effect_source": "a4faede5dd996f08b47d1ac75997e1d45261d5ac111b798ecc05b5752b592eaa"
     },
     {
         "affixes": [],
