@@ -84993,34 +84993,24 @@
         "armor_effect_source": "1fa569f2e404ff6b6e571a28a50fdee5075e7f7767e11fe0328845286176fc60"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1481792ef4073fa064174b99c31fdee1855bdf8cfc65772319af12e57189ca97",
-        "affix_carrier_source": "partial:lines:fd0cb3a1f421bb77d1f6132dc192bb6f0bc0a6f29097691a508cd9d460620d49"
+        "affix_carrier_source": "partial:lines:fd0cb3a1f421bb77d1f6132dc192bb6f0bc0a6f29097691a508cd9d460620d49",
+        "armor_effect_source": "cdfa38b0cdf51c7a0ef19fce0939793f55a0b17e550f3e703b1f2c6400bd4fd8"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e2ad966ac7bc5d399dc14f52f02452acd21b0497dc55ede980a2b2a95f9c77da",
-        "affix_carrier_source": "partial:lines:01e37ef691e34d5ee7a2e2ea110cae4af3a6130a9a360dbf522117aaf2a342ad"
+        "affix_carrier_source": "partial:lines:01e37ef691e34d5ee7a2e2ea110cae4af3a6130a9a360dbf522117aaf2a342ad",
+        "armor_effect_source": "6682ce97702999ac4a41f15694f8e801f2d3dcc3ba74120d9627349729aec8a2"
     },
     {
         "affixes": [
