@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Wall of Wood (level 22)": {"DR 10/Slashing": ("DR", "Slashing", "10")},
+    "Wall of Wood (level 17)": {"DR 10/Slashing": ("DR", "Slashing", "10")},
     "Wall of Wood (level 16)": {"DR 5/Slashing": ("DR", "Slashing", "5")},
     "Wall of Wood (level 15)": {"DR 5/Slashing": ("DR", "Slashing", "5")},
     "Volley, Arbalest of the Damned": {

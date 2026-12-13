@@ -17592,6 +17592,68 @@
       },
       "shield_bonus": 11,
       "shield_stat_damage_reduction": 11
+    },
+    "Wall of Wood (level 17)": {
+      "name": "Wall of Wood (level 17)",
+      "url": "/page/Item:Wall_of_Wood_(level_17)",
+      "ml": 17,
+      "revision": 635747,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Overgrowth Wood Woad chest, Heroic Elite",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Healing Amplification +40",
+        "Devotion +84",
+        "DR 10/Slashing"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Slashing": "Reduces physical damage by 10, except from Slashing attacks."
+      },
+      "shield_bonus": 11,
+      "shield_stat_damage_reduction": 11
+    },
+    "Wall of Wood (level 22)": {
+      "name": "Wall of Wood (level 22)",
+      "url": "/page/Item:Wall_of_Wood_(level_22)",
+      "ml": 22,
+      "revision": 635748,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "Overgrowth Wood Woad chest, Epic Normal",
+      "proficiency": "Shield Proficiency (General)",
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Healing Amplification +40",
+        "Devotion +102",
+        "DR 10/Slashing"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "DR 10/Slashing": "Reduces physical damage by 10, except from Slashing attacks."
+      },
+      "shield_bonus": 14,
+      "shield_stat_damage_reduction": 13
     }
   }
 }

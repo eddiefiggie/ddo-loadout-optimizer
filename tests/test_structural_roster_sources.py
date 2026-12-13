@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 591 and owners.keys() == records.keys()
+    assert len(records) == 593 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1009
+    assert count == 1011
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4086,6 +4086,18 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Wall of Wood (level 16)", {"tooltips": {"DR 5/Slashing": "While blocking, reduces all damage."}}),
         ("Wall of Wood (level 16)", {"tooltips": {"DR 5/Slashing": "Bypasses enemy damage reduction on slashing attacks."}}),
         ("Wall of Wood (level 16)", {"prefix": ["Spellcasting Implement +15", "+5 Enhancement Bonus", "Shield Bashing +10%", "Natural Armor +5", "Healing Amplification +20", "Devotion +78", "DR 11/Slashing"]}),
+        ("Wall of Wood (level 17)", {"revision": 635748}),
+        ("Wall of Wood (level 17)", {"positions": [[5, 0]]}),
+        ("Wall of Wood (level 17)", {"ml": 22}),
+        ("Wall of Wood (level 17)", {"tooltips": {"DR 10/Slashing": "Reduces all damage while blocking."}}),
+        ("Wall of Wood (level 17)", {"tooltips": {"DR 10/Slashing": "Bypasses enemy damage reduction with Slashing attacks."}}),
+        ("Wall of Wood (level 17)", {"prefix": ["Spellcasting Implement +15", "+5 Enhancement Bonus", "Shield Bashing +10%", "Natural Armor +5", "Healing Amplification +40", "Devotion +84", "DR 11/Slashing"]}),
+        ("Wall of Wood (level 22)", {"revision": 635747}),
+        ("Wall of Wood (level 22)", {"positions": [[5, 0]]}),
+        ("Wall of Wood (level 22)", {"ml": 17}),
+        ("Wall of Wood (level 22)", {"tooltips": {"DR 10/Slashing": "Reduces all damage while blocking."}}),
+        ("Wall of Wood (level 22)", {"tooltips": {"DR 10/Slashing": "Bypasses enemy damage reduction with Slashing attacks."}}),
+        ("Wall of Wood (level 22)", {"prefix": ["Spellcasting Implement +18", "+6 Enhancement Bonus", "Shield Bashing +20%", "Natural Armor +6", "Healing Amplification +40", "Devotion +102", "DR 13/Slashing"]}),
         ("Volley, Arbalest of the Damned", {"revision": 666234}),
         ("Volley, Arbalest of the Damned", {"positions": [[1, 0], [4, 1]]}),
         ("Volley, Arbalest of the Damned", {"type": "Heavy Crossbows"}),
