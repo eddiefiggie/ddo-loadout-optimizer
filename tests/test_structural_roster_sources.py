@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 567 and owners.keys() == records.keys()
+    assert len(records) == 568 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 983
+    assert count == 984
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4000,6 +4000,13 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Thunderstorm Crescent (level 22)", {"positions": [[1, 0]]}),
         ("Thunderstorm Crescent (level 22)", {"revision": 672979}),
         ("Thunderstorm Crescent (level 22)", {"tooltips": {"Voltaic": "Grants personal Electricity spell power."}}),
+        ("Token of the Proven", {"positions": [[1, 0]]}),
+        ("Token of the Proven", {"revision": 635558}),
+        ("Token of the Proven", {"prefix": ["Feather Falling"]}),
+        ("Token of the Proven", {"caster_level": 3}),
+        ("Token of the Proven", {"charges": 1}),
+        ("Token of the Proven", {"recharge_per_day": 1}),
+        ("Token of the Proven", {"tooltips": {"Feather Fall — 3 Charges": "Continuous Feather Falling."}}),
         ("The Repulsor Boots", {"positions": [[1, 0]]}),
         ("The Repulsor Boots", {"tooltips": {"Enhanced Jet Propulsion": "Passively increases movement speed by 30%."}}),
         ("Sly Gloves", {"race_required": "None"}),

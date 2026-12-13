@@ -192,6 +192,7 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Token of the Proven": {"Feather Fall — 3 Charges": ("Feather Fall clicky", "Bool", 1)},
     "Thunderstorm Crescent (level 17)": {"Voltaic": ("Voltaic", "Bool", 1)},
     "Thunderstorm Crescent (level 22)": {"Voltaic": ("Voltaic", "Bool", 1)},
     "Thorn Blade (level 30)": {

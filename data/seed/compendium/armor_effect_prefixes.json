@@ -16956,6 +16956,31 @@
       "tooltips": {
         "Voltaic": "This weapon deals an extra 2d6 (2–12) Electricity damage on a successful hit."
       }
+    },
+    "Token of the Proven": {
+      "name": "Token of the Proven",
+      "url": "/page/Item:Token_of_the_Proven",
+      "revision": 635557,
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "prefix": [
+        "Feather Fall — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Feather Fall — 3 Charges": "Feather Fall, caster level 1, charges 3 (3/day)."
+      },
+      "caster_level": 1,
+      "charges": 3,
+      "recharge_per_day": 3,
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "The Archons' Trial end chest"
     }
   }
 }

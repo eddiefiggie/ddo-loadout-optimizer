@@ -83132,20 +83132,15 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Token of the Proven",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "c6d8b157718560286c1a6c8151f188407af570ca45d24d7b1c1699c14a224148"
+        "occurrence_source": "c6d8b157718560286c1a6c8151f188407af570ca45d24d7b1c1699c14a224148",
+        "armor_effect_source": "d3cf42cb4240ac4294166edf2fdb49b7205c9a969ee2c5c3a13a1e68351af7ba"
     },
     {
         "affix_carrier_source": "3dddb5d964134bdbeafbd25d454145745b87d352acac0996bdfba7e02da10e3d",
