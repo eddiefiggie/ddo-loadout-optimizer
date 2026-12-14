@@ -17828,6 +17828,55 @@
         "Will Save +2": "Grants a +2 Resistance bonus to Will saves."
       },
       "printed_minimum_level": "None"
+    },
+    "Wither, the Venomous Voice": {
+      "name": "Wither, the Venomous Voice",
+      "url": "/page/Item:Wither,_the_Venomous_Voice",
+      "revision": 691106,
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Den of Vipers end chest",
+      "prefix": [
+        null,
+        null,
+        "Grip of Venom"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Grip of Venom": "Attacks and offensive spells have a high chance to inflict strong Poison damage over time."
+      }
+    },
+    "Wolf Whistle": {
+      "name": "Wolf Whistle",
+      "url": "/page/Item:Wolf_Whistle",
+      "revision": 635850,
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Den Mother Fheena chest or Masei Mkembe for 625 Antique Bronze Tokens",
+      "prefix": [
+        "Charm Canine — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Charm Canine — 3 Charges": "Activated Charm Canine, caster level 10, 3 charges, 3 recharged per day."
+      },
+      "caster_level": 10,
+      "charges": 3,
+      "recharge_per_day": 3
     }
   }
 }

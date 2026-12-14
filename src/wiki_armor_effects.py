@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Wither, the Venomous Voice": {"Grip of Venom": ("Grip of Venom", "Bool", 1)},
+    "Wolf Whistle": {"Charm Canine — 3 Charges": ("Charm Canine clicky", "Bool", 1)},
     "Wind Howler Mask": {"Tendon Slice +11": ("Tendon Slice", "Untyped", "11")},
     "Witchdoctor's Mantle": {"Will Save +2": ("Will Save", "Resistance", "2")},
     "Webs of the Drow Penitent": {"Enhanced Ki +1": ("Ki", "Untyped", "1")},
