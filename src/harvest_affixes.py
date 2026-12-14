@@ -396,6 +396,22 @@ def _fixed_destruction():
                 (r["effect"], int(r["position"])) for r in csv.DictReader(stream)}
 
 
+_SHROUD_NAME = "Shroud of the Abbot"
+_SHROUD_PATH = "/page/Item:Shroud_of_the_Abbot"
+
+
+def _shroud_void_lore(key, affixes, revision):
+    # Rev 708661, printed position 3: Void Lore V covers Negative Energy and
+    # Poison. The ordinary upgrade inherits the base affixes downstream.
+    identity = (_SHROUD_PATH, 14, "Cloth armor", _SHROUD_NAME, "Armor")
+    lore = [a for a in affixes if a["name"] == "Negative Lore"]
+    if (key != identity or revision != 708661
+            or lore != [{"name": "Negative Lore", "type": "Equipment", "value": "15"}]
+            or any(a["name"] == "Poison Lore" for a in affixes)):
+        raise ValueError("Recheck Shroud of the Abbot Void Lore V")
+    return lore[0]
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
@@ -646,7 +662,10 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     # derived component beside its source without shifting those positions.
     for index, item in enumerate(out):
         key = (item.get("url"), item.get("ml"), item.get("type"), item.get("name"), item.get("slot"))
-        for _, source in equipment_lore.get(key, []):
+        sources = [source for _, source in equipment_lore.get(key, [])]
+        if item["name"] == _SHROUD_NAME or item.get("url") == _SHROUD_PATH:
+            sources.append(_shroud_void_lore(key, item["affixes"], recs.get(_SHROUD_NAME, {}).get("revid")))
+        for source in sources:
             if source["name"] == "Negative Lore":
                 affixes = list(item["affixes"])
                 position = affixes.index(source)

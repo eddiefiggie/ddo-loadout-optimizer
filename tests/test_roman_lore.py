@@ -118,3 +118,35 @@ def test_the_built_catalog_credits_the_template_value():
     # harvest's, which the per-item assertions above still pin.
     assert _own(data, "Regalia of the Phoenix", "Fire Lore") == ["13"]
     assert data["metadata"]["roman_element_lore_coverage"] == {"items": 0, "values_changed": 0, "entries": 0}
+
+
+def test_shroud_inherits_exact_equipment_poison_companion():
+    data = _built()
+    assert data is not None, "Build the dataset before checking the Shroud"
+    for name in ("Shroud of the Abbot", "Shroud of the Abbot [Upgraded]"):
+        item, = [v for v in data["items"] if v["variant_id"] == name]
+        assert [(a["name"], a["type"], a["value"], a.get("via"))
+                for a in item["affixes"] if a["name"].endswith(" Lore")] == [
+            ("Void Lore", "Equipment", "15", None),
+            ("Poison Lore", "Equipment", "15", "Void Lore"),
+            ("Lightning Lore", "Equipment", "15", None),
+        ]
+
+
+def test_shroud_receipt_rejects_changed_host_revision_or_grant():
+    from unittest import TestCase
+    from src.harvest_affixes import _shroud_void_lore
+
+    key = ("/page/Item:Shroud_of_the_Abbot", 14, "Cloth armor", "Shroud of the Abbot", "Armor")
+    source = {"name": "Negative Lore", "type": "Equipment", "value": "15"}
+    assert _shroud_void_lore(key, [source], 708661) is source
+    for index, wrong in enumerate(("/page/Item:Other", 13, "Light armor", "Other", "Trinket")):
+        with TestCase().assertRaises(ValueError):
+            _shroud_void_lore(key[:index] + (wrong,) + key[index + 1:], [source], 708661)
+    with TestCase().assertRaises(ValueError):
+        _shroud_void_lore(key, [source], 708660)
+    for grants in ([], [dict(source, name="Lightning Lore")], [dict(source, type="Insight")],
+                   [dict(source, value="5")], [dict(source, via="Spell Lore")], [source, source],
+                   [source, dict(source, name="Poison Lore")]):
+        with TestCase().assertRaises(ValueError):
+            _shroud_void_lore(key, grants, 708661)
