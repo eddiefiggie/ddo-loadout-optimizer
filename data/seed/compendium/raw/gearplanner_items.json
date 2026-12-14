@@ -9584,44 +9584,14 @@
         "armor_effect_source": "245b5fdf8e72d4c68ef9582142b920b0059f4ebf33777c5902c9150eed5f0bdb"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Harm clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "10"
-            },
-            {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "44"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "25"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "120"
-            }
-        ],
+        "affixes": [],
         "name": "Circle of Malevolence",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959",
         "upgrade_host_source": "79fc530e5b5004ce9aebe2bd843aed8698371e383bceae1c021c286dfeaf2316",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "armor_effect_source": "7406d0e6bcad494794c79eedd9d2d746d8bdbbe60906ad094354103a518fd229"
     },
     {
         "affix_carrier_source": "b4c9996dd8b9df9cca8ec6a946abcd09e2d594f26c9e776d95366d93e4eaefdf",
@@ -21456,16 +21426,6 @@
                 "name": "Absorb Doomsphere Spells clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Negative Energy Absorption",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Eye of the Beholder",
@@ -21474,7 +21434,8 @@
         "url_source": "wiki_receipt_path:c1d9d09547a33adc3ff00cedf83a0a99b1127ab4339471d215dd08726a8336b7",
         "upgrade_host_source": "e24b5cb7a595bd37b673a7329e37b1f11cab156e5b7a5a373019a6b40a8a9b98",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "b6464d061e4a94bda46595983b47413f49164d29ac8fe32dfd51477a5c45dc63"
+        "occurrence_source": "b6464d061e4a94bda46595983b47413f49164d29ac8fe32dfd51477a5c45dc63",
+        "armor_effect_source": "9b537cc5bc99428561d00eb53eba2b8dd073858d5378e736fe505b748f009634"
     },
     {
         "affixes": [
@@ -22374,33 +22335,13 @@
         "armor_effect_source": "95ce055fd0ff92432eaabf5364d29c6eb71cf8979edcbd53a7b55f73e8dedfe5"
     },
     {
-        "affixes": [
-            {
-                "name": "Camouflage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Nimble Skills Bonus",
-                "type": "Exceptional",
-                "value": "8"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "17"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Marshreed Cloak",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "1d074586834d3306c2d8ee33bd3df33dd40d31747bc2a0f5c33b15e3b1e05762"
     },
     {
         "affixes": [],
@@ -23162,42 +23103,12 @@
         "armor_effect_source": "fda4f3d56fdf0c6abb83cb9ddb3b9f5b0cf7c3e188f9830c37994f31917e5af3"
     },
     {
-        "affixes": [
-            {
-                "name": "Bestow Curse clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Alignment Absorption",
-                "type": "Enhancement",
-                "value": "18"
-            },
-            {
-                "name": "Curse of Foolishness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Curse of Repulsiveness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of Baphomet",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "6066b8fea30ea790eeac663b030d546ea08adb895c091a1655e87b9acace3b18"
     },
     {
         "affixes": [],
@@ -35042,11 +34953,6 @@
                 "value": "3"
             },
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            },
-            {
                 "name": "Diversion 20% (Insight)",
                 "type": "Bool",
                 "value": 1
@@ -35057,7 +34963,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:321a215e770818d50efba3039c0ca73a234996a5c9f2b07d6047fd2e9bc08157",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "a98d51cad3963c555ae7961eba4fdd13a2b79578605bea8ca0d3cf213497f798"
+        "occurrence_source": "a98d51cad3963c555ae7961eba4fdd13a2b79578605bea8ca0d3cf213497f798",
+        "armor_effect_source": "24f26c0dff00450acd810997ba9e8f0de68014b24c3284987c15a8461e5dd023"
     },
     {
         "affixes": [],
@@ -49343,15 +49250,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Wild Frenzy",
-                "value": "122"
-            },
-            {
-                "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Madness of the Demon Lords",
@@ -49359,7 +49257,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "6c14c4eb0e2f4b13449282bd6024914881f520d3c1d68981cf19aa9c8ba37a80"
     },
     {
         "affixes": [],
@@ -63871,41 +63770,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "72"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Insight",
-                "value": "72"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -63917,7 +63781,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f561d5558292de979000c22615e93e7e6f9f8a6a5e6f0fc20729e3776950699c",
-        "armor_effect_source": "d694f3e90caa36809c0e114a3a9a48352e0adb8eb0c571130ace15d20927e2c8"
+        "armor_effect_source": "4b283acd67666cab5205b8d4a90158aba73017a9ba3109a46074670ea81d31e1"
     },
     {
         "affixes": [],
@@ -68615,32 +68479,12 @@
         "url_source": "wiki_receipt_path:75092f498970ea0036b68a0cedefcac1fa63438d2a279fabc4ce2d10b85a7230"
     },
     {
-        "affixes": [
-            {
-                "name": "Repair Light Damage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "57"
-            },
-            {
-                "name": "Reconstruction",
-                "type": "Equipment",
-                "value": "54"
-            },
-            {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Master Artifice (level 3)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "1d664629e87f19fc13bacf3a834e81da19a632262e784c49b88c36ff3dcf16d4"
     },
     {
         "affixes": [],

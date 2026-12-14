@@ -12886,6 +12886,34 @@
       ],
       "positions": [
         [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
           8,
           8
         ],
@@ -18236,6 +18264,274 @@
       "tooltips": {
         "Exceptional Fortification +10%": "+10% Insight Fortification against critical hits and sneak attacks.",
         "DR 5/-": "Reduces all physical damage by 5; no physical bypass."
+      }
+    },
+    "Epic Marshreed Cloak": {
+      "name": "Epic Marshreed Cloak",
+      "url": "/page/Item:Epic_Marshreed_Cloak",
+      "revision": 738714,
+      "ml": 20,
+      "slot": "Cloak",
+      "type": "Back items",
+      "prefix": [
+        "Camouflage — 3 Charges",
+        "Insightful Intelligence +4",
+        "Exceptional Nimble Skills +8",
+        "Hide +17"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Camouflage — 3 Charges": "Activated Camouflage CL20, three charges and three restored daily.",
+        "Insightful Intelligence +4": "+4 Insight Intelligence.",
+        "Exceptional Nimble Skills +8": "+8 Exceptional to Balance, Hide, Move Silently, Open Lock and Tumble.",
+        "Hide +17": "+17 Competence Hide."
+      },
+      "identity_revision": 630218,
+      "caster_level": 20,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Epic Ring of Baphomet": {
+      "name": "Epic Ring of Baphomet",
+      "url": "/page/Item:Epic_Ring_of_Baphomet",
+      "revision": 731236,
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Bestow Curse — 3 Charges",
+        "Strength +9",
+        "Physical Sheltering +24",
+        "Alignment Absorption +18%",
+        null,
+        "Curse of Foolishness",
+        "Curse of Repulsiveness"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Bestow Curse — 3 Charges": "Activated Bestow Curse CL5, three charges and three restored daily.",
+        "Strength +9": "+9 Enhancement Strength.",
+        "Physical Sheltering +24": "+24 Enhancement PRR.",
+        "Alignment Absorption +18%": "+18% Enhancement Alignment Absorption after resistance.",
+        "Curse of Foolishness": "Passive -1 Penalty to Wisdom.",
+        "Curse of Repulsiveness": "Passive -1 Penalty to Charisma."
+      },
+      "identity_revision": 630322,
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Iron Cloak of the Wolf": {
+      "name": "Iron Cloak of the Wolf",
+      "url": "/page/Item:Iron_Cloak_of_the_Wolf",
+      "ml": 16,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 631587,
+      "prefix": [
+        null,
+        null,
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence to attack rolls."
+      }
+    },
+    "Epic Eye of the Beholder": {
+      "name": "Epic Eye of the Beholder",
+      "url": "/page/Item:Epic_Eye_of_the_Beholder",
+      "revision": 684811,
+      "ml": 27,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Absorb Doomsphere Spells",
+        "Deathblock VII"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Absorb Doomsphere Spells": "Absorbs most spells cast by doomsphere eyestalks. Eight charges, eight restored daily. Activation and caster level unspecified.",
+        "Deathblock VII": "Passive +21% Enhancement Negative Energy Absorption and immunity to magical instant-death effects."
+      }
+    },
+    "Ring of Master Artifice (level 3)": {
+      "name": "Ring of Master Artifice (level 3)",
+      "url": "/page/Item:Ring_of_Master_Artifice_(level_3)",
+      "revision": 731224,
+      "ml": 3,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Repair Light Damage",
+        "Wizardry +57",
+        "Reconstruction +54",
+        "Repair Lore 8%"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Repair Light Damage": "Activated Repair Light Damage CL1, one charge restored daily.",
+        "Wizardry +57": "+57 Enhancement spell points.",
+        "Reconstruction +54": "+54 Equipment Repair and Rust spell power.",
+        "Repair Lore 8%": "+8% Equipment Repair and Rust spell critical chance."
+      },
+      "identity_revision": 650157,
+      "caster_level": 1,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Circle of Malevolence": {
+      "name": "Circle of Malevolence",
+      "url": "/page/Item:Circle_of_Malevolence",
+      "slot": "Ring",
+      "type": "Finger items",
+      "ml": 26,
+      "identity_revision": 684821,
+      "revision": 731239,
+      "prefix": [
+        "Improved Harm — 3 Charges",
+        "Resistance +10",
+        "Vitality +44",
+        "Insightful Sheltering +17",
+        "Intimidate +25",
+        "Incite +120"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Improved Harm — 3 Charges": "Improved Harm clicky CL11, 3 charges, 3 restored daily.",
+        "Resistance +10": "+10 Resistance Fortitude, Reflex and Will saves.",
+        "Vitality +44": "+44 Vitality maximum HP.",
+        "Insightful Sheltering +17": "+17 Insight PRR and MRR.",
+        "Intimidate +25": "+25 Competence Intimidate.",
+        "Incite +120": "+120% Enhancement threat from melee damage."
+      },
+      "caster_level": 11,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Legendary Madness of the Demon Lords": {
+      "name": "Legendary Madness of the Demon Lords",
+      "url": "/page/Item:Legendary_Madness_of_the_Demon_Lords",
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "ml": 35,
+      "identity_revision": 700230,
+      "revision": 730992,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Wild Frenzy +122",
+        "Revel in Blood (Slashing)",
+        "Unbalancing"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tooltips": {
+        "+16 Enhancement Bonus": "+16 Enhancement weapon attack and damage.",
+        "Wild Frenzy +122": "On a roll of 20 confirmed critical, DC122 Will or the target attacks allies for 15 seconds. Damage may end it.",
+        "Revel in Blood (Slashing)": "Separate weapon effect.",
+        "Unbalancing": "When the wearer is melee-attacked, chance for the attacker to take a -2 Armor Class penalty."
       }
     }
   }
