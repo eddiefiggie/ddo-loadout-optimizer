@@ -1,0 +1,62 @@
+name: Non-publishing artifact transport rehearsal
+on:
+  pull_request:
+    branches: [main]
+    types: [opened]
+permissions:
+  contents: read
+  actions: read
+env:
+  REVIEWED_HEAD: ${{ vars.REHEARSAL_1275_APPROVED_HEAD }}
+jobs:
+  sample:
+    if: >-
+      github.repository == 'eddiefiggie/ddo-loadout-optimizer' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.draft && github.run_attempt == 1 &&
+      github.head_ref == 'rehearsal/1275-offline' &&
+      github.event.pull_request.head.sha == vars.REHEARSAL_1275_APPROVED_HEAD
+    runs-on: ubuntu-latest
+    outputs:
+      id: ${{ steps.upload.outputs.artifact-id }}
+      digest: ${{ steps.upload.outputs.artifact-digest }}
+      inner: ${{ steps.verify.outputs.inner }}
+      manifest: ${{ steps.verify.outputs.manifest }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: 16a859f4c26957f1d44f5c250784efff7bd4b9c0
+          path: site
+          persist-credentials: false
+      - run: python build_dataset.py
+        working-directory: site
+      - id: verify
+        run: bash scripts/rehearsal/hosted_transport.sh sample
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - id: upload
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+        with:
+          name: transport-${{ github.run_id }}-1
+          path: ${{ runner.temp }}/transport/artifact.tar
+          if-no-files-found: error
+          retention-days: 1
+  roundtrip:
+    needs: sample
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - run: bash scripts/rehearsal/hosted_transport.sh roundtrip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEW_ID: ${{ needs.sample.outputs.id }}
+          NEW_DIGEST: ${{ needs.sample.outputs.digest }}
+          SOURCE_INNER: ${{ needs.sample.outputs.inner }}
+          SOURCE_MANIFEST: ${{ needs.sample.outputs.manifest }}

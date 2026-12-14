@@ -67,8 +67,12 @@ def verify(expected, observed, package, output):
             raise ValueError(f"invalid binding: {key}")
     if observed.get("expired") is not False:
         raise ValueError("artifact expired or unknown")
+    verify_package(package, output, expected["outer"], expected["inner"], expected["manifest"])
+
+
+def verify_package(package, output, outer_digest, inner_digest, manifest):
     limit = 256 * 1024 * 1024
-    if package.stat().st_size > limit or sha(package) != expected["outer"]:
+    if package.stat().st_size > limit or sha(package) != outer_digest:
         raise ValueError("outer digest or size mismatch")
     with tempfile.TemporaryDirectory(dir=output.parent) as directory:
         inner = Path(directory) / "artifact.tar"
@@ -77,10 +81,10 @@ def verify(expected, observed, package, output):
                 raise ValueError("invalid outer archive")
             with archive.open("artifact.tar") as source, inner.open("xb") as dest:
                 shutil.copyfileobj(source, dest)
-        if sha(inner) != expected["inner"]:
+        if sha(inner) != inner_digest:
             raise ValueError("inner digest mismatch")
         safe_members(inner)
-        if site_manifest(inner, archive=True) != expected["manifest"]:
+        if site_manifest(inner, archive=True) != manifest:
             raise ValueError("site manifest mismatch")
         os.link(inner, output)
 
