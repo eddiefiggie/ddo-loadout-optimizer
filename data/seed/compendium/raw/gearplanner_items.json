@@ -83562,34 +83562,24 @@
         "armor_effect_source": "4128cecd78bd1e635645b86db179cdb5022945449290bbfaa6d44c7070dd0aa0"
     },
     {
-        "affixes": [
-            {
-                "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Trapsmith's Crossbow (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:4435d235cead8f7d92c4fe9ba7f3dfdf1442dddb209b4b8ce5ba49e5bedd7868"
+        "affix_carrier_source": "partial:item:passive:4435d235cead8f7d92c4fe9ba7f3dfdf1442dddb209b4b8ce5ba49e5bedd7868",
+        "armor_effect_source": "724c0821ff8edbe9efe583b7b83322fb4db3c9164aedde43aa2f3cf7b00fcb99"
     },
     {
-        "affixes": [
-            {
-                "name": "Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Trapsmith's Crossbow (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c09fafa2b8357bc1a4fc0f35559c407f8a5fe0696131400cf0559c02ca89e827"
+        "affix_carrier_source": "partial:item:passive:c09fafa2b8357bc1a4fc0f35559c407f8a5fe0696131400cf0559c02ca89e827",
+        "armor_effect_source": "6bf281621934d9a447b134509d65a2046698c76d855eedf8b131b66bd4608816"
     },
     {
         "affixes": [],
@@ -83700,34 +83690,24 @@
         "affix_carrier_source": "numeric:2550ad4aed9ceecfadf765601612e06885655b57e66b1130ff591802abe4dd4b"
     },
     {
-        "affixes": [
-            {
-                "name": "Detect Secret Doors clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Treasure Hunter's Spyglass (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:02c4bfc9cc6f421149d8450a66ee775f831a33df51f25ff355df5488c2da13ee",
-        "affix_carrier_source": "partial:item:activated:24fa8d81b8601ad24498c619077e33a1866445fde60567908a6ad87ecd64b05d"
+        "affix_carrier_source": "partial:item:activated:24fa8d81b8601ad24498c619077e33a1866445fde60567908a6ad87ecd64b05d",
+        "armor_effect_source": "7da1a5b36bb4dd809c887cdabc412606cbb9abbf07ecc56639a884c45af52491"
     },
     {
-        "affixes": [
-            {
-                "name": "Detect Secret Doors clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Treasure Hunter's Spyglass (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:31bbede9dde5dd09e11e6afde9102dc682fe8a8c0c40a848c7bd76d6395fd4c4",
-        "affix_carrier_source": "partial:item:activated:fabc7d14e1104fc9c896bf72abe7d97a2eef1c0ed091a24a57b71164a99d8f22"
+        "affix_carrier_source": "partial:item:activated:fabc7d14e1104fc9c896bf72abe7d97a2eef1c0ed091a24a57b71164a99d8f22",
+        "armor_effect_source": "ab9da686a90a9a2b2c4e2ebf8b87455463c1b564f030a9aec3ac8f7fb32d681f"
     },
     {
         "affixes": [],
@@ -83793,19 +83773,14 @@
         "affix_carrier_source": "numeric:0ea4838707b03760d7344e715af011b5e2e1448e455e2101974d1edadaa8fc2c"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Tumbleweed",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e0ff494549d6726856f8526ac3d2aaa6fcfd287be40852f355c670ae6d87331d",
-        "affix_carrier_source": "partial:item:passive:89fab4e308ec40452aca2974142c8a7fab6e982b93e3a14ab4581e7cbba5f075"
+        "affix_carrier_source": "partial:item:passive:89fab4e308ec40452aca2974142c8a7fab6e982b93e3a14ab4581e7cbba5f075",
+        "armor_effect_source": "f575f7dae0012a6e6c7e8b682520363a73bc61017ccd8603335f090edfd8cf5f"
     },
     {
         "affixes": [],
@@ -83918,19 +83893,14 @@
         "affix_carrier_source": "numeric:4745b0e00f392634905a51770bc25fc01d073e843096768b62f60cc90557b1d7"
     },
     {
-        "affixes": [
-            {
-                "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Twisted Talisman",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:5c1293105507f22b38413938eee2004f6eaba3803cf4a683be94379d5c361610"
+        "affix_carrier_source": "partial:item:activated:5c1293105507f22b38413938eee2004f6eaba3803cf4a683be94379d5c361610",
+        "armor_effect_source": "3d3d4cf331b16e6bd4dcadd5c169625706050e89376187ca4defa7d429f6e4cf"
     },
     {
         "affixes": [],
@@ -84036,19 +84006,14 @@
         "affix_carrier_source": "numeric:b1e507aa9e2182859025d989d8bdd01798f3bc2fc0e7f557212d49d8eaaf96ea"
     },
     {
-        "affixes": [
-            {
-                "name": "Fear clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Undying Gaze",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:b8f2da6e2b1cdc763dbc15c3297d579af7a4dba002d55c73b2b26e9d94232695"
+        "affix_carrier_source": "partial:item:passive:b8f2da6e2b1cdc763dbc15c3297d579af7a4dba002d55c73b2b26e9d94232695",
+        "armor_effect_source": "d9226b00c418bd162ccbf28f0a23487d563004c480754eb034466e4c3d2f126d"
     },
     {
         "affixes": [],
@@ -84606,18 +84571,13 @@
         "affix_carrier_source": "numeric:2c8b6102f03a160bbabfa43f737fcd4f224df6c3f4c0adb25fb7d4aeb58c25ad"
     },
     {
-        "affixes": [
-            {
-                "name": "Cure Light Wounds clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vestments of Light",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:01a7455f4e833c303b9c1fe67e1e8d0e16f295994ad47da595f5d766c67ac498"
+        "url_source": "wiki_socket_path:01a7455f4e833c303b9c1fe67e1e8d0e16f295994ad47da595f5d766c67ac498",
+        "armor_effect_source": "fc7e28c4dcf7b73b1b554102bed5f00595ed7d7d3918205f6adca9463a7b25d8"
     },
     {
         "affixes": [],
@@ -84667,18 +84627,13 @@
         "url_source": "wiki_receipt_path:dcc9e8d4c3b0fe1bc43727ee5d8c9f8feddc3e5be9ec8b76d01770691af47f12"
     },
     {
-        "affixes": [
-            {
-                "name": "Sleep clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vial of Slumberdust",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:39bb4a08ce25bb618dc1c472b614913a89949cc42c2fb379705a22396f5e5b94"
+        "url_source": "wiki_receipt_path:39bb4a08ce25bb618dc1c472b614913a89949cc42c2fb379705a22396f5e5b94",
+        "armor_effect_source": "1c03ca4f324c07c48e923a030dee6a71c90b571e146d70b39a7df8c86f9de2df"
     },
     {
         "affixes": [],
@@ -84708,20 +84663,15 @@
         "eye_prefix_source": "16de9f28447a24048dd125e5b6a5b0e523465c7ff2a3d351305afc220ac39fee"
     },
     {
-        "affixes": [
-            {
-                "name": "Power Drain clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Vile Blasphemy",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
         "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:activated:2c8e67a12da26fc20e8fbd39d8c8d6f5eefcf8e2134739a053e543c4526af224"
+        "affix_carrier_source": "partial:item:activated:2c8e67a12da26fc20e8fbd39d8c8d6f5eefcf8e2134739a053e543c4526af224",
+        "armor_effect_source": "a572fdbeb190a2832cc74e5023dce37a1b32f787a29ec02bc63092cd8a384950"
     },
     {
         "affixes": [
@@ -84769,11 +84719,6 @@
     {
         "affixes": [
             {
-                "name": "Ki",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "15"
@@ -84786,7 +84731,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50383919db66287016d550d3f6df9695386684235b0d7abe8724eee875ac9108",
         "affix_carrier_source": "partial:item:passive:05b35414f547508a3c4447316da6dd014c9b509c7c55ab422288f64025ac77a7",
-        "occurrence_source": "1e7b35a9ebb1e70379bb23a65c0f738aae9e6534d9dc50012444de0fb76acbff"
+        "occurrence_source": "1e7b35a9ebb1e70379bb23a65c0f738aae9e6534d9dc50012444de0fb76acbff",
+        "armor_effect_source": "6329d0c2cdffc874ef9e2f4cfd269e7597a445ad40d38870baec80ba1ddd5a90"
     },
     {
         "affixes": [],
@@ -84895,25 +84841,15 @@
         "affix_carrier_source": "partial:category:item:passive:b92f475948c6f535f08a7bd711cf7a2a9f1c6463805ee6b2f58617c6136a68df"
     },
     {
-        "affixes": [
-            {
-                "name": "Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blunted Ammunition",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Volley, Arbalest of the Damned",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5c5b584047d57874d40637023167eb46e544e3e70f881658258cb837a312d3e3"
+        "affix_carrier_source": "partial:category:item:passive:5c5b584047d57874d40637023167eb46e544e3e70f881658258cb837a312d3e3",
+        "armor_effect_source": "0e64b520383899be425ed279b450d2e589f1210fabe98ccde0ab7fb4f2b78394"
     },
     {
         "affixes": [
@@ -85017,94 +84953,64 @@
         "affix_carrier_source": "numeric:61dd08efd7714c099843e0bebfbd9515571db8dd3d103351177ecfc0a6c44637"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:47fb56edb2bf3cd0513e926744de0666263b3e7a53e3d8b4908db9c6a4ef6a97",
-        "affix_carrier_source": "partial:lines:0c025f81ec9e9c51f4c41e57c0c34040677ed6fc014ca68b45690a763e94c397"
+        "affix_carrier_source": "partial:lines:0c025f81ec9e9c51f4c41e57c0c34040677ed6fc014ca68b45690a763e94c397",
+        "armor_effect_source": "3582b53fbfca76515186399b85c466ed37111aa9f350ecb1c438d60c41d48939"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:16404099489a329a682465a8b70071638052b82677662059f4cd3dfadb0187a3",
-        "affix_carrier_source": "partial:lines:3026cc68738692c849ba0d9753257faacfe7bf2b5818011086ee2e8d43becc5b"
+        "affix_carrier_source": "partial:lines:3026cc68738692c849ba0d9753257faacfe7bf2b5818011086ee2e8d43becc5b",
+        "armor_effect_source": "d037e1fc4d2eefd69138b99ec10db57b5b37c22a7b5403a92af282aea584893e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:53af574dab409dd7ea663bdaeab38a58c74c370f3425da321ad0fc4bf157a1fd",
-        "affix_carrier_source": "partial:lines:5cfc5085640964e66c02900d365549da380499d3684a99f2c9311d25ef5d6892"
+        "affix_carrier_source": "partial:lines:5cfc5085640964e66c02900d365549da380499d3684a99f2c9311d25ef5d6892",
+        "armor_effect_source": "ba73ef3dc118b70425935595f0cecad893ed21f158a325c298324550a0deb780"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 22)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eba60624beb5b66f64d3aceeaaa3eec33903515662a6a93e0f38bf1b230cf0b1",
-        "affix_carrier_source": "partial:lines:c6876a8e2c0134e71d34c367b79babf33deb1502240f51650c614b76463fe927"
+        "affix_carrier_source": "partial:lines:c6876a8e2c0134e71d34c367b79babf33deb1502240f51650c614b76463fe927",
+        "armor_effect_source": "1fa569f2e404ff6b6e571a28a50fdee5075e7f7767e11fe0328845286176fc60"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1481792ef4073fa064174b99c31fdee1855bdf8cfc65772319af12e57189ca97",
-        "affix_carrier_source": "partial:lines:fd0cb3a1f421bb77d1f6132dc192bb6f0bc0a6f29097691a508cd9d460620d49"
+        "affix_carrier_source": "partial:lines:fd0cb3a1f421bb77d1f6132dc192bb6f0bc0a6f29097691a508cd9d460620d49",
+        "armor_effect_source": "cdfa38b0cdf51c7a0ef19fce0939793f55a0b17e550f3e703b1f2c6400bd4fd8"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Slashing",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Wall of Wood (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e2ad966ac7bc5d399dc14f52f02452acd21b0497dc55ede980a2b2a95f9c77da",
-        "affix_carrier_source": "partial:lines:01e37ef691e34d5ee7a2e2ea110cae4af3a6130a9a360dbf522117aaf2a342ad"
+        "affix_carrier_source": "partial:lines:01e37ef691e34d5ee7a2e2ea110cae4af3a6130a9a360dbf522117aaf2a342ad",
+        "armor_effect_source": "6682ce97702999ac4a41f15694f8e801f2d3dcc3ba74120d9627349729aec8a2"
     },
     {
         "affixes": [
@@ -85397,27 +85303,17 @@
         "affix_carrier_source": "numeric:502550aa9bb891a813c61e93fc81a97e4e9860718b8aacb74ac7a2ce37971b93"
     },
     {
-        "affixes": [
-            {
-                "name": "Densewood",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Weathered Targe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:b73e749333a11ab4d5ea84c7149f90b9ffa24765385a119d9ba90157b09ac762"
+        "affix_carrier_source": "partial:category:item:passive:b73e749333a11ab4d5ea84c7149f90b9ffa24765385a119d9ba90157b09ac762",
+        "armor_effect_source": "fe65a77bb77944c97159a487bf49c6729f6b1ac38d48f53a84fbfa658fdf239e"
     },
     {
         "affixes": [
-            {
-                "name": "Ki",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Crippling",
                 "type": "Bool",
@@ -85432,7 +85328,8 @@
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "0f1afdd3e18032914d4a03f51e69e4d1e0e9de1498d08bfd7b9a8da66b79ada6",
         "affix_carrier_source": "partial:category:0:0:97bcea3301f4b14ce066aa195aa89faee785bffa7f29fb0c533ae2da5fb105d4",
-        "occurrence_source": "a22e19743982e106cf93c15a10ac112371c772e93e2e034070a3f17b315364b9"
+        "occurrence_source": "a22e19743982e106cf93c15a10ac112371c772e93e2e034070a3f17b315364b9",
+        "armor_effect_source": "bfe12048428a0253ffec5c1c52079e9829ea0e60150acbbe005e0a6ee2c67987"
     },
     {
         "affixes": [],
@@ -85809,20 +85706,15 @@
         "armor_effect_source": "7b657f50c962059f5292a875999c1d6112c2debe45c7ef11e2f68dac890d04d0"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "11"
-            }
-        ],
+        "affixes": [],
         "name": "Wind Howler Mask",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:2561a08fc8023d20dfd2af15da316e1cc4bf141e8a8a045a5b13b15a20560de3"
+        "affix_carrier_source": "partial:item:passive:2561a08fc8023d20dfd2af15da316e1cc4bf141e8a8a045a5b13b15a20560de3",
+        "armor_effect_source": "c7b9e86875e80215b40495d52c54a8dff645edf30022def202490ebb076ec2ad"
     },
     {
         "affixes": [],
@@ -85953,11 +85845,6 @@
     {
         "affixes": [
             {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "2"
-            },
-            {
                 "name": "Power",
                 "type": "Enhancement",
                 "value": "2"
@@ -85967,7 +85854,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:284689f12766503e877357b173b2bdc6cfa8a4b6ed748553e1102e012ca8a272"
+        "url_source": "wiki_receipt_path:284689f12766503e877357b173b2bdc6cfa8a4b6ed748553e1102e012ca8a272",
+        "armor_effect_source": "98f4561297b684f49fac0f50cd5e983910df887d135b249dd9b4c049035c025c"
     },
     {
         "affixes": [],
@@ -85980,20 +85868,15 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 2"
     },
     {
-        "affixes": [
-            {
-                "name": "Grip of Venom",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Wither, the Venomous Voice",
         "quest_source": "wiki",
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:a6335f0522e7322e03b8b5848704d7c58864e339c8c7cddcb98355cf273a80ef"
+        "affix_carrier_source": "partial:item:passive:a6335f0522e7322e03b8b5848704d7c58864e339c8c7cddcb98355cf273a80ef",
+        "armor_effect_source": "b61b193cc1425f41816c9ea78b9b290b788ade48b51a3d16309b44617247625e"
     },
     {
         "affixes": [],
@@ -86056,19 +85939,14 @@
         "url_source": "wiki_receipt_path:fdd2aef85f5cddc34a357a6bf1caccc57a083c8d5ac81550b9a2999597282bf7"
     },
     {
-        "affixes": [
-            {
-                "name": "Charm Canine clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Wolf Whistle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:82637ba9e5e4b455c1adec297eea2605a64e5cd3cf384dfcdd8485dacb405b95"
+        "affix_carrier_source": "partial:item:activated:82637ba9e5e4b455c1adec297eea2605a64e5cd3cf384dfcdd8485dacb405b95",
+        "armor_effect_source": "36596bc98eeca8cf04e796dbdca8f9a80b2c1ac10ba5e794c9f0f79ad7ed7141"
     },
     {
         "affixes": [

@@ -192,6 +192,32 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Wither, the Venomous Voice": {"Grip of Venom": ("Grip of Venom", "Bool", 1)},
+    "Wolf Whistle": {"Charm Canine — 3 Charges": ("Charm Canine clicky", "Bool", 1)},
+    "Wind Howler Mask": {"Tendon Slice +11": ("Tendon Slice", "Untyped", "11")},
+    "Witchdoctor's Mantle": {"Will Save +2": ("Will Save", "Resistance", "2")},
+    "Webs of the Drow Penitent": {"Enhanced Ki +1": ("Ki", "Untyped", "1")},
+    "Weathered Targe": {"Densewood": ("Densewood", "Bool", 1)},
+    "Wall of Wood (level 24)": {"DR 15/Slashing": ("DR", "Slashing", "15")},
+    "Wall of Wood (level 23)": {"DR 10/Slashing": ("DR", "Slashing", "10")},
+    "Wall of Wood (level 22)": {"DR 10/Slashing": ("DR", "Slashing", "10")},
+    "Wall of Wood (level 17)": {"DR 10/Slashing": ("DR", "Slashing", "10")},
+    "Wall of Wood (level 16)": {"DR 5/Slashing": ("DR", "Slashing", "5")},
+    "Wall of Wood (level 15)": {"DR 5/Slashing": ("DR", "Slashing", "5")},
+    "Volley, Arbalest of the Damned": {
+        "Nightmares": ("Nightmares", "Bool", 1),
+        "Blunted Ammunition": ("Blunted Ammunition", "Bool", 1),
+    },
+    "Visions of Precision": {"Enhanced Ki +3": ("Ki", "Untyped", "3")},
+    "Vile Blasphemy": {"Power Drain — 1 Charges": ("Power Drain clicky", "Bool", 1)},
+    "Vial of Slumberdust": {"Sleep — 3 Charges": ("Sleep clicky", "Bool", 1)},
+    "Vestments of Light": {"Cure Light Wounds — 3 Charges": ("Cure Light Wounds clicky", "Bool", 1)},
+    "Undying Gaze": {"Fear — 1 Charges": ("Fear clicky", "Bool", 1)},
+    "Twisted Talisman": {"Blood Sacrifice — 3 Charges (Recharged/Day:1)": ("Blood Sacrifice clicky", "Bool", 1)},
+    "Treasure Hunter's Spyglass (level 4)": {"Detect Secret Doors — 1 Charges": ("Detect Secret Doors clicky", "Bool", 1)},
+    "Treasure Hunter's Spyglass (level 8)": {"Detect Secret Doors — 1 Charges": ("Detect Secret Doors clicky", "Bool", 1)},
+    "Trapsmith's Crossbow (level 26)": {"Poison VIII": ("Poison", "Bool", 1)},
+    "Trapsmith's Crossbow (level 27)": {"Poison VIII": ("Poison", "Bool", 1)},
     "Trapsmith's Crossbow (level 16)": {"Poison V": ("Poison", "Bool", 1)},
     "Trapsmith's Crossbow (level 25)": {"Poison VII": ("Poison", "Bool", 1)},
     "Trapsmith's Crossbow (level 14)": {"Poison IV": ("Poison", "Bool", 1)},
@@ -1212,6 +1238,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Vile Blasphemy": (635720, 739969),
     "Tourney Armor": (635576, 740931),
     "Thorn Blade (level 30)": (707100, 739681),
     "Thorn Blade (level 20)": (707098, 739686),
