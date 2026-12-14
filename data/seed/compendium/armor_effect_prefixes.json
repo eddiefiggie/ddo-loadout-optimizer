@@ -18533,6 +18533,532 @@
         "Revel in Blood (Slashing)": "Separate weapon effect.",
         "Unbalancing": "When the wearer is melee-attacked, chance for the attacker to take a -2 Armor Class penalty."
       }
+    },
+    "Battle Coin": {
+      "name": "Battle Coin",
+      "ml": 9,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "url": "/page/Item:Battle_Coin",
+      "revision": 628490,
+      "prefix": [
+        "Heal Moderate Wounds",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Heal Moderate Wounds": "Activated Heal Moderate Wounds CL5, 3 charges, 1 restored daily.",
+        "Attack Bonus +1": "+1 Competence bonus to attack rolls."
+      },
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 1
+    },
+    "Brass Beaver": {
+      "name": "Brass Beaver",
+      "ml": 9,
+      "type": "Finger items",
+      "slot": "Ring",
+      "url": "/page/Item:Brass_Beaver",
+      "revision": 731227,
+      "prefix": [
+        "Repair Moderate Damage",
+        "Repair +7"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Repair Moderate Damage": "Activated Repair Moderate Damage CL3, 3 charges, 3 restored daily.",
+        "Repair +7": "+7 Competence to the Repair skill."
+      },
+      "caster_level": 3,
+      "charges": 3,
+      "recharge_per_day": 3,
+      "identity_revision": 628752
+    },
+    "Barbette's Bracers": {
+      "name": "Barbette's Bracers",
+      "ml": 14,
+      "revision": 628427,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Barbette%27s_Bracers",
+      "prefix": [
+        "Insightful Strength +2",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      }
+    },
+    "Corsair's Cufflinks": {
+      "name": "Corsair's Cufflinks",
+      "ml": 5,
+      "revision": 629173,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Corsair%27s_Cufflinks",
+      "prefix": [
+        "Armor Bonus +5",
+        "Haggle +5",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "+1 Competence bonus to attack rolls."
+      }
+    },
+    "Creation Forge Gauntlets": {
+      "name": "Creation Forge Gauntlets",
+      "ml": 15,
+      "revision": 629201,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Creation_Forge_Gauntlets",
+      "prefix": [
+        "Melee Alacrity 10%",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "+2 Competence bonus to attack rolls."
+      }
+    },
+    "Bold Trinket": {
+      "name": "Bold Trinket",
+      "ml": 4,
+      "revision": 628650,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Bold_Trinket",
+      "prefix": [
+        "Upgradeable Tier 2",
+        "Damage Bonus +1"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Damage Bonus +1": "+1 Competence bonus to damage."
+      }
+    },
+    "Epic Barbette's Bracer": {
+      "name": "Epic Barbette's Bracer",
+      "ml": 28,
+      "revision": 629828,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Epic_Barbette%27s_Bracer",
+      "prefix": [
+        "Insightful Strength +4",
+        "Attack Bonus +10"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +10": "Provides a +10 competence bonus to your attack rolls."
+      }
+    },
+    "Fists of Justice": {
+      "name": "Fists of Justice",
+      "ml": 15,
+      "revision": 630869,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Fists_of_Justice",
+      "prefix": [
+        "Strength +5",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Gilvaenor's Necklace": {
+      "name": "Gilvaenor's Necklace",
+      "ml": 18,
+      "revision": 631085,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Gilvaenor%27s_Necklace",
+      "prefix": [
+        "Constitution +6",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Gloves of Forgotten Craft (level 12)": {
+      "name": "Gloves of Forgotten Craft (level 12)",
+      "ml": 12,
+      "revision": 649349,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_12)",
+      "prefix": [
+        "Disable Device +13",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Gloves of Forgotten Craft (level 13)": {
+      "name": "Gloves of Forgotten Craft (level 13)",
+      "ml": 13,
+      "revision": 649353,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_13)",
+      "prefix": [
+        "Disable Device +15",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Gloves of Forgotten Craft (level 14)": {
+      "name": "Gloves of Forgotten Craft (level 14)",
+      "ml": 14,
+      "revision": 649355,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_14)",
+      "prefix": [
+        "Disable Device +15",
+        "Attack Bonus +3"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +3": "Provides a +3 competence bonus to your attack rolls."
+      }
+    },
+    "Gloves of Forgotten Craft (level 23)": {
+      "name": "Gloves of Forgotten Craft (level 23)",
+      "ml": 23,
+      "revision": 649210,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_23)",
+      "prefix": [
+        "Disable Device +17",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "Provides a +4 competence bonus to your attack rolls."
+      }
+    },
+    "Gloves of Forgotten Craft (level 24)": {
+      "name": "Gloves of Forgotten Craft (level 24)",
+      "ml": 24,
+      "revision": 649354,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_24)",
+      "prefix": [
+        "Disable Device +20",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "Provides a +4 competence bonus to your attack rolls."
+      }
+    },
+    "Gloves of Forgotten Craft (level 25)": {
+      "name": "Gloves of Forgotten Craft (level 25)",
+      "ml": 25,
+      "revision": 649362,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_25)",
+      "prefix": [
+        "Disable Device +20",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "Provides a +4 competence bonus to your attack rolls."
+      }
+    },
+    "Goggles of Insight": {
+      "name": "Goggles of Insight",
+      "ml": 1,
+      "revision": 631180,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Goggles_of_Insight",
+      "prefix": [
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "Provides a +1 competence bonus to your attack rolls."
+      }
+    },
+    "Goggles of Perception": {
+      "name": "Goggles of Perception",
+      "ml": 9,
+      "revision": 631182,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Goggles_of_Perception",
+      "prefix": [
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Greater Nimble Trinket": {
+      "name": "Greater Nimble Trinket",
+      "ml": 4,
+      "revision": 631240,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Greater_Nimble_Trinket",
+      "prefix": [
+        "Upgradeable - Tier 3",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "Provides a +1 competence bonus to your attack rolls."
+      }
+    },
+    "Knight's Gauntlets": {
+      "name": "Knight's Gauntlets",
+      "ml": 15,
+      "revision": 631671,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Knight%27s_Gauntlets",
+      "prefix": [
+        "Strength +5",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Lesser Nimble Trinket": {
+      "name": "Lesser Nimble Trinket",
+      "ml": 4,
+      "revision": 633213,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Lesser_Nimble_Trinket",
+      "prefix": [
+        "Upgradeable - Tier 1",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "Provides a +1 competence bonus to your attack rolls."
+      }
+    },
+    "Morgana's Belt": {
+      "name": "Morgana's Belt",
+      "ml": 18,
+      "revision": 633530,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Morgana%27s_Belt",
+      "prefix": [
+        "Constitution +6",
+        "Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +2": "Provides a +2 competence bonus to your attack rolls."
+      }
+    },
+    "Needle, Quill-slinger": {
+      "name": "Needle, Quill-slinger",
+      "ml": 23,
+      "revision": 668706,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "url": "/page/Item:Needle,_Quill-slinger",
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Ranged Alacrity 20%",
+        "Hemorrhaging",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +4": "Provides a +4 competence bonus to your attack rolls."
+      }
+    },
+    "Nimble Trinket": {
+      "name": "Nimble Trinket",
+      "ml": 4,
+      "revision": 633780,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Nimble_Trinket",
+      "prefix": [
+        "Upgradeable - Tier 2",
+        "Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Attack Bonus +1": "Provides a +1 competence bonus to your attack rolls."
+      }
+    },
+    "Obsidian of the Twelve": {
+      "name": "Obsidian of the Twelve",
+      "ml": 13,
+      "revision": 633804,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Obsidian_of_the_Twelve",
+      "prefix": [
+        "Raise Dead — 2 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Raise Dead — 2 Charges": "Activated Raise Dead, caster level 9, 2 charges."
+      },
+      "caster_level": 9,
+      "charges": 2
     }
   }
 }

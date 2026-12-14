@@ -3325,20 +3325,15 @@
         "url_source": "wiki_socket_path:c1cd2aa24aaf5b18395cf07fa02ca313b4a2f94c7379b9b199ec4bd28aac4183"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Barbette's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:14e25acc1360a4d6d55f8c88df0a7a6de0c72bb63a83c1fd07afa776e685b8bc"
+        "affix_carrier_source": "partial:item:passive:14e25acc1360a4d6d55f8c88df0a7a6de0c72bb63a83c1fd07afa776e685b8bc",
+        "armor_effect_source": "5e441621c716c036082bc5138eaadf1decef2d8b7e3a172840aebb4c80274016"
     },
     {
         "affixes": [],
@@ -4076,23 +4071,13 @@
         "affix_carrier_source": "numeric:de922e1547f2da1f9b41eb7e99d062b1d93bc29216b55a80c36786c4f33ed192"
     },
     {
-        "affixes": [
-            {
-                "name": "Heal Moderate Wounds clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Battle Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6945b8dac1b30a2d1c59dbda5d668b81f7b8c92b0d99e5704b4d2c6f8a55fbb9"
+        "url_source": "wiki_receipt_path:6945b8dac1b30a2d1c59dbda5d668b81f7b8c92b0d99e5704b4d2c6f8a55fbb9",
+        "armor_effect_source": "d535374ae956fc1d14a6169b5c3e6e2a4bba5f775296c644ce5c0b41c7a98624"
     },
     {
         "affixes": [
@@ -5614,18 +5599,13 @@
         "affix_carrier_source": "partial:item:passive:50f54ef80ea79a7c50c432710b11e5c59a25043a6026d0ca7319795d9b667fc6"
     },
     {
-        "affixes": [
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Bold Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:66b17ced0946bfbf08302d3b02354ebc210158d0136add2e37065a5fd884ad15"
+        "affix_carrier_source": "partial:item:passive:66b17ced0946bfbf08302d3b02354ebc210158d0136add2e37065a5fd884ad15",
+        "armor_effect_source": "db2b6a80d0d381e2de84c6fb7bf6f53230668fb17ff41f9a24128689dbc5f809"
     },
     {
         "affixes": [],
@@ -6610,23 +6590,13 @@
         "reward_pack_source": "9f43c756c6d13d5524de50c8da692f3e01ee1ce0ea130ad375c55ddbd5ea31a8"
     },
     {
-        "affixes": [
-            {
-                "name": "Repair Moderate Damage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Brass Beaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:52a3b9c815fdece5b1918ebeb466b7b898680e6502baa6b6d6ed02158775fe9f"
+        "url_source": "wiki_socket_path:52a3b9c815fdece5b1918ebeb466b7b898680e6502baa6b6d6ed02158775fe9f",
+        "armor_effect_source": "f1112fc46f6794af97b004136cf82275fcada61a80b90be9d2e1887161dd5a25"
     },
     {
         "affixes": [],
@@ -11716,18 +11686,13 @@
         "affix_carrier_source": "partial:item:activated:fa5a363938ec52ce218110ec6d543f9fd310872de7ec77a5ab7ca7fd80c35098"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Corsair's Cufflinks",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:f1abd836ed445b8960637d85668f4c7adcc1f06d5cad6f3f3a8ce4ccb3221d90"
+        "affix_carrier_source": "partial:item:passive:f1abd836ed445b8960637d85668f4c7adcc1f06d5cad6f3f3a8ce4ccb3221d90",
+        "armor_effect_source": "1f05d7307cf9a374bdfee2180923e56106459e83190794eaf12f6dc6313d87b5"
     },
     {
         "affixes": [],
@@ -11891,17 +11856,12 @@
         "affix_carrier_source": "numeric:e5ed1d912b352b830a53412738093a2da8a4be391760d5034f61edce41f1f766"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Creation Forge Gauntlets",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "ee59a53a75e48c12ce05596b22f922c8ec2c557af9dc3b0eada96182d502a791"
     },
     {
         "affixes": [],
@@ -19276,20 +19236,15 @@
         "affix_carrier_source": "numeric:9afaca4dcc3da74b8e3d22f1dee6784b5ae9c3eebe244f8c2e029edfb9a6250d"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Barbette's Bracer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:a6c248fad47daff4f944caa4fda001b69aeeca62b50b7be5b893df9209d92c48"
+        "affix_carrier_source": "partial:item:passive:a6c248fad47daff4f944caa4fda001b69aeeca62b50b7be5b893df9209d92c48",
+        "armor_effect_source": "0fe32bd4b006e0cb98e4fa5bc002cd260e8b8b9e698859f2cb335ba42ccbb70d"
     },
     {
         "affixes": [
@@ -27292,18 +27247,13 @@
         "affix_carrier_source": "numeric:520a064269ccd6676256ef3464afede4ac5f4fa8c09e1e83eb659102f4d1ad26"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Fists of Justice",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:03ac712965d5bdfb90eeabb1c1f3fb0bc12b3f9f90e147d1584ec7e318efcd9d",
-        "affix_carrier_source": "partial:item:passive:0c26f0c7643c543a079897b950d5c470002cad8e1d25f871c018a3345320fafb"
+        "affix_carrier_source": "partial:item:passive:0c26f0c7643c543a079897b950d5c470002cad8e1d25f871c018a3345320fafb",
+        "armor_effect_source": "9ea1e9a6cc5fb0fe91b152b3c79d69ab5a8a2c02f99191c574a5be7864e699d6"
     },
     {
         "affixes": [],
@@ -29643,19 +29593,14 @@
         "affix_carrier_source": "numeric:8c8fcd14782665f07a28d0247944abb0ad00e12628fd66b9afe8af369aa6efa4"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Gilvaenor's Necklace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:c2afe0d287a3571ffc97ecd3c04a20637ade1786ea1695f1e561601d8aa6c390"
+        "affix_carrier_source": "partial:item:passive:c2afe0d287a3571ffc97ecd3c04a20637ade1786ea1695f1e561601d8aa6c390",
+        "armor_effect_source": "c18f86eb13522d84453679bd9ccb1c7ae3383c6748a33042a53ef2889553d7c4"
     },
     {
         "affixes": [],
@@ -30160,97 +30105,67 @@
         "affix_carrier_source": "numeric:320eecb8a1eaf3b4d1bef61f5487d80a0d3ffdee43ad6776d49b857e1208b744"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Forgotten Craft (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7f5845427287615614dbc8d4564911334b31a1ec98d6b6eaedb8fb20a7f56079",
-        "affix_carrier_source": "partial:item:passive:87dbcbf97d6f5b9f18040eeb4537ff107666ec4b4f9923025dce723b9a9212b1"
+        "affix_carrier_source": "partial:item:passive:87dbcbf97d6f5b9f18040eeb4537ff107666ec4b4f9923025dce723b9a9212b1",
+        "armor_effect_source": "a71c058874f02612026a7e384cee854714f8f9f606b4d37fcaed7f8a897145a2"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Forgotten Craft (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:736d9cf75357b2fa734af46e644490ad8ab99e3c13bf702cf2dab3a3902d7283",
-        "affix_carrier_source": "partial:item:passive:bf0c0428fd87c7c97666023d0de8f0a38fd1624106955026d884208946d679b3"
+        "affix_carrier_source": "partial:item:passive:bf0c0428fd87c7c97666023d0de8f0a38fd1624106955026d884208946d679b3",
+        "armor_effect_source": "acffaad6259726d760148f12d7925ed0d5f2ee0f4de3d3d510c55592de1ea960"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Forgotten Craft (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5a728f966ec03204469f65514c6eeca394733d21301900ed00bb19d8c805f16d",
-        "affix_carrier_source": "partial:item:passive:cc49eb3afdffb94431de9713975b0eff914b66faa2672afaa38e69c81c79afa5"
+        "affix_carrier_source": "partial:item:passive:cc49eb3afdffb94431de9713975b0eff914b66faa2672afaa38e69c81c79afa5",
+        "armor_effect_source": "766a786be6c42e68f9a7d4e6815462e2b3d468bb530efa327c7589d0517172d9"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Forgotten Craft (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d815928e3f12f75fbbf8524f37867e9839716addb0614cd39f3c822867b7b2d7",
-        "affix_carrier_source": "partial:lines:171b9d83eb58613d2c7d3defbecb294fca4e838ab9611d86dd19409ea83eec5c"
+        "affix_carrier_source": "partial:lines:171b9d83eb58613d2c7d3defbecb294fca4e838ab9611d86dd19409ea83eec5c",
+        "armor_effect_source": "569c0effc5ae93b828d5657e5335ab83052e77a9844517c538ee25e52878f47f"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Forgotten Craft (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9324c1535686ebea0af2a2939c9fea124aa2a779c53fb1c05b80893b2265b654",
-        "affix_carrier_source": "partial:lines:5380d8c2b9f8087a75261a79265685b30ea6886c3dddc197283522e7ae7bee05"
+        "affix_carrier_source": "partial:lines:5380d8c2b9f8087a75261a79265685b30ea6886c3dddc197283522e7ae7bee05",
+        "armor_effect_source": "9b2f573b6e9a09fb9405f9ed326e35891b55258f666efd139d29ba962a5367e4"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Forgotten Craft (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3514d3174cb39f5fc40bba1dbca9586282a0d2914e5ef6c2fd448d1bc143f351",
-        "affix_carrier_source": "partial:lines:066ce4092ce86b88eeb79a58d8ab08043e909086ac07379239b84d60cdfe441f"
+        "affix_carrier_source": "partial:lines:066ce4092ce86b88eeb79a58d8ab08043e909086ac07379239b84d60cdfe441f",
+        "armor_effect_source": "d2757a31e1fed884b9c1af893b0813b41ddc3d021ad1ef618380ff627f0f619d"
     },
     {
         "affixes": [],
@@ -30611,17 +30526,12 @@
         "url_source": "wiki_socket_path:48110bdf5666c94e1c022d6a4197ab6b2ed1ed8db724a97770771cf7f5e140bf"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Goggles of Insight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eb8aa59c02bc0d7cfb303b71ae291ce9b1f098f8e39268bca30b9ec947c37fc4"
+        "url_source": "wiki_receipt_path:eb8aa59c02bc0d7cfb303b71ae291ce9b1f098f8e39268bca30b9ec947c37fc4",
+        "armor_effect_source": "e18d66c162bfbe0bc5e48158172550f446db0c86974ab220037a100039a2b51b"
     },
     {
         "affixes": [],
@@ -30634,19 +30544,14 @@
         "armor_effect_source": "1bbc34f2278be1a455762da683b034ef5e7215443d2c036b0559de104b4df49a"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Goggles of Perception",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f83de47697a7a01af8c054a1ba60045756a710f1b8699283bd19011e05c4f5c7",
-        "affix_carrier_source": "partial:item:passive:22b8d1146b37954f190f18c593faa4d8bf576b7493b65f601c7f17f17c33dec3"
+        "affix_carrier_source": "partial:item:passive:22b8d1146b37954f190f18c593faa4d8bf576b7493b65f601c7f17f17c33dec3",
+        "armor_effect_source": "c0eef78c23209aa9b34240969882b7fa3da6795562248e1eae783f87adb52dee"
     },
     {
         "affixes": [
@@ -31648,19 +31553,14 @@
         "rune_arm_essence_source": "e69b0c39818d6b7cda4edbe26d579710d1ef18efd8763e1b889f7872e447ed16"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Greater Nimble Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "07f130f35b98c0c3caecf4e9b746d4bb56d8a3c0925efe1c6f0f1d6f6a914cd3"
+        "occurrence_source": "07f130f35b98c0c3caecf4e9b746d4bb56d8a3c0925efe1c6f0f1d6f6a914cd3",
+        "armor_effect_source": "e8b688c2b23510f4390b7d03975737e1a4748c2a8714c7a1e5f99b0dad37de38"
     },
     {
         "affixes": [],
@@ -35943,18 +35843,13 @@
         "affix_carrier_source": "numeric:5629339c2da8774b41026bb4826fd6b1f8fd7e4b8e763dd7de5c80e51480367e"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Knight's Gauntlets",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a6fc27d4278d177eac0e7aa9a245e5dd84b141bdd4924d4c713305c48908f102",
-        "affix_carrier_source": "partial:item:passive:2878d2860dc004bac373f3750ef2b91d4eaee43d0e878e62bb27149023bc6fa5"
+        "affix_carrier_source": "partial:item:passive:2878d2860dc004bac373f3750ef2b91d4eaee43d0e878e62bb27149023bc6fa5",
+        "armor_effect_source": "237ad19022930698ac1b92719784cd5ce20652b02ad330b1b4fe76261fd8db3b"
     },
     {
         "affixes": [],
@@ -57229,17 +57124,12 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Lesser Nimble Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "bf63e3305ff4fb50ed9391e04ddb05ef72f1007f212df66f7e97685565ed8fd2"
     },
     {
         "affixes": [],
@@ -61189,19 +61079,14 @@
         "occurrence_source": "2c14dc45139371dcb062bb9a27ed29b8f69d98185eeb4e770800b5b94f67bda4"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Morgana's Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:008650d9abda9f8dc711125bd70785b8a35b08734bf7dd1effe706ad6811f7d3"
+        "affix_carrier_source": "partial:item:passive:008650d9abda9f8dc711125bd70785b8a35b08734bf7dd1effe706ad6811f7d3",
+        "armor_effect_source": "5fca5a676a3baac1bfce4fc7d1e2a2bebf8d9ad1ecc2a3aa4d8e3b5dc773b18a"
     },
     {
         "affixes": [],
@@ -62626,20 +62511,15 @@
         "affix_carrier_source": "numeric:a7310d122811e4a988798b118cafd7b7574617d2f894a8547b548ca21fa96ec7"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Needle, Quill-slinger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:2aa83bf86efd7a1ee4e96b380b353c3d02e4b038b110e85cb5160f0b82138421",
-        "occurrence_source": "f80854c0733155884c58f58b3d79425aa049b25b26a7bcb0d3924953958bdb86"
+        "occurrence_source": "f80854c0733155884c58f58b3d79425aa049b25b26a7bcb0d3924953958bdb86",
+        "armor_effect_source": "af1938ca11b8fea8c5fd3d3181cd39d8a9904f0e0c512c01390b399352fec367"
     },
     {
         "affixes": [],
@@ -63616,19 +63496,14 @@
         "affix_carrier_source": "numeric:e50a5a59382ceae0a2397a79712a7c3e243de39a04182f889f7b956a0e786a81"
     },
     {
-        "affixes": [
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Nimble Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "283f1efc7c4181bdc5fee97b1758e9bcf97e14e064e358882d1f9416e73894a1"
+        "occurrence_source": "283f1efc7c4181bdc5fee97b1758e9bcf97e14e064e358882d1f9416e73894a1",
+        "armor_effect_source": "b69a8e0d251b121a8df1634d39fed7eb29d433506b57829f4f8ff4c963355eb7"
     },
     {
         "affixes": [],
@@ -63867,17 +63742,12 @@
         "affix_carrier_source": "numeric:9ba5f3507893dfd2edad25d299ba74f26d04e1d23a07ad4f8d57ba06f05f9bf6"
     },
     {
-        "affixes": [
-            {
-                "name": "Raise Dead clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Obsidian of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fac081fceb375fa1ac2a5e13bdc903a8d0c54449730ab760194d533d594e7292"
+        "url_source": "wiki_receipt_path:fac081fceb375fa1ac2a5e13bdc903a8d0c54449730ab760194d533d594e7292",
+        "armor_effect_source": "c53b9ace7d4e88eeb7bc0ed0f3f2e48cd47ad7e5603ad661f4295afb8a15f4a2"
     },
     {
         "affixes": [],
