@@ -480,3 +480,37 @@ def test_compare_tooltips_works_on_the_new_fields():
             assert report["drifted"] == 0 and report["compared"] > 0, f"{field}: {report}"
         finally:
             os.unlink(path)
+
+
+def test_speed_cli_reads_only_its_required_raw_catalog():
+    import json
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "src").symlink_to(Path(ROOT) / "src", target_is_directory=True)
+        script = root / "scripts" / "merge_harvest.py"
+        script.parent.mkdir()
+        script.write_bytes((Path(ROOT) / "scripts" / script.name).read_bytes())
+        raw = root / "data" / "seed" / "compendium" / "raw"
+        raw.mkdir(parents=True)
+        crafting = raw / "gearplanner_crafting.json"
+        name = "Synthetic Speed Augment"
+        crafting.write_text(json.dumps([{"name": name, "affixes": [{"name": "Speed"}]}]))
+
+        def run(field, action):
+            return subprocess.run([sys.executable, str(script), "--field", field, action],
+                                  capture_output=True, text=True)
+
+        worklist = run("speed_augment", "--missing-only")
+        assert worklist.returncode == 0, worklist.stderr
+        assert worklist.stdout.splitlines() == [name]
+        crafting.unlink()
+        for field, action, required in (("speed_augment", "--missing-only", crafting),
+                                        ("speed", "--coverage", raw / "gearplanner_items.json")):
+            failure = run(field, action)
+            assert failure.returncode == 1, failure
+            assert not failure.stdout
+            assert "FileNotFoundError" in failure.stderr and str(required) in failure.stderr

@@ -128,7 +128,15 @@ def _title(url: str) -> str:
 
 
 def roster(field: str, slot: str = "") -> set:
-    """The set of wiki titles this field must cover, from the pinned raw snapshot."""
+    """The titles or names this field must cover, from its own source."""
+    if field == "speed_augment":
+        # Augments join by NAME, not by wiki title — they have no item page and
+        # share one `Augment Slot` url. The roster is every augment upstream
+        # folds into `Speed`, read from the crafting catalog.
+        return _folded_augment_names()
+    if field == "essence_bonus_type":
+        return _essence_effect_names(slot)
+
     items = harvest_meta.load_structural_roster(RAW_ITEMS)
 
     if field == "speed":
@@ -138,13 +146,6 @@ def roster(field: str, slot: str = "") -> set:
         return {_title(i["url"]) for i in items
                 if (i.get("slot") == "Offhand" and i.get("type") in SHIELD_TYPES)
                 or (i.get("slot") == "Armor" and i.get("type") in BODY_ARMOR_TYPES)}
-    if field == "speed_augment":
-        # Augments join by NAME, not by wiki title — they have no item page and
-        # share one `Augment Slot` url. The roster is every augment upstream
-        # folds into `Speed`, read from the crafting catalog.
-        return _folded_augment_names()
-    if field == "essence_bonus_type":
-        return _essence_effect_names(slot)
     if field == "race_req":
         return {_title(i["url"]) for i in items if i.get("url")}
     affix = NAME_KEYED_AFFIX.get(field)
