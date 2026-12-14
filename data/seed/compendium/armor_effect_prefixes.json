@@ -17877,6 +17877,366 @@
       "caster_level": 10,
       "charges": 3,
       "recharge_per_day": 3
+    },
+    "Wolfinson's Monocular Enhancer": {
+      "name": "Wolfinson's Monocular Enhancer",
+      "url": "/page/Item:Wolfinson%27s_Monocular_Enhancer",
+      "revision": 635851,
+      "ml": 18,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Power Play Scrapheap chest",
+      "prefix": [
+        "Reconstruct — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Reconstruct — 1 Charges": "Activated Reconstruct, caster level 10, 1 charge(s), 1 recharged per day."
+      },
+      "caster_level": 10,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Wooden Prayer Beads": {
+      "name": "Wooden Prayer Beads",
+      "url": "/page/Item:Wooden_Prayer_Beads",
+      "revision": 635853,
+      "ml": 3,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "Endgame: The Archbishop's Fate end chest",
+      "prefix": [
+        "Bless — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Bless — 3 Charges": "Activated Bless, caster level 1, 3 charge(s), 3 recharged per day."
+      },
+      "caster_level": 1,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Xachosian Eardweller": {
+      "name": "Xachosian Eardweller",
+      "url": "/page/Item:Xachosian_Eardweller",
+      "revision": 690598,
+      "ml": 18,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Random chest-triggered spawn in Eye of the Titan, I Dream of Jeets, Finding the Path and The Dreaming Dark",
+      "prefix": [
+        "Xachosian Spell Frenzy — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Xachosian Spell Frenzy — 3 Charges": "Activated Xachosian Spell Frenzy, caster level 18, 3 charges, 1 recharged per day."
+      },
+      "caster_level": 18,
+      "charges": 3,
+      "recharge_per_day": 1
+    },
+    "Yogg-Ratha Plate": {
+      "name": "Yogg-Ratha Plate",
+      "url": "/page/Item:Yogg-Ratha_Plate",
+      "revision": 740096,
+      "ml": 6,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "binding": "Bound to Character on Equip",
+      "acquisition": "The Tear of Dhakaan, Champion Krazna's chest",
+      "prefix": [
+        null,
+        "Protection from Evil — 3 Charges"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "caster_level": 1,
+      "charges": 3,
+      "tooltips": {
+        "Protection from Evil — 3 Charges": "Activated Protection from Evil, caster level 1, 3 charges, 3 recharged per day."
+      },
+      "recharge_per_day": 3,
+      "race_excluded": "Warforged",
+      "identity_revision": 708369
+    },
+    "Alabaster of the Twelve": {
+      "name": "Alabaster of the Twelve",
+      "url": "/page/Item:Alabaster_of_the_Twelve",
+      "revision": 628178,
+      "ml": 13,
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Marketplace turn-in for 10 Planar Shards",
+      "prefix": [
+        "Cure Serious Wounds, Mass — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "caster_level": 14,
+      "charges": 3,
+      "tooltips": {
+        "Cure Serious Wounds, Mass — 3 Charges": "Activated Cure Serious Wounds, Mass, caster level 14, 3 charges."
+      }
+    },
+    "Circle of Hatred": {
+      "name": "Circle of Hatred",
+      "url": "/page/Item:Circle_of_Hatred",
+      "revision": 731234,
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "prefix": [
+        "Harm — 3 Charges",
+        "Intimidate +15",
+        "Resistance +5",
+        "Incite +20"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Harm — 3 Charges": "Activated Harm CL11, 3 charges, 3 restored daily.",
+        "Intimidate +15": "+15 Competence to Intimidate.",
+        "Resistance +5": "+5 Resistance to Fortitude, Reflex and Will saves.",
+        "Incite +20": "+20% Enhancement threat from melee damage."
+      },
+      "identity_revision": 628985,
+      "caster_level": 11,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Reflection of the Warblade": {
+      "name": "Reflection of the Warblade",
+      "url": "/page/Item:Reflection_of_the_Warblade",
+      "revision": 634179,
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "prefix": [
+        null,
+        null,
+        "The Warblade's Wrath",
+        null,
+        "Dripping with Magma"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "The Warblade's Wrath": "Confirmed critical on natural 20 deals 30d6+90 Slashing nearby including the target, Reflex DC130 for half.",
+        "Dripping with Magma": "Attacks and offensive spells have a high chance to inflict strong Fire damage over time."
+      }
+    },
+    "Slaver's Hand Crossbow": {
+      "name": "Slaver's Hand Crossbow",
+      "url": "/page/Item:Slaver%27s_Hand_Crossbow",
+      "revision": 677122,
+      "ml": 21,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "prefix": [
+        null,
+        null,
+        "Poison Burst",
+        "Bleed",
+        "Constitution Poison, Virulent"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tooltips": {
+        "Poison Burst": "This weapon deals 1d6 Poison per hit, plus 1d10/2d10/3d10 Poison on critical hits at x2/x3/x4.",
+        "Bleed": "1d8 extra damage to targets vulnerable to bleeding.",
+        "Constitution Poison, Virulent": "Each strike deals 1 Constitution damage to the target, plus 1d6 Constitution damage on critical hits; poison immunity and resistance apply."
+      }
+    },
+    "Epic Scorched Bracers": {
+      "name": "Epic Scorched Bracers",
+      "url": "/page/Item:Epic_Scorched_Bracers",
+      "revision": 726887,
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "prefix": [
+        "Fire Storm — 5 Charges",
+        "Combustion +111",
+        null,
+        "Physical Sheltering +24",
+        "Fire Resistance +36"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "tooltips": {
+        "Fire Storm — 5 Charges": "Activated Fire Storm CL17, five charges, five restored daily.",
+        "Combustion +111": "+111 Equipment bonus to Fire Spell Power.",
+        "Physical Sheltering +24": "+24 Enhancement bonus to Physical Resistance Rating.",
+        "Fire Resistance +36": "+36 Enhancement bonus to Fire Resistance."
+      },
+      "identity_revision": 630384,
+      "caster_level": 17,
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Epic Diabolist's Robe": {
+      "name": "Epic Diabolist's Robe",
+      "url": "/page/Item:Epic_Diabolist%27s_Robe",
+      "revision": 731632,
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "prefix": [
+        "Summon Monster IX — 3 Charges",
+        "+6 Enhancement Bonus",
+        "Intelligence +9",
+        "Charisma +9",
+        "Conjuration Focus +6",
+        "Spell Resistance +28"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "tooltips": {
+        "Summon Monster IX — 3 Charges": "Activated Summon Monster IX CL20, three charges and three restored daily.",
+        "+6 Enhancement Bonus": "+6 Enhancement to Armor Class.",
+        "Intelligence +9": "+9 Enhancement to Intelligence.",
+        "Charisma +9": "+9 Enhancement to Charisma.",
+        "Conjuration Focus +6": "+6 Equipment to Conjuration spell DCs.",
+        "Spell Resistance +28": "+28 Enhancement to Spell Resistance."
+      },
+      "identity_revision": 689632,
+      "caster_level": 20,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Embrace of the Spider Queen": {
+      "name": "Embrace of the Spider Queen",
+      "url": "/page/Item:Embrace_of_the_Spider_Queen",
+      "revision": 708426,
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "prefix": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Exceptional Fortification +10%",
+        "DR 5/-"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "tooltips": {
+        "Exceptional Fortification +10%": "+10% Insight Fortification against critical hits and sneak attacks.",
+        "DR 5/-": "Reduces all physical damage by 5; no physical bypass."
+      }
     }
   }
 }

@@ -756,17 +756,12 @@
         "affix_carrier_source": "numeric:52fe839a16af135e71f9a83558300bc0120a5cce97546fd198406390305b1d58"
     },
     {
-        "affixes": [
-            {
-                "name": "Cure Serious Wounds, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Alabaster of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6e8c1c6e7c0a689e8b6b47406c172ff9eb6c6bbc815f6ac2c56f656d99e2e801"
+        "url_source": "wiki_receipt_path:6e8c1c6e7c0a689e8b6b47406c172ff9eb6c6bbc815f6ac2c56f656d99e2e801",
+        "armor_effect_source": "f1161de1016792977ec9cf5ef24b0d4e35fc60ffa2daf1ecf3bee6df79393019"
     },
     {
         "affixes": [],
@@ -9579,34 +9574,14 @@
         "affix_carrier_source": "numeric:dc26eac562b11e4a07a119fbef493c823dd49a07235684af1ffa5bbcb28388f6"
     },
     {
-        "affixes": [
-            {
-                "name": "Harm clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Circle of Hatred",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f5748f7a57db35c2e1f708314347d1f315acf2894ba96b397b510a211d7f72c8",
         "fixed_raid_source": "2ae7975e1adfb36bce6824aff653737f2e43c8c7b1b55ac1c7b7c6d69c8e51ca",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "armor_effect_source": "245b5fdf8e72d4c68ef9582142b920b0059f4ebf33777c5902c9150eed5f0bdb"
     },
     {
         "affixes": [
@@ -18812,16 +18787,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            },
-            {
                 "name": "Upgrade",
                 "type": "Bool",
                 "value": 1
@@ -18834,7 +18799,8 @@
         "url_source": "wiki_item_revision",
         "ordered_roll_source": "9fdc7c17f63448887795a34d00a634d3e11e0b6c531f4cd70a1eb00835f900b7",
         "affix_carrier_source": "partial:category:0:0:31ef38f7c6f6c3b87eb6b1c402d9776b3e1c6b67fce61825c8094949a17ca677",
-        "occurrence_source": "29a6084a7a343c889c2e6a98b7b2df912fa52a1dba5cdc1a64e33e2a27ce76be"
+        "occurrence_source": "29a6084a7a343c889c2e6a98b7b2df912fa52a1dba5cdc1a64e33e2a27ce76be",
+        "armor_effect_source": "395414795d3d0ee2f3bb5dcfc4563d785b6d413472b91875d814c6c80f5a50b6"
     },
     {
         "affixes": [
@@ -20632,42 +20598,12 @@
         "affix_carrier_source": "numeric:6e33d43028e00e47fec3ea22d2f768f1f3dec17c7ddbf1c27877ee97bac2b41f"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Monster IX clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Diabolist's Robe",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "46fc11d664e23cbb9003d3158e891f1513f85d93f3279e71f9f47011331bfbcb"
     },
     {
         "affixes": [
@@ -23826,32 +23762,12 @@
         "affix_carrier_source": "numeric:10a07816f1e64ba03d60604fefadb063d1fa7cdf4a25aa285cbf829d5e85156a"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Storm clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Scorched Bracers",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "armor_effect_source": "cfe4a636028802783d00551923bdd823122e79e14c9c63bb32b461321d2d8200"
     },
     {
         "affixes": [
@@ -68041,16 +67957,6 @@
                 "name": "Legendary Mineral",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "The Warblade's Wrath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Reflection of the Warblade",
@@ -68059,7 +67965,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:b15795f1f3d98385c883481cc9e30bc7e8b00612ecbaa25b37d142320e28a13d"
+        "affix_carrier_source": "partial:category:0:0:b15795f1f3d98385c883481cc9e30bc7e8b00612ecbaa25b37d142320e28a13d",
+        "armor_effect_source": "31f0ff8eebc22297af237a22a2bb356c6d0715b340f027cc009e49084ac47d50"
     },
     {
         "affixes": [],
@@ -75416,21 +75323,6 @@
     {
         "affixes": [
             {
-                "name": "Poison Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Constitution Poison, Virulent",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "3"
@@ -75441,7 +75333,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:567febd104b7e8b93fbe4add1487a8132cedc3adf3a4e5f9a800b112ab8cee4e",
-        "affix_carrier_source": "partial:item:passive:aa481aff79eb11dd7d2cb1efd4eaa6a7ac00017c69f783b5e6085c33a9114353"
+        "affix_carrier_source": "partial:item:passive:aa481aff79eb11dd7d2cb1efd4eaa6a7ac00017c69f783b5e6085c33a9114353",
+        "armor_effect_source": "c8a4fac55b40bc7b4160fcf588d45a0122943c874568ad76dac76c7d754ee037"
     },
     {
         "affixes": [
@@ -85949,19 +85842,14 @@
         "armor_effect_source": "36596bc98eeca8cf04e796dbdca8f9a80b2c1ac10ba5e794c9f0f79ad7ed7141"
     },
     {
-        "affixes": [
-            {
-                "name": "Reconstruct clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Wolfinson's Monocular Enhancer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20",
-        "affix_carrier_source": "partial:item:passive:f24910acbb9742634cd69e3623130762f4ec3a0abfcdb12cb65d8a731e3090ce"
+        "affix_carrier_source": "partial:item:passive:f24910acbb9742634cd69e3623130762f4ec3a0abfcdb12cb65d8a731e3090ce",
+        "armor_effect_source": "db920aa43a2f24dae20a01a375115395b9e306f4e3df3e7b7f94021421931cbd"
     },
     {
         "affixes": [],
@@ -85973,20 +85861,15 @@
         "affix_carrier_source": "numeric:54e7fa22ea55f35464f071bb14ee87a5b73ebf4f13c848f3961bdea6e44e1c76"
     },
     {
-        "affixes": [
-            {
-                "name": "Bless clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Wooden Prayer Beads",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ce5590860529b279588b8b411360f485f98f447e3d33e854d6837f8ae3a6a403",
-        "affix_carrier_source": "partial:item:passive:5d77d128246935453f5a6c0cb643f87acd088385026b5f3a4f48832a619d3a5f"
+        "affix_carrier_source": "partial:item:passive:5d77d128246935453f5a6c0cb643f87acd088385026b5f3a4f48832a619d3a5f",
+        "armor_effect_source": "8c0944b6ce1688919d6ddd6f786a726aa5c436e571b098e87c59008a8ac51a9d"
     },
     {
         "affixes": [],
@@ -86145,19 +86028,14 @@
         "affix_carrier_source": "numeric:6c7b9459b639414b60011b93d3fe6ba2b5677d3a091605d9793ab79a603a8821"
     },
     {
-        "affixes": [
-            {
-                "name": "Xachosian Spell Frenzy clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Xachosian Eardweller",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9cadb0c9122bf9a38b51389383aca3a235ec69cd347ab6aa3ac40a0ff5ff9af4",
-        "affix_carrier_source": "partial:item:activated:8a3f4f51fea77a5940f8d6202bcf6229f10b6492f811da4e99bd9f3bc6b8d5f6"
+        "affix_carrier_source": "partial:item:activated:8a3f4f51fea77a5940f8d6202bcf6229f10b6492f811da4e99bd9f3bc6b8d5f6",
+        "armor_effect_source": "9af1c4739888618f66c88fd9be8700ad8b58d0a912fd6ab2cfd1bdfffce77136"
     },
     {
         "affixes": [],
@@ -86223,19 +86101,14 @@
         "armor_effect_source": "74cc9a01c5840e2edf96a64020931cf1f44cee6a8b08ded791a7f11dfad4758f"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Evil clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Yogg-Ratha Plate",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2caf011c078f77177ad311edbad90087cf041db7068788f5b5485dc9368fea41",
-        "affix_carrier_source": "partial:category:0:0:39b5aaa9e9c74ebd05cb68ff16c91af4813dd8dd4694c3e726e03caa088d98b5"
+        "affix_carrier_source": "partial:category:0:0:39b5aaa9e9c74ebd05cb68ff16c91af4813dd8dd4694c3e726e03caa088d98b5",
+        "armor_effect_source": "93acc299b3fbe883f6f1d15988217d63d174a3a4675b31a85867dab9414fdc67"
     },
     {
         "affixes": [],
