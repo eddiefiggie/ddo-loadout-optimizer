@@ -192,6 +192,15 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Bold Trinket": {"Damage Bonus +1": ("Deadly", "Competence", "1")},
+    "Brass Beaver": {
+        "Repair Moderate Damage": ("Repair Moderate Damage clicky", "Bool", 1),
+        "Repair +7": ("Repair", "Competence", "7"),
+    },
+    "Battle Coin": {
+        "Heal Moderate Wounds": ("Heal Moderate Wounds clicky", "Bool", 1),
+        "Attack Bonus +1": ("Accuracy", "Competence", "1"),
+    },
     "Legendary Madness of the Demon Lords": {
         "Wild Frenzy +122": ('Wild Frenzy', None, '122'),
         "Unbalancing": ('Unbalancing', 'Bool', 1),
@@ -258,6 +267,7 @@ SCOPED_ITEM_GRANTS = {
         "Resistance +5": ("Resistance", "Resistance", "5"),
         "Incite +20": ("Incite", "Enhancement", "20"),
     },
+    "Obsidian of the Twelve": {"Raise Dead — 2 Charges": ("Raise Dead clicky", "Bool", 1)},
     "Alabaster of the Twelve": {"Cure Serious Wounds, Mass — 3 Charges": ("Cure Serious Wounds, Mass clicky", "Bool", 1)},
     "Yogg-Ratha Plate": {"Protection from Evil — 3 Charges": ("Protection from Evil clicky", "Bool", 1)},
     "Xachosian Eardweller": {"Xachosian Spell Frenzy — 3 Charges": ("Xachosian Spell Frenzy clicky", "Bool", 1)},
@@ -1316,6 +1326,7 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Brass Beaver": (628752, 731227),
     "Legendary Madness of the Demon Lords": (700230, 730992),
     "Circle of Malevolence": (684821, 731239),
     "Ring of Master Artifice (level 3)": (650157, 731224),
