@@ -192,6 +192,39 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Madness of the Demon Lords": {
+        "Wild Frenzy +122": ('Wild Frenzy', None, '122'),
+        "Unbalancing": ('Unbalancing', 'Bool', 1),
+    },
+    "Circle of Malevolence": {
+        "Improved Harm \u2014 3 Charges": ('Improved Harm clicky', 'Bool', 1),
+        "Resistance +10": ('Resistance', 'Resistance', '10'),
+        "Vitality +44": ('False Life', 'Vitality', '44'),
+        "Insightful Sheltering +17": ('Sheltering', 'Insight', '17'),
+        "Intimidate +25": ('Intimidate', 'Competence', '25'),
+        "Incite +120": ('Incite', 'Enhancement', '120'),
+    },
+    "Ring of Master Artifice (level 3)": {
+        "Repair Light Damage": ("Repair Light Damage clicky", "Bool", 1),
+        "Wizardry +57": ("Wizardry", "Enhancement", "57"),
+        "Reconstruction +54": ("Reconstruction", "Equipment", "54"),
+        "Repair Lore 8%": ("Repair Lore", "Equipment", "8"),
+    },
+    "Iron Cloak of the Wolf": {"Attack Bonus +2": ("Accuracy", "Competence", "2")},
+    "Epic Ring of Baphomet": {
+        "Bestow Curse \u2014 3 Charges": ("Bestow Curse clicky", "Bool", 1),
+        "Strength +9": ("Strength", "Enhancement", "9"),
+        "Physical Sheltering +24": ("Physical Sheltering", "Enhancement", "24"),
+        "Alignment Absorption +18%": ("Alignment Absorption", "Enhancement", "18"),
+        "Curse of Foolishness": ("Curse of Foolishness", "Bool", 1),
+        "Curse of Repulsiveness": ("Curse of Repulsiveness", "Bool", 1),
+    },
+    "Epic Marshreed Cloak": {
+        "Camouflage \u2014 3 Charges": ("Camouflage clicky", "Bool", 1),
+        "Insightful Intelligence +4": ("Intelligence", "Insight", "4"),
+        "Exceptional Nimble Skills +8": ("Nimble Skills Bonus", "Exceptional", "8"),
+        "Hide +17": ("Hide", "Competence", "17"),
+    },
     "Embrace of the Spider Queen": {
         "Exceptional Fortification +10%": ("Fortification", "Insight", "10"),
         "DR 5/-": ("DR", "-", "5"),
@@ -584,6 +617,13 @@ SCOPED_ITEM_GRANTS = {
         "Carrying Capacity +5": ("Carrying Capacity", "Enhancement", "5"),
     },
     "Null, the Darkness Without": {
+        "Nullification +145": ("Negative Spell Power", "Equipment", "145"),
+        "Insightful Nullification +72": ("Negative Spell Power", "Insight", "72"),
+        "Void Lore 21%": ("Negative Lore", "Equipment", "21"),
+        "Insightful Necromancy Focus +3": ("Necromancy Focus", "Insight", "3"),
+        "Devotion +145": ("Positive Spell Power", "Equipment", "145"),
+        "Insightful Devotion +72": ("Positive Spell Power", "Insight", "72"),
+        "Healing Lore 21%": ("Healing Lore", "Equipment", "21"),
         "Spellcasting Implement +28": ("Universal Spell Power", "Implement", "28"),
         "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
     },
@@ -1276,6 +1316,11 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Legendary Madness of the Demon Lords": (700230, 730992),
+    "Circle of Malevolence": (684821, 731239),
+    "Ring of Master Artifice (level 3)": (650157, 731224),
+    "Epic Marshreed Cloak": (630218, 738714),
+    "Epic Ring of Baphomet": (630322, 731236),
     "Epic Diabolist's Robe": (689632, 731632),
     "Epic Scorched Bracers": (630384, 726887),
     "Circle of Hatred": (628985, 731234),

@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 612 and owners.keys() == records.keys()
+    assert len(records) == 619 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1045
+    assert count == 1077
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -2632,6 +2632,16 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
                 {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1},
             ]
             item = dict(item, affixes=affixes)
+        else:
+            seeker_raw, diversion_raw = item["affixes"]
+            assert diversion_raw == {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1}
+            armor_revision, affixes = c.armor_effect_affixes(item)
+            assert armor_revision == revision
+            assert affixes == [seeker_raw, {"name": "Accuracy", "type": "Competence", "value": "2"}, diversion_raw]
+            item = dict(item, affixes=affixes)
+            for invalid in (affixes[::-1], [dict(seeker_raw, type="Insight"), *affixes[1:]]):
+                with TestCase().assertRaises(ValueError):
+                    c.restore_item_occurrences(dict(item, affixes=invalid), receipt, row)
         restored = c.restore_item_occurrences(item, receipt, row)
         dodge_grant = {"name": "Dodge", "type": "Enhancement", "value": str(dodge)}
         assert restored == [item["affixes"][0], dodge_grant, *item["affixes"][1:]]
@@ -4140,6 +4150,18 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Epic Diabolist's Robe", {"caster_level": 19}),
         ("Embrace of the Spider Queen", {"tooltips": {"Exceptional Fortification +10%": "+10% Enhancement."}}),
         ("Embrace of the Spider Queen", {"tooltips": {"DR 5/-": "Except Slashing."}}),
+        ("Epic Marshreed Cloak", {"tooltips": {"Exceptional Nimble Skills +8": "+8 Search."}}),
+        ("Epic Marshreed Cloak", {"caster_level": 5}),
+        ("Epic Ring of Baphomet", {"tooltips": {"Curse of Foolishness": "+1 Wisdom."}}),
+        ("Epic Ring of Baphomet", {"charges": 5}),
+        ("Circle of Malevolence", {"charges": 5}),
+        ("Legendary Madness of the Demon Lords", {"positions": [[1, 1], [2, 2]]}),
+        ("Epic Eye of the Beholder", {"positions": [[1, 1], [2, 2]]}),
+        ("Epic Eye of the Beholder", {"tooltips": {"Deathblock VII": "21% Equipment absorption."}}),
+        ("Ring of Master Artifice (level 3)", {"recharge_per_day": 3}),
+        ("Ring of Master Artifice (level 3)", {"revision": 650157}),
+        ("Iron Cloak of the Wolf", {"positions": [[0, 1]]}),
+        ("Iron Cloak of the Wolf", {"tooltips": {"Attack Bonus +2": "+2 Enhancement damage."}}),
         ("Circle of Hatred", {"charges": 5}),
         ("Circle of Hatred", {"recharge_per_day": 5}),
         ("Circle of Hatred", {"tooltips": {"Incite +20": "+30% universal threat."}}),
@@ -4283,6 +4305,8 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Noxious Embers", {"tooltips": {"Lesser Maximize": "Five charges per day on the base item."}}),
         ("Noxious Embers", {"positions": [[0, 0], [2, 1]]}),
         ("Null, the Darkness Without", {"positions": [[0, 0], [8, 8], [9, 9]]}),
+        ("Null, the Darkness Without", {"tooltips": {"Nullification +145": "Off hand: +145 Equipment Negative and Poison Spell Power."}}),
+        ("Null, the Darkness Without", {"tooltips": {"Healing Lore 21%": "Either hand: +21% Equipment Positive spell critical chance."}}),
         ("Null, the Darkness Without", {"tooltips": {"Spellcasting Implement +28": "Main hand only: +28 Implement Universal Spell Power."}}),
         ("Nicked Kama", {"tooltips": {"Tendon Slice +3": "On hit, 3% chance to slow for six seconds."}}),
         ("Nicked Kama", {"positions": [[3, 0], [2, 1]]}),
