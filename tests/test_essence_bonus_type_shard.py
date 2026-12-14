@@ -309,3 +309,29 @@ def test_the_roster_is_not_vacuously_covered():
     would make both guards above succeed while asserting nothing."""
     assert len(_roster()) >= 150, f"roster collapsed to {len(_roster())}"
     assert len(_shard()["harvested"]) >= 150, "shard collapsed"
+
+
+def test_essence_cli_without_gear_planner_inputs():
+    """Exercise the installed script layout with only the two Essence shards."""
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    root = Path(ROOT)
+    with tempfile.TemporaryDirectory() as tmp:
+        isolated = Path(tmp)
+        (isolated / "src").symlink_to(root / "src", target_is_directory=True)
+        script = isolated / "scripts" / "merge_harvest.py"
+        script.parent.mkdir()
+        script.write_bytes((root / "scripts" / script.name).read_bytes())
+        shards = isolated / "data" / "seed" / "compendium"
+        shards.mkdir(parents=True)
+        for name in ("essence_crafting.json", "essence_bonus_type.json"):
+            (shards / name).symlink_to(Path(SHARD_PATH).parent / name)
+        for args in (["--coverage"], ["--missing-only", "--slot", "Trinkets"]):
+            command = [sys.executable, str(script), "--field", "essence_bonus_type", *args]
+            result = subprocess.run(command, capture_output=True, check=True)
+            baseline = subprocess.run(
+                [sys.executable, str(root / "scripts" / script.name), *command[2:]],
+                capture_output=True, check=True)
+            assert (result.stdout, result.stderr) == (baseline.stdout, baseline.stderr)
