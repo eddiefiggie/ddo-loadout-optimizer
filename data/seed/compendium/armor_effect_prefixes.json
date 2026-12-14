@@ -13220,6 +13220,10 @@
       ],
       "positions": [
         [
+          1,
+          0
+        ],
+        [
           3,
           2
         ]
@@ -13231,7 +13235,13 @@
         "DR 5/-": "Reduces all physical damage by 5 with no bypass exception."
       },
       "race_absolutely_excluded": "Warforged",
-      "proficiency": "Heavy Armor Proficiency"
+      "proficiency": "Heavy Armor Proficiency",
+      "linked_fortification": {
+        "url": "/page/Fortification",
+        "revision": 723727,
+        "type": "Enhancement",
+        "stacking": "nonstacking"
+      }
     },
     "Wretched Twilight": {
       "slot": "Cloak",
@@ -19059,6 +19069,158 @@
       },
       "caster_level": 9,
       "charges": 2
+    },
+    "Official Risia Ice Games Ice Skates": {
+      "name": "Official Risia Ice Games Ice Skates",
+      "ml": 1,
+      "revision": 633806,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Official_Risia_Ice_Games_Ice_Skates",
+      "prefix": [
+        "Tropical Winter Wonderland"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "printed_minimum_level": "None"
+    },
+    "Page Regalia: Exiled Tactica": {
+      "name": "Page Regalia: Exiled Tactica",
+      "ml": 32,
+      "revision": 681175,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Page_Regalia:_Exiled_Tactica",
+      "prefix": [
+        "Undying +270"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Undying +270": "+270 Enhancement bonus to your Incapacitation range."
+      }
+    },
+    "Purple Chiton Pouch": {
+      "name": "Purple Chiton Pouch",
+      "ml": 11,
+      "revision": 707336,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Purple_Chiton_Pouch",
+      "prefix": [
+        "Power in Pact +1"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Power in Pact +1": "+1 Enhancement bonus to Pact Dice."
+      }
+    },
+    "Quorforged Docent of Battle": {
+      "name": "Quorforged Docent of Battle",
+      "url": "/page/Item:Quorforged_Docent_of_Battle",
+      "ml": 18,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 634102,
+      "required_race": "Warforged",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tooltip_scope": {
+        "Construct Fortification (10%)": "10% Insight Fortification"
+      }
+    },
+    "Belt of Braided Beards": {
+      "name": "Belt of Braided Beards",
+      "url": "/page/Item:Belt_of_Braided_Beards",
+      "ml": 26,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 628518,
+      "prefix": [
+        "Teleport — 3 Charges (Recharged/Day:3)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Teleport — 3 Charges (Recharged/Day:3)": "Activated Teleport, caster level 9, 3 charges, 3 restored per day."
+      },
+      "caster_level": 9,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Bluefire Necklace": {
+      "name": "Bluefire Necklace",
+      "url": "/page/Item:Bluefire_Necklace",
+      "ml": 13,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 628647,
+      "prefix": [
+        "Fire Shield (fire version) — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Fire Shield (fire version) — 3 Charges": "Activated Fire Shield (fire version), caster level 7, 3 charges, 3 restored per day."
+      },
+      "caster_level": 7,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Boneshard Flute": {
+      "name": "Boneshard Flute",
+      "url": "/page/Item:Boneshard_Flute",
+      "ml": 6,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 628657,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Perform +8",
+        null,
+        "Command Undead — 3 Charges"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Command Undead — 3 Charges": "Activated Command Undead, caster level 3, 3 charges, 3 restored per day."
+      },
+      "caster_level": 3,
+      "charges": 3,
+      "recharge_per_day": 3
     }
   }
 }

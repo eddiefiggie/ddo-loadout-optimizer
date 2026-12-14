@@ -4366,20 +4366,15 @@
         "affix_carrier_source": "numeric:d668f5eb71a56343ae306138fe0546b44c379a6c2a2a65976816bf0af7351f10"
     },
     {
-        "affixes": [
-            {
-                "name": "Teleport clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Belt of Braided Beards",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d96efb10c2dc3908d81f847ff140ab834a31b53b04dc9d8a9ae04018ab5be75c",
-        "affix_carrier_source": "partial:item:activated:ffad5e9ab6e47be0414d2c0441630b651588e1fa6ac1e6547bc7e180b5245329"
+        "affix_carrier_source": "partial:item:activated:ffad5e9ab6e47be0414d2c0441630b651588e1fa6ac1e6547bc7e180b5245329",
+        "armor_effect_source": "716fafb12ec24b15320e089ddac237ff2e0e030d17cae4fe97f7f43666db9420"
     },
     {
         "affixes": [],
@@ -5534,20 +5529,15 @@
         "affix_carrier_source": "numeric:1de023c1e44611b54224be17312a4386980624a0fa0f8a22d6e9d23e11fd80fb"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Shield (fire version) clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bluefire Necklace",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fa1919c51ea737b110ac5b29e038068dd073fdbfab6f649c88c9378697627a39",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:passive:31a03cc9d559b99bd48d29a111dbcb5d9e5b36c7b316eda36686509988d6bd41"
+        "affix_carrier_source": "partial:item:passive:31a03cc9d559b99bd48d29a111dbcb5d9e5b36c7b316eda36686509988d6bd41",
+        "armor_effect_source": "eaf9bb16497515b6833880eedeac4130d27124b09a4007a613a8895188684c46"
     },
     {
         "affixes": [
@@ -5661,20 +5651,15 @@
         "affix_carrier_source": "numeric:f098edf76c8eeaa7fedb376eb45756bcbf8d02ff948b6153adbb1c18f54779b5"
     },
     {
-        "affixes": [
-            {
-                "name": "Command Undead clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Boneshard Flute",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a690709af09bfb4b867cea9575b5f8a8d161b7ed49fc2d0c429616c35d300da0",
-        "affix_carrier_source": "partial:category:item:passive:28aa854b995f64c960618d2e3edb4955c76d952287e11cdbe0c3fad517fc03b7"
+        "affix_carrier_source": "partial:category:item:passive:28aa854b995f64c960618d2e3edb4955c76d952287e11cdbe0c3fad517fc03b7",
+        "armor_effect_source": "4ebff2792400a8121e61338cd3283cbbacdcc0da2643cc7c8363bc956c89e2fb"
     },
     {
         "affixes": [],
@@ -63776,17 +63761,12 @@
         "armor_effect_source": "cbefe42d6306741c0ea3d5a68e0d74bf35c167e4ae46a29e7cdde1355c2acc77"
     },
     {
-        "affixes": [
-            {
-                "name": "Tropical Winter Wonderland",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Official Risia Ice Games Ice Skates",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6773af430d93053ed3cfae52d31f534523809e73fe696ac55c34d3e3550b6015"
+        "url_source": "wiki_receipt_path:6773af430d93053ed3cfae52d31f534523809e73fe696ac55c34d3e3550b6015",
+        "armor_effect_source": "5da01f7caef9586b79bc38300f73ebe546a71b4d395404a709420b07f50778f5"
     },
     {
         "affixes": [],
@@ -64329,13 +64309,7 @@
         "occurrence_source": "625f8a72ac3fe75e80905b46dc3fb1afc4a84b9480b839ea4d8d34189767a586"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "270"
-            }
-        ],
+        "affixes": [],
         "name": "Page Regalia: Exiled Tactica",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -64343,7 +64317,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988",
-        "affix_carrier_source": "partial:item:passive:eae580eef72aa2da9cb86252371a503fc0b46b1969626341c5c21797fe91be7f"
+        "affix_carrier_source": "partial:item:passive:eae580eef72aa2da9cb86252371a503fc0b46b1969626341c5c21797fe91be7f",
+        "armor_effect_source": "c3d1e26d0fde7ff8d8cdd69ce1875bf8f61332b53d59b33dac83621d33b166f8"
     },
     {
         "affixes": [
@@ -66730,13 +66705,7 @@
         "url_source": "wiki_receipt_path:520d666752843419072a7a662f90b6f70b7e4bf5172e9271bc2899a10607f60c"
     },
     {
-        "affixes": [
-            {
-                "name": "Power in Pact",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Purple Chiton Pouch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -66744,15 +66713,11 @@
         "structure_source": "wiki",
         "trinket_prefix_source": "33722d3a2a45919e845a9579f95ad0019d5ee737a798e273837e31d52bb39433",
         "url_source": "wiki_receipt_path:9048a5d93e255f8562eac5e2885d4846f1de87628c8ce8f98ff38d4a5b8e0541",
-        "affix_carrier_source": "partial:item:passive:8f7912453ac972f9c640645b07025a7e9585e79934d1f83abd472d2bf745023f"
+        "affix_carrier_source": "partial:item:passive:8f7912453ac972f9c640645b07025a7e9585e79934d1f83abd472d2bf745023f",
+        "armor_effect_source": "be330c635b26a5598f31942c49b9a8959b350a1a7a2fbcc18729f678a13a3cd4"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -66765,7 +66730,7 @@
         "url_source": "wiki_item_revision",
         "reward_pack_source": "4a85d17d37466ddad1f2086e8b49c00d88e8b6eac72b544b8b4887a3dbf17dc0",
         "affix_carrier_source": "partial:category:0:0:06f0c6552c16091ea37b5c4f2ed691525f3628b921bd22a7c8f070734c68dd7f",
-        "armor_effect_source": "77fed6239f48e8bfebe1f45043f3adb56df6f771734bf67c2d7cbf93df94e2f7"
+        "armor_effect_source": "b20dbb5de5c994453b6698ea2ebf61a784e5a135302520261fb698b729094f6a"
     },
     {
         "affixes": [
@@ -67020,11 +66985,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
@@ -67035,7 +66995,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:a63ff8b98cea98fa9af62f133624e247bd13467a5e71aaf90eb7a91314fdde12"
+        "affix_carrier_source": "partial:category:item:passive:a63ff8b98cea98fa9af62f133624e247bd13467a5e71aaf90eb7a91314fdde12",
+        "armor_effect_source": "76222d310d4af635714caa84cf4f5ce18a3396f4a52d03f1d474e3d1cd098694"
     },
     {
         "affixes": [],
