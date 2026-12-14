@@ -85706,20 +85706,15 @@
         "armor_effect_source": "7b657f50c962059f5292a875999c1d6112c2debe45c7ef11e2f68dac890d04d0"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "11"
-            }
-        ],
+        "affixes": [],
         "name": "Wind Howler Mask",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:2561a08fc8023d20dfd2af15da316e1cc4bf141e8a8a045a5b13b15a20560de3"
+        "affix_carrier_source": "partial:item:passive:2561a08fc8023d20dfd2af15da316e1cc4bf141e8a8a045a5b13b15a20560de3",
+        "armor_effect_source": "c7b9e86875e80215b40495d52c54a8dff645edf30022def202490ebb076ec2ad"
     },
     {
         "affixes": [],
@@ -85850,11 +85845,6 @@
     {
         "affixes": [
             {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "2"
-            },
-            {
                 "name": "Power",
                 "type": "Enhancement",
                 "value": "2"
@@ -85864,7 +85854,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:284689f12766503e877357b173b2bdc6cfa8a4b6ed748553e1102e012ca8a272"
+        "url_source": "wiki_receipt_path:284689f12766503e877357b173b2bdc6cfa8a4b6ed748553e1102e012ca8a272",
+        "armor_effect_source": "98f4561297b684f49fac0f50cd5e983910df887d135b249dd9b4c049035c025c"
     },
     {
         "affixes": [],

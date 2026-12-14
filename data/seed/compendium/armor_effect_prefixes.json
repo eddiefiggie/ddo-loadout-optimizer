@@ -17780,6 +17780,54 @@
       "tooltips": {
         "Enhanced Ki +1": "Increases Ki by 1 with each successful attack."
       }
+    },
+    "Wind Howler Mask": {
+      "name": "Wind Howler Mask",
+      "url": "/page/Item:Wind_Howler_Mask",
+      "ml": 28,
+      "revision": 635824,
+      "slot": "Helm",
+      "type": "Head items",
+      "binding": "Bound to Character on Acquire",
+      "acquisition": "Killing Time end chest",
+      "prefix": [
+        null,
+        null,
+        null,
+        "Tendon Slice +11"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Tendon Slice +11": "On hit, 6% chance to slow movement by 50% for 11 seconds."
+      }
+    },
+    "Witchdoctor's Mantle": {
+      "name": "Witchdoctor's Mantle",
+      "url": "/page/Item:Witchdoctor%27s_Mantle",
+      "ml": 1,
+      "revision": 635841,
+      "slot": "Cloak",
+      "type": "Back items",
+      "binding": "Bound to Account on Acquire",
+      "acquisition": "The Seal of Shan-To-Kor end reward",
+      "prefix": [
+        "Will Save +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Will Save +2": "Grants a +2 Resistance bonus to Will saves."
+      },
+      "printed_minimum_level": "None"
     }
   }
 }

@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 597 and owners.keys() == records.keys()
+    assert len(records) == 599 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1015
+    assert count == 1017
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4115,6 +4115,10 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Weathered Targe", {"printed_material": "Densewood"}),
         ("Weathered Targe", {"tooltips": {"Densewood": "Adds 21 hardness and 5 pounds."}}),
         ("Weathered Targe", {"type": "Large shields"}),
+        ("Wind Howler Mask", {"tooltips": {"Tendon Slice +11": "11% chance to slow for six seconds."}}),
+        ("Wind Howler Mask", {"positions": [[2, 0]]}),
+        ("Witchdoctor's Mantle", {"tooltips": {"Will Save +2": "+2 Resistance to all saves."}}),
+        ("Witchdoctor's Mantle", {"printed_minimum_level": "1"}),
         ("Webs of the Drow Penitent", {"revision": 708331}),
         ("Webs of the Drow Penitent", {"positions": [[4, 0]]}),
         ("Webs of the Drow Penitent", {"race_excluded": "None"}),

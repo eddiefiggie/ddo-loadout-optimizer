@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Wind Howler Mask": {"Tendon Slice +11": ("Tendon Slice", "Untyped", "11")},
+    "Witchdoctor's Mantle": {"Will Save +2": ("Will Save", "Resistance", "2")},
     "Webs of the Drow Penitent": {"Enhanced Ki +1": ("Ki", "Untyped", "1")},
     "Weathered Targe": {"Densewood": ("Densewood", "Bool", 1)},
     "Wall of Wood (level 24)": {"DR 15/Slashing": ("DR", "Slashing", "15")},
