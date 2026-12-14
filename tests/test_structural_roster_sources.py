@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 601 and owners.keys() == records.keys()
+    assert len(records) == 612 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1019
+    assert count == 1045
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4117,6 +4117,34 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Weathered Targe", {"type": "Large shields"}),
         ("Wither, the Venomous Voice", {"tooltips": {"Grip of Venom": "Adds passive Poison spell power."}}),
         ("Wither, the Venomous Voice", {"positions": [[3, 0]]}),
+        ("Wolfinson's Monocular Enhancer", {"caster_level": 1}),
+        ("Wolfinson's Monocular Enhancer", {"charges": 3}),
+        ("Wolfinson's Monocular Enhancer", {"recharge_per_day": 3}),
+        ("Wooden Prayer Beads", {"caster_level": 10}),
+        ("Wooden Prayer Beads", {"recharge_per_day": 1}),
+        ("Wooden Prayer Beads", {"prefix": ["Passive Bless"]}),
+        ("Xachosian Eardweller", {"recharge_per_day": 3}),
+        ("Xachosian Eardweller", {"charges": 1}),
+        ("Xachosian Eardweller", {"caster_level": 17}),
+        ("Xachosian Eardweller", {"prefix": ["Passive Spell Frenzy"]}),
+        ("Alabaster of the Twelve", {"recharge_per_day": 3}),
+        ("Alabaster of the Twelve", {"caster_level": 13}),
+        ("Yogg-Ratha Plate", {"positions": [[0, 0]]}),
+        ("Yogg-Ratha Plate", {"recharge_per_day": 1}),
+        ("Epic Scorched Bracers", {"recharge_per_day": 1}),
+        ("Epic Scorched Bracers", {"positions": [[0, 0], [1, 1], [2, 2], [4, 3]]}),
+        ("Epic Scorched Bracers", {"tooltips": {"Combustion +111": "+111 Enhancement Fire Spell Power."}}),
+        ("Slaver's Hand Crossbow", {"tooltips": {"Poison Burst": "1d10 Poison on every hit."}}),
+        ("Slaver's Hand Crossbow", {"tooltips": {"Constitution Poison, Virulent": "+1 wearer Constitution."}}),
+        ("Epic Diabolist's Robe", {"charges": 5}),
+        ("Epic Diabolist's Robe", {"caster_level": 19}),
+        ("Embrace of the Spider Queen", {"tooltips": {"Exceptional Fortification +10%": "+10% Enhancement."}}),
+        ("Embrace of the Spider Queen", {"tooltips": {"DR 5/-": "Except Slashing."}}),
+        ("Circle of Hatred", {"charges": 5}),
+        ("Circle of Hatred", {"recharge_per_day": 5}),
+        ("Circle of Hatred", {"tooltips": {"Incite +20": "+30% universal threat."}}),
+        ("Reflection of the Warblade", {"positions": [[1, 1], [4, 2]]}),
+        ("Reflection of the Warblade", {"tooltips": {"Dripping with Magma": "Permanent Fire spell power."}}),
         ("Wolf Whistle", {"caster_level": 11}),
         ("Wolf Whistle", {"charges": 1}),
         ("Wolf Whistle", {"recharge_per_day": 1}),

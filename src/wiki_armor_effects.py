@@ -192,6 +192,44 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Embrace of the Spider Queen": {
+        "Exceptional Fortification +10%": ("Fortification", "Insight", "10"),
+        "DR 5/-": ("DR", "-", "5"),
+    },
+    "Epic Diabolist's Robe": {
+        "Summon Monster IX \u2014 3 Charges": ("Summon Monster IX clicky", "Bool", 1),
+        "+6 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+6"),
+        "Intelligence +9": ("Intelligence", "Enhancement", "9"),
+        "Charisma +9": ("Charisma", "Enhancement", "9"),
+        "Conjuration Focus +6": ("Conjuration Focus", "Equipment", "6"),
+        "Spell Resistance +28": ("Spell Resistance", "Enhancement", "28"),
+    },
+    "Epic Scorched Bracers": {
+        "Fire Storm \u2014 5 Charges": ("Fire Storm clicky", "Bool", 1),
+        "Combustion +111": ("Fire Spell Power", "Equipment", "111"),
+        "Physical Sheltering +24": ("Physical Sheltering", "Enhancement", "24"),
+        "Fire Resistance +36": ("Fire Resistance", "Enhancement", "36"),
+    },
+    "Slaver's Hand Crossbow": {
+        "Poison Burst": ("Poison Burst", "Bool", 1),
+        "Bleed": ("Bleed", "Bool", 1),
+        "Constitution Poison, Virulent": ("Constitution Poison, Virulent", "Bool", 1),
+    },
+    "Reflection of the Warblade": {
+        "The Warblade's Wrath": ("The Warblade's Wrath", "Bool", 1),
+        "Dripping with Magma": ("Dripping with Magma", "Bool", 1),
+    },
+    "Circle of Hatred": {
+        "Harm — 3 Charges": ("Harm clicky", "Bool", 1),
+        "Intimidate +15": ("Intimidate", "Competence", "15"),
+        "Resistance +5": ("Resistance", "Resistance", "5"),
+        "Incite +20": ("Incite", "Enhancement", "20"),
+    },
+    "Alabaster of the Twelve": {"Cure Serious Wounds, Mass — 3 Charges": ("Cure Serious Wounds, Mass clicky", "Bool", 1)},
+    "Yogg-Ratha Plate": {"Protection from Evil — 3 Charges": ("Protection from Evil clicky", "Bool", 1)},
+    "Xachosian Eardweller": {"Xachosian Spell Frenzy — 3 Charges": ("Xachosian Spell Frenzy clicky", "Bool", 1)},
+    "Wolfinson's Monocular Enhancer": {"Reconstruct — 1 Charges": ("Reconstruct clicky", "Bool", 1)},
+    "Wooden Prayer Beads": {"Bless — 3 Charges": ("Bless clicky", "Bool", 1)},
     "Wither, the Venomous Voice": {"Grip of Venom": ("Grip of Venom", "Bool", 1)},
     "Wolf Whistle": {"Charm Canine — 3 Charges": ("Charm Canine clicky", "Bool", 1)},
     "Wind Howler Mask": {"Tendon Slice +11": ("Tendon Slice", "Untyped", "11")},
@@ -1238,6 +1276,10 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Epic Diabolist's Robe": (689632, 731632),
+    "Epic Scorched Bracers": (630384, 726887),
+    "Circle of Hatred": (628985, 731234),
+    "Yogg-Ratha Plate": (708369, 740096),
     "Vile Blasphemy": (635720, 739969),
     "Tourney Armor": (635576, 740931),
     "Thorn Blade (level 30)": (707100, 739681),
