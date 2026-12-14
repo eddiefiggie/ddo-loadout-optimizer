@@ -26,6 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       scope: ${{ steps.scope.outputs.scope || 'full' }}
+      tested_tree: ${{ steps.identity.outputs.tree }}
       tested_manifest: ${{ steps.dataset.outputs.manifest }}
       dataset_sha: ${{ steps.dataset.outputs.sha }}
     steps:
@@ -37,12 +38,21 @@ jobs:
           # and the check would exit 2 rather than quietly passing.
           fetch-depth: 0
       - name: Verify pinned control files and tested merge
+        id: identity
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           REVIEWED: ${{ github.event.pull_request.head.sha }}
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(git show -s --format=%P HEAD)" = "$BASE $REVIEWED"
+          echo "tree=$(git rev-parse HEAD^{tree})" >> "$GITHUB_OUTPUT"
+          # Ruby's standard YAML reader inspects the actual first package step.
+          export EXPECTED_REF='$''{{ github.sha }}'
+          ruby -ryaml -e '
+            step = YAML.safe_load_file(ARGV.fetch(0)).fetch("jobs").fetch("package").fetch("steps").first
+            abort "unexpected package checkout" unless step.fetch("uses") == "actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09" &&
+              step.fetch("with") == {"ref" => ENV.fetch("EXPECTED_REF"), "fetch-depth" => 0, "persist-credentials" => false}
+          ' .github/workflows/producer-rehearsal.yml
           for rev in "$BASE" HEAD; do
             test "$(git show "$rev:.github/workflows/ci.yml" | sha256sum | cut -d' ' -f1)" = 03f4f12695a7f1034bbe63f193b6c35d4d9c135799989bc1f4e25986d2a0a353
             test "$(git show "$rev:scripts/pages_site_manifest.py" | sha256sum | cut -d' ' -f1)" = 1088a3a9f95fa1b08b5a217c4008487c2528ab827695ff368178e5f8b6ea13f2
@@ -256,6 +266,15 @@ jobs:
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
+          fetch-depth: 0
+      - name: Verify full package checkout before rebuilding
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          REVIEWED: ${{ github.event.pull_request.head.sha }}
+          TESTED_TREE: ${{ needs.prepare.outputs.tested_tree }}
+        run: |
+          test "$(git rev-parse --is-shallow-repository)" = false
+          test "$(git show -s --format='%H %T %P' HEAD)" = "$GITHUB_SHA $TESTED_TREE $BASE $REVIEWED"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: "3.12"
@@ -307,7 +326,7 @@ jobs:
           cd "$RUNNER_TEMP/inspect"
           gh api "$api/runs/$GITHUB_RUN_ID/attempts/1" > run.json
           jq -e --arg repo "$GITHUB_REPOSITORY" --arg sha "$REVIEWED" --argjson id "$GITHUB_RUN_ID" '
-            .id==$id and .run_attempt==1 and .event=="pull_request" and .repository.full_name==$repo
+            .id==$id and .workflow_id==454048680 and .run_attempt==1 and .event=="pull_request" and .repository.full_name==$repo
             and .head_repository.full_name==$repo and .head_sha==$sha and .head_branch=="rehearsal/1275-producer"
             and .path==".github/workflows/producer-rehearsal.yml"' run.json
           gh api "$api/runs/$GITHUB_RUN_ID/attempts/1/jobs?per_page=100" > jobs.json
