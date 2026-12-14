@@ -2632,6 +2632,16 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
                 {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1},
             ]
             item = dict(item, affixes=affixes)
+        else:
+            seeker_raw, diversion_raw = item["affixes"]
+            assert diversion_raw == {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1}
+            armor_revision, affixes = c.armor_effect_affixes(item)
+            assert armor_revision == revision
+            assert affixes == [seeker_raw, {"name": "Accuracy", "type": "Competence", "value": "2"}, diversion_raw]
+            item = dict(item, affixes=affixes)
+            for invalid in (affixes[::-1], [dict(seeker_raw, type="Insight"), *affixes[1:]]):
+                with TestCase().assertRaises(ValueError):
+                    c.restore_item_occurrences(dict(item, affixes=invalid), receipt, row)
         restored = c.restore_item_occurrences(item, receipt, row)
         dodge_grant = {"name": "Dodge", "type": "Enhancement", "value": str(dodge)}
         assert restored == [item["affixes"][0], dodge_grant, *item["affixes"][1:]]
