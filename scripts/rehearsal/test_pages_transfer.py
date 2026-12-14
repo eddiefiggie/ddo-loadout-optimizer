@@ -46,6 +46,27 @@ class TransferTest(unittest.TestCase):
     def check(self):
         return verify(self.expected, self.observed, self.package, self.output)
 
+    def test_stale_output_cannot_admit_hosted_step(self):
+        import os
+        import subprocess
+
+        root = Path(__file__).resolve().parents[2]
+        directory = self.root / "transport"
+        directory.mkdir()
+        stale = directory / "artifact.tar"
+        stale.write_bytes(b"stale")
+        outputs = self.root / "outputs"
+        env = dict(os.environ, RUNNER_TEMP=str(self.root), GITHUB_OUTPUT=str(outputs),
+                   GITHUB_REPOSITORY="eddiefiggie/ddo-loadout-optimizer",
+                   GITHUB_RUN_ATTEMPT="1", EVENT_HEAD=subprocess.check_output(
+                       ["git", "rev-parse", "HEAD"], cwd=root, text=True).strip())
+        run = subprocess.run(["bash", "scripts/rehearsal/hosted_transport.sh", "sample"],
+                             cwd=root, env=env, capture_output=True)
+        self.assertNotEqual(run.returncode, 0)
+        self.assertIn(b"File exists", run.stderr)
+        self.assertFalse(outputs.exists())
+        self.assertEqual(stale.read_bytes(), b"stale")
+
     def test_round_trip(self):
         self.check()
         self.assertEqual(self.output.read_bytes(), self.inner)

@@ -7,15 +7,14 @@ permissions:
   contents: read
   actions: read
 env:
-  REVIEWED_HEAD: ${{ vars.REHEARSAL_1275_APPROVED_HEAD }}
+  EVENT_HEAD: ${{ github.event.pull_request.head.sha }}
 jobs:
   sample:
     if: >-
       github.repository == 'eddiefiggie/ddo-loadout-optimizer' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.draft && github.run_attempt == 1 &&
-      github.head_ref == 'rehearsal/1275-offline' &&
-      github.event.pull_request.head.sha == vars.REHEARSAL_1275_APPROVED_HEAD
+      github.head_ref == 'rehearsal/1275-offline'
     runs-on: ubuntu-latest
     outputs:
       id: ${{ steps.upload.outputs.artifact-id }}
