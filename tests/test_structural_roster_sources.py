@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 619 and owners.keys() == records.keys()
+    assert len(records) == 643 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1077
+    assert count == 1103
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4154,6 +4154,31 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Epic Marshreed Cloak", {"caster_level": 5}),
         ("Epic Ring of Baphomet", {"tooltips": {"Curse of Foolishness": "+1 Wisdom."}}),
         ("Epic Ring of Baphomet", {"charges": 5}),
+        ("Epic Barbette's Bracer", {"positions": [[0, 0]]}),
+        ("Gilvaenor's Necklace", {"positions": [[0, 0]]}),
+        ("Gloves of Forgotten Craft (level 12)", {"revision": 649350}),
+        ("Gloves of Forgotten Craft (level 13)", {"revision": 649355}),
+        ("Gloves of Forgotten Craft (level 14)", {"positions": [[0, 0]]}),
+        ("Gloves of Forgotten Craft (level 23)", {"revision": 649354}),
+        ("Gloves of Forgotten Craft (level 24)", {"positions": [[1, 0]]}),
+        ("Gloves of Forgotten Craft (level 25)", {"revision": 649354}),
+        ("Goggles of Insight", {"positions": [[1, 0]]}),
+        ("Goggles of Perception", {"revision": 631180}),
+        ("Greater Nimble Trinket", {"positions": [[0, 0]]}),
+        ("Knight's Gauntlets", {"revision": 631182}),
+        ("Lesser Nimble Trinket", {"positions": [[0, 0]]}),
+        ("Nimble Trinket", {"positions": [[0, 0]]}),
+        ("Obsidian of the Twelve", {"revision": 633780}),
+        ("Obsidian of the Twelve", {"recharge_per_day": 2}),
+        ("Morgana's Belt", {"revision": 631671}),
+        ("Needle, Quill-slinger", {"positions": [[2, 0]]}),
+        ("Fists of Justice", {"tooltips": {"Attack Bonus +2": "+2 Insight to attack rolls."}}),
+        ("Creation Forge Gauntlets", {"positions": [[0, 0]]}),
+        ("Bold Trinket", {"tooltips": {"Damage Bonus +1": "+1 Insight to damage."}}),
+        ("Brass Beaver", {"caster_level": 5}),
+        ("Barbette's Bracers", {"positions": [[0, 0]]}),
+        ("Corsair's Cufflinks", {"tooltips": {"Attack Bonus +1": "+1 Insight to attack rolls."}}),
+        ("Battle Coin", {"recharge_per_day": 3}),
         ("Circle of Malevolence", {"charges": 5}),
         ("Legendary Madness of the Demon Lords", {"positions": [[1, 1], [2, 2]]}),
         ("Epic Eye of the Beholder", {"positions": [[1, 1], [2, 2]]}),
