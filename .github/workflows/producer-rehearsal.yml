@@ -26,10 +26,12 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       scope: ${{ steps.scope.outputs.scope || 'full' }}
+      tested_manifest: ${{ steps.dataset.outputs.manifest }}
       dataset_sha: ${{ steps.dataset.outputs.sha }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
+          persist-credentials: false
           # #467 — the stamp check below compares against the PR's base commit, so
           # it needs real history. The default depth-1 checkout cannot see the base
           # and the check would exit 2 rather than quietly passing.
@@ -60,7 +62,7 @@ jobs:
           fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
           echo "Verification scope: $scope" >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         if: steps.scope.outputs.scope != 'docs'
         with:
           python-version: "3.12"
@@ -69,6 +71,7 @@ jobs:
         if: steps.scope.outputs.scope != 'docs'
         run: |
           python3 build_dataset.py
+          echo "manifest=$(python3 scripts/pages_site_manifest.py web)" >> "$GITHUB_OUTPUT"
           echo "sha=$(sha256sum web/data/items.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Build stamp must advance (outside the suite — needs history)
         if: steps.scope.outputs.scope != 'docs'
@@ -84,10 +87,11 @@ jobs:
     name: Full gate (${{ matrix.suite }})
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
+          persist-credentials: false
           fetch-depth: 0
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: "3.12"
       - name: Rebuild and verify the identical suite input
@@ -96,14 +100,18 @@ jobs:
         run: |
           python3 build_dataset.py
           echo "$EXPECTED_SHA  web/data/items.json" | sha256sum --check --strict
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444
         with:
           node-version: "20"
       - name: Run JS tests (one file per invocation)
         if: matrix.suite == 'javascript'
+        env:
+          TESTED: ${{ needs.prepare.outputs.tested_manifest }}
         run: |
           set -e
+          test "$(python3 scripts/pages_site_manifest.py web)" = "$TESTED"
           for t in tests/*.test.js; do echo "== $t =="; node "$t"; done
+          test "$(python3 scripts/pages_site_manifest.py web)" = "$TESTED"
       - name: Run the Utility perf gate (outside the glob — invoked by path)
         if: matrix.suite == 'performance'
         run: node tests/perf_utility.js
@@ -244,21 +252,23 @@ jobs:
       artifact_id: ${{ steps.upload.outputs.artifact-id }}
       envelope: ${{ steps.upload.outputs.artifact-digest }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: "3.12"
       - id: measure
         env:
           DATA: ${{ needs.prepare.outputs.dataset_sha }}
+          TESTED: ${{ needs.prepare.outputs.tested_manifest }}
         run: |
           python3 build_dataset.py
           mkdir "$RUNNER_TEMP/package"
           tar -cf "$RUNNER_TEMP/package/artifact.tar" -C web .
           receipt=$(python3 scripts/rehearsal/producer_receipt.py web "$RUNNER_TEMP/package/artifact.tar" "$DATA")
+          test "$(jq -er .site_manifest <<< "$receipt")" = "$TESTED"
           echo "receipt=$receipt" >> "$GITHUB_OUTPUT"
       - id: upload
         uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
@@ -273,17 +283,19 @@ jobs:
     needs: [prepare, package]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           ref: ${{ github.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: "3.12"
       - name: Audit attempt jobs and immutable artifact
         env:
           GH_TOKEN: ${{ github.token }}
+          RECEIPT: ${{ needs.package.outputs.receipt }}
+          TESTED: ${{ needs.prepare.outputs.tested_manifest }}
           ID: ${{ needs.package.outputs.artifact_id }}
           ZIP_SHA: ${{ needs.package.outputs.envelope }}
           REVIEWED: ${{ github.event.pull_request.head.sha }}
@@ -291,7 +303,8 @@ jobs:
         run: |
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/actions"
-          cd "$RUNNER_TEMP"
+          mkdir "$RUNNER_TEMP/inspect"
+          cd "$RUNNER_TEMP/inspect"
           gh api "$api/runs/$GITHUB_RUN_ID/attempts/1" > run.json
           jq -e --arg repo "$GITHUB_REPOSITORY" --arg sha "$REVIEWED" --argjson id "$GITHUB_RUN_ID" '
             .id==$id and .run_attempt==1 and .event=="pull_request" and .repository.full_name==$repo
@@ -299,6 +312,10 @@ jobs:
             and .path==".github/workflows/producer-rehearsal.yml"' run.json
           gh api "$api/runs/$GITHUB_RUN_ID/attempts/1/jobs?per_page=100" > jobs.json
           jq -e '
+            def passed($job; $step): [.jobs[]|select(.name==$job)|.steps[]|select(.name==$step)|.conclusion]==["success"];
+            passed("Full gate (javascript)"; "Run JS tests (one file per invocation)") and
+            passed("Full gate (performance)"; "Run the Utility perf gate (outside the glob — invoked by path)") and
+            passed("Audit Python receipts"; "Check bindings, successful job IDs and independent serial discovery") and
             .total_count==10 and (.jobs|length)==10 and
             ([.jobs[]|select(.name!="Independently reconcile candidate")|
               select(.status=="completed" and .conclusion=="success")|.name]|sort)==
@@ -309,34 +326,37 @@ jobs:
               select(.name=="Build stamp must advance (outside the suite — needs history)")|.conclusion]==["success"])' jobs.json
           gh api "$api/artifacts/$ID" > artifact.json
           jq -e --arg sha "$REVIEWED" --arg digest "sha256:$ZIP_SHA" --argjson id "$ID" --argjson run "$GITHUB_RUN_ID" --argjson repo "$GITHUB_REPOSITORY_ID" '
-            .id==$id and .name==("producer-"+($run|tostring)+"-1") and .expired==false
+            .size_in_bytes>0 and .size_in_bytes<=268435456 and .id==$id and .name==("producer-"+($run|tostring)+"-1") and .expired==false
             and (.expires_at|fromdateiso8601)>now and .digest==$digest
             and .workflow_run.id==$run and .workflow_run.repository_id==$repo
             and .workflow_run.head_repository_id==$repo and .workflow_run.head_sha==$sha
             and .workflow_run.head_branch=="rehearsal/1275-producer"' artifact.json
-          gh api "$api/artifacts/$ID/zip" > transport.zip
+          timeout 180 gh api "$api/artifacts/$ID/zip" | head -c 268435457 > transport.zip
           test "$(stat -c %s transport.zip)" = "$(jq -r .size_in_bytes artifact.json)"
           echo "$ZIP_SHA  transport.zip" | sha256sum -c -
-          python3 - <<'PY'
-          import shutil, zipfile
-          with zipfile.ZipFile("transport.zip") as envelope:
-              member, = envelope.infolist()
-              if member.filename != "artifact.tar" or member.file_size > 256 * 1024**2:
-                  raise ValueError("unexpected artifact member")
-              with envelope.open(member) as source, open("artifact.tar", "xb") as dest:
-                  shutil.copyfileobj(source, dest)
+          PYTHONPATH="$GITHUB_WORKSPACE" python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          from scripts.rehearsal.pages_transfer import verify_package
+          receipt = json.loads(os.environ["RECEIPT"])
+          if receipt["site_manifest"] != os.environ["TESTED"]:
+              raise ValueError("producer manifest differs from JS-tested manifest")
+          verify_package(Path("transport.zip"), Path("artifact.tar"), os.environ["ZIP_SHA"],
+                         receipt["inner_tar_sha256"], os.environ["TESTED"])
           PY
       - name: Compare rebuilt site and detached squash
         env:
           DATA: ${{ needs.prepare.outputs.dataset_sha }}
+          TESTED: ${{ needs.prepare.outputs.tested_manifest }}
           RECEIPT: ${{ needs.package.outputs.receipt }}
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           set -euo pipefail
           python3 build_dataset.py
           inner=$(jq -er .inner_tar_sha256 <<< "$RECEIPT")
-          test "$(sha256sum "$RUNNER_TEMP/artifact.tar" | cut -d' ' -f1)" = "$inner"
-          observed=$(python3 scripts/rehearsal/producer_receipt.py web "$RUNNER_TEMP/artifact.tar" "$DATA")
+          test "$(sha256sum "$RUNNER_TEMP/inspect/artifact.tar" | cut -d' ' -f1)" = "$inner"
+          observed=$(python3 scripts/rehearsal/producer_receipt.py web "$RUNNER_TEMP/inspect/artifact.tar" "$DATA")
+          test "$(jq -er .site_manifest <<< "$observed")" = "$TESTED"
           test "$observed" = "$RECEIPT"
           tree=$(jq -er .tested_tree <<< "$observed")
           reviewed=$(jq -er .reviewed_head <<< "$observed")
