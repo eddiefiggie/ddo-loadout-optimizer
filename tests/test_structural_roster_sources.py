@@ -2549,7 +2549,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     from src import wiki_affix_carriers as carriers
     bane = {"name": "Vermin Bane", "type": "Bool", "value": 1}
     restored_banes = 0
-    for ml, revision in ((5, 667648), (10, 667654), (15, 667663), (20, 667669), (25, 667675)):
+    for ml, revision in ((5, 667648), (10, 667654), (15, 667663), (20, 667669), (25, 667675), (30, 667687)):
         dagger = next(item for item in raw if item["name"] == f"Lynnabel's Bug Killer (level {ml})")
         rev, grants = carriers.carrier_affixes(dagger)
         assert rev == revision and dagger["affixes"] == []

@@ -2319,7 +2319,7 @@ def passive_item_carrier(item, receipt, row):
     bug_killer = _BUG_KILLER_RANKS.get(revision)
     if bug_killer:
         ml, rank = bug_killer
-        sourced_enhancement = {667648: 2, 667654: 4, 667663: 5, 667669: 6, 667675: 7}.get(revision)
+        sourced_enhancement = {667648: 2, 667654: 4, 667663: 5, 667669: 6, 667675: 7, 667687: 14}.get(revision)
         bane = dict(name="Vermin Bane", type="Bool", value=1)
         if (name != f"Lynnabel's Bug Killer (level {ml})" or row["ml"] != ml or not category_row
                 or row["type"] != "Throwing Daggers" or grants[1:] != [["Vermin Bane", "Bool", 1], ["Returning", "Bool", 1]]

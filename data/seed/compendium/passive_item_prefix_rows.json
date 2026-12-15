@@ -17671,7 +17671,21 @@
           5
         ]
       ],
-      "category_revision": 670936
+      "category_revision": 670936,
+      "bane_occurrences": {
+        "printed_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "damage_per_occurrence": "6d10",
+        "target": "Vermin",
+        "socket": [
+          6,
+          "Red Augment Slot"
+        ]
+      }
     },
     "Lynnabel's Bug Killer (level 5)": {
       "name": "Lynnabel's Bug Killer (level 5)",

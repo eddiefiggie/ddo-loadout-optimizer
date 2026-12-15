@@ -58065,34 +58065,13 @@
         "affix_carrier_source": "partial:category:item:passive:367bddc181f5a5516f3e0e3acabaac8ccffe9819140db1ac1ec50df4e1d6ce10"
     },
     {
-        "affixes": [
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lynnabel's Bug Killer (level 30)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2f0f0efca8083f0b4689ad924a8591507f8e4f6a1c6f4a8c1aa4ca25ed88ccb4",
-        "affix_carrier_source": "partial:category:item:passive:89fb86ce278b3610fc2661acf1e5d8ab0a5d29683b522332495023c089c1263c"
+        "affix_carrier_source": "partial:category:item:passive:88e5e0825124ba469cbaac3a0138d0069a987fa602609535c49d452585a339ac"
     },
     {
         "affixes": [],
