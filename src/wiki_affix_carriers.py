@@ -2319,17 +2319,26 @@ def passive_item_carrier(item, receipt, row):
     bug_killer = _BUG_KILLER_RANKS.get(revision)
     if bug_killer:
         ml, rank = bug_killer
+        sourced_enhancement = {667648: 2, 667654: 4, 667663: 5, 667669: 6, 667675: 7, 667687: 14}.get(revision)
         bane = dict(name="Vermin Bane", type="Bool", value=1)
         if (name != f"Lynnabel's Bug Killer (level {ml})" or row["ml"] != ml or not category_row
                 or row["type"] != "Throwing Daggers" or grants[1:] != [["Vermin Bane", "Bool", 1], ["Returning", "Bool", 1]]
                 or row["lines"][1:] != [f"Vermin Bane {rank}"] * 4 + ["Returning"]
-                or tail[:4] != [bane] * 4 or tail.count(bane) != 4):
+                or (sourced_enhancement is None and (tail[:4] != [bane] * 4 or tail.count(bane) != 4))):
+            raise ValueError(f"{name}: changed repeated bane or returning occurrence")
+        if sourced_enhancement is not None and (tail or row["lines"][0] != f"+{sourced_enhancement} Enhancement Bonus"
+                or row["url"] != f"/page/Item:Lynnabel%27s_Bug_Killer_(level_{ml})"
+                or row.get("bane_occurrences") != {"printed_positions": [1, 2, 3, 4],
+                    "damage_per_occurrence": f"{rank}d10", "target": "Vermin", "socket": [6, "Red Augment Slot"]}):
             raise ValueError(f"{name}: changed repeated bane or returning occurrence")
         ranked["Returning"] = ["Returning", "Bool", 1]
     for printed, line in enumerate(row["lines"]):
         if bug_killer and 1 <= printed <= 4:
-            output.append(tail[raw_index])
-            raw_index += 1
+            if sourced_enhancement is not None:
+                output.append(bane.copy())
+            else:
+                output.append(tail[raw_index])
+                raw_index += 1
             typed += int(printed == 4)
             continue
         if row["lines"].count(line) != 1:

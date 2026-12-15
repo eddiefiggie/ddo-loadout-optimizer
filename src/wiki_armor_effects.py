@@ -1416,6 +1416,9 @@ UPDATED_EFFECT_REVISIONS = {
 # the existing passive-item or Clubs projector. Definition revision 682740
 # specifies the strongest item reduction per feat and supplies no bonus type.
 _MAXIMIZE = {
+    "Disordered Vision": (629543, 15, "Goggles", "Eye items", None, 0, "II", "2", "4"),
+    "Blood-Red Lenses": (645735, 15, "Goggles", "Eye items", None, 0, "II", "2", "4"),
+    "Arcane Shard": (628289, 10, "Weapon", "Quarterstaffs", None, 2, "II", "2", "4"),
     "Plume of Adherence": (633996, 15, "Helm", "Head items", None, 0, "I", "1", "2"),
     "Legendary Defiled Reliquary Blessed Sceptre": (632055, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
     "Defiled Reliquary Gleaming Sceptre": (629398, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),

@@ -20130,6 +20130,70 @@
       "discount_sp": 4,
       "definition_revision": 682740,
       "category_revision": 671051
+    },
+    "Arcane Shard": {
+      "name": "Arcane Shard",
+      "url": "/page/Item:Arcane_Shard",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 628289,
+      "prefix": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Efficient Metamagic - Maximize II",
+        "Spell Penetration II",
+        "Potency +40",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740
+    },
+    "Blood-Red Lenses": {
+      "name": "Blood-Red Lenses",
+      "url": "/page/Item:Blood-Red_Lenses",
+      "ml": 15,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 645735,
+      "prefix": [
+        "Efficient Metamagic - Maximize II",
+        "Blindness Immunity"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740
+    },
+    "Disordered Vision": {
+      "name": "Disordered Vision",
+      "url": "/page/Item:Disordered_Vision",
+      "ml": 15,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 629543,
+      "prefix": [
+        "Efficient Metamagic - Maximize II",
+        "Blindness Immunity"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740
     }
   }
 }
