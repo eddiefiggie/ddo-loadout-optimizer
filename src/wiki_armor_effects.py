@@ -192,6 +192,16 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Curative Cloak": {"Cure Light Wounds": ("Cure Light Wounds clicky", "Bool", 1)},
+    "Cloak of Faith": {"Shield of Faith": ("Shield of Faith clicky", "Bool", 1)},
+    "Bubble Belt": {"Water Breathing — 3 Charges": ("Water Breathing clicky", "Bool", 1)},
+    "Brilliant Docent of the Dawn": {"Aid — 3 Charges": ("Aid clicky", "Bool", 1)},
+    "Cape of the Roc": {"Roc's Strength — 3 Charges": ("Roc's Strength clicky", "Bool", 1)},
+    "Bracers of Spiderkind": {"Summon Monster IV — 3 Charges (Recharged/Day:3)": ("Summon Monster IV clicky", "Bool", 1)},
+    "Bete Noir": {"Unholy Blight  — 3 Charges": ("Unholy Blight clicky", "Bool", 1)},
+    "Bouquet of Flowers": {"Good Hope — 20 Charges": ("Good Hope clicky", "Bool", 1)},
+    "Blessed Goggles": {"Bless — 1 Charges": ("Bless clicky", "Bool", 1)},
+    "Slave Master's Staff": {"Elemental Resonance +70": ("Elemental Resonance", "Equipment", "70")},
     "Boneshard Flute": {"Command Undead — 3 Charges": ("Command Undead clicky", "Bool", 1)},
     "Bluefire Necklace": {"Fire Shield (fire version) — 3 Charges": ("Fire Shield (fire version) clicky", "Bool", 1)},
     "Belt of Braided Beards": {"Teleport — 3 Charges (Recharged/Day:3)": ("Teleport clicky", "Bool", 1)},
@@ -1333,6 +1343,8 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Curative Cloak": (629269, 738706),
+    "Cloak of Faith": (629013, 738705),
     "Brass Beaver": (628752, 731227),
     "Legendary Madness of the Demon Lords": (700230, 730992),
     "Circle of Malevolence": (684821, 731239),

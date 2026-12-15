@@ -19221,6 +19221,231 @@
       "caster_level": 3,
       "charges": 3,
       "recharge_per_day": 3
+    },
+    "Slave Master's Staff": {
+      "name": "Slave Master's Staff",
+      "url": "/page/Item:Slave_Master%27s_Staff",
+      "ml": 8,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "revision": 690660,
+      "prefix": [
+        "Spellcasting Implement +8",
+        "+3 Enhancement Bonus",
+        "Fire Lore +10%",
+        "Lightning Lore +10%",
+        "Insightful Evocation Focus +1",
+        "Wizardry +96",
+        "Elemental Resonance +70"
+      ],
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Elemental Resonance +70": "Passive +70 Equipment to Acid, Fire, Electric and Cold spell power only."
+      }
+    },
+    "Blessed Goggles": {
+      "name": "Blessed Goggles",
+      "url": "/page/Item:Blessed_Goggles",
+      "ml": 1,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 628609,
+      "prefix": [
+        "Bless — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "clicky_category": "Bless clicky items",
+      "caster_level": 1,
+      "charges": 1,
+      "recharge_per_day": 1,
+      "printed_minimum_level": "None"
+    },
+    "Bouquet of Flowers": {
+      "name": "Bouquet of Flowers",
+      "url": "/page/Item:Bouquet_of_Flowers",
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 628705,
+      "prefix": [
+        "Good Hope — 20 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "clicky_category": "Good Hope clicky items",
+      "caster_level": 5,
+      "charges": 20,
+      "printed_minimum_level": "None"
+    },
+    "Bete Noir": {
+      "name": "Bete Noir",
+      "url": "/page/Item:Bete_Noir",
+      "ml": 11,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 628559,
+      "prefix": [
+        "Unholy Blight  — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "clicky_category": "Unholy Blight clicky items",
+      "caster_level": 7,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Bracers of Spiderkind": {
+      "name": "Bracers of Spiderkind",
+      "url": "/page/Item:Bracers_of_Spiderkind",
+      "ml": 9,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 628719,
+      "prefix": [
+        "Summon Monster IV — 3 Charges (Recharged/Day:3)"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "clicky_category": "Summon Monster IV clicky items",
+      "caster_level": 7,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Cape of the Roc": {
+      "name": "Cape of the Roc",
+      "url": "/page/Item:Cape_of_the_Roc",
+      "ml": 11,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 628877,
+      "prefix": [
+        "Roc's Strength — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "clicky_category": "Roc's Strength clicky items",
+      "caster_level": 8,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Brilliant Docent of the Dawn": {
+      "name": "Brilliant Docent of the Dawn",
+      "url": "/page/Item:Brilliant_Docent_of_the_Dawn",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 628790,
+      "prefix": [
+        "Aid — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Aid — 3 Charges": "Activated Aid clicky"
+      },
+      "caster_level": 3,
+      "charges": 3,
+      "recharge_per_day": 3,
+      "required_race": "Warforged"
+    },
+    "Bubble Belt": {
+      "name": "Bubble Belt",
+      "url": "/page/Item:Bubble_Belt",
+      "ml": 9,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 628819,
+      "prefix": [
+        "Water Breathing — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Water Breathing — 3 Charges": "Activated Water Breathing clicky"
+      },
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Cloak of Faith": {
+      "name": "Cloak of Faith",
+      "url": "/page/Item:Cloak_of_Faith",
+      "ml": 1,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 738705,
+      "prefix": [
+        "Shield of Faith"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "printed_minimum_level": "None",
+      "clicky_category": "Shield of Faith clicky items",
+      "caster_level": 1,
+      "charges": 1,
+      "recharge_per_day": 1,
+      "identity_revision": 629013
+    },
+    "Curative Cloak": {
+      "name": "Curative Cloak",
+      "url": "/page/Item:Curative_Cloak",
+      "ml": 1,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 738706,
+      "prefix": [
+        "Cure Light Wounds"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "printed_minimum_level": "None",
+      "clicky_category": "Cure Light Wounds clicky items",
+      "caster_level": 1,
+      "charges": 1,
+      "recharge_per_day": 1,
+      "identity_revision": 629269
     }
   }
 }
