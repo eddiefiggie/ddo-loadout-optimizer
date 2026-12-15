@@ -681,10 +681,18 @@
       ],
       "positions": [
         [
+          1,
+          0
+        ],
+        [
           2,
           1
         ]
-      ]
+      ],
+      "activation": "Activated Displacement clicky",
+      "caster_level": 5,
+      "charges": 5,
+      "recharge_per_day": 2
     },
     "Full Plate of the Defender": {
       "name": "Full Plate of the Defender",
@@ -4998,6 +5006,10 @@
       ],
       "positions": [
         [
+          0,
+          0
+        ],
+        [
           1,
           1
         ],
@@ -5010,7 +5022,11 @@
         "Concentration +1": "+1 Competence to Concentration.",
         "Mage Armor": "Caster level 1, one charge, one recharge per day.",
         "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
-      }
+      },
+      "activation": "Activated Mage Armor clicky",
+      "caster_level": 1,
+      "charges": 1,
+      "recharge_per_day": 1
     },
     "Celestia, Brightest Star of Day": {
       "name": "Celestia, Brightest Star of Day",
@@ -19446,6 +19462,674 @@
       "charges": 1,
       "recharge_per_day": 1,
       "identity_revision": 629269
+    },
+    "Corsair's Cap": {
+      "name": "Corsair's Cap",
+      "url": "/page/Item:Corsair%27s_Cap",
+      "ml": 2,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 629172,
+      "prefix": [
+        "Water Breathing — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Water Breathing clicky",
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Crystal Prism": {
+      "name": "Crystal Prism",
+      "url": "/page/Item:Crystal_Prism",
+      "ml": 9,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 629244,
+      "prefix": [
+        "Suggestion"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Suggestion clicky",
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Darkstorm Helm": {
+      "name": "Darkstorm Helm",
+      "url": "/page/Item:Darkstorm_Helm",
+      "ml": 16,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 629316,
+      "prefix": [
+        "Call Lightning Storm — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Call Lightning Storm clicky",
+      "caster_level": 16,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Deezil's Ornament": {
+      "name": "Deezil's Ornament",
+      "url": "/page/Item:Deezil%27s_Ornament",
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 629376,
+      "prefix": [
+        "Resist Energy: Fire"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Resist Energy: Fire clicky",
+      "caster_level": 3,
+      "charges": 1,
+      "recharge_per_day": 1,
+      "printed_minimum_level": "None"
+    },
+    "Diabolist's Docent": {
+      "name": "Diabolist's Docent",
+      "url": "/page/Item:Diabolist%27s_Docent",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 690581,
+      "prefix": [
+        "Summon Monster III — 1 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Summon Monster III clicky",
+      "caster_level": 5,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Draconic Necklace": {
+      "name": "Draconic Necklace",
+      "url": "/page/Item:Draconic_Necklace",
+      "ml": 18,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 629595,
+      "prefix": [
+        "Greater Heroism"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Greater Heroism clicky",
+      "caster_level": 11,
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Plume of Adherence": {
+      "name": "Plume of Adherence",
+      "url": "/page/Item:Plume_of_Adherence",
+      "ml": 15,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 633996,
+      "prefix": [
+        "Efficient Metamagic - Maximize I",
+        "Magnetism +78",
+        "Combustion +78"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740
+    },
+    "Legendary Defiled Reliquary Blessed Sceptre": {
+      "name": "Legendary Defiled Reliquary Blessed Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Blessed_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632055,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Devotion +153",
+        "Healing Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Booming Sceptre": {
+      "name": "Legendary Defiled Reliquary Booming Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Booming_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632056,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Resonance +153",
+        "Sonic Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Burning Sceptre": {
+      "name": "Legendary Defiled Reliquary Burning Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Burning_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632057,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Combustion +153",
+        "Fire Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Caustic Sceptre": {
+      "name": "Legendary Defiled Reliquary Caustic Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Caustic_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632058,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Corrosion +153",
+        "Acid Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Deathly Sceptre": {
+      "name": "Legendary Defiled Reliquary Deathly Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Deathly_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632062,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Freezing Sceptre": {
+      "name": "Legendary Defiled Reliquary Freezing Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Freezing_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632065,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Glaciation +153",
+        "Ice Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Gleaming Sceptre": {
+      "name": "Legendary Defiled Reliquary Gleaming Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Gleaming_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632066,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Radiance +153",
+        "Radiance Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Blessed Sceptre": {
+      "name": "Defiled Reliquary Blessed Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Blessed_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629387,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Devotion +104",
+        "Healing Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Booming Sceptre": {
+      "name": "Defiled Reliquary Booming Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Booming_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629388,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Resonance +104",
+        "Sonic Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Burning Sceptre": {
+      "name": "Defiled Reliquary Burning Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Burning_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629389,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Combustion +104",
+        "Fire Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Caustic Sceptre": {
+      "name": "Defiled Reliquary Caustic Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Caustic_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629390,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Corrosion +104",
+        "Acid Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Deathly Sceptre": {
+      "name": "Defiled Reliquary Deathly Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Deathly_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629394,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Nullification +104",
+        "Void Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Freezing Sceptre": {
+      "name": "Defiled Reliquary Freezing Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Freezing_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629397,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Glaciation +104",
+        "Ice Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Gleaming Sceptre": {
+      "name": "Defiled Reliquary Gleaming Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Gleaming_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629398,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Radiance +104",
+        "Radiance Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Kinetic Sceptre": {
+      "name": "Defiled Reliquary Kinetic Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Kinetic_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629410,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Impulse +104",
+        "Kinetic Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Mending Sceptre": {
+      "name": "Defiled Reliquary Mending Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Mending_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629420,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Reconstruction +104",
+        "Repair Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Defiled Reliquary Shocking Sceptre": {
+      "name": "Defiled Reliquary Shocking Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Shocking_Sceptre",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 629427,
+      "prefix": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Magnetism +104",
+        "Lightning Lore +15%",
+        "Efficient Metamagic - Maximize I",
+        "Vile Grip of the Hidden Hand",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 2,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Kinetic Sceptre": {
+      "name": "Legendary Defiled Reliquary Kinetic Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Kinetic_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632078,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Impulse +153",
+        "Kinetic Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Mending Sceptre": {
+      "name": "Legendary Defiled Reliquary Mending Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Mending_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632087,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Reconstruction +153",
+        "Repair Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
+    },
+    "Legendary Defiled Reliquary Shocking Sceptre": {
+      "name": "Legendary Defiled Reliquary Shocking Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Shocking_Sceptre",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 632094,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Magnetism +153",
+        "Lightning Lore +22%",
+        "Efficient Metamagic - Maximize II",
+        "Legendary Vile Grip of the Hidden Hand",
+        "Taint of Evil"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "discount_sp": 4,
+      "definition_revision": 682740,
+      "category_revision": 671051
     }
   }
 }
