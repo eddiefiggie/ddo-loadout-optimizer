@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Corsair's Cap": {"Water Breathing — 3 Charges": ("Water Breathing clicky", "Bool", 1)},
+    "Crystal Prism": {"Suggestion": ("Suggestion clicky", "Bool", 1)},
+    "Darkstorm Helm": {"Call Lightning Storm — 1 Charges": ("Call Lightning Storm clicky", "Bool", 1)},
+    "Deezil's Ornament": {"Resist Energy: Fire": ("Resist Energy: Fire clicky", "Bool", 1)},
+    "Diabolist's Docent": {"Summon Monster III — 1 Charges": ("Summon Monster III clicky", "Bool", 1)},
+    "Draconic Necklace": {"Greater Heroism": ("Greater Heroism clicky", "Bool", 1)},
     "Curative Cloak": {"Cure Light Wounds": ("Cure Light Wounds clicky", "Bool", 1)},
     "Cloak of Faith": {"Shield of Faith": ("Shield of Faith clicky", "Bool", 1)},
     "Bubble Belt": {"Water Breathing — 3 Charges": ("Water Breathing clicky", "Bool", 1)},
@@ -1406,6 +1412,55 @@ UPDATED_EFFECT_REVISIONS = {
 }
 
 
+# Direct item transcriptions in #1192, with ordinal independently retained by
+# the existing passive-item or Clubs projector. Definition revision 682740
+# specifies the strongest item reduction per feat and supplies no bonus type.
+_MAXIMIZE = {
+    "Plume of Adherence": (633996, 15, "Helm", "Head items", None, 0, "I", "1", "2"),
+    "Legendary Defiled Reliquary Blessed Sceptre": (632055, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Defiled Reliquary Gleaming Sceptre": (629398, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Kinetic Sceptre": (629410, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Mending Sceptre": (629420, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Shocking Sceptre": (629427, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Legendary Defiled Reliquary Kinetic Sceptre": (632078, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Mending Sceptre": (632087, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Shocking Sceptre": (632094, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Defiled Reliquary Blessed Sceptre": (629387, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Booming Sceptre": (629388, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Burning Sceptre": (629389, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Caustic Sceptre": (629390, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Deathly Sceptre": (629394, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Defiled Reliquary Freezing Sceptre": (629397, 18, "Weapon", "Clubs", 671051, 4, "I", "1", "2"),
+    "Legendary Defiled Reliquary Booming Sceptre": (632056, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Burning Sceptre": (632057, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Caustic Sceptre": (632058, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Deathly Sceptre": (632062, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Freezing Sceptre": (632065, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+    "Legendary Defiled Reliquary Gleaming Sceptre": (632066, 32, "Weapon", "Clubs", 671051, 4, "II", "2", "4"),
+}
+
+
+def _maximize_rank(row, correction):
+    name = row["name"]
+    revision, ml, slot, kind, category, ordinal, roman, rank, discount = _MAXIMIZE[name]
+    stat = "Efficient Metamagic - Maximize"
+    label = f"{stat} {roman}"
+    path = "/page/Item:" + name.replace(" ", "_")
+    if ((row["revision"], row["ml"], row["slot"], row["type"], row["url"],
+         row.get("category_revision"), row["definition_revision"], row["discount_sp"])
+            != (revision, ml, slot, kind, path, category, 682740, int(discount))
+            or row["positions"] != [[ordinal, 0]] or row["prefix"][ordinal:ordinal + 1] != [label]
+            or row["prefix"].count(label) != 1
+            or (correction.get("wiki_url"), correction.get("verified"), correction.get("tooltip"))
+            != ("https://ddowiki.com" + path, f"2026-12-03, item revision {revision}, ML {ml}; #1192",
+                f"Maximize {roman} ({discount} SP reduction)")
+            or (correction.get("name"), correction.get("type"), correction.get("from"), correction.get("to"))
+            != (stat, "Enhancement", rank, discount)):
+        raise ValueError(f"{name}: changed Maximize placement or rank correction")
+    # Reconstruct the engine input; value_corrections applies the SP discount later.
+    return dict(name=stat, type=correction["type"], value=rank)
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     identity_revision = metadata.get("revid")
@@ -1419,6 +1474,12 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] in _MAXIMIZE:
+        corrections = json.loads(SHARD.with_name("item_value_corrections.json").read_text())
+        entries = [c for c in corrections[row["name"]] if c["name"] == "Efficient Metamagic - Maximize"]
+        if tail or len(entries) != 1:
+            raise ValueError(f"{row['name']}: ambiguous Maximize ownership")
+        return [_maximize_rank(row, entries[0])]
     if row["name"] in ("The Astral Projector", "The Epic Astral Projector"):
         if tail:
             raise ValueError(f"{item['name']}: unexpected residual rune arm grants")
@@ -1492,6 +1553,10 @@ def restore(item, row, metadata):
             }[label]]
         elif row["name"] == "Epic Seraphim" and label == "Deathblock VII":
             grants = printed_grants(label)
+        elif row["name"] == "Disciple's Robe" and label == "Mage Armor":
+            grants = [("Mage Armor clicky", "Bool", 1)]
+        elif row["name"] == "Elocator's Habiliment" and label == "Displacement (5 charges, 2/day)":
+            grants = [("Displacement clicky", "Bool", 1)]
         elif row["name"] in SCOPED_ITEM_GRANTS:
             grants = [SCOPED_ITEM_GRANTS[row["name"]][label]]
         elif row["name"] in UPDATED_EFFECT_REVISIONS:

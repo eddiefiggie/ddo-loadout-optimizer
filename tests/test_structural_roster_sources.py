@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 660 and owners.keys() == records.keys()
+    assert len(records) == 687 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1121
+    assert count == 1150
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3388,10 +3388,16 @@ def test_starter_robe_receipts_preserve_literal_level_and_charged_spell_residual
     for name, position in (("Alchemical Apprentice's Robe", 0), ("Disciple's Robe", 1)):
         row = rows[name]
         assert row["printed_minimum_level"] == "None" and row["ml"] == 1
-        assert row["positions"] == [[position, position], [2, 2]]
-        assert owners[name]["affixes"] == [dict(name="Mage Armor clicky", type="Bool", value=1)]
+        clicky = dict(name="Mage Armor clicky", type="Bool", value=1)
+        if name == "Disciple's Robe":
+            assert row["positions"] == [[0, 0], [1, 1], [2, 2]]
+            assert owners[name]["affixes"] == []
+        else:
+            assert row["positions"] == [[position, position], [2, 2]]
+            assert owners[name]["affixes"] == [clicky]
         metadata = HM.load()["records"][name]
         grants = effects.restore(owners[name], row, metadata)
+        assert grants[1-position] == clicky
         assert grants[position] == dict(name="Concentration", type="Competence", value="1")
         assert grants[2] == dict(name="Starter", type="Bool", value=1)
         for changed in (dict(row, printed_minimum_level="1"), dict(row, positions=[[1-position, position], [2, 2]])):
@@ -4324,6 +4330,15 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Brilliant Docent of the Dawn", {"caster_level": 7}),
         ("Bubble Belt", {"caster_level": 7}),
         ("Cloak of Faith", {"clicky_category": "Other clicky items"}),
+        ("Corsair's Cap", {"caster_level": 99}),
+        ("Crystal Prism", {"caster_level": 99}),
+        ("Darkstorm Helm", {"caster_level": 99}),
+        ("Deezil's Ornament", {"caster_level": 99}),
+        ("Diabolist's Docent", {"caster_level": 99}),
+        ("Disciple's Robe", {"caster_level": 2}),
+        ("Draconic Necklace", {"charges": 2}),
+        ("Elocator's Habiliment", {"recharge_per_day": 5}),
+        ("Elocator's Habiliment", {"activation": "Passive Displacement"}),
         ("Curative Cloak", {"clicky_category": "Other clicky items"}),
         ("Boneshard Flute", {"positions": [[2,0]]}),
         ("Belt of Braided Beards", {"caster_level": 3}),
@@ -4553,3 +4568,42 @@ def test_tchurvul_touch_is_separate_from_the_wearer_curse():
                    dict(tooltips={**row["tooltips"], touch: "5% chance for six seconds."})):
         with TestCase().assertRaises(ValueError):
             effects.restore(owner, dict(row, **change), meta)
+
+def test_maximize_source_rank_is_separate_from_discount_and_engine_key():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    rows = effects.armor_effect_hosts()
+    corrections = json.loads(effects.SHARD.with_name("item_value_corrections.json").read_text())
+    for name, rank, discount in (("Plume of Adherence", "1", "2"),
+                                 ("Legendary Defiled Reliquary Blessed Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Booming Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Burning Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Caustic Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Deathly Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Freezing Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Gleaming Sceptre", "2", "4"),
+                                 ("Defiled Reliquary Blessed Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Booming Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Burning Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Caustic Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Deathly Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Freezing Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Gleaming Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Kinetic Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Mending Sceptre", "1", "2"),
+                                 ("Defiled Reliquary Shocking Sceptre", "1", "2"),
+                                 ("Legendary Defiled Reliquary Kinetic Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Mending Sceptre", "2", "4"),
+                                 ("Legendary Defiled Reliquary Shocking Sceptre", "2", "4")):
+        row = rows[name]
+        corr, = corrections[name]
+        assert effects._maximize_rank(row, corr) == dict(name=corr["name"], type="Enhancement", value=rank)
+        assert str(row["discount_sp"]) == discount
+        for changes in (dict(ml=0), dict(revision=0), dict(positions=[[9, 0]]), dict(discount_sp=6),
+                        dict(url="/page/Item:Other"), dict(definition_revision=0),
+                        dict(prefix=[*row["prefix"], row["prefix"][row["positions"][0][0]]])):
+            with TestCase().assertRaises(ValueError):
+                effects._maximize_rank(dict(row, **changes), corr)
+        for changes in (dict(type="Insight"), dict(to="6"), dict(tooltip="Maximize III"), dict(wiki_url="")):
+            with TestCase().assertRaises(ValueError):
+                effects._maximize_rank(row, dict(corr, **changes))
