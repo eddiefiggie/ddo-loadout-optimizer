@@ -1799,19 +1799,14 @@
         "affix_carrier_source": "numeric:1b710021e4ca9a91780881d06ef969bbe78470a8d12871654bd287414d3a1fbe"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Arcane Shard",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:31ec8703a712cd115266f0b70c6083058e6b56e729f89cf9a06e4cdf311f6b0d",
-        "affix_carrier_source": "partial:item:passive:f0fa2858e51b74f90051675778647b5f9f858b06431f94cdedf863b5b25359da"
+        "affix_carrier_source": "partial:item:passive:f0fa2858e51b74f90051675778647b5f9f858b06431f94cdedf863b5b25359da",
+        "armor_effect_source": "05a858dfee9d0ce10939f61f3cc27d9d5450c7adab8df0af51643c48960b0a30"
     },
     {
         "affixes": [],
@@ -5250,17 +5245,12 @@
         "affix_carrier_source": "partial:item:passive:f387894f456f693e44e96e7c7246c43a73d2240c3d042e4c6fef78d6e4df9f1b"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Blood-Red Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "dbe0d7f99229acd3717dd421fb18ed084c709ac81a9d4c88e83e430c193b0845"
     },
     {
         "affixes": [
@@ -15188,17 +15178,12 @@
         "armor_effect_source": "b283056b2e2e7991b5a16eaebef15f0e1bb56dfb246b1ad165e3ea63741ef5c9"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Disordered Vision",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "83d9ed0525fc8f299f72dca491d220d4a5f7355c8ea1664baf98a929c66edbec"
     },
     {
         "affixes": [],
@@ -58044,124 +58029,40 @@
         "affix_carrier_source": "numeric:f40fd2719b9b55e4306e556dce0315ed725fdf0554fbb7e53d633bb207bb9284"
     },
     {
-        "affixes": [
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lynnabel's Bug Killer (level 10)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:dc4047a8a1837f957e28f566e9bc5da3d71834a337eb9af9eecc761d45659cce",
-        "affix_carrier_source": "partial:category:item:passive:589ccd66ea20511e92d7ecf4dd6703921d39be7c7db2af277275007389ec77bc"
+        "affix_carrier_source": "partial:category:item:passive:d6e123616445b113f1fd4585ae60912709c34751e0a356352830f1c7bb2c7cbe"
     },
     {
-        "affixes": [
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lynnabel's Bug Killer (level 15)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b05c9ce3f38a84e9266b4c7b1911229bab8dbfa92c08ade909d86989f33bae0b",
-        "affix_carrier_source": "partial:category:item:passive:fcfa7fee0fe5cb3b5872181e0f08ce4dd1b0b3a57ff9e944bea461c841ef48b1"
+        "affix_carrier_source": "partial:category:item:passive:646d4705024a0221b93812029489d6fd795a360f4606e69fc9cfb4fdbf336146"
     },
     {
-        "affixes": [
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lynnabel's Bug Killer (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:80a1a2446967a0c35ad1afde308fc3c5daf8e5c62db3f3630deb39f32a98094b",
-        "affix_carrier_source": "partial:category:item:passive:aef74e6f5f9bd08702b94e48f02da589f2c68bfb08464c32b6c27ddb01168936"
+        "affix_carrier_source": "partial:category:item:passive:9104124a386e4cf36a74d1ff41ade9be20062ec5e6784fadd1ed61baf296a897"
     },
     {
-        "affixes": [
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lynnabel's Bug Killer (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3c121ab91f374bf3a9b6d50cff3d0fe50c7a9a5f5a3b80a635b7bee24b31b8dc",
-        "affix_carrier_source": "partial:category:item:passive:6bf6a9b557d1fa729937c4a168aa490e2faf7733fef36f6f32693b140219c94e"
+        "affix_carrier_source": "partial:category:item:passive:367bddc181f5a5516f3e0e3acabaac8ccffe9819140db1ac1ec50df4e1d6ce10"
     },
     {
         "affixes": [
@@ -58194,34 +58095,13 @@
         "affix_carrier_source": "partial:category:item:passive:89fb86ce278b3610fc2661acf1e5d8ab0a5d29683b522332495023c089c1263c"
     },
     {
-        "affixes": [
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vermin Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lynnabel's Bug Killer (level 5)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b476ba71b0ed94362a295cf654de4b72e0998dd53e0e8fa97220653d7f8dc5f4",
-        "affix_carrier_source": "partial:category:item:passive:febc7345baeada0064480731194b2c634b362e914d8661f01c3f977e1962ba39"
+        "affix_carrier_source": "partial:category:item:passive:e9653981bebf5d05410b06cacd2b6999c98900bdd33296d51ab1c00197f9a90e"
     },
     {
         "affixes": [],

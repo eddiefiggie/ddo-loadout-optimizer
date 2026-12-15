@@ -17519,7 +17519,21 @@
           5
         ]
       ],
-      "category_revision": 670936
+      "category_revision": 670936,
+      "bane_occurrences": {
+        "printed_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "damage_per_occurrence": "3d10",
+        "target": "Vermin",
+        "socket": [
+          6,
+          "Red Augment Slot"
+        ]
+      }
     },
     "Lynnabel's Bug Killer (level 15)": {
       "name": "Lynnabel's Bug Killer (level 15)",
@@ -17543,7 +17557,21 @@
           5
         ]
       ],
-      "category_revision": 670936
+      "category_revision": 670936,
+      "bane_occurrences": {
+        "printed_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "damage_per_occurrence": "4d10",
+        "target": "Vermin",
+        "socket": [
+          6,
+          "Red Augment Slot"
+        ]
+      }
     },
     "Lynnabel's Bug Killer (level 20)": {
       "name": "Lynnabel's Bug Killer (level 20)",
@@ -17567,7 +17595,21 @@
           5
         ]
       ],
-      "category_revision": 670936
+      "category_revision": 670936,
+      "bane_occurrences": {
+        "printed_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "damage_per_occurrence": "4d10",
+        "target": "Vermin",
+        "socket": [
+          6,
+          "Red Augment Slot"
+        ]
+      }
     },
     "Lynnabel's Bug Killer (level 25)": {
       "name": "Lynnabel's Bug Killer (level 25)",
@@ -17591,7 +17633,21 @@
           5
         ]
       ],
-      "category_revision": 670936
+      "category_revision": 670936,
+      "bane_occurrences": {
+        "printed_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "damage_per_occurrence": "5d10",
+        "target": "Vermin",
+        "socket": [
+          6,
+          "Red Augment Slot"
+        ]
+      }
     },
     "Lynnabel's Bug Killer (level 30)": {
       "name": "Lynnabel's Bug Killer (level 30)",
@@ -17639,7 +17695,21 @@
           5
         ]
       ],
-      "category_revision": 670936
+      "category_revision": 670936,
+      "bane_occurrences": {
+        "printed_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "damage_per_occurrence": "2d10",
+        "target": "Vermin",
+        "socket": [
+          6,
+          "Red Augment Slot"
+        ]
+      }
     },
     "Protector's Gloves": {
       "name": "Protector's Gloves",
