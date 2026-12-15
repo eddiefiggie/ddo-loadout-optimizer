@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 650 and owners.keys() == records.keys()
+    assert len(records) == 660 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2547,7 +2547,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     # Build .4 had 2,178 residual placements and 342 restored by this source.
     # Each transfer between them must preserve their combined census.
     assert sum(len(item["affixes"]) for item in raw) + count == 2178 + 342
-    assert count == 1111
+    assert count == 1121
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -4315,6 +4315,16 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Quorforged Docent of Battle", {"required_race": "any"}),
         ("Bluefire Necklace", {"prefix": ['Fire Shield — 3 Charges']}),
         ("Boneshard Flute", {"prefix": ['+2 Enhancement Bonus', 'Perform +8', None, 'Command Undead']}),
+        ("Slave Master's Staff", {"tooltips": {"Elemental Resonance +70": "Universal spell power"}}),
+        ("Blessed Goggles", {"recharge_per_day": 20}),
+        ("Bouquet of Flowers", {"recharge_per_day": 20}),
+        ("Bete Noir", {"recharge_per_day": 20}),
+        ("Bracers of Spiderkind", {"recharge_per_day": 20}),
+        ("Cape of the Roc", {"recharge_per_day": 8}),
+        ("Brilliant Docent of the Dawn", {"caster_level": 7}),
+        ("Bubble Belt", {"caster_level": 7}),
+        ("Cloak of Faith", {"clicky_category": "Other clicky items"}),
+        ("Curative Cloak", {"clicky_category": "Other clicky items"}),
         ("Boneshard Flute", {"positions": [[2,0]]}),
         ("Belt of Braided Beards", {"caster_level": 3}),
         ("Bluefire Necklace", {"recharge_per_day": 1}),

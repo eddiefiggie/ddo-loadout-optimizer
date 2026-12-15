@@ -4724,20 +4724,15 @@
         "affix_carrier_source": "partial:item:passive:ad254e61602b3782efe71844c90102c61f18973e46a7aff1452273f08b6aa184"
     },
     {
-        "affixes": [
-            {
-                "name": "Unholy Blight clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bete Noir",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:The Necropolis, Part 3",
-        "affix_carrier_source": "partial:item:passive:f72813ed3b186e7ec27d0a8a3929c1002755df2de1bb446f8e6a3499a25e2479"
+        "affix_carrier_source": "partial:item:passive:f72813ed3b186e7ec27d0a8a3929c1002755df2de1bb446f8e6a3499a25e2479",
+        "armor_effect_source": "c182aed45a6f3149161d170430f292caef4b4f26cab1e3fd72d94c5149ef2ec7"
     },
     {
         "affixes": [],
@@ -5128,17 +5123,12 @@
         "affix_carrier_source": "numeric:fcbb9054a39f7482bd064904100c027576159d67c2795734aa45c2a24ad24a3f"
     },
     {
-        "affixes": [
-            {
-                "name": "Bless clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Blessed Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:59df253b5faae13db124a544deb577066d9a96b6f406709fe1d5c3b53c9767c4"
+        "url_source": "wiki_receipt_path:59df253b5faae13db124a544deb577066d9a96b6f406709fe1d5c3b53c9767c4",
+        "armor_effect_source": "1bf8925a13df5a45db7f197fe60e5e9c9145d21c162e025bc8dfe2441cf85cd6"
     },
     {
         "affixes": [],
@@ -6033,17 +6023,12 @@
         "affix_carrier_source": "numeric:e17de39d7c433ecc426a6c6fda1dc0360a4fe76e9307ebb4a9117424e60d8784"
     },
     {
-        "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bouquet of Flowers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d69bceaec4819d52fdc6f2e4d7bbea15685083519da81a59c9c692d132430f8f"
+        "url_source": "wiki_receipt_path:d69bceaec4819d52fdc6f2e4d7bbea15685083519da81a59c9c692d132430f8f",
+        "armor_effect_source": "61763a08b5d6323887869140df483f3222157401ee02c4e8a69f7a40f1a08d27"
     },
     {
         "affixes": [],
@@ -6211,18 +6196,13 @@
         "affix_carrier_source": "numeric:1aeef1253e7fe34bfd9ccb51cf09e04d391d7b6127de2bc8a43b2303ddb56edd"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Monster IV clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of Spiderkind",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:447a20e59877d4fa77e4da2928560f265577e8069d835d5ac11bcca0503dc5b1"
+        "url_source": "wiki_socket_path:447a20e59877d4fa77e4da2928560f265577e8069d835d5ac11bcca0503dc5b1",
+        "armor_effect_source": "7f7cc56b7e38ca9a9dcb525af281535ba79d3aaf40f123b54901c759d4efd47c"
     },
     {
         "affixes": [],
@@ -6919,20 +6899,15 @@
         "affix_carrier_source": "numeric:b4424f1e1c8874510ac33a18bea77e74705d799af613d344b7b2c05b47977ed4"
     },
     {
-        "affixes": [
-            {
-                "name": "Aid clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Brilliant Docent of the Dawn",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:545ec6a1f3e894da531fdfca392a17e19f06e2db9f862627426c7a81ab2f1581",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "8fe1e050ab32a885bc7133b51bf9f293b361d05e007885abcb4ebf27a40c179d"
+        "occurrence_source": "8fe1e050ab32a885bc7133b51bf9f293b361d05e007885abcb4ebf27a40c179d",
+        "armor_effect_source": "25b199f5eebc305ae6dcfc19177a042d399de735d9982070985afd307ef430ea"
     },
     {
         "affixes": [],
@@ -7209,19 +7184,14 @@
         "affix_carrier_source": "numeric:66481d1a65be4f705a79619fce3676f1b16719083c778f07e3e22c36f7b092df"
     },
     {
-        "affixes": [
-            {
-                "name": "Water Breathing clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bubble Belt",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:6cc3ffa390d4eaea47dd939bae5416992f19c6f9af8b7856c925542d50a2cb13"
+        "affix_carrier_source": "partial:item:passive:6cc3ffa390d4eaea47dd939bae5416992f19c6f9af8b7856c925542d50a2cb13",
+        "armor_effect_source": "2f4e542827de47de733579840958770a0c9b2f4061c8216f79cd22d6713757f2"
     },
     {
         "affixes": [],
@@ -8296,20 +8266,15 @@
         "affix_carrier_source": "numeric:6931b6fba04ad02bc93a84960f3813570529ab1e1569caa177647220023ad803"
     },
     {
-        "affixes": [
-            {
-                "name": "Roc's Strength clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cape of the Roc",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:c8931118fd0cf9c73d295789be51da577a65c2a7ea5b652019db810bb16bea0b"
+        "affix_carrier_source": "partial:item:passive:c8931118fd0cf9c73d295789be51da577a65c2a7ea5b652019db810bb16bea0b",
+        "armor_effect_source": "7ead7e2cfee6cf3a0171f79e78aab1134e2f1b0b447355322bed95c055586bae"
     },
     {
         "affixes": [
@@ -9802,17 +9767,12 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 3"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Faith clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of Faith",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2c6a433a24bfcd84b42b144fa35e6b50749db967f9a9d93b797552e6a05de7c1"
+        "url_source": "wiki_receipt_path:2c6a433a24bfcd84b42b144fa35e6b50749db967f9a9d93b797552e6a05de7c1",
+        "armor_effect_source": "7056ddf481d16cc29303a6ced8912b496be5625222cd4ceedac721590409d34d"
     },
     {
         "affixes": [],
@@ -12471,17 +12431,12 @@
         "affix_carrier_source": "numeric:683f7be732ccbb09b5f69ef81659f64adc8a849e08451fc40052e94da108718c"
     },
     {
-        "affixes": [
-            {
-                "name": "Cure Light Wounds clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Curative Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e475125de622e02f7b65f67febb964ebb5610533ff474035b5d50dac16869a8b"
+        "url_source": "wiki_receipt_path:e475125de622e02f7b65f67febb964ebb5610533ff474035b5d50dac16869a8b",
+        "armor_effect_source": "af6e4167957fa618d7cd4f620f828ca19eef778de3cb82afe66f0a09cf73658e"
     },
     {
         "affixes": [],
@@ -74968,13 +74923,7 @@
         "affix_carrier_source": "partial:lines:5da5c832a3578a9513af924b35657ccb8ef8d25f9366acaea701cf4c1f63b3a6"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Resonance",
-                "type": "Equipment",
-                "value": "70"
-            }
-        ],
+        "affixes": [],
         "name": "Slave Master's Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74982,7 +74931,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7",
         "slavers_set_source": "365662ff00c95ae8d27cf25cce0de14dc6a2da59d90141a6af06865ad7a0d9ac",
-        "affix_carrier_source": "partial:lines:7316204613a01d7097f83017cb423937e2f1da82411551c8676ae7aefb2c3b57"
+        "affix_carrier_source": "partial:lines:7316204613a01d7097f83017cb423937e2f1da82411551c8676ae7aefb2c3b57",
+        "armor_effect_source": "283453669c865d16bb906c5dba2155f177954afeabd9a93d232215784fba48e4"
     },
     {
         "affixes": [],
