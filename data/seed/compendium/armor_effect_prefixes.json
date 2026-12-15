@@ -6032,12 +6032,20 @@
         [
           1,
           0
+        ],
+        [
+          4,
+          1
         ]
       ],
       "tooltips": {
         "Improved Quelling Strikes": "On a vorpal melee attack, the enemy is Quelled for 6 seconds and cannot cast divine spells. 50% chance to prevent all spellcasting for 3 seconds. Cooldown 12 seconds.",
         "Unholy Blight": "Caster level 7, three charges, three recharged daily."
-      }
+      },
+      "activation": "Activated Unholy Blight clicky",
+      "caster_level": 7,
+      "charges": 3,
+      "recharge_per_day": 3
     },
     "Lamplighter": {
       "name": "Lamplighter",
@@ -9247,6 +9255,10 @@
         [
           6,
           0
+        ],
+        [
+          8,
+          1
         ]
       ],
       "tooltips": {
@@ -9259,8 +9271,14 @@
         "Power of the Silver Flame +122",
         "Holy 5",
         "Hallowed +11",
-        "Sacred +11"
-      ]
+        "Sacred +11",
+        "Orange Augment Slot",
+        "Searing Light — 3 Charges (Recharged/Day:3)"
+      ],
+      "activation": "Activated Searing Light clicky",
+      "caster_level": 5,
+      "charges": 3,
+      "recharge_per_day": 3
     },
     "Glory's Guard": {
       "name": "Glory's Guard",
@@ -20194,6 +20212,193 @@
       ],
       "discount_sp": 4,
       "definition_revision": 682740
+    },
+    "Emerald of the Twelve": {
+      "name": "Emerald of the Twelve",
+      "url": "/page/Item:Emerald_of_the_Twelve",
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 629781,
+      "prefix": [
+        "Panacea"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Panacea clicky",
+      "caster_level": 9,
+      "charges": 1
+    },
+    "Epic Helm of Frost": {
+      "name": "Epic Helm of Frost",
+      "url": "/page/Item:Epic_Helm_of_Frost",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 630157,
+      "prefix": [
+        "Polar Ray — 5 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Polar Ray clicky",
+      "caster_level": 20,
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Epic Illusionist's Garb": {
+      "name": "Epic Illusionist's Garb",
+      "url": "/page/Item:Epic_Illusionist%27s_Garb",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 689633,
+      "prefix": [
+        "Prismatic Spray — 5 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Prismatic Spray clicky",
+      "caster_level": 10,
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Epic Hellfire Crossbow": {
+      "name": "Epic Hellfire Crossbow",
+      "url": "/page/Item:Epic_Hellfire_Crossbow",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "revision": 668708,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Flamebitten",
+        "Flaming Blast 4",
+        "Incineration",
+        "Feat: Precise Shot",
+        "Scorching Ray — 3 Charges"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "activation": "Activated Scorching Ray clicky",
+      "caster_level": 20,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Epic Mask of Tragedy": {
+      "name": "Epic Mask of Tragedy",
+      "url": "/page/Item:Epic_Mask_of_Tragedy",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 630221,
+      "prefix": [
+        "Crushing Despair — 5 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Crushing Despair clicky",
+      "caster_level": 20,
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Epic Ornamented Dagger (level 20)": {
+      "name": "Epic Ornamented Dagger (level 20)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_20)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 718922,
+      "prefix": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Concentration +17",
+        "Potency +73",
+        "Spell Lore +8",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "activation": "Activated Lesser Maximize clicky",
+      "caster_level": 12,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Epic Ornamented Dagger (level 24)": {
+      "name": "Epic Ornamented Dagger (level 24)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_24)",
+      "ml": 24,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 718927,
+      "prefix": [
+        "Spellcasting Implement +24",
+        "+7 Enhancement Bonus",
+        "Concentration +18",
+        "Potency +84",
+        "Spell Lore +10",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "activation": "Activated Lesser Maximize clicky",
+      "caster_level": 12,
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Epic Ornamented Dagger (level 28)": {
+      "name": "Epic Ornamented Dagger (level 28)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_28)",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 716980,
+      "prefix": [
+        "Spellcasting Implement +28",
+        "+12 Enhancement Bonus",
+        "Concentration +19",
+        "Potency +95",
+        "Spell Lore +11",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "activation": "Activated Lesser Maximize clicky",
+      "caster_level": 12,
+      "charges": 3,
+      "recharge_per_day": 3
     }
   }
 }

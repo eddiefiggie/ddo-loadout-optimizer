@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 690 and owners.keys() == records.keys()
+    assert len(records) == 698 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2556,7 +2556,29 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert grants[1:5] == [bane] * 4 and grants.count(bane) == 4
         restored_banes += grants.count(bane)
     assert sum(len(item["affixes"]) for item in raw) + count + restored_banes == 2178 + 342
-    assert count == 1153
+    assert count == 1163
+    for level, revision in ((20, 718922), (24, 718927), (28, 716980)):
+        name = f"Epic Ornamented Dagger (level {level})"
+        receipt = records[name]
+        assert (receipt["ml"], receipt["revision"], receipt["positions"]) == (level, revision, [[5, 0]])
+        assert receipt["prefix"][5] == "Lesser Maximize — 3 Charges"
+        assert tuple(receipt[key] for key in ("caster_level", "charges", "recharge_per_day")) == (12, 3, 3)
+        assert effects.restore(owners[name], receipt, meta[name]) == [
+            dict(name="Lesser Maximize clicky", type="Bool", value=1),
+        ]
+        with TestCase().assertRaises(ValueError):
+            effects.restore(owners[name], dict(receipt, caster_level=13), meta[name])
+    name = "Epic Pillar of Light"
+    receipt = records[name]
+    assert receipt["positions"] == [[6, 0], [8, 1]]
+    assert receipt["prefix"][7:9] == ["Orange Augment Slot", "Searing Light — 3 Charges (Recharged/Day:3)"]
+    assert tuple(receipt[key] for key in ("caster_level", "charges", "recharge_per_day")) == (5, 3, 3)
+    assert effects.restore(owners[name], receipt, meta[name]) == [
+        dict(name="Turn Undead", type="Enhancement", value="11"),
+        dict(name="Searing Light clicky", type="Bool", value=1),
+    ]
+    with TestCase().assertRaises(ValueError):
+        effects.restore(owners[name], dict(receipt, recharge_per_day=1), meta[name])
     for label in ("Improved False Life", "Negative Energy Absorption +20%", "DR 5/Good or Lawful"):
         with TestCase().assertRaises(ValueError):
             effects.printed_grants(label)
@@ -3574,7 +3596,13 @@ def test_morningstar_smiting_threshold_and_unproven_clicky():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
     owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
-    assert owners["Epic Morningstar of the Heretic"]["affixes"] == [dict(name="Unholy Blight clicky", type="Bool", value=1)]
+    name = "Epic Morningstar of the Heretic"
+    row = effects.armor_effect_hosts()[name]
+    assert owners[name]["affixes"] == [] and row["positions"] == [[1, 0], [4, 1]]
+    assert effects.restore(owners[name], row, HM.load()["records"][name]) == [
+        dict(name="Improved Quelling Strikes", type="Bool", value=1),
+        dict(name="Unholy Blight clicky", type="Bool", value=1),
+    ]
     name = "Legendary Suncrusher"
     row = effects.armor_effect_hosts()[name]
     with TestCase().assertRaises(ValueError):
@@ -4348,6 +4376,12 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Draconic Necklace", {"charges": 2}),
         ("Elocator's Habiliment", {"recharge_per_day": 5}),
         ("Elocator's Habiliment", {"activation": "Passive Displacement"}),
+        ("Emerald of the Twelve", {"caster_level": 99}),
+        ("Epic Helm of Frost", {"caster_level": 99}),
+        ("Epic Illusionist's Garb", {"caster_level": 99}),
+        ("Epic Hellfire Crossbow", {"caster_level": 99}),
+        ("Epic Mask of Tragedy", {"caster_level": 99}),
+        ("Epic Morningstar of the Heretic", {"caster_level": 99}),
         ("Curative Cloak", {"clicky_category": "Other clicky items"}),
         ("Boneshard Flute", {"positions": [[2,0]]}),
         ("Belt of Braided Beards", {"caster_level": 3}),
