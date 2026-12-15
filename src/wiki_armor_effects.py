@@ -192,6 +192,12 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Boneshard Flute": {"Command Undead — 3 Charges": ("Command Undead clicky", "Bool", 1)},
+    "Bluefire Necklace": {"Fire Shield (fire version) — 3 Charges": ("Fire Shield (fire version) clicky", "Bool", 1)},
+    "Belt of Braided Beards": {"Teleport — 3 Charges (Recharged/Day:3)": ("Teleport clicky", "Bool", 1)},
+    "Purple Chiton Pouch": {"Power in Pact +1": ("Power in Pact", "Enhancement", "1")},
+    "Page Regalia: Exiled Tactica": {"Undying +270": ("Undying", "Enhancement", "270")},
+    "Official Risia Ice Games Ice Skates": {"Tropical Winter Wonderland": ("Tropical Winter Wonderland", "Bool", 1)},
     "Bold Trinket": {"Damage Bonus +1": ("Deadly", "Competence", "1")},
     "Brass Beaver": {
         "Repair Moderate Damage": ("Repair Moderate Damage clicky", "Bool", 1),
@@ -594,6 +600,7 @@ SCOPED_ITEM_GRANTS = {
         "Sneak Attack Bonus +4": ("Deception", "Sneak Attack", "4"),
     },
     "Purple Dragon Armor": {
+        "Fortification +100%": ("Fortification", "Enhancement", "100"),
         "DR 5/-": ("DR", "-", "5"),
     },
     "Purging the Pantheon": {
