@@ -18636,17 +18636,12 @@
         "upgrade_host_source": "bf3488ec13f4985ff0b441e2514d9828aeab7f9114fce8844a924ecb1fbcf82f"
     },
     {
-        "affixes": [
-            {
-                "name": "Panacea clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Emerald of the Twelve",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aeec2bc3e818ca3e5ff7ffe410d7407aeedb3a50d823314682a14706a425fe89"
+        "url_source": "wiki_receipt_path:aeec2bc3e818ca3e5ff7ffe410d7407aeedb3a50d823314682a14706a425fe89",
+        "armor_effect_source": "2e572ddedc50583d7564f89888a1b535d4c4ba5bb37a3e18e7240bd715667b83"
     },
     {
         "affixes": [],
@@ -21585,19 +21580,14 @@
         "affix_carrier_source": "numeric:5d0600f16833cde8e999ffd64cb8ed76cf34bfaf8b59c9f9488b1ab054f448d1"
     },
     {
-        "affixes": [
-            {
-                "name": "Scorching Ray clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Hellfire Crossbow",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:dfd22ca29de3bc6f1a6d83c3ad4dbc2730e2fb4e313658c866506ccd2067573a"
+        "affix_carrier_source": "partial:item:passive:dfd22ca29de3bc6f1a6d83c3ad4dbc2730e2fb4e313658c866506ccd2067573a",
+        "armor_effect_source": "5cc375d4e22873a68e918661b79cd373f2046191fd0c536173cabd7807587751"
     },
     {
         "affixes": [],
@@ -21609,20 +21599,15 @@
         "affix_carrier_source": "numeric:5cd318c9d3e1c6cdd672cd95a888200637113f6dc233fd99c4d9e647f116a8c7"
     },
     {
-        "affixes": [
-            {
-                "name": "Polar Ray clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Helm of Frost",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:911e179164293969af0191ab35346c209d3c58c1b92cd40e76d5a227473f75a1"
+        "affix_carrier_source": "partial:item:activated:911e179164293969af0191ab35346c209d3c58c1b92cd40e76d5a227473f75a1",
+        "armor_effect_source": "17f6da0c256b05378df29146fbe4a2f6e054b83868410019c08b2966722c3c85"
     },
     {
         "affixes": [],
@@ -21764,19 +21749,14 @@
         "affix_carrier_source": "numeric:5d441ccf65e325f168f21d8078e1617c185044a1da8f9af5211aed2135ca35b6"
     },
     {
-        "affixes": [
-            {
-                "name": "Prismatic Spray clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Illusionist's Garb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bfef64a881a3607d4c144bdaf28cafe4be946639b3f7c14dcff9c2b388cb542d",
-        "affix_carrier_source": "partial:item:activated:fe8ba458c57ce6d45825c9fa4ff1876670081cb69adaab4c72acc29c316cb4d2"
+        "affix_carrier_source": "partial:item:activated:fe8ba458c57ce6d45825c9fa4ff1876670081cb69adaab4c72acc29c316cb4d2",
+        "armor_effect_source": "d996161696929312eada05b448b2bb84e57bbe2b0173b397a3f47dd1e648f782"
     },
     {
         "affixes": [
@@ -22141,18 +22121,13 @@
         "affix_carrier_source": "numeric:252bf2a8d60d609975d302951fc4548ea7424d2003ce75450fd713d6992f6558"
     },
     {
-        "affixes": [
-            {
-                "name": "Crushing Despair clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Mask of Tragedy",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c54cba89b83ee24b17a95f7e2f4be1bfff4945d2bfde4ce6740e4a2fb2176497",
-        "affix_carrier_source": "partial:item:activated:8e0ffd7b24beb97fbd6c4bdca55bc2c4d3752adb3cbb392eed9bf8e012ae626c"
+        "affix_carrier_source": "partial:item:activated:8e0ffd7b24beb97fbd6c4bdca55bc2c4d3752adb3cbb392eed9bf8e012ae626c",
+        "armor_effect_source": "a9116316630c1ca56a2d9992b0bd51cef31825e3ae2c39d9d92d7a98cbf59bcd"
     },
     {
         "affixes": [],
@@ -22267,13 +22242,7 @@
         "affix_carrier_source": "numeric:700a5230048f72656999a84c2757d607ec12ec7c48e41172ea6639265488e062"
     },
     {
-        "affixes": [
-            {
-                "name": "Unholy Blight clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Morningstar of the Heretic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -22281,7 +22250,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:6c09c990336d11fdff8b1abbbfe8bdfcf79b48af314a765aeb3208535f32555d",
-        "armor_effect_source": "cd3250bc8caf8219a9e05301aabaf10598809e2c2bdcdac06b5d1f3f1ec916e6"
+        "armor_effect_source": "34be1201970dfd53369d4658ae33542bc8af20523a6b627e3ade55b7916b6e55"
     },
     {
         "affixes": [],
@@ -22479,49 +22448,34 @@
         "affix_carrier_source": "partial:item:passive:970765d7669199fc9262b87f8d4c8a3b868786b009865852588dce2f2bde0d62"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ornamented Dagger (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:69959ed049e5439bb96e9cacde0323573c6583ecc9810b71ece807ccbe09f941",
-        "affix_carrier_source": "partial:lines:7ed11b8664adf6afbeefb03f34f0fa5f2bbfbd07e06f62cd5a4eb2a77f7ab9b2"
+        "affix_carrier_source": "partial:lines:7ed11b8664adf6afbeefb03f34f0fa5f2bbfbd07e06f62cd5a4eb2a77f7ab9b2",
+        "armor_effect_source": "4ac38a1a90e167fe72d4f28061c1ae475cd7820d988781802451661e17861be8"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ornamented Dagger (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:220c4171a5a83c3431cc2d5475a38b67f698c795cdc671889e1824593458a457",
-        "affix_carrier_source": "partial:lines:6bfb6961a59f9260e000edf956b6557205ea4d9f1b4f60dda7f356d15b345ec1"
+        "affix_carrier_source": "partial:lines:6bfb6961a59f9260e000edf956b6557205ea4d9f1b4f60dda7f356d15b345ec1",
+        "armor_effect_source": "b6fb8168e07b6ff149e192eacdc23a722e390510b2375d69f98eeb6c7f150cb3"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ornamented Dagger (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7d4d9b641466e0d4ddbf7c280c880fc4bb4731ed7c208d23e01e82479cd1eb82",
-        "affix_carrier_source": "partial:lines:859e88c421eb5640688f8572c55972a1b9a991a01dd077d8b308c6866a939299"
+        "affix_carrier_source": "partial:lines:859e88c421eb5640688f8572c55972a1b9a991a01dd077d8b308c6866a939299",
+        "armor_effect_source": "a242f3a834ac853910c4d9b70566c9ab28ad73d1d5cd9f1bd793f2b55b349668"
     },
     {
         "affixes": [],
@@ -22626,13 +22580,7 @@
         "affix_carrier_source": "numeric:baa2732612622adc7b3f40e10bbeae5825d20547b73870ba15bebaf0e1ad8277"
     },
     {
-        "affixes": [
-            {
-                "name": "Searing Light clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Pillar of Light",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -22640,7 +22588,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:lines:ec1f7ab1925ffb3a1d73aa178144ce17609ec21ab750e701426f7e7122965c61",
-        "armor_effect_source": "dfcd6339e4dc929e5e557a74d01ba1371674de9d512fb2f1e31817b490fb041a"
+        "armor_effect_source": "1607320c7199640f5e79edbc6b1156131630de0b30bd2908c4788ae18c2e743e"
     },
     {
         "affixes": [],
