@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Hammer of Life": {"Restoration — 1 Charges": ("Restoration clicky", "Bool", 1)},
+    "Hellfire Crossbow": {"Scorching Ray — 3 Charges": ("Scorching Ray clicky", "Bool", 1)},
+    "Helm of Frost": {"Frost Lance — 3 Charges": ("Frost Lance clicky", "Bool", 1)},
+    "Illusionist's Garb": {"Hypnotic Pattern — 5 Charges": ("Hypnotic Pattern clicky", "Bool", 1)},
     "Epic Stinkpelt's Hide": {"Cloudkill — 2 Charges": ("Cloudkill clicky", "Bool", 1)},
     "Epic Wolf Whistle": {"Summon Epic Thaarak Hound — 1 Charges": ("Summon Epic Thaarak Hound clicky", "Bool", 1)},
     "Epic Wooden Prayer Beads": {"Protection from Elements, Mass — 3 Charges (Recharged/Day:3)": ("Protection from Elements, Mass clicky", "Bool", 1)},

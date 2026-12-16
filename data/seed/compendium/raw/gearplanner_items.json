@@ -32331,19 +32331,14 @@
         "affix_carrier_source": "partial:lines:af723a2f6ffca4fbc286277d5c59a716dd6f1d7ecc91381aaa60f470aabad10b"
     },
     {
-        "affixes": [
-            {
-                "name": "Restoration clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hammer of Life",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:item:passive:c5cf70e231a118595ef0ef64d5ffcb7c420d92f49e5461a2fa86021600b13a24"
+        "affix_carrier_source": "partial:category:item:passive:c5cf70e231a118595ef0ef64d5ffcb7c420d92f49e5461a2fa86021600b13a24",
+        "armor_effect_source": "61e80955bca5ed513473bda3a77b03c9f7c2fd96162ff2c2eff30d1311d170ab"
     },
     {
         "affixes": [],
@@ -32912,20 +32907,15 @@
         "affix_carrier_source": "numeric:61f8c74168960ef4ce40ea7a7fffcd827f230329ccd994e3591dd6f828089171"
     },
     {
-        "affixes": [
-            {
-                "name": "Scorching Ray clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hellfire Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:7f4aa87b9ab64d83fe542d317f7a01a15ede0836c5bac3c6ac73bb47603b760d"
+        "affix_carrier_source": "partial:item:passive:7f4aa87b9ab64d83fe542d317f7a01a15ede0836c5bac3c6ac73bb47603b760d",
+        "armor_effect_source": "83ad82712557ad0192d33321f8652ba552f01e13d8d64a440d73f82634df2de2"
     },
     {
         "affixes": [],
@@ -32994,20 +32984,15 @@
         "affix_carrier_source": "numeric:19d91d5edd82491cef3c44b839df84d53f172b9780815e82b29acb0c0fd4cfe0"
     },
     {
-        "affixes": [
-            {
-                "name": "Frost Lance clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Helm of Frost",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:d552f369a85c67a0dcf08920a7a012dcd780382af67f09c85040ab33dc99d72e"
+        "affix_carrier_source": "partial:item:activated:d552f369a85c67a0dcf08920a7a012dcd780382af67f09c85040ab33dc99d72e",
+        "armor_effect_source": "f175efd97aa42e98b2567a0d4b1d0fbf83da039011c7fe45e230ecb8bf4829c0"
     },
     {
         "affixes": [],
@@ -33967,19 +33952,14 @@
         "url_source": "wiki_receipt_path:c075a02ca3aee0d23d655b55950b738427c66e77b6cef3975f74edef6acfea07"
     },
     {
-        "affixes": [
-            {
-                "name": "Hypnotic Pattern clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Illusionist's Garb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ec44114e002338b9a08d6f5ee98b564636a1afbdc8363984d94cc4744263c6ff",
-        "affix_carrier_source": "partial:category:item:passive:00ace1e2cb85ce953990bca7e05e96239b1737ca90b65c06fb4a73c35b4ad895"
+        "affix_carrier_source": "partial:category:item:passive:00ace1e2cb85ce953990bca7e05e96239b1737ca90b65c06fb4a73c35b4ad895",
+        "armor_effect_source": "91ba504686b998e53ed6789228187c6c8d90d20c844b2e3b9aba862a2c133801"
     },
     {
         "affixes": [],
