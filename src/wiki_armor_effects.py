@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Jungle Cloak": {"Regrowth — 1 Charges (Recharged/Day:1)": ("Regrowth clicky", "Bool", 1)},
+    "Legendary Big Top": {"Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)": ("Otto's Irresistible Dance clicky", "Bool", 1)},
+    "Legendary Darkstorm Helm": {"Call Lightning Storm — 3 Charges (Recharged/Day:3)": ("Call Lightning Storm clicky", "Bool", 1)},
+    "Legendary Diabolist's Docent": {"Summon Monster IX — 3 Charges (Recharged/Day:3)": ("Summon Monster IX clicky", "Bool", 1)},
     "Hammer of Life": {"Restoration — 1 Charges": ("Restoration clicky", "Bool", 1)},
     "Hellfire Crossbow": {"Scorching Ray — 3 Charges": ("Scorching Ray clicky", "Bool", 1)},
     "Helm of Frost": {"Frost Lance — 3 Charges": ("Frost Lance clicky", "Bool", 1)},
