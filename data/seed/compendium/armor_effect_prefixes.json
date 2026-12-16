@@ -20493,6 +20493,122 @@
       "activation": "Activated Feather Fall clicky",
       "clicky_category": "Feather Fall clicky items",
       "charges": 3
+    },
+    "Epic Stinkpelt's Hide": {
+      "name": "Epic Stinkpelt's Hide",
+      "url": "/page/Item:Epic_Stinkpelt%27s_Hide",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 630478,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Cloudkill — 2 Charges",
+        "Constitution +9",
+        "Proof Against Poison +8",
+        "Poison Resistance +36",
+        "Reflex Save +9"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "activation": "Activated Cloudkill clicky",
+      "clicky_category": "Cloudkill clicky items",
+      "charges": 2
+    },
+    "Epic Wolf Whistle": {
+      "name": "Epic Wolf Whistle",
+      "url": "/page/Item:Epic_Wolf_Whistle",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 630596,
+      "prefix": [
+        "Summon Epic Thaarak Hound — 1 Charges",
+        "Heightened Awareness 4",
+        "Listen +17",
+        "Reflex Save +9",
+        "Proof Against Disease +8"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Summon Epic Thaarak Hound clicky",
+      "clicky_category": "Summon Epic Thaarak Hound clicky items",
+      "charges": 1
+    },
+    "Epic Wooden Prayer Beads": {
+      "name": "Epic Wooden Prayer Beads",
+      "url": "/page/Item:Epic_Wooden_Prayer_Beads",
+      "ml": 23,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 630597,
+      "prefix": [
+        "Protection from Elements, Mass — 3 Charges (Recharged/Day:3)",
+        "Competence Healing Amplification +43",
+        "Wizardry +220",
+        "Physical Sheltering +27"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Protection from Elements, Mass clicky",
+      "clicky_category": "Protection from Elements, Mass clicky items",
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Eyes of Charming": {
+      "name": "Eyes of Charming",
+      "url": "/page/Item:Eyes_of_Charming",
+      "ml": 5,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 630696,
+      "prefix": [
+        "Charm Person — 3 Charges"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Charm Person clicky",
+      "clicky_category": "Charm Person clicky items",
+      "charges": 3
+    },
+    "Flamedagger": {
+      "name": "Flamedagger",
+      "url": "/page/Item:Flamedagger",
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671107,
+      "prefix": [
+        "+1 Enhancement Bonus",
+        "Flaming",
+        "Burning Hands — 3 Charges (Recharged/Day:1)"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "activation": "Activated Burning Hands clicky",
+      "clicky_category": "Burning Hands clicky items",
+      "charges": 3,
+      "recharge_per_day": 1
     }
   }
 }

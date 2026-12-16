@@ -24054,11 +24054,6 @@
     {
         "affixes": [
             {
-                "name": "Cloudkill clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -24068,7 +24063,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:60cd4185889bd78ab349aa59f0833b8bf5fc9e0a728915b3076e8abf2ba59ab0"
+        "affix_carrier_source": "partial:category:item:passive:60cd4185889bd78ab349aa59f0833b8bf5fc9e0a728915b3076e8abf2ba59ab0",
+        "armor_effect_source": "a4e9cdd6e7f1fd9581c2b25d012bd8de8889dabbf63536584444dbfb2d6696f4"
     },
     {
         "affixes": [],
@@ -24907,34 +24903,24 @@
         "affix_carrier_source": "numeric:840fda4ccc9e30bf868cda686a3f7d817055414a20695d2575463a2d8e8419e7"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Epic Thaarak Hound clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Wolf Whistle",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:3578b3b26101b9a407a279e5a957fb6ccf56b1eb1477e909dda3498f46027286"
+        "affix_carrier_source": "partial:item:activated:3578b3b26101b9a407a279e5a957fb6ccf56b1eb1477e909dda3498f46027286",
+        "armor_effect_source": "f4ee10a8e31d1aeef61d6fff8ddeeed403ada63aab1a04e04f9a58c29890fc25"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Elements, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Wooden Prayer Beads",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fe13e5cea7ac6b27cc641a098907ecd1236adb625c9d2ae039bb84ae2b664dc2",
-        "affix_carrier_source": "partial:item:activated:1316a1ebfc6a487f72425fb5eef21f628349d5fe37e140f1bf42a0d572724a67"
+        "affix_carrier_source": "partial:item:activated:1316a1ebfc6a487f72425fb5eef21f628349d5fe37e140f1bf42a0d572724a67",
+        "armor_effect_source": "5c0fd77a0fdf58d8fde1be3b7a80ea0692edb20249491a964a0374b3fae65d8c"
     },
     {
         "affixes": [],
@@ -25554,17 +25540,12 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Charm Person clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Eyes of Charming",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8699fdcefb670d98ff69d120120f74aad14913296751717d0a334d014ebeb9a5"
+        "url_source": "wiki_receipt_path:8699fdcefb670d98ff69d120120f74aad14913296751717d0a334d014ebeb9a5",
+        "armor_effect_source": "51e19cdf9766e50fe8b6b2710d4588720c65599c715f7129ff884489562828c6"
     },
     {
         "affixes": [],
@@ -27190,18 +27171,13 @@
         "affix_carrier_source": "lore:a8a78e5edd8a4db1a52aefd782cd86847b0aaa550d370cb44dbc61f41df099e9"
     },
     {
-        "affixes": [
-            {
-                "name": "Burning Hands clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flamedagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7721f012a5ce721e8bb5404f5eea7386b5d74e829cb06ded42be82315cdc3c13",
-        "affix_carrier_source": "partial:category:item:passive:3cbb4f7805cd30672e669c0082262aa0682f4f2c648015bf1555f166bb64ebd3"
+        "affix_carrier_source": "partial:category:item:passive:3cbb4f7805cd30672e669c0082262aa0682f4f2c648015bf1555f166bb64ebd3",
+        "armor_effect_source": "17368c7b961308d4c21e69db69275e5755b55cf7a2b053005a08503f69a709e6"
     },
     {
         "affixes": [],
