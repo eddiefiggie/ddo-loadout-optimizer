@@ -41904,19 +41904,14 @@
         "affix_carrier_source": "numeric:ab2bf82cb4cf9f04714107f3e03074712adb83e475ee5930ef19be110784de24"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Monster IX clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Diabolist's Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:9b89c0c4d877883695bf7a090d9e9d3551b43b5abd862ac6c3c96516a0719b45"
+        "affix_carrier_source": "partial:item:activated:9b89c0c4d877883695bf7a090d9e9d3551b43b5abd862ac6c3c96516a0719b45",
+        "armor_effect_source": "464f2b62b1a43aea23675aba1a1a9ef9a9dd08d59dc72228eb0270460f5d421f"
     },
     {
         "affixes": [
@@ -42314,18 +42309,13 @@
         "affix_carrier_source": "numeric:f13a6f3bb8287c49224e1c9213397e320c70165409a1b68fa83ef02f643d5ec2"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Efficacy clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Dragon's Eye",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:24bdbcd341eb7f4dba6ff7bcf7e2d4b6ff7ad205379e1b1777d694e3fa0a4caa"
+        "affix_carrier_source": "partial:item:activated:24bdbcd341eb7f4dba6ff7bcf7e2d4b6ff7ad205379e1b1777d694e3fa0a4caa",
+        "armor_effect_source": "6d1123d6e22f4d95f3baa40307950722ca7eae2aafde52d55a5dd257a403de94"
     },
     {
         "affixes": [],
@@ -47068,19 +47058,14 @@
         "affix_carrier_source": "numeric:8012759246103f67808e7456eeb2b5f429b903d8578a9ef918a0f152e6823222"
     },
     {
-        "affixes": [
-            {
-                "name": "Polar Ray clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Helm of Frost",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:3d4eceac5eb115f1be194a0e89994f7005ff61542064b5d800d50d03597e35e6"
+        "affix_carrier_source": "partial:item:activated:3d4eceac5eb115f1be194a0e89994f7005ff61542064b5d800d50d03597e35e6",
+        "armor_effect_source": "f86bbcdbbde6f2b51b57732ca61517277cb845ec502c902a17d91cb88d0a9c1a"
     },
     {
         "affixes": [],
@@ -47399,19 +47384,14 @@
         "affix_carrier_source": "numeric:2f4b3e3f76a27ec9a92d83ec745bae7d12852780f433da9e16c3120766a93e26"
     },
     {
-        "affixes": [
-            {
-                "name": "Prismatic Spray clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Illusionist's Garb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b2c9a2e54472ada3f437fa6091e9dcae895d1634790ddf9cbdfe4f11e63f06b9",
-        "affix_carrier_source": "partial:item:activated:cff7e0a6e3fe1486d11b11649bcd33452dc0bd02c98e36e06ec701d33592ac2d"
+        "affix_carrier_source": "partial:item:activated:cff7e0a6e3fe1486d11b11649bcd33452dc0bd02c98e36e06ec701d33592ac2d",
+        "armor_effect_source": "056df10513735ba559aed56c62ac82fa0482a4ad9d2a3e02ba8d5d46fe9026d0"
     },
     {
         "affixes": [

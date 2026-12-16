@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Legendary Helm of Frost": {"Polar Ray — 5 Charges (Recharged/Day:5)": ("Polar Ray clicky", "Bool", 1)},
+    "Legendary Illusionist's Garb": {"Prismatic Spray — 5 Charges (Recharged/Day:5)": ("Prismatic Spray clicky", "Bool", 1)},
+    "Legendary Diabolist's Robe": {"Summon Monster IX — 5 Charges (Recharged/Day:5)": ("Summon Monster IX clicky", "Bool", 1)},
+    "Legendary Dragon's Eye": {"Greater Efficacy — 5 Charges (Recharged/Day:5)": ("Greater Efficacy clicky", "Bool", 1)},
     "Jungle Cloak": {"Regrowth — 1 Charges (Recharged/Day:1)": ("Regrowth clicky", "Bool", 1)},
     "Legendary Big Top": {"Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)": ("Otto's Irresistible Dance clicky", "Bool", 1)},
     "Legendary Darkstorm Helm": {"Call Lightning Storm — 3 Charges (Recharged/Day:3)": ("Call Lightning Storm clicky", "Bool", 1)},
