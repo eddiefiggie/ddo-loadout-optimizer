@@ -23287,19 +23287,14 @@
         "affix_carrier_source": "numeric:7446e88075c9c2c365635887e72a5136c5fe20fc7d924b94cd9254c5b2a53f77"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Sapphire Studded Buckles",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9540ddf0910ef6af8ee70e06d64c7473f8cff76ad70d1597b40ad0245a01ea88",
-        "affix_carrier_source": "partial:item:activated:f17c18b3a67c53e30879fc434d78dcf1a83d92fafadf23322d9f1291ed0a01d1"
+        "affix_carrier_source": "partial:item:activated:f17c18b3a67c53e30879fc434d78dcf1a83d92fafadf23322d9f1291ed0a01d1",
+        "armor_effect_source": "0e360ef18e9f4c938117f27a84677fa05e818177d7eb5232f465234d779ced89"
     },
     {
         "affixes": [],
@@ -23595,18 +23590,13 @@
         "affix_carrier_source": "numeric:ed188800504907e1f6fea72a16a2ce5450563f3d2ffb17a174435e0c50824298"
     },
     {
-        "affixes": [
-            {
-                "name": "Suggestion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Shimmering Pendant",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:be833b229aafdb3ff75c6efb235521014b644562ede9d6eb5103321e365c27a9",
-        "affix_carrier_source": "partial:item:activated:b4ef6f3dbb3c3db6ba1ed144ad44a4099855d8ba1c8e92c48595f56243101cda"
+        "affix_carrier_source": "partial:item:activated:b4ef6f3dbb3c3db6ba1ed144ad44a4099855d8ba1c8e92c48595f56243101cda",
+        "armor_effect_source": "f169ad327cd62d27560f3c089943304db2bf90237848b36ec45cdf8ec4fca697"
     },
     {
         "affixes": [],
@@ -23741,20 +23731,15 @@
         "affix_carrier_source": "partial:category:lines:5fc26eb8521074d6577ef32a6da71a667623cc29c6bfd81bbea2706cc7f61cf2"
     },
     {
-        "affixes": [
-            {
-                "name": "Restoration clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Silver Flame Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ecb1159f6bbc4ef327b6f198e4b1e55820c646cc09a4e7d10ff8a55374fa032f",
-        "affix_carrier_source": "partial:item:activated:ca1d6c51a54a19d416e6815e2dc34a438c3f948f08443cd9563394a9c6fd7f9a"
+        "affix_carrier_source": "partial:item:activated:ca1d6c51a54a19d416e6815e2dc34a438c3f948f08443cd9563394a9c6fd7f9a",
+        "armor_effect_source": "4b821a3d156e2f02f6af2c3ae6875790d86ed2e884be82b03a9f3a360d7f7cde"
     },
     {
         "affixes": [],
@@ -24697,19 +24682,14 @@
         "affix_carrier_source": "numeric:936fc6400158ff4114814b190dd448a48a159a5e770d95e54dabb558b1978e46"
     },
     {
-        "affixes": [
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Token of the Proven",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:4dd0865cb6b2305a32ffda9603e53e49eab33f5a054da0d13b00931f39c9fd52"
+        "affix_carrier_source": "partial:item:activated:4dd0865cb6b2305a32ffda9603e53e49eab33f5a054da0d13b00931f39c9fd52",
+        "armor_effect_source": "e62ab87b628713127e363f2f2e93c216abe28d98ed61f10b2e799663c2776392"
     },
     {
         "affixes": [],
