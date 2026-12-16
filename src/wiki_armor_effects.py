@@ -192,6 +192,11 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Epic Stinkpelt's Hide": {"Cloudkill — 2 Charges": ("Cloudkill clicky", "Bool", 1)},
+    "Epic Wolf Whistle": {"Summon Epic Thaarak Hound — 1 Charges": ("Summon Epic Thaarak Hound clicky", "Bool", 1)},
+    "Epic Wooden Prayer Beads": {"Protection from Elements, Mass — 3 Charges (Recharged/Day:3)": ("Protection from Elements, Mass clicky", "Bool", 1)},
+    "Eyes of Charming": {"Charm Person — 3 Charges": ("Charm Person clicky", "Bool", 1)},
+    "Flamedagger": {"Burning Hands — 3 Charges (Recharged/Day:1)": ("Burning Hands clicky", "Bool", 1)},
     "Epic Sapphire Studded Buckles": {"Shield — 3 Charges": ("Shield clicky", "Bool", 1)},
     "Epic Shimmering Pendant": {"Suggestion — 3 Charges": ("Suggestion clicky", "Bool", 1)},
     "Epic Silver Flame Bracers": {"Restoration — 3 Charges": ("Restoration clicky", "Bool", 1)},

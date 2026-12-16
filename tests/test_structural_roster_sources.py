@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 702 and owners.keys() == records.keys()
+    assert len(records) == 707 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2556,7 +2556,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert grants[1:5] == [bane] * 4 and grants.count(bane) == 4
         restored_banes += grants.count(bane)
     assert sum(len(item["affixes"]) for item in raw) + count + restored_banes == 2178 + 342
-    assert count == 1167
+    assert count == 1172
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -2573,6 +2573,31 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         ]
         for changed in (dict(receipt, caster_level=1), dict(receipt, recharge_per_day=3),
                         dict(receipt, clicky_category="Other clicky items")):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(owners[name], changed, meta[name])
+    for name, spell, ml, revision, position, charges, recharge in (
+        ("Epic Stinkpelt's Hide", "Cloudkill", 20, 630478, 1, 2, None),
+        ("Epic Wolf Whistle", "Summon Epic Thaarak Hound", 20, 630596, 0, 1, None),
+        ("Epic Wooden Prayer Beads", "Protection from Elements, Mass", 23, 630597, 0, 3, 3),
+        ("Eyes of Charming", "Charm Person", 5, 630696, 0, 3, None),
+        ("Flamedagger", "Burning Hands", 4, 671107, 2, 3, 1),
+    ):
+        receipt = records[name]
+        label = f"{spell} — {charges} Charges"
+        if recharge is not None:
+            label += f" (Recharged/Day:{recharge})"
+        assert (receipt["ml"], receipt["revision"], receipt["positions"]) == (ml, revision, [[position, 0]])
+        assert receipt["prefix"][position] == label
+        assert receipt["charges"] == charges and receipt["clicky_category"] == f"{spell} clicky items"
+        assert (receipt.get("recharge_per_day"), "recharge_per_day" in receipt) == (recharge, recharge is not None)
+        assert "caster_level" not in receipt
+        remainder = [dict(name="Curse of Repulsiveness", type="Bool", value=1)] if name == "Epic Stinkpelt's Hide" else []
+        assert owners[name]["affixes"] == remainder
+        assert effects.restore(owners[name], receipt, meta[name]) == [
+            dict(name=f"{spell} clicky", type="Bool", value=1), *remainder,
+        ]
+        for changed in (dict(receipt, caster_level=1), dict(receipt, charges=charges + 1),
+                        dict(receipt, recharge_per_day=0), dict(receipt, clicky_category="Other clicky items")):
             with TestCase().assertRaises(ValueError):
                 effects.restore(owners[name], changed, meta[name])
     for level, revision in ((20, 718922), (24, 718927), (28, 716980)):
