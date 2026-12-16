@@ -20705,6 +20705,104 @@
       "activation": "Activated Hypnotic Pattern clicky",
       "clicky_category": "Hypnotic Pattern clicky items",
       "charges": 5
+    },
+    "Jungle Cloak": {
+      "name": "Jungle Cloak",
+      "url": "/page/Item:Jungle_Cloak",
+      "ml": 9,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 687219,
+      "prefix": [
+        "Regrowth — 1 Charges (Recharged/Day:1)",
+        "Hide +10"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Regrowth clicky",
+      "clicky_category": "Regrowth clicky items",
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Legendary Big Top": {
+      "name": "Legendary Big Top",
+      "url": "/page/Item:Legendary_Big_Top",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 631822,
+      "prefix": [
+        "Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)",
+        "Charisma +13",
+        "Dodge +13%",
+        "Exceptional Alluring Skills Bonus +10",
+        "Use Magic Device +5"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Otto's Irresistible Dance clicky",
+      "clicky_category": "Otto's Irresistible Dance clicky items",
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Legendary Darkstorm Helm": {
+      "name": "Legendary Darkstorm Helm",
+      "url": "/page/Item:Legendary_Darkstorm_Helm",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 632031,
+      "prefix": [
+        "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+        "Lightning Lore +21%",
+        "Void Lore +21%",
+        "Magnetism +146",
+        "Nullification +146"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Call Lightning Storm clicky",
+      "clicky_category": "Call Lightning Storm clicky items",
+      "charges": 3,
+      "recharge_per_day": 3
+    },
+    "Legendary Diabolist's Docent": {
+      "name": "Legendary Diabolist's Docent",
+      "url": "/page/Item:Legendary_Diabolist%27s_Docent",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 689655,
+      "prefix": [
+        "Summon Monster IX — 3 Charges (Recharged/Day:3)",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Charisma +14",
+        "Conjuration Focus +9",
+        "Spell Resistance +41"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Summon Monster IX clicky",
+      "clicky_category": "Summon Monster IX clicky items",
+      "charges": 3,
+      "recharge_per_day": 3
     }
   }
 }

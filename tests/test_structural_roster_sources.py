@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 711 and owners.keys() == records.keys()
+    assert len(records) == 715 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2556,7 +2556,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert grants[1:5] == [bane] * 4 and grants.count(bane) == 4
         restored_banes += grants.count(bane)
     assert sum(len(item["affixes"]) for item in raw) + count + restored_banes == 2178 + 342
-    assert count == 1176
+    assert count == 1180
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -2616,6 +2616,25 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         ]
         for changed in (dict(receipt, caster_level=1), dict(receipt, charges=charges + 1),
                         dict(receipt, recharge_per_day=charges),
+                        dict(receipt, clicky_category="Other clicky items")):
+            with TestCase().assertRaises(ValueError):
+                effects.restore(owners[name], changed, meta[name])
+    for name, spell, ml, revision, charges in (
+        ("Jungle Cloak", "Regrowth", 9, 687219, 1),
+        ("Legendary Big Top", "Otto's Irresistible Dance", 30, 631822, 3),
+        ("Legendary Darkstorm Helm", "Call Lightning Storm", 30, 632031, 3),
+        ("Legendary Diabolist's Docent", "Summon Monster IX", 30, 689655, 3),
+    ):
+        receipt = records[name]
+        assert (receipt["ml"], receipt["revision"], receipt["positions"]) == (ml, revision, [[0, 0]])
+        assert receipt["prefix"][0] == f"{spell} — {charges} Charges (Recharged/Day:{charges})"
+        assert receipt["charges"] == charges and receipt["recharge_per_day"] == charges
+        assert receipt["clicky_category"] == f"{spell} clicky items" and "caster_level" not in receipt
+        assert effects.restore(owners[name], receipt, meta[name]) == [
+            dict(name=f"{spell} clicky", type="Bool", value=1),
+        ]
+        for changed in (dict(receipt, caster_level=1), dict(receipt, charges=0),
+                        dict(receipt, recharge_per_day=0),
                         dict(receipt, clicky_category="Other clicky items")):
             with TestCase().assertRaises(ValueError):
                 effects.restore(owners[name], changed, meta[name])

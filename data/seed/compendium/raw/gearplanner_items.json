@@ -35134,19 +35134,14 @@
         "affix_carrier_source": "numeric:bbaa0eda624e20a791dafd746e9b2b8a75ee39ae3269f20d2ab17a66a9549258"
     },
     {
-        "affixes": [
-            {
-                "name": "Regrowth clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jungle Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dec38f386b39619850db9d0d891c9800d3eb4033226052e56fa8abfb8f435b0a",
-        "affix_carrier_source": "partial:item:activated:87a9739e2a9798d668a9bbb746cdedba57e036e11edbe1ed32201bff64afc951"
+        "affix_carrier_source": "partial:item:activated:87a9739e2a9798d668a9bbb746cdedba57e036e11edbe1ed32201bff64afc951",
+        "armor_effect_source": "568706a7b09257dd8dbdeb1a2ab084d66837bd66e2b06d4ec57e1b5b681f4ff9"
     },
     {
         "affixes": [],
@@ -37438,18 +37433,13 @@
         "affix_carrier_source": "numeric:c4a715e4841289f26062f6fda6d5fc466e8dfa7c9b5a2c0124bf4f2e4d2c1ff8"
     },
     {
-        "affixes": [
-            {
-                "name": "Otto's Irresistible Dance clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Big Top",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1f3ff81325a2e1bf0c57768011d7113465f799d5f871844e147ebf8ac68b5160",
-        "affix_carrier_source": "partial:item:activated:671a89f0dd20c652cc8bc1b089a99bafe52856db5d3fc0f23d9a2872eed2d6c2"
+        "affix_carrier_source": "partial:item:activated:671a89f0dd20c652cc8bc1b089a99bafe52856db5d3fc0f23d9a2872eed2d6c2",
+        "armor_effect_source": "e6f6a5d7f37ecd5dbd07f1adbde92fc58d6cfb44aa082628864097b282335eae"
     },
     {
         "affixes": [],
@@ -41000,18 +40990,13 @@
         "affix_carrier_source": "numeric:1db04967da8ee6e01668c6ecc707a2dabce145e24af84b9f474c4c414e3ef207"
     },
     {
-        "affixes": [
-            {
-                "name": "Call Lightning Storm clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Darkstorm Helm",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ce8e792553a36149e15527214819f8378c4c201a0eecc96af656a6ecbb6f2e33",
-        "affix_carrier_source": "partial:item:activated:06d968593e1afc7fabcdc8fdd0d33e0ef822ff781f8a090a8e5ea81c2414f52d"
+        "affix_carrier_source": "partial:item:activated:06d968593e1afc7fabcdc8fdd0d33e0ef822ff781f8a090a8e5ea81c2414f52d",
+        "armor_effect_source": "eee2e9985b01c0db3a79a16f351b4bc7287bc8188f3c534c8445e06cb0672900"
     },
     {
         "affixes": [],
@@ -41900,19 +41885,14 @@
         "affix_carrier_source": "numeric:caea0316562ba52f039f2a2e75be63c12f8f0cd245c73ca38dc5c3fd35edf353"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Monster IX clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Diabolist's Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:62b829ea492e09326dab729059abd5bbcd5b64b9a20105341a0004309fa09f71"
+        "affix_carrier_source": "partial:item:activated:62b829ea492e09326dab729059abd5bbcd5b64b9a20105341a0004309fa09f71",
+        "armor_effect_source": "850670491eee6419ee1c95db533b02ea9f54f573aa0b08f5239d0d2e1b79a877"
     },
     {
         "affixes": [],
