@@ -20609,6 +20609,102 @@
       "clicky_category": "Burning Hands clicky items",
       "charges": 3,
       "recharge_per_day": 1
+    },
+    "Hammer of Life": {
+      "name": "Hammer of Life",
+      "url": "/page/Item:Hammer_of_Life",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "revision": 631351,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Disruption",
+        "Greater Disruption Guard",
+        "Heal +12",
+        "Repair +12",
+        "Restoration — 1 Charges"
+      ],
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "activation": "Activated Restoration clicky",
+      "clicky_category": "Restoration clicky items",
+      "charges": 1
+    },
+    "Hellfire Crossbow": {
+      "name": "Hellfire Crossbow",
+      "url": "/page/Item:Hellfire_Crossbow",
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "revision": 668705,
+      "prefix": [
+        "+2 Enhancement Bonus",
+        "Flaming Blast 2",
+        "Incineration",
+        "Feat: Precise Shot",
+        "Scorching Ray — 3 Charges"
+      ],
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "activation": "Activated Scorching Ray clicky",
+      "clicky_category": "Scorching Ray clicky items",
+      "charges": 3
+    },
+    "Helm of Frost": {
+      "name": "Helm of Frost",
+      "url": "/page/Item:Helm_of_Frost",
+      "ml": 5,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 631413,
+      "prefix": [
+        "Frost Lance — 3 Charges",
+        "Glaciation +59",
+        "Charisma +4",
+        "Magical Sheltering +9",
+        "Cold Resistance +14"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Frost Lance clicky",
+      "clicky_category": "Frost Lance clicky items",
+      "charges": 3
+    },
+    "Illusionist's Garb": {
+      "name": "Illusionist's Garb",
+      "url": "/page/Item:Illusionist%27s_Garb",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708627,
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Hypnotic Pattern — 5 Charges",
+        "Intelligence +3",
+        "Will Save +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "activation": "Activated Hypnotic Pattern clicky",
+      "clicky_category": "Hypnotic Pattern clicky items",
+      "charges": 5
     }
   }
 }
