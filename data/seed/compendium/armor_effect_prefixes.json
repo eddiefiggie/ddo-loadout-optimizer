@@ -20399,6 +20399,100 @@
       "caster_level": 12,
       "charges": 3,
       "recharge_per_day": 3
+    },
+    "Epic Sapphire Studded Buckles": {
+      "name": "Epic Sapphire Studded Buckles",
+      "url": "/page/Item:Epic_Sapphire_Studded_Buckles",
+      "ml": 21,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 630371,
+      "prefix": [
+        "Shield — 3 Charges",
+        "Deception +8",
+        "Deadly +8",
+        "Insightful Physical Sheltering +12"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Shield clicky",
+      "clicky_category": "Shield clicky items",
+      "charges": 3
+    },
+    "Epic Shimmering Pendant": {
+      "name": "Epic Shimmering Pendant",
+      "url": "/page/Item:Epic_Shimmering_Pendant",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 630413,
+      "prefix": [
+        "Suggestion — 3 Charges",
+        "Charisma +9",
+        "Diplomacy +17",
+        "Perform +17",
+        "Use Magic Device +3"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Suggestion clicky",
+      "clicky_category": "Suggestion clicky items",
+      "charges": 3
+    },
+    "Epic Silver Flame Bracers": {
+      "name": "Epic Silver Flame Bracers",
+      "url": "/page/Item:Epic_Silver_Flame_Bracers",
+      "ml": 23,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 630425,
+      "prefix": [
+        "Restoration — 3 Charges",
+        "Protection +9",
+        "Radiance Lore +18%",
+        "Radiance +122"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Restoration clicky",
+      "clicky_category": "Restoration clicky items",
+      "charges": 3
+    },
+    "Epic Token of the Proven": {
+      "name": "Epic Token of the Proven",
+      "url": "/page/Item:Epic_Token_of_the_Proven",
+      "ml": 28,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 630560,
+      "prefix": [
+        "Feather Fall — 3 Charges",
+        "Invisibility Guard",
+        "Fortification +150%",
+        "Lesser Displacement",
+        "Insightful Fortitude Save +2"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Feather Fall clicky",
+      "clicky_category": "Feather Fall clicky items",
+      "charges": 3
     }
   }
 }

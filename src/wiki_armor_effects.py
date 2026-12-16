@@ -192,6 +192,10 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    "Epic Sapphire Studded Buckles": {"Shield — 3 Charges": ("Shield clicky", "Bool", 1)},
+    "Epic Shimmering Pendant": {"Suggestion — 3 Charges": ("Suggestion clicky", "Bool", 1)},
+    "Epic Silver Flame Bracers": {"Restoration — 3 Charges": ("Restoration clicky", "Bool", 1)},
+    "Epic Token of the Proven": {"Feather Fall — 3 Charges": ("Feather Fall clicky", "Bool", 1)},
     "Corsair's Cap": {"Water Breathing — 3 Charges": ("Water Breathing clicky", "Bool", 1)},
     "Crystal Prism": {"Suggestion": ("Suggestion clicky", "Bool", 1)},
     "Darkstorm Helm": {"Call Lightning Storm — 1 Charges": ("Call Lightning Storm clicky", "Bool", 1)},
