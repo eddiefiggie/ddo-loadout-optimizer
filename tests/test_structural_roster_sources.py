@@ -2529,7 +2529,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 715 and owners.keys() == records.keys()
+    assert len(records) == 719 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2556,7 +2556,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert grants[1:5] == [bane] * 4 and grants.count(bane) == 4
         restored_banes += grants.count(bane)
     assert sum(len(item["affixes"]) for item in raw) + count + restored_banes == 2178 + 342
-    assert count == 1180
+    assert count == 1184
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -2620,6 +2620,10 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             with TestCase().assertRaises(ValueError):
                 effects.restore(owners[name], changed, meta[name])
     for name, spell, ml, revision, charges in (
+        ("Legendary Diabolist's Robe", "Summon Monster IX", 30, 689635, 5),
+        ("Legendary Dragon's Eye", "Greater Efficacy", 30, 632130, 5),
+        ("Legendary Helm of Frost", "Polar Ray", 30, 720060, 5),
+        ("Legendary Illusionist's Garb", "Prismatic Spray", 30, 689636, 5),
         ("Jungle Cloak", "Regrowth", 9, 687219, 1),
         ("Legendary Big Top", "Otto's Irresistible Dance", 30, 631822, 3),
         ("Legendary Darkstorm Helm", "Call Lightning Storm", 30, 632031, 3),
