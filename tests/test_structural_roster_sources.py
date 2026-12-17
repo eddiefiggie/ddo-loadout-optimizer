@@ -2214,7 +2214,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
     assert len(owners) == 731 and len(rows) == 722
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1553
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1556
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2566,7 +2566,7 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
     assert len(owners) == len(records) == 127
-    assert sum(len(row["positions"]) for row in records.values()) == 243
+    assert sum(len(row["positions"]) for row in records.values()) == 244
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2594,7 +2594,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 720 and owners.keys() == records.keys()
+    assert len(records) == 727 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2634,8 +2634,16 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             "Wizardry", *["Efficient Metamagic - " + feat for feat in feats]]
         restored_conduits += len(grants) - 1  # Existing Wizardry was never a residual.
     assert restored_conduits == 4
-    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits == 2178 + 342
-    assert count == 1194
+    followon = 0
+    for index, expect in ((1602, ("Enlarge", "1")), (4092, ("Enlarge", "2")),
+                          (5611, ("Quicken", "1")), (4699, ("Quicken", "2"))):
+        item = raw[index]
+        assert not item["affixes"]
+        _, restored = carriers.carrier_affixes(item)
+        assert restored[-1] == dict(name="Efficient Metamagic - " + expect[0], type="Enhancement", value=expect[1])
+        followon += 1
+    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits + followon == 2178 + 342
+    assert count == 1204
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -4830,3 +4838,55 @@ def test_maximize_source_rank_is_separate_from_discount_and_engine_key():
         for changes in (dict(type="Insight"), dict(to="6"), dict(tooltip="Maximize III"), dict(wiki_url="")):
             with TestCase().assertRaises(ValueError):
                 effects._maximize_rank(row, dict(corr, **changes))
+
+
+def test_mad_brew_quicken_requires_exact_visible_rank_and_independent_ownership():
+    import hashlib
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    passive = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    occurrence = c.item_occurrence_hosts()
+    for index, legend, rank, eq, ins, rev in (
+            (5611, False, 1, 4, 2, 707241), (4699, True, 2, 13, 6, 711508)):
+        item = raw[index]
+        name = item["name"]
+        assert name == ("Legendary Mad Brew Bottle" if legend else "Mad Brew Bottle")
+        assert item["affixes"] == []
+        row = (occurrence if legend else passive)[name]
+        receipt = receipts[name]
+        assert receipt["revid"] == rev
+
+        def restore(changed_item, changed_row, changed_receipt):
+            if not legend:
+                return c.passive_item_carrier(changed_item, changed_receipt, changed_row)[1]
+            # Even a modifier with a recomputed signature cannot change the source rule.
+            payload = [changed_row, c.signature(name, changed_receipt),
+                       changed_item["affixes"], changed_item["affix_carrier_source"]]
+            token = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+            return c.restore_item_occurrences(dict(changed_item, occurrence_source=token),
+                                              changed_receipt, changed_row)
+
+        expected = [
+            {"name": "Conjuration Focus", "type": "Equipment", "value": str(eq)},
+            {"name": "Conjuration Focus", "type": "Insight", "value": str(ins)},
+            {"name": "Efficient Metamagic - Quicken", "type": "Enhancement", "value": str(rank)},
+        ]
+        assert restore(item, row, receipt) == expected
+        lines = "prefix" if legend else "lines"
+        coords = "positions" if legend else "coordinates"
+        mutations = (
+            dict(row, **{lines: [*row[lines][:-1], "Efficient Metamagic - Quicken III"]}),
+            dict(row, **{coords: [*row[coords][:-1], [2, 2, 1]]}),
+            dict(row, metamagic_receipt={"discount_sp": rank + 1, "stated_bonus_type": None}),
+            dict(row, metamagic_receipt={"discount_sp": rank, "stated_bonus_type": "Enhancement"}),
+        )
+        for changed in mutations:
+            with TestCase().assertRaises(ValueError):
+                restore(item, changed, receipt)
+        with TestCase().assertRaises(ValueError):
+            restore(dict(item, affixes=[expected[-1]]), row, receipt)
+        with TestCase().assertRaises(ValueError):
+            restore(item, row, dict(receipt, affixes=receipt["affixes"][::-1]))

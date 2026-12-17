@@ -6887,7 +6887,8 @@
       "item_revision": 707241,
       "lines": [
         "Conjuration Focus +4",
-        "Insightful Conjuration Focus +2"
+        "Insightful Conjuration Focus +2",
+        "Efficient Metamagic - Quicken I"
       ],
       "coordinates": [
         [
@@ -6899,8 +6900,17 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Vizeran's Band": {
       "name": "Legendary Vizeran's Band",
@@ -19309,7 +19319,8 @@
       "item_revision": 707238,
       "lines": [
         "Transmutation Focus +4",
-        "Insightful Transmutation Focus +2"
+        "Insightful Transmutation Focus +2",
+        "Efficient Metamagic - Enlarge I"
       ],
       "coordinates": [
         [
@@ -19321,8 +19332,21 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Enlarge": 1
+        }
+      }
     },
     "Hooves of Orcus": {
       "name": "Hooves of Orcus",
@@ -19360,7 +19384,8 @@
       "item_revision": 707240,
       "lines": [
         "Transmutation Focus +13",
-        "Insightful Transmutation Focus +6"
+        "Insightful Transmutation Focus +6",
+        "Efficient Metamagic - Enlarge II"
       ],
       "coordinates": [
         [
@@ -19372,8 +19397,21 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Enlarge": 2
+        }
+      }
     },
     "Legendary Hooves of Orcus": {
       "name": "Legendary Hooves of Orcus",

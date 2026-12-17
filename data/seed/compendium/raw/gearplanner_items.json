@@ -16671,13 +16671,7 @@
         "ordered_roll_source": "9dda1d4df0167149886b5c4d7eb6a5dfd48d1598858758ae2e72b6338843e2f7"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "feet_prefix_source": "63ae31e9114315fdab9cce2aebf31df29c820ec96f7a45237aa85acd3ca62a69",
         "name": "Drow Wizard's Greaves",
         "pack_source": "wiki_quests",
@@ -16685,7 +16679,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:859f5345857f986668e66acb428d2c9f000e87e2d5789cf666eaddaf50aab96b",
-        "affix_carrier_source": "partial:item:passive:bbb34494d0e28d66ecd32d36608a22664a63e76b3792d7b755c67f37967633d8"
+        "affix_carrier_source": "partial:item:passive:4e4c80618423887e255c99ee54c468fa652a20199a287f1e56316e8815b0d3ee"
     },
     {
         "affixes": [],
@@ -22908,19 +22902,14 @@
         "affix_carrier_source": "partial:item:passive:4aad431a7abfb007a121f2b4ba86cbb987cf949b1efab6117fc92c012642d730"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of the Blue Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:b963f28474163e638e9f76ec8e64005d38d9988ebce2847777a6b869efb514fe"
+        "affix_carrier_source": "partial:item:passive:b963f28474163e638e9f76ec8e64005d38d9988ebce2847777a6b869efb514fe",
+        "armor_effect_source": "c04afde34b88d8c6b9519c0d43973bf49d949f6cb0bdba94a54e72e60e9428f3"
     },
     {
         "affixes": [],
@@ -42399,13 +42388,7 @@
         "affix_carrier_source": "numeric:045637bf8251bf19f2b4ef186b5b683bdb15945c0a890a2e45f2da57c9781f83"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "feet_prefix_source": "97e3a9ec92ab1e4a3c7c3be2f0d5443902af27988342bbfd11ca97c6f7aac43f",
         "name": "Legendary Drow Wizard's Greaves",
         "pack_source": "wiki_quests",
@@ -42413,7 +42396,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:718e26580f9a0c8811d9cb84f14c047074493b1a1db14836955c1806d71900a8",
-        "affix_carrier_source": "partial:item:passive:832feb71759db0a49d66e2f017ea0b16c97864da98315dbdb2f56b0a963a97b9"
+        "affix_carrier_source": "partial:item:passive:b638579666c53bc3cb328dea61dd3781c80ac6dd310363c713622fb849fe1b70"
     },
     {
         "affixes": [],
@@ -43300,23 +43283,13 @@
         "affix_carrier_source": "numeric:5f3b626625034f23d30c0872a6f300efa0ab5ceccd2e5ae622542383617f3224"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Elder's Focus",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:6a6c5f749c846e0c8660291d78ea120f0a10177ccec1d9b6d8eb1735f42b415e"
+        "affix_carrier_source": "partial:lines:6a6c5f749c846e0c8660291d78ea120f0a10177ccec1d9b6d8eb1735f42b415e",
+        "armor_effect_source": "35f8bf53eb82bb54063733e2d1df03e6a9dd773fbc372755592e1251ded24bbb"
     },
     {
         "affixes": [],
@@ -48703,13 +48676,7 @@
         "affix_carrier_source": "numeric:187c5576db698fb03667a8c11ab45d2eefc768870f06c40a9f731f8bbe601775"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Quicken",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Mad Brew Bottle",
         "neck_prefix_source": "0b80b4603adfea88027bff8a71bb1bb9b935be37cc0ed038433bed57246d8f77",
         "pack_source": "wiki_quests",
@@ -48718,7 +48685,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50349498a55899b99dc9b62740a84731cc00738727c5ab7d1ba9d9dc29e75764",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "a1db19ae7d0484ff966d2c22809973c25b692ccc1bea96371b977c84aa7e738d"
+        "occurrence_source": "f0a44ccb6647049b9d666fe93c82467c641f76d71edb919312c40a4dcc189bb0"
     },
     {
         "affixes": [
@@ -51247,19 +51214,14 @@
         "affix_carrier_source": "partial:item:passive:4306cd7afa8ea59741a9d30aee0f026f4334c681d07f12706406066ba27111cc"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ring of the Blue Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:812954b97db90b8fd4aa69f3d5433169c25017f5177874e4b999752109abc589"
+        "affix_carrier_source": "partial:item:passive:812954b97db90b8fd4aa69f3d5433169c25017f5177874e4b999752109abc589",
+        "armor_effect_source": "8a4a9db32d874038e47b7e1ae0737abb7f6e088bb1fbab5d834bf9d9c290dede"
     },
     {
         "affixes": [],
@@ -58323,13 +58285,7 @@
         "affix_carrier_source": "partial:item:passive:685154a3d0ff486c395d046f919031170e0be6dbb8adab2959527c70d1accae4"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Quicken",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Mad Brew Bottle",
         "neck_prefix_source": "207f0540f482ba8635102eec3998750002981fb20759f22067462e73d94a8a82",
         "pack_source": "wiki_quests",
@@ -58337,7 +58293,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2509964d8f8cd2589829e76c8c64aa3c8c88ba6f1d77e09437d0fc7573c0e0fe",
-        "affix_carrier_source": "partial:item:passive:bb8bd3685207613dd507fb4fdf884c0d51b4ed09add22c5c36d49c3e99f3c0be"
+        "affix_carrier_source": "partial:item:passive:e203d91d91192e9d212f7e709dc5fb3e520335b45b6c58f3fff00cf8c6d09ca4"
     },
     {
         "affixes": [
@@ -59240,16 +59196,6 @@
     {
         "affixes": [
             {
-                "name": "Efficient Metamagic - Embolden",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Greater Elemental Spell Power",
                 "type": "Bool",
                 "value": 1
@@ -59261,7 +59207,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:649eed3419f4314603093dcb8405a0cfbd3b95e7d3465db24a7c5c6b4aa4456f"
+        "affix_carrier_source": "partial:item:passive:649eed3419f4314603093dcb8405a0cfbd3b95e7d3465db24a7c5c6b4aa4456f",
+        "armor_effect_source": "2b3301917363f18a06ed52266b8a7ee8bcb4a58c1ac8209b168f3e14fd591e5a"
     },
     {
         "affixes": [
@@ -60297,11 +60244,6 @@
                 "value": "2"
             },
             {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "3"
@@ -60311,7 +60253,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0bdf1ecbc084a4526cd54e810fbee5a6e4772843b1ae645f7e4ea7816e771851",
-        "pack_source": "wiki_quests_export:Ruins of Threnal"
+        "pack_source": "wiki_quests_export:Ruins of Threnal",
+        "armor_effect_source": "569fe20581b0954968829904976b885606f6680b5817ee05523ff6d00f1855a1"
     },
     {
         "affixes": [],
@@ -68119,20 +68062,15 @@
         "affix_carrier_source": "partial:item:passive:ebbb682caf81ea6d0c3b02d040206ef5503524921073fa0be255872d51879e0e"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Blue Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:96068391fcfbfcaa249207e7035dfc9876fac86241beb22381ad9b8446e35a5a"
+        "affix_carrier_source": "partial:item:passive:96068391fcfbfcaa249207e7035dfc9876fac86241beb22381ad9b8446e35a5a",
+        "armor_effect_source": "4e2d16dda956275f180581dc3c586f1a43aef26064735f28b748a0f21446f946"
     },
     {
         "affixes": [],
@@ -74062,24 +74000,14 @@
         "affix_carrier_source": "numeric:70c388f650c41ad4dd407f19101e931151e9168dd60d42a2904e93a4e79dad78"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Skiver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1a1cf03741de39b4c5a4ccef92e81ca8c565949044f83562f9fd47828dc37b10",
-        "affix_carrier_source": "partial:category:item:passive:5720f5ecfa042f29e241f3e31dc707ee71ea46abcb9431f8b1d2d10f3ffbc2b1"
+        "affix_carrier_source": "partial:category:item:passive:5720f5ecfa042f29e241f3e31dc707ee71ea46abcb9431f8b1d2d10f3ffbc2b1",
+        "armor_effect_source": "6c4a135bded54cc1b408f78e48ed4aa7d362eec332ef0e99146d80a757440dae"
     },
     {
         "affixes": [

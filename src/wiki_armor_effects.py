@@ -1530,6 +1530,83 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] in ("Legendary Elder's Focus", "Skiver"):
+        elder = row["name"] == "Legendary Elder's Focus"
+        path, kind, slot, ml, revision, prior, feats = (
+            ("/page/Item:Legendary_Elder%27s_Focus", "Neck items", "Necklace", 30, 689836,
+             ["Wizardry +277", "Illusion Focus +8", "Magical Sheltering +34"], [("Extend", 2), ("Enlarge", 2)])
+            if elder else
+            ("/page/Item:Skiver", "Daggers", "Weapon", 14, 671152,
+             ["+5 Enhancement Bonus", "Archmagi", "Spell Lore VI"], [("Extend", 1), ("Empower", 2)]))
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": dict(feats)}
+        ranks = [("Efficient Metamagic - " + feat, rank) for feat, rank in feats]
+        if (tail or (row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                (path, kind, slot, ml, revision)
+                or row["prefix"] != [*prior, *[f"{n} {'I' if r == 1 else 'II'}" for n, r in ranks]]
+                or row["positions"] != [[3, 0], [4, 1]]
+                or row.get("metamagic_rule") != rule
+                or not item["affix_carrier_source"].startswith(
+                    "partial:lines:" if elder else "partial:category:item:passive:")):
+            raise ValueError(f"{item['name']}: changed metamagic host, order, rank, rule or ownership")
+        # Existing carrier encoding only; the item pages do not state a bonus type.
+        return [dict(name=n, type="Enhancement", value=str(r)) for n, r in ranks]
+    if row["name"] == "Marro, the Bone of Demons":
+        feats = ("Embolden", "Intensify")
+        names = ["Efficient Metamagic - " + feat for feat in feats]
+        expected_tail = [{"name": "Greater Elemental Spell Power", "type": "Bool", "value": 1}]
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": {"Embolden": 2, "Intensify": 2}}
+        if (tail != expected_tail or (row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                ("/page/Item:Marro,_the_Bone_of_Demons", "Clubs", "Weapon", 32, 633431)
+                or row["prefix"] != ["Spellcasting Implement +32", "+15 Enhancement Bonus",
+                    "Power of the Firestorm +158", *[n + " II" for n in names],
+                    "Greater Elemental Spell Power", "Planar Searing"]
+                or row["positions"] != [[3, 0], [4, 1]]
+                or row.get("metamagic_rule") != rule
+                or not item["affix_carrier_source"].startswith("partial:item:passive:")):
+            raise ValueError(f"{item['name']}: changed Marro prefix, rank, rule or residual ownership")
+        return [*[dict(name=n, type="Enhancement", value="2") for n in names], *tail]
+    if row["name"] in ("Ring of the Blue Abishai", "Epic Ring of the Blue Abishai"):
+        epic = row["name"].startswith("Epic ")
+        ml, revision, rank, insight, quality, focus = (20, 690518, 2, 55, 27, 6) if epic else (5, 690557, 1, 29, 14, 3)
+        path = "/page/Item:" + row["name"].replace(" ", "_")
+        stat = "Efficient Metamagic - Enlarge"
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": {"Enlarge": rank}}
+        if (tail or (row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                (path, "Finger items", "Ring", ml, revision)
+                or row["prefix"] != [f"Insightful Magnetism +{insight}", f"Quality Magnetism +{quality}",
+                    f"Evocation Focus +{focus}", f"{stat} {'II' if epic else 'I'}"]
+                or row["positions"] != [[3, 0]] or row.get("metamagic_rule") != rule
+                or not (item.get("affix_carrier_source") or "").startswith("partial:item:passive:")):
+            raise ValueError(f"{item['name']}: changed Blue Abishai item, order, rank, rule or ownership")
+        # Existing carrier encoding, not a claim that the source states a bonus type.
+        return [dict(name=stat, type="Enhancement", value=str(rank))]
+    if row["name"] in ("Legendary Ring of the Blue Abishai", "Molb's Fist"):
+        ring = row["name"].startswith("Legendary")
+        stat = "Efficient Metamagic - Enlarge"
+        path, kind, slot, ml, revision, prefix, ordinal, index, rank = (
+            ("/page/Item:Legendary_Ring_of_the_Blue_Abishai", "Finger items", "Ring", 30, 690538,
+             ["Insightful Magnetism +75", "Quality Magnetism +37", "Evocation Focus +9", stat + " II"], 3, 0, 2)
+            if ring else
+            ("/page/Item:Molb%27s_Fist", "Hand items", "Gloves", 7, 633513,
+             ["Wizardry II", stat + " I", "Ice Lore III"], 1, 1, 1))
+        carrier = item.get("affix_carrier_source")
+        residual = [] if ring else [
+            dict(name="Wizardry", type="Enhancement", value="2"),
+            dict(name="Cold Lore", type="Equipment", value="3"),
+        ]
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": {"Enlarge": rank}}
+        if (tail != residual or (row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                (path, kind, slot, ml, revision)
+                or row["prefix"] != prefix or row["positions"] != [[ordinal, index]]
+                or row.get("metamagic_rule") != rule
+                or (not (carrier or "").startswith("partial:item:passive:") if ring else carrier is not None)):
+            raise ValueError(f"{item['name']}: changed Enlarge host, order, rank, rule or ownership")
+        # Internal carrier representation only; the Wiki receipt does not state a bonus type.
+        return [*tail[:index], dict(name=stat, type="Enhancement", value=str(rank)), *tail[index:]]
     if row["name"] in _MAXIMIZE:
         corrections = json.loads(SHARD.with_name("item_value_corrections.json").read_text())
         entries = [c for c in corrections[row["name"]] if c["name"] == "Efficient Metamagic - Maximize"]
