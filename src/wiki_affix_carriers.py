@@ -1590,6 +1590,23 @@ _INDIVIDUAL_WEAPON_PREFIXES = {
 }
 
 
+def _mad_brew_quicken(item, receipt, row, tail, *, legendary):
+    revision, level, first, insight, rank = (711508, 35, 13, 6, 2) if legendary else (707241, 11, 4, 2, 1)
+    name = "Legendary Mad Brew Bottle" if legendary else "Mad Brew Bottle"
+    label = "Efficient Metamagic - Quicken " + ("II" if legendary else "I")
+    grants = [["Conjuration Focus", "Equipment", first], ["Conjuration Focus", "Insight", insight]]
+    if (item["name"] != name or row["url"] != "/page/Item:" + name.replace(" ", "_")
+            or (row["type"], row["slot"], row["ml"]) != ("Neck items", "Necklace", level)
+            or receipt.get("revid") != revision or receipt.get("unread") or receipt["affixes"] != grants
+            or row["prefix" if legendary else "lines"] != [
+                f"Conjuration Focus +{first}", f"Insightful Conjuration Focus +{insight}", label]
+            or row["positions" if legendary else "coordinates"] != [[0, 0, 0], [1, 1, 1], [2, 2, 2]]
+            or row.get("metamagic_receipt") != {"discount_sp": rank, "stated_bonus_type": None} or tail):
+        raise ValueError(f"{item['name']}: changed Mad Brew Bottle Quicken source or ownership")
+    # Enhancement is the existing internal rank carrier, not a type claimed by the tooltip.
+    return label, ["Efficient Metamagic - Quicken", "Enhancement", rank]
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     first_implement = _FIRST_IMPLEMENT.get(row["item_revision"]) if row else None
@@ -1662,6 +1679,34 @@ def passive_item_carrier(item, receipt, row):
         stat, base, first, insight = paired
         if grants[:2] != [[stat, base, first], [stat, "Insight", insight]]:
             raise ValueError(f"{name}: changed paired item bonus types or values")
+    if revision == 707240:
+        literal = "Efficient Metamagic - Enlarge II"
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": {"Enlarge": 2}}
+        before = [["Transmutation Focus", "Equipment", 13], ["Transmutation Focus", "Insight", 6]]
+        if (name != "Legendary Drow Wizard's Greaves"
+                or row["url"] != "/page/Item:Legendary_Drow_Wizard%27s_Greaves"
+                or (row["type"], row["slot"], row["ml"]) != ("Feet items", "Boots", 35)
+                or row["lines"] != ["Transmutation Focus +13", "Insightful Transmutation Focus +6", literal]
+                or row.get("metamagic_receipt") != rule or grants != before or tail):
+            raise ValueError(f"{name}: changed Greaves identity, rank, order, rule or ownership")
+        # Retain the established engine rank representation, not an asserted Wiki bonus type.
+        grant = ["Efficient Metamagic - Enlarge", "Enhancement", 2]
+        grants = [*grants, grant]
+        ranked[literal] = grant
+    if revision == 707238:
+        literal = "Efficient Metamagic - Enlarge I"
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": {"Enlarge": 1}}
+        before = [["Transmutation Focus", "Equipment", 4], ["Transmutation Focus", "Insight", 2]]
+        if (name != "Drow Wizard's Greaves" or row["url"] != "/page/Item:Drow_Wizard%27s_Greaves"
+                or (row["type"], row["slot"], row["ml"]) != ("Feet items", "Boots", 11)
+                or row["lines"] != ["Transmutation Focus +4", "Insightful Transmutation Focus +2", literal]
+                or row.get("metamagic_receipt") != rule or grants != before or tail):
+            raise ValueError(f"{name}: changed heroic Greaves rank, receipt, or ownership")
+        grant = ["Efficient Metamagic - Enlarge", "Enhancement", 1]
+        grants = [*grants, grant]
+        ranked[literal] = grant
     if revision in (685090, 685294):
         amount = 1 if revision == 685090 else 3
         ranked[f"Quality Doublestrike {amount}%"] = ["Doublestrike", "Quality", amount]
@@ -1888,6 +1933,10 @@ def passive_item_carrier(item, receipt, row):
         # Wiki template harvest. Keep those independent audit counts intact.
         grants = [*grants, *compatible]
         ranked.update(zip(labels, compatible))
+    if revision == 707241:
+        label, grant = _mad_brew_quicken(item, receipt, row, tail, legendary=False)
+        grants = [*grants, grant]
+        ranked[label] = grant
     if revision == 684801:
         retained["Arcane Casting Dexterity"] = ("Arcane Casting Dexterity", "Untyped", "10")
         retained.pop("Blurry", None)
@@ -2801,6 +2850,9 @@ def restore_item_occurrences(item, receipt, row):
     if digest != item.get("occurrence_source"):
         raise ValueError(f"{name}: changed occurrence source, residual order or ownership")
     grants = receipt["affixes"]
+    if name == "Legendary Mad Brew Bottle":
+        _, grant = _mad_brew_quicken(item, receipt, row, tail, legendary=True)
+        grants = [*grants, grant]
     previous = (-1, -1, -1)
     for printed, typed, residual in row["positions"]:
         if (not all(a < b for a, b in zip(previous, (printed, typed, residual)))

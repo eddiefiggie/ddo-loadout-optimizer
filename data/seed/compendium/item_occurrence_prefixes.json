@@ -731,7 +731,8 @@
       "revision": 711508,
       "prefix": [
         "Conjuration Focus +13",
-        "Insightful Conjuration Focus +6"
+        "Insightful Conjuration Focus +6",
+        "Efficient Metamagic - Quicken II"
       ],
       "positions": [
         [
@@ -743,8 +744,17 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Raptor Teeth Necklace": {
       "name": "Legendary Raptor Teeth Necklace",

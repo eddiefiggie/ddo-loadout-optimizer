@@ -20998,6 +20998,221 @@
       "clicky_category": "Prismatic Spray clicky items",
       "charges": 5,
       "recharge_per_day": 5
+    },
+    "Epic Ring of the Blue Abishai": {
+      "name": "Epic Ring of the Blue Abishai",
+      "url": "/page/Item:Epic_Ring_of_the_Blue_Abishai",
+      "type": "Finger items",
+      "slot": "Ring",
+      "ml": 20,
+      "revision": 690518,
+      "prefix": [
+        "Insightful Magnetism +55",
+        "Quality Magnetism +27",
+        "Evocation Focus +6",
+        "Efficient Metamagic - Enlarge II"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Enlarge": 2
+        }
+      }
+    },
+    "Legendary Elder's Focus": {
+      "name": "Legendary Elder's Focus",
+      "url": "/page/Item:Legendary_Elder%27s_Focus",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 30,
+      "revision": 689836,
+      "prefix": [
+        "Wizardry +277",
+        "Illusion Focus +8",
+        "Magical Sheltering +34",
+        "Efficient Metamagic - Extend II",
+        "Efficient Metamagic - Enlarge II"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Extend": 2,
+          "Enlarge": 2
+        }
+      }
+    },
+    "Legendary Ring of the Blue Abishai": {
+      "name": "Legendary Ring of the Blue Abishai",
+      "url": "/page/Item:Legendary_Ring_of_the_Blue_Abishai",
+      "type": "Finger items",
+      "slot": "Ring",
+      "ml": 30,
+      "revision": 690538,
+      "prefix": [
+        "Insightful Magnetism +75",
+        "Quality Magnetism +37",
+        "Evocation Focus +9",
+        "Efficient Metamagic - Enlarge II"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Enlarge": 2
+        }
+      }
+    },
+    "Marro, the Bone of Demons": {
+      "name": "Marro, the Bone of Demons",
+      "url": "/page/Item:Marro,_the_Bone_of_Demons",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "ml": 32,
+      "revision": 633431,
+      "prefix": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Power of the Firestorm +158",
+        "Efficient Metamagic - Embolden II",
+        "Efficient Metamagic - Intensify II",
+        "Greater Elemental Spell Power",
+        "Planar Searing"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Embolden": 2,
+          "Intensify": 2
+        }
+      }
+    },
+    "Molb's Fist": {
+      "name": "Molb's Fist",
+      "url": "/page/Item:Molb%27s_Fist",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 7,
+      "revision": 633513,
+      "prefix": [
+        "Wizardry II",
+        "Efficient Metamagic - Enlarge I",
+        "Ice Lore III"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Enlarge": 1
+        }
+      }
+    },
+    "Ring of the Blue Abishai": {
+      "name": "Ring of the Blue Abishai",
+      "url": "/page/Item:Ring_of_the_Blue_Abishai",
+      "type": "Finger items",
+      "slot": "Ring",
+      "ml": 5,
+      "revision": 690557,
+      "prefix": [
+        "Insightful Magnetism +29",
+        "Quality Magnetism +14",
+        "Evocation Focus +3",
+        "Efficient Metamagic - Enlarge I"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Enlarge": 1
+        }
+      }
+    },
+    "Skiver": {
+      "name": "Skiver",
+      "url": "/page/Item:Skiver",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "ml": 14,
+      "revision": 671152,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Archmagi",
+        "Spell Lore VI",
+        "Efficient Metamagic - Extend I",
+        "Efficient Metamagic - Empower II"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Extend": 1,
+          "Empower": 2
+        }
+      }
     }
   }
 }
