@@ -11298,19 +11298,31 @@
         [
           2,
           1
+        ],
+        [
+          3,
+          2
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 8, 1 charges/day.",
         "Nullification +54": "+54 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore III": "13% Equipment critical chance for Negative Energy and Poison spells.",
-        "False Life": "+10 maximum HP. No stacking type printed."
+        "False Life": "This item grants the wearer +10 maximum health."
       },
       "feat_required": "None",
       "body_armor_bonus": {
         "Adamantine": 12,
         "Mithral": 5,
         "Composite": 1
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 10,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +10 maximum health.",
+        "following": "Reaper Armor Enchantment"
       }
     },
     "Docent of Shadow (level 12)": {
@@ -11339,6 +11351,10 @@
           1
         ],
         [
+          3,
+          2
+        ],
+        [
           4,
           3
         ]
@@ -11347,7 +11363,7 @@
         "Nightshield": "Caster level 8, 2 charges/day.",
         "Nullification +66": "+66 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore IV": "14% Equipment critical chance for Negative Energy and Poison spells.",
-        "Improved False Life": "+20 maximum HP. No stacking type printed.",
+        "Improved False Life": "This item grants the wearer +20 maximum health.",
         "Necromancy Focus I": "+1 Equipment to Necromancy spell DCs."
       },
       "feat_required": "None",
@@ -11356,7 +11372,15 @@
         "Mithral": 7,
         "Composite": 2
       },
-      "identity_revision": 722710
+      "identity_revision": 722710,
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 20,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +20 maximum health.",
+        "following": "Necromancy Focus I"
+      }
     },
     "Docent of Shadow (level 4)": {
       "slot": "Armor",
@@ -11376,18 +11400,29 @@
         [
           1,
           0
+        ],
+        [
+          2,
+          1
         ]
       ],
       "tooltips": {
         "Nullification +42": "+42 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore II": "12% Equipment critical chance to Negative Energy and Poison spells.",
-        "Lesser False Life": "+5 maximum health; no stacking type printed."
+        "Lesser False Life": "This item grants the wearer +5 maximum health."
       },
       "feat_required": "None",
       "body_armor_bonus": {
         "Adamantine": 8,
         "Mithral": 4,
         "Composite": 0
+      },
+      "false_life_receipt": {
+        "position": 2,
+        "scope": "wearer",
+        "hit_points": 5,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +5 maximum health."
       }
     },
     "Docent of Shadow (level 16)": {
@@ -11410,13 +11445,17 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 14, three charges per day.",
         "Nullification +78": "+78 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore V": "15% Equipment critical chance to Negative Energy and Poison spells.",
-        "Greater False Life": "+30 maximum health; no stacking type printed.",
+        "Greater False Life": "This item grants the wearer +30 maximum health.",
         "Necromancy Focus I": "+1 Equipment DC of Necromancy spells."
       },
       "feat_required": "None",
@@ -11424,6 +11463,14 @@
         "Adamantine": 16,
         "Mithral": 7,
         "Composite": 2
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 30,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +30 maximum health.",
+        "following": "Necromancy Focus I"
       }
     },
     "Epic Docent of Shadow (level 20)": {
@@ -11447,13 +11494,17 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 14, five charges/day.",
         "Nullification +90": "+90 Equipment to Negative and Poison spell power.",
         "Void Lore VI": "16% Equipment critical chance for Negative Energy and Poison spells.",
-        "Superior False Life": "+40 maximum health, no type printed.",
+        "Superior False Life": "This item grants the wearer +40 maximum health.",
         "Necromancy Focus II": "+2 Equipment to Necromancy spell DCs.",
         "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
       },
@@ -11462,6 +11513,14 @@
         "Adamantine": 20,
         "Mithral": 9,
         "Composite": 3
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus II"
       }
     },
     "Epic Docent of Shadow (level 24)": {
@@ -11485,13 +11544,17 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 14, five charges/day.",
         "Nullification +114": "+114 Equipment to Negative and Poison spell power.",
         "Void Lore VI": "16% Equipment critical chance for Negative Energy and Poison spells.",
-        "Superior False Life": "+40 maximum health, no type printed.",
+        "Superior False Life": "This item grants the wearer +40 maximum health.",
         "Necromancy Focus III": "+3 Equipment to Necromancy spell DCs.",
         "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
       },
@@ -11500,6 +11563,14 @@
         "Adamantine": 24,
         "Mithral": 12,
         "Composite": 4
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus III"
       }
     },
     "Epic Litany of the Dead": {
@@ -14065,12 +14136,23 @@
         [
           1,
           1
+        ],
+        [
+          2,
+          2
         ]
       ],
       "tooltips": {
         "Nullification +42": "+42 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore II": "12% Equipment critical chance for Negative Energy and Poison spells.",
-        "Lesser False Life": "+5 maximum HP. No stacking type printed."
+        "Lesser False Life": "This item grants the wearer +5 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 2,
+        "scope": "wearer",
+        "hit_points": 5,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +5 maximum health."
       }
     },
     "Robe of Shadow (level 8)": {
@@ -14097,13 +14179,25 @@
         [
           2,
           1
+        ],
+        [
+          3,
+          2
         ]
       ],
       "tooltips": {
         "Nullification +54": "+54 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore III": "13% Equipment critical chance for Negative Energy and Poison spells.",
-        "False Life": "+10 maximum HP. No stacking type printed.",
+        "False Life": "This item grants the wearer +10 maximum health.",
         "Nightshield": "Caster level 8, one charge, one recharged per day."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 10,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +10 maximum health.",
+        "following": "Reaper Armor Enchantment"
       }
     },
     "Robe of Shadow (level 12)": {
@@ -14127,14 +14221,26 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 8, 2 charges, 2 recharged per day.",
         "Nullification +66": "+66 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore IV": "14% Equipment critical chance for Negative Energy and Poison spells.",
-        "Improved False Life": "+20 maximum HP. No stacking type printed.",
+        "Improved False Life": "This item grants the wearer +20 maximum health.",
         "Necromancy Focus I": "+1 Equipment to the DC of Necromancy spells."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 20,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +20 maximum health.",
+        "following": "Necromancy Focus I"
       }
     },
     "Robe of Shadow (level 16)": {
@@ -14158,14 +14264,26 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 14, 3 charges, 3 recharged per day.",
         "Nullification +78": "+78 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore V": "15% Equipment critical chance for Negative Energy and Poison spells.",
-        "Greater False Life": "+30 maximum HP. No stacking type printed.",
+        "Greater False Life": "This item grants the wearer +30 maximum health.",
         "Necromancy Focus I": "+1 Equipment to the DC of Necromancy spells."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 30,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +30 maximum health.",
+        "following": "Necromancy Focus I"
       }
     },
     "Epic Robe of Shadow (level 20)": {
@@ -14190,15 +14308,27 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 14, five charges, five recharged per day.",
         "Nullification +90": "+90 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore VI": "Passive 16% Equipment critical chance for Negative Energy and Poison spells.",
-        "Superior False Life": "+40 maximum HP. No stacking type printed.",
+        "Superior False Life": "This item grants the wearer +40 maximum health.",
         "Necromancy Focus II": "+2 Equipment to the DC of Necromancy spells.",
         "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus II"
       }
     },
     "Epic Robe of Shadow (level 24)": {
@@ -14223,15 +14353,27 @@
         [
           2,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
         "Nightshield": "Caster level 14, five charges, five recharged per day.",
         "Nullification +114": "+114 Equipment to Negative (Necrotic) and Poison Spell Power.",
         "Void Lore VI": "Passive 16% Equipment critical chance for Negative Energy and Poison spells.",
-        "Superior False Life": "+40 maximum HP. No stacking type printed.",
+        "Superior False Life": "This item grants the wearer +40 maximum health.",
         "Necromancy Focus III": "+3 Equipment to the DC of Necromancy spells.",
         "Boon of Undeath": "When struck, Inflict Light Wounds is cast on the wearer."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus III"
       }
     },
     "Ruby Encrusted Gauntlets": {
@@ -21212,6 +21354,216 @@
           "Extend": 1,
           "Empower": 2
         }
+      }
+    },
+    "Epic Docent of Shadow (level 28)": {
+      "name": "Epic Docent of Shadow (level 28)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_28)",
+      "slot": "Armor",
+      "ml": 28,
+      "type": "Docents",
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "revision": 722202,
+      "prefix": [
+        "Nightshield",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior False Life": "This item grants the wearer +40 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus +7"
+      }
+    },
+    "Epic Robe of Shadow (level 28)": {
+      "name": "Epic Robe of Shadow (level 28)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_28)",
+      "slot": "Armor",
+      "ml": 28,
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722758,
+      "prefix": [
+        "Nightshield",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior False Life": "This item grants the wearer +40 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus +7"
+      }
+    },
+    "Legendary Docent of Shadow (level 32)": {
+      "name": "Legendary Docent of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_32)",
+      "slot": "Armor",
+      "ml": 32,
+      "type": "Docents",
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "revision": 722714,
+      "prefix": [
+        "Nightshield",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior False Life": "This item grants the wearer +40 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus +10"
+      }
+    },
+    "Legendary Docent of Shadow (level 36)": {
+      "name": "Legendary Docent of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_36)",
+      "slot": "Armor",
+      "ml": 36,
+      "type": "Docents",
+      "wiki_type": "Docent",
+      "race_required": "Warforged",
+      "revision": 722204,
+      "prefix": [
+        "Nightshield",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior False Life": "This item grants the wearer +40 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus +14"
+      }
+    },
+    "Legendary Robe of Shadow (level 32)": {
+      "name": "Legendary Robe of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Robe_of_Shadow_(level_32)",
+      "slot": "Armor",
+      "ml": 32,
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722759,
+      "prefix": [
+        "Nightshield",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior False Life": "This item grants the wearer +40 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus +10"
+      }
+    },
+    "Legendary Robe of Shadow (level 36)": {
+      "name": "Legendary Robe of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Robe_of_Shadow_(level_36)",
+      "slot": "Armor",
+      "ml": 36,
+      "type": "Cloth armor",
+      "wiki_type": "Clothing/Robe",
+      "race_excluded": "Warforged",
+      "revision": 722760,
+      "prefix": [
+        "Nightshield",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "tooltips": {
+        "Superior False Life": "This item grants the wearer +40 maximum health."
+      },
+      "false_life_receipt": {
+        "position": 3,
+        "scope": "wearer",
+        "hit_points": 40,
+        "stated_bonus_type": null,
+        "tooltip": "This item grants the wearer +40 maximum health.",
+        "following": "Necromancy Focus +14"
       }
     }
   }

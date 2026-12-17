@@ -1530,6 +1530,164 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    shadow_health = {
+        "Docent of Shadow (level 4)": (722708, "Docents", "Docent", "race_required", [[1, 0], [2, 1]]),
+        "Robe of Shadow (level 4)": (722205, "Cloth armor", "Clothing/Robe", "race_excluded", [[0, 0], [1, 1], [2, 2]]),
+    }.get(row["name"])
+    if shadow_health:
+        rev, kind, wiki_kind, race_field, positions = shadow_health
+        shadow_docent = kind == "Docents"
+        receipt = {"position": 2, "scope": "wearer", "hit_points": 5, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +5 maximum health."}
+        carrier = item.get("affix_carrier_source")
+        if (tail or (not (carrier or "").startswith("partial:item:passive:") if shadow_docent else carrier is not None)
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 4, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != positions
+                or row["prefix"] != ["Nullification +42", "Void Lore II", "Lesser False Life"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Lesser False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-four Shadow False Life source or ownership")
+    shadow8 = {
+        "Docent of Shadow (level 8)": (722709, "Docents", "Docent", "race_required"),
+        "Robe of Shadow (level 8)": (722206, "Cloth armor", "Clothing/Robe", "race_excluded"),
+    }.get(row["name"])
+    if shadow8:
+        rev, kind, wiki_kind, race_field = shadow8
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 10, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +10 maximum health.", "following": "Reaper Armor Enchantment"}
+        if (tail or item.get("affix_carrier_source") is not None
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 8, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != [[1,0],[2,1],[3,2]]
+                or row["prefix"] != ["Nightshield", "Nullification +54", "Void Lore III", "False Life"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-eight Shadow False Life source or ownership")
+    shadow12 = {
+        "Docent of Shadow (level 12)": (730310, "Docents", "Docent", "race_required", [[1,0],[2,1],[3,2],[4,3]]),
+        "Robe of Shadow (level 12)": (722207, "Cloth armor", "Clothing/Robe", "race_excluded", [[2,0],[3,1]]),
+    }.get(row["name"])
+    if shadow12:
+        rev, kind, wiki_kind, race_field, coordinates = shadow12
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 20, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +20 maximum health.", "following": "Necromancy Focus I"}
+        if (tail or (not (item.get("affix_carrier_source") or "").startswith("partial:item:passive:") if kind == "Cloth armor" else item.get("affix_carrier_source") is not None)
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 12, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != coordinates
+                or row["prefix"] != ["Nightshield", "Nullification +66", "Void Lore IV", "Improved False Life", "Necromancy Focus I"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Improved False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-twelve Shadow False Life source or ownership")
+    shadow16 = {
+        "Docent of Shadow (level 16)": (722711, "Docents", "Docent", "race_required", [[2,0],[3,1]]),
+        "Robe of Shadow (level 16)": (722754, "Cloth armor", "Clothing/Robe", "race_excluded", [[2,0],[3,1]]),
+    }.get(row["name"])
+    if shadow16:
+        rev, kind, wiki_kind, race_field, coordinates = shadow16
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 30, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +30 maximum health.", "following": "Necromancy Focus I"}
+        if (tail or not (item.get("affix_carrier_source") or "").startswith("partial:item:passive:")
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 16, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != coordinates
+                or row["prefix"] != ["Nightshield", "Nullification +78", "Void Lore V", "Greater False Life", "Necromancy Focus I"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Greater False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-sixteen Shadow False Life source or ownership")
+    shadow20 = {
+        "Epic Docent of Shadow (level 20)": (722712, "Docents", "Docent", "race_required", [[2,0],[3,1]]),
+        "Epic Robe of Shadow (level 20)": (722756, "Cloth armor", "Clothing/Robe", "race_excluded", [[2,0],[3,1]]),
+    }.get(row["name"])
+    if shadow20:
+        rev, kind, wiki_kind, race_field, coordinates = shadow20
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 40, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +40 maximum health.", "following": "Necromancy Focus II"}
+        if (tail or not (item.get("affix_carrier_source") or "").startswith("partial:item:passive:")
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 20, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != coordinates
+                or row["prefix"] != ["Nightshield", "Nullification +90", "Void Lore VI", "Superior False Life", "Necromancy Focus II", "Boon of Undeath"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Superior False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-twenty Shadow False Life source or ownership")
+    shadow24 = {
+        "Epic Docent of Shadow (level 24)": (722713, "Docents", "Docent", "race_required", [[2,0],[3,1]]),
+        "Epic Robe of Shadow (level 24)": (722757, "Cloth armor", "Clothing/Robe", "race_excluded", [[2,0],[3,1]]),
+    }.get(row["name"])
+    if shadow24:
+        rev, kind, wiki_kind, race_field, coordinates = shadow24
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 40, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +40 maximum health.", "following": "Necromancy Focus III"}
+        if (tail or not (item.get("affix_carrier_source") or "").startswith("partial:item:passive:")
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 24, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != coordinates
+                or row["prefix"] != ["Nightshield", "Nullification +114", "Void Lore VI", "Superior False Life", "Necromancy Focus III", "Boon of Undeath"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Superior False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-twenty-four Shadow False Life source or ownership")
+    shadow28 = {
+        "Epic Docent of Shadow (level 28)": (722202, "Docents", "Docent", "race_required"),
+        "Epic Robe of Shadow (level 28)": (722758, "Cloth armor", "Clothing/Robe", "race_excluded"),
+    }.get(row["name"])
+    if shadow28:
+        rev, kind, wiki_kind, race_field = shadow28
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 40, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +40 maximum health.", "following": "Necromancy Focus +7"}
+        if (tail or not (item.get("affix_carrier_source") or "").startswith("partial:lines:")
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 28, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != [[3,0]]
+                or row["prefix"] != ["Nightshield", "Nullification +139", "Void Lore +20%",
+                    "Superior False Life", "Necromancy Focus +7", "Boon of Undeath"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Superior False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-twenty-eight Shadow False Life source or ownership")
+    shadow32 = {
+        "Legendary Docent of Shadow (level 32)": (722714, "Docents", "Docent", "race_required"),
+        "Legendary Robe of Shadow (level 32)": (722759, "Cloth armor", "Clothing/Robe", "race_excluded"),
+    }.get(row["name"])
+    if shadow32:
+        rev, kind, wiki_kind, race_field = shadow32
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 40, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +40 maximum health.", "following": "Necromancy Focus +10"}
+        if (tail or not (item.get("affix_carrier_source") or "").startswith("partial:lines:")
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 32, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != [[3,0]]
+                or row["prefix"] != ["Nightshield", "Nullification +153", "Void Lore +22%",
+                    "Superior False Life", "Necromancy Focus +10", "Boon of Undeath"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Superior False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-thirty-two Shadow False Life source or ownership")
+    shadow36 = {
+        "Legendary Docent of Shadow (level 36)": (722204, "Docents", "Docent", "race_required"),
+        "Legendary Robe of Shadow (level 36)": (722760, "Cloth armor", "Clothing/Robe", "race_excluded"),
+    }.get(row["name"])
+    if shadow36:
+        rev, kind, wiki_kind, race_field = shadow36
+        receipt = {"position": 3, "scope": "wearer", "hit_points": 40, "stated_bonus_type": None,
+                   "tooltip": "This item grants the wearer +40 maximum health.", "following": "Necromancy Focus +14"}
+        if (tail or not (item.get("affix_carrier_source") or "").startswith("partial:lines:")
+                or (row["revision"], row["ml"], row["slot"], row["type"], row["wiki_type"])
+                    != (rev, 36, "Armor", kind, wiki_kind)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row.get(race_field) != "Warforged" or row["positions"] != [[3,0]]
+                or row["prefix"] != ["Nightshield", "Nullification +166", "Void Lore +24%",
+                    "Superior False Life", "Necromancy Focus +14", "Boon of Undeath"]
+                or row.get("false_life_receipt") != receipt
+                or row["tooltips"].get("Superior False Life") != receipt["tooltip"]):
+            raise ValueError(f"{item['name']}: changed level-thirty-six Shadow False Life source or ownership")
     if row["name"] in ("Legendary Elder's Focus", "Skiver"):
         elder = row["name"] == "Legendary Elder's Focus"
         path, kind, slot, ml, revision, prior, feats = (
@@ -1678,7 +1836,35 @@ def restore(item, row, metadata):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
         label = row["prefix"][printed]
-        if noxious_enlarge and printed == noxious_enlarge[2]:
+        if shadow_health and printed == 2:
+            # Preserve the existing optimizer stacking bucket, not a bonus type
+            # asserted by the printed item tooltip.
+            grants = [("False Life", "Enhancement", "5")]
+        elif shadow8 and printed == 3:
+            # Previously established internal competition bucket; no printed type.
+            grants = [("False Life", "Enhancement", "10")]
+        elif shadow12 and printed == 3:
+            # Previously established internal competition bucket; no printed type.
+            grants = [("False Life", "Enhancement", "20")]
+        elif shadow16 and printed == 3:
+            # Previously established internal competition bucket; no printed type.
+            grants = [("False Life", "Enhancement", "30")]
+        elif shadow20 and printed == 3:
+            # Previously established internal competition bucket; no printed type.
+            grants = [("False Life", "Enhancement", "40")]
+        elif shadow24 and printed == 3:
+            # Previously established internal competition bucket; no printed type.
+            grants = [("False Life", "Enhancement", "40")]
+        elif shadow28 and printed == 3:
+            # Existing competition bucket, not a Wiki-stated type.
+            grants = [("False Life", "Enhancement", "40")]
+        elif shadow32 and printed == 3:
+            # Existing competition bucket, not a Wiki-stated type.
+            grants = [("False Life", "Enhancement", "40")]
+        elif shadow36 and printed == 3:
+            # Existing competition bucket, not a Wiki-stated type.
+            grants = [("False Life", "Enhancement", "40")]
+        elif noxious_enlarge and printed == noxious_enlarge[2]:
             # Preserve the existing optimizer rank and internal competition
             # bucket; the Wiki prints no bonus type.
             grants = [("Efficient Metamagic - Enlarge", "Enhancement", noxious_enlarge[3])]

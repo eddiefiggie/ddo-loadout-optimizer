@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12172026.3 sources fourteen more fixed metamagic placements from individually reviewed DDO Wiki evidence. Fixed-affix coverage reaches 25,244 of 26,528 placements, leaving 1,284 fallbacks. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+Build 12172026.4 sources 24 more fixed item effects from reviewed DDO Wiki receipts: 18 Shadow apparel False Life effects and six Dream Visor Spot effects. Fixed coverage reaches 25,268 of 26,528 placements, leaving 1,260 fallbacks. Item and scoring output are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12172026.2 sources fourteen more fixed item placements from individually reviewed DDO Wiki evidence. Fixed-affix coverage reaches 25,230 of 26,528 placements, leaving 1,298 fallbacks. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
@@ -204,7 +204,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12172026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12172026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
