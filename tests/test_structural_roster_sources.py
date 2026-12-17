@@ -2081,6 +2081,45 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
             c.carrier_affixes(original)
 
 
+def _assert_noxious_enlarge_sources_preserve_rank_order_and_single_ownership():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c, wiki_armor_effects as w
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    meta = HM.load()["records"]
+    for index, name, rev, rank, fire, lore, order in (
+        (6071, "Noxious Embers", 633792, "1", "78", "3", (0, 2, 1, 3)),
+        (2148, "Epic Noxious Embers", 684823, "2", "142", "12", (0, 1, 2, 3)),
+    ):
+        item = raw[index]
+        row = w.armor_effect_hosts()[name]
+        assert item["name"] == name
+        assert all(a["name"] != "Efficient Metamagic - Enlarge" for a in item["affixes"])
+        grants = [
+            dict(name="Lesser Maximize clicky", type="Bool", value=1),
+            dict(name="Efficient Metamagic - Enlarge", type="Enhancement", value=rank),
+            dict(name="Fire Spell Power", type="Equipment", value=fire),
+            dict(name="Spell Lore", type="Equipment", value=lore),
+        ]
+        assert c.carrier_affixes(item) == (rev, [grants[i] for i in order])
+        printed = 2 if rank == "1" else 1
+        bad_prefix = list(row["prefix"])
+        bad_prefix[printed] = "Efficient Metamagic - Enlarge III"
+        for bad in (
+            dict(row, prefix=bad_prefix),
+            dict(row, positions=[]),
+            dict(row, revision=rev + 1),
+            dict(row, metamagic_receipt={"revision": 741329, "stated_bonus_type": "Enhancement"}),
+        ):
+            signed = dict(item, armor_effect_source=w.signature(bad, item["affixes"], item["affix_carrier_source"]))
+            with TestCase().assertRaises(ValueError):
+                w.restore(signed, bad, meta[name])
+        duplicate = [*item["affixes"], grants[1]]
+        signed = dict(item, affixes=duplicate,
+                      armor_effect_source=w.signature(row, duplicate, item["affix_carrier_source"]))
+        with TestCase().assertRaises(ValueError):
+            w.restore(signed, row, meta[name])
+
+
 def test_activated_items_reject_changed_intervening_effects_and_rank_ownership():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
@@ -2161,6 +2200,7 @@ def test_individual_activations_preserve_separate_owners_and_base_charges():
         c.activated_prefix_carrier(items["Noxious Embers"], receipts["Noxious Embers"],
                                    dict(row, lines=[*row["lines"][:-1], "Spell Lore VI"]))
     assert "Drow Captain's Mask" not in rows and receipts["Drow Captain's Mask"]["revid"] == 702010
+    _assert_noxious_enlarge_sources_preserve_rank_order_and_single_ownership()
 
 
 def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
@@ -2174,7 +2214,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
     assert len(owners) == 731 and len(rows) == 722
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1549
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1553
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2243,6 +2283,31 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
                 c.passive_item_carrier(item, receipts[n], dict(row, category_revision=0))
             with TestCase().assertRaises(ValueError):
                 c.passive_item_carrier(dict(item, affixes=[rebuilt[0], *item["affixes"]]), receipts[n], row)
+
+        if n in ("Conduit of the Arcane", "Legendary Conduit of the Arcane"):
+            heroic = n == "Conduit of the Arcane"
+            rule = row["metamagic_receipt"]
+            expected = {"Maximize": 2} if heroic else {"Maximize": 4, "Empower": 2, "Intensify": 2}
+            assert rule["discount_sp"] == expected and rule["stated_bonus_type"] is None
+            assert [g["name"] for g in rebuilt] == [
+                "Wizardry", *["Efficient Metamagic - " + feat for feat in expected]]
+            assert [g["value"] for g in rebuilt] == (
+                ["41", "1"] if heroic else ["269", "2", "2", "2"])
+            wrong_lines = [*row["lines"]]
+            wrong_lines[1] = "Efficient Metamagic - Maximize " + ("II" if heroic else "I")
+            for state in (
+                dict(row, lines=wrong_lines),
+                dict(row, lines=[row["lines"][0], *reversed(row["lines"][1:])])
+                    if not heroic else dict(row, ml=29),
+                dict(row, metamagic_receipt=dict(rule, stated_bonus_type="Enhancement")),
+                dict(row, metamagic_receipt=dict(rule, revision=0)),
+            ):
+                with TestCase().assertRaises(ValueError):
+                    c.passive_item_carrier(item, receipts[n], state)
+            grants = [list(g) for g in receipts[n]["affixes"]]
+            grants.append(["Efficient Metamagic - Maximize", "Enhancement", 2 if heroic else 1])
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, dict(receipts[n], affixes=grants), row)
 
         if n in ("Marilith Chain", "Cavalry Plate (level 4)", "Legendary Tourney Armor"):
             printed = 1 if n.startswith("Cavalry") else 2
@@ -2529,7 +2594,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 719 and owners.keys() == records.keys()
+    assert len(records) == 720 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2555,8 +2620,22 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert rev == revision and dagger["affixes"] == []
         assert grants[1:5] == [bane] * 4 and grants.count(bane) == 4
         restored_banes += grants.count(bane)
-    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes == 2178 + 342
-    assert count == 1184
+    # The Conduit supplement is a separate source, but its placements
+    # still belong to this historical residual-plus-restored census.
+    restored_conduits = 0
+    for name, revision, feats in (
+        ("Conduit of the Arcane", 629109, ["Maximize"]),
+        ("Legendary Conduit of the Arcane", 631976, ["Maximize", "Empower", "Intensify"]),
+    ):
+        trinket = next(item for item in raw if item["name"] == name)
+        rev, grants = carriers.carrier_affixes(trinket)
+        assert rev == revision and trinket["affixes"] == []
+        assert [grant["name"] for grant in grants] == [
+            "Wizardry", *["Efficient Metamagic - " + feat for feat in feats]]
+        restored_conduits += len(grants) - 1  # Existing Wizardry was never a residual.
+    assert restored_conduits == 4
+    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits == 2178 + 342
+    assert count == 1194
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -3299,21 +3378,37 @@ def test_staff_selection_and_augmentation_keep_charge_rate_and_rank_distinct():
 
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, rev, positions in [
-        ("Epic Staff of Arcane Power", 689889, [[3, 0], [9, 5]]),
-        ("Legendary Staff of Arcane Power", 720050, [[0, 0], [4, 1]]),
+        ("Epic Staff of Arcane Power", 689889, [[3, 0], [4, 1], [5, 2], [6, 3], [7, 4], [9, 5]]),
+        ("Legendary Staff of Arcane Power", 720050, [[0, 0], [4, 1], [5, 2], [6, 3], [7, 4], [8, 5]]),
     ]:
         row, item = effects.armor_effect_hosts()[name], raw[name]
         assert row["revision"] == rev and row["positions"] == positions
-        assert len(item["affixes"]) == 4
+        assert not item["affixes"]
+        receipt = row["metamagic_receipt"]
+        assert receipt["revision"] == 741329 and receipt["rank"] == 2
+        assert receipt["stated_bonus_type"] is None
+        assert receipt["discount_sp"] == {"Maximize": 4, "Empower": 2, "Enlarge": 2, "Extend": 2}
         meta = HM.load()["records"][name]
         grants = effects.restore(item, row, meta)
         for printed, exported in positions:
             label = row["prefix"][printed]
             expected = (dict(name="Arcane Augmentation", type="Untyped", value="9")
-                        if label == "Arcane Augmentation IX" else dict(name=label + " clicky", type="Bool", value=1))
+                        if label == "Arcane Augmentation IX"
+                        else dict(name=label.removesuffix(" II"), type="Enhancement", value="2")
+                        if label.startswith("Efficient Metamagic - ")
+                        else dict(name=label + " clicky", type="Bool", value=1))
             assert grants[exported] == expected
-        with TestCase().assertRaises(ValueError):
-            effects.restore(item, dict(row, tooltips={"Spell Selection": "50 charges per day"}), meta)
+        for changed in (
+                dict(row, tooltips={"Spell Selection": "50 charges per day"}),
+                dict(row, positions=row["positions"][:-1]),
+                dict(row, metamagic_receipt=dict(receipt, rank=1)),
+                dict(row, metamagic_receipt=dict(receipt, stated_bonus_type="Enhancement")),
+                dict(row, metamagic_receipt=dict(receipt, discount_sp=dict(receipt["discount_sp"], Maximize=2)))):
+            resigned = dict(item, armor_effect_source=effects.signature(changed, [], item["affix_carrier_source"]))
+            if "Spell Selection" in changed.get("tooltips", {}):
+                resigned = item
+            with TestCase().assertRaises(ValueError):
+                effects.restore(resigned, changed, meta)
 
 def test_lolth_and_wind_howler_scopes_and_coordinates():
     from unittest import TestCase
@@ -4492,7 +4587,7 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Palisade, the Ward of Karliath", {"tooltips": {"Legendary Conditioning +15%": "+15 hit points."}}),
         ("Palisade, the Ward of Karliath", {"positions": [[1, 0], [3, 1]]}),
         ("Noxious Embers", {"tooltips": {"Lesser Maximize": "Five charges per day on the base item."}}),
-        ("Noxious Embers", {"positions": [[0, 0], [2, 1]]}),
+        ("Noxious Embers", {"positions": [[0, 0]]}),
         ("Null, the Darkness Without", {"positions": [[0, 0], [8, 8], [9, 9]]}),
         ("Null, the Darkness Without", {"tooltips": {"Nullification +145": "Off hand: +145 Equipment Negative and Poison Spell Power."}}),
         ("Null, the Darkness Without", {"tooltips": {"Healing Lore 21%": "Either hand: +21% Equipment Positive spell critical chance."}}),

@@ -3610,6 +3610,22 @@
           0
         ],
         [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
           9,
           5
         ]
@@ -3617,6 +3633,20 @@
       "tooltips": {
         "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
         "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
+      },
+      "metamagic_receipt": {
+        "revision": 741329,
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "rank": 2,
+        "scope": "additional cost of the respective feat",
+        "stacking": "highest like item effect; stacks with corresponding caster enhancement",
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 4,
+          "Empower": 2,
+          "Enlarge": 2,
+          "Extend": 2
+        }
       }
     },
     "Legendary Staff of Arcane Power": {
@@ -3646,11 +3676,41 @@
         [
           4,
           1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
         ]
       ],
       "tooltips": {
         "Staff of Arcane Power: Spell Selection": "Caster level 12; capacity 50 charges, 5 recharge per day.",
         "Arcane Augmentation IX": "+2 caster levels when casting first through ninth level sorcerer or wizard spells."
+      },
+      "metamagic_receipt": {
+        "revision": 741329,
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "rank": 2,
+        "scope": "additional cost of the respective feat",
+        "stacking": "highest like item effect; stacks with corresponding caster enhancement",
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 4,
+          "Empower": 2,
+          "Enlarge": 2,
+          "Extend": 2
+        }
       }
     },
     "Lolth's Protection": {
@@ -12889,12 +12949,45 @@
         [
           0,
           0
+        ],
+        [
+          2,
+          1
         ]
       ],
       "tooltips": {
         "Lesser Maximize": "Caster level 12, three charges per day. Black Abbot upgrade separately increases this to five per day.",
         "Combustion +78": "+78 Equipment Fire Spell Power.",
         "Efficient Metamagic - Enlarge I": "Reduces the additional spell point cost of Enlarge by 1."
+      },
+      "metamagic_receipt": {
+        "revision": 741329,
+        "stated_bonus_type": null
+      }
+    },
+    "Epic Noxious Embers": {
+      "slot": "Necklace",
+      "type": "Neck items",
+      "ml": 26,
+      "name": "Epic Noxious Embers",
+      "url": "/page/Item:Epic_Noxious_Embers",
+      "revision": 684823,
+      "wiki_type": "Jewelry/Necklace",
+      "race_required": "None",
+      "prefix": [
+        "Lesser Maximize — 5 Charges",
+        "Efficient Metamagic - Enlarge II"
+      ],
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tooltips": {},
+      "metamagic_receipt": {
+        "revision": 741329,
+        "stated_bonus_type": null
       }
     },
     "Null, the Darkness Without": {
