@@ -10897,19 +10897,13 @@
         "affix_carrier_source": "numeric:c424d80bfb58c9363b7d152b606cf4f4c16971bb1858f80e4089237a54fb94dd"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Conduit of the Arcane",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:20308e5749a8b83a0a093477ff425bb89af1914b318b9bb2e93b0198b8fb3d1f",
-        "affix_carrier_source": "partial:item:passive:01931a96d44c24824b0df42a026c2d016d3d87093b825a113d733a203e3cb75b"
+        "affix_carrier_source": "partial:item:passive:f6a058c15acbdaaaca4b110b347c91e82d5c51585946ca6e7e1ce35f864ccc29"
     },
     {
         "affixes": [
@@ -22368,11 +22362,6 @@
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "name": "Epic Noxious Embers",
@@ -22381,7 +22370,8 @@
         "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08",
         "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:activated:67ca7505f34f4dbc4d623e130dc2a3bcddeff04129490c010a3a287fed8dc31a"
+        "affix_carrier_source": "partial:item:activated:67ca7505f34f4dbc4d623e130dc2a3bcddeff04129490c010a3a287fed8dc31a",
+        "armor_effect_source": "332cdf47ff8e6d8d479ef09c981c3dd6066fd5f4d4d6918c0cfdbca34ee1aa7b"
     },
     {
         "affixes": [
@@ -23984,35 +23974,14 @@
         "affix_carrier_source": "numeric:6b9558f415f72c7e386970f6fe8e444757790788ea1cf3bbe3d616e8eca89ebe"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Staff of Arcane Power",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:category:item:passive:51da3a880bad40c6c86dd3893f21f78b941cf732aa3f4c017c76266827e5ae01",
-        "armor_effect_source": "d4d4f7c8a6d0800cf9d3a66ae23fb5d5f3df852e9bd23744fee1be4910b76e4d"
+        "armor_effect_source": "5f71018c0b8c192d82c4a0666913c778669a44d67950a6de1ea0f9e688e5dde5"
     },
     {
         "affixes": [],
@@ -40312,29 +40281,13 @@
         "affix_carrier_source": "numeric:d286df08974b299c1e55b9ee6fa6665d0ec030fb484594e68b5c200d4c11c196"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Conduit of the Arcane",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:403e0650b6154e1ad9859d491e89dd13d44712fec897c74e316da5ba89b53878",
-        "affix_carrier_source": "partial:item:passive:fb5af76c6d99e73d21fa7110bb031ba321b377dbaeda2804455091ccab0e1106"
+        "affix_carrier_source": "partial:item:passive:8495181357da61bf9880ccc0b74d8329e33b7adc8de191c1293981350be586b7"
     },
     {
         "affixes": [
@@ -53843,35 +53796,14 @@
         "orb_prefix_source": "cba5e25da2dadf72a3d8d71bbf0c3fcd7f37c6e6ca686cac52f15a0975c1191f"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Staff of Arcane Power",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:activated:01c568c96e96240757ca02540552cdd5eea5b68370c4efa3ede3df3081c1ed9d",
-        "armor_effect_source": "a71f36a7b6d9f1cfc1e70edc06aa2272c25829cdc278e75972cd24d248cf639c"
+        "armor_effect_source": "453c1f99ddbe6f722a85a23168287b87cd418d0083f49eda7b42f9bf8d7e8c49"
     },
     {
         "affixes": [],
@@ -63108,13 +63040,7 @@
         "armor_effect_source": "459a78365921750cafbba81c8c9348b909f919359d3d01c28c54471a4d27541f"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Enlarge",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Noxious Embers",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -63122,7 +63048,7 @@
         "fixed_raid_source": "27055a19bd53bb677d3b95904788cf0a2ca4b4cb2d22d4d0431964d3eca2278d",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
         "affix_carrier_source": "partial:item:activated:9435eb1840793e7306a79144dd2280cf9d387da3a61c801b3c513bbad06bc94a",
-        "armor_effect_source": "5256e16e5f53f2a0c08124f3f9613227b7cc7b37b6dc68e401ab0fe896b52609"
+        "armor_effect_source": "c7101c6cfaaf0cd8d826430a3a4701816be00ba52d86664525a1d86293b55f00"
     },
     {
         "affixes": [],

@@ -1494,6 +1494,29 @@ def _maximize_rank(row, correction):
     return dict(name=stat, type=correction["type"], value=rank)
 
 
+# Variant item pages print four tier-II effects. The separate Wiki rule owns
+# magnitude and same-feat stacking; it does not name an Enhancement bonus.
+_STAFF_RANK_II = tuple(f"Efficient Metamagic - {feat} II" for feat in
+                       ("Maximize", "Empower", "Enlarge", "Extend"))
+_STAFF_RULE = {
+    "revision": 741329, "url": "https://ddowiki.com/page/Efficient_Metamagic", "rank": 2,
+    "scope": "additional cost of the respective feat",
+    "stacking": "highest like item effect; stacks with corresponding caster enhancement",
+    "stated_bonus_type": None,
+    "discount_sp": {"Maximize": 4, "Empower": 2, "Enlarge": 2, "Extend": 2},
+}
+_STAFF_METAMAGIC = {
+    "Epic Staff of Arcane Power": (689889, 20, 4, 1, [[3, 0], [9, 5]]),
+    "Legendary Staff of Arcane Power": (720050, 30, 5, 2, [[0, 0], [4, 1]]),
+}
+
+_NOXIOUS_ENLARGE_RULE = {"revision": 741329, "stated_bonus_type": None}
+_NOXIOUS_ENLARGE = {
+    "Noxious Embers": (633792, 13, 2, "1"),
+    "Epic Noxious Embers": (684823, 26, 1, "2"),
+}
+
+
 def restore(item, row, metadata):
     tail = list(item["affixes"])
     identity_revision = metadata.get("revid")
@@ -1550,13 +1573,39 @@ def restore(item, row, metadata):
                 {"minor_artifact": True, "maximum_filigree_slots": 3} or tail):
             raise ValueError("The Brass Admiral: changed artifact capacity receipt")
         tail.append(dict(name="Max Filigree Slots", type="Untyped", value="3"))
+    staff_metamagic = _STAFF_METAMAGIC.get(row["name"])
+    if staff_metamagic:
+        rev, ml, printed, exported, kept = staff_metamagic
+        if (tail or (row["revision"], row["ml"], row["slot"], row["type"])
+                != (rev, ml, "Weapon", "Quarterstaffs")
+                or row["prefix"][printed:printed + 4] != list(_STAFF_RANK_II)
+                or row["positions"] != sorted([*kept, *[[printed + i, exported + i] for i in range(4)]])
+                or row.get("metamagic_receipt") != _STAFF_RULE):
+            raise ValueError(f"{item['name']}: changed staff metamagic source or coordinates")
+    noxious_enlarge = _NOXIOUS_ENLARGE.get(row["name"])
+    if noxious_enlarge:
+        rev, ml, printed, _ = noxious_enlarge
+        heroic = printed == 2
+        prefix = (["Lesser Maximize", "Combustion +78", "Efficient Metamagic - Enlarge I"]
+                  if heroic else ["Lesser Maximize — 5 Charges", "Efficient Metamagic - Enlarge II"])
+        residual = [] if heroic else [dict(name="Lesser Maximize clicky", type="Bool", value=1)]
+        coords = [[0, 0], [2, 1]] if heroic else [[1, 1]]
+        if ((row["revision"], row["ml"], row["slot"], row["type"])
+                != (rev, ml, "Necklace", "Neck items") or row["prefix"] != prefix
+                or row["positions"] != coords or tail != residual
+                or row.get("metamagic_receipt") != _NOXIOUS_ENLARGE_RULE):
+            raise ValueError(f"{item['name']}: changed Enlarge source, identity, or ownership")
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
         label = row["prefix"][printed]
-        if sacred and printed == sacred[1]:
+        if noxious_enlarge and printed == noxious_enlarge[2]:
+            # Preserve the existing optimizer rank and internal competition
+            # bucket; the Wiki prints no bonus type.
+            grants = [("Efficient Metamagic - Enlarge", "Enhancement", noxious_enlarge[3])]
+        elif sacred and printed == sacred[1]:
             revision, _, rank = sacred
             if (row["revision"] != revision or label != f"Sacred +{rank}"
                     or row["tooltips"].get(label) != f"Wearers able to turn undead: +{rank} Enhancement to effective turning level."):
@@ -1567,6 +1616,11 @@ def restore(item, row, metadata):
                 grants = [("Arcane Augmentation", "Untyped", "9")]
             elif label == "Staff of Arcane Power: Spell Selection":
                 grants = [(label + " clicky", "Bool", 1)]
+            elif staff_metamagic and label in _STAFF_RANK_II:
+                # Rank input and existing item-competition bucket only. The
+                # Wiki does not name a bonus type; Maximize's reviewed value
+                # correction still doubles the spell-point reduction below.
+                grants = [(label.removesuffix(" II"), "Enhancement", "2")]
             else:
                 raise ValueError(f"Unsupported arcane staff occurrence {label!r}")
         elif row["name"] in ("Lolth's Protection", "Legendary Lolth's Protection"):

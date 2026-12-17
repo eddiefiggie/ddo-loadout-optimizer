@@ -1860,6 +1860,34 @@ def passive_item_carrier(item, receipt, row):
         retained[label] = ("Efficient Metamagic - Maximize", "Enhancement", str(rank))
         retained.pop("Lesser Displacement", None)
         ranked["Lesser Displacement"] = ["Lesser Displacement", "Bool", 1]
+    if revision in (629109, 631976):
+        heroic = revision == 629109
+        host = "Conduit of the Arcane" if heroic else "Legendary Conduit of the Arcane"
+        level, wizardry = (3, 41) if heroic else (29, 269)
+        feats = ("Maximize",) if heroic else ("Maximize", "Empower", "Intensify")
+        rank = 1 if heroic else 2
+        numeral = "I" if heroic else "II"
+        stats = ["Efficient Metamagic - " + feat for feat in feats]
+        labels = [stat + " " + numeral for stat in stats]
+        # These ranks preserve the historical carrier shape. The existing
+        # value correction turns the Maximize rank into its SP discount.
+        compatible = [[stat, "Enhancement", rank] for stat in stats]
+        evidence = {
+            "revision": 741329,
+            "stated_bonus_type": None,
+            "discount_sp": {feat: rank * (2 if feat == "Maximize" else 1) for feat in feats},
+        }
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Trinket items", "Trinket", level)
+                or row.get("metamagic_receipt") != evidence
+                or row["lines"] != [f"Wizardry +{wizardry}", *labels]
+                or grants != [["Wizardry", "Enhancement", wizardry]]
+                or tail):
+            raise ValueError(f"{name}: changed Conduit host, position, rank, rule or ownership")
+        # Rank is in the supplemental printed-line receipt, not the general
+        # Wiki template harvest. Keep those independent audit counts intact.
+        grants = [*grants, *compatible]
+        ranked.update(zip(labels, compatible))
     if revision == 684801:
         retained["Arcane Casting Dexterity"] = ("Arcane Casting Dexterity", "Untyped", "10")
         retained.pop("Blurry", None)

@@ -16242,15 +16242,28 @@
       "ml": 3,
       "item_revision": 629109,
       "lines": [
-        "Wizardry +41"
+        "Wizardry +41",
+        "Efficient Metamagic - Maximize I"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 2
+        }
+      }
     },
     "Legendary Conduit of the Arcane": {
       "name": "Legendary Conduit of the Arcane",
@@ -16260,15 +16273,42 @@
       "ml": 29,
       "item_revision": 631976,
       "lines": [
-        "Wizardry +269"
+        "Wizardry +269",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Intensify II"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 4,
+          "Empower": 2,
+          "Intensify": 2
+        }
+      }
     },
     "Dragonmarked Necklace": {
       "name": "Dragonmarked Necklace",
