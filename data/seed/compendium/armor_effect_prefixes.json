@@ -20803,6 +20803,108 @@
       "clicky_category": "Summon Monster IX clicky items",
       "charges": 3,
       "recharge_per_day": 3
+    },
+    "Legendary Diabolist's Robe": {
+      "name": "Legendary Diabolist's Robe",
+      "url": "/page/Item:Legendary_Diabolist%27s_Robe",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 689635,
+      "prefix": [
+        "Summon Monster IX — 5 Charges (Recharged/Day:5)",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Charisma +14",
+        "Conjuration Focus +9",
+        "Spell Resistance +41"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Summon Monster IX clicky",
+      "clicky_category": "Summon Monster IX clicky items",
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Legendary Dragon's Eye": {
+      "name": "Legendary Dragon's Eye",
+      "url": "/page/Item:Legendary_Dragon%27s_Eye",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 632130,
+      "prefix": [
+        "Greater Efficacy — 5 Charges (Recharged/Day:5)",
+        "Wizardry +291",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Greater Efficacy clicky",
+      "clicky_category": "Greater Efficacy clicky items",
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Legendary Helm of Frost": {
+      "name": "Legendary Helm of Frost",
+      "url": "/page/Item:Legendary_Helm_of_Frost",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 720060,
+      "prefix": [
+        "Polar Ray — 5 Charges (Recharged/Day:5)",
+        "Glaciation +151",
+        "Charisma +14",
+        "Magical Sheltering +36",
+        "Cold Resistance +54"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Polar Ray clicky",
+      "clicky_category": "Polar Ray clicky items",
+      "charges": 5,
+      "recharge_per_day": 5
+    },
+    "Legendary Illusionist's Garb": {
+      "name": "Legendary Illusionist's Garb",
+      "url": "/page/Item:Legendary_Illusionist%27s_Garb",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 689636,
+      "prefix": [
+        "Prismatic Spray — 5 Charges (Recharged/Day:5)",
+        "+15 Enhancement Bonus",
+        "Intelligence +13",
+        "Will Save +12",
+        "Illusion Focus +8",
+        "False Life +51"
+      ],
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "activation": "Activated Prismatic Spray clicky",
+      "clicky_category": "Prismatic Spray clicky items",
+      "charges": 5,
+      "recharge_per_day": 5
     }
   }
 }
