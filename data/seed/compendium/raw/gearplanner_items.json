@@ -15323,62 +15323,38 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3e3a64bee342f174ffd5984c49108efbc199a0aa507d97718e67c131ff91e45f",
-        "armor_effect_source": "c54ac8ff2512af2ea024b02c4398f14651f6dada0240b3f095f414f9c8fc618b"
+        "armor_effect_source": "3d2a63b7308abec1dfb7ebe4a6d46d668f57ab694348aab0240259c460ef8c77"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Shadow (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f",
-        "armor_effect_source": "298aaa1167c71f638038c0a24eaf627d0099dbeeac760098cdff39ff3c4cfcba"
+        "armor_effect_source": "268994e1e0efc89fcc60a5a2ce74a66456ee2a0cc44b3e42497fd9065d827246"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c",
         "affix_carrier_source": "partial:item:passive:22d81d207dfb975e79feb824840aa32c5f67b0d1a448bdda3e4e60ccda94d36c",
-        "armor_effect_source": "b49e50f978e1a7fcce626e1fb636153d0271f75c562b042eaa6f8953b7ca8f5d"
+        "armor_effect_source": "90f68520c69be68c02c2b7745dca9e3b4a7295410c96693865bd880e6ccc0e98"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Shadow (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "f2538d43abc648cf476cf504b9fada639043a1672702282b2b156a404eee5cfd"
+        "armor_effect_source": "2ed9b9b8a9b98ed4e22270ed50f8fdf1d313f9540fca508b2cbd5298368cfed8"
     },
     {
         "affixes": [],
@@ -16287,11 +16263,6 @@
                 "name": "Dream Vision",
                 "type": "Competence",
                 "value": "1"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Dream Visor (level 12)",
@@ -16299,7 +16270,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8f800b31724e155d10213b88b03d17e29f2f2ec2cfebd1b2697176f7b435bb58"
+        "url_source": "wiki_socket_path:8f800b31724e155d10213b88b03d17e29f2f2ec2cfebd1b2697176f7b435bb58",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "9359f604d9a24c64f9b98881ba4079ff0009c4391d30588c2c5ac731a29b28b9"
     },
     {
         "affixes": [
@@ -16307,11 +16280,6 @@
                 "name": "Dream Vision",
                 "type": "Competence",
                 "value": "1"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "13"
             }
         ],
         "name": "Dream Visor (level 13)",
@@ -16319,7 +16287,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bbbb00b9081b05560a6417a03dbdce51077470e2f41d9203a6c9db1a43adae6e"
+        "url_source": "wiki_socket_path:bbbb00b9081b05560a6417a03dbdce51077470e2f41d9203a6c9db1a43adae6e",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "37bdc32c11a865150f3dd639406a53b757572b978fe2fd5eb9a2c2aab0397032"
     },
     {
         "affixes": [
@@ -16327,11 +16297,6 @@
                 "name": "Dream Vision",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "15"
             }
         ],
         "name": "Dream Visor (level 14)",
@@ -16339,7 +16304,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9f7b1da77f8452cde1bf59116aae39f5d28b542ac51b5937101bb02aeff358ca"
+        "url_source": "wiki_socket_path:9f7b1da77f8452cde1bf59116aae39f5d28b542ac51b5937101bb02aeff358ca",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "f6e9051bdc5cdfc9ea658c23fe8c20b8725385e404afe57c4f8673ca80bb639d"
     },
     {
         "affixes": [
@@ -16347,18 +16314,15 @@
                 "name": "Dream Vision",
                 "type": "Competence",
                 "value": "3"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "17"
             }
         ],
         "name": "Dream Visor (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a27499719b5fa6e33d55a10cb277d4a2980697c3cb05aad5aedcd142e23208a1"
+        "url_source": "wiki_socket_path:a27499719b5fa6e33d55a10cb277d4a2980697c3cb05aad5aedcd142e23208a1",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "4f8843ba2a9d6d7c6544024eeaccf08f4175d506cc40c6c131ca46f53c12bae1"
     },
     {
         "affixes": [
@@ -16366,18 +16330,15 @@
                 "name": "Dream Vision",
                 "type": "Competence",
                 "value": "4"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "name": "Dream Visor (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5e7194c51dc45feb3b69d098025c4aac6c831e1a72a9f1e125d92b57f5cadc22"
+        "url_source": "wiki_socket_path:5e7194c51dc45feb3b69d098025c4aac6c831e1a72a9f1e125d92b57f5cadc22",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "e67a16ea0509a29f450a3ac4bc8ffda0eba6413a9ee1b2136295c8b8696af4f5"
     },
     {
         "affixes": [
@@ -16385,18 +16346,15 @@
                 "name": "Dream Vision",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "name": "Dream Visor (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d73af4aa55dbf56e71fffc5f91b5159879ceb9332ed32277adf61c5796a9b35f"
+        "url_source": "wiki_socket_path:d73af4aa55dbf56e71fffc5f91b5159879ceb9332ed32277adf61c5796a9b35f",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "9fcda89b2cebb41853b488e477c33923fe2d045a9145557b026f730cc4d7d240"
     },
     {
         "affixes": [
@@ -20408,49 +20366,32 @@
         "armor_effect_source": "858b04166abd492c35db3c6e5af22a0733812bd2422b56f65a4c9ed7729cd97c"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Shadow (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:22078e7a0eac93d96b10a1b630276e1088d3a7c8b9401d6777f76c9aabcc6933",
-        "armor_effect_source": "e09f48dc486d219310d826e7c4c3d0cc266dabb5307864e87284c618cfc0c3c3"
+        "armor_effect_source": "f91f1dad1d7d6f744d5390996512503a1b76187e16efaefa51cd0a70a07ca118"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Shadow (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:3706582a51e3ef71e57800a7c461f8386325da50c9f8470cb4ee8a26c4e14777",
-        "armor_effect_source": "e9a11cd3337ff4df6716327e51d6195e35171f1f9bc69b4b12263333901b826a"
+        "armor_effect_source": "844785d3e9b0940dfb99ee63358aeb3b00aa83af38a7bb29bf4e09fee8298555"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Docent of Shadow (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:lines:e7e8d1cbe570569b35748906257f7188ddfafbb36ab92ea936f2da827480eabc",
-        "occurrence_source": "7b74dcdfed1c5a29fa8a16eeba2b3511a1bec62469c52e1daaf60f9ef3c0dd0e"
+        "occurrence_source": "7b74dcdfed1c5a29fa8a16eeba2b3511a1bec62469c52e1daaf60f9ef3c0dd0e",
+        "armor_effect_source": "f2852a2f8ceddbe2159309e5f543cc07b4731332cddf6e4f7bc44fd95eadc3ed"
     },
     {
         "affixes": [],
@@ -23071,48 +23012,31 @@
         "affix_carrier_source": "partial:category:lines:c3285c583e0a3145c54c19f269dc70283b9fe7aa7b83286a5364e1ba27765d07"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Robe of Shadow (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:2b8d905c9c75269e540bb0d4e3e70e2b97108264b1ee10bf938deafa37370b59",
-        "armor_effect_source": "3e258578ee3e152bcd400d0bc96c9c45e1084cf7a24de6fd0cbe8476965dae9c"
+        "armor_effect_source": "2f375d0a2b1f9f184a7b6e91ed18706454f73dc270b2b7e065fb7674a50d72a8"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Robe of Shadow (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:5154059c61271c455597b4d7701fe50a68fe960f34f84948282990503897f2eb",
-        "armor_effect_source": "1a3d2a04e80a11abe33d1798d8668300ebfc8b9c28122963923dcb225a56d5a7"
+        "armor_effect_source": "5a8923e0580a60ed87b9223ece9eef3c76673366057dd7e10c3485bc4c4a9e5a"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Robe of Shadow (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:8a190f7c0c3a42d38a01ab05db686af0f017213fe5083fcb809a3ae6327f1810"
+        "affix_carrier_source": "partial:lines:8a190f7c0c3a42d38a01ab05db686af0f017213fe5083fcb809a3ae6327f1810",
+        "armor_effect_source": "7cb8160fc7ee93db718da6ce3611eae8feda03cbfc4bf1f7eec67be8d08fad6d"
     },
     {
         "affixes": [],
@@ -41907,34 +41831,24 @@
         "affix_carrier_source": "numeric:b481df6d92723aadcad1f7312b7ace430549bd7ef14d170906110ebdbcd41886"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Docent of Shadow (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:lines:1e4eb03e023f50c406574c766240f89092a4f5d97c98e562d7cc9f6fbd63f1a8",
-        "occurrence_source": "a39a866ce10974104a6a3190400e58c485f424b0ee2984a37df17c93e889be6b"
+        "occurrence_source": "a39a866ce10974104a6a3190400e58c485f424b0ee2984a37df17c93e889be6b",
+        "armor_effect_source": "a88d3180b015005e2c960c379047f3016124e63d9fb7ac4465a7673e061c0311"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Docent of Shadow (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:lines:3807b7b0feaace25794c8ab86ced13372994dd873d3d49bef3c08a438c1e132a",
-        "occurrence_source": "894bbf9e6574011d6c9cf52a0d352f11b131a95ecb36f3815ad6a937aaa1f1b2"
+        "occurrence_source": "894bbf9e6574011d6c9cf52a0d352f11b131a95ecb36f3815ad6a937aaa1f1b2",
+        "armor_effect_source": "7cb6b5e2ecaf40392b2fa693915de35c7f7b6b4dd51296cc1226db825073d9cc"
     },
     {
         "affixes": [],
@@ -51375,32 +51289,22 @@
         "affix_carrier_source": "numeric:1ae2391984159a3e54e6b2c8b4d0339d22bb008f24b56df5690c9c64714555d0"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Robe of Shadow (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:d37a53df74ef203e5f624cab2026a6b43be6b4f42cc8069f4b7d161b9040a3d8"
+        "affix_carrier_source": "partial:lines:d37a53df74ef203e5f624cab2026a6b43be6b4f42cc8069f4b7d161b9040a3d8",
+        "armor_effect_source": "c4e23638e6e0b9f5383e5bf4111d29438c1f2f2d61abc3605c418559aaeda815"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "40"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Robe of Shadow (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:5d83331af6b806bcbab095e20e5cfeadbc3590d6b3edf1cb3e1fd5db7ef62de4"
+        "affix_carrier_source": "partial:lines:5d83331af6b806bcbab095e20e5cfeadbc3590d6b3edf1cb3e1fd5db7ef62de4",
+        "armor_effect_source": "402a76f14c49645bbad0139eaba5404fb6fce999bbcba0a9f947fb802728cae1"
     },
     {
         "affixes": [],
@@ -68748,62 +68652,38 @@
         "affix_carrier_source": "printed:a9a81018a9f570b62b0214f9e3b22fe736cbff10861e3114a7fd7b2b7d67ac4f"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:49b135680005737a6c203fef45873ffb10270f8fc7ec59cbb64e6bd3279ed005",
-        "armor_effect_source": "5b8870e6902525ef11f3a542418fe8bc28d1cffbefda81d75c0136e962839cec"
+        "armor_effect_source": "76d100dff2898a4822807cadb28a869a3a0dcccf5bdeaa74bfb2281927d7f69b"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Shadow (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:089e9d2d67d1bdb1a5bd563ca40202ccd4bf59fc7bfcc4448e7c83709b040a8d",
-        "armor_effect_source": "a03931b4aa91a5fd4328fafbe245640ca09c0c8caa3029f3737fbfaa5aa89da8"
+        "armor_effect_source": "7419d4cb258ae59a9bb788fac997632eab956feda38fa5afd08609983ec58f2b"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:195ea7400dea1fd6a53aede71cfddfc3abfa9b6b256431258cfc9260ba967c1a",
-        "armor_effect_source": "dcf134d010780c91c2c7956d4a0e3d93c37c9b8debf733f15249a6bbd3fdac6f"
+        "armor_effect_source": "6051e94f3980f39d9157ea55277a04bc7eaf18e394cccefb14a7dab945f1e85e"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Shadow (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "723ec9b17d2765ed4cadda40ad25af862daad0313209aafd36d77ecc2c1cdb1f"
+        "armor_effect_source": "6e451c1654076446405ff68039e495de37af8cdaf797d88ea69d1382d4e8e013"
     },
     {
         "affixes": [],

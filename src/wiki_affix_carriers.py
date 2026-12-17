@@ -2850,6 +2850,47 @@ def restore_item_occurrences(item, receipt, row):
     if digest != item.get("occurrence_source"):
         raise ValueError(f"{name}: changed occurrence source, residual order or ownership")
     grants = receipt["affixes"]
+    visor = {
+        "Dream Visor (level 12)": (12, 649061, 10, "Colorless", 1,
+            "The Prison of the Planes", "Dal Quor room's chest (Heroic Normal)",
+            "8f800b31724e155d10213b88b03d17e29f2f2ec2cfebd1b2697176f7b435bb58"),
+        "Dream Visor (level 13)": (13, 649052, 13, "Yellow", 1,
+            "The Prison of the Planes", "Dal Quor room's chest (Heroic Hard)",
+            "bbbb00b9081b05560a6417a03dbdce51077470e2f41d9203a6c9db1a43adae6e"),
+        "Dream Visor (level 14)": (14, 649045, 15, "Yellow", 2,
+            "The Prison of the Planes", "Dal Quor room's chest (Heroic Elite)",
+            "9f7b1da77f8452cde1bf59116aae39f5d28b542ac51b5937101bb02aeff358ca"),
+        "Dream Visor (level 23)": (23, 649066, 17, "Colorless", 3,
+            "Return to Prison of the Planes", "Dal Quor room's chest (Epic Normal)",
+            "a27499719b5fa6e33d55a10cb277d4a2980697c3cb05aad5aedcd142e23208a1"),
+        "Dream Visor (level 24)": (24, 649050, 20, "Colorless", 4,
+            "Return to Prison of the Planes", "Dal Quor room's chest (Epic Hard)",
+            "5e7194c51dc45feb3b69d098025c4aac6c831e1a72a9f1e125d92b57f5cadc22"),
+        "Dream Visor (level 25)": (25, 649069, 20, "Yellow", 5,
+            "Return to Prison of the Planes", "Dal Quor room's chest (Epic Elite)",
+            "d73af4aa55dbf56e71fffc5f91b5159879ceb9332ed32277adf61c5796a9b35f"),
+    }.get(name)
+    if visor:
+        ml, rev, value, color, vision, quest, location, socket_sig = visor
+        evidence = {"scope": "Passive", "bonus_type": "Competence", "skill": "Spot",
+                    "position": 1, "value": value, "wiki_type": "Jewelry / Goggles",
+                    "wiki_slot": "Eye", "quest": quest, "location": location, "color": color}
+        # The roster resolver validates the socket-path signature before replacing
+        # it with the canonical URL. Direct raw callers retain the signature.
+        proof = "wiki_socket_path:" + socket_sig
+        address_bound = ((item.get("url_source") == proof and "url" not in item)
+                         or ("url_source" not in item and item.get("url") == row["url"]))
+        # Spot only; the independent Dream Vision tuple remains in the raw tail.
+        if ((row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                (f"/page/Item:Dream_Visor_(level_{ml})", "Eye items", "Goggles", ml, rev)
+                or row["positions"] != [[1, 0, 1]]
+                or row["prefix"] != [f"Dream Vision +{vision}", f"Spot +{value}", f"{color} Augment Slot"]
+                or row.get("spot_receipt") != evidence
+                or not address_bound or row.get("socket_path_signature") != proof
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or grants != [["Spot", "Competence", value]]
+                or tail != [dict(name="Dream Vision", type="Competence", value=str(vision))]):
+            raise ValueError(f"{name}: changed Dream Visor Spot source or ownership")
     if name == "Legendary Mad Brew Bottle":
         _, grant = _mad_brew_quicken(item, receipt, row, tail, legendary=True)
         grants = [*grants, grant]

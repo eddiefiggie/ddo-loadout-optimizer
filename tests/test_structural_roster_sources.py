@@ -2565,8 +2565,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 127
-    assert sum(len(row["positions"]) for row in records.values()) == 244
+    assert len(owners) == len(records) == 133
+    assert sum(len(row["positions"]) for row in records.values()) == 250
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2594,7 +2594,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 727 and owners.keys() == records.keys()
+    assert len(records) == 733 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2642,8 +2642,15 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         _, restored = carriers.carrier_affixes(item)
         assert restored[-1] == dict(name="Efficient Metamagic - " + expect[0], type="Enhancement", value=expect[1])
         followon += 1
-    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits + followon == 2178 + 342
-    assert count == 1204
+    restored_visor_spot = 0
+    for raw_index, spot in ((1571, "10"), (1572, "13"), (1573, "15"), (1574, "17"), (1575, "20"), (1576, "20")):
+        item = raw[raw_index]
+        _, restored = carriers.carrier_affixes(item)
+        expected = dict(name="Spot",type="Competence",value=spot)
+        assert restored == item["affixes"] + [expected] and restored.count(expected) == 1
+        restored_visor_spot += 1
+    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits + followon + restored_visor_spot == 2178 + 342
+    assert count == 1222
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -4890,3 +4897,278 @@ def test_mad_brew_quicken_requires_exact_visible_rank_and_independent_ownership(
             restore(dict(item, affixes=[expected[-1]]), row, receipt)
         with TestCase().assertRaises(ValueError):
             restore(item, row, dict(receipt, affixes=receipt["affixes"][::-1]))
+
+
+def test_level_four_shadow_false_life_requires_exact_item_receipts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    health = dict(name="False Life", type="Enhancement", value="5")
+    for index, rev, race_field in ((1478,722708,"race_required"), (6623,722205,"race_excluded")):
+        item = raw[index]
+        name = item["name"]
+        row = effects.armor_effect_hosts()[name]
+        assert not item["affixes"] and row["revision"] == rev
+        with_preceding = carriers.carrier_affixes(item)[1] if index == 1478 else effects.restore(item, row, metas[name])
+        assert with_preceding == [dict(name="Negative Spell Power",type="Equipment",value="42"),
+                                  dict(name="Negative Lore",type="Equipment",value="2"), health]
+        def repair(change, tail=()):
+            modified = dict(row, **change)
+            residual = list(tail)
+            signed = dict(item, affixes=residual, armor_effect_source=effects.signature(modified,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"Shadow False Life"):
+                effects.restore(signed,modified,metas[name])
+        for mismatch in ({"position":1},{"scope":"party"},{"hit_points":6},{"stated_bonus_type":"Insight"}):
+            repair({"false_life_receipt":dict(row["false_life_receipt"],**mismatch)})
+        repair({race_field:"Human"})
+        repair({"positions":row["positions"][:-1]})
+        repair({},[health])
+
+
+def test_level_eight_shadow_false_life_does_not_claim_adjacent_clicky_or_reaper_effect():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    health = dict(name="False Life", type="Enhancement", value="10")
+    for i, rev, field in ((1479,722709,"race_required"), (6624,722206,"race_excluded")):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev
+        assert effects.restore(item,row,metas[name])==[dict(name="Negative Spell Power",type="Equipment",value="54"),
+                                                     dict(name="Negative Lore",type="Equipment",value="3"),health]
+        def reject(change, tail=()):
+            mutated=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(mutated,residual,None))
+            with TestCase().assertRaisesRegex(ValueError,"level-eight Shadow False Life"):
+                effects.restore(resigned,mutated,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":11},{"stated_bonus_type":"Insight"},{"following":"Nightshield"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"positions":[[0,0],*row["positions"]]})
+        reject({},[health])
+
+
+def test_level_twelve_shadow_false_life_does_not_claim_adjacent_clicky_or_reaper_effect():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    health = dict(name="False Life", type="Enhancement", value="20")
+    for i, rev, field in ((1476,730310,"race_required"), (6621,722207,"race_excluded")):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev
+        expected=[dict(name="Negative Lore",type="Equipment",value="4"),health]
+        if i==1476: expected=[dict(name="Negative Spell Power",type="Equipment",value="66"),*expected,dict(name="Necromancy Focus",type="Equipment",value="1")]
+        assert effects.restore(item,row,metas[name])==expected
+        def reject(change, tail=()):
+            mutated=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(mutated,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-twelve Shadow False Life"):
+                effects.restore(resigned,mutated,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":21},{"stated_bonus_type":"Insight"},{"following":"Nightshield"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"positions":[[0,0],*row["positions"]]})
+        reject({},[health])
+
+
+def test_level_sixteen_shadow_false_life_does_not_claim_adjacent_clicky_or_reaper_effect():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    health = dict(name="False Life", type="Enhancement", value="30")
+    for i, rev, field in ((1477,722711,"race_required"), (6622,722754,"race_excluded")):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev
+        expected=[dict(name="Negative Lore",type="Equipment",value="5"),health]
+        assert effects.restore(item,row,metas[name])==expected
+        def reject(change, tail=()):
+            mutated=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(mutated,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-sixteen Shadow False Life"):
+                effects.restore(resigned,mutated,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":31},{"stated_bonus_type":"Insight"},{"following":"Nightshield"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"positions":[[0,0],*row["positions"]]})
+        reject({},[health])
+
+
+def test_level_twenty_shadow_false_life_does_not_claim_adjacent_clicky_or_reaper_effect():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    health = dict(name="False Life", type="Enhancement", value="40")
+    for i, rev, field in ((1954,722712,"race_required"), (2213,722756,"race_excluded")):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev
+        expected=[dict(name="Negative Lore",type="Equipment",value="6"),health]
+        assert effects.restore(item,row,metas[name])==expected
+        def reject(change, tail=()):
+            mutated=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(mutated,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-twenty Shadow False Life"):
+                effects.restore(resigned,mutated,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":41},{"stated_bonus_type":"Insight"},{"following":"Nightshield"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"prefix":[*row["prefix"][:-2],*reversed(row["prefix"][-2:])]})
+        reject({"positions":[[0,0],*row["positions"]]})
+        reject({},[health])
+
+
+def test_level_twenty_four_shadow_false_life_does_not_claim_adjacent_clicky_or_reaper_effect():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    health = dict(name="False Life", type="Enhancement", value="40")
+    for i, rev, field in ((1955,722713,"race_required"), (2214,722757,"race_excluded")):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev
+        expected=[dict(name="Negative Lore",type="Equipment",value="6"),health]
+        assert effects.restore(item,row,metas[name])==expected
+        def reject(change, tail=()):
+            mutated=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(mutated,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-twenty-four Shadow False Life"):
+                effects.restore(resigned,mutated,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":41},{"stated_bonus_type":"Insight"},{"following":"Nightshield"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"prefix":[*row["prefix"][:-2],*reversed(row["prefix"][-2:])]})
+        reject({"positions":[[0,0],*row["positions"]]})
+        reject({},[health])
+
+
+def test_level_twenty_eight_shadow_false_life_keeps_independent_ordered_owners():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects, wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    hp = dict(name="False Life", type="Enhancement", value="40")
+    for i, rev, field, printed in ((1956,722202,"race_required",[1,2]), (2215,722758,"race_excluded",[1,2,4])):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        ordered=carriers.ordered_numeric_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev and ordered["printed_positions"]==printed
+        assert effects.restore(item,row,metas[name])==[hp]
+        legacy=dict(item,affixes=[hp]); legacy.pop("armor_effect_source")
+        assert carriers.carrier_affixes(legacy)==carriers.carrier_affixes(item)
+        def reject(change, tail=()):
+            changed=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(changed,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-twenty-eight Shadow False Life"):
+                effects.restore(resigned,changed,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":41},{"stated_bonus_type":"Insight"},{"following":"Boon of Undeath"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"positions":[[2,0],[3,1]]})
+        reject({"prefix":[*row["prefix"][:-2],*reversed(row["prefix"][-2:])]})
+        reject({},[hp])
+
+
+def test_level_thirty_two_shadow_false_life_keeps_independent_ordered_owners():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects, wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    hp = dict(name="False Life", type="Enhancement", value="40")
+    for i, rev, field, printed in ((4048,722714,"race_required",[1,2]), (4954,722759,"race_excluded",[1,2,4])):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        ordered=carriers.ordered_numeric_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev and ordered["printed_positions"]==printed
+        occurrence=carriers.item_occurrence_hosts().get(name)
+        if i==4048:
+            assert occurrence['positions']==[[4,2,1]] and item.get('occurrence_source')
+        else:
+            assert occurrence is None and 'occurrence_source' not in item
+        assert effects.restore(item,row,metas[name])==[hp]
+        legacy=dict(item,affixes=[hp]); legacy.pop("armor_effect_source")
+        assert carriers.carrier_affixes(legacy)==carriers.carrier_affixes(item)
+        def reject(change, tail=()):
+            changed=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(changed,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-thirty-two Shadow False Life"):
+                effects.restore(resigned,changed,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":41},{"stated_bonus_type":"Insight"},{"following":"Boon of Undeath"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"positions":[[2,0],[3,1]]})
+        reject({"prefix":[*row["prefix"][:-2],*reversed(row["prefix"][-2:])]})
+        reject({},[hp])
+
+
+def test_level_thirty_six_shadow_false_life_keeps_independent_ordered_owners():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects, wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    metas = HM.load()["records"]
+    hp = dict(name="False Life", type="Enhancement", value="40")
+    for i, rev, field, printed in ((4049,722204,"race_required",[1,2]), (4955,722760,"race_excluded",[1,2,4])):
+        item=raw[i]; name=item["name"]; row=effects.armor_effect_hosts()[name]
+        ordered=carriers.ordered_numeric_hosts()[name]
+        assert not item["affixes"] and row["revision"]==rev and ordered["printed_positions"]==printed
+        occurrence=carriers.item_occurrence_hosts().get(name)
+        if i==4049:
+            assert occurrence['positions']==[[4,2,1]] and item.get('occurrence_source')
+        else:
+            assert occurrence is None and 'occurrence_source' not in item
+        assert effects.restore(item,row,metas[name])==[hp]
+        legacy=dict(item,affixes=[hp]); legacy.pop("armor_effect_source")
+        assert carriers.carrier_affixes(legacy)==carriers.carrier_affixes(item)
+        def reject(change, tail=()):
+            changed=dict(row,**change); residual=list(tail)
+            resigned=dict(item,affixes=residual,armor_effect_source=effects.signature(changed,residual,item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError,"level-thirty-six Shadow False Life"):
+                effects.restore(resigned,changed,metas[name])
+        for change in ({"position":2},{"scope":"party"},{"hit_points":41},{"stated_bonus_type":"Insight"},{"following":"Boon of Undeath"}):
+            reject({"false_life_receipt":dict(row["false_life_receipt"],**change)})
+        reject({field:"Human"})
+        reject({"positions":[[2,0],[3,1]]})
+        reject({"prefix":[*row["prefix"][:-2],*reversed(row["prefix"][-2:])]})
+        reject({},[hp])
+
+
+def test_sourced_dream_visors_restore_only_spot_and_reject_resigned_drift():
+    import hashlib
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    rows = c.item_occurrence_hosts()
+    for i, ml, rank, value in ((1571, 12, 1, 10), (1572, 13, 1, 13), (1573, 14, 2, 15), (1574, 23, 3, 17), (1575, 24, 4, 20), (1576, 25, 5, 20)):
+        item = raw[i]; name = f"Dream Visor (level {ml})"
+        row, receipt = rows[name], receipts[name]
+        vision = dict(name="Dream Vision",type="Competence",value=str(rank))
+        spot = dict(name="Spot",type="Competence",value=str(value))
+        assert item["name"] == name and item["affixes"] == [vision]
+        assert c.carrier_affixes(item) == (receipt["revid"],[vision,spot])
+        resolved_item = dict(item, url=row["url"])
+        del resolved_item["url_source"]
+        assert c.carrier_affixes(resolved_item) == (receipt["revid"],[vision,spot])
+        def reject(change=None, raw_change=None, receipt_change=None):
+            altered = dict(row, **(change or {}))
+            raw_item = dict(item, **(raw_change or {}))
+            claimed = dict(receipt, **(receipt_change or {}))
+            raw_item["occurrence_source"] = hashlib.sha256(json.dumps(
+                [altered, c.signature(name,claimed), raw_item["affixes"], raw_item["affix_carrier_source"]],
+                sort_keys=True,separators=(",",":")).encode()).hexdigest()
+            with TestCase().assertRaisesRegex(ValueError,"changed (Dream Visor Spot source or ownership|item occurrence receipt)"):
+                c.restore_item_occurrences(raw_item,claimed,altered)
+        for field, wrong in (("scope","Triggered"),("bonus_type","Insight"),
+                             ("skill","Search"),("position",0),("value",value+1),
+                             ("color","Green"),("location","End chest")):
+            reject({"spot_receipt":dict(row["spot_receipt"],**{field:wrong})})
+        reject({"positions":[[0,0,1]]})
+        reject({"prefix":list(reversed(row["prefix"]))})
+        reject({"url":"/page/Item:Other"})
+        reject({"ml":ml+1})
+        reject({"revision":row["revision"]+1})
+        reject(raw_change={"url_source":"unsupported"})
+        reject(raw_change={"affixes":[vision,spot]})
+        reject(raw_change={"affixes":[dict(vision,value=str(rank+1))]})
+        reject(receipt_change={"affixes":[["Spot","Insight",value]]})

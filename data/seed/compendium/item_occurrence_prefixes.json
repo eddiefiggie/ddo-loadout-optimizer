@@ -3354,6 +3354,204 @@
           0
         ]
       ]
+    },
+    "Dream Visor (level 12)": {
+      "name": "Dream Visor (level 12)",
+      "ml": 12,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 649061,
+      "url": "/page/Item:Dream_Visor_(level_12)",
+      "prefix": [
+        "Dream Vision +1",
+        "Spot +10",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "spot_receipt": {
+        "scope": "Passive",
+        "bonus_type": "Competence",
+        "skill": "Spot",
+        "position": 1,
+        "value": 10,
+        "wiki_type": "Jewelry / Goggles",
+        "wiki_slot": "Eye",
+        "quest": "The Prison of the Planes",
+        "location": "Dal Quor room's chest (Heroic Normal)",
+        "color": "Colorless"
+      },
+      "socket_path_signature": "wiki_socket_path:8f800b31724e155d10213b88b03d17e29f2f2ec2cfebd1b2697176f7b435bb58"
+    },
+    "Dream Visor (level 13)": {
+      "name": "Dream Visor (level 13)",
+      "ml": 13,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 649052,
+      "url": "/page/Item:Dream_Visor_(level_13)",
+      "prefix": [
+        "Dream Vision +1",
+        "Spot +13",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "spot_receipt": {
+        "scope": "Passive",
+        "bonus_type": "Competence",
+        "skill": "Spot",
+        "position": 1,
+        "value": 13,
+        "wiki_type": "Jewelry / Goggles",
+        "wiki_slot": "Eye",
+        "quest": "The Prison of the Planes",
+        "location": "Dal Quor room's chest (Heroic Hard)",
+        "color": "Yellow"
+      },
+      "socket_path_signature": "wiki_socket_path:bbbb00b9081b05560a6417a03dbdce51077470e2f41d9203a6c9db1a43adae6e"
+    },
+    "Dream Visor (level 14)": {
+      "name": "Dream Visor (level 14)",
+      "ml": 14,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 649045,
+      "url": "/page/Item:Dream_Visor_(level_14)",
+      "prefix": [
+        "Dream Vision +2",
+        "Spot +15",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "spot_receipt": {
+        "scope": "Passive",
+        "bonus_type": "Competence",
+        "skill": "Spot",
+        "position": 1,
+        "value": 15,
+        "wiki_type": "Jewelry / Goggles",
+        "wiki_slot": "Eye",
+        "quest": "The Prison of the Planes",
+        "location": "Dal Quor room's chest (Heroic Elite)",
+        "color": "Yellow"
+      },
+      "socket_path_signature": "wiki_socket_path:9f7b1da77f8452cde1bf59116aae39f5d28b542ac51b5937101bb02aeff358ca"
+    },
+    "Dream Visor (level 23)": {
+      "name": "Dream Visor (level 23)",
+      "ml": 23,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 649066,
+      "url": "/page/Item:Dream_Visor_(level_23)",
+      "prefix": [
+        "Dream Vision +3",
+        "Spot +17",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "spot_receipt": {
+        "scope": "Passive",
+        "bonus_type": "Competence",
+        "skill": "Spot",
+        "position": 1,
+        "value": 17,
+        "wiki_type": "Jewelry / Goggles",
+        "wiki_slot": "Eye",
+        "quest": "Return to Prison of the Planes",
+        "location": "Dal Quor room's chest (Epic Normal)",
+        "color": "Colorless"
+      },
+      "socket_path_signature": "wiki_socket_path:a27499719b5fa6e33d55a10cb277d4a2980697c3cb05aad5aedcd142e23208a1"
+    },
+    "Dream Visor (level 24)": {
+      "name": "Dream Visor (level 24)",
+      "ml": 24,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 649050,
+      "url": "/page/Item:Dream_Visor_(level_24)",
+      "prefix": [
+        "Dream Vision +4",
+        "Spot +20",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "spot_receipt": {
+        "scope": "Passive",
+        "bonus_type": "Competence",
+        "skill": "Spot",
+        "position": 1,
+        "value": 20,
+        "wiki_type": "Jewelry / Goggles",
+        "wiki_slot": "Eye",
+        "quest": "Return to Prison of the Planes",
+        "location": "Dal Quor room's chest (Epic Hard)",
+        "color": "Colorless"
+      },
+      "socket_path_signature": "wiki_socket_path:5e7194c51dc45feb3b69d098025c4aac6c831e1a72a9f1e125d92b57f5cadc22"
+    },
+    "Dream Visor (level 25)": {
+      "name": "Dream Visor (level 25)",
+      "ml": 25,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 649069,
+      "url": "/page/Item:Dream_Visor_(level_25)",
+      "prefix": [
+        "Dream Vision +5",
+        "Spot +20",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "spot_receipt": {
+        "scope": "Passive",
+        "bonus_type": "Competence",
+        "skill": "Spot",
+        "position": 1,
+        "value": 20,
+        "wiki_type": "Jewelry / Goggles",
+        "wiki_slot": "Eye",
+        "quest": "Return to Prison of the Planes",
+        "location": "Dal Quor room's chest (Epic Elite)",
+        "color": "Yellow"
+      },
+      "socket_path_signature": "wiki_socket_path:d73af4aa55dbf56e71fffc5f91b5159879ceb9332ed32277adf61c5796a9b35f"
     }
   }
 }
