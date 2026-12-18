@@ -611,6 +611,45 @@ def ordered_numeric_carrier(item, receipt, row):
                 or tail[:1] != [dict(name="Efficient Metamagic - Intensify", type="Enhancement", value="2")]
                 or any(g[0] == "Efficient Metamagic - Intensify" for g in grants)):
             raise ValueError(f"{name}: changed Intensify occurrence")
+    prototype_sources = {
+        690547: ("Prototype I: Siren Test", 18, "Sonic", "IV", "Sonic Blast", "Resonance", "Sonic Lore", 52, 15, 5),
+        690527: ("Legendary Prototype I: Siren Test", 32, "Sonic", "VI", "Sonic Blast", "Resonance", "Sonic Lore", 76, 22, 10),
+        690548: ("Prototype II: Cooling Mechanism", 18, "Cold", "IV", "Cold Bolts", "Glaciation", "Ice Lore", 52, 15, 5),
+        690529: ("Legendary Prototype II: Cooling Mechanism", 32, "Cold", "VI", "Cold Bolts", "Glaciation", "Ice Lore", 76, 22, 10),
+        690549: ("Prototype III: Propulsion Module", 18, "Fire", "IV", "Exploding Fire Shot", "Combustion", "Fire Lore", 52, 15, 5),
+        690530: ("Legendary Prototype III: Propulsion Module", 32, "Fire", "VI", "Exploding Fire Shot", "Combustion", "Fire Lore", 76, 22, 10),
+        690550: ("Prototype IV: Discharge System", 18, "Electrical", "IV", "Electrical Blast", "Magnetism", "Lightning Lore", 52, 15, 5),
+        690531: ("Legendary Prototype IV: Discharge System", 32, "Electrical", "VI", "Electrical Blast", "Magnetism", "Lightning Lore", 76, 22, 10),
+        690551: ("Prototype V: Byproduct Disposal", 18, "Acid", "IV", "Acid Shot", "Corrosion", "Acid Lore", 52, 15, 5),
+        690532: ("Legendary Prototype V: Byproduct Disposal", 32, "Acid", "VI", "Acid Shot", "Corrosion", "Acid Lore", 76, 22, 10),
+        690552: ("Prototype VI: Impact Redistributor", 18, "Force", "IV", "Force Shot", "Impulse", "Kinetic Lore", 52, 15, 5),
+        690533: ("Legendary Prototype VI: Impact Redistributor", 32, "Force", "VI", "Force Shot", "Impulse", "Kinetic Lore", 76, 22, 10),
+        690553: ("Prototype VII: Flash Transferal", 18, "Light", "IV", "Light Spirals", "Radiance", "Radiance Lore", 52, 15, 5),
+        690534: ("Legendary Prototype VII: Flash Transferal", 32, "Light", "VI", "Light Spirals", "Radiance", "Radiance Lore", 76, 22, 10),
+    }
+    if row["item_revision"] in prototype_sources:
+        host, ml, element, roman, shot, power_label, lore_label, power, lore, focus = prototype_sources[row["item_revision"]]
+        # The two Discharge receipts already use Electric Spell Power and Lightning Lore.
+        discharge = row["item_revision"] in (690550, 690531)
+        typed_power = ("Electric Spell Power" if discharge else "Radiance"
+                       if row["item_revision"] in (690553, 690534) else f"{element} Spell Power")
+        typed_lore = ("Lightning Lore" if discharge else "Kinetic Lore"
+                      if row["item_revision"] in (690552, 690533) else "Radiance Lore"
+                      if row["item_revision"] in (690553, 690534) else f"{element} Lore")
+        label = "Efficient Metamagic - Empower II"
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Rune Arms", "Offhand", ml)
+                or tail or first is not None or positions != [0, 1, 2] or printed != [3, 4, 5]
+                or lines != [["Maximum Charge Tier", "V"], ["Rune Arm Imbue", f"{element} {roman}"],
+                             shot, f"Insightful {power_label} +{power}", f"{lore_label} +{lore}%",
+                             f"Rune Arm Focus +{focus}", label]
+                or grants != [[typed_power, "Insight", power], [typed_lore, "Equipment", lore],
+                              ["Rune Arm Focus", "Equipment", focus]]
+                or row.get("metamagic_receipt") != {
+                    "rendered_position": 5, "normalized_position": 6, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed {host.split(": ")[-1]} Empower source or ownership")
+        # Structural rune-arm effects keep their independent owners; compatibility bucket only.
+        output = [dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")]
     for i, source in zip(positions, printed, strict=True):
         export_index = i - offset
         if row["item_revision"] in (628144, 628652, 630877, 631097) and i >= 1:

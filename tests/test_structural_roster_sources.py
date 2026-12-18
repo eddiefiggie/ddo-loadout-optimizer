@@ -2649,7 +2649,14 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         expected = dict(name="Spot",type="Competence",value=spot)
         assert restored == item["affixes"] + [expected] and restored.count(expected) == 1
         restored_visor_spot += 1
-    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits + followon + restored_visor_spot == 2178 + 342
+    sourced_prototypes = 0
+    for index, expected_revision in ((4876, 690527), (4877, 690529), (4878, 690530), (4879, 690531), (4880, 690532), (4881, 690533), (4882, 690534), (6354, 690547), (6355, 690548), (6356, 690549), (6357, 690550), (6358, 690551), (6359, 690552), (6360, 690553)):
+        revision, rebuilt = carriers.carrier_affixes(raw[index])
+        assert revision == expected_revision and not raw[index]["affixes"]
+        assert rebuilt[3] == dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")
+        sourced_prototypes += 1
+    assert sourced_prototypes == 14
+    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits + followon + restored_visor_spot + sourced_prototypes == 2178 + 342
     assert count == 1222
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
@@ -5172,3 +5179,148 @@ def test_sourced_dream_visors_restore_only_spot_and_reject_resigned_drift():
         reject(raw_change={"affixes":[vision,spot]})
         reject(raw_change={"affixes":[dict(vision,value=str(rank+1))]})
         reject(receipt_change={"affixes":[["Spot","Insight",value]]})
+
+
+def test_siren_test_empower_separates_rendered_and_exported_positions():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev in ((6354,690547),(4876,690527)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,values=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"]
+        assert row["item_revision"]==rev and len(values)==4 and values[-1]==e
+        for delta in ({"rendered_position":6}, {"normalized_position":5},
+                      {"discount_sp":3}, {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Siren Test Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Siren Test Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_cooling_mechanism_empower_preserves_independent_rune_arm_facts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev,power,lore,focus in ((6355,690548,52,15,5),(4877,690529,76,22,10)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,grants=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"] and row["item_revision"]==rev
+        assert grants==[dict(name="Cold Spell Power",type="Insight",value=str(power)),
+                        dict(name="Cold Lore",type="Equipment",value=str(lore)),
+                        dict(name="Rune Arm Focus",type="Equipment",value=str(focus)),e]
+        for delta in ({"rendered_position":6},{"normalized_position":5},{"discount_sp":3},
+                      {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Cooling Mechanism Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Cooling Mechanism Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_propulsion_module_empower_preserves_independent_rune_arm_facts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev,power,lore,focus in ((6356,690549,52,15,5),(4878,690530,76,22,10)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,grants=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"] and row["item_revision"]==rev
+        assert grants==[dict(name="Fire Spell Power",type="Insight",value=str(power)),
+                        dict(name="Fire Lore",type="Equipment",value=str(lore)),
+                        dict(name="Rune Arm Focus",type="Equipment",value=str(focus)),e]
+        for delta in ({"rendered_position":6},{"normalized_position":5},{"discount_sp":3},
+                      {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Propulsion Module Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Propulsion Module Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_discharge_system_empower_preserves_independent_rune_arm_facts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev,power,lore,focus in ((6357,690550,52,15,5),(4879,690531,76,22,10)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,grants=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"] and row["item_revision"]==rev
+        assert grants==[dict(name="Electric Spell Power",type="Insight",value=str(power)),
+                        dict(name="Lightning Lore",type="Equipment",value=str(lore)),
+                        dict(name="Rune Arm Focus",type="Equipment",value=str(focus)),e]
+        for delta in ({"rendered_position":6},{"normalized_position":5},{"discount_sp":3},
+                      {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Discharge System Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Discharge System Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_byproduct_disposal_empower_preserves_independent_rune_arm_facts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev,power,lore,focus in ((6358,690551,52,15,5),(4880,690532,76,22,10)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,grants=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"] and row["item_revision"]==rev
+        assert grants==[dict(name="Acid Spell Power",type="Insight",value=str(power)),
+                        dict(name="Acid Lore",type="Equipment",value=str(lore)),
+                        dict(name="Rune Arm Focus",type="Equipment",value=str(focus)),e]
+        for delta in ({"rendered_position":6},{"normalized_position":5},{"discount_sp":3},
+                      {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Byproduct Disposal Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Byproduct Disposal Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_impact_redistributor_empower_preserves_independent_rune_arm_facts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev,power,lore,focus in ((6359,690552,52,15,5),(4881,690533,76,22,10)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,grants=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"] and row["item_revision"]==rev
+        assert grants==[dict(name="Force Spell Power",type="Insight",value=str(power)),
+                        dict(name="Kinetic Lore",type="Equipment",value=str(lore)),
+                        dict(name="Rune Arm Focus",type="Equipment",value=str(focus)),e]
+        for delta in ({"rendered_position":6},{"normalized_position":5},{"discount_sp":3},
+                      {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Impact Redistributor Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Impact Redistributor Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_flash_transferal_empower_preserves_independent_rune_arm_facts():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw=json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows=c.ordered_numeric_hosts(); receipts=json.loads(c.SHARD.read_text())["records"]
+    e=dict(name="Efficient Metamagic - Empower",type="Enhancement",value="2")
+    for i,rev,power,lore,focus in ((6360,690553,52,15,5),(4882,690534,76,22,10)):
+        item=raw[i]; name=item["name"]; row=rows[name]; receipt=receipts[name]
+        token,grants=c.ordered_numeric_carrier(item,receipt,row)
+        assert token==item["affix_carrier_source"] and not item["affixes"] and row["item_revision"]==rev
+        assert grants==[dict(name="Radiance",type="Insight",value=str(power)),
+                        dict(name="Radiance Lore",type="Equipment",value=str(lore)),
+                        dict(name="Rune Arm Focus",type="Equipment",value=str(focus)),e]
+        for delta in ({"rendered_position":6},{"normalized_position":5},{"discount_sp":3},
+                      {"stated_bonus_type":"Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError,"Flash Transferal Empower"):
+                c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
+        with TestCase().assertRaisesRegex(ValueError,"Flash Transferal Empower"):
+            c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)

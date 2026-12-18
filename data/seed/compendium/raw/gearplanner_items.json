@@ -50436,116 +50436,74 @@
         "affix_carrier_source": "numeric:ec288124f79dcacc0c25b8d5a09092a3e5f7b6a0f3a7b0bd14478eec83784bac"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype I: Siren Test",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:0b98430d2a2656075778aa898954a2a87212cf93dec14d2da1799b0af91ab26c"
+        "affix_carrier_source": "partial:lines:02a2174e15eb19919cac15d862446070b38e599fc969f03508d113fb233de238"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype II: Cooling Mechanism",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:8a001230c9c0954cd6e4c26222ddd4e5acae939dc904f8c9dd84880eac1a1751"
+        "affix_carrier_source": "partial:lines:f08bebb15b33ce8ff976367a287fbf3f5cb6075b5fe52d3004ad31cf901bddc1"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype III: Propulsion Module",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:aea89468b0187581da69354efed6adea03c21ef55258de4d358dccd2116081c4"
+        "affix_carrier_source": "partial:lines:c35e9cbb20b05405ff3037b2fd6e2adbc8de658b79d068c8db070d36b1bb558b"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype IV: Discharge System",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:c640a86e705cfd9567f99ceaaaf1768bc393e23c0959f6a96676ecf4d2f39fd5"
+        "affix_carrier_source": "partial:lines:0a382809e0d33f004b1f5e6ee1599a13bf6a7bc5624c2163583e1da75a7578e3"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype V: Byproduct Disposal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:442b68f34873cd00d32871bb8a8a443b25353ad4cef95a371ba3b85959e271a8"
+        "affix_carrier_source": "partial:lines:7f26e506dbf33af20662f2f4c0b463a4a39199448b7897358f3d917bd52f61ad"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype VI: Impact Redistributor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:5457946f373563ca5bd70276ee952e811be95e827852a3c97116709d1ae31651"
+        "affix_carrier_source": "partial:lines:a5a16dde1b0ef5041ae8537ba357c372f61f7ca8c039693406ece78b18cb183c"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Prototype VII: Flash Transferal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:f842d0f34ac6e1090689977c3be03940468ac12d6fe647c87a9d126c9f8f3422"
+        "affix_carrier_source": "partial:lines:b9f7c4f2d8c4b38ce319a3bb92829c9a4a2aba9491bfd4b2fcdcde4bd445a5ca"
     },
     {
         "affixes": [
@@ -65832,116 +65790,74 @@
         "affix_carrier_source": "partial:item:passive:341ee26380b80c5f3afe38667b91e368b88e50737e2bbe2b82dd15a0e9355f11"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype I: Siren Test",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:afb07ff707ca9ac5bf228dde5571875b2083edb2725c90efcd44fbac2368d571"
+        "affix_carrier_source": "partial:lines:a5b10596f1b00badb980f23d78c095e53a6b16b5f676b905a976131ff2972e1d"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype II: Cooling Mechanism",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:394d8255dbcdfb9be57861e2874f3439bb63c29bc35d4e743b9b8b3271df5c03"
+        "affix_carrier_source": "partial:lines:8bc8ee36237541e696f7aeab61e0acf70b54b0284913344f8c9aa89aa061a877"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype III: Propulsion Module",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:e4cbe5799666579698a206b710623ae5bc8b2a1a79db6d702c6f7c514aa9a524"
+        "affix_carrier_source": "partial:lines:4409cd1d06a55384cd1774b6bf7ef1f03e9fd3b0c30ab1f97e711c1e543521f9"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype IV: Discharge System",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:e2068813819b5e21ea7c37e9609e05cd93d601fe7265a9fe971fbcf8aa225b27"
+        "affix_carrier_source": "partial:lines:ca313c72aa426eb5d5357c20358054c607fa6bd8447d8be7278267dc7ced3e4e"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype V: Byproduct Disposal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:75ce84d2540f633d308417a85cfcf3821e434e9a333a1d263a40d08452eb0325"
+        "affix_carrier_source": "partial:lines:ca7137da63b8cfbabfc6ff518155c4828a94a32842dd1832c9a347b4c9c78a3b"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype VI: Impact Redistributor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:01ffed34d34b8500812a24b6f84c339dcd3c10f5e63059a3ec453fb01a931dd8"
+        "affix_carrier_source": "partial:lines:3b72397b381d69e1c714b6d242050355aaab0c5ca472494cd3ab0daf004a527b"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Prototype VII: Flash Transferal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:55fcfba4cc065882e80ef2c1a0d39337fdf4dde7a2b6c7cfa83dd6efc30c131f"
+        "affix_carrier_source": "partial:lines:0b426ad852f506cdb859c753aa2ae8b76586bfab980d97a30459d07624dd2867"
     },
     {
         "affixes": [],
