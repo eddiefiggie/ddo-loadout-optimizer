@@ -925,7 +925,12 @@
       "positions": [
         0,
         1
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Bound Elemental Ring of Flames": {
       "name": "Bound Elemental Ring of Flames",

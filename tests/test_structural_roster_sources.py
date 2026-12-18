@@ -2214,7 +2214,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
     assert len(owners) == 731 and len(rows) == 722
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1556
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1562
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2565,8 +2565,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 133
-    assert sum(len(row["positions"]) for row in records.values()) == 250
+    assert len(owners) == len(records) == 136
+    assert sum(len(row["positions"]) for row in records.values()) == 254
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2656,8 +2656,14 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert rebuilt[3] == dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")
         sourced_prototypes += 1
     assert sourced_prototypes == 14
-    assert sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits + followon + restored_visor_spot + sourced_prototypes == 2178 + 342
-    assert count == 1222
+    independently_restored_empower = 0
+    for i in (408, 612, 687, 2208, 2858, 3707, 4372, 4932, 4949, 6543, 6585):
+        _, restored = carriers.carrier_affixes(raw[i])
+        assert sum(a["name"] == "Efficient Metamagic - Empower" for a in restored) == 1
+        independently_restored_empower += 1
+    assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
+            + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower) == 2178 + 342
+    assert count == 1225
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -5324,3 +5330,59 @@ def test_flash_transferal_empower_preserves_independent_rune_arm_facts():
                 c.ordered_numeric_carrier(item,receipt,dict(row,metamagic_receipt=dict(row["metamagic_receipt"],**delta)))
         with TestCase().assertRaisesRegex(ValueError,"Flash Transferal Empower"):
             c.ordered_numeric_carrier(dict(item,affixes=[e]),receipt,row)
+
+
+def test_fixed_empower_migration_owns_exact_ranks_and_preserves_adjacent_grants():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c, wiki_armor_effects as armor
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    numeric = c.ordered_numeric_hosts()
+    passive = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    occurrence = c.item_occurrence_hosts()
+    armor_rows = armor.armor_effect_hosts()
+    meta = HM.load()["records"]
+    family = (
+        (408, 690948, 690948, 2, "2", "occurrence", ["Enhancement Bonus (Weapon)", "Single-Mindedness"]),
+        (612, 707256, 707256, 2, "1", "occurrence", ["Necromancy Focus", "Necromancy Focus"]),
+        (687, 685051, 685051, 0, "1", "occurrence", []),
+        (2208, 690520, 690520, 3, "2", "passive", ["Cold Spell Power", "Cold Spell Power", "Evocation Focus"]),
+        (2858, 685181, 685181, 0, "1", "passive", ["Potency", "Mystic Diversion"]),
+        (3685, 723038, 723038, 2, "2", "armor", ["Necromancy Focus", "Necromancy Focus"]),
+        (3707, 685282, 685282, 0, "2", "occurrence", []),
+        (4372, 710245, 710245, 0, "2", "passive", ["Potency", "Mystic Diversion"]),
+        (4932, 632761, 632761, 2, "2", "numeric", ["Wizardry", "Spell Resistance"]),
+        (4949, 690541, 690541, 3, "2", "passive", ["Cold Spell Power", "Cold Spell Power", "Evocation Focus"]),
+        (6543, 634268, 634268, 0, "2", "passive", ["Wizardry", "Spell Resistance"]),
+        (6585, 690560, 690560, 3, "1", "passive", ["Cold Spell Power", "Cold Spell Power", "Evocation Focus"]),
+        (7711, 689876, 689876, 4, "2", "armor", ["Orb Bonus", "Mystic Diversion", "Spell Focus Mastery", "Illusory Death"]),
+        (7726, 690667, 690667, 4, "2", "armor", ["Orb Bonus", "Mystic Diversion", "Spell Focus Mastery", "Illusory Death"]),
+    )
+    for idx, rev, effect_rev, pos, rank, owner, neighbor_names in family:
+        item = raw[idx]; name = item["name"]
+        grant = dict(name="Efficient Metamagic - Empower", type="Enhancement", value=rank)
+        assert grant not in item["affixes"]
+        output_rev, restored = (c.carrier_affixes(item) if "affix_carrier_source" in item
+                                else c.armor_effect_affixes(item))
+        assert output_rev == rev and restored[pos] == grant and restored.count(grant) == 1, name
+        assert [a["name"] for a in restored if a != grant] == neighbor_names, name
+        if owner == "armor":
+            row = armor_rows[name]
+            assert row["revision"] == effect_rev
+            def validate(changed):
+                resigned = dict(item, armor_effect_source=armor.signature(changed, item["affixes"], item.get("affix_carrier_source")))
+                armor.restore(resigned, changed, meta[name])
+        else:
+            row = {"numeric":numeric, "passive":passive, "occurrence":occurrence}[owner][name]
+            fn = {"numeric":c.ordered_numeric_carrier, "passive":c.passive_item_carrier, "occurrence":c.restore_item_occurrences}[owner]
+            def validate(changed):
+                tested = item
+                if owner == "occurrence":
+                    digest = hashlib.sha256(json.dumps(
+                        [changed, c.signature(name, receipts[name]), item["affixes"], item["affix_carrier_source"]],
+                        sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+                    tested = dict(item, occurrence_source=digest)
+                fn(tested, receipts[name], changed)
+        for change in ({"position": 99}, {"discount_sp": 99}, {"stated_bonus_type": "Enhancement"}):
+            with TestCase().assertRaisesRegex(ValueError, "Empower"):
+                validate(dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **change)))

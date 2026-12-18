@@ -11958,6 +11958,10 @@
         [
           1,
           1
+        ],
+        [
+          2,
+          2
         ]
       ],
       "tooltips": {
@@ -11966,7 +11970,12 @@
         "Efficient Metamagic - Empower II": "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed.",
         "Nearly Complete Ability Score": "One choice of Charisma, Constitution, Dexterity, Intelligence, Strength or Wisdom +15 Enhancement."
       },
-      "identity_revision": 707260
+      "identity_revision": 707260,
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Drow Captain's Mask": {
       "slot": "Helm",
@@ -16585,19 +16594,30 @@
         "+15 Orb Bonus",
         "Insightful Mystic Diversion +9%",
         "Insightful Spell Focus Mastery +3",
-        "Illusory Death 3"
+        "Illusory Death 3",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         [
           3,
           0
+        ],
+        [
+          4,
+          1
         ]
       ],
       "tooltips": {
-        "Illusory Death 3": "Increases caster level for Illusion and Necromancy spells by 3."
+        "Illusory Death 3": "Increases caster level for Illusion and Necromancy spells by 3.",
+        "Efficient Metamagic - Empower II": "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed."
       },
       "race": "None",
-      "required_trait": "None"
+      "required_trait": "None",
+      "metamagic_receipt": {
+        "position": 4,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "The Legendary Willbreaker": {
       "name": "The Legendary Willbreaker",
@@ -16684,19 +16704,30 @@
         "+5 Orb Bonus",
         "Insightful Mystic Diversion +4%",
         "Insightful Spell Focus Mastery +1",
-        "Illusory Death 1"
+        "Illusory Death 1",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         [
           3,
           0
+        ],
+        [
+          4,
+          1
         ]
       ],
       "tooltips": {
-        "Illusory Death 1": "Increases caster level by 1 when casting Illusion and Necromancy spells."
+        "Illusory Death 1": "Increases caster level by 1 when casting Illusion and Necromancy spells.",
+        "Efficient Metamagic - Empower II": "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed."
       },
       "race": "None",
-      "required_trait": "None"
+      "required_trait": "None",
+      "metamagic_receipt": {
+        "position": 4,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "The Repulsor Boots": {
       "name": "The Repulsor Boots",

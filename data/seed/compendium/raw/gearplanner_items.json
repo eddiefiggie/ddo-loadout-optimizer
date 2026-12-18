@@ -4305,11 +4305,6 @@
                 "name": "Single-Mindedness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -4320,7 +4315,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e9f7789eae25a495e6dfe92bbb7e895be683ce87253d4a605618b10f528d3671",
-        "affix_carrier_source": "partial:item:first:3cd74b4b69a417a6ca44c38cd4ed745527fc642c2c0c618fea330b2231371819"
+        "affix_carrier_source": "partial:item:first:3cd74b4b69a417a6ca44c38cd4ed745527fc642c2c0c618fea330b2231371819",
+        "occurrence_source": "1c70943c0e484586d6dd386a60fafc9424670295f70e864a7dbf94f527512858"
     },
     {
         "affixes": [],
@@ -6406,13 +6402,7 @@
         "affix_carrier_source": "numeric:61dca6249eea22d84d571535fdc8eaae332efc419cfe35d810af8e66e6159b4d"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -6421,7 +6411,7 @@
         "url_source": "wiki_receipt_path:1fdb9d93f178115a766d0e96685903edacc0845a6b37894fca4d145634665ce5",
         "wrist_prefix_source": "39d89f8d1e03b91a8908b1a29c2b962abb68965f7ed99b8bbd461b2f34e7862d",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "d0602914152ad4ceae622613beeced12b7020dbcfe09c80372c29baefd7abe0d"
+        "occurrence_source": "2e9a2c0c8aa05074e6b6353cd33259ba3a94471efb4d307330f257c236c7dbcc"
     },
     {
         "affixes": [
@@ -7194,13 +7184,7 @@
         "affix_carrier_source": "numeric:2559c2eece9a5f17673b98966174a079dfd3c97b60b32353ace338c2a5cf4b81"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Buckle of Secrets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -7208,7 +7192,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:46778406fd62edabd835ed0a983928773e5442312d80ed3f5b851940097ea2a3",
-        "waist_prefix_source": "9a1c684b2b33012fa1120733e1dafbe000becbf62441a23eb6bc785b8c5e7d12"
+        "waist_prefix_source": "9a1c684b2b33012fa1120733e1dafbe000becbf62441a23eb6bc785b8c5e7d12",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "d694c85da1329e0a0fc26746f0f0f5ebb31f4a0b1034896f91390ab0940180ad"
     },
     {
         "affixes": [],
@@ -22942,19 +22928,13 @@
         "url_source": "wiki_receipt_path:171b844f9ac6623ae9f619039e15860e4862c3c73217d762067e0745d6df2221"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of the White Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:3e5d2440affed7c5c6d6b134c5885874db083297240e5ff3a80834a01bf931e3"
+        "affix_carrier_source": "partial:item:passive:98543a0274771802bbe39db0679cd898a19caab5d8735b07f50814021ad891fe"
     },
     {
         "affixes": [
@@ -29496,20 +29476,14 @@
         "affix_carrier_source": "numeric:8dfa73cdd0598ce0eeca539f729a2454f049007a350be03c39c5392a99150b10"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Glasses of the Studious Mage",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:5fabe530588927f4df1b073333a603b19cbe38250b6d886cb1c9fe111ae20dff"
+        "affix_carrier_source": "partial:item:passive:08390b310e2ff99d9b013b239bcf29155eba256018463f05911d30c004978a7a"
     },
     {
         "affixes": [],
@@ -37973,13 +37947,7 @@
         "affix_carrier_source": "numeric:2eaca192ae8481f15385e09eab57767508ad8b9b2544ec22c40f51fb941a754e"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Bracers of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37987,7 +37955,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1086d1f6d5de59c528fd5d88a65c3bc2ff70af2cbef8727fcd625a68376555ff",
         "wrist_prefix_source": "6a09ceb0dcfb07631e886e26f898439e889881339f2e09c4fabd16c6cd960a17",
-        "armor_effect_source": "dc34fb870bcaaee6d11c79d3a00348726cc85a39c82a7ea62a4c9d9ba9332b89"
+        "armor_effect_source": "e0c2af4cbeb4acec12f6908359ff6ac2a9596bc4b8fd2cb65d7c618559dfac7f"
     },
     {
         "affixes": [],
@@ -38195,13 +38163,7 @@
         "affix_carrier_source": "numeric:4458468e5ba2f7f244752e1e67b3e10c221410774e86a9daad092fac3d18de98"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Buckle of Secrets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -38209,7 +38171,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:72b87d0fee74b0d4a2a33c415314a4d8034027dddaf5fef0926e7071fdff3e67",
-        "waist_prefix_source": "852bf57e00ef702ca8a5d668f467ccec207333f85cef60f4370a5b5dc79279f1"
+        "waist_prefix_source": "852bf57e00ef702ca8a5d668f467ccec207333f85cef60f4370a5b5dc79279f1",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "de8f1878c0e332be6185626d57d102c506ab304271e6ce8755bc24a6db98802f"
     },
     {
         "affixes": [],
@@ -45185,20 +45149,14 @@
         "affix_carrier_source": "numeric:710a63fe14a19671419c7e6fe3a1ef699289973a82d010d02681878afc24af25"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Glasses of the Studious Mage",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:416348458f66543e6e31b8a4aed54147d743a8d56af4f1084a6354fe7dd1a0f8"
+        "affix_carrier_source": "partial:item:passive:d05f19046af80b4be38a68c650343fce8f16ffce29f96b1b30ecc47705b85d70"
     },
     {
         "affixes": [],
@@ -51010,19 +50968,13 @@
         "affix_carrier_source": "numeric:3c2c227e4ae32cfa30e62811ed91e74b76d98687e43f152ab8a822c86d0baedf"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ring of Thelis",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:a17ecfa6b2e1de9ea8343f469eaba26f55cf735a226512a40b7a0a97a3986922"
+        "affix_carrier_source": "partial:lines:d198c4f1ba3b97afde54374156222f8080426437d0a1bb432feca3c24cf06d87"
     },
     {
         "affixes": [],
@@ -51194,19 +51146,13 @@
         "affix_carrier_source": "numeric:3efef428c211f031c94bce0865df88f1eca17437c3a9d155c911f724d24f1a2d"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ring of the White Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:af8108a88b056ee711e3c33a67a1bae34a27150cddbcf809256d2e955be58b02"
+        "affix_carrier_source": "partial:item:passive:fc82dc8acae2d101c77d4bceac71bcd09c191f5a992f8270dd8c49e2fb740f07"
     },
     {
         "affixes": [],
@@ -67746,19 +67692,13 @@
         "affix_carrier_source": "numeric:0ac3648d89bd348f0d018cf0765d29a630f4f62138629d36fa72251525ff3284"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Thelis",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b7475dee5908d1ce8b3e6cc3073a612105136dd585d85bda893fe94d7b3a0a37",
-        "affix_carrier_source": "partial:item:passive:2ee97c25cbcf36eab5d9dcb22661499ffc380a37d7db4950d7cb2142ae202c9a"
+        "affix_carrier_source": "partial:item:passive:c117cccd6fb062b284cc6ec0fa04c67acf88bf7dafcb1b30ce83747266e6018d"
     },
     {
         "affixes": [
@@ -68220,20 +68160,14 @@
         "affix_carrier_source": "numeric:312ba4bc46b984e13f1f76e6857cb5719a186b5aa85a1627da17046e59dbb9be"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the White Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:209b58c741bb6af46719e3b09caa32b6128a31897ed038b8431f0cbdaa977a6c"
+        "affix_carrier_source": "partial:item:passive:66f87e58d2267aeffa883982335bc238cdbfbf31c7ff7059db03acd8179b0f7e"
     },
     {
         "affixes": [],
@@ -79731,13 +79665,7 @@
         "affix_carrier_source": "numeric:fa752172b22f67005528a949d3e8dd8b421557417d75249dbe2aa80e41bf4a88"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "The Legendary Mistfallen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79745,7 +79673,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:lines:462f49dc072c2e40a2e79b2b2133b1074c8c344adbf2cb4a0986cf546817a62c",
-        "armor_effect_source": "4dbd51c00db0fe8d46a05ae85ce2e9f842fffde7f4f7b94f2114b8e072abe769"
+        "armor_effect_source": "f2104cf7ea0a019fa89fa72532c23de3e18bc9687713a0bdc9a6c85e6d1a1f0c"
     },
     {
         "affixes": [],
@@ -79905,13 +79833,7 @@
         "armor_effect_source": "20d393062a6ff51e7204e1129d45cdb87a679d664ef59b5b4a8fc6346b71caaf"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "The Mistfallen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79919,7 +79841,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:lines:b0fbdf662dd89c546335ee8083b4a6496c1dc633d57b47d4561d567dfc74224f",
-        "armor_effect_source": "63d77518fb6607a2dc90a0f9952c903ce3dc8afc8cc52d760829448f8098fa10"
+        "armor_effect_source": "beae6bf652f51e0fa305c11056e762511011a45a6ae338ade20c2ad0422a0892"
     },
     {
         "affixes": [],

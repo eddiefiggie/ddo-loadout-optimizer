@@ -650,6 +650,17 @@ def ordered_numeric_carrier(item, receipt, row):
             raise ValueError(f"{name}: changed {host.split(": ")[-1]} Empower source or ownership")
         # Structural rune-arm effects keep their independent owners; compatibility bucket only.
         output = [dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")]
+    if row["item_revision"] == 632761:
+        label = "Efficient Metamagic - Empower II"
+        if (name != "Legendary Ring of Thelis" or row["url"] != "/page/Item:Legendary_Ring_of_Thelis"
+                or (row["type"], row["slot"], row["ml"], row.get("printed_ml")) != ("Finger items", "Ring", 29, "29")
+                or tail or first is not None or positions != [0, 1] or printed != positions
+                or lines != ["Wizardry +283", "Spell Resistance +40", label, "Magical Efficiency 10%"]
+                or grants != [["Wizardry", "Enhancement", 283], ["Spell Resistance", "Enhancement", 40]]
+                or row.get("metamagic_receipt") != {"position": 2, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Legendary Thelis Empower source or ownership")
+        # Magical Efficiency keeps its separate fixed-equipment owner at position 3.
+        output = [dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")]
     for i, source in zip(positions, printed, strict=True):
         export_index = i - offset
         if row["item_revision"] in (628144, 628652, 630877, 631097) and i >= 1:
@@ -1718,6 +1729,45 @@ def passive_item_carrier(item, receipt, row):
         stat, base, first, insight = paired
         if grants[:2] != [[stat, base, first], [stat, "Insight", insight]]:
             raise ValueError(f"{name}: changed paired item bonus types or values")
+    white_abishai_empower_sources = {
+        690560: ("Ring of the White Abishai", 5, 29, 14, 3, 1),
+        690520: ("Epic Ring of the White Abishai", 20, 55, 27, 6, 2),
+        690541: ("Legendary Ring of the White Abishai", 30, 75, 37, 9, 2),
+    }
+    if revision in white_abishai_empower_sources:
+        host, ml, insight, quality, evocation, rank = white_abishai_empower_sources[revision]
+        label = "Efficient Metamagic - Empower " + ("I" if rank == 1 else "II")
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Finger items", "Ring", ml)
+                or row["lines"] != [f"Insightful Glaciation +{insight}", f"Quality Glaciation +{quality}",
+                                    f"Evocation Focus +{evocation}", label]
+                or grants != [["Cold Spell Power", "Insight", insight], ["Cold Spell Power", "Quality", quality],
+                              ["Evocation Focus", "Equipment", evocation]] or tail
+                or row.get("metamagic_receipt") != {"position": 3, "discount_sp": rank, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed White Abishai Empower source or ownership")
+        retained.pop(label, None)
+        # Preserve the existing stored rank; the printed discount does not assign a game bonus type.
+        grant = ["Efficient Metamagic - Empower", "Enhancement", rank]
+        grants = [*grants, grant]
+        ranked[label] = grant
+    if revision in (685181, 710245):
+        heroic = revision == 685181
+        name_expected = "Glasses of the Studious Mage" if heroic else "Legendary Glasses of the Studious Mage"
+        ml, rank, potency, efficiency, diversion = (13, 1, 27, 5, 11) if heroic else (33, 2, 54, 10, 23)
+        label = "Efficient Metamagic - Empower " + ("I" if heroic else "II")
+        if (name != name_expected or row["url"] != "/page/Item:" + name_expected.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Eye items", "Goggles", ml)
+                or row["lines"] != [label, f"Insightful Potency +{potency}", f"Magical Efficiency {efficiency}%",
+                                    f"Mystic Diversion +{diversion}%"]
+                or grants != [["Potency", "Insight", potency], ["Mystic Diversion", "Enhancement", diversion]]
+                or tail or row.get("metamagic_receipt") != {
+                    "position": 0, "discount_sp": rank, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Studious Mage Empower source or ownership")
+        # Keep the existing internal rank encoding; the discounts do not claim a stacking type.
+        retained.pop(label, None)
+        grant = ["Efficient Metamagic - Empower", "Enhancement", rank]
+        grants = [grant, *grants]
+        ranked[label] = grant
     if revision == 707240:
         literal = "Efficient Metamagic - Enlarge II"
         rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
@@ -2393,6 +2443,17 @@ def passive_item_carrier(item, receipt, row):
         retained.pop("Freedom of Movement")
         ranked["Freedom of Movement"] = ["Freedom of Movement", "Bool", 1]
     elif (name, row["item_revision"]) == ("Ring of Thelis", 634268):
+        label = "Efficient Metamagic - Empower II"
+        if (row["url"] != "/page/Item:Ring_of_Thelis" or (row["type"], row["slot"], row["ml"]) != ("Finger items", "Ring", 13)
+                or tail or row["lines"] != [label, "Wizardry VII", "Spell Resistance +22"]
+                or grants != [["Wizardry", "Enhancement", 7], ["Spell Resistance", "Enhancement", 22]]
+                or row.get("metamagic_receipt") != {"position": 0, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Heroic Thelis Empower source or ownership")
+        # Keep the existing Wizardry output for byte parity; the magnitude fix is tracked separately in #1363.
+        retained.pop(label, None)
+        grant = ["Efficient Metamagic - Empower", "Enhancement", 2]
+        grants = [grant, *grants]
+        ranked[label] = grant
         ranked["Wizardry VII"] = ["Wizardry", "Enhancement", 7]
     elif name == "Seraphim":
         if (row["item_revision"] != 693998 or row.get("effect_revision") != 682735
@@ -2805,6 +2866,8 @@ def passive_item_carrier(item, receipt, row):
         stat, bonus, value = grants[typed]
         if name.endswith(" Abishai") and "Ring of the " in name:
             expected_types = ("Insight", "Quality", "Equipment")
+            if revision in white_abishai_empower_sources:
+                expected_types += ("Enhancement",)  # Exact reviewed separate Empower occurrence.
             if printed >= len(expected_types) or bonus != expected_types[printed]:
                 raise ValueError(f"{name}: changed ring bonus type at {printed}")
         if any(label.rsplit(" ", 1)[0] == stat and label != line for label in staff_presence):
@@ -2930,6 +2993,52 @@ def restore_item_occurrences(item, receipt, row):
                 or grants != [["Spot", "Competence", value]]
                 or tail != [dict(name="Dream Vision", type="Competence", value=str(vision))]):
             raise ValueError(f"{name}: changed Dream Visor Spot source or ownership")
+    buckles = {
+        "Buckle of Secrets": (8, 685051, 1),
+        "Legendary Buckle of Secrets": (34, 685282, 2),
+    }
+    if name in buckles:
+        level, revision, rank = buckles[name]
+        label = "Efficient Metamagic - Empower " + ("I" if rank == 1 else "II")
+        if (row["url"] != "/page/Item:" + name.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"], row["revision"]) !=
+                    ("Waist items", "Belt", level, revision)
+                or row["prefix"] != [label, "Lamordia: Melancholic Slot (Accessory)",
+                                     "Lamordia: Dolorous Slot (Accessory)", "Lamordia: Miserable Slot (Accessory)"]
+                or row["positions"] != [[0, 0, 0]] or tail or grants
+                or row.get("metamagic_receipt") != {"position": 0, "discount_sp": rank, "stated_bonus_type": None}
+                or item["affix_carrier_source"] != "partial:item:occurrences"):
+            raise ValueError(f"{name}: changed Buckle Empower source or ownership")
+        # Keep the existing internal rank bucket; the Wiki does not label it.
+        grants = [["Efficient Metamagic - Empower", "Enhancement", rank]]
+    if name == "Bracers of the Spider Queen":
+        if (row["url"] != "/page/Item:Bracers_of_the_Spider_Queen"
+                or (row["type"], row["slot"], row["ml"], row["revision"]) !=
+                    ("Wrist items", "Bracers", 11, 707256)
+                or row["prefix"] != ["Necromancy Focus +4", "Insightful Necromancy Focus +2",
+                                     "Efficient Metamagic - Empower I"]
+                or row["positions"] != [[0, 0, 0], [1, 1, 1], [2, 2, 2]] or tail
+                or grants != [["Necromancy Focus", "Equipment", 4], ["Necromancy Focus", "Insight", 2]]
+                or row.get("metamagic_receipt") != {"position": 2, "discount_sp": 1, "stated_bonus_type": None}
+                or item["affix_carrier_source"] != "partial:item:occurrences"):
+            raise ValueError(f"{name}: changed heroic Spider Queen Empower source or ownership")
+        # Existing internal encoding only; the tooltip gives no bonus type.
+        grants = [*grants, ["Efficient Metamagic - Empower", "Enhancement", 1]]
+    if name == "Belashyrra's Cleansed Scepter":
+        # This item keeps its separate fixed +5 first-line owner and crafted choices.
+        single = dict(name="Single-Mindedness", type="Bool", value=1)
+        if (row["url"] != "/page/Item:Belashyrra%27s_Cleansed_Scepter"
+                or (row["ml"], row["slot"], row["type"], row["revision"]) != (16, "Weapon", "Light Hammers", 690948)
+                or row["prefix"] != ['+5 Enhancement Bonus', 'One of the following combinations:', 'Single-Mindedness', 'Efficient Metamagic - Empower II']
+                or row["positions"] != [[3, 1, 1]]
+                or row.get("metamagic_receipt") != {"position": 3, "discount_sp": 2, "stated_bonus_type": None}
+                or row.get("crafting_scope") != "fixed outside choices"
+                or item["crafting"] != ["One of the following combinations"]
+                or tail != [single] or grants != [["Enhancement Bonus (Weapon)", "Enhancement", 5]]
+                or not item["affix_carrier_source"].startswith("partial:item:first:")):
+            raise ValueError(f"{name}: changed Scepter Empower source or ownership")
+        # Keep the prior internal score bucket; the tooltip states no bonus type.
+        grants = [*grants, ["Efficient Metamagic - Empower", "Enhancement", 2]]
     if name == "Legendary Mad Brew Bottle":
         _, grant = _mad_brew_quicken(item, receipt, row, tail, legendary=True)
         grants = [*grants, grant]

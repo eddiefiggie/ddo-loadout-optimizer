@@ -1402,16 +1402,26 @@
       ],
       "coordinates": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ],
         [
           2,
-          1,
+          2,
           2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Strange Tidings": {
       "name": "Strange Tidings",
@@ -2359,16 +2369,26 @@
       ],
       "coordinates": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ],
         [
           3,
-          1,
+          2,
           2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Glasses of the Studious Mage": {
       "name": "Legendary Glasses of the Studious Mage",
@@ -2385,16 +2405,26 @@
       ],
       "coordinates": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ],
         [
           3,
-          1,
+          2,
           2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Goggles of Perception": {
       "name": "Goggles of Perception",
@@ -6558,7 +6588,8 @@
       "lines": [
         "Insightful Glaciation +29",
         "Quality Glaciation +14",
-        "Evocation Focus +3"
+        "Evocation Focus +3",
+        "Efficient Metamagic - Empower I"
       ],
       "coordinates": [
         [
@@ -6575,8 +6606,18 @@
           2,
           2,
           2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
     },
     "Epic Ring of the Black Abishai": {
       "name": "Epic Ring of the Black Abishai",
@@ -6708,7 +6749,8 @@
       "lines": [
         "Insightful Glaciation +55",
         "Quality Glaciation +27",
-        "Evocation Focus +6"
+        "Evocation Focus +6",
+        "Efficient Metamagic - Empower II"
       ],
       "coordinates": [
         [
@@ -6725,8 +6767,18 @@
           2,
           2,
           2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Ring of the Black Abishai": {
       "name": "Legendary Ring of the Black Abishai",
@@ -6858,7 +6910,8 @@
       "lines": [
         "Insightful Glaciation +75",
         "Quality Glaciation +37",
-        "Evocation Focus +9"
+        "Evocation Focus +9",
+        "Efficient Metamagic - Empower II"
       ],
       "coordinates": [
         [
@@ -6875,8 +6928,18 @@
           2,
           2,
           2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Mad Brew Bottle": {
       "name": "Mad Brew Bottle",

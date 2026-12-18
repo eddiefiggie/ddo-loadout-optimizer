@@ -1,5 +1,58 @@
 {
   "records": {
+    "Belashyrra's Cleansed Scepter": {
+      "name": "Belashyrra's Cleansed Scepter",
+      "url": "/page/Item:Belashyrra%27s_Cleansed_Scepter",
+      "ml": 16,
+      "slot": "Weapon",
+      "type": "Light Hammers",
+      "revision": 690948,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "One of the following combinations:",
+        "Single-Mindedness",
+        "Efficient Metamagic - Empower II"
+      ],
+      "crafting_scope": "fixed outside choices",
+      "positions": [
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
+    },
+    "Buckle of Secrets": {
+      "name": "Buckle of Secrets",
+      "url": "/page/Item:Buckle_of_Secrets",
+      "ml": 8,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 685051,
+      "prefix": [
+        "Efficient Metamagic - Empower I",
+        "Lamordia: Melancholic Slot (Accessory)",
+        "Lamordia: Dolorous Slot (Accessory)",
+        "Lamordia: Miserable Slot (Accessory)"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
+    },
     "Embrace of the Spider Queen": {
       "name": "Embrace of the Spider Queen",
       "url": "/page/Item:Embrace_of_the_Spider_Queen",
@@ -148,6 +201,32 @@
       ],
       "armor_bonus": 14
     },
+    "Legendary Buckle of Secrets": {
+      "name": "Legendary Buckle of Secrets",
+      "url": "/page/Item:Legendary_Buckle_of_Secrets",
+      "ml": 34,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 685282,
+      "prefix": [
+        "Efficient Metamagic - Empower II",
+        "Lamordia: Melancholic Slot (Accessory)",
+        "Lamordia: Dolorous Slot (Accessory)",
+        "Lamordia: Miserable Slot (Accessory)"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
+    },
     "Stonemeld Plate Armor": {
       "name": "Stonemeld Plate Armor",
       "url": "/page/Item:Stonemeld_Plate_Armor",
@@ -216,7 +295,8 @@
       "revision": 707256,
       "prefix": [
         "Necromancy Focus +4",
-        "Insightful Necromancy Focus +2"
+        "Insightful Necromancy Focus +2",
+        "Efficient Metamagic - Empower I"
       ],
       "positions": [
         [
@@ -228,8 +308,18 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
     },
     "Perfected Bracers of the Demon's Consort": {
       "name": "Perfected Bracers of the Demon's Consort",
