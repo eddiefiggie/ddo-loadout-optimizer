@@ -2460,7 +2460,8 @@
         "Sonic Blast",
         "Insightful Resonance +76",
         "Sonic Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2471,7 +2472,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Prototype II: Cooling Mechanism": {
       "name": "Legendary Prototype II: Cooling Mechanism",
@@ -2493,7 +2500,8 @@
         "Cold Bolts",
         "Insightful Glaciation +76",
         "Ice Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2504,7 +2512,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Prototype III: Propulsion Module": {
       "name": "Legendary Prototype III: Propulsion Module",
@@ -2526,7 +2540,8 @@
         "Exploding Fire Shot",
         "Insightful Combustion +76",
         "Fire Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2537,7 +2552,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Prototype IV: Discharge System": {
       "name": "Legendary Prototype IV: Discharge System",
@@ -2559,7 +2580,8 @@
         "Electrical Blast",
         "Insightful Magnetism +76",
         "Lightning Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2570,7 +2592,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Prototype V: Byproduct Disposal": {
       "name": "Legendary Prototype V: Byproduct Disposal",
@@ -2592,7 +2620,8 @@
         "Acid Shot",
         "Insightful Corrosion +76",
         "Acid Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2603,7 +2632,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Prototype VI: Impact Redistributor": {
       "name": "Legendary Prototype VI: Impact Redistributor",
@@ -2625,7 +2660,8 @@
         "Force Shot",
         "Insightful Impulse +76",
         "Kinetic Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2636,7 +2672,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Prototype VII: Flash Transferal": {
       "name": "Legendary Prototype VII: Flash Transferal",
@@ -2658,7 +2700,8 @@
         "Light Spirals",
         "Insightful Radiance +76",
         "Radiance Lore +22%",
-        "Rune Arm Focus +10"
+        "Rune Arm Focus +10",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2669,7 +2712,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Quarantine": {
       "name": "Legendary Quarantine",
@@ -2790,7 +2839,8 @@
         "Sonic Blast",
         "Insightful Resonance +52",
         "Sonic Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2801,7 +2851,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Prototype II: Cooling Mechanism": {
       "name": "Prototype II: Cooling Mechanism",
@@ -2823,7 +2879,8 @@
         "Cold Bolts",
         "Insightful Glaciation +52",
         "Ice Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2834,7 +2891,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Prototype III: Propulsion Module": {
       "name": "Prototype III: Propulsion Module",
@@ -2856,7 +2919,8 @@
         "Exploding Fire Shot",
         "Insightful Combustion +52",
         "Fire Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2867,7 +2931,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Prototype IV: Discharge System": {
       "name": "Prototype IV: Discharge System",
@@ -2889,7 +2959,8 @@
         "Electrical Blast",
         "Insightful Magnetism +52",
         "Lightning Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2900,7 +2971,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Prototype V: Byproduct Disposal": {
       "name": "Prototype V: Byproduct Disposal",
@@ -2922,7 +2999,8 @@
         "Acid Shot",
         "Insightful Corrosion +52",
         "Acid Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2933,7 +3011,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Prototype VI: Impact Redistributor": {
       "name": "Prototype VI: Impact Redistributor",
@@ -2955,7 +3039,8 @@
         "Force Shot",
         "Insightful Impulse +52",
         "Kinetic Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2966,7 +3051,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Prototype VII: Flash Transferal": {
       "name": "Prototype VII: Flash Transferal",
@@ -2988,7 +3079,8 @@
         "Light Spirals",
         "Insightful Radiance +52",
         "Radiance Lore +15%",
-        "Rune Arm Focus +5"
+        "Rune Arm Focus +5",
+        "Efficient Metamagic - Empower II"
       ],
       "positions": [
         0,
@@ -2999,7 +3091,13 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "rendered_position": 5,
+        "normalized_position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Quarantine": {
       "name": "Quarantine",
