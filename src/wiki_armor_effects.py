@@ -814,6 +814,7 @@ SCOPED_ITEM_GRANTS = {
     "Legendary Bracers of the Spider Queen": {
         "Necromancy Focus +13": ("Necromancy Focus", "Equipment", "13"),
         "Insightful Necromancy Focus +6": ("Necromancy Focus", "Insight", "6"),
+        "Efficient Metamagic - Empower II": ("Efficient Metamagic - Empower", "Enhancement", "2"),
     },
     "Legendary Book of Spirits": {
         "Ghostly": ("Ghostly", "Bool", 1),
@@ -1139,10 +1140,12 @@ SCOPED_ITEM_GRANTS = {
     "The Legendary Willbreaker": {"Improved Shattermantle": ("Improved Shattermantle", "Bool", 1)},
     "The Repulsor Boots": {"Enhanced Jet Propulsion": ("Jet Propulsion", "Bool", 1)},
     "The Masque": {"Howl of Terror": ("Howl of Terror clicky", "Bool", 1)},
-    "The Mistfallen": {"Illusory Death 1": ("Illusory Death", None, "1")},
+    "The Mistfallen": {"Illusory Death 1": ("Illusory Death", None, "1"),
+        "Efficient Metamagic - Empower II": ("Efficient Metamagic - Empower", "Enhancement", "2")},
     "The Magic Conch": {"Horn of Thunder": ("Horn of Thunder clicky", "Bool", 1)},
     "The Legendary Magic Conch": {"Horn of Thunder": ("Horn of Thunder clicky", "Bool", 1)},
-    "The Legendary Mistfallen": {"Illusory Death 3": ("Illusory Death", None, "3")},
+    "The Legendary Mistfallen": {"Illusory Death 3": ("Illusory Death", None, "3"),
+        "Efficient Metamagic - Empower II": ("Efficient Metamagic - Empower", "Enhancement", "2")},
     "The Legendary Iron Tabernacle": {"Sunburst 117": ("Sunburst", None, "117")},
     "The Iron Tabernacle": {"Sunburst 45": ("Sunburst", None, "45")},
     "The Labrythine Edge": {"Keen": ("Keen", "Bool", 1), "Identity Crisis": ("Identity Crisis", "Bool", 1)},
@@ -1688,6 +1691,29 @@ def restore(item, row, metadata):
                 or row.get("false_life_receipt") != receipt
                 or row["tooltips"].get("Superior False Life") != receipt["tooltip"]):
             raise ValueError(f"{item['name']}: changed level-thirty-six Shadow False Life source or ownership")
+    if row["name"] in ("The Mistfallen", "The Legendary Mistfallen"):
+        heroic = row["name"] == "The Mistfallen"
+        rev, ml, orb, div, focus, death = (690667, 10, 5, 4, 1, 1) if heroic else (689876, 29, 15, 9, 3, 3)
+        label = "Efficient Metamagic - Empower II"
+        if (tail or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
+                (rev, "/page/Item:" + row["name"].replace(" ", "_"), ml, "Offhand", "Orbs")
+                or row["prefix"] != [f"+{orb} Orb Bonus", f"Insightful Mystic Diversion +{div}%",
+                                    f"Insightful Spell Focus Mastery +{focus}", f"Illusory Death {death}", label]
+                or row["positions"] != [[3, 0], [4, 1]] or not item["affix_carrier_source"].startswith("partial:lines:")
+                or row["tooltips"].get(label) != "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed."
+                or row.get("metamagic_receipt") != {"position": 4, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{item['name']}: changed Mistfallen Empower source or ownership")
+    if row["name"] == "Legendary Bracers of the Spider Queen":
+        label = "Efficient Metamagic - Empower II"
+        if (tail or (row["revision"], row.get("identity_revision"), row["url"], row["ml"], row["slot"], row["type"])
+                != (723038, 707260, "/page/Item:Legendary_Bracers_of_the_Spider_Queen", 35, "Bracers", "Wrist items")
+                or row["prefix"] != ["Necromancy Focus +13", "Insightful Necromancy Focus +6",
+                                     label, "Nearly Complete Ability Score"]
+                or row["positions"] != [[0, 0], [1, 1], [2, 2]]
+                or row["tooltips"].get(label) !=
+                    "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed."
+                or row.get("metamagic_receipt") != {"position": 2, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{item['name']}: changed legendary Spider Queen Empower source or ownership")
     if row["name"] in ("Legendary Elder's Focus", "Skiver"):
         elder = row["name"] == "Legendary Elder's Focus"
         path, kind, slot, ml, revision, prior, feats = (
