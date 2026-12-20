@@ -2214,7 +2214,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
     assert len(owners) == 731 and len(rows) == 722
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1566
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1576
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2666,9 +2666,19 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         _, restored = carriers.carrier_affixes(raw[i])
         assert sum(a["name"] == "Efficient Metamagic - Empower Healing" for a in restored) == 1
         independently_restored_empower_healing += 1
+    independently_restored_maximize = 0
+    for i, pos, rank in ((527, 1, "1"), (3650, 1, "2"), (3194, 3, "1"), (4541, 3, "2"),
+                         (2205, 3, "2"), (4945, 3, "2"), (6571, 3, "1"), (5679, 0, "2"),
+                         (2151, 4, "2"), (2152, 4, "2")):
+        item = raw[i]
+        _, restored = carriers.carrier_affixes(item)
+        grant = dict(name="Efficient Metamagic - Maximize", type="Enhancement", value=rank)
+        assert restored[pos] == grant and restored.count(grant) == 1
+        assert all(a["name"] != grant["name"] for a in item["affixes"])
+        independently_restored_maximize += 1
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
-            + independently_restored_empower_healing) == 2178 + 342
+            + independently_restored_empower_healing + independently_restored_maximize) == 2178 + 342
     assert count == 1228
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
@@ -5429,3 +5439,114 @@ def test_fixed_empower_healing_source_binds_thirteen_exact_placements():
         key = "discount_receipt" if "discount_receipt" in row else "metamagic_receipt"
         with TestCase().assertRaisesRegex(ValueError, "Empower Healing"):
             validate(dict(row, **{key: dict(row[key], discount_sp=99)}))
+
+
+def test_blurfingered_maximize_source_checks_keep_neighboring_effects():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    for i, rank, div, rev in ((527, "1", "9", 628649), (3650, "2", "20", 631849)):
+        item = raw[i]
+        n = item["name"]
+        row = rows[n]
+        exact = [dict(name="Lesser Displacement", type="Bool", value=1),
+                 dict(name="Efficient Metamagic - Maximize", type="Enhancement", value=rank),
+                 dict(name="Mystic Diversion", type="Enhancement", value=div)]
+        assert not item["affixes"] and c.carrier_affixes(item)[1] == exact
+        assert row["item_revision"] == rev
+        for changes in ({"position": 1}, {"rules_revision": 0}, {"rank": 0},
+                        {"discount_sp": 3}, {"stated_bonus_type": "Enhancement"}):
+            altered = dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **changes))
+            with TestCase().assertRaisesRegex(ValueError, "Blurfingered Maximize"):
+                c.passive_item_carrier(item, receipts[n], altered)
+        with TestCase().assertRaisesRegex(ValueError, "Blurfingered Maximize"):
+            c.passive_item_carrier(dict(item, affixes=[exact[1]]), receipts[n], row)
+
+
+def test_artblade_maximize_source_leaves_creeping_dust_and_sheltering_intact():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    for i, rank, dust, mrr, prr, rev in ((3194, "1", "87", "17", "8", 685230),
+                                        (4541, "2", "156", "37", "18", 685368)):
+        item = raw[i]
+        n = item["name"]
+        row = rows[n]
+        exact = [dict(name="Power of Creeping Dust", type="Equipment", value=dust),
+                 dict(name="Magical Sheltering", type="Enhancement", value=mrr),
+                 dict(name="Physical Sheltering", type="Insight", value=prr),
+                 dict(name="Efficient Metamagic - Maximize", type="Enhancement", value=rank)]
+        assert item["affixes"] == exact[:1] and c.carrier_affixes(item)[1] == exact
+        assert row["item_revision"] == rev
+        for changes in ({"position": 2}, {"rules_revision": 0}, {"rank": 0},
+                        {"discount_sp": 3}, {"stated_bonus_type": "Enhancement"}):
+            altered = dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **changes))
+            with TestCase().assertRaisesRegex(ValueError, "Artblade Maximize"):
+                c.passive_item_carrier(item, receipts[n], altered)
+        with TestCase().assertRaisesRegex(ValueError, "Artblade Maximize"):
+            c.passive_item_carrier(dict(item, affixes=[exact[0], exact[-1]]), receipts[n], row)
+
+
+def test_red_abishai_maximize_source_binds_exact_host_without_changing_fire_stats():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    for i, rank, rev in ((6571, "1", 690559), (2205, "2", 690519), (4945, "2", 690540)):
+        item = raw[i]
+        n = item["name"]
+        row = rows[n]
+        exact = [dict(name=k,type=t,value=str(v)) for k,t,v in receipts[n]["affixes"]]
+        exact.append(dict(name="Efficient Metamagic - Maximize", type="Enhancement", value=rank))
+        assert not item["affixes"] and c.carrier_affixes(item)[1] == exact
+        assert row["item_revision"] == rev
+        for changes in ({"position": 2}, {"rules_revision": 0}, {"rank": 0},
+                        {"discount_sp": 3}, {"stated_bonus_type": "Enhancement"}):
+            altered = dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **changes))
+            with TestCase().assertRaisesRegex(ValueError, "Red Abishai Maximize"):
+                c.passive_item_carrier(item, receipts[n], altered)
+        with TestCase().assertRaisesRegex(ValueError, "Red Abishai Maximize"):
+            c.passive_item_carrier(dict(item, affixes=[exact[-1]]), receipts[n], row)
+
+
+def test_mantle_maximize_rejects_changed_binding_and_duplicate_raw_owner():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    item = json.loads(Path(planner_items.RAW_PATH).read_text())[5679]
+    n = item["name"]
+    assert n == "Mantle of the Deep"
+    row = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"][n]
+    receipt = json.loads(c.SHARD.read_text())["records"][n]
+    for changed in ({"rank": 1}, {"position": 1}, {"discount_sp": 2},
+                    {"rules_revision": 690655}, {"stated_bonus_type": "Enhancement"}):
+        with TestCase().assertRaisesRegex(ValueError, "Mantle Maximize"):
+            c.passive_item_carrier(item, receipt, dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **changed)))
+    grant = c.carrier_affixes(item)[1][0]
+    with TestCase().assertRaisesRegex(ValueError, "Mantle Maximize"):
+        c.passive_item_carrier(dict(item, affixes=[grant, *item["affixes"]]), receipt, row)
+
+
+def test_legacy_cove_daggers_pin_passive_maximize_and_separate_clicky():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    for i, ml, rev in ((2151, 20, 671181), (2152, 24, 671196)):
+        item = raw[i]
+        n = f"Epic Ornamented Dagger (legacy) (level {ml})"
+        assert item["name"] == n and rows[n]["item_revision"] == rev
+        row = rows[n]
+        rebuilt = c.carrier_affixes(item)[1]
+        for change in ({"separate_clicky_charges": 2}, {"position": 6},
+                       {"discount_sp": 2}, {"stated_bonus_type": "Enhancement"}):
+            altered = dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **change))
+            with TestCase().assertRaisesRegex(ValueError, "legacy Cove Maximize"):
+                c.passive_item_carrier(item, receipts[n], altered)
+        with TestCase().assertRaisesRegex(ValueError, "legacy Cove Maximize"):
+            c.passive_item_carrier(dict(item, affixes=[rebuilt[4], *item["affixes"]]), receipts[n], row)

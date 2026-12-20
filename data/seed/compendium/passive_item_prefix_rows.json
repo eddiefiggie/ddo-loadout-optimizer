@@ -1016,7 +1016,8 @@
       "lines": [
         "Power of Creeping Dust +87",
         "Magical Sheltering +17",
-        "Insightful Physical Sheltering +8"
+        "Insightful Physical Sheltering +8",
+        "Efficient Metamagic - Maximize I"
       ],
       "coordinates": [
         [
@@ -1028,8 +1029,20 @@
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 1,
+        "discount_sp": 2,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Helm of the Artblade": {
       "name": "Legendary Helm of the Artblade",
@@ -1041,7 +1054,8 @@
       "lines": [
         "Power of Creeping Dust +156",
         "Magical Sheltering +37",
-        "Insightful Physical Sheltering +18"
+        "Insightful Physical Sheltering +18",
+        "Efficient Metamagic - Maximize II"
       ],
       "coordinates": [
         [
@@ -1053,8 +1067,20 @@
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Plume of Adherence": {
       "name": "Plume of Adherence",
@@ -6578,7 +6604,8 @@
       "lines": [
         "Insightful Combustion +29",
         "Quality Combustion +14",
-        "Evocation Focus +3"
+        "Evocation Focus +3",
+        "Efficient Metamagic - Maximize I"
       ],
       "coordinates": [
         [
@@ -6595,8 +6622,20 @@
           2,
           2,
           2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 1,
+        "discount_sp": 2,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Ring of the White Abishai": {
       "name": "Ring of the White Abishai",
@@ -6739,7 +6778,8 @@
       "lines": [
         "Insightful Combustion +55",
         "Quality Combustion +27",
-        "Evocation Focus +6"
+        "Evocation Focus +6",
+        "Efficient Metamagic - Maximize II"
       ],
       "coordinates": [
         [
@@ -6756,8 +6796,20 @@
           2,
           2,
           2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Epic Ring of the White Abishai": {
       "name": "Epic Ring of the White Abishai",
@@ -6900,7 +6952,8 @@
       "lines": [
         "Insightful Combustion +75",
         "Quality Combustion +37",
-        "Evocation Focus +9"
+        "Evocation Focus +9",
+        "Efficient Metamagic - Maximize II"
       ],
       "coordinates": [
         [
@@ -6917,8 +6970,20 @@
           2,
           2,
           2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Ring of the White Abishai": {
       "name": "Legendary Ring of the White Abishai",
@@ -8463,11 +8528,23 @@
       ],
       "coordinates": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Guardian's Cloak (level 27)": {
       "name": "Guardian's Cloak (level 27)",
@@ -11198,7 +11275,8 @@
         "Spellcasting Implement +15",
         "+5 Enhancement Bonus",
         "Concentration +15",
-        "Potency +48"
+        "Potency +48",
+        "Efficient Metamagic - Maximize II"
       ],
       "coordinates": [
         [
@@ -11220,8 +11298,21 @@
           4,
           3,
           3
+        ],
+        [
+          5,
+          4,
+          4
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 5,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null,
+        "separate_clicky_charges": 3
+      }
     },
     "Epic Ornamented Dagger (legacy) (level 24)": {
       "name": "Epic Ornamented Dagger (legacy) (level 24)",
@@ -11261,11 +11352,24 @@
           3
         ],
         [
-          6,
+          5,
           4,
+          4
+        ],
+        [
+          6,
+          5,
           5
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 5,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null,
+        "separate_clicky_charges": 3
+      }
     },
     "Epic Blademark's Docent": {
       "name": "Epic Blademark's Docent",
@@ -15942,11 +16046,23 @@
           0
         ],
         [
-          3,
+          2,
           1,
+          1
+        ],
+        [
+          3,
+          2,
           2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "rank": 1,
+        "discount_sp": 2,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Blurfingered Gloves": {
       "name": "Legendary Blurfingered Gloves",
@@ -15968,11 +16084,23 @@
           0
         ],
         [
-          3,
+          2,
           1,
+          1
+        ],
+        [
+          3,
+          2,
           2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Lamplighter": {
       "name": "Lamplighter",
