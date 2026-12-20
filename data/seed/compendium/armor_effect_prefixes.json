@@ -13633,6 +13633,10 @@
       ],
       "positions": [
         [
+          0,
+          0
+        ],
+        [
           1,
           1
         ]
@@ -13641,7 +13645,16 @@
         "Seeker +4": "+4 Enhancement to critical confirmation and critical damage before multipliers.",
         "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, even for non-Rogues."
       },
-      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately."
+      "projection_scope": "Qualifying hit component only. #1311 supplies qualifying damage separately.",
+      "seeker_receipt": {
+        "position": 0,
+        "stat": "Seeker",
+        "bonus_type": "Enhancement",
+        "value": 4,
+        "following": "Sneak Attack Bonus +3",
+        "sockets": [],
+        "tooltip": "Provides a +4 Enhancement bonus to confirm critical hits, and a +4 Enhancement bonus to critical hit damage (before multipliers are applied)."
+      }
     },
     "Assassin Initiate's Leathers (level 14)": {
       "name": "Assassin Initiate's Leathers (level 14)",
@@ -15675,10 +15688,20 @@
         [
           0,
           0
+        ],
+        [
+          1,
+          1
         ]
       ],
       "tooltips": {
         "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      },
+      "seeker_receipt": {
+        "position": 1,
+        "stated_bonus_type": "Insight",
+        "confirmation": 3,
+        "critical_damage_before_multipliers": 3
       }
     },
     "Steady Handed Armbands (level 24)": {
@@ -15701,10 +15724,20 @@
         [
           0,
           0
+        ],
+        [
+          1,
+          1
         ]
       ],
       "tooltips": {
         "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      },
+      "seeker_receipt": {
+        "position": 1,
+        "stated_bonus_type": "Insight",
+        "confirmation": 4,
+        "critical_damage_before_multipliers": 4
       }
     },
     "Steady Handed Armbands (level 25)": {
@@ -15727,10 +15760,20 @@
         [
           0,
           0
+        ],
+        [
+          1,
+          1
         ]
       ],
       "tooltips": {
         "Attack Bonus +4": "+4 Competence bonus to attack rolls."
+      },
+      "seeker_receipt": {
+        "position": 1,
+        "stated_bonus_type": "Insight",
+        "confirmation": 5,
+        "critical_damage_before_multipliers": 5
       }
     },
     "Steel-Toed Steps": {
@@ -21652,6 +21695,195 @@
         "stated_bonus_type": null,
         "tooltip": "This item grants the wearer +40 maximum health.",
         "following": "Necromancy Focus +14"
+      }
+    },
+    "Dynamistic Quiver": {
+      "name": "Dynamistic Quiver",
+      "url": "/page/Item:Dynamistic_Quiver",
+      "ml": 14,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 629693,
+      "prefix": [
+        "Doubleshot 5%",
+        "Ranged Power +2"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "ranged_power_receipt": {
+        "enchantment_position": 1,
+        "stat": "Ranged Power",
+        "bonus_type": "Enhancement",
+        "value": 2,
+        "tooltip": "This item provides a +2 Enhancement bonus to Ranged Power.",
+        "preceding": "Doubleshot 5%",
+        "following": "One of the following three effects:",
+        "sockets": []
+      }
+    },
+    "Epic Dynamistic Quiver": {
+      "name": "Epic Dynamistic Quiver",
+      "url": "/page/Item:Epic_Dynamistic_Quiver",
+      "ml": 28,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 630012,
+      "prefix": [
+        "Doubleshot 8%",
+        "Ranged Power +4"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "ranged_power_receipt": {
+        "enchantment_position": 1,
+        "stat": "Ranged Power",
+        "bonus_type": "Enhancement",
+        "value": 4,
+        "tooltip": "This item provides a +4 Enhancement bonus to Ranged Power.",
+        "preceding": "Doubleshot 8%",
+        "following": "One of the following three effects:",
+        "sockets": []
+      }
+    },
+    "Gloves of the Glacier": {
+      "name": "Gloves of the Glacier",
+      "url": "/page/Item:Gloves_of_the_Glacier",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 13,
+      "revision": 631147,
+      "prefix": [
+        "Glacial Assault",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Extend II"
+      ],
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 4,
+          "Extend": 2
+        }
+      }
+    },
+    "Legendary Gloves of the Glacier": {
+      "name": "Legendary Gloves of the Glacier",
+      "url": "/page/Item:Legendary_Gloves_of_the_Glacier",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "ml": 29,
+      "revision": 706158,
+      "prefix": [
+        "Ice Lore +22%",
+        "Quality Glaciation +36",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Extend II"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 4,
+          "Extend": 2
+        }
+      }
+    },
+    "Legendary Shaman's Beads": {
+      "name": "Legendary Shaman's Beads",
+      "url": "/page/Item:Legendary_Shaman%27s_Beads",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "ml": 30,
+      "revision": 689840,
+      "prefix": [
+        "Charisma +13",
+        "Evocation Focus +8",
+        "Shield +13",
+        "Efficient Metamagic - Intensify II",
+        "Efficient Metamagic - Maximize II"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Intensify": 2,
+          "Maximize": 4
+        }
+      }
+    },
+    "Legendary Vulkoorim Dervish Robe": {
+      "name": "Legendary Vulkoorim Dervish Robe",
+      "url": "/page/Item:Legendary_Vulkoorim_Dervish_Robe",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "ml": 30,
+      "revision": 633155,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Fortification +146%",
+        "Exceptional Universal Spell Power +15",
+        "Efficient Metamagic - Maximize II",
+        "Efficient Metamagic - Intensify II"
+      ],
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "metamagic_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Maximize": 4,
+          "Intensify": 2
+        }
       }
     }
   }

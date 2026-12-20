@@ -6197,64 +6197,40 @@
         "affix_carrier_source": "numeric:efa76b8b768d8e09d791f405315e0da3cf4e87280c1078f4966490c2695e3c36"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of Twisting Shade (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:38a1278c09a81b860cd24754c28e6268619ff9ec5bd17a7c2a494c09cf58e0b1",
-        "affix_carrier_source": "partial:lines:c687374d6ca69e4fcd59b0a3d73eb97b56594e75e6841f04fe17f9e27b121a07"
+        "affix_carrier_source": "partial:lines:6e56dae897fac479b3d76b75a978d4a8d91c91712275960ca3c257694eae28e5"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of Twisting Shade (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8d4b9a996d279dd6f06ea043c0a36edb396079f30d625bcd2998e90f40d7544f",
-        "affix_carrier_source": "partial:lines:95779e59e6148fa69b90aef43033fbd47ce0e8f8cdfe114af5aab33f4685fb8b"
+        "affix_carrier_source": "partial:lines:8cb4980151ff28f2af3af7548448979524fe96965ede33b2dbe3ae93a8476de8"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of Twisting Shade (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e920e8040d5202cee65fbedb8d320acc56b5e1cc23f28b8803a13d17f99f37bb",
-        "affix_carrier_source": "partial:lines:3357859026306d2dadf1a6f7eed01dcb8e99706c88fe0ce2cf3d4f7513e5b8e0"
+        "affix_carrier_source": "partial:lines:03b338b45b67b41bd7e305d321ff3b4b3ca6bac2834d8efb9b10afd77abf4203"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of Twisting Shade (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0d592db914d19eff90d57e3dba27c5949c8a6cc4f72b9fd244d0a6653d9b3d65",
-        "affix_carrier_source": "partial:lines:c164ae06d986dc8e7ca2fe20c21f889b705796cd67ca513c6dc38c5f02326cc5"
+        "affix_carrier_source": "partial:lines:9c66766000f745c5a568f43b93ccf7c2a3d1ea59e20daf921748e72ca0db8482"
     },
     {
         "affixes": [],
@@ -17441,25 +17417,14 @@
         "affix_carrier_source": "numeric:406c79449e5a1915769e4b43740ced758e10522e3a4a898068d6bf1f19f4eebc"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Dusk Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:74c71514238d57ae077a72a84f8e52935c86b343d3357c6d488a25d624ee01be"
+        "affix_carrier_source": "partial:item:passive:3123bbb09d9bdbe935cf3537ffa341570212f69788366d9216846508686e3783"
     },
     {
         "affixes": [],
@@ -17588,18 +17553,13 @@
         "affix_carrier_source": "numeric:881850398f3041089795225f3be077396d57e912ba62f5b5c328296390ac7e4f"
     },
     {
-        "affixes": [
-            {
-                "name": "Ranged Power",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Dynamistic Quiver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "beb7fefd9bae804bd25ae6ccc939a09cd6f51313a21980d47549139635fcffb8"
     },
     {
         "affixes": [],
@@ -20494,18 +20454,13 @@
         "affix_carrier_source": "numeric:e6b87466bba0da7a44be8a45eaa8bb4fc90db67ac4beef3b81e5986b5c78836c"
     },
     {
-        "affixes": [
-            {
-                "name": "Ranged Power",
-                "type": "Enhancement",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Dynamistic Quiver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "87eee2459fc426b9febb3caa75c04209fc02528b3d58a9da4f5426a0bebf30c3"
     },
     {
         "affixes": [],
@@ -23340,19 +23295,14 @@
         "affix_carrier_source": "numeric:1076f42f3ed6b805b61dcb8e755cf3649c7af5a187c94be5bfc10bd05892f03c"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Shaman's Beads",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:9d3e20f7836259aae98eea5d12ebc08b32d7b1dad8dc3709794766abb55059b8"
+        "affix_carrier_source": "partial:lines:9d3e20f7836259aae98eea5d12ebc08b32d7b1dad8dc3709794766abb55059b8",
+        "occurrence_source": "fb5b693457996b0e15d627a7e9f9bfc9bdbd77a56cf6dd368be74232ede178aa"
     },
     {
         "affixes": [
@@ -24640,19 +24590,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Vulkoorim Dervish Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:9289d552c96a8b672751496a51a31d362c4ca9030755775ee52efc8df23803b6"
+        "affix_carrier_source": "partial:lines:9289d552c96a8b672751496a51a31d362c4ca9030755775ee52efc8df23803b6",
+        "occurrence_source": "9411c796125f02d3c88262ef94800c80fbbfcdf40a7c2db1ac4141c40542bfbe"
     },
     {
         "affixes": [],
@@ -29773,23 +29718,14 @@
         "affix_carrier_source": "numeric:c3fadf2ee6cadca77407599f2ac2f29ee054c24b24d98bb1d8974827313a420b"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of the Glacier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:armor",
+        "armor_effect_source": "b18123e8e1b4ec1c86fde434e637bc45ca8efec3b2f848c8548bcffe913ca891"
     },
     {
         "affixes": [],
@@ -31054,19 +30990,13 @@
         "url_source": "wiki_receipt_path:0f1497671332818b325a9c751c708b3e4f39a3a715343a9281ac0da2bf5adcdd"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Greater Cunning Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "b5d2bef82434e3694236b2e08015ac079130bca40fda0fa3a884c8fe1998b780"
+        "occurrence_source": "9388f52485c0795189cfcd3c104c4e278efb20c8c886139afdb50de761bfd655"
     },
     {
         "affixes": [],
@@ -42868,25 +42798,14 @@
         "armor_effect_source": "8e5cd66f204ee164d62210be8bc1085a1acb68b7466e61acf5154f3ab13a513a"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Dusk Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:9ca5a9567005f233ec4fdcbd96082ce8f9ff3abdac313b5302868546ec1a0742"
+        "affix_carrier_source": "partial:item:passive:2dd284010ee424a46d5e3c23b32bae2ceb41237c49208b2b09d2702759e3ec3c"
     },
     {
         "affixes": [
@@ -45147,24 +45066,14 @@
         "affix_carrier_source": "numeric:8e93f9b64004d4feb9b1e9a46a386b7526f998fb677217dcc5dd00172e5db0e9"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Gloves of the Glacier",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:ca7237789e64ced6237a1eda4b2667a452cbf381eb69ef3ac217c462064c81f6"
+        "affix_carrier_source": "partial:lines:ca7237789e64ced6237a1eda4b2667a452cbf381eb69ef3ac217c462064c81f6",
+        "armor_effect_source": "5d5d82b467666f4152f47d95930b4c6dfb6a5c2f34c5c6c6df2bc07d67ebd12e"
     },
     {
         "affixes": [],
@@ -51873,23 +51782,13 @@
         "affix_carrier_source": "numeric:a7f870208730bcca3ce81ea754f93a70a0e2fbc2d2a011a55fd298a5517afaf4"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Shaman's Beads",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:196f3015c3d58e7bed0cceda0d85fec947f58ee4489eff2b01fdc0387014116f"
+        "affix_carrier_source": "partial:lines:196f3015c3d58e7bed0cceda0d85fec947f58ee4489eff2b01fdc0387014116f",
+        "armor_effect_source": "6c1769a6d3cd462bcc6b799e134360d7ce02331b0e7c3d4be7a2b09a6c3b46f3"
     },
     {
         "affixes": [],
@@ -53714,19 +53613,13 @@
         "occurrence_source": "4086223d68f4a1e2dcdcb39b209e3743f0d65e8a5b34f8441405476e830e6ef8"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Storm Signet",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c2ea2424ba5bd03381da16904ffb465d13b1a850140db6fa1330b694b2980daa",
-        "affix_carrier_source": "partial:lines:9fb0af9927972fcd861266b0ca2cddbc628eb48df317fca6601899cf77dc9ef4"
+        "affix_carrier_source": "partial:lines:1d4f80f15106c609a7d28063ef313d6ee69b77242a72235b4bb30183f055dbb7"
     },
     {
         "affixes": [],
@@ -55672,13 +55565,7 @@
         "affix_carrier_source": "numeric:8ee57731b8cea276928cdabc32aad42884684d20f7daf3c24a4d1ac1df798cda"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "37587e6ec8523886f658cd03764d22b889e80b63321b1d9fe5092a00a2733ad9",
         "name": "Legendary Vizeran's Band",
         "pack_source": "wiki_quests",
@@ -55686,7 +55573,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ab61931179d05b650863247bddc13fca64fe0aea1f9ff9bceb3aa162d45c5949",
-        "affix_carrier_source": "partial:item:passive:afe3615374f004b0208004395901fb72290e88e7a692b30e9f4aeb0ea033cac4"
+        "affix_carrier_source": "partial:item:passive:234e3598d9b3f8dbc8b5810f585277b54a89d80074c0efb9c6e214a14794184b"
     },
     {
         "affixes": [],
@@ -55698,23 +55585,13 @@
         "affix_carrier_source": "numeric:49343a8ca97d8edeceb8963bd4d3e836c75ed2d7af0cdb5cd64096e26bf8aacf"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Vulkoorim Dervish Robe",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:431fc1f200032bdac838d66ee3bb097f83514d62d1ee11c89c8992ac6d8d9e10"
+        "affix_carrier_source": "partial:category:item:passive:431fc1f200032bdac838d66ee3bb097f83514d62d1ee11c89c8992ac6d8d9e10",
+        "armor_effect_source": "026f3ac77b9816cebfca113b22ba92153708082e4719f0ba7ff9fa47a28322f4"
     },
     {
         "affixes": [],
@@ -56241,19 +56118,13 @@
         "affix_carrier_source": "numeric:a60a4c6f6073597c4f7529808ec8f358811812a8e3bf48df16e0e49d7f07953c"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Lenses of Opportunity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "c0ac11710451274f53c619e65089479a70dac1b357ea7a04ec7b4e2bae335ce9"
+        "armor_effect_source": "1da89becf2286e2cc2c24230ebe51396afa008492eeb9b710bb524682cdfe457"
     },
     {
         "affixes": [],
@@ -75684,49 +75555,31 @@
         "armor_effect_source": "0b9e4177b68c56610ecbcfb7094d4c02c5d9601b65b4bbe27417c038d7610e10"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Steady Handed Armbands (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:813f5acdec5d6fbfe239dad6a8201a0365af7d971e73a478b28fa8385f50d321",
-        "armor_effect_source": "431f4928b7b9b79fdfa09bb992f1d0d59e1f50b02df1ed381bc4a6d4a6af6c36"
+        "armor_effect_source": "9ba487264c6de0d2126f91f4ba93d48681cc3c31890e3f67f8ec7ef8609511c4"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Steady Handed Armbands (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:632b61e204cd12ae11ae95ca760ce7ba44b5f8cb0b6ef73dde50bacda2a64b9d",
-        "armor_effect_source": "e3e2bfbf27f9e26a527a143acc4e122ad7ed584cd0902da457110346c78a65d1"
+        "armor_effect_source": "3d09a687ef1f72cf1eae51ed9876dc4a460f2f23e18845992b2d8907853395af"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Steady Handed Armbands (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:97e70b46a43e66c24a0ed30d3276547ecd1135c2feffefca53c6a316d72f984d",
-        "armor_effect_source": "9620484d0bf4ca15d3dd6158c90f89fa043463c01edb197384f8c1318919b66c"
+        "armor_effect_source": "1e6012e046eb137df77f6844be4c4b0da4c00b7ea9043d3d5d9056c62bc416f4"
     },
     {
         "affixes": [],
@@ -76071,19 +75924,13 @@
         "affix_carrier_source": "numeric:66818727d2bc36060a2c10581b0be97d0cca486ae92be1fc9010656740649fb3"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Storm Signet",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:44f21045074fec2795fce89c4631cfce2f55948fa053573fd91a8c5d7a7b588d",
-        "affix_carrier_source": "partial:lines:04adcc1a79218559a1db235932ed37c50612c03fc064526d9a967db47790c22f"
+        "affix_carrier_source": "partial:lines:96517ccd36adeafb49a03d0e6ae4c9f2faf51f4f89b18e947d0019f203bf7a5f"
     },
     {
         "affixes": [],
@@ -83298,13 +83145,7 @@
         "armor_effect_source": "1ce9bfcfc933d16f7da78f394150d375d13a6245c662d817847fcf72d64f1199"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "f824e897013c901fcceafc46c73ae6951981e88337287d98f0dcb71b8574f820",
         "name": "Vizeran's Band",
         "pack_source": "wiki_quests",
@@ -83312,7 +83153,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:62bea6c0d17f016e6aaca6987b24e8b8547dd2371e8e5b006e8e943a9bd9439d",
-        "affix_carrier_source": "partial:item:passive:e45c57c21992d78ac48a025f0806f6ffd01afce300f41150fcd2abb0b63961a2"
+        "affix_carrier_source": "partial:item:passive:b994d8a9fed313346c29fcb6161f1da3f019998950ed2d04d4d23768768cd7e0"
     },
     {
         "affix_carrier_source": "995284d070cdf4cc9c110a050a79c3fd41d6b447d37e742ea61a6112dcc8ede4",
@@ -83391,19 +83232,14 @@
         "affix_carrier_source": "numeric:5074b89fb7de002f3dae378e2a57a8c3ae876872bebe706936196959960d3a49"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Vulkoorim Dervish Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:2f8ef0242ae9aa2c02c0b48d06a6dcdebe5ec4c2fd0f426d8af61fb511232618"
+        "affix_carrier_source": "partial:item:passive:2f8ef0242ae9aa2c02c0b48d06a6dcdebe5ec4c2fd0f426d8af61fb511232618",
+        "occurrence_source": "748d89594f297916d2fe004dd5b98fb82f20ad3e5256022785a69a6a59c72c9a"
     },
     {
         "affixes": [],

@@ -601,7 +601,8 @@
         "Upgradeable - Tier 3",
         "Pirate Cleverness",
         "Enchantment Focus I",
-        "Necromancy Focus I"
+        "Necromancy Focus I",
+        "Efficient Metamagic - Maximize I"
       ],
       "positions": [
         [
@@ -618,8 +619,23 @@
           3,
           2,
           2
+        ],
+        [
+          4,
+          3,
+          3
         ]
-      ]
+      ],
+      "maximize_rule": {
+        "url": "https://ddowiki.com/page/Efficient_Metamagic",
+        "revision": 741329,
+        "position": 4,
+        "rank": 1,
+        "discount_sp": 2,
+        "stated_bonus_type": null,
+        "scope": "additional cost of Maximize",
+        "stacking": "highest like item effect; stacks with corresponding caster enhancement"
+      }
     },
     "Idol of Fortune": {
       "name": "Idol of Fortune",
@@ -3642,6 +3658,102 @@
         "color": "Yellow"
       },
       "socket_path_signature": "wiki_socket_path:d73af4aa55dbf56e71fffc5f91b5159879ceb9332ed32277adf61c5796a9b35f"
+    },
+    "Epic Shaman's Beads": {
+      "name": "Epic Shaman's Beads",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 689830,
+      "url": "/page/Item:Epic_Shaman%27s_Beads",
+      "prefix": [
+        "Charisma +9",
+        "Evocation Focus +6",
+        "Shield +9",
+        "Efficient Metamagic - Maximize II",
+        "Yellow Augment Slot",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "maximize_receipt": {
+        "position": 3,
+        "feat": "Maximize",
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_path": "/page/Efficient_Metamagic",
+        "rules_revision": 741329,
+        "stated_bonus_type": null,
+        "stacking": "highest like item effect; stacks with similarly named enhancements"
+      }
+    },
+    "Epic Vulkoorim Dervish Robe": {
+      "name": "Epic Vulkoorim Dervish Robe",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 686654,
+      "url": "/page/Item:Epic_Vulkoorim_Dervish_Robe",
+      "prefix": [
+        "Fortification +111%",
+        "Exceptional Universal Spell Power +15",
+        "Efficient Metamagic - Maximize II",
+        "Disintegration Guard"
+      ],
+      "positions": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "maximize_receipt": {
+        "position": 2,
+        "feat": "Maximize",
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_path": "/page/Efficient_Metamagic",
+        "rules_revision": 741329,
+        "stated_bonus_type": null,
+        "stacking": "highest like item effect; stacks with similarly named enhancements"
+      }
+    },
+    "Vulkoorim Dervish Robe": {
+      "name": "Vulkoorim Dervish Robe",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 686684,
+      "url": "/page/Item:Vulkoorim_Dervish_Robe",
+      "prefix": [
+        "Armor Bonus +6",
+        "Fortification +77%",
+        "Exceptional Universal Spell Power +15",
+        "Efficient Metamagic - Maximize I",
+        "Disintegration Guard"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "maximize_receipt": {
+        "position": 3,
+        "feat": "Maximize",
+        "rank": 1,
+        "discount_sp": 2,
+        "rules_path": "/page/Efficient_Metamagic",
+        "rules_revision": 741329,
+        "stated_bonus_type": null,
+        "stacking": "highest like item effect; stacks with similarly named enhancements"
+      }
     }
   }
 }

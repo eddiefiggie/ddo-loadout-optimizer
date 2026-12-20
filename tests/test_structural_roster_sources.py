@@ -1762,7 +1762,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 818
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 822
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -2214,7 +2214,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
     assert len(owners) == 731 and len(rows) == 722
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1576
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1582
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2565,8 +2565,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 136
-    assert sum(len(row["positions"]) for row in records.values()) == 254
+    assert len(owners) == len(records) == 139
+    assert sum(len(row["positions"]) for row in records.values()) == 258
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2594,7 +2594,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 734 and owners.keys() == records.keys()
+    assert len(records) == 740 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2676,10 +2676,12 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert restored[pos] == grant and restored.count(grant) == 1
         assert all(a["name"] != grant["name"] for a in item["affixes"])
         independently_restored_maximize += 1
+    independently_restored_followon = _assert_fixed_followon_placements(include_armor=False)
+    assert independently_restored_followon == 16
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
-            + independently_restored_empower_healing + independently_restored_maximize) == 2178 + 342
-    assert count == 1228
+            + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon) == 2178 + 342
+    assert count == 1242
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -5550,3 +5552,94 @@ def test_legacy_cove_daggers_pin_passive_maximize_and_separate_clicky():
                 c.passive_item_carrier(item, receipts[n], altered)
         with TestCase().assertRaisesRegex(ValueError, "legacy Cove Maximize"):
             c.passive_item_carrier(dict(item, affixes=[rebuilt[4], *item["affixes"]]), receipts[n], row)
+
+
+
+def _assert_fixed_followon_placements(*, include_armor):
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c, wiki_armor_effects as effects
+
+    evidence = (
+        (593, 'Bracers of Twisting Shade (level 18)', 'ordered_numeric_category_rows', (('Seeker', 'Exceptional', '3'),)),
+        (594, 'Bracers of Twisting Shade (level 23)', 'ordered_numeric_category_rows', (('Seeker', 'Exceptional', '4'),)),
+        (595, 'Bracers of Twisting Shade (level 24)', 'ordered_numeric_category_rows', (('Seeker', 'Exceptional', '4'),)),
+        (596, 'Bracers of Twisting Shade (level 25)', 'ordered_numeric_category_rows', (('Seeker', 'Exceptional', '5'),)),
+        (1680, 'Dusk Lenses', 'passive_item_prefix_rows', (('Efficient Metamagic - Empower', 'Enhancement', '2'), ('Efficient Metamagic - Maximize', 'Enhancement', '1'))),
+        (1694, 'Dynamistic Quiver', 'armor_effect_prefixes', (('Ranged Power', 'Enhancement', '2'),)),
+        (1970, 'Epic Dynamistic Quiver', 'armor_effect_prefixes', (('Ranged Power', 'Enhancement', '4'),)),
+        (2254, "Epic Shaman's Beads", 'item_occurrence_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '2'),)),
+        (2390, 'Epic Vulkoorim Dervish Robe', 'item_occurrence_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '2'),)),
+        (2891, 'Gloves of the Glacier', 'armor_effect_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '2'), ('Efficient Metamagic - Extend', 'Enhancement', '2'))),
+        (3012, 'Greater Cunning Trinket', 'item_occurrence_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '1'),)),
+        (4156, 'Legendary Dusk Lenses', 'passive_item_prefix_rows', (('Efficient Metamagic - Empower', 'Enhancement', '2'), ('Efficient Metamagic - Maximize', 'Enhancement', '2'))),
+        (4379, 'Legendary Gloves of the Glacier', 'armor_effect_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '2'), ('Efficient Metamagic - Extend', 'Enhancement', '2'))),
+        (5028, "Legendary Shaman's Beads", 'armor_effect_prefixes', (('Efficient Metamagic - Intensify', 'Enhancement', '2'), ('Efficient Metamagic - Maximize', 'Enhancement', '2'))),
+        (5203, 'Legendary Storm Signet', 'ordered_numeric_category_rows', (('Efficient Metamagic - Maximize', 'Enhancement', '2'),)),
+        (5394, "Legendary Vizeran's Band", 'passive_item_prefix_rows', (('Efficient Metamagic - Maximize', 'Enhancement', '2'),)),
+        (5396, 'Legendary Vulkoorim Dervish Robe', 'armor_effect_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '2'), ('Efficient Metamagic - Intensify', 'Enhancement', '2'))),
+        (5445, 'Lenses of Opportunity', 'armor_effect_prefixes', (('Seeker', 'Enhancement', '4'),)),
+        (7333, 'Steady Handed Armbands (level 23)', 'armor_effect_prefixes', (('Seeker', 'Exceptional', '3'),)),
+        (7334, 'Steady Handed Armbands (level 24)', 'armor_effect_prefixes', (('Seeker', 'Exceptional', '4'),)),
+        (7335, 'Steady Handed Armbands (level 25)', 'armor_effect_prefixes', (('Seeker', 'Exceptional', '5'),)),
+        (7369, 'Storm Signet', 'ordered_numeric_category_rows', (('Efficient Metamagic - Maximize', 'Enhancement', '1'),)),
+        (8084, "Vizeran's Band", 'passive_item_prefix_rows', (('Efficient Metamagic - Maximize', 'Enhancement', '1'),)),
+        (8091, 'Vulkoorim Dervish Robe', 'item_occurrence_prefixes', (('Efficient Metamagic - Maximize', 'Enhancement', '1'),)),
+    )
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    meta = HM.load()["records"]
+    rows = {
+        "armor_effect_prefixes": effects.armor_effect_hosts(),
+        "item_occurrence_prefixes": json.loads(c.SHARD.with_name("item_occurrence_prefixes.json").read_text())["records"],
+        "ordered_numeric_category_rows": c.ordered_numeric_hosts(),
+        "passive_item_prefix_rows": json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"],
+    }
+    proof_fields = ("metamagic_receipt", "metamagic_rule", "maximize_receipt", "maximize_rule",
+                    "seeker_receipt", "seeker_tooltip_receipt", "ranged_power_receipt")
+    checked = 0
+    for i, name, kind, targets in evidence:
+        item = raw[i]
+        assert item["name"] == name
+        if kind == "armor_effect_prefixes" and not include_armor:
+            continue
+        row = rows[kind][name]
+        recipe = receipts.get(name)
+
+        def resolve(item, row):
+            if kind == "armor_effect_prefixes":
+                return effects.restore(item, row, meta[name])
+            if kind == "item_occurrence_prefixes":
+                return c.restore_item_occurrences(item, recipe, row)
+            if kind == "ordered_numeric_category_rows":
+                return c.ordered_numeric_carrier(item, recipe, row)[1]
+            return c.passive_item_carrier(item, recipe, row)[1]
+
+        fixed = [dict(name=k, type=t, value=v) for k, t, v in targets]
+        rebuilt = resolve(item, row)
+        for grant in fixed:
+            assert grant not in item["affixes"] and rebuilt.count(grant) == 1, (name, grant, rebuilt)
+            checked += 1
+        if not include_armor:
+            continue
+        # Alter the reviewed payload, re-binding the owner so the semantic
+        # checks, not merely a stale receipt digest, reject the altered proof.
+        changed = deepcopy(row)
+        proof, = [k for k in proof_fields if k in changed]
+        changed[proof]["unexpected_scope"] = "near-miss fixture"
+        candidate = dict(item)
+        if kind == "armor_effect_prefixes":
+            candidate["armor_effect_source"] = effects.signature(changed, item["affixes"], item.get("affix_carrier_source"))
+        if kind == "item_occurrence_prefixes":
+            candidate["occurrence_source"] = hashlib.sha256(json.dumps(
+                [changed, c.signature(name, recipe), item["affixes"], item["affix_carrier_source"]],
+                sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+        with TestCase().assertRaises(ValueError):
+            resolve(candidate, changed)
+        with TestCase().assertRaises(ValueError):
+            resolve(dict(item, affixes=[*item["affixes"], fixed[0]]), row)
+    return checked
+
+
+def test_followon_thirty_placement_receipts_restore_each_fixed_grant_once():
+    assert _assert_fixed_followon_placements(include_armor=True) == 30

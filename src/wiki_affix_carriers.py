@@ -724,6 +724,39 @@ def ordered_numeric_carrier(item, receipt, row):
             raise ValueError(f"{name}: changed Legendary Thelis Empower source or ownership")
         # Magical Efficiency keeps its separate fixed-equipment owner at position 3.
         output = [dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")]
+    storm = {642566: ("Storm Signet", 3, 12, 11, 15, 1, "I"),
+             642564: ("Legendary Storm Signet", 33, 38, 56, 37, 2, "II")}.get(row["item_revision"])
+    if storm:
+        host, ml, magnetism, resistance, absorption, rank, numeral = storm
+        label = f"Efficient Metamagic - Maximize {numeral}"
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"], row["printed_ml"]) != ("Finger items", "Ring", ml, str(ml))
+                or tail or first is not None or positions != [0, 1, 2] or printed != positions
+                or lines != [f"Quality Magnetism +{magnetism}", f"Electric Resistance +{resistance}",
+                             f"Electric Absorption +{absorption}%", label]
+                or grants != [["Electric Spell Power", "Quality", magnetism], ["Electric Resistance", "Enhancement", resistance],
+                              ["Electric Absorption", "Enhancement", absorption]]
+                or row.get("metamagic_receipt") != {"position": 3, "rank": rank, "rules_revision": 741329,
+                                                   "discount_sp": 2 * rank, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Storm Signet Maximize source or ownership")
+        # Keep the rank in the legacy compatibility format; #1192 applies the discount once.
+        output = [dict(name="Efficient Metamagic - Maximize", type="Enhancement", value=str(rank))]
+    twisting = {648909: (18, 3, 5, 17), 648911: (23, 4, 6, 17),
+                648910: (24, 4, 7, 17), 648913: (25, 5, 7, 20)}.get(row["item_revision"])
+    if twisting:
+        ml, seeker, resistance, skills = twisting
+        label = f"Exceptional Seeker +{seeker}"
+        host = f"Bracers of Twisting Shade (level {ml})"
+        # #697: the engraved label is not the applied type described in the exact tooltip.
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"], row["printed_ml"]) != ("Wrist items", "Bracers", ml, str(ml))
+                or tail or first is not None or positions != [0, 1, 2, 3, 4] or printed != positions
+                or lines != ["Blurry", f"Disable Device +{skills}", f"Search +{skills}", label, f"Resistance +{resistance}"]
+                or grants != [["Blurry", "Bool", 1], ["Disable Device", "Competence", skills], ["Search", "Competence", skills],
+                              ["Seeker", "Insight", seeker], ["Resistance", "Resistance", resistance]]
+                or row.get("seeker_tooltip_receipt") != {"position": 3, "printed": label, "stated_bonus_type": "Insight",
+                                                       "confirmation": seeker, "critical_damage_before_multipliers": seeker}):
+            raise ValueError(f"{name}: changed Twisting Shade Seeker tooltip or ownership")
     for i, source in zip(positions, printed, strict=True):
         export_index = i - offset
         if lorrik and i >= 2:
@@ -890,9 +923,13 @@ def ordered_numeric_carrier(item, receipt, row):
                             and lines[source] == "Taint of Evil" and grants[i] == ["Taint of Evil", "Bool", 1])
                         or (row["item_revision"] in (635101, 632998) and i == 3 and source == 4
                             and (stat, bonus) == ("Negative Lore", "Insight") and lines[source] == f"Insightful Void Lore +{value}%")
+                        or (twisting and i == source == 3)
                         or dagger_presence or grace or eclipse_spell_lore or staff_roman or staff_prefix or staff_lore or staff_holy or raid_armor_enhancement or wall_prefix or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
-        output.insert(export_index, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+        # Keep the engraved alias as intake for the existing #697 reconciliation.
+        # The bound tooltip and typed receipt are Insight; the compiled grant remains Insight.
+        intake_bonus = "Exceptional" if twisting and stat == "Seeker" else bonus
+        output.insert(export_index, dict(name=stat, type=intake_bonus, value=fmt(stat, value, intake_bonus)))
     first_token = None
     if first:
         if first["line"] != lines[0]:
@@ -1870,6 +1907,45 @@ def passive_item_carrier(item, receipt, row):
         grant = ["Efficient Metamagic - Maximize", "Enhancement", 2]
         grants = [grant, *grants]
         ranked[label] = grant
+    vizeran = {
+        707244: ("Vizeran's Band", 11, 4, 2, 1, "I"),
+        707248: ("Legendary Vizeran's Band", 35, 13, 6, 2, "II"),
+    }.get(revision)
+    if vizeran:
+        host, ml, evocation, insight, rank, numeral = vizeran
+        label = "Efficient Metamagic - Maximize " + numeral
+        if (name != host or row["url"] != "/page/Item:" + host.replace("'", "%27").replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Finger items", "Ring", ml)
+                or row["lines"] != [f"Evocation Focus +{evocation}", f"Insightful Evocation Focus +{insight}", label]
+                or row["coordinates"] != [[0, 0, 0], [1, 1, 1], [2, 2, 2]]
+                or grants != [["Evocation Focus", "Equipment", evocation], ["Evocation Focus", "Insight", insight]]
+                or tail or row.get("metamagic_receipt") != {
+                    "position": 2, "rank": rank, "discount_sp": rank * 2, "rules_revision": 741329, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Vizeran Maximize source or ownership")
+        # Retain the internal carrier rank. #1192 applies the Wiki discount once.
+        retained.pop(label, None)
+        grant = ["Efficient Metamagic - Maximize", "Enhancement", rank]
+        grants = [*grants, grant]
+        ranked[label] = grant
+    if revision in (629680, 632142):
+        heroic = revision == 629680
+        host = "Dusk Lenses" if heroic else "Legendary Dusk Lenses"
+        level, potency, insight, maximize = (15, 60, 30, 1) if heroic else (29, 98, 49, 2)
+        base = [["Potency", "Equipment", potency], ["Potency", "Insight", insight]]
+        labels = ["Efficient Metamagic - Empower II",
+                  "Efficient Metamagic - Maximize " + ("I" if heroic else "II")]
+        # Preserve the existing internal rank carrier, not a Wiki-stated bonus type.
+        compat = [["Efficient Metamagic - Empower", "Enhancement", 2],
+                  ["Efficient Metamagic - Maximize", "Enhancement", maximize]]
+        rule = {"revision": 741329, "stated_bonus_type": None,
+                "discount_sp": {"Empower": 2, "Maximize": 2 * maximize}}
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Eye items", "Goggles", level)
+                or row["lines"] != [f"Potency +{potency}", f"Insightful Potency +{insight}", *labels]
+                or row.get("metamagic_receipt") != rule or grants != base or tail):
+            raise ValueError(f"{name}: changed Dusk Lenses identity, rank, rule or ownership")
+        grants = [*grants, *compat]
+        ranked.update(zip(labels, compat))
     white_abishai_empower_sources = {
         690560: ("Ring of the White Abishai", 5, 29, 14, 3, 1),
         690520: ("Epic Ring of the White Abishai", 20, 55, 27, 6, 2),
@@ -3158,6 +3234,67 @@ def restore_item_occurrences(item, receipt, row):
     if digest != item.get("occurrence_source"):
         raise ValueError(f"{name}: changed occurrence source, residual order or ownership")
     grants = receipt["affixes"]
+    if name == "Greater Cunning Trinket":
+        path = "/page/Item:Greater_Cunning_Trinket"
+        marker, found_path = item.get("url_source"), item.get("url")
+        bound = ((marker == "wiki_item_revision" and found_path is None)
+                 or (marker in (None, "wiki_item_revision") and found_path == path))
+        rule = dict(url="https://ddowiki.com/page/Efficient_Metamagic", revision=741329,
+                    position=4, rank=1, discount_sp=2, stated_bonus_type=None,
+                    scope="additional cost of Maximize",
+                    stacking="highest like item effect; stacks with corresponding caster enhancement")
+        if (not bound or (row["url"], row["slot"], row["type"], row["ml"], row["revision"]) !=
+                (path, "Trinket", "Trinket items", 4, 690606)
+                or row["prefix"] != ["Upgradeable - Tier 3", "Pirate Cleverness", "Enchantment Focus I",
+                                     "Necromancy Focus I", "Efficient Metamagic - Maximize I"]
+                or row["positions"] != [[1, 0, 0], [2, 1, 1], [3, 2, 2], [4, 3, 3]]
+                or row.get("maximize_rule") != rule or tail
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or grants != [["Pirate Cleverness", "Bool", 1], ["Enchantment Focus", "Equipment", 1],
+                              ["Necromancy Focus", "Equipment", 1]]):
+            raise ValueError(f"{name}: changed fixed Maximize rank, source or ownership")
+        # This internal carrier remains rank 1; the existing value correction applies 2 SP.
+        grants = [*grants, ["Efficient Metamagic - Maximize", "Enhancement", 1]]
+    vulkoorim = {
+        "Vulkoorim Dervish Robe": (10, 686684, 1, "partial:item:passive:",
+            ["Armor Bonus +6", "Fortification +77%", "Exceptional Universal Spell Power +15"], 77),
+        "Epic Vulkoorim Dervish Robe": (20, 686654, 2, "partial:lines:",
+            ["Fortification +111%", "Exceptional Universal Spell Power +15"], 111),
+    }.get(name)
+    if vulkoorim:
+        ml, rev, rank, prior_owner, before, fortification = vulkoorim
+        label = "Efficient Metamagic - Maximize " + ("I" if rank == 1 else "II")
+        proof = dict(position=len(before), feat="Maximize", rank=rank, discount_sp=rank * 2,
+                     rules_path="/page/Efficient_Metamagic", rules_revision=741329, stated_bonus_type=None,
+                     stacking="highest like item effect; stacks with similarly named enhancements")
+        if ((row["url"], row["ml"], row["slot"], row["type"], row["revision"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), ml, "Armor", "Cloth armor", rev)
+                or row["prefix"] != before + [label, "Disintegration Guard"]
+                or row["positions"] != [[len(before), 2, 0]]
+                or row.get("maximize_receipt") != proof
+                or grants != [["Fortification", "Enhancement", fortification],
+                             ["Universal Spell Power", "Exceptional", 15]]
+                or not item["affix_carrier_source"].startswith(prior_owner) or tail):
+            raise ValueError(f"{name}: changed Maximize source or ownership")
+        # Preserve the rank given to the established earlier carrier. The optimizer
+        # converts that rank once; the rule states no typed gameplay bonus.
+        grants = [*grants, ["Efficient Metamagic - Maximize", "Enhancement", rank]]
+    if name == "Epic Shaman's Beads":
+        # Keep Shield owned by its existing source and preserve the prior ordered
+        # carrier; this receipt takes only the fixed rank-II Maximize occurrence.
+        proof = dict(position=3, feat="Maximize", rank=2, discount_sp=4,
+                     rules_path="/page/Efficient_Metamagic", rules_revision=741329, stated_bonus_type=None,
+                     stacking="highest like item effect; stacks with similarly named enhancements")
+        if ((row["url"], row["ml"], row["slot"], row["type"], row["revision"]) !=
+                ("/page/Item:Epic_Shaman%27s_Beads", 20, "Necklace", "Neck items", 689830)
+                or row["prefix"] != ["Charisma +9", "Evocation Focus +6", "Shield +9",
+                                     "Efficient Metamagic - Maximize II", "Yellow Augment Slot",
+                                     "Colorless Augment Slot"]
+                or row["positions"] != [[3, 2, 0]] or row.get("maximize_receipt") != proof
+                or grants != [["Charisma", "Enhancement", 9], ["Evocation Focus", "Equipment", 6]]
+                or not item["affix_carrier_source"].startswith("partial:lines:") or tail):
+            raise ValueError(f"{name}: changed Maximize source or ownership")
+        grants = [*grants, ["Efficient Metamagic - Maximize", "Enhancement", 2]]
     visor = {
         "Dream Visor (level 12)": (12, 649061, 10, "Colorless", 1,
             "The Prison of the Planes", "Dal Quor room's chest (Heroic Normal)",
