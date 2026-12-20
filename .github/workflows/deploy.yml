@@ -24,14 +24,29 @@ jobs:
       site_sha: ${{ steps.build.outputs.site_sha }}
       artifact_id: ${{ steps.package.outputs.artifact_id }}
       dataset_sha: ${{ steps.build.outputs.dataset_sha }}
+      scope: ${{ steps.scope.outputs.scope || 'full' }}
     steps:
       - uses: actions/checkout@v5
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
+          fetch-depth: 2
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Classify sealed source-only migration against the actual previous commit
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: |
+          scope=full
+          if [[ "$GITHUB_EVENT_NAME" == push && "$BASE_SHA" == "$(git rev-parse HEAD^ 2>/dev/null)" ]] &&
+             git show "$BASE_SHA:scripts/source_only_release.py" > "$RUNNER_TEMP/source_only_release.py" &&
+             python3 "$RUNNER_TEMP/source_only_release.py" classify "$BASE_SHA" "$GITHUB_SHA"; then
+            scope=source-only
+          fi
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
+          echo "Verification scope: $scope" >> "$GITHUB_STEP_SUMMARY"
       - id: build
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
@@ -39,6 +54,18 @@ jobs:
           site=$(python3 scripts/pages_site_manifest.py web)
           echo "site_sha=$site" >> "$GITHUB_OUTPUT"
           echo "dataset_sha=$(sha256sum web/data/items.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Verify exact Wiki bindings and unchanged public catalog before packaging
+        if: steps.scope.outputs.scope == 'source-only'
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          python3 "$RUNNER_TEMP/source_only_release.py" verify "$BASE_SHA" "$GITHUB_SHA"
+          curl --fail --silent --show-error --location --max-time 60 \
+            -H 'Cache-Control: no-cache' \
+            "https://eddiefiggie.github.io/ddo-loadout-optimizer/data/items.json?release-check=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            -o "$RUNNER_TEMP/published-items.json"
+          cmp "$RUNNER_TEMP/published-items.json" web/data/items.json
       - uses: actions/configure-pages@v6
       - id: package
         uses: actions/upload-pages-artifact@v5
@@ -58,9 +85,11 @@ jobs:
         with:
           python-version: "3.12"
       - uses: actions/setup-node@v5
+        if: needs.prepare.outputs.scope == 'full'
         with:
           node-version: "20"
       - name: Verify suite input and run every JS file
+        if: needs.prepare.outputs.scope == 'full'
         env:
           EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
         run: |
@@ -69,7 +98,8 @@ jobs:
           echo "$EXPECTED_DATA  web/data/items.json" | sha256sum --check --strict
           for t in tests/*.test.js; do echo "== $t =="; node "$t" || exit 1; done
 
-      - name: Verify independently rebuilt and packaged site manifests
+      - name: Verify independently rebuilt site manifest
+        if: needs.prepare.outputs.scope == 'full'
         env:
           SITE: ${{ needs.prepare.outputs.site_sha }}
         run: |
@@ -97,6 +127,7 @@ jobs:
 
   shard:
     needs: prepare
+    if: needs.prepare.outputs.scope == 'full'
     env:
       HEAD_SHA: ${{ github.sha }}
       EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
@@ -144,6 +175,7 @@ jobs:
 
   audit:
     needs: [prepare, shard]
+    if: needs.prepare.outputs.scope == 'full'
     env:
       HEAD_SHA: ${{ github.sha }}
       EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
@@ -206,13 +238,18 @@ jobs:
     runs-on: ubuntu-latest
     permissions: {}
     steps:
-      - name: Require every full-build gate
+      - name: Require the expected release gates
         env:
           PREPARE: ${{ needs.prepare.result }}
+          SCOPE: ${{ needs.prepare.outputs.scope }}
           JAVASCRIPT: ${{ needs.javascript.result }}
           SHARD: ${{ needs.shard.result }}
           AUDIT: ${{ needs.audit.result }}
-        run: test "$PREPARE/$JAVASCRIPT/$SHARD/$AUDIT" = success/success/success/success
+        run: |
+          case "$PREPARE/$SCOPE/$JAVASCRIPT/$SHARD/$AUDIT" in
+            success/full/success/success/success|success/source-only/success/skipped/skipped) exit 0 ;;
+            *) exit 1 ;;
+          esac
 
   deploy:
     needs: verify

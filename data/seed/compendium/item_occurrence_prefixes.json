@@ -1,5 +1,373 @@
 {
   "records": {
+    "Capelet of Cuisine": {
+      "name": "Capelet of Cuisine",
+      "ml": 18,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 628878,
+      "url": "/page/Item:Capelet_of_Cuisine",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "Cook's Coat": {
+      "name": "Cook's Coat",
+      "ml": 18,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 629125,
+      "url": "/page/Item:Cook%27s_Coat",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "Feast of the Four Fighters Commemorative Cookbook": {
+      "name": "Feast of the Four Fighters Commemorative Cookbook",
+      "ml": 18,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "revision": 691080,
+      "url": "/page/Item:Feast_of_the_Four_Fighters_Commemorative_Cookbook",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "First Course Finder": {
+      "name": "First Course Finder",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 660423,
+      "url": "/page/Item:First_Course_Finder",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "Fried Sword Fish": {
+      "name": "Fried Sword Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 719229,
+      "url": "/page/Item:Fried_Sword_Fish",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "Frozen Sword Fish": {
+      "name": "Frozen Sword Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 719230,
+      "url": "/page/Item:Frozen_Sword_Fish",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "Hat of the Head Chef": {
+      "name": "Hat of the Head Chef",
+      "ml": 18,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 631375,
+      "url": "/page/Item:Hat_of_the_Head_Chef",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
+    "Legendary Capelet of Cuisine": {
+      "name": "Legendary Capelet of Cuisine",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 631911,
+      "url": "/page/Item:Legendary_Capelet_of_Cuisine",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary Cook's Coat": {
+      "name": "Legendary Cook's Coat",
+      "ml": 32,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 631981,
+      "url": "/page/Item:Legendary_Cook%27s_Coat",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary Feast of the Four Fighters Commemorative Cookbook": {
+      "name": "Legendary Feast of the Four Fighters Commemorative Cookbook",
+      "ml": 32,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "revision": 691081,
+      "url": "/page/Item:Legendary_Feast_of_the_Four_Fighters_Commemorative_Cookbook",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary First Course Finder": {
+      "name": "Legendary First Course Finder",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 632248,
+      "url": "/page/Item:Legendary_First_Course_Finder",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary Fried Sword Fish": {
+      "name": "Legendary Fried Sword Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 719228,
+      "url": "/page/Item:Legendary_Fried_Sword_Fish",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary Frozen Sword Fish": {
+      "name": "Legendary Frozen Sword Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 719227,
+      "url": "/page/Item:Legendary_Frozen_Sword_Fish",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary Hat of the Head Chef": {
+      "name": "Legendary Hat of the Head Chef",
+      "ml": 32,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 632436,
+      "url": "/page/Item:Legendary_Hat_of_the_Head_Chef",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Legendary Sword Fish": {
+      "name": "Legendary Sword Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 633013,
+      "url": "/page/Item:Legendary_Sword_Fish",
+      "prefix": [
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Legendary Cooking By the Book",
+        "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+        "revision": 569991
+      }
+    },
+    "Sword Fish": {
+      "name": "Sword Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 635150,
+      "url": "/page/Item:Sword_Fish",
+      "prefix": [
+        "Cooking By the Book"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cooking_membership": {
+        "label": "Cooking By the Book",
+        "path": "/page/Category:Cooking_By_the_Book_set_items",
+        "revision": 569985
+      }
+    },
     "Belashyrra's Cleansed Scepter": {
       "name": "Belashyrra's Cleansed Scepter",
       "url": "/page/Item:Belashyrra%27s_Cleansed_Scepter",
@@ -961,7 +1329,10 @@
         "Returning",
         "Sovereign Vorpal",
         "Deadly XI",
-        "Bloodletter VII"
+        "Bloodletter VII",
+        "Ranged Power +6",
+        "Flametouched Iron",
+        "Orange Augment Slot"
       ],
       "positions": [
         [
@@ -973,8 +1344,25 @@
           4,
           3,
           1
+        ],
+        [
+          5,
+          4,
+          2
         ]
-      ]
+      ],
+      "ranged_power_receipt": {
+        "position": 5,
+        "stat": "Ranged Power",
+        "bonus_type": "Enhancement",
+        "value": 6,
+        "preceding": "Bloodletter VII",
+        "following": "Flametouched Iron",
+        "sockets": [
+          "Orange"
+        ],
+        "tooltip": "This item provides a +6 Enhancement bonus to Ranged Power."
+      }
     },
     "Furyform Gauntlets": {
       "name": "Furyform Gauntlets",
@@ -3753,6 +4141,361 @@
         "rules_revision": 741329,
         "stated_bonus_type": null,
         "stacking": "highest like item effect; stacks with similarly named enhancements"
+      }
+    },
+    "Death's Locket (level 23)": {
+      "name": "Death's Locket (level 23)",
+      "ml": 23,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 649049,
+      "url": "/page/Item:Death%27s_Locket_(level_23)",
+      "prefix": [
+        "Deathblock",
+        "Resistance +7",
+        "Negative Energy Absorption - 10 Charges (Recharged/Day: 10)"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "resistance_receipt": {
+        "wiki_type": "Jewelry / Necklace",
+        "wiki_slot": "Neck",
+        "quest": "Return to Prison of the Planes",
+        "location": "Dolurrh room's chest (Epic Normal); Return to Gianthold, quest chain end reward",
+        "colors": [],
+        "value": 7,
+        "scope": "Passive",
+        "bonus_type": "Resistance",
+        "stats": [
+          "Fortitude",
+          "Reflex",
+          "Will"
+        ]
+      }
+    },
+    "Death's Locket (level 24)": {
+      "name": "Death's Locket (level 24)",
+      "ml": 24,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 649059,
+      "url": "/page/Item:Death%27s_Locket_(level_24)",
+      "prefix": [
+        "Deathblock",
+        "Resistance +7",
+        "Negative Energy Absorption - 10 Charges (Recharged/Day: 10)",
+        "Colorless Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "resistance_receipt": {
+        "wiki_type": "Jewelry / Necklace",
+        "wiki_slot": "Neck",
+        "quest": "Return to Prison of the Planes",
+        "location": "Dolurrh room's chest (Epic Hard)",
+        "colors": [
+          "Colorless"
+        ],
+        "value": 7,
+        "scope": "Passive",
+        "bonus_type": "Resistance",
+        "stats": [
+          "Fortitude",
+          "Reflex",
+          "Will"
+        ]
+      }
+    },
+    "Death's Locket (level 25)": {
+      "name": "Death's Locket (level 25)",
+      "ml": 25,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 649041,
+      "url": "/page/Item:Death%27s_Locket_(level_25)",
+      "prefix": [
+        "Deathblock",
+        "Resistance +7",
+        "Negative Energy Absorption - 10 Charges (Recharged/Day: 10)",
+        "Yellow Augment Slot"
+      ],
+      "positions": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "resistance_receipt": {
+        "wiki_type": "Jewelry / Necklace",
+        "wiki_slot": "Neck",
+        "quest": "Return to Prison of the Planes",
+        "location": "Dolurrh room's chest (Epic Elite)",
+        "colors": [
+          "Yellow"
+        ],
+        "value": 7,
+        "scope": "Passive",
+        "bonus_type": "Resistance",
+        "stats": [
+          "Fortitude",
+          "Reflex",
+          "Will"
+        ]
+      }
+    },
+    "Drow Outrunner Armor": {
+      "name": "Drow Outrunner Armor",
+      "revision": 708474,
+      "ml": 15,
+      "slot": "Armor",
+      "type": "Light armor",
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Quality Spell Resistance +5",
+        "Resistance +7",
+        "Quality Proof Against Poison +1",
+        "Quality Spell Save +1"
+      ],
+      "url": "/page/Item:Drow_Outrunner_Armor",
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "poison_proof_receipt": {
+        "position": 3,
+        "recipient": "wearer",
+        "stat": "magical poison saving throws",
+        "bonus_type": "Quality",
+        "value": 1,
+        "natural_poison_immunity": true,
+        "magical_poison_natural_one_auto_failure": false,
+        "magical_poison_dc_less_than_fortitude_plus": 2
+      }
+    },
+    "Legendary Drow Outrunner Armor": {
+      "name": "Legendary Drow Outrunner Armor",
+      "revision": 647809,
+      "ml": 28,
+      "slot": "Armor",
+      "type": "Light armor",
+      "prefix": [
+        "+14 Enhancement Bonus",
+        "Quality Spell Resistance +10",
+        "Resistance +10",
+        "Quality Proof Against Poison +2",
+        "Quality Spell Save +2"
+      ],
+      "url": "/page/Item:Legendary_Drow_Outrunner_Armor",
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "poison_proof_receipt": {
+        "position": 3,
+        "recipient": "wearer",
+        "stat": "magical poison saving throws",
+        "bonus_type": "Quality",
+        "value": 2,
+        "natural_poison_immunity": true,
+        "magical_poison_natural_one_auto_failure": false,
+        "magical_poison_dc_less_than_fortitude_plus": 3
+      }
+    },
+    "Echoes of Night": {
+      "name": "Echoes of Night",
+      "revision": 691101,
+      "ml": 4,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Echoes_of_Night",
+      "prefix": [
+        "Maximum Charge Tier: II",
+        "Sonic Blast",
+        "Resonance +56",
+        "Sonic Lore +8%",
+        "Rune Arm Focus +2",
+        "Rune Arm Charge Rate: 5%"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "charge_rate_receipt": {
+        "position": 5,
+        "value_percent": 5,
+        "bonus_type": "Enhancement",
+        "affected_rune_arm": "this rune arm",
+        "stat": "charge rate"
+      }
+    },
+    "Legendary Echoes of Night": {
+      "name": "Legendary Echoes of Night",
+      "revision": 690528,
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Legendary_Echoes_of_Night",
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Sonic Blast",
+        "Resonance +156",
+        "Sonic Lore +23%",
+        "Rune Arm Focus +11",
+        "Rune Arm Charge Rate: 30%"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "charge_rate_receipt": {
+        "position": 5,
+        "value_percent": 30,
+        "bonus_type": "Enhancement",
+        "affected_rune_arm": "this rune arm",
+        "stat": "charge rate"
+      }
+    },
+    "Legendary Rune Arm of Nature's Wrath": {
+      "name": "Legendary Rune Arm of Nature's Wrath",
+      "revision": 690542,
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Legendary_Rune_Arm_of_Nature%27s_Wrath",
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Bee Shot",
+        "Insightful Impulse +78",
+        "Kinetic Lore +23%",
+        "Rune Arm Focus +11",
+        "Rune Arm Charge Rate: 30%"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "charge_rate_receipt": {
+        "position": 5,
+        "value_percent": 30,
+        "bonus_type": "Enhancement",
+        "affected_rune_arm": "this rune arm",
+        "stat": "charge rate"
+      }
+    },
+    "Legendary Rune Arm of the Great Decay": {
+      "name": "Legendary Rune Arm of the Great Decay",
+      "revision": 690543,
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Legendary_Rune_Arm_of_the_Great_Decay",
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Insightful Corrosion +78",
+        "Acid Lore +23%",
+        "Rune Arm Focus +11",
+        "Rune Arm Charge Rate: 30%"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "charge_rate_receipt": {
+        "position": 5,
+        "value_percent": 30,
+        "bonus_type": "Enhancement",
+        "affected_rune_arm": "this rune arm",
+        "stat": "charge rate"
+      }
+    },
+    "Rune Arm of Nature's Wrath": {
+      "name": "Rune Arm of Nature's Wrath",
+      "revision": 690561,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Rune_Arm_of_Nature%27s_Wrath",
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Bee Shot",
+        "Insightful Impulse +43",
+        "Kinetic Lore +13%",
+        "Rune Arm Focus +4",
+        "Rune Arm Charge Rate: 20%"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "charge_rate_receipt": {
+        "position": 5,
+        "value_percent": 20,
+        "bonus_type": "Enhancement",
+        "affected_rune_arm": "this rune arm",
+        "stat": "charge rate"
+      }
+    },
+    "Rune Arm of the Great Decay": {
+      "name": "Rune Arm of the Great Decay",
+      "revision": 690562,
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Rune_Arm_of_the_Great_Decay",
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Acid Shot",
+        "Insightful Corrosion +43",
+        "Acid Lore +13%",
+        "Rune Arm Focus +4",
+        "Rune Arm Charge Rate: 20%"
+      ],
+      "positions": [
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "charge_rate_receipt": {
+        "position": 5,
+        "value_percent": 20,
+        "bonus_type": "Enhancement",
+        "affected_rune_arm": "this rune arm",
+        "stat": "charge rate"
       }
     }
   }

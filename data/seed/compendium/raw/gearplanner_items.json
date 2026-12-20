@@ -8211,19 +8211,14 @@
         "armor_effect_source": "7ead7e2cfee6cf3a0171f79e78aab1134e2f1b0b447355322bed95c055586bae"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Capelet of Cuisine",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:9981a26617585835eaf6aefa781aedd755f2efc685954249022c9458a0adffb5"
+        "affix_carrier_source": "partial:lines:9981a26617585835eaf6aefa781aedd755f2efc685954249022c9458a0adffb5",
+        "occurrence_source": "66aeae20a655baeec95e4bdf76f739f100955220ca248808182446dc9563c155"
     },
     {
         "affixes": [
@@ -11015,19 +11010,14 @@
         "affix_carrier_source": "numeric:8c48ab84e6fe3d87029b2ce66afd630b22f2785d5bcbaf2fdb8582789f6bd316"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cook's Coat",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7b24b7ad279032775b26cc46f15e904041e7cd83eface17a9ba80a7507ce01c5",
-        "affix_carrier_source": "partial:category:lines:06212581a143e6f8966264ab0741e8492092e5121ab815344460201eacae51ea"
+        "affix_carrier_source": "partial:category:lines:06212581a143e6f8966264ab0741e8492092e5121ab815344460201eacae51ea",
+        "occurrence_source": "95d995a7f25d4471e3c40ac7bf149d24ec67a1fd9a8b95f1564dcf3e6a4a3423"
     },
     {
         "affixes": [],
@@ -12970,13 +12960,7 @@
         "affix_carrier_source": "numeric:6343827e76815729a602c89a6320b759ca5b44db65b53bb783d52c4a18aba773"
     },
     {
-        "affixes": [
-            {
-                "name": "Ranged Power",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Dawnbringer (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -12984,7 +12968,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3e2b380b4dbe6dfb78781990ff804cf0814612efe23611356f6ce8bb217e4e2e",
         "affix_carrier_source": "partial:item:passive:66f56b6a788f1606e1aa4fe2bf61522be23d2303feafc940fa99a52f773edb8e",
-        "occurrence_source": "a6679f02e024a124a67e954efe9deec8318fcfd5842e6e3a9f201b80bd0c457f"
+        "occurrence_source": "b24f52600c3faf94200280ea4c9bba4582f65e9676d56329a25b3a91f0ee7079"
     },
     {
         "affixes": [
@@ -13118,11 +13102,6 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -13131,15 +13110,12 @@
         "name": "Death's Locket (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "occurrence_source": "a6dd9b84bea3b4fa9b8a97a6391fadf5b0c0050ab0e4b8e42e310e153a4e3725",
+        "affix_carrier_source": "partial:item:occurrences"
     },
     {
         "affixes": [
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
             {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
@@ -13150,15 +13126,12 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "occurrence_source": "140cb5f91b41d12b4df492080e61e20ad0e56fae4ab0019bc8a99365cd499c10",
+        "affix_carrier_source": "partial:item:occurrences"
     },
     {
         "affixes": [
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
             {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
@@ -13169,7 +13142,9 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "occurrence_source": "4a42800e522d3dfee181344ebdff0dde940191d78e905c018d0e0fb47443efc1",
+        "affix_carrier_source": "partial:item:occurrences"
     },
     {
         "affixes": [
@@ -16451,19 +16426,14 @@
         "ordered_roll_source": "dba1550471e0d82192a6f7d375f7395bab6349d61c320f0b8fc43ce7e9318369"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Quality",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Drow Outrunner Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c723871c9cbe3899bd503fc8d9b9c0937e3bfbf095b1c47208d4fb957722f12e",
-        "affix_carrier_source": "partial:category:item:passive:ab10443eaf69c8e99f23a703c8b2bfb9f091e144d2e5154fdd404e8e96d9e3d5"
+        "affix_carrier_source": "partial:category:item:passive:ab10443eaf69c8e99f23a703c8b2bfb9f091e144d2e5154fdd404e8e96d9e3d5",
+        "occurrence_source": "839e8932b95ed0b9862530f17e18ab818abd9b0a934907609d3beaa524f044e7"
     },
     {
         "affixes": [],
@@ -17784,19 +17754,14 @@
         "affix_carrier_source": "partial:category:item:passive:c4d2a9836b34c01838353bc6d1fd480fa46fdc38b51afc5a1878ec742370ab0f"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Echoes of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bd710a906e7c739ececab6e54a4d258a2928fc644f4aa9b01f8b7919c12b9a1a",
-        "affix_carrier_source": "partial:lines:0de9897973942ed33f9243fb98acfa456d6338ccc5c8f336afc5a978c3193a9e"
+        "affix_carrier_source": "partial:lines:0de9897973942ed33f9243fb98acfa456d6338ccc5c8f336afc5a978c3193a9e",
+        "occurrence_source": "d180a947ce8077c1525ca9bf1f94c56c76bf165a9f61e752b95391b10149cf2b"
     },
     {
         "affixes": [],
@@ -25649,19 +25614,14 @@
         "affix_carrier_source": "numeric:4c4c5bd340fb4adc75bbd75e60244c788f33934b77a92bc2d9f24c01f36bfd9c"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Feast of the Four Fighters Commemorative Cookbook",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2c540ae9b3d6330276ade60faf9ae91bd099a16c97dfd36da5e088e71896f61d",
-        "affix_carrier_source": "partial:lines:a3b1cab62d3e0e02ed02efd18d863651c52a4504e06338b91584577222c7a6c3"
+        "affix_carrier_source": "partial:lines:a3b1cab62d3e0e02ed02efd18d863651c52a4504e06338b91584577222c7a6c3",
+        "occurrence_source": "09ad90eb94d96efe8f3261dc726315c7abb72ef5cffe7c84da18a1a2bc337a95"
     },
     {
         "affixes": [
@@ -26613,34 +26573,24 @@
         "url_source": "wiki_receipt_path:d83f15fff17cb28ce49adcccc2c72e818afedd4fda45a30b715417105fae754f"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "First Course Finder",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e1446f510ca755b1f4f22d74f939580998f6b0b2c01475d088a29a03765de6b3",
-        "affix_carrier_source": "partial:category:item:passive:cc9b3741bd3eaa4a093ae362c010f4c71c07fb42c6ac115f46b5141816c765be"
+        "affix_carrier_source": "partial:category:item:passive:cc9b3741bd3eaa4a093ae362c010f4c71c07fb42c6ac115f46b5141816c765be",
+        "occurrence_source": "0b59b5e4373578c57800461b66265efa48edd68a8237ad5bde92566d43951b02"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "First Course Finder",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e1446f510ca755b1f4f22d74f939580998f6b0b2c01475d088a29a03765de6b3",
-        "affix_carrier_source": "partial:category:item:passive:cc9b3741bd3eaa4a093ae362c010f4c71c07fb42c6ac115f46b5141816c765be"
+        "affix_carrier_source": "partial:category:item:passive:cc9b3741bd3eaa4a093ae362c010f4c71c07fb42c6ac115f46b5141816c765be",
+        "occurrence_source": "0b59b5e4373578c57800461b66265efa48edd68a8237ad5bde92566d43951b02"
     },
     {
         "affixes": [
@@ -28066,19 +28016,14 @@
         "affix_carrier_source": "numeric:a6aa87ad5b7b2e6de06de5755e307ab5c1235d1ed6bb6a4dfaa198e501f05b59"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fried Sword Fish",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:156638d4040fbaf5962277e9dd81db341aa38ccd1783e3a6dcb02ae26b93d99e",
-        "affix_carrier_source": "partial:category:item:passive:d82ad0763cb1c54f21b666aac140a8a8b4bf23b4ea29b0c89517fdc84755b916"
+        "affix_carrier_source": "partial:category:item:passive:d82ad0763cb1c54f21b666aac140a8a8b4bf23b4ea29b0c89517fdc84755b916",
+        "occurrence_source": "25f6fe4b6900906138c5f930c9613e6d98cab6fcb4227b2dc0817ed0eb7c4045"
     },
     {
         "affixes": [],
@@ -28271,19 +28216,14 @@
         "affix_carrier_source": "partial:category:lines:18c7030cbf7553261b1516ad3825efff687d38864bbed37fded32394572b54ac"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Frozen Sword Fish",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ded664d12fb03d4b020bebaba982644a944d3a037ccc019b0e643684bf2e6c49",
-        "affix_carrier_source": "partial:category:item:passive:6522596fc0b42950117bb983b92ca3981e4edba4040f627a4b50269a65b02fcf"
+        "affix_carrier_source": "partial:category:item:passive:6522596fc0b42950117bb983b92ca3981e4edba4040f627a4b50269a65b02fcf",
+        "occurrence_source": "3256937603246400eb6f709e006b3c5bf03a7b317eabae6d2f59a64d53acd217"
     },
     {
         "affixes": [],
@@ -32314,19 +32254,14 @@
         "affix_carrier_source": "numeric:a960ac4b68b380e0bd2de9772183298e6aa112a945abbb28af21395ed43f9964"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hat of the Head Chef",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ad0ada58da2b33297e484b69ee6454144124a77c2d771e23405ba75ceaf8f2f3",
-        "affix_carrier_source": "partial:lines:9c01ae68f94740a38b52956d95bc0d11df8b13d29c65c923c6b39d7e8e60a73f"
+        "affix_carrier_source": "partial:lines:9c01ae68f94740a38b52956d95bc0d11df8b13d29c65c923c6b39d7e8e60a73f",
+        "occurrence_source": "f3eded6dfae00f4d08a342407542252e6949231459b2829816508050f97a713d"
     },
     {
         "affixes": [],
@@ -38694,19 +38629,14 @@
         "affix_carrier_source": "partial:item:passive:de688176a19eadb037e4041249e6557a3fcb12086e39b3653bff4a6b509bc32b"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Capelet of Cuisine",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:8b5a63c1492251a38475bf598ff765bf99b9e9d8fc78a78dd20aa1d7c5f3fe21"
+        "affix_carrier_source": "partial:lines:8b5a63c1492251a38475bf598ff765bf99b9e9d8fc78a78dd20aa1d7c5f3fe21",
+        "occurrence_source": "600ce8467630b14359241a9aa8057cb4141728cfc90475b7ddd4b51a81bf340b"
     },
     {
         "affixes": [],
@@ -40085,19 +40015,14 @@
         "affix_carrier_source": "numeric:f0c5a787066bbfa9aaadf4f8ba2b85f32d21b1aba47ad2033a735849603d3077"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cook's Coat",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5afa0882c321c8469d58d1d9c729f8b71399ad4ec0553e42f265ee4c603f87e4",
-        "affix_carrier_source": "partial:category:lines:34f40f961c65bb212ea756edc8a1bac82c886f21d8b77317a28f0680a607f6b4"
+        "affix_carrier_source": "partial:category:lines:34f40f961c65bb212ea756edc8a1bac82c886f21d8b77317a28f0680a607f6b4",
+        "occurrence_source": "878f84ccaef48a8cfec34d5c5a45cb148a5137268312da4c91dfb1b5fbfe9764"
     },
     {
         "affixes": [],
@@ -42080,19 +42005,14 @@
         "armor_effect_source": "6992be006493da3df62cb748cfe8e821ecc34d1a1908812a7af3000a97f06934"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Quality",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Drow Outrunner Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b850b9714237436d35895a60d32652461c23554b712bdb55857d553ee4f5500",
-        "affix_carrier_source": "partial:category:item:passive:bbd5c0d09ce094a9a533419b87c333ef402a98b341935e17af9c0a19fc3f933b"
+        "affix_carrier_source": "partial:category:item:passive:bbd5c0d09ce094a9a533419b87c333ef402a98b341935e17af9c0a19fc3f933b",
+        "occurrence_source": "3eb8f075951e798770b0fadc3c7cf3166db389a7c0e850546763d53fe07ef88c"
     },
     {
         "affixes": [
@@ -42982,19 +42902,14 @@
         "affix_carrier_source": "partial:category:item:passive:c4bec99b8c5a88beac285ecb2d365d02f8995795d47719cdeacf1595549fa740"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Echoes of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:6114c8d10d3f88cf6b268120abe753d003406d091ab5173a827f51a6f18bd4ac",
-        "affix_carrier_source": "partial:lines:7f1a9d4e853cca36a4fca9e6eef6756963b1fae6058ccad577889378722f2646"
+        "affix_carrier_source": "partial:lines:7f1a9d4e853cca36a4fca9e6eef6756963b1fae6058ccad577889378722f2646",
+        "occurrence_source": "c12092693d536279793575a9bd7ef0d46a4022515707b51d909e0b119920a33b"
     },
     {
         "affixes": [],
@@ -43406,19 +43321,14 @@
         "affix_carrier_source": "numeric:8b3a071403d5acc84ca4222e67e635f0f1e21dbb15d518d936bccb23bbbc0c3c"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Feast of the Four Fighters Commemorative Cookbook",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:10d86a6a65bb1a902e107cc697ad3f8d5b39c0bf7e1f207597d8c3a6dfdc0d0a",
-        "affix_carrier_source": "partial:lines:2229cab22d3c89076262eb224712d2c412032fd8ffeb954b20cc1e0d0039cc03"
+        "affix_carrier_source": "partial:lines:2229cab22d3c89076262eb224712d2c412032fd8ffeb954b20cc1e0d0039cc03",
+        "occurrence_source": "fb8fa63175624ee402fcae5bc8361f87849dc0977c0760963ba1987009d55a46"
     },
     {
         "affixes": [],
@@ -43970,34 +43880,24 @@
         "affix_carrier_source": "numeric:5304cbd549caa373ecf234302df96d70fb5edd4c69d8392e11214d37d5b3e4f4"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary First Course Finder",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:029bb44d2f02913b8a19a4609a60edc6f9ff8d06e636a9e54760da66722eeafb",
-        "affix_carrier_source": "partial:category:item:passive:d4dc4bf34e985d9b5572a41f9a68f04a5275b83cb70a9582fe64b4d2994fa375"
+        "affix_carrier_source": "partial:category:item:passive:d4dc4bf34e985d9b5572a41f9a68f04a5275b83cb70a9582fe64b4d2994fa375",
+        "occurrence_source": "46cce753623cdd930753c4cc80c29c931c1e1480cd5005bd6fe188b86c619133"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary First Course Finder",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:029bb44d2f02913b8a19a4609a60edc6f9ff8d06e636a9e54760da66722eeafb",
-        "affix_carrier_source": "partial:category:item:passive:d4dc4bf34e985d9b5572a41f9a68f04a5275b83cb70a9582fe64b4d2994fa375"
+        "affix_carrier_source": "partial:category:item:passive:d4dc4bf34e985d9b5572a41f9a68f04a5275b83cb70a9582fe64b4d2994fa375",
+        "occurrence_source": "46cce753623cdd930753c4cc80c29c931c1e1480cd5005bd6fe188b86c619133"
     },
     {
         "affixes": [],
@@ -44589,19 +44489,14 @@
         "affix_carrier_source": "numeric:de92e1996ff19b79b04583b8cdc233a1069a0d222752c9e952e6efa9f57e5a3d"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Fried Sword Fish",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5e120975768ecbb6d2ef2fda5afa6b7d5cb5596e284a35eec5a033542a88f749",
-        "affix_carrier_source": "partial:category:item:passive:c7d6a9752f8d2d14f58cf708e46029e78965ddaf2e4a9cc267f34d1663507b1a"
+        "affix_carrier_source": "partial:category:item:passive:c7d6a9752f8d2d14f58cf708e46029e78965ddaf2e4a9cc267f34d1663507b1a",
+        "occurrence_source": "a8d63e7f1269fc1b6d68e584e7a0b80ef692db51a0e137dd6aad2b89bed5db6a"
     },
     {
         "affixes": [],
@@ -44720,19 +44615,14 @@
         "affix_carrier_source": "numeric:263505e6aefb883053100e044be686a6e3c6acb3b1e4f20d7b0c8ca3e5ee58bb"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Frozen Sword Fish",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:212cbf6e957c45ea31a55732f80430b40b71f2614c013408ae0f4e7ba786a63e",
-        "affix_carrier_source": "partial:category:item:passive:47b0ac64ee84579e0a027ade19827893991db83528d75bda42d53cdb21eb7413"
+        "affix_carrier_source": "partial:category:item:passive:47b0ac64ee84579e0a027ade19827893991db83528d75bda42d53cdb21eb7413",
+        "occurrence_source": "55fe34902be477550adf75761ad1d9ca919d3a9887231ba35156529028cf6cdc"
     },
     {
         "affixes": [],
@@ -46425,19 +46315,14 @@
         "affix_carrier_source": "numeric:f179330f7f5b20ef1b4c7958c0d80846f18d535cfba439b4a77b30e3288b7587"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Hat of the Head Chef",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0c0e3691829bb1c487063593e63ed31716ec5bae2d3bd5e69b0fd0921de96a47",
-        "affix_carrier_source": "partial:lines:300cd5714802a0df40aed8616d9e63699d45e640f00b46f26adee6011787cc8d"
+        "affix_carrier_source": "partial:lines:300cd5714802a0df40aed8616d9e63699d45e640f00b46f26adee6011787cc8d",
+        "occurrence_source": "936cfe17a4431a555f67dfbca54f529e3ec49b03e750a09e55e33df6c4845d66"
     },
     {
         "affixes": [
@@ -51223,13 +51108,7 @@
         "affix_carrier_source": "numeric:93333769fc7e050bdf475f041d105e183ad771063cd56ae5236a8eec0ece971b"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Rune Arm of Nature's Wrath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -51237,23 +51116,19 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a97ffe074c9c6e375896b56e0a1285521a09da75dee82f63e1349083a76f385f",
-        "affix_carrier_source": "partial:lines:0593c0e97a66cb9fa3a9b93422f742d347555b4e696d0bde65e2e75991c09e8c"
+        "affix_carrier_source": "partial:lines:0593c0e97a66cb9fa3a9b93422f742d347555b4e696d0bde65e2e75991c09e8c",
+        "occurrence_source": "f43fec7beff4cfc4624f1dd645b4341cef6483dfde5019054004a23d4540d291"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Rune Arm of the Great Decay",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:03ed6790c0780d8c64ae4267ea6708377c53af2be0734b8642cccd38dc008fb0",
-        "affix_carrier_source": "partial:lines:8cafecee646166f760e779d0c71016fe83b5ac220abb4dcff1401e07b3c7a0cb"
+        "affix_carrier_source": "partial:lines:8cafecee646166f760e779d0c71016fe83b5ac220abb4dcff1401e07b3c7a0cb",
+        "occurrence_source": "f01a257e022eed7f1194a026e04d703a76e75b9535ff11faf8ca9c5f22f09e1a"
     },
     {
         "affixes": [
@@ -53907,19 +53782,14 @@
         "affix_carrier_source": "numeric:002aee1c29444b64cefa8963adec14fd8c529830ca1d9230371037191c73ce5e"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Sword Fish",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5a841ad1eabf2184c25c89bc87ea503522c86d72c0ffdfbb5f83ff6059511909",
-        "affix_carrier_source": "partial:category:item:passive:23bcf7420e2bfb9353fe40c4af3d4ccb244933c926227cf65fbb6947b8eba680"
+        "affix_carrier_source": "partial:category:item:passive:23bcf7420e2bfb9353fe40c4af3d4ccb244933c926227cf65fbb6947b8eba680",
+        "occurrence_source": "65a1b8d9c2f8914356bf8362cac8711b9c30b2d04cbd8ee9003659af3fce60c8"
     },
     {
         "affixes": [],
@@ -68889,13 +68759,7 @@
         "affix_carrier_source": "numeric:e138a3d24047eb4d2c4f5c774d1245b3554a43e162a836e7ea39c45a17da807d"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Rune Arm of Nature's Wrath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -68903,23 +68767,19 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a2757e2689478fb55ded7d2d0e7a8bdefa6935628ca1d6befb6e02964021c3fa",
-        "affix_carrier_source": "partial:lines:a678f55c7b7fd39b33ed3541f35b63e81cfb657cdf5c968d0d52a2024a5bcea0"
+        "affix_carrier_source": "partial:lines:a678f55c7b7fd39b33ed3541f35b63e81cfb657cdf5c968d0d52a2024a5bcea0",
+        "occurrence_source": "66426887dc1532903f624cd22184e034526f5bf05ae5341c432d3b50c664dd1d"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Charge Rate",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Rune Arm of the Great Decay",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7508643d1f265aa1762132e11fd3236123e87eba328df0ec679e5f59989415e5",
-        "affix_carrier_source": "partial:lines:7750cc1efd2dc91a3ce970da2b6e80f10400f779bb68fe4fb571ee972b731a1d"
+        "affix_carrier_source": "partial:lines:7750cc1efd2dc91a3ce970da2b6e80f10400f779bb68fe4fb571ee972b731a1d",
+        "occurrence_source": "92096574d6a41ef2e930dbfd8c4b9cda2d695338c98641cdfe02c5c1b0824cfc"
     },
     {
         "affixes": [],
@@ -76629,19 +76489,14 @@
         "affix_carrier_source": "numeric:12d72f9071b4fc71b59a1127ef00c00ade07a3c2e53917acc01923779954b1c2"
     },
     {
-        "affixes": [
-            {
-                "name": "Cooking By the Book",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Sword Fish",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:06988d6039c7469444006a02a99c0366cfe59a71ec78341470830c753074bebc",
-        "affix_carrier_source": "partial:category:item:passive:575dfede2277a13f31c31cc7dbc6daa97c53c05ac31b8acd24d09f696cab2b4e"
+        "affix_carrier_source": "partial:category:item:passive:575dfede2277a13f31c31cc7dbc6daa97c53c05ac31b8acd24d09f696cab2b4e",
+        "occurrence_source": "9a952b629e78d22ed8473cc721376ab6371e46864782c4f8e2b2d164f7a6e107"
     },
     {
         "affixes": [],

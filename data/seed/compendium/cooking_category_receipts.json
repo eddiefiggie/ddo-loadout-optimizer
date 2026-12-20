@@ -1,0 +1,30 @@
+{
+  "Cooking By the Book": {
+    "path": "/page/Category:Cooking_By_the_Book_set_items",
+    "revision": 569985,
+    "names": [
+      "Capelet of Cuisine",
+      "Cook's Coat",
+      "Feast of the Four Fighters Commemorative Cookbook",
+      "First Course Finder",
+      "Fried Sword Fish",
+      "Frozen Sword Fish",
+      "Hat of the Head Chef",
+      "Sword Fish"
+    ]
+  },
+  "Legendary Cooking By the Book": {
+    "path": "/page/Category:Legendary_Cooking_By_the_Book_set_items",
+    "revision": 569991,
+    "names": [
+      "Legendary Capelet of Cuisine",
+      "Legendary Cook's Coat",
+      "Legendary Feast of the Four Fighters Commemorative Cookbook",
+      "Legendary First Course Finder",
+      "Legendary Fried Sword Fish",
+      "Legendary Frozen Sword Fish",
+      "Legendary Hat of the Head Chef",
+      "Legendary Sword Fish"
+    ]
+  }
+}

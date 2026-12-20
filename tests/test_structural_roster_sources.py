@@ -2565,8 +2565,15 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     receipts = json.loads(carriers.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [item for item in raw if "occurrence_source" in item]
-    assert len(owners) == len(records) == 139
-    assert sum(len(row["positions"]) for row in records.values()) == 258
+    # First Course Finder has two matching ordinal hosts at each tier.
+    from collections import Counter
+    owner_counts = Counter(item["name"] for item in owners)
+    assert len(owners) == 168 and len(records) == 166
+    assert owner_counts.keys() == records.keys()
+    assert {n: c for n, c in owner_counts.items() if c > 1} == {
+        "First Course Finder": 2, "Legendary First Course Finder": 2,
+    }
+    assert sum(len(row["positions"]) for row in records.values()) == 286
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2678,9 +2685,26 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         independently_restored_maximize += 1
     independently_restored_followon = _assert_fixed_followon_placements(include_armor=False)
     assert independently_restored_followon == 16
+    third_followon = {
+        "Cooking By the Book": (793, 1067, 2499, 2592, 2593, 2736, 2755, 3153, 7438),
+        "Legendary Cooking By the Book": (3766, 3892, 4213, 4268, 4269, 4333, 4345, 4515, 5229),
+        "Rune Arm Charge Rate": (1711, 4171, 4976, 4977, 6682, 6683),
+        "Resistance": (1270, 1271, 1272),
+        "Proof Against Poison": (1592, 4089),
+        "Ranged Power": (1260,),
+    }
+    independent_third_count = 0
+    for stat, indices in third_followon.items():
+        for index in indices:
+            item = raw[index]
+            assert not any(a["name"] == stat for a in item["affixes"])
+            assert sum(a["name"] == stat for a in carriers.carrier_affixes(item)[1]) == 1
+            independent_third_count += 1
+    assert independent_third_count == 30
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
-            + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon) == 2178 + 342
+            + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
+            + independent_third_count) == 2178 + 342
     assert count == 1242
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
@@ -5643,3 +5667,81 @@ def _assert_fixed_followon_placements(*, include_armor):
 
 def test_followon_thirty_placement_receipts_restore_each_fixed_grant_once():
     assert _assert_fixed_followon_placements(include_armor=True) == 30
+
+
+def test_followon_third_thirty_scoped_placements_do_not_change_other_owners():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    expected = (
+        (793, "Capelet of Cuisine", "Cooking By the Book", "Bool", 1),
+        (1067, "Cook's Coat", "Cooking By the Book", "Bool", 1),
+        (2499, "Feast of the Four Fighters Commemorative Cookbook", "Cooking By the Book", "Bool", 1),
+        (2592, "First Course Finder", "Cooking By the Book", "Bool", 1),
+        (2593, "First Course Finder", "Cooking By the Book", "Bool", 1),
+        (2736, "Fried Sword Fish", "Cooking By the Book", "Bool", 1),
+        (2755, "Frozen Sword Fish", "Cooking By the Book", "Bool", 1),
+        (3153, "Hat of the Head Chef", "Cooking By the Book", "Bool", 1),
+        (7438, "Sword Fish", "Cooking By the Book", "Bool", 1),
+        (3766, "Legendary Capelet of Cuisine", "Legendary Cooking By the Book", "Bool", 1),
+        (3892, "Legendary Cook's Coat", "Legendary Cooking By the Book", "Bool", 1),
+        (4213, "Legendary Feast of the Four Fighters Commemorative Cookbook", "Legendary Cooking By the Book", "Bool", 1),
+        (4268, "Legendary First Course Finder", "Legendary Cooking By the Book", "Bool", 1),
+        (4269, "Legendary First Course Finder", "Legendary Cooking By the Book", "Bool", 1),
+        (4333, "Legendary Fried Sword Fish", "Legendary Cooking By the Book", "Bool", 1),
+        (4345, "Legendary Frozen Sword Fish", "Legendary Cooking By the Book", "Bool", 1),
+        (4515, "Legendary Hat of the Head Chef", "Legendary Cooking By the Book", "Bool", 1),
+        (5229, "Legendary Sword Fish", "Legendary Cooking By the Book", "Bool", 1),
+        (1711, "Echoes of Night", "Rune Arm Charge Rate", "Enhancement", "5"),
+        (4171, "Legendary Echoes of Night", "Rune Arm Charge Rate", "Enhancement", "30"),
+        (4976, "Legendary Rune Arm of Nature's Wrath", "Rune Arm Charge Rate", "Enhancement", "30"),
+        (4977, "Legendary Rune Arm of the Great Decay", "Rune Arm Charge Rate", "Enhancement", "30"),
+        (6682, "Rune Arm of Nature's Wrath", "Rune Arm Charge Rate", "Enhancement", "20"),
+        (6683, "Rune Arm of the Great Decay", "Rune Arm Charge Rate", "Enhancement", "20"),
+        (1270, "Death's Locket (level 23)", "Resistance", "Resistance", "7"),
+        (1271, "Death's Locket (level 24)", "Resistance", "Resistance", "7"),
+        (1272, "Death's Locket (level 25)", "Resistance", "Resistance", "7"),
+        (1592, "Drow Outrunner Armor", "Proof Against Poison", "Quality", "1"),
+        (4089, "Legendary Drow Outrunner Armor", "Proof Against Poison", "Quality", "2"),
+        (1260, "Dawnbringer (level 28)", "Ranged Power", "Enhancement", "6"),
+    )
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    recipes = json.loads(c.SHARD.read_text())["records"]
+    rows = c.item_occurrence_hosts()
+    touched = set()
+    for index, name, stat, bonus, value in expected:
+        assert index not in touched
+        touched.add(index)
+        item = raw[index]
+        row = rows[name]
+        recipe = recipes[name]
+        assert item["name"] == name and row["revision"] == recipe["revid"]
+
+        def bind(item, row):
+            return dict(item, occurrence_source=hashlib.sha256(json.dumps(
+                [row, c.signature(name, recipe), item["affixes"], item["affix_carrier_source"]],
+                sort_keys=True, separators=(",", ":")).encode()).hexdigest())
+
+        grant = dict(name=stat, type=bonus, value=value)
+        output = c.restore_item_occurrences(item, recipe, row)
+        assert grant not in item["affixes"] and output.count(grant) == 1
+        if "Cooking" in stat:
+            proof, field, bad = "cooking_membership", "revision", -1
+            assert output == [grant]
+        elif stat == "Rune Arm Charge Rate":
+            proof, field, bad = "charge_rate_receipt", "affected_rune_arm", "every rune arm"
+        elif stat == "Resistance":
+            proof, field, bad = "resistance_receipt", "stats", ["Fortitude"]
+            assert dict(name="Negative Energy Absorption clicky", type="Bool", value=1) in output
+        elif stat == "Proof Against Poison":
+            proof, field, bad = "poison_proof_receipt", "recipient", "party"
+        else:
+            proof, field, bad = "ranged_power_receipt", "value", 60
+        changed = deepcopy(row)
+        changed[proof][field] = bad
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(bind(item, changed), recipe, changed)
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(bind(dict(item, affixes=[*item["affixes"], grant]), row), recipe, row)
+    assert len(touched) == 30

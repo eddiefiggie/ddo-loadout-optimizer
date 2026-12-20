@@ -3220,6 +3220,11 @@ def item_occurrence_hosts():
     return json.loads(path.read_text())["records"]
 
 
+@lru_cache(maxsize=1)
+def _cooking_category_receipts():
+    return json.loads(SHARD.with_name("cooking_category_receipts.json").read_text())
+
+
 def restore_item_occurrences(item, receipt, row):
     """Reinsert independently sourced top-level effects before resolving earlier owners."""
     name = item["name"]
@@ -3233,6 +3238,20 @@ def restore_item_occurrences(item, receipt, row):
         sort_keys=True, separators=(",", ":")).encode()).hexdigest()
     if digest != item.get("occurrence_source"):
         raise ValueError(f"{name}: changed occurrence source, residual order or ownership")
+    if "cooking_membership" in row:
+        membership = row["cooking_membership"]
+        label = membership.get("label")
+        category = _cooking_category_receipts().get(label)
+        # This carrier owns only presence of the printed category membership.
+        # It neither infers nor changes the set definition or activation rules.
+        # Coordinate zero is the already published raw-tail position.
+        if (not category or membership != {"label": label, "path": category["path"],
+                                          "revision": category["revision"]}
+                or name not in category["names"] or row["prefix"] != [label]
+                or row["positions"] != [[0, 0, 0]] or tail
+                or item.get("affix_carrier_source") == "partial:item:occurrences"):
+            raise ValueError(f"{name}: changed Cooking membership evidence or ownership")
+        return [dict(name=label,type="Bool",value=1)]
     grants = receipt["affixes"]
     if name == "Greater Cunning Trinket":
         path = "/page/Item:Greater_Cunning_Trinket"
@@ -3385,6 +3404,107 @@ def restore_item_occurrences(item, receipt, row):
     if name == "Legendary Mad Brew Bottle":
         _, grant = _mad_brew_quicken(item, receipt, row, tail, legendary=True)
         grants = [*grants, grant]
+    if name == "Dawnbringer (level 28)":
+        path = "/page/Item:Dawnbringer_(level_28)"
+        marker, found_path = item.get("url_source"), item.get("url")
+        proof = "wiki_socket_path:3e2b380b4dbe6dfb78781990ff804cf0814612efe23611356f6ce8bb217e4e2e"
+        bound = ((marker == proof and found_path is None)
+                 or (marker in (None, proof) and found_path == path))
+        original_grants = [["Enhancement Bonus (Weapon)", "Enhancement", 12], ["Returning", "Bool", 1],
+                           ["Deadly", "Competence", 11], ["Bloodletter", "Bool", 1]]
+        evidence = dict(position=5, stat="Ranged Power", bonus_type="Enhancement", value=6,
+                        preceding="Bloodletter VII", following="Flametouched Iron", sockets=["Orange"],
+                        tooltip="This item provides a +6 Enhancement bonus to Ranged Power.")
+        if (not bound or tail or grants != original_grants
+                or item["affix_carrier_source"] != "partial:item:passive:66f56b6a788f1606e1aa4fe2bf61522be23d2303feafc940fa99a52f773edb8e"
+                or (row["url"], row["ml"], row["slot"], row["type"], row["revision"])
+                    != (path, 28, "Weapon", "Shurikens", 668737)
+                or row["prefix"] != ["+12 Enhancement Bonus", "Returning", "Sovereign Vorpal", "Deadly XI",
+                                     "Bloodletter VII", "Ranged Power +6", "Flametouched Iron", "Orange Augment Slot"]
+                or row["positions"] != [[3, 2, 0], [4, 3, 1], [5, 4, 2]]
+                or row.get("ranged_power_receipt") != evidence):
+            raise ValueError(f"{name}: changed fixed Ranged Power evidence or ownership")
+        grants = [*grants, ["Ranged Power", "Enhancement", 6]]
+    drow_poison = {
+        "Drow Outrunner Armor": (708474, 15, 5, 5, 7, 1, 2),
+        "Legendary Drow Outrunner Armor": (647809, 28, 14, 10, 10, 2, 3),
+    }.get(name)
+    if drow_poison:
+        revision, ml, armor, sr, resist, value, dc = drow_poison
+        path = "/page/Item:" + name.replace(" ", "_")
+        fixed = [["Enhancement Bonus (Armor)", "Enhancement", armor],
+                 ["Spell Resistance", "Quality", sr], ["Resistance", "Resistance", resist],
+                 ["Spell Save", "Quality", value]]
+        prefix = [f"+{armor} Enhancement Bonus", f"Quality Spell Resistance +{sr}", f"Resistance +{resist}",
+                  f"Quality Proof Against Poison +{value}", f"Quality Spell Save +{value}"]
+        proof = dict(position=3, recipient="wearer", stat="magical poison saving throws", bonus_type="Quality",
+                     value=value, natural_poison_immunity=True, magical_poison_natural_one_auto_failure=False,
+                     magical_poison_dc_less_than_fortitude_plus=dc)
+        if (tail or (row["url"], row["revision"], row["ml"], row["type"], row["slot"]) !=
+                (path, revision, ml, "Light armor", "Armor")
+                or not item["affix_carrier_source"].startswith("partial:category:item:passive:")
+                or row["positions"] != [[3, 4, 0]] or row["prefix"] != prefix or grants != fixed
+                or row.get("poison_proof_receipt") != proof):
+            raise ValueError(f"{name}: changed Quality Proof Against Poison source or ownership")
+        # Only the existing save-bonus row changes source. Record the tooltip's
+        # other effects as evidence, not as additional modeled bonuses.
+        grants = [*grants, ["Proof Against Poison", "Quality", value]]
+    charge_rate = {
+        "Echoes of Night": (691101, 4, 5, "II", 56, 8, 2),
+        "Legendary Echoes of Night": (690528, 33, 30, "V", 156, 23, 11),
+        "Rune Arm of Nature's Wrath": (690561, 13, 20, "IV", 43, 13, 4),
+        "Legendary Rune Arm of Nature's Wrath": (690542, 33, 30, "V", 78, 23, 11),
+        "Rune Arm of the Great Decay": (690562, 13, 20, "IV", 43, 13, 4),
+        "Legendary Rune Arm of the Great Decay": (690543, 33, 30, "V", 78, 23, 11),
+    }.get(name)
+    if charge_rate:
+        rev, ml, rate, tier, power, lore, focus = charge_rate
+        nature = rev in (690561, 690542)
+        decay = rev in (690562, 690543)
+        if nature:
+            shot, printed_power, stat, power_type, lore_stat = (
+                "Bee Shot", "Insightful Impulse", "Force Spell Power", "Insight", "Kinetic Lore")
+        elif decay:
+            shot, printed_power, stat, power_type, lore_stat = (
+                "Acid Shot", "Insightful Corrosion", "Acid Spell Power", "Insight", "Acid Lore")
+        else:
+            shot, printed_power, stat, power_type, lore_stat = (
+                "Sonic Blast", "Resonance", "Sonic Spell Power", "Equipment", "Sonic Lore")
+        evidence = dict(position=5, value_percent=rate, bonus_type="Enhancement",
+                        affected_rune_arm="this rune arm", stat="charge rate")
+        url = "/page/Item:" + name.replace(" ", "_").replace("'", "%27")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                (url, rev, ml, "Offhand", "Rune Arms")
+                or not item["affix_carrier_source"].startswith("partial:lines:")
+                or (nature and item.get("rare") is not True)
+                or (decay and "rare" in item)
+                or tail or row["prefix"] != [
+                    f"Maximum Charge Tier: {tier}", shot, f"{printed_power} +{power}",
+                    f"{lore_stat} +{lore}%", f"Rune Arm Focus +{focus}", f"Rune Arm Charge Rate: {rate}%"]
+                or row["positions"] != [[5, 3, 0]] or row.get("charge_rate_receipt") != evidence
+                or grants != [[stat, power_type, power], [lore_stat, "Equipment", lore],
+                              ["Rune Arm Focus", "Equipment", focus]]):
+            raise ValueError(f"{name}: changed item-local Charge Rate source or occurrence order")
+        # Rebuild the signed residual before the independent numeric lines are restored.
+        grants = [*grants, ["Rune Arm Charge Rate", "Enhancement", rate]]
+    locket = {
+        "Death's Locket (level 23)": (23, 649049, '/page/Item:Death%27s_Locket_(level_23)', 1, ['Deathblock', 'Resistance +7', 'Negative Energy Absorption - 10 Charges (Recharged/Day: 10)'], {'wiki_type': 'Jewelry / Necklace', 'wiki_slot': 'Neck', 'quest': 'Return to Prison of the Planes', 'location': "Dolurrh room's chest (Epic Normal); Return to Gianthold, quest chain end reward", 'colors': [], 'value': 7, 'scope': 'Passive', 'bonus_type': 'Resistance', 'stats': ['Fortitude', 'Reflex', 'Will']}),
+        "Death's Locket (level 24)": (24, 649059, '/page/Item:Death%27s_Locket_(level_24)', 1, ['Deathblock', 'Resistance +7', 'Negative Energy Absorption - 10 Charges (Recharged/Day: 10)', 'Colorless Augment Slot'], {'wiki_type': 'Jewelry / Necklace', 'wiki_slot': 'Neck', 'quest': 'Return to Prison of the Planes', 'location': "Dolurrh room's chest (Epic Hard)", 'colors': ['Colorless'], 'value': 7, 'scope': 'Passive', 'bonus_type': 'Resistance', 'stats': ['Fortitude', 'Reflex', 'Will']}),
+        "Death's Locket (level 25)": (25, 649041, "/page/Item:Death%27s_Locket_(level_25)", 1, ['Deathblock', 'Resistance +7', 'Negative Energy Absorption - 10 Charges (Recharged/Day: 10)', 'Yellow Augment Slot'], {'wiki_type': 'Jewelry / Necklace', 'wiki_slot': 'Neck', 'quest': 'Return to Prison of the Planes', 'location': "Dolurrh room's chest (Epic Elite)", 'colors': ['Yellow'], 'value': 7, 'scope': 'Passive', 'bonus_type': 'Resistance', 'stats': ['Fortitude', 'Reflex', 'Will']}),
+    }.get(name)
+    if locket:
+        ml, rev, path, position, prefix, evidence = locket
+        # The structural loader validates and resolves wiki_item_revision first.
+        address_bound = ((item.get("url_source") == "wiki_item_revision" and "url" not in item)
+                         or ("url_source" not in item and item.get("url") == path))
+        if ((row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                (path, "Neck items", "Necklace", ml, rev)
+                or row["positions"] != [[position, 0, 0]] or row["prefix"] != prefix
+                or row.get("resistance_receipt") != evidence or not address_bound
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or grants != [["Resistance", "Resistance", 7]]
+                or tail != [dict(name="Negative Energy Absorption clicky", type="Bool", value=1)]):
+            raise ValueError(f"{name}: changed Death's Locket Resistance source or ownership")
     previous = (-1, -1, -1)
     for printed, typed, residual in row["positions"]:
         if (not all(a < b for a, b in zip(previous, (printed, typed, residual)))
