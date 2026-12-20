@@ -192,6 +192,8 @@ SEEKER_TAP_GRANTS = {
 
 
 SCOPED_ITEM_GRANTS = {
+    'Dynamistic Quiver': {"Ranged Power +2": ("Ranged Power", "Enhancement", "2")},
+    'Epic Dynamistic Quiver': {"Ranged Power +4": ("Ranged Power", "Enhancement", "4")},
     "Legendary Helm of Frost": {"Polar Ray — 5 Charges (Recharged/Day:5)": ("Polar Ray clicky", "Bool", 1)},
     "Legendary Illusionist's Garb": {"Prismatic Spray — 5 Charges (Recharged/Day:5)": ("Prismatic Spray clicky", "Bool", 1)},
     "Legendary Diabolist's Robe": {"Summon Monster IX — 5 Charges (Recharged/Day:5)": ("Summon Monster IX clicky", "Bool", 1)},
@@ -632,6 +634,7 @@ SCOPED_ITEM_GRANTS = {
         "Sneak Attack Bonus +2": ("Deception", "Sneak Attack", "2"),
     },
     "Lenses of Opportunity": {
+        "Seeker +4": ("Seeker", "Enhancement", "4"),
         "Sneak Attack Bonus +3": ("Deception", "Sneak Attack", "3"),
     },
     "Goggles of Intuition": {
@@ -1538,6 +1541,101 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    quiver_power = {
+        'Dynamistic Quiver': ('/page/Item:Dynamistic_Quiver', 14, 629693, 5, 2),
+        'Epic Dynamistic Quiver': ('/page/Item:Epic_Dynamistic_Quiver', 28, 630012, 8, 4),
+    }.get(row["name"])
+    if quiver_power:
+        path, ml, rev, doubleshot, power = quiver_power
+        preceding = f"Doubleshot {doubleshot}%"
+        receipt = dict(enchantment_position=1, stat="Ranged Power", bonus_type="Enhancement", value=power,
+                       tooltip=f"This item provides a +{power} Enhancement bonus to Ranged Power.",
+                       preceding=preceding, following="One of the following three effects:", sockets=[])
+        marker, found_path = item.get("url_source"), item.get("url")
+        bound_path = ((marker == "wiki_item_revision" and found_path is None)
+                      or (marker in (None, "wiki_item_revision") and found_path == path))
+        if (tail or item.get("affix_carrier_source") is not None or not bound_path
+                or (row["url"], row["ml"], row["slot"], row["type"], row["revision"])
+                    != (path, ml, "Quiver", "Quiver items", rev)
+                or row["prefix"] != [preceding, f"Ranged Power +{power}"]
+                or row["positions"] != [[1, 0]] or row.get("ranged_power_receipt") != receipt):
+            raise ValueError(f"{row['name']}: changed fixed quiver Ranged Power evidence or ownership")
+    steady_seeker = {
+        "Steady Handed Armbands (level 23)": (23, 649381, 3),
+        "Steady Handed Armbands (level 24)": (24, 649366, 4),
+        "Steady Handed Armbands (level 25)": (25, 689487, 5),
+    }.get(row["name"])
+    if steady_seeker:
+        ml, revision, amount = steady_seeker
+        label = f"Exceptional Seeker +{amount}"
+        path = f"/page/Item:Steady_Handed_Armbands_(level_{ml})"
+        receipt = dict(position=1, stated_bonus_type="Insight", confirmation=amount,
+                       critical_damage_before_multipliers=amount)
+        if (tail or item.get("affix_carrier_source") is not None
+                or (row["url"], row["ml"], row["revision"], row["slot"], row["type"])
+                    != (path, ml, revision, "Bracers", "Wrist items")
+                or row["prefix"] != ["Attack Bonus +4", label, "Colorless Augment Slot",
+                                     "Yellow Augment Slot", "Mythic Wrist Boost +1 or +3"]
+                or row["positions"] != [[0, 0], [1, 1]] or row.get("seeker_receipt") != receipt
+                or row.get("tooltips") != {"Attack Bonus +4": "+4 Competence bonus to attack rolls."}):
+            raise ValueError(f"{row['name']}: changed Steady Handed Seeker evidence or ownership")
+    if row["name"] == "Lenses of Opportunity":
+        path = "/page/Item:Lenses_of_Opportunity"
+        marker, found_path = item.get("url_source"), item.get("url")
+        bound = ((marker == "wiki_item_revision" and found_path is None)
+                 or (marker in (None, "wiki_item_revision") and found_path == path))
+        receipt = dict(position=0, stat="Seeker", bonus_type="Enhancement", value=4,
+                       following="Sneak Attack Bonus +3", sockets=[],
+                       tooltip="Provides a +4 Enhancement bonus to confirm critical hits, and a +4 Enhancement bonus to critical hit damage (before multipliers are applied).")
+        if (not bound or tail or item.get("affix_carrier_source") is not None
+                or (row["url"], row["ml"], row["slot"], row["type"], row["wiki_type"], row["revision"])
+                    != (path, 15, "Goggles", "Eye items", "Jewelry/Goggles", 677094)
+                or row.get("race_required") != "None"
+                or row["prefix"] != ["Seeker +4", "Sneak Attack Bonus +3"]
+                or row["positions"] != [[0, 0], [1, 1]] or row.get("seeker_receipt") != receipt
+                or row.get("projection_scope") != "Qualifying hit component only. #1311 supplies qualifying damage separately."
+                or row.get("tooltips") != {
+                    "Seeker +4": "+4 Enhancement to critical confirmation and critical damage before multipliers.",
+                    "Sneak Attack Bonus +3": "+3 Enhancement attack and +5 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+                }):
+            raise ValueError("Lenses of Opportunity: changed fixed Seeker or independent sneak attack evidence")
+    if row["name"] in ("Gloves of the Glacier", "Legendary Gloves of the Glacier"):
+        heroic = row["name"] == "Gloves of the Glacier"
+        preceding = ["Glacial Assault"] if heroic else ["Ice Lore +22%", "Quality Glaciation +36"]
+        stats = ["Efficient Metamagic - Maximize", "Efficient Metamagic - Extend"]
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": {"Maximize": 4, "Extend": 2}}
+        if (tail or (row["type"], row["slot"], row["ml"], row["revision"]) !=
+                ("Hand items", "Gloves", 13 if heroic else 29, 631147 if heroic else 706158)
+                or row["url"] != "/page/Item:" + row["name"].replace(" ", "_")
+                or row["prefix"] != [*preceding, *[name + " II" for name in stats]]
+                or row["positions"] != [[len(preceding), 0], [len(preceding) + 1, 1]]
+                or row.get("metamagic_rule") != rule):
+            raise ValueError(f"{item['name']}: changed Glacier order, rank, rule or ownership")
+        # The engine uses its existing rank-2 carrier; the Wiki does not state a bonus type.
+        return [dict(name=name, type="Enhancement", value="2") for name in stats]
+    if row["name"] in ("Legendary Shaman's Beads", "Legendary Vulkoorim Dervish Robe"):
+        beads = row["name"] == "Legendary Shaman's Beads"
+        path, kind, slot, revision, prior, feats = (
+            ("/page/Item:Legendary_Shaman%27s_Beads", "Neck items", "Necklace", 689840,
+             ["Charisma +13", "Evocation Focus +8", "Shield +13"], [("Intensify", 2), ("Maximize", 4)])
+            if beads else
+            ("/page/Item:Legendary_Vulkoorim_Dervish_Robe", "Cloth armor", "Armor", 633155,
+             ["+15 Enhancement Bonus", "Fortification +146%", "Exceptional Universal Spell Power +15"],
+             [("Maximize", 4), ("Intensify", 2)]))
+        rule = {"url": "https://ddowiki.com/page/Efficient_Metamagic", "revision": 741329,
+                "stated_bonus_type": None, "discount_sp": dict(feats)}
+        names = ["Efficient Metamagic - " + feat for feat, _ in feats]
+        if (tail or (row["url"], row["type"], row["slot"], row["ml"], row["revision"]) !=
+                (path, kind, slot, 30, revision)
+                or row["prefix"] != [*prior, *[name + " II" for name in names]]
+                or row["positions"] != [[3, 0], [4, 1]]
+                or row.get("metamagic_rule") != rule
+                or not item["affix_carrier_source"].startswith(
+                    "partial:lines:" if beads else "partial:category:item:passive:")):
+            raise ValueError(f"{item['name']}: changed metamagic host, order, rank, rule or ownership")
+        # Keep internal rank-2 encoding; the existing Maximize normalization derives its SP discount.
+        return [dict(name=name, type="Enhancement", value="2") for name in names]
     signet = {
         'Signet of the Prince of Pleasure': (11, 707454, 1, 12, ['Blue'], 'ad4800a9e7bcc3218d6020dbd8d6b822016faab408ea9bf00fcb20d5032a008d'),
         'Legendary Signet of the Prince of Pleasure': (35, 707456, 2, 24, ['Green', 'Colorless'], 'cf64866059174c3d057f87e13ce459063bfb428b728a85950533cc5f31daed1d'),
@@ -1900,7 +1998,10 @@ def restore(item, row, metadata):
             raise ValueError(f"{item['name']}: displaced armor effect")
         last_printed = printed
         label = row["prefix"][printed]
-        if shadow_health and printed == 2:
+        if steady_seeker and printed == 1:
+            # Engraved intake alias only; #697 already normalizes to tooltip Insight.
+            grants = [("Seeker", "Exceptional", str(steady_seeker[2]))]
+        elif shadow_health and printed == 2:
             # Preserve the existing optimizer stacking bucket, not a bonus type
             # asserted by the printed item tooltip.
             grants = [("False Life", "Enhancement", "5")]

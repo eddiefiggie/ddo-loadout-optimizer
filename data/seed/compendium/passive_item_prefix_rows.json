@@ -7069,7 +7069,8 @@
       "item_revision": 707248,
       "lines": [
         "Evocation Focus +13",
-        "Insightful Evocation Focus +6"
+        "Insightful Evocation Focus +6",
+        "Efficient Metamagic - Maximize II"
       ],
       "coordinates": [
         [
@@ -7081,8 +7082,20 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "rank": 2,
+        "discount_sp": 4,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Blood of Blossoms": {
       "name": "Blood of Blossoms",
@@ -8180,7 +8193,8 @@
       "item_revision": 707244,
       "lines": [
         "Evocation Focus +4",
-        "Insightful Evocation Focus +2"
+        "Insightful Evocation Focus +2",
+        "Efficient Metamagic - Maximize I"
       ],
       "coordinates": [
         [
@@ -8192,8 +8206,20 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "rank": 1,
+        "discount_sp": 2,
+        "rules_revision": 741329,
+        "stated_bonus_type": null
+      }
     },
     "Storna's Pendant": {
       "name": "Storna's Pendant",
@@ -19263,7 +19289,9 @@
       "item_revision": 629680,
       "lines": [
         "Potency +60",
-        "Insightful Potency +30"
+        "Insightful Potency +30",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Maximize I"
       ],
       "coordinates": [
         [
@@ -19275,8 +19303,26 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Empower": 2,
+          "Maximize": 2
+        }
+      }
     },
     "Legendary Dusk Lenses": {
       "name": "Legendary Dusk Lenses",
@@ -19287,7 +19333,9 @@
       "item_revision": 632142,
       "lines": [
         "Potency +98",
-        "Insightful Potency +49"
+        "Insightful Potency +49",
+        "Efficient Metamagic - Empower II",
+        "Efficient Metamagic - Maximize II"
       ],
       "coordinates": [
         [
@@ -19299,8 +19347,26 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "revision": 741329,
+        "stated_bonus_type": null,
+        "discount_sp": {
+          "Empower": 2,
+          "Maximize": 4
+        }
+      }
     },
     "Tharne's Goggles": {
       "name": "Tharne's Goggles",

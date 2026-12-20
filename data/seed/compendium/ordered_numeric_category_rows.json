@@ -1006,13 +1006,21 @@
       "lines": [
         "Quality Magnetism +12",
         "Electric Resistance +11",
-        "Electric Absorption +15%"
+        "Electric Absorption +15%",
+        "Efficient Metamagic - Maximize I"
       ],
       "positions": [
         0,
         1,
         2
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 1,
+        "rules_revision": 741329,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Storm Signet": {
       "name": "Legendary Storm Signet",
@@ -1026,13 +1034,21 @@
       "lines": [
         "Quality Magnetism +38",
         "Electric Resistance +56",
-        "Electric Absorption +37%"
+        "Electric Absorption +37%",
+        "Efficient Metamagic - Maximize II"
       ],
       "positions": [
         0,
         1,
         2
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "rank": 2,
+        "rules_revision": 741329,
+        "discount_sp": 4,
+        "stated_bonus_type": null
+      }
     },
     "Ring of the Djinn (level 12)": {
       "name": "Ring of the Djinn (level 12)",
@@ -3926,8 +3942,16 @@
         0,
         1,
         2,
+        3,
         4
-      ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 3,
+        "printed": "Exceptional Seeker +3",
+        "stated_bonus_type": "Insight",
+        "confirmation": 3,
+        "critical_damage_before_multipliers": 3
+      }
     },
     "Bracers of Twisting Shade (level 23)": {
       "name": "Bracers of Twisting Shade (level 23)",
@@ -3949,8 +3973,16 @@
         0,
         1,
         2,
+        3,
         4
-      ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 3,
+        "printed": "Exceptional Seeker +4",
+        "stated_bonus_type": "Insight",
+        "confirmation": 4,
+        "critical_damage_before_multipliers": 4
+      }
     },
     "Bracers of Twisting Shade (level 24)": {
       "name": "Bracers of Twisting Shade (level 24)",
@@ -3972,8 +4004,16 @@
         0,
         1,
         2,
+        3,
         4
-      ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 3,
+        "printed": "Exceptional Seeker +4",
+        "stated_bonus_type": "Insight",
+        "confirmation": 4,
+        "critical_damage_before_multipliers": 4
+      }
     },
     "Bracers of Twisting Shade (level 25)": {
       "name": "Bracers of Twisting Shade (level 25)",
@@ -3995,8 +4035,16 @@
         0,
         1,
         2,
+        3,
         4
-      ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 3,
+        "printed": "Exceptional Seeker +5",
+        "stated_bonus_type": "Insight",
+        "confirmation": 5,
+        "critical_damage_before_multipliers": 5
+      }
     },
     "Legendary The Cold of Night": {
       "name": "Legendary The Cold of Night",
