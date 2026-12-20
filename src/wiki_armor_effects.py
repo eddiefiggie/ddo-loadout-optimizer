@@ -450,6 +450,7 @@ SCOPED_ITEM_GRANTS = {
     "Staff of Fleshshaping": {
         "Healing Lore V": ("Healing Lore", "Equipment", "5"),
         "Void Lore V": ("Negative Lore", "Equipment", "5"),
+        "Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2"),
     },
     "Spiral, the Voice of the Elements": {"Elemental Spiral": ("Elemental Spiral", "Bool", 1)},
     "St. Mu'Ray's Fire": {
@@ -481,6 +482,10 @@ SCOPED_ITEM_GRANTS = {
     },
     "Signet of the Prince of Pleasure": {
         "Healing Intensity +12%": ("Healing Intensity", "Enhancement", "12"),
+        "Efficient Metamagic - Empower Healing I": ("Efficient Metamagic - Empower Healing", "Enhancement", "1"),
+    },
+    "Legendary Signet of the Prince of Pleasure": {
+        "Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2"),
     },
     "Silence of the Tasty Hams": {
         "Shadow Weapons": ("Shadow Weapons clicky", "Bool", 1),
@@ -1533,6 +1538,29 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    signet = {
+        'Signet of the Prince of Pleasure': (11, 707454, 1, 12, ['Blue'], 'ad4800a9e7bcc3218d6020dbd8d6b822016faab408ea9bf00fcb20d5032a008d'),
+        'Legendary Signet of the Prince of Pleasure': (35, 707456, 2, 24, ['Green', 'Colorless'], 'cf64866059174c3d057f87e13ce459063bfb428b728a85950533cc5f31daed1d'),
+    }.get(row["name"])
+    if signet:
+        ml, revision, amount, healing, sockets, prefix_source = signet
+        name = row["name"]
+        path = "/page/Item:" + name.replace(" ", "_")
+        label = "Efficient Metamagic - Empower Healing " + "I" * amount
+        marker, found_path = item.get("url_source"), item.get("url")
+        bound = ((marker == "wiki_item_revision" and found_path is None)
+                 or (marker in (None, "wiki_item_revision") and found_path == path))
+        evidence = dict(position=2, stat="Efficient Metamagic - Empower Healing", discount_sp=amount,
+                        stated_bonus_type=None, following="Nearly Complete: Spell Focus", sockets=sockets,
+                        tooltip=f"The additional spell point cost for using the Empower Healing Metamagic feat is reduced by {amount} SP.")
+        if (not bound or tail or item.get("affix_carrier_source") is not None
+                or item.get("finger_prefix_source") != prefix_source
+                or (row["url"], row["ml"], row["slot"], row["type"], row["wiki_type"], row["revision"])
+                    != (path, ml, "Ring", "Finger items", "Jewelry/Ring", revision)
+                or row["prefix"] != [f"Healing Intensity +{healing}%", f"Healing Lore +{healing}%", label]
+                or row["positions"] != ([[0, 0], [2, 1]] if amount == 1 else [[2, 0]])
+                or row.get("discount_receipt") != evidence):
+            raise ValueError(f"{name}: changed fixed Empower Healing source or independent ring ownership")
     shadow_health = {
         "Docent of Shadow (level 4)": (722708, "Docents", "Docent", "race_required", [[1, 0], [2, 1]]),
         "Robe of Shadow (level 4)": (722205, "Cloth armor", "Clothing/Robe", "race_excluded", [[0, 0], [1, 1], [2, 2]]),
@@ -1714,6 +1742,16 @@ def restore(item, row, metadata):
                     "Reduces the additional SP cost of the Empower feat by 2. No stacking type printed."
                 or row.get("metamagic_receipt") != {"position": 2, "discount_sp": 2, "stated_bonus_type": None}):
             raise ValueError(f"{item['name']}: changed legendary Spider Queen Empower source or ownership")
+    if row["name"] == "Staff of Fleshshaping":
+        if (tail or (row["revision"], row["url"], row["ml"], row["slot"], row["type"], row.get("required_trait"))
+                != (635010, "/page/Item:Staff_of_Fleshshaping", 14, "Weapon", "Quarterstaffs", "None")
+                or row["prefix"] != ["Spellcasting Implement +15", "+5 Enhancement Bonus", "Devotion +72",
+                                      "Healing Lore V", "Nullification +72", "Void Lore V",
+                                      "Efficient Metamagic - Empower Healing II"]
+                or row["positions"] != [[3, 0], [5, 1], [6, 2]]
+                or row.get("metamagic_receipt") != {"position": 6, "discount_sp": 2, "stated_bonus_type": None}
+                or not item["affix_carrier_source"].startswith("partial:lines:")):
+            raise ValueError(f"{item['name']}: changed Fleshshaping Empower Healing source or ownership")
     if row["name"] in ("Legendary Elder's Focus", "Skiver"):
         elder = row["name"] == "Legendary Elder's Focus"
         path, kind, slot, ml, revision, prior, feats = (
