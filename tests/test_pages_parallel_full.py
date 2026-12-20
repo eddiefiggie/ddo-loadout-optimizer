@@ -10,12 +10,22 @@ CI = (ROOT / ".github/workflows/ci.yml").read_text()
 def test_pages_requires_each_successful_gate_before_privileged_deploy():
     verify, deploy = PAGES.split("  verify:\n")[1].split("  deploy:\n")
     assert "needs: [prepare, javascript, shard, audit]" in verify and "if: always()" in verify
-    cmd = verify.split("        run: ", 1)[1].strip()
-    good = dict.fromkeys(["PREPARE", "JAVASCRIPT", "SHARD", "AUDIT"], "success")
-    for key in good:
-        for state in ["success", "", "failure", "cancelled", "skipped"]:
-            passed = subprocess.run(["bash", "-c", cmd], env={**good, key:state}).returncode == 0
-            assert passed == (state == "success")
+    run_marker = "        run: |\n"
+    assert verify.count(run_marker) == 1
+    cmd = verify.split(run_marker, 1)[1].strip()
+    full = dict.fromkeys(["PREPARE", "JAVASCRIPT", "SHARD", "AUDIT"], "success")
+    full["SCOPE"] = "full"
+    source_only = dict(full, SCOPE="source-only", SHARD="skipped", AUDIT="skipped")
+    allowed = (full, source_only)
+    # The bootstrap still requires every broad check. Only the separately
+    # verified source-only scope may deliberately skip the Python matrix and audit.
+    for good in allowed:
+        assert subprocess.run(["bash", "-c", cmd], env=good).returncode == 0
+        for key in good:
+            for state in ("success", "skipped", "failure", "cancelled", "", "full", "source-only", "docs"):
+                candidate = {**good, key: state}
+                passed = subprocess.run(["bash", "-c", cmd], env=candidate).returncode == 0
+                assert passed == (candidate in allowed), candidate
     assert "needs: verify" in deploy and "github.ref == 'refs/heads/main'" in deploy
     assert "pages: write" not in PAGES.split("  deploy:\n")[0]
     assert "id-token: write" not in PAGES.split("  deploy:\n")[0]
@@ -26,8 +36,10 @@ def test_pages_requires_each_successful_gate_before_privileged_deploy():
 def test_pages_checks_exact_dataset_and_reuses_audited_shard_contract():
     def sections(workflow):
         return workflow.split("  shard:\n")[1].split("  verify:\n")[0]
-    expected = sections(CI).replace("    if: needs.prepare.outputs.scope == 'full'\n", "")
-    assert sections(PAGES) == expected.replace("github.event.pull_request.head.sha || github.sha", "github.sha")
+    expected = sections(CI).replace("github.event.pull_request.head.sha || github.sha", "github.sha")
+    assert sections(PAGES) == expected
+    # Both the shard and the receipt audit must keep their full-scope guard.
+    assert expected.count("    if: needs.prepare.outputs.scope == 'full'\n") == 2
     assert PAGES.count("sha256sum --check --strict") == 3
     assert "for t in tests/*.test.js;" in PAGES and "node \"$t\" || exit 1" in PAGES
     assert PAGES.count("pages-${{ github.run_id }}-${{ github.run_attempt }}") == 2
