@@ -2214,7 +2214,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
     assert len(owners) == 731 and len(rows) == 722
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1562
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1566
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2594,7 +2594,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 733 and owners.keys() == records.keys()
+    assert len(records) == 734 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2661,9 +2661,15 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         _, restored = carriers.carrier_affixes(raw[i])
         assert sum(a["name"] == "Efficient Metamagic - Empower" for a in restored) == 1
         independently_restored_empower += 1
+    independently_restored_empower_healing = 0
+    for i in (537, 642, 1279, 1822, 3124, 3606, 3963, 4500, 4692, 5546):
+        _, restored = carriers.carrier_affixes(raw[i])
+        assert sum(a["name"] == "Efficient Metamagic - Empower Healing" for a in restored) == 1
+        independently_restored_empower_healing += 1
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
-            + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower) == 2178 + 342
-    assert count == 1225
+            + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
+            + independently_restored_empower_healing) == 2178 + 342
+    assert count == 1228
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -4065,7 +4071,7 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Sightless", {"tooltips": {"Ranged Power +6": "+6 Equipment Melee Power."}}),
         ("Signet of Caustic Persuasion", {"revision": 634755}),
         ("Signet of Caustic Persuasion", {"tooltips": {"Corrosion +66": "+66 Enhancement Acid Spell Power."}}),
-        ("Signet of the Prince of Pleasure", {"positions": [[0, 0], [2, 1]]}),
+        ("Signet of the Prince of Pleasure", {"positions": [[0, 0], [1, 1]]}),
         ("Signet of the Prince of Pleasure", {"tooltips": {"Healing Intensity +12%": "+12% Equipment critical chance."}}),
         ("Sinister Handaxe", {"positions": [[0, 0], [1, 1], [4, 2]]}),
         ("Sinister Handaxe", {"tooltips": {"Bleed": "Unconditional bleeding damage."}}),
@@ -5386,3 +5392,40 @@ def test_fixed_empower_migration_owns_exact_ranks_and_preserves_adjacent_grants(
         for change in ({"position": 99}, {"discount_sp": 99}, {"stated_bonus_type": "Enhancement"}):
             with TestCase().assertRaisesRegex(ValueError, "Empower"):
                 validate(dict(row, metamagic_receipt=dict(row["metamagic_receipt"], **change)))
+
+
+def test_fixed_empower_healing_source_binds_thirteen_exact_placements():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c, wiki_armor_effects as armor
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    meta = HM.load()["records"]
+    numeric = c.ordered_numeric_hosts()
+    passive = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    armor_rows = armor.armor_effect_hosts()
+    for i, rank, p, owner in (
+        (537, "2", 0, "passive"), (642, "2", 2, "passive"), (1279, "1", 2, "passive"),
+        (1822, "2", 6, "numeric"), (3124, "1", 3, "numeric"), (3606, "2", 6, "numeric"),
+        (3963, "2", 1, "passive"), (4500, "2", 3, "numeric"), (4692, "2", 2, "numeric"),
+        (5127, "2", 0, "armor"), (5546, "2", 2, "numeric"), (7055, "1", 1, "armor"),
+        (7296, "2", 6, "armor"),
+    ):
+        item = raw[i]
+        n = item["name"]
+        assert not item["affixes"], n
+        _, out = c.carrier_affixes(item) if "affix_carrier_source" in item else c.armor_effect_affixes(item)
+        e = dict(name="Efficient Metamagic - Empower Healing", type="Enhancement", value=rank)
+        assert out[p:p+1] == [e] and out.count(e) == 1, (n, out)
+        if owner == "armor":
+            row = armor_rows[n]
+            def validate(changed):
+                signed = dict(item, armor_effect_source=armor.signature(changed, item["affixes"], item.get("affix_carrier_source")))
+                armor.restore(signed, changed, meta[n])
+        else:
+            row = (numeric if owner=="numeric" else passive)[n]
+            validator = c.ordered_numeric_carrier if owner=="numeric" else c.passive_item_carrier
+            def validate(changed):
+                validator(item, receipts[n], changed)
+        key = "discount_receipt" if "discount_receipt" in row else "metamagic_receipt"
+        with TestCase().assertRaisesRegex(ValueError, "Empower Healing"):
+            validate(dict(row, **{key: dict(row[key], discount_sp=99)}))

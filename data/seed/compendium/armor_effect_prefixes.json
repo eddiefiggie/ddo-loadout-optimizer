@@ -19,6 +19,38 @@
         ]
       ]
     },
+    "Legendary Signet of the Prince of Pleasure": {
+      "name": "Legendary Signet of the Prince of Pleasure",
+      "url": "/page/Item:Legendary_Signet_of_the_Prince_of_Pleasure",
+      "ml": 35,
+      "slot": "Ring",
+      "type": "Finger items",
+      "wiki_type": "Jewelry/Ring",
+      "revision": 707456,
+      "prefix": [
+        "Healing Intensity +24%",
+        "Healing Lore +24%",
+        "Efficient Metamagic - Empower Healing II"
+      ],
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "discount_receipt": {
+        "position": 2,
+        "stat": "Efficient Metamagic - Empower Healing",
+        "discount_sp": 2,
+        "stated_bonus_type": null,
+        "following": "Nearly Complete: Spell Focus",
+        "sockets": [
+          "Green",
+          "Colorless"
+        ],
+        "tooltip": "The additional spell point cost for using the Empower Healing Metamagic feat is reduced by 2 SP."
+      }
+    },
     "Starter Leather Armor": {
       "name": "Starter Leather Armor",
       "url": "/page/Item:Starter_Leather_Armor",
@@ -14886,12 +14918,27 @@
         [
           0,
           0
+        ],
+        [
+          2,
+          1
         ]
       ],
       "tooltips": {
         "Healing Intensity +12%": "+12% Enhancement bonus to critical damage with Positive (Healing) spells.",
         "Healing Lore +12%": "Passive +12% Equipment critical chance for Positive Energy spells.",
         "Efficient Metamagic - Empower Healing I": "Reduces the additional spell point cost of Empower Healing by 1 SP."
+      },
+      "discount_receipt": {
+        "position": 2,
+        "stat": "Efficient Metamagic - Empower Healing",
+        "discount_sp": 1,
+        "stated_bonus_type": null,
+        "following": "Nearly Complete: Spell Focus",
+        "sockets": [
+          "Blue"
+        ],
+        "tooltip": "The additional spell point cost for using the Empower Healing Metamagic feat is reduced by 1 SP."
       }
     },
     "Silence of the Tasty Hams": {
@@ -15397,7 +15444,8 @@
         "Devotion +72",
         "Healing Lore V",
         "Nullification +72",
-        "Void Lore V"
+        "Void Lore V",
+        "Efficient Metamagic - Empower Healing II"
       ],
       "positions": [
         [
@@ -15407,11 +15455,20 @@
         [
           5,
           1
+        ],
+        [
+          6,
+          2
         ]
       ],
       "tooltips": {
         "Healing Lore V": "+15% Equipment critical chance for Positive Energy spells.",
         "Void Lore V": "+15% Equipment critical chance for Negative Energy and Poison spells."
+      },
+      "metamagic_receipt": {
+        "position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
       }
     },
     "Staff of Irian": {

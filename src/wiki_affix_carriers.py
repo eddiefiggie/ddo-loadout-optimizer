@@ -611,6 +611,69 @@ def ordered_numeric_carrier(item, receipt, row):
                 or tail[:1] != [dict(name="Efficient Metamagic - Intensify", type="Enhancement", value="2")]
                 or any(g[0] == "Efficient Metamagic - Intensify" for g in grants)):
             raise ValueError(f"{name}: changed Intensify occurrence")
+    castigators = {
+        631347: ("Hallowed Castigators", 15, 94, 14, 10, 1, "I", "Flamecleansed Fury"),
+        632423: ("Legendary Hallowed Castigators", 29, 142, 21, 17, 2, "II", "Legendary Flamecleansed Fury"),
+    }.get(row["item_revision"])
+    if castigators:
+        host, ml, devotion, lore, sheltering, discount, numeral, set_name = castigators
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"], row.get("printed_ml")) !=
+                    ("Wrist items", "Bracers", ml, str(ml))
+                or first is not None or tail or positions != [0, 1, 2] or printed != positions
+                or lines != [f"Devotion +{devotion}", f"Healing Lore +{lore}%",
+                             f"Insightful Sheltering +{sheltering}",
+                             f"Efficient Metamagic - Empower Healing {numeral}", "Green Augment Slot", set_name]
+                or grants != [["Positive Spell Power", "Equipment", devotion], ["Healing Lore", "Equipment", lore],
+                              ["Sheltering", "Insight", sheltering]]
+                or row.get("metamagic_receipt") != {"position": 3, "discount_sp": discount, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Hallowed Castigators Empower Healing source or ownership")
+        # Enhancement is the existing internal representation, not a type stated by the tooltip.
+        output = [dict(name="Efficient Metamagic - Empower Healing", type="Enhancement", value=str(discount))]
+    letter_opener = {
+        671180: ("Epic", 20, 6, 4, 111),
+        671230: ("Legendary", 30, 15, 6, 146),
+    }.get(row["item_revision"])
+    if letter_opener:
+        tier, ml, enhancement, blast, power = letter_opener
+        host = f"{tier} Bejeweled Letter Opener"
+        label = "Efficient Metamagic - Empower Healing II"
+        set_and_socket = ["Red Augment Slot", f"{tier} Oasis of Morality"]
+        if tier == "Legendary":
+            set_and_socket.reverse()
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"], row.get("printed_ml")) !=
+                    ("Daggers", "Weapon", ml, str(ml))
+                or first is not None or tail or positions != list(range(6)) or printed != positions
+                or lines != [f"Spellcasting Implement +{ml}", f"+{enhancement} Enhancement Bonus", "Keen",
+                             f"Sonic Blast {blast}", f"Devotion +{power}", f"Resonance +{power}", label, *set_and_socket]
+                or grants != [["Universal Spell Power", "Implement", ml],
+                              ["Enhancement Bonus (Weapon)", "Enhancement", enhancement], ["Keen", "Bool", 1],
+                              ["Sonic Blast", "Bool", 1], ["Positive Spell Power", "Equipment", power],
+                              ["Sonic Spell Power", "Equipment", power]]
+                or row.get("metamagic_receipt") != {"position": 6, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Bejeweled Empower Healing source or ownership")
+        # Enhancement is the existing internal representation, not a type stated by the tooltip.
+        output = [dict(name="Efficient Metamagic - Empower Healing", type="Enhancement", value="2")]
+    lorrik = row["item_revision"] in (633293, 632564)
+    if lorrik:
+        heroic = row["item_revision"] == 633293
+        host, ml = ("Lorrik's Necklace", 13) if heroic else ("Legendary Lorik's Necklace", 29)
+        label = "Efficient Metamagic - Empower Healing II"
+        prefix = ["Wisdom +6", "Wizardry VI"] if heroic else ["Insightful Wisdom +6", "Wizardry +283"]
+        remainder = (["Lorikk's Champion"] if heroic else
+                     ["Exceptional Healing Amplification +14", "Blue Augment Slot", "Green Augment Slot", "Legacy of Lorikk"])
+        original = ([["Wisdom", "Enhancement", 6], ["Wizardry", "Enhancement", 6]] if heroic else
+                    [["Wisdom", "Insight", 6], ["Wizardry", "Enhancement", 283], ["Healing Amplification", "Exceptional", 14]])
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_").replace("'", "%27")
+                or (row["type"], row["slot"], row["ml"], row.get("printed_ml")) !=
+                    ("Neck items", "Necklace", ml, str(ml))
+                or first is not None or tail or positions != list(range(len(original))) or printed != positions
+                or lines != [*prefix, label, *remainder] or grants != original
+                or row.get("metamagic_receipt") != {"position": 2, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Lorrik Empower Healing source or ownership")
+        # Preserve the existing internal rank representation; the tooltip does not state a bonus type.
+        output = [dict(name="Efficient Metamagic - Empower Healing", type="Enhancement", value="2")]
     prototype_sources = {
         690547: ("Prototype I: Siren Test", 18, "Sonic", "IV", "Sonic Blast", "Resonance", "Sonic Lore", 52, 15, 5),
         690527: ("Legendary Prototype I: Siren Test", 32, "Sonic", "VI", "Sonic Blast", "Resonance", "Sonic Lore", 76, 22, 10),
@@ -663,6 +726,9 @@ def ordered_numeric_carrier(item, receipt, row):
         output = [dict(name="Efficient Metamagic - Empower", type="Enhancement", value="2")]
     for i, source in zip(positions, printed, strict=True):
         export_index = i - offset
+        if lorrik and i >= 2:
+            source += 1
+            export_index += 1
         if row["item_revision"] in (628144, 628652, 630877, 631097) and i >= 1:
             source += 1
             export_index += 1
@@ -734,7 +800,6 @@ def ordered_numeric_carrier(item, receipt, row):
         # slots without a typed carrier grant. The raw occurrence stays owned.
         gap = {
             690671: (2, "Divine Augmentation IX", "Divine Augmentation", "Untyped", "9"),
-            632564: (2, "Efficient Metamagic - Empower Healing II", "Efficient Metamagic - Empower Healing", "Enhancement", "2"),
             635684: (2, "Extra Smites 2", "Smite Evil Charges", "Untyped", "2"),
             634866: (2, "Spearblock II", "Spearblock", "Untyped", "2"),
             632948: (2, "Spearblock VIII", "Spearblock", "Untyped", "8"),
@@ -1281,7 +1346,6 @@ _ITEM_PREFIXES = {
     ("Rahl's Might", 678008): {'Improved Destruction': ('Improved Destruction', 'Bool', 1)},
     ('Legendary Souleater', 632963): {'Legendary Trap the Soul': ('Legendary Trap the Soul', 'Bool', 1)},
     ("The Slime Father's Staff", 714120): {'Legendary Slime': ('Legendary Slime', 'Bool', 1), 'Revel in Blood (Bludgeoning)': ('Revel in Blood (Bludgeoning)', 'Bool', 1)},
-    ('Breastplate of the Shining Sun', 708258): {'Efficient Metamagic - Empower Healing II': ('Efficient Metamagic - Empower Healing', 'Enhancement', '2')},
     ("Templar's Bastion", 708411): {'DR 5/Evil': ('DR', 'Evil', '5')},
     ("Epic Templar's Bastion", 708417): {'DR 15/Evil': ('DR', 'Evil', '15')},
     ("Legendary Templar's Bastion", 633060): {'DR 50/Evil': ('DR', 'Evil', '50')},
@@ -1343,7 +1407,6 @@ _ITEM_PREFIXES = {
     ('Goggles of Perception', 631182): {'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
     ("Baphomet's Reign", 700300): {"Legendary Conditioning +15%": ("False Life (%)", "Legendary", "15")},
     ("Black Pearl Ring", 628574): {"Frozen Depths Lore +22%": ("Frozen Depths Lore", "Equipment", "22")},
-    ("Legendary Deathwarden", 632042): {"Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2")},
     ("Ring of Thelis", 634268): {"Efficient Metamagic - Empower II": ("Efficient Metamagic - Empower", "Enhancement", "2")},
     ("Tumbleweed", 635625): {"Attack Bonus +2": ("Accuracy", "Competence", "2")},
     ("Boots of Blessed Travels", 628666): {"Quality Armor Mastery +2": ("Armor Mastery", "Quality", "2"),
@@ -1676,6 +1739,46 @@ def passive_item_carrier(item, receipt, row):
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
     revision = row["item_revision"]
+    if revision in (628659, 708258):
+        book = revision == 628659
+        label = "Efficient Metamagic - Empower Healing II"
+        (host, domain, slot, ml, position) = (("Book of Amaunator", "Trinket items", "Trinket", 15, 0) if book else
+            ("Breastplate of the Shining Sun", "Medium armor", "Armor", 20, 2))
+        lines = ([label, "Exceptional Healing Amplification +20"] if book else
+                 ["+6 Enhancement Bonus", "Resistance +6", label, "Vitality +20"])
+        original = ([["Healing Amplification", "Exceptional", 20]] if book else
+                    [["Enhancement Bonus (Armor)", "Enhancement", 6], ["Resistance", "Resistance", 6],
+                     ["False Life", "Vitality", 20]])
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != (domain, slot, ml)
+                or row["lines"] != lines or grants != original or tail
+                or row.get("metamagic_receipt") != {"position": position, "discount_sp": 2, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Amaunator Empower Healing source or ownership")
+        # This is the existing solver representation, not a type printed by the tooltip.
+        grant = ["Efficient Metamagic - Empower Healing", "Enhancement", 2]
+        grants = [*grants[:position], grant, *grants[position:]]
+        ranked[label] = grant
+    deathwarden = {
+        629365: ("Deathwarden", 10, 3, 2, 1, "I", "Exceptional Devotion +10", "Healing Lore +11%",
+                 [["Positive Spell Power", "Exceptional", 10], ["Healing Lore", "Equipment", 11]]),
+        632042: ("Legendary Deathwarden", 29, 2, 1, 2, "II", "Exceptional Devotion +15", "Healing Lore +21%",
+                 [["Healing Lore", "Equipment", 21], ["Positive Spell Power", "Exceptional", 15]]),
+    }.get(revision)
+    if deathwarden:
+        host, ml, position, at, discount, numeral, devotion, lore, preexisting = deathwarden
+        label = f"Efficient Metamagic - Empower Healing {numeral}"
+        lines = (["Deathblock", devotion, lore, label] if position == 3 else
+                 ["Deathblock", lore, label, devotion])
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Finger items", "Ring", ml)
+                or row["lines"] != lines or grants != preexisting or tail
+                or row.get("metamagic_receipt") != {
+                    "position": position, "discount_sp": discount, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Deathwarden Empower Healing source or ownership")
+        # Preserve existing internal rank representation; this is not a claimed bonus type.
+        grant = ["Efficient Metamagic - Empower Healing", "Enhancement", discount]
+        grants = [*grants[:at], grant, *grants[at:]]
+        ranked[label] = grant
     if series:
         domain, level, *labels = series
         if ((row["type"], row["slot"], row["ml"]) != (domain, "Weapon", level)
@@ -1939,7 +2042,6 @@ def passive_item_carrier(item, receipt, row):
         628556: ("DR 1/-", "DR", "-", "1"),
         633650: ("Shield — 2 Charges", "Shield clicky", "Bool", 1),
         635853: ("Bless — 3 Charges", "Bless clicky", "Bool", 1),
-        628659: ("Efficient Metamagic - Empower Healing II", "Efficient Metamagic - Empower Healing", "Enhancement", "2"),
         634626: ("Sneak Attack Bonus +4", "Deception", "Sneak Attack", "4"),
         691087: ("Power in Pact +1", "Power in Pact", "Enhancement", "1"),
         689834: ("Power in Pact +3", "Power in Pact", "Enhancement", "3"),

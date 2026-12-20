@@ -5647,18 +5647,12 @@
         "affix_carrier_source": "numeric:f94db7d0ff2ddae5b61f7cfe266a8ac6d9813a78b1fe8fd7f111edd2aaf5ba63"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Book of Amaunator",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:18397b0d6f11cc60844f2bbfcdb6985186592fc70611e6a7f7de70208b77699e",
-        "affix_carrier_source": "partial:item:passive:935bb878651277e3d1076aa20041145c77ad7cd8d78d5a8f07824b6e6380fbb6"
+        "affix_carrier_source": "partial:item:passive:82ca965bf544143ce9f1b07f182c3c090947a35c53611e144e35a22c9fa6fc3c"
     },
     {
         "affix_carrier_source": "f4f3d7ab34c93bf696c68d38c2b7f091ba59e03b93f5d89fe54b34010d5df091",
@@ -6706,19 +6700,13 @@
         "armor_effect_source": "d3220b398095121bba0f395aee59b89018565ff9da259664a62d7a41d4b4d34c"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Breastplate of the Shining Sun",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "reward_pack_source": "8a7330bbbcdcfe449cbe6a79e282502caa90bfb0e4fce07e5c6330e0e706cd9d",
-        "affix_carrier_source": "partial:category:item:passive:b324b30f67512b7756e321340081f30b0ad56f0fd0a7188448cd230567f55021"
+        "affix_carrier_source": "partial:category:item:passive:37cac3bf879ce0e0bc9c796a9c6e4e8030022016f3587a6da71b47c6adc14bd7"
     },
     {
         "affixes": [
@@ -13287,20 +13275,14 @@
         "affix_carrier_source": "numeric:a113128c9753b64c68bb95cde32d6313bc72f155738d890a8ab4e3e202cda881"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Deathwarden",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:5b51aa1f30828ddfbb973d34d83cda167c192fc9eb60ec5b213316f1eb07448d"
+        "affix_carrier_source": "partial:item:passive:6fd43e69a09bc8b0251c49d2e1dc516ca05dfc7c93e81d8da8530f7db142a5c1"
     },
     {
         "affixes": [],
@@ -19008,19 +18990,13 @@
         "armor_effect_source": "0fe32bd4b006e0cb98e4fa5bc002cd260e8b8b9e698859f2cb335ba42ccbb70d"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Bejeweled Letter Opener",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:da103e9a7711f291880ccce1463a63cd22f11c4ea24fd741e73a44ffeeb81eb7"
+        "affix_carrier_source": "partial:lines:f79bcd7a6d9f0e862ed98c7759f8e50e99afeccd4f8c9849029e38b54df006b1"
     },
     {
         "affixes": [],
@@ -32136,20 +32112,14 @@
         "affix_carrier_source": "lore:b80baf6bd19b8a7594525d148f316fd394aa6d3407912a85f04963ab9d1e160c"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Hallowed Castigators",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:904c117c784b23a363d0df2553129852a6073c14483bac04ee0cd5cda16139d8"
+        "affix_carrier_source": "partial:lines:d979366d5763150ecf05ee58ff9493e30f64275f1f511932dd7e04590bb0ff28"
     },
     {
         "affixes": [],
@@ -37151,19 +37121,13 @@
         "affix_carrier_source": "numeric:979a7ac2f863d6cf22e93a6cfbc5596e3765df2b0da69e085cff64f481ae5f8f"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Bejeweled Letter Opener",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:49f39d0603b87a9bb63abc5d906260b706ad6e8ab8cfe05946139719a86394f3"
+        "affix_carrier_source": "partial:lines:a44b9e9bf7a30b1b0c8191a14dc824d5690be82ab8fa71bbe13045306233fc05"
     },
     {
         "affixes": [],
@@ -40982,20 +40946,14 @@
         "affix_carrier_source": "numeric:df696d1654d322b3874ed865c4fa2702ea3fdea45e47894fe5f960b924f18a21"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Deathwarden",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:0bbcf88324aeff6847d24155d658461410bc1e55e9b15893ecde6323288971a1"
+        "affix_carrier_source": "partial:item:passive:38b72b9dfa0e010511361c9c2352a6f1056026f460ac818a3888fb8241cee2d3"
     },
     {
         "affixes": [],
@@ -46430,20 +46388,14 @@
         "occurrence_source": "fd5f0e48b0b739811519b9f54a62838db775d17738955d43e9263ca2fc8e6887"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Hallowed Castigators",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:4bed1fbca5569c591f13156a42c3ec2b7a2713b6c35502c11c612c81cf0bd4a0"
+        "affix_carrier_source": "partial:lines:3e5054da0d4bbc2503688cd557bc6edf1eeae14778eaaef4d7a5408f7c9a40c8"
     },
     {
         "affixes": [],
@@ -48466,19 +48418,13 @@
         "affix_carrier_source": "numeric:ec1cc650396e96aa4d75f9ddc544787e9ada5b004d6c14f9d28596dd1289c4f2"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Lorik's Necklace",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:761204f0977a42eb5a74ad775c9def4715d60a0a7e610191324ec9ae4173f8a6"
+        "affix_carrier_source": "partial:lines:a1377d9f30a1fbe7415d22b84d00070117bacf2872aa5f64a33aa8721d3ae35d"
     },
     {
         "affixes": [],
@@ -52972,20 +52918,15 @@
         "affix_carrier_source": "numeric:b7aa05cbf408405e453bc3e0df5339e05c4fc69396518eb792c6b21523dd4889"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "cf64866059174c3d057f87e13ce459063bfb428b728a85950533cc5f31daed1d",
         "name": "Legendary Signet of the Prince of Pleasure",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "03200cc4cf76c6cedc162720e16d792aeb816d29e79063bc784f905bef16cb99"
     },
     {
         "affixes": [
@@ -57412,19 +57353,13 @@
         "affix_carrier_source": "numeric:3a10e0b9d99205d98777686cf6bfbb5bde7429bc8dea88ea85c0e033937c76f0"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Lorrik's Necklace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:1e12e457b4cd1780b089b34946fb06ed326c0463a4be7f2f4caba913143ab3d7"
+        "affix_carrier_source": "partial:lines:c733b66912a04d946fa0a4d22983c9523af086f22ff41228a85dcd42f0f9f72e"
     },
     {
         "affixes": [
@@ -73077,13 +73012,7 @@
         "affix_carrier_source": "numeric:de69106b15ccc24bdd34fb1fa9c9fb3679341ce126a8263af8e73904b1ca664b"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "ad4800a9e7bcc3218d6020dbd8d6b822016faab408ea9bf00fcb20d5032a008d",
         "name": "Signet of the Prince of Pleasure",
         "pack_source": "wiki_quests",
@@ -73091,7 +73020,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "5708b04b01666b9b4c616e059307e04b08338c4623995a23e58e35cd198f000d"
+        "armor_effect_source": "36feb16a0ee46e50fe4727c7847beda79aa25c011780df65cf6b4d7f575a5f50"
     },
     {
         "affixes": [
@@ -75436,20 +75365,14 @@
         "armor_effect_source": "9aa1975488a3a061c12cadfaf7fbda17c3f727ef793d9190eeba3bebf06bd786"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Staff of Fleshshaping",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:08569cbf2fe0a2e17fcba1e1a9b70e8cb0f89a33699de36ce76695193aca8fc8",
         "affix_carrier_source": "partial:lines:b9084b1568305b931cbc045717ef94cbf20d4add06fa9c82a035aad20f0149ca",
-        "armor_effect_source": "9088f0de0e54cd90b2c351fa70ac974f8175a62a42fbc06893961c59c6d33905"
+        "armor_effect_source": "11f914a1839e4269b02f806e8de8e26fb9b4b9f6aeceb0ea8873897fdf780b2a"
     },
     {
         "affixes": [],

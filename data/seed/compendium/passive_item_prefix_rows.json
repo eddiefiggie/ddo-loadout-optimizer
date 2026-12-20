@@ -1382,11 +1382,21 @@
           0
         ],
         [
-          3,
+          2,
           1,
+          1
+        ],
+        [
+          3,
+          2,
           2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Ring of Thelis": {
       "name": "Ring of Thelis",
@@ -4050,8 +4060,13 @@
           1
         ],
         [
-          3,
           2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
           3
         ]
       ],
@@ -4059,7 +4074,12 @@
         20,
         6,
         25
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Templar's Bastion": {
       "name": "Templar's Bastion",
@@ -7151,7 +7171,8 @@
       "lines": [
         "Deathblock",
         "Exceptional Devotion +10",
-        "Healing Lore +11%"
+        "Healing Lore +11%",
+        "Efficient Metamagic - Empower Healing I"
       ],
       "coordinates": [
         [
@@ -7163,8 +7184,18 @@
           2,
           1,
           1
+        ],
+        [
+          3,
+          2,
+          2
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
     },
     "Clouded Dreams": {
       "name": "Clouded Dreams",
@@ -18072,11 +18103,21 @@
       ],
       "coordinates": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ]
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 0,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Wooden Prayer Beads": {
       "name": "Wooden Prayer Beads",

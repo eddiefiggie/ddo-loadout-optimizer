@@ -3378,12 +3378,18 @@
       "lines": [
         "Wisdom +6",
         "Wizardry VI",
-        "Efficient Metamagic - Empower Healing II"
+        "Efficient Metamagic - Empower Healing II",
+        "Lorikk's Champion"
       ],
       "positions": [
         0,
         1
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Beholder Optic Nerves": {
       "name": "Beholder Optic Nerves",
@@ -3553,13 +3559,21 @@
         "Insightful Wisdom +6",
         "Wizardry +283",
         "Efficient Metamagic - Empower Healing II",
-        "Exceptional Healing Amplification +14"
+        "Exceptional Healing Amplification +14",
+        "Blue Augment Slot",
+        "Green Augment Slot",
+        "Legacy of Lorikk"
       ],
       "positions": [
         0,
         1,
         2
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 2,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Adherent's Pendant": {
       "name": "Legendary Adherent's Pendant",
@@ -3769,13 +3783,21 @@
       "lines": [
         "Devotion +94",
         "Healing Lore +14%",
-        "Insightful Sheltering +10"
+        "Insightful Sheltering +10",
+        "Efficient Metamagic - Empower Healing I",
+        "Green Augment Slot",
+        "Flamecleansed Fury"
       ],
       "positions": [
         0,
         1,
         2
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 1,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Hallowed Castigators": {
       "name": "Legendary Hallowed Castigators",
@@ -3789,13 +3811,21 @@
       "lines": [
         "Devotion +142",
         "Healing Lore +21%",
-        "Insightful Sheltering +17"
+        "Insightful Sheltering +17",
+        "Efficient Metamagic - Empower Healing II",
+        "Green Augment Slot",
+        "Legendary Flamecleansed Fury"
       ],
       "positions": [
         0,
         1,
         2
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 3,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Brightlord, the Sigil of the Flame": {
       "name": "Brightlord, the Sigil of the Flame",
@@ -5175,7 +5205,10 @@
         "Keen",
         "Sonic Blast 4",
         "Devotion +111",
-        "Resonance +111"
+        "Resonance +111",
+        "Efficient Metamagic - Empower Healing II",
+        "Red Augment Slot",
+        "Epic Oasis of Morality"
       ],
       "positions": [
         0,
@@ -5184,7 +5217,12 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Slave Master's Staff": {
       "name": "Slave Master's Staff",
@@ -5293,7 +5331,10 @@
         "Keen",
         "Sonic Blast 6",
         "Devotion +146",
-        "Resonance +146"
+        "Resonance +146",
+        "Efficient Metamagic - Empower Healing II",
+        "Legendary Oasis of Morality",
+        "Red Augment Slot"
       ],
       "positions": [
         0,
@@ -5302,7 +5343,12 @@
         3,
         4,
         5
-      ]
+      ],
+      "metamagic_receipt": {
+        "position": 6,
+        "discount_sp": 2,
+        "stated_bonus_type": null
+      }
     },
     "Legendary Slave Master's Staff": {
       "name": "Legendary Slave Master's Staff",
