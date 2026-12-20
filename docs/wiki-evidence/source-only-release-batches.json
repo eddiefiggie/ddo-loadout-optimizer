@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "catalog_sha256": "81ca61a8fe06fe9818779ce91cd9b0223b486a6fb9ef513ee5f27e31591d99cc",
+  "batches": [
+    {
+      "id": "fixed-31-conditioning-and-warblade",
+      "effect_count": 31,
+      "approved_files": [
+        {
+          "path": "data/seed/compendium/item_occurrence_prefixes.json",
+          "before": "435067841d0a7eb641d28d443487ed3d3989f5de5059a066fd10be895604bc46",
+          "after": "898d8d3cdeea2e727380ea72852a3e2f492c4e2f71d49440b378ed8cb78a59f6"
+        },
+        {
+          "path": "data/seed/compendium/raw/gearplanner_items.json",
+          "before": "35d4526253939caea3f5b27dbfc9820fc359e7717c8eb4c0b47700cb7aa810f1",
+          "after": "811b2495c5c29de79a6894d957eadb4dbf371b0756e49d7582ab9e655439f9f4"
+        },
+        {
+          "path": "src/wiki_affix_carriers.py",
+          "before": "07382cf221388fc274d252f2fe141c7c8039a5649d4c9f8540280f1826b83895",
+          "after": "fa7186b83ff4525c5ca81731f2a635ef8e0a703ea942950d02af7e6d661dac37"
+        },
+        {
+          "path": "tests/test_structural_roster_sources.py",
+          "before": "9c92e77627384b6aab84931979e613dc42c086c1a4908104031d99e536ae51f4",
+          "after": "5e92ae8d267d33745e59ab3ffdf16cd30eeb777cc4f577a12a8c631d2ddff150"
+        }
+      ],
+      "focused_tests": [
+        "test_followon_conditioning_and_warblade_scopes_stay_exact"
+      ]
+    },
+    {
+      "id": "fixed-30-rough-hide-undying-clickies-coins",
+      "effect_count": 30,
+      "approved_files": [
+        {
+          "path": "data/seed/compendium/item_occurrence_prefixes.json",
+          "before": "898d8d3cdeea2e727380ea72852a3e2f492c4e2f71d49440b378ed8cb78a59f6",
+          "after": "c0ab4fa6377f52862021a0ae961b97b7905724206ea6ed0a4589c10dd1ba2668"
+        },
+        {
+          "path": "data/seed/compendium/raw/gearplanner_items.json",
+          "before": "811b2495c5c29de79a6894d957eadb4dbf371b0756e49d7582ab9e655439f9f4",
+          "after": "eeefc9d9269751e188167aefba5614b5fa7b1e64238e78a02641d169e48ed424"
+        },
+        {
+          "path": "src/wiki_affix_carriers.py",
+          "before": "fa7186b83ff4525c5ca81731f2a635ef8e0a703ea942950d02af7e6d661dac37",
+          "after": "f1bdbc2e5941c83116d8b92b91c5f5901f482a3cbd9ea72b894b917bd065fb3c"
+        },
+        {
+          "path": "tests/test_structural_roster_sources.py",
+          "before": "5e92ae8d267d33745e59ab3ffdf16cd30eeb777cc4f577a12a8c631d2ddff150",
+          "after": "45fd6aac7acc24e5c29b54b79e4069f4ef8d4eb320bf97297f88af6fd1266635"
+        }
+      ],
+      "focused_tests": [
+        "test_followon_rough_hide_undying_clickies_and_coins_keep_distinct_scope"
+      ]
+    }
+  ]
+}
