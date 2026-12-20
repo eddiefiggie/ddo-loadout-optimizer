@@ -2568,12 +2568,12 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     # First Course Finder has two matching ordinal hosts at each tier.
     from collections import Counter
     owner_counts = Counter(item["name"] for item in owners)
-    assert len(owners) == 168 and len(records) == 166
+    assert len(owners) == 199 and len(records) == 197
     assert owner_counts.keys() == records.keys()
     assert {n: c for n, c in owner_counts.items() if c > 1} == {
         "First Course Finder": 2, "Legendary First Course Finder": 2,
     }
-    assert sum(len(row["positions"]) for row in records.values()) == 286
+    assert sum(len(row["positions"]) for row in records.values()) == 317
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2701,10 +2701,50 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             assert sum(a["name"] == stat for a in carriers.carrier_affixes(item)[1]) == 1
             independent_third_count += 1
     assert independent_third_count == 30
+    # These 31 occurrence-owned rows are not in the armor-source subtotal.
+    fourth_count = 0
+    for i, stat, amount in (
+        (984, "False Life (%)", "15"),
+        (3862, "False Life (%)", "15"),
+        (1623, "False Life (%)", "5"),
+        (1646, "False Life (%)", "15"),
+        (4125, "False Life (%)", "15"),
+        (1670, "False Life (%)", "10"),
+        (4149, "False Life (%)", "10"),
+        (1674, "False Life (%)", "20"),
+        (4153, "False Life (%)", "20"),
+        (691, "False Life (%)", "5"),
+        (3709, "False Life (%)", "5"),
+        (3492, "False Life (%)", "15"),
+        (4642, "False Life (%)", "15"),
+        (2561, "False Life (%)", "20"),
+        (4259, "False Life (%)", "20"),
+        (692, "False Life (%)", "5"),
+        (3710, "False Life (%)", "5"),
+        (3493, "False Life (%)", "15"),
+        (4643, "False Life (%)", "15"),
+        (5152, "False Life (%)", "10"),
+        (5332, "False Life (%)", "20"),
+        (314, "False Life (%)", "15"),
+        (4516, "False Life (%)", "15"),
+        (855, "False Life (%)", "10"),
+        (3831, "False Life (%)", "10"),
+        (6636, "Shadow Striker", 1),
+        (1496, "Shadow Striker", 1),
+        (3168, "Shadow Striker", 1),
+        (5478, "Shadow Striker", 1),
+        (5732, "Shadow Striker", 1),
+        (6131, "Shadow Striker", 1),
+    ):
+        item = raw[i]
+        assert not any(a["name"] == stat and a["value"] == amount for a in item["affixes"])
+        assert sum(a["name"] == stat and a["value"] == amount for a in carriers.carrier_affixes(item)[1]) == 1
+        fourth_count += 1
+    assert fourth_count == 31
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
-            + independent_third_count) == 2178 + 342
+            + independent_third_count + fourth_count) == 2178 + 342
     assert count == 1242
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
@@ -5745,3 +5785,80 @@ def test_followon_third_thirty_scoped_placements_do_not_change_other_owners():
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(bind(dict(item, affixes=[*item["affixes"], grant]), row), recipe, row)
     assert len(touched) == 30
+
+
+
+def test_followon_conditioning_and_warblade_scopes_stay_exact():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    facts = (
+        (984, "Cloak of the Crownblade", 685088, 4, 15),
+        (3862, "Legendary Cloak of the Crownblade", 685292, 4, 15),
+        (1623, "Duergarcraft Buckler", 719252, 2, 5),
+        (1646, "Duergarcraft Large Shield", 719253, 2, 15),
+        (4125, "Legendary Duergarcraft Large Shield", 719247, 2, 15),
+        (1670, "Duergarcraft Small Shield", 719254, 2, 10),
+        (4149, "Legendary Duergarcraft Small Shield", 719249, 2, 10),
+        (1674, "Duergarcraft Tower Shield", 719251, 2, 20),
+        (4153, "Legendary Duergarcraft Tower Shield", 719250, 2, 20),
+        (691, "Buckler of the Fallen Age", 628824, 4, 5),
+        (3709, "Legendary Buckler of the Fallen Age", 631900, 4, 5),
+        (3492, "Large Shield of the Fallen Age", 631716, 4, 15),
+        (4642, "Legendary Large Shield of the Fallen Age", 700338, 4, 15),
+        (2561, "Fiendish Requisition", 699485, 2, 20),
+        (4259, "Legendary Fiendish Requisition", 700227, 2, 20),
+        (692, "Buckler of the Golden Age", 678597, 2, 5),
+        (3710, "Legendary Buckler of the Golden Age", 678632, 2, 5),
+        (3493, "Large Shield of the Golden Age", 678599, 2, 15),
+        (4643, "Legendary Large Shield of the Golden Age", 678633, 2, 15),
+        (5152, "Legendary Small Shield of the Golden Age", 678634, 2, 10),
+        (5332, "Legendary Tower Shield of the Golden Age", 678622, 1, 20),
+        (314, "Baphomet's Reign", 700300, 0, 15),
+        (4516, "Legendary Heartshard", 685361, 0, 15),
+        (855, "Chains of Yeenoghu", 699244, 3, 10),
+        (3831, "Legendary Chains of Yeenoghu", 700046, 3, 10),
+        (6636, "Robe of the Warblade's Reflection", 685527, 3, None),
+        (1496, "Docent of the Warblade's Reflection", 685123, 3, None),
+        (3168, "Heavy Armor of the Warblade's Reflection", 685226, 3, None),
+        (5478, "Light Armor of the Warblade's Reflection", 685449, 3, None),
+        (5732, "Medium Armor of the Warblade's Reflection", 685466, 3, None),
+        (6131, "Outfit of the Warblade's Reflection", 685488, 3, None),
+    )
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    recipes = json.loads(c.SHARD.read_text())["records"]
+    rows = c.item_occurrence_hosts()
+    for index, name, revision, position, percent in facts:
+        item, row, recipe = raw[index], rows[name], recipes[name]
+        assert item["name"] == name and row["revision"] == recipe["revid"] == revision
+        assert len(row["positions"]) == 1 and row["positions"][0][0] == position
+
+        def bind(item, row):
+            return dict(item, occurrence_source=hashlib.sha256(json.dumps(
+                [row, c.signature(name, recipe), item["affixes"], item["affix_carrier_source"]],
+                sort_keys=True, separators=(",", ":")).encode()).hexdigest())
+
+        if percent is None:
+            field = "shadow_striker_receipt"
+            grant = dict(name="Shadow Striker", type="Bool", value=1)
+            assert row[field]["activation"] == "Passive"
+            drifts = (("position", position + 1), ("activation", "On Hit"), ("components", []))
+        else:
+            field = "conditioning_receipt"
+            grant = dict(name="False Life (%)", type="Legendary", value=str(percent))
+            assert row[field]["target"] == "Maximum Hit Points" and row[field]["value_percent"] == percent
+            drifts = (("position", position + 1), ("target", "Temporary Hit Points"),
+                      ("value_percent", percent + 1), ("bonus_type", "Artifact"))
+        out = c.restore_item_occurrences(item, recipe, row)
+        assert grant not in item["affixes"] and out.count(grant) == 1
+        if percent == 5 and "Fallen Age" in name:
+            assert item["affixes"] == [g for g in out if g != grant]
+        for k, v in drifts:
+            drift = deepcopy(row)
+            drift[field][k] = v
+            with TestCase().assertRaises(ValueError):
+                c.restore_item_occurrences(bind(item, drift), recipe, drift)
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(bind(dict(item, affixes=[*item["affixes"], grant]), row), recipe, row)
+    assert len(facts) == 31
