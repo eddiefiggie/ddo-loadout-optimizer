@@ -5532,20 +5532,14 @@
         "affix_carrier_source": "partial:item:passive:612d84a53dbe48dbfc3e40320530cb194c381d42368aadbdf42ef00c6bc4c9f8"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Blurfingered Gloves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:cd506169e286937b8b351d525b9a6afddadb1433544a13ffd738330e45c214e2"
+        "affix_carrier_source": "partial:item:passive:7c3f2e96560688ede319cc04df1d48c4f78a8632f6471a0c609e484d0c0a92d8"
     },
     {
         "affixes": [
@@ -22299,11 +22293,6 @@
     {
         "affixes": [
             {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -22313,15 +22302,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:86eb7e058fe01a525accdcca75bfebbc0b5e093cbb00dee2facb4f5c7ab396bd"
+        "affix_carrier_source": "partial:item:passive:2389b123315f2e924f507590fba309c109886df5ef3b0a329dc9f3e1ee44f977"
     },
     {
         "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
             {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
@@ -22332,7 +22316,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:970765d7669199fc9262b87f8d4c8a3b868786b009865852588dce2f2bde0d62"
+        "affix_carrier_source": "partial:item:passive:29d9f6f56d60e998992bf1b4e5a58d9970da28a205340cfdc6417682bdc514f0"
     },
     {
         "affixes": [],
@@ -22872,19 +22856,13 @@
         "affix_carrier_source": "partial:item:passive:b9e0b2bab728c5c5b1d08dab86591f5c0ece5540b45b714a15da168b4e2ad863"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of the Red Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:964b488319275511093e27fa3b036d45042c7ebd0e358fc3d2443cf6e9168b92"
+        "affix_carrier_source": "partial:item:passive:d2bb63c39b9979f680b50b9d9502b8d3f2bfa3d5d81e5f28072970437b9eb208"
     },
     {
         "affixes": [],
@@ -32835,11 +32813,6 @@
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "87"
-            },
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
             }
         ],
         "name": "Helm of the Artblade",
@@ -32849,7 +32822,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:35bc122f70498cad02de9a01e12db8e4b5c2e37401296132b520c2030c7a3598",
-        "affix_carrier_source": "partial:item:passive:fa0cc921817959e069ada7350516bd33d99674e211b3f8beb5dfd523cbdb3128"
+        "affix_carrier_source": "partial:item:passive:0ede20bce4d2d8e32d0b2b5abe8e08691d0c98c29cf3bb46d10dc90ec00ec2a4"
     },
     {
         "affixes": [],
@@ -37546,20 +37519,14 @@
         "affix_carrier_source": "numeric:50d9e8ef493d16653dd06f75bf590526f820f86ca59b251e8b8135fcf28e4bee"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Blurfingered Gloves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:9c3b4e8c807c5a09ad162b8706f145157a3665d787242ec21953121dd38de3f9"
+        "affix_carrier_source": "partial:item:passive:efbe1c1586a0ef4e23b2bf4538038c8852901753537cc785e9e64287d7a2fa79"
     },
     {
         "affixes": [
@@ -46832,11 +46799,6 @@
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "156"
-            },
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "name": "Legendary Helm of the Artblade",
@@ -46846,7 +46808,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8c5c9ba43a1bf6dbeb3bf8ffa65b2f692cbf518387225e84064caa4b18aba4ca",
-        "affix_carrier_source": "partial:item:passive:bb268f65af368eed4e51b40c0bfe9bf7cdd4d8d82e75762e68a4f9692986eb32"
+        "affix_carrier_source": "partial:item:passive:95967129d08a3c9a41c03c7e530605da86217d22d12335debef5198477598a11"
     },
     {
         "affixes": [],
@@ -51051,19 +51013,13 @@
         "affix_carrier_source": "numeric:f136679fddf55708aad96e83b221639ae08ad0b9c5c833378dc634fa4c79e932"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ring of the Red Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:0cd84a5194b0600faa08b8cd3d8ea1e400f0ec336c5868e970334c42cb025e97"
+        "affix_carrier_source": "partial:item:passive:9d8bdaa2ed8903aa5e51fa18dd9fa6917800b07dcfd458b8a6dd1febd29c59fd"
     },
     {
         "affixes": [],
@@ -58752,11 +58708,6 @@
     {
         "affixes": [
             {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Feather Falling",
                 "type": "Bool",
                 "value": 1
@@ -58766,7 +58717,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d1fd47efa99ae7556848ec5fd302378842b1daaa3e160160466cd7aed959029c",
-        "affix_carrier_source": "partial:item:passive:ba10e2f6d6c532c21805e38a00b2905f2cb913cb861efa7fa89937bab5fa9fdd"
+        "affix_carrier_source": "partial:item:passive:6ec7a99abe7f1625e2273626474bf21f344711c8bbe3721c1f6d618459ea3e7e"
     },
     {
         "affixes": [],
@@ -67968,20 +67919,14 @@
         "affix_carrier_source": "numeric:a231fa67b09749d27a91a7c8ef05c5ba13ef94aabcdb63f65ff9e24286663611"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Maximize",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Red Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4b3072022526923d72adb89614c654d885cae9865bb637a9804224aeeb582dd9"
+        "affix_carrier_source": "partial:item:passive:d7d96d800888318ae5431e2c511602b1cb3d05162f81557852685fd7e5e63a58"
     },
     {
         "affixes": [],

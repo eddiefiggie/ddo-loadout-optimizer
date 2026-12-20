@@ -1832,6 +1832,44 @@ def passive_item_carrier(item, receipt, row):
         stat, base, first, insight = paired
         if grants[:2] != [[stat, base, first], [stat, "Insight", insight]]:
             raise ValueError(f"{name}: changed paired item bonus types or values")
+    red_abishai_maximize_sources = {
+        690559: ("Ring of the Red Abishai", 5, 29, 14, 3, 1),
+        690519: ("Epic Ring of the Red Abishai", 20, 55, 27, 6, 2),
+        690540: ("Legendary Ring of the Red Abishai", 30, 75, 37, 9, 2),
+    }
+    if revision in red_abishai_maximize_sources:
+        host, ml, insight, quality, evocation, rank = red_abishai_maximize_sources[revision]
+        label = "Efficient Metamagic - Maximize " + ("I" if rank == 1 else "II")
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Finger items", "Ring", ml)
+                or row["lines"] != [f"Insightful Combustion +{insight}", f"Quality Combustion +{quality}",
+                                    f"Evocation Focus +{evocation}", label]
+                or row["coordinates"] != [[0, 0, 0], [1, 1, 1], [2, 2, 2], [3, 3, 3]]
+                or grants != [["Fire Spell Power", "Insight", insight], ["Fire Spell Power", "Quality", quality],
+                              ["Evocation Focus", "Equipment", evocation]] or tail
+                or row.get("metamagic_receipt") != {"position": 3, "rank": rank, "discount_sp": rank * 2,
+                                                    "rules_revision": 741329, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Red Abishai Maximize source or ownership")
+        # Internal rank carrier only; #1192 applies the exact reduction once.
+        retained.pop(label, None)
+        grant = ["Efficient Metamagic - Maximize", "Enhancement", rank]
+        grants = [*grants, grant]
+        ranked[label] = grant
+    if revision == 690655:
+        label = "Efficient Metamagic - Maximize II"
+        if (name != "Mantle of the Deep" or row["url"] != "/page/Item:Mantle_of_the_Deep"
+                or (row["type"], row["slot"], row["ml"]) != ("Back items", "Cloak", 15)
+                or row["lines"] != [label, "Illusion Focus II"] or row["coordinates"] != [[0, 0, 0], [1, 1, 1]]
+                or grants != [["Illusion Focus", "Equipment", 2], ["Feather Falling", "Bool", 1]]
+                or tail != [dict(name="Feather Falling", type="Bool", value=1)]
+                or row.get("metamagic_receipt") != {"position": 0, "rank": 2, "discount_sp": 4,
+                                                    "rules_revision": 741329, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Mantle Maximize source or ownership")
+        # Exact internal rank carrier, not a game bonus type. Feather Falling remains a separate raw effect.
+        retained.pop(label, None)
+        grant = ["Efficient Metamagic - Maximize", "Enhancement", 2]
+        grants = [grant, *grants]
+        ranked[label] = grant
     white_abishai_empower_sources = {
         690560: ("Ring of the White Abishai", 5, 29, 14, 3, 1),
         690520: ("Epic Ring of the White Abishai", 20, 55, 27, 6, 2),
@@ -2090,12 +2128,52 @@ def passive_item_carrier(item, receipt, row):
         ranked["Power of the Firestorm +86"] = ["Power of the Firestorm", "Equipment", 86]
     if revision == 654107:
         retained["Crippling Flames"] = ("Crippling Flames", "Bool", 1)
-    if revision in (628649, 631849):
-        rank = 1 if revision == 628649 else 2
+    artblade = {
+        685230: ("Helm of the Artblade", 13, 1, 87, 17, 8),
+        685368: ("Legendary Helm of the Artblade", 33, 2, 156, 37, 18),
+    }.get(revision)
+    if artblade:
+        host, level, rank, dust, mrr, prr = artblade
         label = "Efficient Metamagic - Maximize " + ("I" if rank == 1 else "II")
-        retained[label] = ("Efficient Metamagic - Maximize", "Enhancement", str(rank))
+        dust_line = f"Power of Creeping Dust +{dust}"
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Head items", "Helm", level)
+                or row["lines"] != [dust_line, f"Magical Sheltering +{mrr}", f"Insightful Physical Sheltering +{prr}", label]
+                or row["coordinates"] != [[1, 0, 1], [2, 1, 2], [3, 2, 3]]
+                or grants != [["Magical Sheltering", "Enhancement", mrr], ["Physical Sheltering", "Insight", prr]]
+                or tail != [dict(name="Power of Creeping Dust", type="Equipment", value=str(dust))]
+                or row.get("metamagic_receipt") != {
+                    "position": 3, "rank": rank, "discount_sp": rank * 2,
+                    "rules_revision": 741329, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Artblade Maximize source or ownership")
+        # Keep Creeping Dust independent; #1192 transforms only the internal Maximize rank.
+        retained.pop(label, None)
+        grant = ["Efficient Metamagic - Maximize", "Enhancement", rank]
+        grants = [*grants, grant]
+        ranked[label] = grant
+    blurfingered = {
+        628649: ("Blurfingered Gloves", 10, 1, 9),
+        631849: ("Legendary Blurfingered Gloves", 29, 2, 20),
+    }.get(revision)
+    if blurfingered:
+        host, level, rank, diversion = blurfingered
+        label = "Efficient Metamagic - Maximize " + ("I" if rank == 1 else "II")
+        lesser = ["Lesser Displacement", "Bool", 1]
+        if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                or (row["type"], row["slot"], row["ml"]) != ("Hand items", "Gloves", level)
+                or row["lines"] != ["Quick Draw", "Lesser Displacement", label, f"Mystic Diversion +{diversion}%"]
+                or row["coordinates"] != [[1, 0, 0], [2, 1, 1], [3, 2, 2]]
+                or grants != [lesser, ["Mystic Diversion", "Enhancement", diversion]] or tail
+                or row.get("metamagic_receipt") != {
+                    "position": 2, "rank": rank, "discount_sp": rank * 2,
+                    "rules_revision": 741329, "stated_bonus_type": None}):
+            raise ValueError(f"{name}: changed Blurfingered Maximize source or ownership")
+        # Keep the internal rank and ordering. #1192 applies the Wiki discount once.
+        retained.pop(label, None)
         retained.pop("Lesser Displacement", None)
-        ranked["Lesser Displacement"] = ["Lesser Displacement", "Bool", 1]
+        grant = ["Efficient Metamagic - Maximize", "Enhancement", rank]
+        grants = [grants[0], grant, grants[1]]
+        ranked.update({"Lesser Displacement": lesser, label: grant})
     if revision in (629109, 631976):
         heroic = revision == 629109
         host = "Conduit of the Arcane" if heroic else "Legendary Conduit of the Arcane"
@@ -2238,8 +2316,34 @@ def passive_item_carrier(item, receipt, row):
         if domain == "Weapon":
             implement = 15 if revision == 671181 else 18
             ranked[f"Spellcasting Implement +{implement}"] = ["Universal Spell Power", "Implement", implement]
-            retained["Efficient Metamagic - Maximize II"] = ("Efficient Metamagic - Maximize", "Enhancement", "2")
-            ranked["Spell Lore VII"] = ["Spell Lore", "Equipment", 7]
+            label = "Efficient Metamagic - Maximize II"
+            ml, concentration, potency = (20, 15, 48) if revision == 671181 else (24, 17, 72)
+            host = f"Epic Ornamented Dagger (legacy) (level {ml})"
+            lore = ["Spell Lore VII"] if ml == 24 else []
+            expected_lines = ["Upgradeable - Tier 1", f"Spellcasting Implement +{implement}",
+                              f"+{cove_base} Enhancement Bonus", f"Concentration +{concentration}",
+                              f"Potency +{potency}", label, *lore]
+            expected_coords = [[i, i-1, i-1] for i in range(1, len(expected_lines))]
+            expected_grants = [["Universal Spell Power", "Implement", implement],
+                               ["Enhancement Bonus (Weapon)", "Enhancement", cove_base],
+                               ["Concentration", "Competence", concentration], ["Potency", "Equipment", potency]]
+            if ml == 24:
+                expected_grants.append(["Spell Lore", "Equipment", 7])
+            if (name != host or row["url"] != "/page/Item:" + host.replace(" ", "_")
+                    or (row["type"], row["slot"], row["ml"]) != ("Daggers", "Weapon", ml)
+                    or row["lines"] != expected_lines or row["coordinates"] != expected_coords
+                    or grants != expected_grants or tail != [dict(name="Lesser Maximize clicky", type="Bool", value=1)]
+                    or row.get("metamagic_receipt") != {"position": 5, "rank": 2, "discount_sp": 4,
+                                                        "rules_revision": 741329, "stated_bonus_type": None,
+                                                        "separate_clicky_charges": 3}):
+                raise ValueError(f"{name}: changed legacy Cove Maximize source or ownership")
+            retained.pop(label, None)
+            # The internal rank is separate from Lesser Maximize and does not claim a game bonus type.
+            grant = ["Efficient Metamagic - Maximize", "Enhancement", 2]
+            grants = [*grants[:4], grant, *grants[4:]]
+            ranked[label] = grant
+            if ml == 24:
+                ranked["Spell Lore VII"] = ["Spell Lore", "Equipment", 7]
         else:
             nimble = "Epic Nimbleness" if revision == 708597 else "Superior Nimbleness"
             retained[nimble] = (nimble, "Bool", 1)
@@ -2968,7 +3072,7 @@ def passive_item_carrier(item, receipt, row):
         stat, bonus, value = grants[typed]
         if name.endswith(" Abishai") and "Ring of the " in name:
             expected_types = ("Insight", "Quality", "Equipment")
-            if revision in white_abishai_empower_sources:
+            if revision in white_abishai_empower_sources or revision in red_abishai_maximize_sources:
                 expected_types += ("Enhancement",)  # Exact reviewed separate Empower occurrence.
             if printed >= len(expected_types) or bonus != expected_types[printed]:
                 raise ValueError(f"{name}: changed ring bonus type at {printed}")
