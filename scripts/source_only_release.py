@@ -27,6 +27,7 @@ RETIRED = ("YOURDDO_SOURCE.json", "yourddo_essence_recipes.json")
 SHA = re.compile(r"[0-9a-f]{64}\Z")
 COMMIT = re.compile(r"[0-9a-f]{40}\Z")
 STAMP = re.compile(rb'^const BUILD = "([0-9]{8}\.[1-9][0-9]*)";$', re.M)
+README_STAMP = re.compile(rb"^\*\*Current build:\*\*[ \t]+([0-9]{8}\.[1-9][0-9]*)(?=[ \t\r\n]|$)", re.M)
 TEST = re.compile(r"test_followon_[a-z0-9_]+\Z")
 
 
@@ -66,6 +67,10 @@ def validate_stamps(base, head):
     source, candidate = (blob(rev, "web/index.html") for rev in (base, head))
     require(source is not None and old in source and source.replace(old, new) == candidate,
             "HTML changed beyond its stamp")
+    for rev, stamp in ((base, old), (head, new)):
+        readme = blob(rev, "README.md")
+        require(readme is not None and README_STAMP.findall(readme) == [stamp],
+                "README current build must match its app stamp exactly once")
 
 
 def classify(base, head):

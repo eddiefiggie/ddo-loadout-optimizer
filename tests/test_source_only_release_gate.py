@@ -50,18 +50,29 @@ def test_base_policy_qualifies_only_exact_reviewed_source_and_normal_stamps():
             }],
         }).encode())
         write(source,a)
-        write("README.md", b"Current "+old)
+        write("README.md", b"**Current build:** "+old+b"\n")
         write("web/index.html", b'<script src="app.js?v='+old+b'"></script>')
         write("web/app.js", b'const BUILD = "'+old+b'";\n')
         base = commit("Trusted base")
 
         write(source,b)
-        write("README.md", b"Current "+new)
+        write("README.md", b"Notes for "+new+b"\n\n**Current build:** "+new+b"\n")
         write("web/index.html", b'<script src="app.js?v='+new+b'"></script>')
         write("web/app.js", b'const BUILD = "'+new+b'";\n')
         exact = commit("Sealed source-only change")
         ok = classify(base, exact)
         assert ok.returncode==0 and ok.stdout.strip()=="source-only",ok.stderr
+
+        write("README.md", b"Notes for "+new+b"\n\n**Current build:** "+old+b"\n")
+        stale_readme = commit("Stale README build despite new notes")
+        result = classify(base, stale_readme)
+        assert result.returncode != 0 and "README current build" in result.stderr, result.stdout + result.stderr
+        git("reset","--hard",exact)
+        write("README.md", b"**Current build:** "+new+b"\n**Current build:** "+old+b"\n")
+        ambiguous_readme = commit("Two current build lines")
+        result = classify(base, ambiguous_readme)
+        assert result.returncode != 0 and "README current build" in result.stderr, result.stdout + result.stderr
+        git("reset","--hard",exact)
 
         write(source,b+b" ")
         near = commit("One different receipt byte")
