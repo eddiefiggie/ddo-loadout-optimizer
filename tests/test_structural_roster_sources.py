@@ -2001,7 +2001,8 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
     from unittest.mock import patch
     from src import wiki_affix_carriers as c
     receipts = json.loads(c.SHARD.read_text())["records"]
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = [r for r in raw if r["name"] in c.ITEM_FIRST_GRANTS]
     assert all(r["affix_carrier_source"].startswith(("partial:item:first:", "partial:item:passive:")) for r in owners)
     assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 23
@@ -2094,7 +2095,8 @@ def _assert_noxious_enlarge_sources_preserve_rank_order_and_single_ownership():
         (6071, "Noxious Embers", 633792, "1", "78", "3", (0, 2, 1, 3)),
         (2148, "Epic Noxious Embers", 684823, "2", "142", "12", (0, 1, 2, 3)),
     ):
-        item = raw[index]
+        from src.wiki_literal_grants import resolve_raw
+        item = resolve_raw(raw[index])
         row = w.armor_effect_hosts()[name]
         assert item["name"] == name
         assert all(a["name"] != "Efficient Metamagic - Enlarge" for a in item["affixes"])
@@ -3965,6 +3967,8 @@ def test_wraith_mace_force_keeps_ghost_touch_in_residual():
     from src import wiki_armor_effects as effects
     name = "Mace of the Wraith"
     owner = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    from src.wiki_literal_grants import resolve_raw
+    owner = resolve_raw(owner)
     row = effects.armor_effect_hosts()[name]
     assert owner["affixes"] == [dict(name="Ghost Touch", type="Bool", value=1)]
     assert row["positions"] == [[2, 1]]
@@ -5871,7 +5875,8 @@ def test_followon_conditioning_and_warblade_scopes_stay_exact():
         (5732, "Medium Armor of the Warblade's Reflection", 685466, 3, None),
         (6131, "Outfit of the Warblade's Reflection", 685488, 3, None),
     )
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     recipes = json.loads(c.SHARD.read_text())["records"]
     rows = c.item_occurrence_hosts()
     for index, name, revision, position, percent in facts:
