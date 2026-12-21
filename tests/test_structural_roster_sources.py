@@ -6089,6 +6089,7 @@ def test_direct_damage_reduction_preserves_exact_variant_and_tooltip():
 
     expected = {
         "Adamantine Bracers": (705984, 29, "DR 30/Adamantine"),
+        "Garzad's Helm": (631032, 1, "DR 1/-"),
         "Golden Greaves": (631196, 11, "DR 15/-"),
         "Epic Golden Greaves": (630145, 20, "DR 15/-"),
         "Legendary Golden Greaves": (632353, 30, "DR 15/-"),
@@ -6104,6 +6105,7 @@ def test_direct_damage_reduction_preserves_exact_variant_and_tooltip():
     lines = source._rows(source.SHARD / (source.DIRECT_DR + ".json"))
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_bytes())}
     metadata = HM.load()["records"]
+    assert lines["Garzad's Helm"]["wiki_minimum_level_literal"] == "None"
     assert lines.keys() == expected.keys()
     assert {n for n, p in records.items()
             if any(o["table"] == source.DIRECT_DR for o in p["occurrences"])} == expected.keys()
@@ -6239,6 +6241,10 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
     original = json.loads(Path(planner_items.RAW_PATH).read_bytes())
     m = HM.load()["records"]
     for i, idx, name, effect, kind, amount in (
+        (174, 0, 'Arcane Goggles', 'Concentration', 'Competence', '3'),
+        (2887, 1, "Gloves of Titan's Grip", 'Strength', 'Enhancement', '6'),
+        (3820, 1, 'Legendary Cavernous Chill', 'Wizardry', 'Enhancement', '319'),
+        (2493, 1, "Fanged Gloves", "Strength", "Enhancement", "6"),
         (2481, 1, "Faedark Faerielights", "Wizardry", "Quality", "67"),
         (3376, 0, "Jeweled Cloak (level 12)", "Elemental Resistance", "Competence", "5"),
         (1227, 1, "Daggertooth's Belt (level 12)", "Constitution", "Enhancement", "4"),
@@ -6298,3 +6304,60 @@ def test_dusk_marker_does_not_own_death_ward_or_other_activated_lines():
         source.restore(dict(item, literal_wiki_source=source.digest(proof)), meta, proof)
     with TestCase().assertRaisesRegex(ValueError, "explicit manual-use proof"):
         source.restore(dict(item, affix_carrier_source="partial:item:activated:wrong"), meta)
+
+
+def test_followon_direct_arkat_and_axe_flags_are_exact_and_preserve_scope():
+    import copy
+    import json
+    from pathlib import Path
+    from src import wiki_literal_grants as wlg
+
+    root = Path(__file__).resolve().parents[1]
+    d = root / "data/seed/compendium"
+    rows = json.loads((d / "raw/gearplanner_items.json").read_bytes())
+    meta = json.loads((d / "wiki_item_meta.json").read_bytes())["records"]
+    receipts = json.loads((d / "literal_item_grants.json").read_bytes())["records"]
+    for index, name, revision, wiki_positions, names in (
+        (189, "Arkat's Cord (level 12)", 648818, (0, 1),
+         ("Reinforced Fists", "Vitality +20 (only from chain end reward)")),
+        (283, "Axe of the Unseen Blow", 671289, (1, 2), ("Finesse", "True Chaos")),
+    ):
+        raw = rows[index]
+        proof = receipts[name]
+        assert raw["name"] == name and raw["affixes"] == []
+        assert meta[name]["revid"] == proof["revision"] == revision
+        assert [o["position"] for o in proof["occurrences"]] == list(wiki_positions)
+        expected = [dict(name=label, type="Bool", value=1) for label in names]
+        assert wlg.restore(raw, meta[name], proof)["affixes"] == expected
+        # A matching digest is not enough if someone changes a qualifier.
+        wrong = copy.deepcopy(proof)
+        wrong["occurrences"][1]["tooltip"] += " "
+        changed = dict(raw, literal_wiki_source=wlg.digest(wrong))
+        try:
+            wlg.restore(changed, meta[name], wrong)
+        except ValueError as e:
+            assert "qualifier" in str(e)
+        else:
+            raise AssertionError(f"{name}: accepted changed tooltip")
+    assert rows[283]["affix_carrier_source"].startswith("partial:item:first:")
+
+
+def test_jeweled_cloak_magnetism_remains_chest_only_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    name = "Jeweled Cloak (level 23)"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[3379]
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    label = "Magnetism +108 (only from chest)"
+    assert item["name"] == name and meta["revid"] == proof["revision"] == 650027
+    assert [a["name"] for a in item["affixes"]] == ["Elemental Resistance", "Spell Absorption clicky"]
+    assert source.restore(item, meta, proof)["affixes"] == [
+        item["affixes"][0], dict(name=label, type="Bool", value=1), item["affixes"][1],
+    ]
+    wrong = deepcopy(proof)
+    wrong["occurrences"][0]["tooltip"] += " "
+    with TestCase().assertRaisesRegex(ValueError, "qualifier"):
+        source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)

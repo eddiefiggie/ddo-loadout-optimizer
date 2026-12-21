@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12212026.6 moves ten fixed item effects to exact, revision-bound DDO Wiki fields. The emitted 9,232-item catalog remains byte-identical. No optimizer scoring, crafting, sets, or item behavior changed.
+
 Build 12212026.5 lets Pages reuse the full pull-request Python checks when GitHub verifies the same signed release tree and catalog bytes. Otherwise Pages runs the existing full checks. No catalog, scoring, or inventory changes.
 
 Build 12212026.4 sources two additional fixed item effects from exact, revision-bound DDO Wiki fields: Calitomes’ Sash’s Greater Spark activation marker and Epic Dusk Heart’s Dusk marker. Death Ward and the surrounding effects remain unchanged. The generated item catalog is unchanged. Fixed coverage reaches 25,594 of 26,528 placements, leaving 934 fallbacks. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -226,7 +228,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12212026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12212026.6 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

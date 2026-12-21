@@ -1,0 +1,78 @@
+{
+  "records": {
+    "Arkat's Cord (level 12)": {
+      "ml": 12,
+      "type": "Waist items",
+      "slot": "Belt",
+      "url": "/page/Item:Arkat%27s_Cord_(level_12)",
+      "revision": 648818,
+      "lines": [
+        "Reinforced Fists",
+        "Vitality +20 (only from chain end reward)"
+      ],
+      "tooltips": {
+        "0": "Reinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one half die.",
+        "1": "Vitality +20: Passive: +20 Vitality bonus to Hit Points."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Arkat%27s_Cord_(level_12)&oldid=648818"
+    },
+    "Axe of the Unseen Blow": {
+      "ml": 14,
+      "type": "Hand Axes",
+      "slot": "Weapon",
+      "url": "/page/Item:Axe_of_the_Unseen_Blow",
+      "revision": 671289,
+      "lines": [
+        null,
+        "Finesse",
+        "True Chaos"
+      ],
+      "tooltips": {
+        "1": "Finesse : This weapon has a Small air elemental bound to it.  The wielder can use a finesse weapon as if he had the Weapon Finesse feat.  In addition, the weapon grants a +2 enhancement bonus to the wielder's Dexterity score.",
+        "2": "True Chaos: This weapon is infused with the power of True Chaos. It does an additional 1d6 damage to non-chaotic targets and can only be wielded by Chaotic-aligned characters."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Axe_of_the_Unseen_Blow&oldid=671289"
+    },
+    "Jeweled Cloak (level 23)": {
+      "ml": 23,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 650027,
+      "url": "/page/Item:Jeweled_Cloak_(level_23)",
+      "lines": [
+        null,
+        "Magnetism +108 (only from chest)"
+      ],
+      "tooltips": {
+        "1": "Magnetism +108: Passive: +108 Equipment bonus to Electricity Spell Power."
+      },
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Jeweled_Cloak_(level_23)&oldid=650027"
+    }
+  }
+}

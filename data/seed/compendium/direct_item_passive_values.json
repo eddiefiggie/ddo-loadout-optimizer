@@ -41,6 +41,62 @@
       "tooltips": {
         "1": "This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
       }
+    },
+    "Fanged Gloves": {
+      "ml": 13,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Fanged_Gloves",
+      "revision": 630728,
+      "lines": [
+        null,
+        "Strength +6"
+      ],
+      "tooltips": {
+        "1": " Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength."
+      }
+    },
+    "Arcane Goggles": {
+      "ml": 1,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Arcane_Goggles",
+      "revision": 628287,
+      "lines": [
+        "Concentration +3"
+      ],
+      "tooltips": {
+        "0": "Passive: +3 Competence bonus to the Concentration skill."
+      }
+    },
+    "Gloves of Titan's Grip": {
+      "ml": 18,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Titan%27s_Grip",
+      "revision": 631143,
+      "lines": [
+        null,
+        "Strength +6"
+      ],
+      "tooltips": {
+        "1": "This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength."
+      }
+    },
+    "Legendary Cavernous Chill": {
+      "ml": 35,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Legendary_Cavernous_Chill",
+      "revision": 707457,
+      "lines": [
+        null,
+        null,
+        "Wizardry +319"
+      ],
+      "tooltips": {
+        "2": "+319 Enhancement bonus to spell points."
+      }
     }
   }
 }

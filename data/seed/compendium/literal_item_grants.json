@@ -2563,6 +2563,166 @@
           "kind": "presence"
         }
       ]
+    },
+    "Arkat's Cord (level 12)": {
+      "ml": 12,
+      "type": "Waist items",
+      "slot": "Belt",
+      "url": "/page/Item:Arkat%27s_Cord_(level_12)",
+      "revision": 648818,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "printed": "Reinforced Fists",
+          "kind": "presence",
+          "tooltip": "Reinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one half die."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 1,
+          "printed": "Vitality +20 (only from chain end reward)",
+          "kind": "presence",
+          "tooltip": "Vitality +20: Passive: +20 Vitality bonus to Hit Points."
+        }
+      ]
+    },
+    "Axe of the Unseen Blow": {
+      "ml": 14,
+      "type": "Hand Axes",
+      "slot": "Weapon",
+      "url": "/page/Item:Axe_of_the_Unseen_Blow",
+      "revision": 671289,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "printed": "Finesse",
+          "kind": "presence",
+          "tooltip": "Finesse : This weapon has a Small air elemental bound to it.  The wielder can use a finesse weapon as if he had the Weapon Finesse feat.  In addition, the weapon grants a +2 enhancement bonus to the wielder's Dexterity score."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 1,
+          "printed": "True Chaos",
+          "kind": "presence",
+          "tooltip": "True Chaos: This weapon is infused with the power of True Chaos. It does an additional 1d6 damage to non-chaotic targets and can only be wielded by Chaotic-aligned characters."
+        }
+      ]
+    },
+    "Fanged Gloves": {
+      "ml": 13,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Fanged_Gloves",
+      "revision": 630728,
+      "residual": "a118cf8c42c868b372572a1cf55beb898afee880f0b9f7952b62505dc154c4f8",
+      "occurrences": [
+        {
+          "raw": 1,
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "printed": "Strength +6",
+          "kind": "direct_passive",
+          "tooltip": " Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength."
+        }
+      ]
+    },
+    "Jeweled Cloak (level 23)": {
+      "ml": 23,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 650027,
+      "url": "/page/Item:Jeweled_Cloak_(level_23)",
+      "residual": "2440a4809c324ed726644c3cea3b32f511f079936baaf3321b5b0c621eb4e85a",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Magnetism +108 (only from chest)",
+          "tooltip": "Magnetism +108: Passive: +108 Equipment bonus to Electricity Spell Power."
+        }
+      ]
+    },
+    "Arcane Goggles": {
+      "ml": 1,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Arcane_Goggles",
+      "revision": 628287,
+      "residual": "ef64690dcb13ac0d5c5ce4c9cbe02341dacc4cf6e04d1afd21c894ff4ec0439c",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Concentration +3",
+          "tooltip": "Passive: +3 Competence bonus to the Concentration skill."
+        }
+      ]
+    },
+    "Gloves of Titan's Grip": {
+      "ml": 18,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Gloves_of_Titan%27s_Grip",
+      "revision": 631143,
+      "residual": "7dbd4c9969570aa1d9fce92638852ed9230d789614cbbaf272635a65e2444a88",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Strength +6",
+          "tooltip": "This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength."
+        }
+      ]
+    },
+    "Legendary Cavernous Chill": {
+      "ml": 35,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Legendary_Cavernous_Chill",
+      "revision": 707457,
+      "residual": "a3325d3c036083be9e0aa71822a0340c76222282484723fc3425619f8f64ad38",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 2,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Wizardry +319",
+          "tooltip": "+319 Enhancement bonus to spell points."
+        }
+      ]
+    },
+    "Garzad's Helm": {
+      "revision": 631032,
+      "url": "/page/Item:Garzad%27s_Helm",
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_damage_reduction",
+          "position": 0,
+          "raw": 0,
+          "kind": "damage_reduction",
+          "printed": "DR 1/-",
+          "tooltip": "Damage Reduction 1/-: Reduces all physical damage by 1."
+        }
+      ]
     }
   }
 }

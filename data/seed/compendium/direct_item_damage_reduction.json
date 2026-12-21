@@ -302,6 +302,25 @@
         "file": "light-and-darkness-marilith-chain-dr.jsonl",
         "line": 1
       }
+    },
+    "Garzad's Helm": {
+      "revision": 631032,
+      "url": "/page/Item:Garzad%27s_Helm",
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "lines": [
+        "DR 1/-"
+      ],
+      "tooltips": {
+        "0": "Damage Reduction 1/-: Reduces all physical damage by 1."
+      },
+      "wiki_minimum_level_literal": "None",
+      "evidence": {
+        "commit": "d135963cb9b024d7db8a7781238b8ecf7258b34b",
+        "file": "garzad-protector-no-minimum-dr.jsonl",
+        "line": 1
+      }
     }
   }
 }

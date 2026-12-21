@@ -1750,11 +1750,6 @@
     {
         "affixes": [
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
                 "name": "Power",
                 "type": "Enhancement",
                 "value": "1"
@@ -1763,7 +1758,8 @@
         "name": "Arcane Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "df8f53b1188b02228e8439d6a8b158f103d0a6c7e91fa7398c05ad72ea1fd7fc"
     },
     {
         "affixes": [],
@@ -1907,23 +1903,13 @@
         "affix_carrier_source": "numeric:d2df1603aea8e7baffcedfbb2136fc8171253401f68253fd82b172c438636b9e"
     },
     {
-        "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vitality +20 (only from chain end reward)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Arkat's Cord (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0670e0e10f753e0db8e6e47c802a115ab2fb1df7bf035077e12aa6c8589b2b56"
+        "url_source": "wiki_receipt_path:0670e0e10f753e0db8e6e47c802a115ab2fb1df7bf035077e12aa6c8589b2b56",
+        "literal_wiki_source": "502d716bde10c559e995c9384af01365aca1039a6ffc20254ceb0335d5ee5a66"
     },
     {
         "affixes": [],
@@ -2905,25 +2891,15 @@
         "armor_effect_source": "9d32fcce0f07d2002824fee13066db31ed612f025ac8b765b31a48cd6822a666"
     },
     {
-        "affixes": [
-            {
-                "name": "Finesse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "True Chaos",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Axe of the Unseen Blow",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b600cdddf2d16f3eb931caea9786757c11073abd4e9bdc572dd47a29a5a73fea",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:first:65933f635dec4a75c10e25d3afcd633630934600279cc21bd145fcbeeddef2c3"
+        "affix_carrier_source": "partial:item:first:65933f635dec4a75c10e25d3afcd633630934600279cc21bd145fcbeeddef2c3",
+        "literal_wiki_source": "78d2c15402bd71b634bda8eb20effad5defc79c21a1bb87dfb64be732634f05c"
     },
     {
         "affixes": [],
@@ -25095,11 +25071,6 @@
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Fanged Gloves",
@@ -25107,7 +25078,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:37e6e8b0c55a7d08f9f730e37367dc7ce56dbcd4add55557e7d863c599875782",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "literal_wiki_source": "acf320af5593dfa1251dff128a1b668863f290450558f8c579b73cde8504a145"
     },
     {
         "affixes": [],
@@ -27964,17 +27936,12 @@
         "affix_carrier_source": "numeric:01d3a02ab34329673d93a2ebb507dad315720a7fc2af998dec21620ed65b28b7"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Garzad's Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7c86fb11e07104b10b9336b1079faa32e47ba81d81b24e0bd79e41f594c124a8"
+        "url_source": "wiki_receipt_path:7c86fb11e07104b10b9336b1079faa32e47ba81d81b24e0bd79e41f594c124a8",
+        "literal_wiki_source": "4f72f468c3e3d5f3ce84f131374b469532c5d9cf44baf67d2636923dae946d3b"
     },
     {
         "affixes": [],
@@ -29149,18 +29116,14 @@
                 "name": "Titan's Grip clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Gloves of Titan's Grip",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "literal_wiki_source": "722f92f213f57ca97b26cf02564d945e24dc9c7493b177439d240514d8a851be"
     },
     {
         "affixes": [],
@@ -34099,11 +34062,6 @@
                 "value": "10"
             },
             {
-                "name": "Magnetism +108 (only from chest)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -34114,7 +34072,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:68e1e574df89988a763d5292bc030dd72771d07970dfa01f6d6f63fb9e2399c5"
+        "url_source": "wiki_receipt_path:68e1e574df89988a763d5292bc030dd72771d07970dfa01f6d6f63fb9e2399c5",
+        "literal_wiki_source": "575800d434eb4595ed6e4ee41f5cb059a4f4d0ad95eeeb7847a275b335513b84"
     },
     {
         "affixes": [
@@ -38661,11 +38620,6 @@
                 "name": "Ice Intensity",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "319"
             }
         ],
         "name": "Legendary Cavernous Chill",
@@ -38674,7 +38628,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "waist_prefix_source": "d1bcc8b9a6f34cfaa25d879b7631c7de12e76dc79197c655fe40bf12558b275a"
+        "waist_prefix_source": "d1bcc8b9a6f34cfaa25d879b7631c7de12e76dc79197c655fe40bf12558b275a",
+        "literal_wiki_source": "9ae804fb56a31b5cdcf744a68a6ef0efe70541b6a94cd8fa0822f30e74aa9482"
     },
     {
         "affixes": [],

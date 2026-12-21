@@ -12,8 +12,9 @@ RECEIPTS = SHARD / "literal_item_grants.json"
 DIRECT_DR = "direct_item_damage_reduction"
 DIRECT_PASSIVE = "direct_item_passive_values"
 DIRECT_ACTIVATION = "direct_item_manual_activations"
+DIRECT_FLAGS = "direct_item_literal_flags"
 CARRIERS = frozenset(("activated_prefix_rows", "armor_effect_prefixes", "item_occurrence_prefixes",
-                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR, DIRECT_PASSIVE, DIRECT_ACTIVATION))
+                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR, DIRECT_PASSIVE, DIRECT_ACTIVATION, DIRECT_FLAGS))
 TYPES = {"Insightful": "Insight", "Quality": "Quality", "Exceptional": "Exceptional"}
 TYPED = re.compile(r"(Insightful|Quality|Exceptional) (.+) \+([1-9][0-9]*)")
 # The item-page enchantment tooltip and clicky category separately identify each
@@ -57,6 +58,14 @@ _DIRECT_PASSIVE_FIELDS = {
         'Competence Elemental Resistance - 5: This item provides a +5 Competence bonus to your Acid, Cold, Fire, and Electrical resistances.', {'name': 'Elemental Resistance', 'type': 'Competence', 'value': '5'}),
     "Daggertooth's Belt (level 12)": (641402, 1, 'Constitution +4',
         'This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution.', {'name': 'Constitution', 'type': 'Enhancement', 'value': '4'}),
+    'Fanged Gloves': (630728, 1, 'Strength +6',
+        ' Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength.', {'name': 'Strength', 'type': 'Enhancement', 'value': '6'}),
+    'Arcane Goggles': (628287, 0, 'Concentration +3',
+        'Passive: +3 Competence bonus to the Concentration skill.', {'name': 'Concentration', 'type': 'Competence', 'value': '3'}),
+    "Gloves of Titan's Grip": (631143, 1, 'Strength +6',
+        'This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength.', {'name': 'Strength', 'type': 'Enhancement', 'value': '6'}),
+    'Legendary Cavernous Chill': (707457, 2, 'Wizardry +319',
+        '+319 Enhancement bonus to spell points.', {'name': 'Wizardry', 'type': 'Enhancement', 'value': '319'}),
 }
 
 
@@ -138,6 +147,12 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_FLAGS:
+            tip = observed["tooltips"].get(str(pos))
+            if (o["kind"] != "presence" or [pos, raw] not in observed["positions"]
+                    or not isinstance(tip, str) or not tip or o.get("tooltip") != tip
+                    or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                raise ValueError(f"{name}: changed direct literal flag source or qualifier")
         elif t == DIRECT_ACTIVATION:
             # Preserve the manual presence flag; never infer a passive grant.
             label = 'Greater Spark - 3 Charges (Recharged/Day: 3)'
