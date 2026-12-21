@@ -1,0 +1,285 @@
+{
+  "records": {
+    "Cloak of the Mimic (level 12)": {
+      "revision": 648988,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_12)",
+      "ml": 12,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 5/Lawful"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 5/Lawful: Reduces  physical damage by 5, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "44742c2a7c0c6ab9adaac25b900d00db61d2382e",
+        "file": "cloak-of-the-mimic-lawful-12-16.jsonl",
+        "line": 1
+      }
+    },
+    "Cloak of the Mimic (level 16)": {
+      "revision": 648978,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_16)",
+      "ml": 16,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 10/Lawful"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 10/Lawful: Reduces  physical damage by 10, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "44742c2a7c0c6ab9adaac25b900d00db61d2382e",
+        "file": "cloak-of-the-mimic-lawful-12-16.jsonl",
+        "line": 2
+      }
+    },
+    "Cloak of the Mimic (level 20)": {
+      "revision": 648996,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_20)",
+      "ml": 20,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 10/Lawful"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 10/Lawful: Reduces  physical damage by 10, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "039b5483f0ad4f8b06d330557d7f79cc304e11b2",
+        "file": "cloak-of-the-mimic-lawful-20-24.jsonl",
+        "line": 1
+      }
+    },
+    "Cloak of the Mimic (level 24)": {
+      "revision": 648977,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_24)",
+      "ml": 24,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 15/Lawful"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 15/Lawful: Reduces  physical damage by 15, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "039b5483f0ad4f8b06d330557d7f79cc304e11b2",
+        "file": "cloak-of-the-mimic-lawful-20-24.jsonl",
+        "line": 2
+      }
+    },
+    "Cloak of the Mimic (level 28)": {
+      "revision": 648982,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_28)",
+      "ml": 28,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 15/Lawful"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 15/Lawful: Reduces  physical damage by 15, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "4e4ac0ae59b8adb5773c565051ab396803a11201",
+        "file": "cloak-of-the-mimic-lawful-28-4.jsonl",
+        "line": 1
+      }
+    },
+    "Cloak of the Mimic (level 4)": {
+      "revision": 648994,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_4)",
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        "DR 5/Lawful"
+      ],
+      "tooltips": {
+        "3": "Damage Reduction 5/Lawful: Reduces  physical damage by 5, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "4e4ac0ae59b8adb5773c565051ab396803a11201",
+        "file": "cloak-of-the-mimic-lawful-28-4.jsonl",
+        "line": 2
+      }
+    },
+    "Cloak of the Mimic (level 8)": {
+      "revision": 648981,
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_8)",
+      "ml": 8,
+      "slot": "Cloak",
+      "type": "Back items",
+      "lines": [
+        null,
+        null,
+        null,
+        "DR 5/Lawful"
+      ],
+      "tooltips": {
+        "3": "Damage Reduction 5/Lawful: Reduces  physical damage by 5, except from Lawful attacks."
+      },
+      "evidence": {
+        "commit": "503bc042c768778863e407cd96765307bb23e3f0",
+        "file": "cloak-of-the-mimic-8-and-epic-lions-mane.jsonl",
+        "line": 1
+      }
+    },
+    "Adamantine Bracers": {
+      "revision": 705984,
+      "url": "/page/Item:Adamantine_Bracers",
+      "ml": 29,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "lines": [
+        null,
+        null,
+        "DR 30/Adamantine"
+      ],
+      "tooltips": {
+        "2": "Damage Reduction 30/Adamantine: Reduces  physical damage by 30, except from Adamantine attacks."
+      },
+      "evidence": {
+        "commit": "b0faeb97b10d95d6a44380d4e5e640fb66fe33ed",
+        "file": "adamantine-bracers-epic-golden-greaves-dr.jsonl",
+        "line": 1
+      }
+    },
+    "Epic Golden Greaves": {
+      "revision": 630145,
+      "url": "/page/Item:Epic_Golden_Greaves",
+      "ml": 20,
+      "slot": "Boots",
+      "type": "Feet items",
+      "lines": [
+        null,
+        null,
+        null,
+        "DR 15/-"
+      ],
+      "tooltips": {
+        "3": "Damage Reduction 15/-: Reduces all physical damage by 15."
+      },
+      "evidence": {
+        "commit": "b0faeb97b10d95d6a44380d4e5e640fb66fe33ed",
+        "file": "adamantine-bracers-epic-golden-greaves-dr.jsonl",
+        "line": 2
+      }
+    },
+    "Golden Greaves": {
+      "revision": 631196,
+      "url": "/page/Item:Golden_Greaves",
+      "ml": 11,
+      "slot": "Boots",
+      "type": "Feet items",
+      "lines": [
+        null,
+        null,
+        null,
+        "DR 15/-"
+      ],
+      "tooltips": {
+        "3": "Damage Reduction 15/-: Reduces all physical damage by 15."
+      },
+      "evidence": {
+        "commit": "cd6810a462a477971533d11cbec0f958c501f338",
+        "file": "golden-greaves-heroic-legendary-dr.jsonl",
+        "line": 1
+      }
+    },
+    "Legendary Golden Greaves": {
+      "revision": 632353,
+      "url": "/page/Item:Legendary_Golden_Greaves",
+      "ml": 30,
+      "slot": "Boots",
+      "type": "Feet items",
+      "lines": [
+        null,
+        null,
+        null,
+        "DR 15/-"
+      ],
+      "tooltips": {
+        "3": "Damage Reduction 15/-: Reduces all physical damage by 15."
+      },
+      "evidence": {
+        "commit": "cd6810a462a477971533d11cbec0f958c501f338",
+        "file": "golden-greaves-heroic-legendary-dr.jsonl",
+        "line": 2
+      }
+    },
+    "Legendary Tourney Armor": {
+      "revision": 633096,
+      "url": "/page/Item:Legendary_Tourney_Armor",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Light armor",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 30/Adamantine"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 30/Adamantine: Reduces  physical damage by 30, except from Adamantine attacks."
+      },
+      "evidence": {
+        "commit": "63b5c73a9a0c6f38adbcb800d8bb23e47159b796",
+        "file": "tourney-armor-perfected-demon-consort-dr.jsonl",
+        "line": 1
+      }
+    },
+    "Perfected Bracers of the Demon's Consort": {
+      "revision": 633915,
+      "url": "/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "DR 50/Evil"
+      ],
+      "tooltips": {
+        "6": "Damage Reduction 50/Evil: Reduces  physical damage by 50, except from Evil attacks."
+      },
+      "evidence": {
+        "commit": "63b5c73a9a0c6f38adbcb800d8bb23e47159b796",
+        "file": "tourney-armor-perfected-demon-consort-dr.jsonl",
+        "line": 2
+      }
+    }
+  }
+}

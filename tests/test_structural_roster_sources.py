@@ -6002,11 +6002,13 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
     metadata = HM.load()["records"]
     selected = {item["name"]: item for item in raw if "literal_wiki_source" in item}
-    assert len(selected) == len(records) == 124
     assert selected.keys() == records.keys()
-    assert sum(len(r["occurrences"]) for r in records.values()) == 129
+    prior = {name: proof for name, proof in records.items()
+             if all(o["table"] != source.DIRECT_DR for o in proof["occurrences"])}
+    assert len(prior) == 124
+    assert sum(len(r["occurrences"]) for r in prior.values()) == 129
     types = {}
-    for name, proof in records.items():
+    for name, proof in prior.items():
         item = selected[name]
         restored = source.restore(item, metadata[name])
         assert "literal_wiki_source" not in restored
@@ -6043,6 +6045,48 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
         source.literal_grant("DR 5/Good or Lawful", "damage_reduction")
     with TestCase().assertRaisesRegex(ValueError, "one reviewed qualifier"):
         source.literal_grant("Deathblock", "damage_reduction")
+
+
+def test_direct_damage_reduction_preserves_exact_variant_and_tooltip():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    expected = {
+        "Adamantine Bracers": (705984, 29, "DR 30/Adamantine"),
+        "Golden Greaves": (631196, 11, "DR 15/-"),
+        "Epic Golden Greaves": (630145, 20, "DR 15/-"),
+        "Legendary Golden Greaves": (632353, 30, "DR 15/-"),
+        "Legendary Tourney Armor": (633096, 30, "DR 30/Adamantine"),
+        "Perfected Bracers of the Demon's Consort": (633915, 30, "DR 50/Evil"),
+        **{f"Cloak of the Mimic (level {level})": (revision, level, f"DR {value}/Lawful")
+           for level, revision, value in ((4, 648994, 5), (8, 648981, 5), (12, 648988, 5),
+                                          (16, 648978, 10), (20, 648996, 10),
+                                          (24, 648977, 15), (28, 648982, 15))},
+    }
+    records = source._rows(source.RECEIPTS)
+    lines = source._rows(source.SHARD / (source.DIRECT_DR + ".json"))
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_bytes())}
+    metadata = HM.load()["records"]
+    assert lines.keys() == expected.keys()
+    assert {n for n, p in records.items()
+            if any(o["table"] == source.DIRECT_DR for o in p["occurrences"])} == expected.keys()
+    for name, (rev, ml, printed) in expected.items():
+        item, meta, proof = raw[name], metadata[name], records[name]
+        (occurrence,) = proof["occurrences"]
+        assert (proof["revision"], proof["ml"], occurrence["printed"]) == (rev, ml, printed)
+        restored = source.restore(item, meta)
+        position = occurrence["raw"]
+        grant = source.literal_grant(printed, "damage_reduction")
+        assert restored["affixes"][position] == grant
+        assert restored["affixes"].count(grant) == 1
+        assert restored["affixes"][:position] + restored["affixes"][position+1:] == item["affixes"]
+        wrong = deepcopy(proof)
+        wrong["occurrences"][0]["tooltip"] = "Unverified tooltip"
+        with TestCase().assertRaisesRegex(ValueError, "exact damage reduction tooltip"):
+            source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
+        with TestCase().assertRaisesRegex(ValueError, "mismatched literal source identity"):
+            source.restore(item, dict(meta, revid=rev+1))
 
 
 def test_jerky_manual_clickies_bind_exact_item_tooltips_and_keep_other_hosts():
