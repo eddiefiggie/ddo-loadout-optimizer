@@ -253,7 +253,9 @@ jobs:
 
   deploy:
     needs: verify
-    if: github.ref == 'refs/heads/main'
+    # The source-only lane intentionally skips upstream Python jobs. Use the
+    # aggregate's explicit result, not the implicit transitive success() check.
+    if: ${{ !cancelled() && needs.verify.result == 'success' && github.ref == 'refs/heads/main' }}
     permissions:
       contents: read
       pages: write
