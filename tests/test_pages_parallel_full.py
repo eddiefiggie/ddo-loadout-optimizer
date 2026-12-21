@@ -1,4 +1,4 @@
-"""Guard the full Pages rebuild separately from any future PR-artifact promotion."""
+"""Guard the full Pages fallback, exact CI reuse, and the privileged deploy."""
 import subprocess
 from pathlib import Path
 
@@ -14,15 +14,16 @@ def test_pages_requires_each_successful_gate_before_privileged_deploy():
     assert verify.count(run_marker) == 1
     cmd = verify.split(run_marker, 1)[1].strip()
     full = dict.fromkeys(["PREPARE", "JAVASCRIPT", "SHARD", "AUDIT"], "success")
-    full["SCOPE"] = "full"
-    source_only = dict(full, SCOPE="source-only", SHARD="skipped", AUDIT="skipped")
-    allowed = (full, source_only)
-    # The bootstrap still requires every broad check. Only the separately
-    # verified source-only scope may deliberately skip the Python matrix and audit.
+    full.update(SCOPE="full", PYTHON_GATE="full")
+    source_only = dict(full, SCOPE="source-only", PYTHON_GATE="sealed", SHARD="skipped", AUDIT="skipped")
+    reused = dict(full, PYTHON_GATE="reused", SHARD="skipped", AUDIT="skipped")
+    allowed = (full, source_only, reused)
+    # Full fallback cannot skip tests. The aggregate accepts skipped Python
+    # jobs only after the exact receipt or independent sealed-source gate.
     for good in allowed:
         assert subprocess.run(["bash", "-c", cmd], env=good).returncode == 0
         for key in good:
-            for state in ("success", "skipped", "failure", "cancelled", "", "full", "source-only", "docs"):
+            for state in ("success", "skipped", "failure", "cancelled", "", "full", "source-only", "docs", "reused", "sealed"):
                 candidate = {**good, key: state}
                 passed = subprocess.run(["bash", "-c", cmd], env=candidate).returncode == 0
                 assert passed == (candidate in allowed), candidate
@@ -45,13 +46,38 @@ def test_pages_checks_exact_dataset_and_reuses_audited_shard_contract():
     def sections(workflow):
         return workflow.split("  shard:\n")[1].split("  verify:\n")[0]
     expected = sections(CI).replace("github.event.pull_request.head.sha || github.sha", "github.sha")
+    expected = expected.replace("needs.prepare.outputs.scope == 'full'",
+                                "needs.prepare.outputs.python_gate == 'full'")
     assert sections(PAGES) == expected
-    # Both the shard and the receipt audit must keep their full-scope guard.
-    assert expected.count("    if: needs.prepare.outputs.scope == 'full'\n") == 2
+    # Only the routing guard changes; both fallback jobs retain their checks.
+    assert expected.count("    if: needs.prepare.outputs.python_gate == 'full'\n") == 2
     assert PAGES.count("sha256sum --check --strict") == 3
     assert "for t in tests/*.test.js;" in PAGES and "node \"$t\" || exit 1" in PAGES
     assert PAGES.count("pages-${{ github.run_id }}-${{ github.run_attempt }}") == 2
     assert "path: web\n" in PAGES and "cancel-in-progress: false" in PAGES
+
+
+def test_pages_python_routing_defaults_to_full_without_verified_receipt():
+    import tempfile
+    prepare = PAGES.split("        id: python_gate\n")[1].split(
+        "      - name: Verify exact Wiki bindings")[0]
+    script = prepare.split("        run: |\n", 1)[1]
+    with tempfile.TemporaryDirectory() as root:
+        for scope, event, validator, want in (
+            ("full", "push", "return 1", "full"),
+            ("full", "push", "echo 41", "reused"),
+            ("full", "workflow_dispatch", "exit 19", "full"),
+            ("source-only", "push", "exit 20", "sealed"),
+        ):
+            output, summary = Path(root) / "output", Path(root) / "summary"
+            output.write_text("")
+            summary.write_text("")
+            env = {"SCOPE": scope, "GITHUB_EVENT_NAME": event,
+                   "GITHUB_OUTPUT": str(output), "GITHUB_STEP_SUMMARY": str(summary)}
+            subprocess.run(["bash", "-c", f"python3() {{ {validator}; }}\n" + script],
+                           env=env, check=True)
+            assert output.read_text() == f"gate={want}\n"
+            assert ("CI run 41" in summary.read_text()) == (want == "reused")
 
 
 def test_pages_tar_must_match_site_bytes_paths_and_multiplicity():
