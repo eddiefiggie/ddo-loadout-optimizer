@@ -1,0 +1,131 @@
+{
+  "still_raw": 959,
+  "known_source_occurrences": 642,
+  "known_source_names": 556,
+  "needs_fresh_source": 317,
+  "leading_retained_groups": [
+    [
+      "False Life",
+      32
+    ],
+    [
+      "Action Boost Charges",
+      17
+    ],
+    [
+      "DR",
+      16
+    ],
+    [
+      "Deception",
+      15
+    ],
+    [
+      "Ki",
+      14
+    ],
+    [
+      "Arcane Casting Dexterity",
+      14
+    ],
+    [
+      "Arcane Augmentation",
+      11
+    ],
+    [
+      "Dazing",
+      11
+    ],
+    [
+      "Tendon Slice",
+      10
+    ],
+    [
+      "Spell Absorption clicky",
+      10
+    ],
+    [
+      "Armor Class",
+      10
+    ],
+    [
+      "Smite Evil Charges",
+      10
+    ],
+    [
+      "Spearblock",
+      9
+    ],
+    [
+      "Negative Energy Absorption",
+      9
+    ],
+    [
+      "Dragon's Edge",
+      9
+    ],
+    [
+      "Bloodrage",
+      7
+    ],
+    [
+      "Protection from Evil",
+      7
+    ],
+    [
+      "Seeker",
+      7
+    ]
+  ],
+  "leading_fresh_groups": [
+    [
+      "Negative Energy Absorption clicky",
+      9
+    ],
+    [
+      "None",
+      9
+    ],
+    [
+      "See: Eveningstar Challenge Pack",
+      9
+    ],
+    [
+      "Axeblock",
+      8
+    ],
+    [
+      "False Life",
+      7
+    ],
+    [
+      "Spearblock",
+      7
+    ],
+    [
+      "Treasure of Crystal Cove Hat Upgrades",
+      7
+    ],
+    [
+      "Sundering",
+      6
+    ],
+    [
+      "Armor Mastery",
+      6
+    ],
+    [
+      "Tendon Slice",
+      5
+    ],
+    [
+      "Starter",
+      5
+    ],
+    [
+      "Power",
+      5
+    ]
+  ],
+  "scope": "projected residual fixed effects after currently verified 30+31+30+129 have all shipped. Retained locations are not yet exact field matches; no migration count."
+}

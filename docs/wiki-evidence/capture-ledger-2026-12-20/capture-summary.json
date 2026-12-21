@@ -1,0 +1,32 @@
+{
+  "evidence_item_names": 1379,
+  "source_packets": 1931,
+  "literal_fields": 129,
+  "total_retained_lines": 7770,
+  "held_source_packets": 105,
+  "source_tables": {
+    "activated_prefix_rows": 105,
+    "armor_effect_prefixes": 670,
+    "item_occurrence_prefixes": 221,
+    "ordered_numeric_category_rows": 213,
+    "passive_item_prefix_rows": 722
+  },
+  "scope": "Snapshot of retained Wiki source lines with exact item/revision identity; not a new live migration count",
+  "files": {
+    "captured": {
+      "rows": 1931,
+      "bytes": 2070700,
+      "sha256": "5197a07fc21ae01ca46f80bde31fdd9b1db9a4b37895a358d28aae56a589d16b"
+    },
+    "bound_effects": {
+      "rows": 129,
+      "bytes": 72194,
+      "sha256": "56e4596629837f6916ffa5301d7046a0bb1c19bbb30fc6a8ada1fb47cdb01bb5"
+    },
+    "held": {
+      "rows": 105,
+      "bytes": 15861,
+      "sha256": "1ad875f7c150e8a2efc2c07cd0dca824bde84e566f8f6040c946f92182f112c9"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# DDO Wiki field capture snapshot — December 20, 2026 PT
+
+This evidence-only branch is not a release and does not change the optimizer, build stamp, workflows, gameplay scoring, or live catalog. Keeping source capture separate lets the next items be recorded while the deployed build is still being verified.
+
+- **129 exact source fields** across 124 item identities in `bound-129-fields.jsonl`: item title, minimum level, slot/type, item revision, retained source line, UTF-8 digest and exact occurrence positions. The retained line and the migration receipt's source line were compared as UTF-8 bytes. On manual abilities, separately observed tooltip fields are listed separately; no type, activation, or number is extrapolated. This matches the source field, not the entire HTML page.
+- **7,770 retained text lines** across 1,931 source packets for 1,379 matching item/revision identities were indexed from the five named sources in `capture-summary.json`. This is re-indexed evidence, not 1,379 newly migrated items. Another 105 source packets did not pass exact identity checks and were excluded.
+- **642 of the projected 959 remaining fixed effects** have a same-item, same-revision retained source location after the queued 30 + 31 + 30 + optional 129 have all shipped; 317 have no matching packet in this index. No effect is marked migrated simply because a line exists for its item.
+- **21 literal-field leads** are separated in `literal-field-match-leads.jsonl`. They still need field, context and owner review before they qualify. In particular, a label that matches a raw value but contradicts a more specific tooltip is not approval to migrate it. The other 621 same-revision leads did not pass this strict literal screen.
+
+The optional 129-effect candidate and its predecessor each produced an identical full 9,232-record catalog (SHA-256 `81ca61a8fe06fe9818779ce91cd9b0223b486a6fb9ef513ee5f27e31591d99cc`). This snapshot is distinct from the production counter. No new browser requests were necessary for bulk indexing.
