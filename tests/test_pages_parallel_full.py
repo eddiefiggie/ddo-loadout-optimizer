@@ -26,7 +26,15 @@ def test_pages_requires_each_successful_gate_before_privileged_deploy():
                 candidate = {**good, key: state}
                 passed = subprocess.run(["bash", "-c", cmd], env=candidate).returncode == 0
                 assert passed == (candidate in allowed), candidate
-    assert "needs: verify" in deploy and "github.ref == 'refs/heads/main'" in deploy
+    # An explicit status function suppresses the default transitive success()
+    # guard, which otherwise skips deployment after the allowed Python skips.
+    # Explicitly require the aggregate to pass; never publish on cancellation,
+    # aggregate failure/skip, or an untrusted ref.
+    assert "needs: verify" in deploy
+    deploy_conditions = [ln.strip() for ln in deploy.splitlines() if ln.startswith("    if: ")]
+    assert deploy_conditions == [
+        "if: ${{ !cancelled() && needs.verify.result == 'success' && github.ref == 'refs/heads/main' }}"
+    ]
     assert "pages: write" not in PAGES.split("  deploy:\n")[0]
     assert "id-token: write" not in PAGES.split("  deploy:\n")[0]
     assert deploy.index("--published-app") < deploy.index("actions/deploy-pages@")
