@@ -3554,17 +3554,18 @@ def restore_item_occurrences(item, receipt, row):
         rev, ml, shield, enhancement, bashing, armor, owner = fallen_age_buckler
         proof = dict(position=4, bonus_type="Legendary", value_percent=5,
                      target="Maximum Hit Points")
+        rough_hide = dict(position=3, bonus_type="Primal", value=armor, target="natural armor")
         if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
                 ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Bucklers")
                 or item["affix_carrier_source"] != owner or row["shield_bonus"] != shield
-                or tail != [dict(name="Armor Class", type="Primal Natural", value=str(armor))]
-                or row["positions"] != [[4, 2, 1]] or row.get("conditioning_receipt") != proof
+                or tail or row["positions"] != [[3, 2, 0], [4, 3, 1]]
+                or row.get("conditioning_receipt") != proof or row.get("rough_hide_receipt") != rough_hide
                 or row["prefix"] != [f"+{enhancement} Enhancement Bonus", f"Shield Bashing +{bashing}%",
                                      "Shield Spikes", f"Rough Hide +{armor}", "Legendary Conditioning +5%"]
                 or grants != [["Enhancement Bonus (Armor)", "Enhancement", enhancement],
                               ["Shield Spikes", "Bool", 1]]):
-            raise ValueError(f"{name}: changed Fallen Age Buckler Conditioning scope or occurrence ownership")
-        grants = [*grants, ["False Life (%)", "Legendary", 5]]
+            raise ValueError(f"{name}: changed Fallen Age Buckler Rough Hide or Conditioning scope or occurrence ownership")
+        grants = [*grants, ["Armor Class", "Primal Natural", armor], ["False Life (%)", "Legendary", 5]]
     fallen_age_large_shield = {
         "Large Shield of the Fallen Age": (631716, 13, 15, 5, 11, 27, 23,
             "partial:category:item:passive:62ac5bbf54921d37c161b3576056d585f31d3d22878a9a45955611095797f3f2"),
@@ -3752,6 +3753,226 @@ def restore_item_occurrences(item, receipt, row):
             raise ValueError(f"{name}: changed Shadow Striker scope or occurrence ownership")
         # Preserve the existing presence flag and its downstream component expansion.
         grants = [*grants, ["Shadow Striker", "Bool", 1]]
+    if name in ("Direbear Belt", "Legendary Direbear Belt"):
+        legendary = name.startswith("Legendary ")
+        rev, ml, value, natural, shelter = ((632114, 29, 5, 13, 17) if legendary else
+                                              (629534, 5, 3, 4, 5))
+        evidence = dict(position=1, target="wearer's natural armor", wiki_bonus_type="Primal", value=value)
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Belt", "Waist items")
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or row["prefix"] != [f"Insightful Sheltering +{shelter}", f"Rough Hide +{value}",
+                                     f"Natural Armor +{natural}", "Roar"]
+                or row["positions"] != [[0, 0, 0], [1, 1, 1], [2, 2, 2]]
+                or row.get("rough_hide_receipt") != evidence
+                or grants != [["Sheltering", "Insight", shelter], ["Armor Class", "Natural", natural], ["Roar", "Bool", 1]]
+                or tail != [{"name": "Roar", "type": "Bool", "value": 1}]):
+            raise ValueError(f"{name}: changed Rough Hide source or occurrence order")
+        # The rendered Rough Hide tooltip explicitly says Primal to natural armor.
+        # Primal Natural is the existing AC bucket; the separate Natural grant remains.
+        grants = [grants[0], ["Armor Class", "Primal Natural", value], *grants[1:]]
+    single_rough_hide = {
+        "Legendary Thorn Boots": (633078, 29, "Boots", "Feet items", 2, 5,
+            "partial:item:passive:b7c53a30e854c354204e8ee7c8ae73ff4590c307b52ac8544e0b3a7580c91202",
+            ["Bloody Thorns", "Wisdom +13", "Rough Hide +5", "Natural Armor +13"],
+            [["Wisdom", "Enhancement", 13], ["Armor Class", "Natural", 13]]),
+        # The live enchantment list excludes the separately displayed Rune Arm Imbue;
+        # the existing ordered-numeric carrier still uses its own signed coordinate axis.
+        "Corruption of Nature (level 15)": (664489, 15, "Offhand", "Rune Arms", 4, 3,
+            "partial:lines:32414ba3f0e18469117df94acbbd2468f24007e8d36b2986414dd504ddf01820",
+            ["Maximum Charge Tier: IV", "Acid Shot", "Corrosion +78", "Potency +52", "Rough Hide +3"],
+            [["Acid Spell Power", "Equipment", 78], ["Potency", "Equipment", 52]]),
+        "Corruption of Nature (level 16)": (664490, 16, "Offhand", "Rune Arms", 4, 3,
+            "partial:lines:b7db6288789e53720569c90dc2aee5a3da39c474ba9a4b447b195d9101e370c7",
+            ["Maximum Charge Tier: IV", "Acid Shot", "Corrosion +84", "Potency +56", "Rough Hide +3"],
+            [["Acid Spell Power", "Equipment", 84], ["Potency", "Equipment", 56]]),
+        "Corruption of Nature (level 17)": (664491, 17, "Offhand", "Rune Arms", 4, 4,
+            "partial:lines:7c032f4d450412a79bd6a5ca87274f9086f6dc2e1382b85324aff55d640394de",
+            ["Maximum Charge Tier: IV", "Acid Shot", "Corrosion +84", "Potency +56", "Rough Hide +4"],
+            [["Acid Spell Power", "Equipment", 84], ["Potency", "Equipment", 56]]),
+        "Corruption of Nature (level 22)": (664488, 22, "Offhand", "Rune Arms", 4, 4,
+            "partial:lines:bae0d851e00f5b1c9c0d63482b8916063b75f2d0afe238fb51827bc646c9a1e8",
+            ["Maximum Charge Tier: V", "Acid Shot", "Corrosion +102", "Potency +68", "Rough Hide +4", "Insightful Intelligence +3"],
+            [["Acid Spell Power", "Equipment", 102], ["Potency", "Equipment", 68], ["Intelligence", "Insight", 3]]),
+        "Corruption of Nature (level 23)": (664492, 23, "Offhand", "Rune Arms", 4, 5,
+            "partial:lines:21d37b7e6f4859fc2f7e3587c4ce5cede3d100772fb4ff91d3a521399d4b6d78",
+            ["Maximum Charge Tier: V", "Acid Shot", "Corrosion +108", "Potency +72", "Rough Hide +5", "Insightful Intelligence +3"],
+            [["Acid Spell Power", "Equipment", 108], ["Potency", "Equipment", 72], ["Intelligence", "Insight", 3]]),
+        "Corruption of Nature (level 24)": (629170, 24, "Offhand", "Rune Arms", 4, 6,
+            "partial:lines:2d4bc5a77fe5f2d8f79573ab8fb6fbbb899e3c0396b3d8ba594b827585c5cfbd",
+            ["Maximum Charge Tier: V", "Acid Shot", "Corrosion +114", "Potency +76", "Rough Hide +6", "Insightful Intelligence +3"],
+            [["Acid Spell Power", "Equipment", 114], ["Potency", "Equipment", 76], ["Intelligence", "Insight", 3]]),
+    }.get(name)
+    if single_rough_hide:
+        rev, ml, slot, kind, pos, armor, owner, prefix, prior_grants = single_rough_hide
+        proof = dict(position=pos, bonus_type="Primal", value=armor, target="natural armor")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, slot, kind)
+                or item["affix_carrier_source"] != owner or tail or grants != prior_grants
+                or row["prefix"] != prefix or row["positions"] != [[pos, len(prior_grants), 0]]
+                or row.get("rough_hide_receipt") != proof):
+            raise ValueError(f"{name}: changed Rough Hide scope or occurrence ownership")
+        grants = [*grants, ["Armor Class", "Primal Natural", armor]]
+    manacles = {
+        "Manacles of Ceaseless Toil (level 12)": (649530, 12, 4, 4,
+            "partial:item:activated:cabad0612e5d90dd9e4a3cb1a1d112fdb014a777abad8337ae4bee25644731c6"),
+        "Manacles of Ceaseless Toil (level 13)": (649537, 13, 5, 4,
+            "partial:item:activated:67aa3477da74e938209f0e5492e5ae4b63a05336c9f4fdccb98af142f2051197"),
+        "Manacles of Ceaseless Toil (level 14)": (649540, 14, 5, 5,
+            "partial:item:activated:1d6c19a66b0fcafe3c9f84322f40e70e14f78084d1241a0500e3315aba97beae"),
+        "Manacles of Ceaseless Toil (level 23)": (649544, 23, 7, 7,
+            "partial:item:activated:2a42fc4392661639ccddbf712c3cd8c27d4eb8c6006c3bb7d44f62a6cd57c667"),
+        "Manacles of Ceaseless Toil (level 24)": (649539, 24, 8, 8,
+            "partial:item:activated:65c80405af4217427e4cc77ed0864b74502b340d839deeaa820dffc7f22ba7ff"),
+        'Manacles of Ceaseless Toil (level 25)': (649547, 25, 8, 8,
+            'partial:item:activated:bf3bdff5c5fb49ea7ad2a972f9a607d0ec009307ec774ded2595b21c1f97aeec'),
+    }.get(name)
+    if manacles:
+        rev, ml, strength, constitution, owner = manacles
+        proof = dict(position=0, spell="Remove Exhaustion", charges=3, caster_level=3, charges_per_day=3)
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Bracers", "Wrist items")
+                or item["affix_carrier_source"] != owner or tail or row["positions"] != [[0, 2, 0]]
+                or row.get("clicky_receipt") != proof
+                or row["prefix"] != ["Remove Exhaustion — 3 Charges", f"Strength +{strength}", f"Constitution +{constitution}"]
+                or grants != [["Strength", "Enhancement", strength], ["Constitution", "Enhancement", constitution]]):
+            raise ValueError(f"{name}: changed Remove Exhaustion scope or occurrence ownership")
+        grants = [*grants, ["Remove Exhaustion clicky", "Bool", 1]]
+    blooming = {
+        "Blooming Gauntlets": (689433, 5, 3, 2, 50, 12,
+            "partial:lines:a705f7ec6b75063055cd96163a3b05da54301b1c405c9339846d534dc206e3b5"),
+        "Epic Blooming Gauntlets": (689444, 27, 7, 4, 195, 41,
+            "partial:lines:79ac1caa4c59457d631565d211661ef12e0b169af92519f95c0183738a41fc31"),
+    }.get(name)
+    if blooming:
+        revision, ml, conj, pen, amount, hp, owner = blooming
+        proof = dict(position=2, target="Incapacitation range", bonus_type="Enhancement", value=amount)
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), revision, ml, "Gloves", "Hand items")
+                or item["affix_carrier_source"] != owner or tail or row["positions"] != [[2, 3, 0]]
+                or row["prefix"] != [f"Conjuration Focus +{conj}", f"Insightful Spell Penetration +{pen}",
+                                     f"Undying +{amount}", f"Profane Lifeforce +{hp}"]
+                or grants != [["Conjuration Focus", "Equipment", conj], ["Spell Penetration", "Insight", pen],
+                              ["False Life", "Profane", hp]]
+                or row.get("undying_receipt") != proof):
+            raise ValueError(f"{name}: changed Undying scope or occurrence ownership")
+        # Keep the established display alias and distinct Profane HP.
+        grants = [*grants, ["Undying", "Enhancement", amount]]
+    bodysnatcher = {
+        "Bodysnatcher's Bracers": (685041, 8, 1, 65,
+            "partial:item:passive:50f54ef80ea79a7c50c432710b11e5c59a25043a6026d0ca7319795d9b667fc6",
+            "fb8b98a0c596147fe692320a69c4a68d0d630fa89a64b6c0a36d7c6bb33bb7e8"),
+        "Legendary Bodysnatcher's Bracers": (685274, 34, 5, 285,
+            "partial:item:passive:1fe78fa5344902b5ad717f05f8192af775ed19c801c57da242435d0b6e7802fb",
+            "387475143462999ab521913d0e3b9f7b2fd9f4f5faead5442508e18565ef74b9"),
+    }.get(name)
+    if bodysnatcher:
+        revision, ml, accuracy, amount, owner, wrist = bodysnatcher
+        url = "/page/Item:" + name.replace(" ", "_").replace("'", "%27")
+        proof = dict(position=1, target="Incapacitation range", bonus_type="Enhancement", value=amount)
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                (url, revision, ml, "Bracers", "Wrist items")
+                or item["affix_carrier_source"] != owner or item.get("wrist_prefix_source") != wrist
+                or tail or row["positions"] != [[1, 1, 0]]
+                or row["prefix"] != [f"Legendary Accuracy +{accuracy}", f"Undying +{amount}",
+                                     "Lamordia: Melancholic Slot (Accessory)", "Lamordia: Dolorous Slot (Accessory)"]
+                or grants != [["Accuracy", "Legendary", accuracy]]
+                or row.get("undying_receipt") != proof):
+            raise ValueError(f"{name}: changed Undying scope or occurrence ownership")
+        grants = [*grants, ["Undying", "Enhancement", amount]]
+    additional_undying = {
+        "Death's Deferral": (
+            "/page/Item:Death%27s_Deferral", 685114, 33, "Boots", "Feet items", 2, 285,
+            "partial:lines:c80d983bd9feaa79a2f8a6015e7833aec59964cac7a6becfcc6786e8f27b7a43",
+            ["Insightful Accuracy +11", "Quality Deadly +3", "Undying +285", "Sealed in Undeath"],
+            [["Accuracy", "Insight", 11], ["Deadly", "Quality", 3]],
+            {"seal_source": 601291},
+        ),
+        "Drow Priestess' Mantle": (
+            "/page/Item:Drow_Priestess%27_Mantle", 708335, 11, "Armor", "Cloth armor", 3, 80,
+            "partial:category:lines:64dfa8f3d86b6798ec89bf1b80ffcbc59c52604edb67fd4084a765b47af0543c",
+            ["+5 Enhancement Bonus", "Power of the Dark Restoration +80", "Potency +49",
+             "Undying +80", "Insightful Void Lore +8%"],
+            [["Enhancement Bonus (Armor)", "Enhancement", 5], ["Power of the Dark Restoration", "Equipment", 80],
+             ["Potency", "Equipment", 49]],
+            {"rare": True, "cloth_prefix_source": "a1af6053bca78e203abe571b8e6ed9e5e6cf9c4869c743c1523016c1b9fcca73"},
+        ),
+        "Legendary Drow Priestess' Mantle": (
+            "/page/Item:Legendary_Drow_Priestess%27_Mantle", 718243, 35, "Armor", "Cloth armor", 3, 300,
+            "partial:category:lines:3d18ceb8173e661113f44f403c67b7b81a5243af7174dfa38d67f06d3e0ca039",
+            ["+16 Enhancement Bonus", "Power of the Dark Restoration +163", "Potency +114",
+             "Undying +300", "Insightful Void Lore +14%"],
+            [["Enhancement Bonus (Armor)", "Enhancement", 16], ["Power of the Dark Restoration", "Equipment", 163],
+             ["Potency", "Equipment", 114]],
+            {"rare": True, "cloth_prefix_source": "5af001f1b96551b20624e76126b61d34265232fe832e47141c1b508f20bbe25d"},
+        ),
+        "Helm of Eternal Day": (
+            "/page/Item:Helm_of_Eternal_Day", 685227, 13, "Helm", "Head items", 0, 90,
+            "partial:item:passive:6e51d0e7d5a3da0b003765e4e4a46c1ef7c83da2dce796b4309fa25b365ad529",
+            ["Undying +90", "Insightful Physical Sheltering +8", "Quality Fortification +21%", "Profane Lifeforce +23"],
+            [["Physical Sheltering", "Insight", 8], ["Fortification", "Quality", 21], ["False Life", "Profane", 23]],
+            {},
+        ),
+        "Legendary Helm of Eternal Day": (
+            "/page/Item:Legendary_Helm_of_Eternal_Day", 685365, 33, "Helm", "Head items", 0, 270,
+            "partial:item:passive:f278e09fbcccd681326df651f9003bec532d99feb27e83babaaceb581d69f2ad",
+            ["Undying +270", "Insightful Physical Sheltering +18", "Quality Fortification +38%", "Profane Lifeforce +49"],
+            [["Physical Sheltering", "Insight", 18], ["Fortification", "Quality", 38], ["False Life", "Profane", 49]],
+            {},
+        ),
+    }.get(name)
+    if additional_undying:
+        url, revision, ml, slot, kind, pos, amount, owner, prefix, original_grants, peers = additional_undying
+        proof = dict(position=pos, target="Incapacitation range", bonus_type="Enhancement", value=amount)
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                (url, revision, ml, slot, kind)
+                or item["affix_carrier_source"] != owner or tail
+                or any(item.get(key) != value for key, value in peers.items())
+                or row["positions"] != [[pos, len(original_grants), 0]]
+                or row["prefix"] != prefix or grants != original_grants
+                or row.get("undying_receipt") != proof):
+            raise ValueError(f"{name}: changed Undying scope or occurrence ownership")
+        grants = [*grants, ["Undying", "Enhancement", amount]]
+    coins = {
+        "Souvenir Coin": (685534, 8, 3, 5, "4614e69ec429c932c84588b29eb26f563708fa131e7e9ce708d29f2c65dca694"),
+        "Legendary Souvenir Coin": (685432, 34, 5, 10, "932d220c86c228961d70d44d07e075306738156dbf9e79bc9a90018804805303"),
+    }.get(name)
+    if coins:
+        revision, ml, seeker, skills, trinket_owner = coins
+        label = f"Exceptional Seeker +{seeker}"
+        proof = dict(position=0, printed=label, stated_bonus_type="Insight", confirmation=seeker,
+                     critical_damage_before_multipliers=seeker)
+        # The item-local tooltip explicitly states Insight, although the list says Exceptional.
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), revision, ml, "Trinket", "Trinket items")
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or item.get("trinket_prefix_source") != trinket_owner or tail
+                or row["prefix"] != [label, f"Exceptional Alluring Skills +{skills}"]
+                or row["positions"] != [[0, 0, 0], [1, 1, 1]]
+                or grants != [["Seeker", "Insight", seeker], ["Alluring Skills Bonus", "Exceptional", skills]]
+                or row.get("seeker_tooltip_receipt") != proof):
+            raise ValueError(f"{name}: changed Seeker tooltip or trinket occurrence ownership")
+        # Reconstruct the reviewed structural representation, not the applied bonus type.
+        # The independent Wiki harvest overlays the verified Insight grant in place.
+        grants = [["Seeker", "Exceptional", seeker], grants[1]]
+    golden_coins = {
+        "Golden Souvenir Coin": (685190, 8, 3, "ee8db83402a03bacdec777e84210b612552edc1aebcfbb6764948ff5a9195855"),
+        "Legendary Golden Souvenir Coin": (685340, 34, 5, "15db003dc88d99cf8c1445b56dcdcc6ad31ade3c7975ef7445907a555735ebdb"),
+    }.get(name)
+    if golden_coins:
+        revision, ml, seeker, trinket_owner = golden_coins
+        label = f"Exceptional Seeker +{seeker}"
+        proof = dict(position=0, printed=label, stated_bonus_type="Insight", confirmation=seeker,
+                     critical_damage_before_multipliers=seeker)
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), revision, ml, "Trinket", "Trinket items")
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or item.get("trinket_prefix_source") != trinket_owner or item.get("rare") is not True
+                or tail or row["prefix"] != [label] or row["positions"] != [[0, 0, 0]]
+                or grants != [["Seeker", "Insight", seeker]] or row.get("seeker_tooltip_receipt") != proof):
+            raise ValueError(f"{name}: changed Golden Coin tooltip or rare trinket occurrence ownership")
+        # Reproduce the reviewed structural engraving; the Wiki overlay applies Insight once.
+        grants = [["Seeker", "Exceptional", seeker]]
     charge_rate = {
         "Echoes of Night": (691101, 4, 5, "II", 56, 8, 2),
         "Legendary Echoes of Night": (690528, 33, 30, "V", 156, 23, 11),

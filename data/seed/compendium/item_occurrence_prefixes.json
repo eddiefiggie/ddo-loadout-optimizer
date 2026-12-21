@@ -901,11 +901,22 @@
           0
         ],
         [
-          2,
           1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
           2
         ]
-      ]
+      ],
+      "rough_hide_receipt": {
+        "position": 1,
+        "target": "wearer's natural armor",
+        "wiki_bonus_type": "Primal",
+        "value": 3
+      }
     },
     "Legendary Direbear Belt": {
       "name": "Legendary Direbear Belt",
@@ -927,11 +938,22 @@
           0
         ],
         [
-          2,
           1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
           2
         ]
-      ]
+      ],
+      "rough_hide_receipt": {
+        "position": 1,
+        "target": "wearer's natural armor",
+        "wiki_bonus_type": "Primal",
+        "value": 5
+      }
     },
     "Morah's Belt": {
       "name": "Morah's Belt",
@@ -3493,11 +3515,23 @@
       ],
       "positions": [
         [
+          0,
+          0,
+          0
+        ],
+        [
           1,
           1,
           1
         ]
-      ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 0,
+        "printed": "Exceptional Seeker +5",
+        "stated_bonus_type": "Insight",
+        "confirmation": 5,
+        "critical_damage_before_multipliers": 5
+      }
     },
     "Souvenir Coin": {
       "name": "Souvenir Coin",
@@ -3512,11 +3546,23 @@
       ],
       "positions": [
         [
+          0,
+          0,
+          0
+        ],
+        [
           1,
           1,
           1
         ]
-      ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 0,
+        "printed": "Exceptional Seeker +3",
+        "stated_bonus_type": "Insight",
+        "confirmation": 3,
+        "critical_damage_before_multipliers": 3
+      }
     },
     "Giant's Fist (level 17)": {
       "name": "Giant's Fist (level 17)",
@@ -4772,8 +4818,13 @@
       ],
       "positions": [
         [
-          4,
+          3,
           2,
+          0
+        ],
+        [
+          4,
+          3,
           1
         ]
       ],
@@ -4783,6 +4834,12 @@
         "bonus_type": "Legendary",
         "value_percent": 5,
         "target": "Maximum Hit Points"
+      },
+      "rough_hide_receipt": {
+        "position": 3,
+        "bonus_type": "Primal",
+        "value": 7,
+        "target": "natural armor"
       }
     },
     "Legendary Buckler of the Fallen Age": {
@@ -4801,8 +4858,13 @@
       ],
       "positions": [
         [
-          4,
+          3,
           2,
+          0
+        ],
+        [
+          4,
+          3,
           1
         ]
       ],
@@ -4812,6 +4874,12 @@
         "bonus_type": "Legendary",
         "value_percent": 5,
         "target": "Maximum Hit Points"
+      },
+      "rough_hide_receipt": {
+        "position": 3,
+        "bonus_type": "Primal",
+        "value": 14,
+        "target": "natural armor"
       }
     },
     "Large Shield of the Fallen Age": {
@@ -5503,6 +5571,661 @@
             20
           ]
         ]
+      }
+    },
+    "Corruption of Nature (level 16)": {
+      "name": "Corruption of Nature (level 16)",
+      "url": "/page/Item:Corruption_of_Nature_(level_16)",
+      "ml": 16,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 664490,
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Acid Shot",
+        "Corrosion +84",
+        "Potency +56",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 4,
+        "bonus_type": "Primal",
+        "value": 3,
+        "target": "natural armor"
+      }
+    },
+    "Corruption of Nature (level 17)": {
+      "name": "Corruption of Nature (level 17)",
+      "url": "/page/Item:Corruption_of_Nature_(level_17)",
+      "ml": 17,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 664491,
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Acid Shot",
+        "Corrosion +84",
+        "Potency +56",
+        "Rough Hide +4"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 4,
+        "bonus_type": "Primal",
+        "value": 4,
+        "target": "natural armor"
+      }
+    },
+    "Corruption of Nature (level 22)": {
+      "name": "Corruption of Nature (level 22)",
+      "url": "/page/Item:Corruption_of_Nature_(level_22)",
+      "ml": 22,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 664488,
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Corrosion +102",
+        "Potency +68",
+        "Rough Hide +4",
+        "Insightful Intelligence +3"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 4,
+        "bonus_type": "Primal",
+        "value": 4,
+        "target": "natural armor"
+      }
+    },
+    "Corruption of Nature (level 23)": {
+      "name": "Corruption of Nature (level 23)",
+      "url": "/page/Item:Corruption_of_Nature_(level_23)",
+      "ml": 23,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 664492,
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Corrosion +108",
+        "Potency +72",
+        "Rough Hide +5",
+        "Insightful Intelligence +3"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 4,
+        "bonus_type": "Primal",
+        "value": 5,
+        "target": "natural armor"
+      }
+    },
+    "Corruption of Nature (level 24)": {
+      "name": "Corruption of Nature (level 24)",
+      "url": "/page/Item:Corruption_of_Nature_(level_24)",
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 629170,
+      "prefix": [
+        "Maximum Charge Tier: V",
+        "Acid Shot",
+        "Corrosion +114",
+        "Potency +76",
+        "Rough Hide +6",
+        "Insightful Intelligence +3"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 4,
+        "bonus_type": "Primal",
+        "value": 6,
+        "target": "natural armor"
+      }
+    },
+    "Manacles of Ceaseless Toil (level 12)": {
+      "name": "Manacles of Ceaseless Toil (level 12)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_12)",
+      "ml": 12,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 649530,
+      "prefix": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +4",
+        "Constitution +4"
+      ],
+      "positions": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "clicky_receipt": {
+        "position": 0,
+        "spell": "Remove Exhaustion",
+        "charges": 3,
+        "caster_level": 3,
+        "charges_per_day": 3
+      }
+    },
+    "Legendary Thorn Boots": {
+      "name": "Legendary Thorn Boots",
+      "url": "/page/Item:Legendary_Thorn_Boots",
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "revision": 633078,
+      "prefix": [
+        "Bloody Thorns",
+        "Wisdom +13",
+        "Rough Hide +5",
+        "Natural Armor +13"
+      ],
+      "positions": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 2,
+        "bonus_type": "Primal",
+        "value": 5,
+        "target": "natural armor"
+      }
+    },
+    "Corruption of Nature (level 15)": {
+      "name": "Corruption of Nature (level 15)",
+      "url": "/page/Item:Corruption_of_Nature_(level_15)",
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 664489,
+      "prefix": [
+        "Maximum Charge Tier: IV",
+        "Acid Shot",
+        "Corrosion +78",
+        "Potency +52",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "rough_hide_receipt": {
+        "position": 4,
+        "bonus_type": "Primal",
+        "value": 3,
+        "target": "natural armor"
+      }
+    },
+    "Manacles of Ceaseless Toil (level 13)": {
+      "name": "Manacles of Ceaseless Toil (level 13)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_13)",
+      "ml": 13,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 649537,
+      "prefix": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +5",
+        "Constitution +4"
+      ],
+      "positions": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "clicky_receipt": {
+        "position": 0,
+        "spell": "Remove Exhaustion",
+        "charges": 3,
+        "caster_level": 3,
+        "charges_per_day": 3
+      }
+    },
+    "Manacles of Ceaseless Toil (level 14)": {
+      "name": "Manacles of Ceaseless Toil (level 14)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_14)",
+      "ml": 14,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 649540,
+      "prefix": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +5",
+        "Constitution +5"
+      ],
+      "positions": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "clicky_receipt": {
+        "position": 0,
+        "spell": "Remove Exhaustion",
+        "charges": 3,
+        "caster_level": 3,
+        "charges_per_day": 3
+      }
+    },
+    "Manacles of Ceaseless Toil (level 23)": {
+      "name": "Manacles of Ceaseless Toil (level 23)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_23)",
+      "ml": 23,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 649544,
+      "prefix": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +7",
+        "Constitution +7"
+      ],
+      "positions": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "clicky_receipt": {
+        "position": 0,
+        "spell": "Remove Exhaustion",
+        "charges": 3,
+        "caster_level": 3,
+        "charges_per_day": 3
+      }
+    },
+    "Manacles of Ceaseless Toil (level 24)": {
+      "name": "Manacles of Ceaseless Toil (level 24)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_24)",
+      "ml": 24,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 649539,
+      "prefix": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +8",
+        "Constitution +8"
+      ],
+      "positions": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "clicky_receipt": {
+        "position": 0,
+        "spell": "Remove Exhaustion",
+        "charges": 3,
+        "caster_level": 3,
+        "charges_per_day": 3
+      }
+    },
+    "Manacles of Ceaseless Toil (level 25)": {
+      "name": "Manacles of Ceaseless Toil (level 25)",
+      "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_25)",
+      "ml": 25,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 649547,
+      "prefix": [
+        "Remove Exhaustion — 3 Charges",
+        "Strength +8",
+        "Constitution +8"
+      ],
+      "positions": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "clicky_receipt": {
+        "position": 0,
+        "spell": "Remove Exhaustion",
+        "charges": 3,
+        "caster_level": 3,
+        "charges_per_day": 3
+      }
+    },
+    "Epic Blooming Gauntlets": {
+      "name": "Epic Blooming Gauntlets",
+      "url": "/page/Item:Epic_Blooming_Gauntlets",
+      "ml": 27,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 689444,
+      "prefix": [
+        "Conjuration Focus +7",
+        "Insightful Spell Penetration +4",
+        "Undying +195",
+        "Profane Lifeforce +41"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 2,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 195
+      }
+    },
+    "Bodysnatcher's Bracers": {
+      "name": "Bodysnatcher's Bracers",
+      "url": "/page/Item:Bodysnatcher%27s_Bracers",
+      "ml": 8,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 685041,
+      "prefix": [
+        "Legendary Accuracy +1",
+        "Undying +65",
+        "Lamordia: Melancholic Slot (Accessory)",
+        "Lamordia: Dolorous Slot (Accessory)"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 1,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 65
+      }
+    },
+    "Legendary Bodysnatcher's Bracers": {
+      "name": "Legendary Bodysnatcher's Bracers",
+      "url": "/page/Item:Legendary_Bodysnatcher%27s_Bracers",
+      "ml": 34,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 685274,
+      "prefix": [
+        "Legendary Accuracy +5",
+        "Undying +285",
+        "Lamordia: Melancholic Slot (Accessory)",
+        "Lamordia: Dolorous Slot (Accessory)"
+      ],
+      "positions": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 1,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 285
+      }
+    },
+    "Death's Deferral": {
+      "name": "Death's Deferral",
+      "url": "/page/Item:Death%27s_Deferral",
+      "ml": 33,
+      "slot": "Boots",
+      "type": "Feet items",
+      "revision": 685114,
+      "prefix": [
+        "Insightful Accuracy +11",
+        "Quality Deadly +3",
+        "Undying +285",
+        "Sealed in Undeath"
+      ],
+      "positions": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 2,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 285
+      }
+    },
+    "Drow Priestess' Mantle": {
+      "name": "Drow Priestess' Mantle",
+      "url": "/page/Item:Drow_Priestess%27_Mantle",
+      "ml": 11,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708335,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Power of the Dark Restoration +80",
+        "Potency +49",
+        "Undying +80",
+        "Insightful Void Lore +8%"
+      ],
+      "positions": [
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 3,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 80
+      }
+    },
+    "Legendary Drow Priestess' Mantle": {
+      "name": "Legendary Drow Priestess' Mantle",
+      "url": "/page/Item:Legendary_Drow_Priestess%27_Mantle",
+      "ml": 35,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 718243,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Power of the Dark Restoration +163",
+        "Potency +114",
+        "Undying +300",
+        "Insightful Void Lore +14%"
+      ],
+      "positions": [
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 3,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 300
+      }
+    },
+    "Helm of Eternal Day": {
+      "name": "Helm of Eternal Day",
+      "url": "/page/Item:Helm_of_Eternal_Day",
+      "ml": 13,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 685227,
+      "prefix": [
+        "Undying +90",
+        "Insightful Physical Sheltering +8",
+        "Quality Fortification +21%",
+        "Profane Lifeforce +23"
+      ],
+      "positions": [
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 0,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 90
+      }
+    },
+    "Legendary Helm of Eternal Day": {
+      "name": "Legendary Helm of Eternal Day",
+      "url": "/page/Item:Legendary_Helm_of_Eternal_Day",
+      "ml": 33,
+      "slot": "Helm",
+      "type": "Head items",
+      "revision": 685365,
+      "prefix": [
+        "Undying +270",
+        "Insightful Physical Sheltering +18",
+        "Quality Fortification +38%",
+        "Profane Lifeforce +49"
+      ],
+      "positions": [
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 0,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 270
+      }
+    },
+    "Blooming Gauntlets": {
+      "name": "Blooming Gauntlets",
+      "url": "/page/Item:Blooming_Gauntlets",
+      "ml": 5,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 689433,
+      "prefix": [
+        "Conjuration Focus +3",
+        "Insightful Spell Penetration +2",
+        "Undying +50",
+        "Profane Lifeforce +12"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "undying_receipt": {
+        "position": 2,
+        "target": "Incapacitation range",
+        "bonus_type": "Enhancement",
+        "value": 50
+      }
+    },
+    "Golden Souvenir Coin": {
+      "name": "Golden Souvenir Coin",
+      "url": "/page/Item:Golden_Souvenir_Coin",
+      "ml": 8,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 685190,
+      "prefix": [
+        "Exceptional Seeker +3"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 0,
+        "printed": "Exceptional Seeker +3",
+        "stated_bonus_type": "Insight",
+        "confirmation": 3,
+        "critical_damage_before_multipliers": 3
+      }
+    },
+    "Legendary Golden Souvenir Coin": {
+      "name": "Legendary Golden Souvenir Coin",
+      "url": "/page/Item:Legendary_Golden_Souvenir_Coin",
+      "ml": 34,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 685340,
+      "prefix": [
+        "Exceptional Seeker +5"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "seeker_tooltip_receipt": {
+        "position": 0,
+        "printed": "Exceptional Seeker +5",
+        "stated_bonus_type": "Insight",
+        "confirmation": 5,
+        "critical_damage_before_multipliers": 5
       }
     }
   }
