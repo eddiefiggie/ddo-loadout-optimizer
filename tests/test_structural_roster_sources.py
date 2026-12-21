@@ -6022,7 +6022,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     selected = {item["name"]: item for item in raw if "literal_wiki_source" in item}
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
-             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION} for o in proof["occurrences"])}
+             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION, source.DIRECT_FLAGS} for o in proof["occurrences"])}
     assert len(prior) == 127
     assert sum(len(r["occurrences"]) for r in prior.values()) == 132
     for name, rev, position, raw_position, label, table in (
