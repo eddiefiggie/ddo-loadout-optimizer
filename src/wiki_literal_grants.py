@@ -1,0 +1,161 @@
+"""Revision-bound literal Wiki item fields previously retained in the fallback."""
+
+from functools import lru_cache
+import hashlib
+import json
+from pathlib import Path
+import re
+from urllib.parse import unquote
+
+SHARD = Path(__file__).resolve().parents[1] / "data" / "seed" / "compendium"
+RECEIPTS = SHARD / "literal_item_grants.json"
+CARRIERS = frozenset(("activated_prefix_rows", "armor_effect_prefixes", "item_occurrence_prefixes",
+                      "ordered_numeric_category_rows", "passive_item_prefix_rows"))
+TYPES = {"Insightful": "Insight", "Quality": "Quality", "Exceptional": "Exceptional"}
+TYPED = re.compile(r"(Insightful|Quality|Exceptional) (.+) \+([1-9][0-9]*)")
+# The item-page enchantment tooltip and clicky category separately identify each
+# manual use and bind all charge fields without changing the public Bool grant.
+JERKY_CLICKIES = {
+    "Pouch of Jerky": (634005, 3, 10, "activated_prefix_rows", None, False),
+    "Epic Pouch of Jerky": (630278, 5, 30, "activated_prefix_rows", None, False),
+    "Legendary Pouch of Jerky": (632707, 5, 30, "activated_prefix_rows", 5, True),
+    "Legendary Unkor's Cleaver": (645952, 3, 10, "passive_item_prefix_rows", 3, False),
+}
+JERKY_CATEGORY = "/page/Category:Jerky_clicky_items"
+LESSER_MAXIMIZE_CATEGORY = "/page/Category:Lesser_Maximize_clicky_items"
+LESSER_MAXIMIZE_TEXT = "Lesser Maximize — 5 Charges"
+LESSER_MAXIMIZE_PROOF = dict(category=LESSER_MAXIMIZE_CATEGORY, charges=5,
+                            uses_per_day=5, caster_level=12)
+LESSER_MAXIMIZE_DAGGERS = {
+    "Legendary Ornamented Dagger (level 32)": (718274, 32, "Spell Lore +12"),
+    "Legendary Ornamented Dagger (level 36)": (716978, 36, "Spell Lore +14"),
+}
+DAGGER_MAXIMIZE_TEXT = "Lesser Maximize — 3 Charges"
+DAGGER_MAXIMIZE_PROOF = dict(category=LESSER_MAXIMIZE_CATEGORY, charges=3,
+                            uses_per_day=3, caster_level=12)
+
+
+
+def digest(value):
+    return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
+                                     separators=(",", ":")).encode("utf-8")).hexdigest()
+
+
+@lru_cache(maxsize=None)
+def _rows(path):
+    return json.loads(path.read_bytes())["records"]
+
+
+def literal_grant(text, kind):
+    if kind == "lesser_maximize_clicky":
+        if text not in (LESSER_MAXIMIZE_TEXT, DAGGER_MAXIMIZE_TEXT):
+            raise ValueError("Wiki Lesser Maximize must explicitly state the reviewed charge count")
+        return dict(name="Lesser Maximize clicky", type="Bool", value=1)
+    if kind == "jerky_clicky":
+        if not isinstance(text, str) or not re.fullmatch(r"Jerky — [1-9][0-9]* Charges(?: \(Recharged/Day:[1-9][0-9]*\))?", text):
+            raise ValueError("Wiki Jerky must explicitly state its printed charge count")
+        return dict(name="Jerky clicky", type="Bool", value=1)
+    if kind == "presence":
+        if not isinstance(text, str) or not text or text.strip() != text:
+            raise ValueError("Invalid exact presence label")
+        return dict(name=text, type="Bool", value=1)
+    if kind == "damage_reduction":
+        match = re.fullmatch(r"DR ([1-9][0-9]*)/(-|Piercing|Chaotic|Evil|Adamantine|Bludgeoning|Lawful)",
+                             text) if isinstance(text, str) else None
+        if not match:
+            raise ValueError("Wiki DR must explicitly state one reviewed qualifier and amount")
+        amount, qualifier = match.groups()
+        return dict(name="DR", type=qualifier, value=amount)
+    hit = TYPED.fullmatch(text) if kind == "numeric" and isinstance(text, str) else None
+    if not hit:
+        raise ValueError("Wiki text must explicitly state the type and positive value")
+    printed_type, stat, magnitude = hit.groups()
+    return dict(name=stat, type=TYPES[printed_type], value=magnitude)
+
+
+def restore(item, meta, receipt=None):
+    """Restore only the pinned occurrences, before existing owners and scoring."""
+    name = item["name"]
+    proof = _rows(RECEIPTS).get(name) if receipt is None else receipt
+    if not proof or item.get("literal_wiki_source") != digest(proof):
+        raise ValueError(f"{name}: missing or changed literal Wiki receipt")
+    path = proof["url"]
+    if (not path.startswith("/page/Item:") or unquote(path[11:]).replace("_", " ") != name
+            or proof["revision"] != meta.get("revid")
+            or any(proof[k] != meta.get(k) or (k in item and item[k] != proof[k])
+                   for k in ("ml", "slot", "type"))
+            or ("url" in item and item["url"] != path)
+            or proof["residual"] != digest(item["affixes"])):
+        raise ValueError(f"{name}: mismatched literal source identity or residual order")
+    out = list(item["affixes"])
+    before = -1
+    for o in proof["occurrences"]:
+        t = o["table"]
+        if t not in CARRIERS:
+            raise ValueError(f"{name}: not a retained Wiki source table")
+        observed = _rows(SHARD / (t + ".json"))[name]
+        lines = observed.get("lines", observed.get("prefix"))
+        r = observed.get("revision", observed.get("item_revision"))
+        pos, raw = o["position"], o["raw"]
+        if ((r, observed["url"], observed["ml"], observed["slot"], observed["type"])
+                != (proof["revision"], path, proof["ml"], proof["slot"], proof["type"])
+                or type(pos) is not int or not 0 <= pos < len(lines) or lines[pos] != o["printed"]
+                or type(raw) is not int or not before < raw <= len(out)):
+            raise ValueError(f"{name}: literal source field or position changed")
+        if o["kind"] == "jerky_clicky":
+            if name not in JERKY_CLICKIES:
+                raise ValueError(f"{name}: no verified manual Jerky use")
+            revision, charges, caster_level, carrier, recharge, archive_has_recharge = JERKY_CLICKIES[name]
+            label = f"Jerky — {charges} Charges"
+            displayed = label + (f" (Recharged/Day:{recharge})" if recharge else "")
+            archived = displayed if archive_has_recharge else label
+            expected = dict(category=JERKY_CATEGORY, charges=charges, uses_per_day=charges,
+                            caster_level=caster_level)
+            if recharge is not None:
+                expected.update(recharge_per_day=recharge, displayed=displayed)
+            owner_kind = "activated" if carrier == "activated_prefix_rows" else "passive"
+            if (t != carrier or pos != 0 or raw != 0 or proof["revision"] != revision
+                    or lines[pos] != archived
+                    or (owner_kind == "activated" and observed.get("activation") != archived)
+                    or o.get("clicky_receipt") != expected
+                    or not item.get("affix_carrier_source", "").startswith(f"partial:item:{owner_kind}:")):
+                raise ValueError(f"{name}: changed manual Jerky source or activation fields")
+        elif o["kind"] == "lesser_maximize_clicky":
+            identity = (proof["revision"], proof["ml"], proof["slot"], proof["type"])
+            if name == "Epic Noxious Embers":
+                valid = (identity == (684823, 26, "Necklace", "Neck items")
+                         and t == "activated_prefix_rows" and pos == 0
+                         and observed.get("activation") == LESSER_MAXIMIZE_TEXT
+                         and lines[0:2] == [LESSER_MAXIMIZE_TEXT, "Efficient Metamagic - Enlarge II"]
+                         and o.get("clicky_receipt") == LESSER_MAXIMIZE_PROOF
+                         and item.get("affix_carrier_source", "").startswith("partial:item:activated:"))
+            elif name in LESSER_MAXIMIZE_DAGGERS:
+                revision, ml, lore = LESSER_MAXIMIZE_DAGGERS[name]
+                valid = (identity == (revision, ml, "Weapon", "Daggers")
+                         and t == "ordered_numeric_category_rows" and pos == 5
+                         and lines[4:6] == [lore, DAGGER_MAXIMIZE_TEXT]
+                         and o.get("clicky_receipt") == DAGGER_MAXIMIZE_PROOF
+                         and item.get("affix_carrier_source", "").startswith("partial:lines:"))
+            else:
+                valid = False
+            if not valid or raw != 0:
+                raise ValueError(f"{name}: changed Lesser Maximize activation or its separate legacy owner")
+        elif t == "activated_prefix_rows":
+            raise ValueError(f"{name}: activated lines require explicit manual-use proof")
+        grant = literal_grant(lines[pos], o["kind"])
+        if grant in out:
+            raise ValueError(f"{name}: duplicate literal source effect")
+        out.insert(raw, grant)
+        before = raw
+    result = dict(item, affixes=out)
+    del result["literal_wiki_source"]
+    return result
+
+
+def resolve_raw(item, metadata=None):
+    """Expose the same ordered grants to raw consumers and structure assembly."""
+    if "literal_wiki_source" not in item:
+        return item
+    if metadata is None:
+        metadata = _rows(SHARD / "wiki_item_meta.json")
+    return restore(item, metadata.get(item["name"], {}))

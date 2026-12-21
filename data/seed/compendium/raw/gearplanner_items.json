@@ -324,19 +324,14 @@
         "affix_carrier_source": "numeric:5956c7173e6bb8b205a05858f20886e8bf0d16b6c496dc16bdc185528a9909cb"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Repulsiveness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Accomplice",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a7fe0a30eaf633d5a28530bcd39df5be6921c788e0f67e93122b295c86d11e29",
-        "affix_carrier_source": "partial:lines:1c5316ccd6037756469b37b5baea12e5d72537900700311957b3e97e216fae27"
+        "affix_carrier_source": "partial:lines:1c5316ccd6037756469b37b5baea12e5d72537900700311957b3e97e216fae27",
+        "literal_wiki_source": "c3a8e533a59cf4bfe978090979e304a033d640440234927aba215beaee1af1e5"
     },
     {
         "affixes": [],
@@ -395,20 +390,15 @@
         "affix_carrier_source": "numeric:b972dd963adb404e38030d34f703d2e71622e710b649bf5be5633ca32f7e75c4"
     },
     {
-        "affixes": [
-            {
-                "name": "Meltscale",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Acrida, the Caustic Arbalest",
         "quest_source": "wiki",
         "seal_source": 626547,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:45f8d5cc7c1f43c0188d960faf1a20f06c6186c74efa6a8f85f5b0d23e560c0c",
-        "affix_carrier_source": "partial:category:item:passive:9b2df1477778ad351ecee5dd04e0a95ee62336285eb9465070554f2fc8f2ffc8"
+        "affix_carrier_source": "partial:category:item:passive:9b2df1477778ad351ecee5dd04e0a95ee62336285eb9465070554f2fc8f2ffc8",
+        "literal_wiki_source": "5df44c134fefeb6193e200cedae3bffc81860deced3711d8eb80678ea8a48df4"
     },
     {
         "affixes": [],
@@ -524,19 +514,14 @@
         "affix_carrier_source": "numeric:dcf04e165da8ba8272b6afc29ad83bf1ca0165f8051cd38b266b653fbb9c608b"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Adherence",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f8b0a9123148bc465f783e99b6f922b5875e0bd26f089e0fdadfd860f966c2e0",
-        "affix_carrier_source": "partial:category:item:passive:15d1cc72cb1632fbe598867e3bca9c73efed5a275808d0a3f5451ee2c606156a"
+        "affix_carrier_source": "partial:category:item:passive:15d1cc72cb1632fbe598867e3bca9c73efed5a275808d0a3f5451ee2c606156a",
+        "literal_wiki_source": "999b72f7f48681e8408ea2743714c67859dc3c36109599ab38de0b4248fd7346"
     },
     {
         "affixes": [
@@ -1588,20 +1573,15 @@
         "url_source": "wiki_receipt_path:1e0a6b5fa7c061f11479d56bd35754b307a65f396aa7fd5e78f18188e29476eb"
     },
     {
-        "affixes": [
-            {
-                "name": "Antipodal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Antipode, Fist of the Horizon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:faec9370fee031a0341c1048d06b1af1efc8f8f7e7e0ff06975af5923d66fc86",
-        "occurrence_source": "68de4bd7e551979075ea196c486054d8ec466e503a710d2c928ed8e106f55698"
+        "occurrence_source": "68de4bd7e551979075ea196c486054d8ec466e503a710d2c928ed8e106f55698",
+        "literal_wiki_source": "ba881208273426482d6b95e4d61da71cb757a3cf06190ded2919531aaa00405e"
     },
     {
         "affixes": [],
@@ -2128,46 +2108,26 @@
         "affix_carrier_source": "numeric:feea226fa3527e4e440599f4cea99a4769aedadf04397c7cc93630a16cdb0469"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Quality",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Arraetrikos' Bane (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7974b34d02257ff450c089fced93beb459d317624ca707703a14b206781bf452",
-        "affix_carrier_source": "partial:lines:bb065fdfe6577cc5146c7754fccd9da81032c0c9afb3a31dbb3617f5c6936a41"
+        "affix_carrier_source": "partial:lines:bb065fdfe6577cc5146c7754fccd9da81032c0c9afb3a31dbb3617f5c6936a41",
+        "literal_wiki_source": "52e129d2744d550e2e9640e742ba45ab4e1946944c0bd7e34032d4ea589b47d0"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Quality",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Arraetrikos' Bane (level 29)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e19e1569e84310c95be7869687be22e4898a3aefdbfba05b4005d659bda44cec",
-        "affix_carrier_source": "partial:lines:ff97d603cb1e4a7cccfa707d178ad443395dc7b706ea28e2383c78cbba444e74"
+        "affix_carrier_source": "partial:lines:ff97d603cb1e4a7cccfa707d178ad443395dc7b706ea28e2383c78cbba444e74",
+        "literal_wiki_source": "ab6b4b433eb38f21dc1586f0280e5b08e8f30baded384d9697a663a827d2e37a"
     },
     {
         "affixes": [],
@@ -3120,19 +3080,14 @@
         "affix_carrier_source": "numeric:8c1774a427355f4aaa3c056366d210dfa5fea60bdbde7b143617e1c1dbc37abe"
     },
     {
-        "affixes": [
-            {
-                "name": "Slowburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ball o' Yarn",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:61314b6cf4d572dd6015f6b3956d3299771f9bb1b57737e06986976fb3b4740b"
+        "affix_carrier_source": "partial:category:item:passive:61314b6cf4d572dd6015f6b3956d3299771f9bb1b57737e06986976fb3b4740b",
+        "literal_wiki_source": "c6ddc8d9239d072a3367a4329b9218558c6a00508dfed457f14f3b7b1c81b92e"
     },
     {
         "affixes": [],
@@ -3284,13 +3239,7 @@
         "medium_prefix_source": "8655f01171dd1fc59de3855b03d06a4b61381298a0dc1d2b54e652d250259085"
     },
     {
-        "affixes": [
-            {
-                "name": "Mind Drain",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "Baphomet's Reign",
         "pack_source": "wiki_quests",
@@ -3299,7 +3248,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:f4f367b3c9bc3c2d843eaafc4d98807f200ce8a69ead6dc525119f63f46b0e23",
-        "occurrence_source": "839c1cace3e5f409a67446a16b12dff4d5a0322d9ca0b5ff037cb646ed6e4322"
+        "occurrence_source": "839c1cace3e5f409a67446a16b12dff4d5a0322d9ca0b5ff037cb646ed6e4322",
+        "literal_wiki_source": "627a7cfd477ef3950c479874484073f0e0c5f51b43b1e1fec12c994b936f6423"
     },
     {
         "affixes": [
@@ -3851,94 +3801,64 @@
         "affix_carrier_source": "numeric:a223d360f1bd7446e74c74ee493528f099498235931ce5b56694cae59fea1cf2"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Piercing",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Bastion (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:37b19de2ecdd6eb111b3a00d60eb43d788d572cddbb3308071e778b4858a5fe5"
+        "affix_carrier_source": "partial:category:item:passive:37b19de2ecdd6eb111b3a00d60eb43d788d572cddbb3308071e778b4858a5fe5",
+        "literal_wiki_source": "1345bdac2d1e35b0fce41648452d1843f4f3bda4a2f924d54fdde51e3dd90b35"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Piercing",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Bastion (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:a0859878ab3d3db7567a26aae306d591704b445db659677116ba94c0fd22a808"
+        "affix_carrier_source": "partial:category:item:passive:a0859878ab3d3db7567a26aae306d591704b445db659677116ba94c0fd22a808",
+        "literal_wiki_source": "9881b170c7c7b785993c8edf857d130bb9063bef66b303f91084bc906c88761e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Piercing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Bastion (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:9feeefd6ce877f86f973967f77e3a8ff1640eba212f33327b0b660621ed581e8"
+        "affix_carrier_source": "partial:category:item:passive:9feeefd6ce877f86f973967f77e3a8ff1640eba212f33327b0b660621ed581e8",
+        "literal_wiki_source": "181e7ca4a86f9ee4e4987a71da3ed4087fd1f1acbfa8ac6dd397fbc08f2ec942"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Piercing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Bastion (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:b7aeb992c19079eb44dc972a7e26f3146dc674df87149081d92bbfe95cc9705c"
+        "affix_carrier_source": "partial:category:item:passive:b7aeb992c19079eb44dc972a7e26f3146dc674df87149081d92bbfe95cc9705c",
+        "literal_wiki_source": "08b583a004b6bf656c00c5a56a4bf2e6371b389519a4e28382a8651f1e03881a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Piercing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Bastion (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:e2c7ad467cb469c2fcd673a391789f50d0f2d38d24222a7f9c99be5e69b10af0"
+        "affix_carrier_source": "partial:category:item:passive:e2c7ad467cb469c2fcd673a391789f50d0f2d38d24222a7f9c99be5e69b10af0",
+        "literal_wiki_source": "8f6f9bc82f672b68717b8c8cb1b0da1a2395f0ea4dfe05706dd5541a5f7e2349"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Piercing",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Bastion (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7eafc3f841dbde79144e89e4b5fefae4cfc57e622798d4a5f1317e8a14f133b5"
+        "affix_carrier_source": "partial:category:item:passive:7eafc3f841dbde79144e89e4b5fefae4cfc57e622798d4a5f1317e8a14f133b5",
+        "literal_wiki_source": "522e44c3b934e9397e69137caa070b27bfd63000d5b51ce60dec5388d7856473"
     },
     {
         "affixes": [],
@@ -4104,19 +4024,14 @@
         "armor_effect_source": "8f8ddfbb8d625a2d8920d67d105d0e1e63dd86c8ff32d70b3feda756f5b034ba"
     },
     {
-        "affixes": [
-            {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Battleworn Chainmail",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:281269ebb72cfa3eca2a8de5702835ba3b7da22623489cfac3dcf76e2d622c69",
         "armor_effect_source": "2899307b27b325fca0b6427de04a96b848b5b30acd7133c12d0417df72a86862",
-        "affix_carrier_source": "partial:item:armor"
+        "affix_carrier_source": "partial:item:armor",
+        "literal_wiki_source": "73bca4dfa1e7376ab83cd13f97b2e0746031bd15eb37f6ead3f5a9b6ff375f1f"
     },
     {
         "affixes": [],
@@ -4696,19 +4611,14 @@
         "url_source": "wiki_receipt_path:9ee101a12d641bdf734293273ae01aa88b7dcf8e45704e2bf8dcbf832312526e"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Berserker Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5f5cebe559e32f9f6bebedac61cd4067706e66ce9a2a1b34da12f6d8a067e3b6",
-        "affix_carrier_source": "partial:item:passive:ad254e61602b3782efe71844c90102c61f18973e46a7aff1452273f08b6aa184"
+        "affix_carrier_source": "partial:item:passive:ad254e61602b3782efe71844c90102c61f18973e46a7aff1452273f08b6aa184",
+        "literal_wiki_source": "d9959aa2343cc80158a5d953b97f22932fecc14838c7b4f5cb504c273011f687"
     },
     {
         "affixes": [],
@@ -4821,20 +4731,15 @@
         "affix_carrier_source": "numeric:6eeccc39d87c863fae3ec7820031038ff5cd7cae5148e8a3fdef8b64add936af"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Clumsiness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Black Lace Blindfold",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:325723c186f694409b2bebd79642313e643e44f9520f557efb1c5f4e2204c70d",
-        "affix_carrier_source": "partial:lines:d19a60ce821cba1bd56224f8f17e2ec0071efb5260083aadfdab92263fcaf710"
+        "affix_carrier_source": "partial:lines:d19a60ce821cba1bd56224f8f17e2ec0071efb5260083aadfdab92263fcaf710",
+        "literal_wiki_source": "3a1a724b26ff32add7917fb99f7c9fe4d824155d5933eddc85b5ffb2c7012955"
     },
     {
         "affixes": [],
@@ -5169,24 +5074,14 @@
         "affix_carrier_source": "numeric:4443b84f784325479ca5d39ea9155a1b8fa89ffa86f1162c6ff493631f41fee8"
     },
     {
-        "affixes": [
-            {
-                "name": "Inflict Blight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Earthgrab Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Blightstaff",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d72b6772f8b4182805b79de98f3d70de07776d53db0b8a79429b76dd3f513844",
-        "affix_carrier_source": "partial:lines:59caec72b59fb0781ac632c89d8759bf8981ed7bb02f48d94332b79506b1420b"
+        "affix_carrier_source": "partial:lines:59caec72b59fb0781ac632c89d8759bf8981ed7bb02f48d94332b79506b1420b",
+        "literal_wiki_source": "85fa72c8e35ef7203e27a437b6fa453124988b8fb06f1117bde7d618b878b7b8"
     },
     {
         "affixes": [],
@@ -5692,20 +5587,15 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Quality",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Boots of Blessed Travels",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d536f482aa0c2e9a7da542734ae992251b3cfcd1e4cab3378321929429e9ebf9",
-        "affix_carrier_source": "partial:item:passive:c4d3fee31583ded87cd5f6b8ef2cf2fba213f3e9cf66a7ded5f1f5669ac844aa"
+        "affix_carrier_source": "partial:item:passive:c4d3fee31583ded87cd5f6b8ef2cf2fba213f3e9cf66a7ded5f1f5669ac844aa",
+        "literal_wiki_source": "bf8b3ae3b40a25067fa1927de649592845d8b09236ec38506ff04b521dd6bf46"
     },
     {
         "affixes": [],
@@ -5910,25 +5800,15 @@
         "url_source": "wiki_receipt_path:dd5114c92d2b458f4ac64e1c600ef93950a99b1c13710afcebe760e840243eee"
     },
     {
-        "affixes": [
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Insight",
-                "value": "74"
-            },
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Quality",
-                "value": "36"
-            }
-        ],
+        "affixes": [],
         "name": "Bottled Rainstorm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:255a4625fad3a48169ddafa0696dde2f63e33445c225243f49cfdd2be4b29e5f"
+        "affix_carrier_source": "partial:item:passive:255a4625fad3a48169ddafa0696dde2f63e33445c225243f49cfdd2be4b29e5f",
+        "literal_wiki_source": "1790893f93173058c891db036ec2133b97da5034e7bcd66d1f4245d8643cd1ce"
     },
     {
         "affixes": [],
@@ -7214,11 +7094,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Crippling",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Bugkickers",
@@ -7226,7 +7101,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7daddd41f210481e234b47fb0fbb591f6a6f1d28d4c6adeda71c65e8e7878501",
-        "affix_carrier_source": "partial:item:passive:326dc46ee782c85947faf835f9f79181e7a600525609c63eeff07995762164b0"
+        "affix_carrier_source": "partial:item:passive:326dc46ee782c85947faf835f9f79181e7a600525609c63eeff07995762164b0",
+        "literal_wiki_source": "cffb9d1e42c6a5be5970eb31a4f601b36a6a54cd00cf5b58fe4220d75a6f6ac9"
     },
     {
         "affixes": [],
@@ -8423,11 +8299,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "DR",
-                "type": "Chaotic",
-                "value": "1"
             }
         ],
         "name": "Cavalry Plate (legacy) (level 12)",
@@ -8435,7 +8306,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "255f421e67abfc7d889a09fca987ead9d11cba98f87b016b8fc21172dec21f82"
+        "occurrence_source": "255f421e67abfc7d889a09fca987ead9d11cba98f87b016b8fc21172dec21f82",
+        "literal_wiki_source": "dd38c1ce0d1400a85086a44decd1d7fa6d2ac922994b5644360587b760a7b19c"
     },
     {
         "affixes": [
@@ -8820,13 +8692,7 @@
         "url_source": "wiki_receipt_path:ae336f9fc8ab23d560ae965dff0d73e58ad2f9335a4fb19a9f553cf906ff111a"
     },
     {
-        "affixes": [
-            {
-                "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Chains of Yeenoghu",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -8834,7 +8700,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:91b0b6f79824c37f2b24259eb176f35646540d27908fa7398d3bfcc24bb664de",
         "affix_carrier_source": "partial:item:passive:48511394a2bcf0b1e0cce625dea425eefa65722e4dcdc6803f0a1fc817da239c",
-        "occurrence_source": "b640fd1eddb62c47a4193becec1c2d925c56e645947f426987cd14edc6f8f623"
+        "occurrence_source": "b640fd1eddb62c47a4193becec1c2d925c56e645947f426987cd14edc6f8f623",
+        "literal_wiki_source": "7f732918d693cb724abb88d19ad3bead3e275d4fe4f88dc4bdb9dc781b145d93"
     },
     {
         "affixes": [],
@@ -10332,13 +10199,7 @@
         "fixed_raid_source": "ac5ef318dcba0699e7c97beae4ac0c0675d147eaabd8c721788f947b14715674"
     },
     {
-        "affixes": [
-            {
-                "name": "Mind Drain",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Clouded Dreams",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -10346,7 +10207,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:eb529f4f1549a95aec4f2e760b362310f915f49b7069bf3e59740e6740953efb",
-        "occurrence_source": "6d40adf19bce5af5a0db69efd70181dd0b27b97c0167c28505be806919bbe1a0"
+        "occurrence_source": "6d40adf19bce5af5a0db69efd70181dd0b27b97c0167c28505be806919bbe1a0",
+        "literal_wiki_source": "111032a843332243ad6b9670f19839830137d1b2d3bd2a92150059e66eac7815"
     },
     {
         "affixes": [],
@@ -10426,11 +10288,6 @@
     {
         "affixes": [
             {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Good",
                 "type": "Bool",
                 "value": 1
@@ -10440,7 +10297,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:705531c90a9576cefd665daac1266e79fe19c90a230a4481189994f6db972ad6",
-        "affix_carrier_source": "partial:item:passive:0ac724c1202106007ddebd5280ba78e0f62aec422925822e3d0b598c97655c7b"
+        "affix_carrier_source": "partial:item:passive:0ac724c1202106007ddebd5280ba78e0f62aec422925822e3d0b598c97655c7b",
+        "literal_wiki_source": "6971a1950020112b7e9aaadde38a4fbaad818bca0117af6fd1c4f5f2c19ae9c2"
     },
     {
         "affixes": [],
@@ -13090,11 +12948,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Energy Spike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "4"
@@ -13105,7 +12958,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:fd8aa8f30e3f01e87daac4ce689ac76fdf33dc05820ba30be9fc991767513cac"
+        "affix_carrier_source": "partial:item:passive:fd8aa8f30e3f01e87daac4ce689ac76fdf33dc05820ba30be9fc991767513cac",
+        "literal_wiki_source": "723f01e1ef84cba0d62a4266c0395d7980f5c4b84664c629756b91ac57170a7b"
     },
     {
         "affixes": [],
@@ -14917,13 +14771,7 @@
         "affix_carrier_source": "numeric:75dd774d8c7d1cf3b0c63b0371214525918b77f35f221255bf0dadaad3efc9da"
     },
     {
-        "affixes": [
-            {
-                "name": "Roar",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Direbear Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -14931,7 +14779,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "61c46eff983dae47c4688396af914dc88cdd05c15f726241fdd23a3487b94aff"
+        "occurrence_source": "61c46eff983dae47c4688396af914dc88cdd05c15f726241fdd23a3487b94aff",
+        "literal_wiki_source": "f90eced87ee7c46ddc36e54fdc4c7763c0381208dba080ee763218ba3984d050"
     },
     {
         "affixes": [],
@@ -16550,34 +16399,24 @@
         "affix_carrier_source": "numeric:552d18371680667bff55477001c7038eca915a764eaed58f71d9688249c76fe8"
     },
     {
-        "affixes": [
-            {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Duelist's Leathers (legacy) (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:7c6ffcae8e18fd9625d22eea51cdf23b89dc97ab13069217b66ca47ac0941b31",
-        "armor_effect_source": "c1f7e30f93c9535bc73bec75ed9bcccaf0cd31e12b6f4ea39d952ee118631bb9"
+        "armor_effect_source": "c1f7e30f93c9535bc73bec75ed9bcccaf0cd31e12b6f4ea39d952ee118631bb9",
+        "literal_wiki_source": "b2f0b5fb6cd7d8b97557d70050fca1925926e17c538071f8c7e381d66a839a64"
     },
     {
-        "affixes": [
-            {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Duelist's Leathers (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:e1d0c2a37658e6238878b8f48074faacccbf5a2b03de6cc6bb2d3a3c18a30666",
-        "armor_effect_source": "7d62aa76c710653044540a42df9406f3a28b9976f5af75f22e2a4c5201edcee1"
+        "armor_effect_source": "7d62aa76c710653044540a42df9406f3a28b9976f5af75f22e2a4c5201edcee1",
+        "literal_wiki_source": "8ef444a5fc35d93c606d6356c629b79c4ef2ee518755731c5e573b9f3589c6bf"
     },
     {
         "affixes": [],
@@ -17541,19 +17380,14 @@
         "armor_effect_source": "577d39fe44f68a76652af61b0e0bb6c9b9a48692c91e6befb5e7a32c50b37bf6"
     },
     {
-        "affixes": [
-            {
-                "name": "Whelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Echo of Whelm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9caeeac78379a1877fbb88b381127f7309c52c33d95a06366a8d53d98bfdabb6",
-        "affix_carrier_source": "partial:item:passive:37a4841889e3858d9e10b792e2cb564b00eea45248ce1d0ac93c8a79263ab757"
+        "affix_carrier_source": "partial:item:passive:37a4841889e3858d9e10b792e2cb564b00eea45248ce1d0ac93c8a79263ab757",
+        "literal_wiki_source": "1145de7a6dd50259946462a092d9647c29ddfc325c8e407fcedd22b591a6516e"
     },
     {
         "affixes": [
@@ -17612,11 +17446,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Negation",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Orcus' Magic: Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -17628,7 +17457,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:7a32ccb3d2c23bae3cb848f649838470473ba29ccd1ed773f600710be8a10b63"
+        "affix_carrier_source": "partial:item:passive:7a32ccb3d2c23bae3cb848f649838470473ba29ccd1ed773f600710be8a10b63",
+        "literal_wiki_source": "ff71a93fb43ed30661a8e819a6be47935f6deaff9768d41325d34f5a0098d95d"
     },
     {
         "affixes": [
@@ -18382,20 +18212,15 @@
         "armor_effect_source": "1913051ea22de276488a0c7977a8e61968d4f7471354112e254ece414c5ed92d"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Emissary's Vestments",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:dd0a03ce4ae397cfde7c200b9611349dc4d20497f3185a73504508504cbef1f1",
-        "affix_carrier_source": "partial:category:lines:f38ec6b655815dedb245997520fb4d6f468c104a329fa1bdd7a4fb40a9d05f22"
+        "affix_carrier_source": "partial:category:lines:f38ec6b655815dedb245997520fb4d6f468c104a329fa1bdd7a4fb40a9d05f22",
+        "literal_wiki_source": "36c7220442abaeee123af66b2fed45a8189f28f62ae09a9397cf829777aad29f"
     },
     {
         "affixes": [],
@@ -18901,20 +18726,15 @@
         "affix_carrier_source": "partial:item:activated:ac3fa0f9b59241ea89ce2cd6df04260e955598a677216590e3bfbd5b4f6055db"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Clumsiness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Black Lace Blindfold",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8c29a581450b06c3a7c041148ed0b1d34f3297dc9a8f8dd3f5b8cd4022b44a39",
-        "affix_carrier_source": "partial:lines:27d5b74ffad0be56f931e399dca04f9e5c27f03daee842d6909355757d4801ab"
+        "affix_carrier_source": "partial:lines:27d5b74ffad0be56f931e399dca04f9e5c27f03daee842d6909355757d4801ab",
+        "literal_wiki_source": "d27369fb54c42f9fff4bd6cce4b02713027efec568fbf0401ea7fceb1d00e161"
     },
     {
         "affixes": [],
@@ -19678,19 +19498,14 @@
         "affix_carrier_source": "numeric:eb45955cebb70804b98cb2608607b5aca8a8a694619e369422d2b369967ec39e"
     },
     {
-        "affixes": [
-            {
-                "name": "Coronach",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Coronach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:46375f186acc766d5b1fce9f99d44f8ff2ae422d6f0da202e246d0b9e8d15568"
+        "affix_carrier_source": "partial:item:passive:46375f186acc766d5b1fce9f99d44f8ff2ae422d6f0da202e246d0b9e8d15568",
+        "literal_wiki_source": "c7f9ebc6fcdfd4d562fe1f263d0566d5aff891a1e7f76277b977d1ea8a81fd3d"
     },
     {
         "affixes": [],
@@ -20224,34 +20039,24 @@
         "affix_carrier_source": "numeric:cba03ad9388ef9f2f7a8d806b5e3117239c8049db28f05b863569b618339ff0f"
     },
     {
-        "affixes": [
-            {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Duelist's Leathers (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:3915210bbb1efcc8d1da448a5fc202f88c535e72b24ee7dad952f806654f83fa",
-        "armor_effect_source": "537d495c08918e1594d3b23582f77a89ad6ad89f7cd2622a3c6d934f837c6ced"
+        "armor_effect_source": "537d495c08918e1594d3b23582f77a89ad6ad89f7cd2622a3c6d934f837c6ced",
+        "literal_wiki_source": "77f9c8d50d1bd7a70b7a3d0d35988e73be089bccbb2cb6c24383331269a69dcb"
     },
     {
-        "affixes": [
-            {
-                "name": "Epic Nimbleness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Duelist's Leathers (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:48195358ab9319f4ba151f9ab6ad6e713a3cc73a8684a035f5aea18e9f62d658",
-        "armor_effect_source": "a84c98c60907c49e6e142362a6c8870b204bd3fead890eaa53fc11e4348a5b1d"
+        "armor_effect_source": "a84c98c60907c49e6e142362a6c8870b204bd3fead890eaa53fc11e4348a5b1d",
+        "literal_wiki_source": "279980c03ef8bc37e783b05ad7e59c16211809590f2d318338fc81dc261d79ca"
     },
     {
         "affixes": [],
@@ -21181,19 +20986,14 @@
         "armor_effect_source": "8a56f871ef81040faa779178a4da8e8db46fc5bd11d94442b37dccff32d123ba"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Regeneration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Greatclub of the Scrag",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:35faa6b7eae7e2fd531ceb548cba5c8d619df14187cdf0f899d7dc3687b6c0a0"
+        "affix_carrier_source": "partial:category:item:passive:35faa6b7eae7e2fd531ceb548cba5c8d619df14187cdf0f899d7dc3687b6c0a0",
+        "literal_wiki_source": "62605b8ed58a3e41dcb93d5ea4d2f1d3f072bb934aabed59c8c1b26799e0ff5c"
     },
     {
         "affixes": [],
@@ -21248,20 +21048,15 @@
         "occurrence_source": "340fd647ac5a312195dccb1aa8fb6016120080a229187c77af306a50e51ebd23"
     },
     {
-        "affixes": [
-            {
-                "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Headman's Hood",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:ff0fe049d72281305142ca32b877a425283876d0be837897718295b06724af67"
+        "affix_carrier_source": "partial:item:passive:ff0fe049d72281305142ca32b877a425283876d0be837897718295b06724af67",
+        "literal_wiki_source": "b0e77780bbd189907206d88f961c64c745df158788a33d2e9c40094bcb8539b6"
     },
     {
         "affixes": [],
@@ -21453,24 +21248,14 @@
         "armor_effect_source": "d996161696929312eada05b448b2bb84e57bbe2b0173b397a3f47dd1e648f782"
     },
     {
-        "affixes": [
-            {
-                "name": "Permanent Efficacy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Stability",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Immaculate Globe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:c0346990731e657b7a0ec615c11fec449dc884b9d55b38fae89aed3b66820c49"
+        "affix_carrier_source": "partial:item:passive:c0346990731e657b7a0ec615c11fec449dc884b9d55b38fae89aed3b66820c49",
+        "literal_wiki_source": "946cbfb4d6e60eaa638e77f6c5f4128879bbca9c9e6ad059f4e13ec602bffb2a"
     },
     {
         "affixes": [
@@ -21753,13 +21538,7 @@
         "affix_carrier_source": "lore:22fdf216d40e2da9a17c6a3c69b84cdfb74c5acfe6bc61cb2bebcc4472032a3e"
     },
     {
-        "affixes": [
-            {
-                "name": "Manslayer",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Locus of Vol",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -21767,7 +21546,8 @@
         "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb",
         "affix_carrier_source": "partial:item:passive:8fd0032356cf0d69b82367d39cec14a940d9b3ecba371c77c97163f57bddabf2",
         "occurrence_source": "53e7d11579435fa0047b58a1a0b858718ced5041de7afa0f0754e8c5f7561a0d",
-        "armor_effect_source": "9b3feb03c341be4fd78f33c25eff9ba8d12565ba216b73751a70eba19ff48844"
+        "armor_effect_source": "9b3feb03c341be4fd78f33c25eff9ba8d12565ba216b73751a70eba19ff48844",
+        "literal_wiki_source": "a78a67a0aa51589418b75adac1effd79582f980642a803f23228de2f371d575a"
     },
     {
         "affixes": [],
@@ -22057,13 +21837,8 @@
         "affix_carrier_source": "numeric:5bb4c9f468a2a03259f6dfeab21eab1a7a4c9097c5866c881bf7f7fa32f09f74"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "09288df60328a47bf108a83feff0eed0b1505ee2fabac366291e1778f9940002",
         "name": "Epic Noxious Embers",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -22074,20 +21849,15 @@
         "armor_effect_source": "332cdf47ff8e6d8d479ef09c981c3dd6066fd5f4d4d6918c0cfdbca34ee1aa7b"
     },
     {
-        "affixes": [
-            {
-                "name": "Large Scorpion Poison",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Noxious Fang",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:item:passive:1a837062bb03a717e6309e92dbb3ef4965ce05fa1c5dc1ce07de4b3d16604d41",
-        "occurrence_source": "40508c1825c079518538bd86e53015c32e77b56e886bf70562aa6e247ef28cdf"
+        "occurrence_source": "40508c1825c079518538bd86e53015c32e77b56e886bf70562aa6e247ef28cdf",
+        "literal_wiki_source": "c42bc8f42602a70e73cabdf069a4afc7d5d2c20b5760cbf0377736d42e33dccd"
     },
     {
         "affixes": [],
@@ -22289,13 +22059,8 @@
         "affix_carrier_source": "numeric:6080c536f40c2738b79d03ffb2c75c1a0739b260b55dbdfc3e9ce065bace1d5a"
     },
     {
-        "affixes": [
-            {
-                "name": "Jerky clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "87cbdb42a622a702c432f940331d1e03b1a387ed771830883b43ce5dcc9b0178",
         "name": "Epic Pouch of Jerky",
         "socket_source": "wiki",
         "structure_source": "wiki",
@@ -23514,19 +23279,14 @@
         "affix_carrier_source": "numeric:36ca2dc23e0896616f91a5759db2a98c4689c0a9fd0c4b64d10d481e6b88bdd1"
     },
     {
-        "affixes": [
-            {
-                "name": "Epic Trap the Soul",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Souleater",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:d4a21c2349827a3b213e5429126d7377402fd9ca6c9ebc3e65ea1f1d8b2b2008"
+        "affix_carrier_source": "partial:category:item:passive:d4a21c2349827a3b213e5429126d7377402fd9ca6c9ebc3e65ea1f1d8b2b2008",
+        "literal_wiki_source": "613894fd90e76a6a32572db57427b583a704b024609d746fe923f6633437dac7"
     },
     {
         "affixes": [],
@@ -24156,18 +23916,13 @@
         "affix_carrier_source": "numeric:2488b5d621d65f60ffa3d7e0f49fde53fcb3e00b439f6255414acc5eebdfe408"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Templar's Bastion",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:1d34b44fb9d457a2211b2106aafda98e0ca27720e912101646a8560b62455cb4"
+        "affix_carrier_source": "partial:category:item:passive:1d34b44fb9d457a2211b2106aafda98e0ca27720e912101646a8560b62455cb4",
+        "literal_wiki_source": "964dda4e3a923a815459e8ae12758bd74553c1dde15237e5467712a97573ae18"
     },
     {
         "affixes": [],
@@ -24316,18 +24071,13 @@
         "affix_carrier_source": "numeric:ad133ccc65207a0e11981ba7837136b5ff513ad3bd334ee097737154288cfff0"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Adamantine",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Tourney Armor",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:lines:1f975e30392bbd85dd92e277432a1e018c206bb1af8f3dd6ed9e808e7d56ac56"
+        "affix_carrier_source": "partial:category:lines:1f975e30392bbd85dd92e277432a1e018c206bb1af8f3dd6ed9e808e7d56ac56",
+        "literal_wiki_source": "305e7afcbf4007edcd80cc5693187ae6ee84282d0a7bd68c24913bd350ea64e1"
     },
     {
         "affixes": [],
@@ -25445,19 +25195,14 @@
         "affix_carrier_source": "numeric:58e1e9cbd9b865af097caf43e95f99fcb92cf8ab60e1a8fc8d14099fd4bd7c28"
     },
     {
-        "affixes": [
-            {
-                "name": "Vicious",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fanged Wraps",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e31eb292d81bec504260daa3e8698b5a51f6292ca6afb88c027e62b1d7180928",
-        "affix_carrier_source": "partial:category:item:passive:fc5c694ae79176b93553001992e0d8064e0d14e65b89e7d684129bbc202fcb36"
+        "affix_carrier_source": "partial:category:item:passive:fc5c694ae79176b93553001992e0d8064e0d14e65b89e7d684129bbc202fcb36",
+        "literal_wiki_source": "66394cc25868de7df3f5131182bf21d94aff5625d0e20b36bc3a6f9639ae2757"
     },
     {
         "affixes": [
@@ -25476,13 +25221,7 @@
         "occurrence_source": "708c58f72b9feeaf1fb13aa2da8c79996c075ce2eec334d8f14a8c0fb3f7f817"
     },
     {
-        "affixes": [
-            {
-                "name": "Pick a Card",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Fate, the Knower of All",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -25490,7 +25229,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:eced01df739fd40610a1a8297f6cf25ece66fd1d387e889e6ee34be8742b79e5",
-        "occurrence_source": "e7c57991ff743d6d98e805fa00cb04c48fa419d47dcf4e0567a3754d3c1a369d"
+        "occurrence_source": "e7c57991ff743d6d98e805fa00cb04c48fa419d47dcf4e0567a3754d3c1a369d",
+        "literal_wiki_source": "675c73fc5f4a9ac62ad9b745202c15415c0d7d13b405c28451519a732975d439"
     },
     {
         "affixes": [],
@@ -28514,49 +28254,34 @@
         "affix_carrier_source": "numeric:82ebad08e60fcd6ed24075f9396710c2ee7415a05b05274fe58f330e6b2f71bc"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Ghost-Waking Cloak (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c9c269936d2176cfa9576a93abfd0b81278a815bcd088318d8736d8af9623fc",
-        "affix_carrier_source": "partial:lines:94228e529d88c7113d2fb224ee566fc3be5327ff8d1fa0eeea7ebe7b7720b9f5"
+        "affix_carrier_source": "partial:lines:94228e529d88c7113d2fb224ee566fc3be5327ff8d1fa0eeea7ebe7b7720b9f5",
+        "literal_wiki_source": "6015e2154e0a20dbda25527f4493823268f4452e55b22e37cde5da2f98633b4c"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Ghost-Waking Cloak (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8e6b1364f4a54d70bf1e555b8c72f812913eb6939d445d660235576df2f1a607",
-        "affix_carrier_source": "partial:lines:a0fd7a31238aacdfb8095e2150c0ddcd101cfe63e0043e6c6cf29ccc643120ad"
+        "affix_carrier_source": "partial:lines:a0fd7a31238aacdfb8095e2150c0ddcd101cfe63e0043e6c6cf29ccc643120ad",
+        "literal_wiki_source": "012758657c8a5db63f0f6cee1b62cfdeb759d6a015e904ca88558e0f98e1baed"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Ghost-Waking Cloak (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:28127be28bee0959433f61e8abb212ad12205c5a5fd40ad94f0e8a0d94897796",
-        "affix_carrier_source": "partial:lines:56c6865af300c476fc60a64875a0682dcdc96628254daaa5ef3f925a55dd8ad3"
+        "affix_carrier_source": "partial:lines:56c6865af300c476fc60a64875a0682dcdc96628254daaa5ef3f925a55dd8ad3",
+        "literal_wiki_source": "734c8ce02658fa174a7c80cc8c1d7f04ca7a183a0946fc2f34e2dcd35f1882d2"
     },
     {
         "affixes": [],
@@ -29905,20 +29630,15 @@
         "affix_carrier_source": "numeric:8f5e5de7564cb0db4be27e151cd400304d388ff787c2fd598e6260ec6d8f14fd"
     },
     {
-        "affixes": [
-            {
-                "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Goggles of the Berserker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:834588ad740226cbf6272137d08298dc8c5567639dd2ace0dd53674b61c68a46"
+        "affix_carrier_source": "partial:item:passive:834588ad740226cbf6272137d08298dc8c5567639dd2ace0dd53674b61c68a46",
+        "literal_wiki_source": "501a80e311aab2dd989aebd4621cb193a8fb21ea25ade7494464fc9426420853"
     },
     {
         "affixes": [],
@@ -31788,20 +31508,15 @@
         "affix_carrier_source": "numeric:86b899f35e108222fb582943f7e7b9f86bd1e48f59ad87f8e54f15bd7279d08e"
     },
     {
-        "affixes": [
-            {
-                "name": "Choked by Mother Night",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gulthias Staff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:cf238613c7ebee9eeac4bbd196445ed2ae5cc91191e9a3b3ab373ce9d62ebd82",
-        "affix_carrier_source": "partial:category:item:passive:51adf2802fddf4a03064179a0cf542cdc567b74ae6e01d29978b0acfa6c6690e"
+        "affix_carrier_source": "partial:category:item:passive:51adf2802fddf4a03064179a0cf542cdc567b74ae6e01d29978b0acfa6c6690e",
+        "literal_wiki_source": "7646e58b5540b28a3096bdcf7b97b8061318ae2aafa798355f60c60309d8604b"
     },
     {
         "affixes": [],
@@ -33505,20 +33220,15 @@
         "affix_carrier_source": "numeric:03e0c5048adf130ad7973cb785995b0b2c2b648220cf6796ff0e47f42afb1439"
     },
     {
-        "affixes": [
-            {
-                "name": "Stability",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Immaculate Globe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4204f760633f2d1903b61e598eed7efd75d82d0aa0d259dea4eff295bd26efb4"
+        "affix_carrier_source": "partial:item:passive:4204f760633f2d1903b61e598eed7efd75d82d0aa0d259dea4eff295bd26efb4",
+        "literal_wiki_source": "1eff67f195763dae594bcfdd3e03343d0a67fdd95173f2407b58de5185ee036c"
     },
     {
         "affixes": [],
@@ -34174,19 +33884,14 @@
         "pack_source": "wiki_quests_export:Vault of Night"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Bludgeoning",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Ironweave Tunic",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1e5ccbe9b8826a356434bfa0a9144c76105aacf1821977e9cc1078ec67fb0b4d",
-        "affix_carrier_source": "partial:category:item:passive:84bf785726190070a3fdc17ac510639014aa611f426be2fddee00abc9efd84de"
+        "affix_carrier_source": "partial:category:item:passive:84bf785726190070a3fdc17ac510639014aa611f426be2fddee00abc9efd84de",
+        "literal_wiki_source": "6cf21250f2a709e97d31944fae8fd108b600ed9e17999259fa1ad31602c64c1a"
     },
     {
         "affixes": [],
@@ -34562,20 +34267,15 @@
         "affix_carrier_source": "numeric:ed926a77bc690ec0b5dab8cf5a8fc335d21e8cf32ba8bc753cd035cfba4bf137"
     },
     {
-        "affixes": [
-            {
-                "name": "Tet-zik, The Enlightened Change",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jidz-Tet'ka",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:1e1f771b7ef26ce11e897ce63a3f13e6639cac2c6e9d3869794173906f401419"
+        "affix_carrier_source": "partial:item:passive:1e1f771b7ef26ce11e897ce63a3f13e6639cac2c6e9d3869794173906f401419",
+        "literal_wiki_source": "87d0c3d6044c13fac42729475812b24ca8c791c152826621e5afc623bb7b85e7"
     },
     {
         "affixes": [
@@ -36529,19 +36229,14 @@
         "affix_carrier_source": "numeric:a82ba57a33a0045cc8c0c2fe7a1e8e0da84f103565a2930370cf4ddbbd3399fa"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Slowburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ball o' Yarn",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:31f98d984e5b964ca6d0f1c954099617d05ba9b4397fac802914b209fc076537"
+        "affix_carrier_source": "partial:category:item:passive:31f98d984e5b964ca6d0f1c954099617d05ba9b4397fac802914b209fc076537",
+        "literal_wiki_source": "dedf71825e246ef794748c95ba59efa9dabe9c281cb1994d6b9e5faee3d14d64"
     },
     {
         "affixes": [],
@@ -37874,11 +37569,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Crippling",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Bugkickers",
@@ -37886,7 +37576,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dff95f5c142cf1c1483dd2c5d48b9a85c68cb52e62bb8a4565c7cb2c7d6a2c49",
-        "affix_carrier_source": "partial:item:passive:32274c061f0ea81f78bdb37acff5a2184340982daf695921dc511a709ca36119"
+        "affix_carrier_source": "partial:item:passive:32274c061f0ea81f78bdb37acff5a2184340982daf695921dc511a709ca36119",
+        "literal_wiki_source": "6a40ee2b09f2f3929ccfc5f88e13f20a2af74c3d799ffd2fd7c97796ba18ba47"
     },
     {
         "affixes": [],
@@ -39875,19 +39566,14 @@
         "affix_carrier_source": "numeric:15413365597e4ee206c93f840cb964f3e68d6c491a87ad73d0fed237be2aae68"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Insight",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Corroded Iron Figurine",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:ce7e4f34cf9c995a61c5f12862ed0ea162928af88d88a5ac271c32a7dfcf2435"
+        "affix_carrier_source": "partial:item:passive:ce7e4f34cf9c995a61c5f12862ed0ea162928af88d88a5ac271c32a7dfcf2435",
+        "literal_wiki_source": "92fd38567765cee8a968490a61344439fb9a1327aca91e12569ca42a84954e2e"
     },
     {
         "affixes": [],
@@ -40219,20 +39905,15 @@
         "affix_carrier_source": "numeric:49266387ca120ba33b08ca9bb29f9795f3d5c0e67beb2555c2ae629a82a3291b"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Manslayer",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cruel Baton",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bd4090461a91ac578e5ed7352be3152bf19ee542c7395293d06f7534760ba0c5",
         "affix_carrier_source": "partial:category:item:passive:1dc2c78eab8f6651115a9f4f8108dceb165789ca752fa18db3b60fcc2cbf40e3",
-        "occurrence_source": "b59686f4a375e12e8544bbef747db073250f30be4f614e0f8e9134855b9bfe18"
+        "occurrence_source": "b59686f4a375e12e8544bbef747db073250f30be4f614e0f8e9134855b9bfe18",
+        "literal_wiki_source": "1487380461e32e11d8811a281157d1df8fe476f532fbcbbabba16793cb16651f"
     },
     {
         "affixes": [],
@@ -41356,13 +41037,7 @@
         "armor_effect_source": "464f2b62b1a43aea23675aba1a1a9ef9a9dd08d59dc72228eb0270460f5d421f"
     },
     {
-        "affixes": [
-            {
-                "name": "Roar",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Direbear Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -41370,7 +41045,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "56dda341c38bbece17fe33a246ebd11e78fc3c6484b1c45082d66c9b100a9d56"
+        "occurrence_source": "56dda341c38bbece17fe33a246ebd11e78fc3c6484b1c45082d66c9b100a9d56",
+        "literal_wiki_source": "43c049e4026a4241784118688e252a239763a08e503853816b5da41095ebf57f"
     },
     {
         "affixes": [],
@@ -42643,19 +42319,14 @@
         "armor_effect_source": "a9badb62efa25bae4518ca495bca5d53ab2d438b4a9e0e6b04d0789269066a77"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Whelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Echo of Whelm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d1883eedd7166b5afae57fd351638f493ec6341010f01000e00335293a68453e",
-        "affix_carrier_source": "partial:item:passive:43095b289c62264d35c664cabb2a9f70a32c90440f78ee5c60fa3145f2576e33"
+        "affix_carrier_source": "partial:item:passive:43095b289c62264d35c664cabb2a9f70a32c90440f78ee5c60fa3145f2576e33",
+        "literal_wiki_source": "9eb48e54645af8d9d3d5284c2a9afb79c1792ad2abcabcad2270d1dc945db4fc"
     },
     {
         "affixes": [
@@ -42785,20 +42456,15 @@
         "armor_effect_source": "fde367f791e417f43daa29f3e3f76c883e7dedcb2fef55200623bd8ce351cbed"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Emissary's Vestments",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:12207f8e0e1955be1433b91694c83bcc06628c0f259a44b1658d69b41c635035",
-        "affix_carrier_source": "partial:category:lines:75e5715c341c53acda3c05a92eb75d34871bb29459e764d11316857404de50d6"
+        "affix_carrier_source": "partial:category:lines:75e5715c341c53acda3c05a92eb75d34871bb29459e764d11316857404de50d6",
+        "literal_wiki_source": "a3c369e46733bd91c2514f45943a083b0187a465cc3fe44fb7dae5c6d2a5e3fe"
     },
     {
         "affixes": [],
@@ -46689,13 +46355,7 @@
         "armor_effect_source": "056df10513735ba559aed56c62ac82fa0482a4ad9d2a3e02ba8d5d46fe9026d0"
     },
     {
-        "affixes": [
-            {
-                "name": "Superior Stability",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Immaculate Globe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -46703,7 +46363,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:passive:b5099d0b547a72d6f79e84b964dad8d0f193d861f0b89304490a4216c133d784",
-        "armor_effect_source": "f0a483863de85390097b1b5fbc36ed87e74124f7bc69685d97e46c85667718fc"
+        "armor_effect_source": "f0a483863de85390097b1b5fbc36ed87e74124f7bc69685d97e46c85667718fc",
+        "literal_wiki_source": "4c97ba0b3d0834c4d732e5ff88097f44462167c4f95781a1bc4377443358456f"
     },
     {
         "affixes": [],
@@ -48411,13 +48072,7 @@
         "affix_carrier_source": "numeric:f3689979c353cb0b88f4f2ce378003861da064cf6df9012c40c5f4ed51c6f138"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Cursespewing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Masthead",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -48425,7 +48080,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "named_scale_source": 666249,
-        "affix_carrier_source": "partial:category:item:passive:639518af6402ef481336ba84527909aefdcba8eacdd394f301420e489d89673d"
+        "affix_carrier_source": "partial:category:item:passive:639518af6402ef481336ba84527909aefdcba8eacdd394f301420e489d89673d",
+        "literal_wiki_source": "af5442d7d230f64f5f8c6c7b5cf5f2c42bf1b0926eddc26a232629a9a27fd5f3"
     },
     {
         "affixes": [],
@@ -48885,20 +48541,15 @@
         "affix_carrier_source": "numeric:7d9b0eabc258129276af593badccd65af3f0994306453a591a313380a2f2540b"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Trap the Soul",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Necronomicannon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:a38705a1a1a11f199c492abf2711fded159dbaabde14a414660f27087477a83b"
+        "affix_carrier_source": "partial:item:passive:a38705a1a1a11f199c492abf2711fded159dbaabde14a414660f27087477a83b",
+        "literal_wiki_source": "011a6f33406024041dd863b1effc2d1ffc570f65e461b443fd4591f53d180078"
     },
     {
         "affixes": [],
@@ -49085,13 +48736,8 @@
         "affix_carrier_source": "numeric:0546fca7aeb272bd0bd5f821267271a0374f06e7db11b48d8fe828827175ba4f"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "606875470eb35319b098b9c43e69c470b18fed36d4b683b9c16dc3a0609e1a56",
         "name": "Legendary Ornamented Dagger (level 32)",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -49100,13 +48746,8 @@
         "affix_carrier_source": "partial:lines:602fa59d54bb56bcdde8aeba1ef7d11d836b90e7f4385421fd85a367befa6434"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "1197876b4340808d0316f82b84470f59580eb88bfa7911abf371a521c43d4b4d",
         "name": "Legendary Ornamented Dagger (level 36)",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -49824,13 +49465,8 @@
         "affix_carrier_source": "partial:category:0:0:9c8f982922d488685e7415c90ab8d28963e0226064e574ee295886bb5895fb85"
     },
     {
-        "affixes": [
-            {
-                "name": "Jerky clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "e46f1fc0441e1ea8c3d6a819dddbf21b65e06c333873806f36416027b3562425",
         "name": "Legendary Pouch of Jerky",
         "socket_source": "wiki",
         "structure_source": "wiki",
@@ -50232,13 +49868,7 @@
         "affix_carrier_source": "numeric:b9db1381003bffa2a1ce8e5b3b609b671b04bdd76026eb1a0ab208735ccac6d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Repeating Light Crossbow of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -50246,7 +49876,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:55542895fbd038f2e932954d3df6ad8456639682d9fc8ad4afb10aa97da08b8c",
-        "affix_carrier_source": "partial:item:passive:7c1e6882919bc6bdfb5ea1144c21b7a0ad70a286b41e5e7a3c2aae490deea7e3"
+        "affix_carrier_source": "partial:item:passive:7c1e6882919bc6bdfb5ea1144c21b7a0ad70a286b41e5e7a3c2aae490deea7e3",
+        "literal_wiki_source": "085564e51eb911850fc4a304b71fe013dff7532a9a296d66342b6e28aa10da35"
     },
     {
         "affixes": [],
@@ -52837,19 +52468,14 @@
         "affix_carrier_source": "partial:lines:164af34a9ad1e4a19a90345e6ca5ce5b73ab9a5c92b69a9de9a09d63a6c52815"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Trap the Soul",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Souleater",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5e460c0d644923eff40700911388089b47f2fea24bc2e026a965d5c76e12b98a",
-        "affix_carrier_source": "partial:category:item:passive:a5745cdfff2ab8dacb086bb7798304fe1db3bba6d7475596730856e8608ebb78"
+        "affix_carrier_source": "partial:category:item:passive:a5745cdfff2ab8dacb086bb7798304fe1db3bba6d7475596730856e8608ebb78",
+        "literal_wiki_source": "7a5baf127d2dfe2dffdd02bcd46f9686080f5e2a55a62970e2818cf59dff6be6"
     },
     {
         "affixes": [],
@@ -52978,20 +52604,15 @@
         "slavers_set_source": "6569c10eb9440e8a378abc26b4f4153b67a734d7565df3f3d230062115881935"
     },
     {
-        "affixes": [
-            {
-                "name": "Crushing Tsunami",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Splintermast",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:36369a8d95749fede20b470a4af0629a550ae5bd0abbfa56404bd5b5d6f12e8e"
+        "affix_carrier_source": "partial:category:item:passive:36369a8d95749fede20b470a4af0629a550ae5bd0abbfa56404bd5b5d6f12e8e",
+        "literal_wiki_source": "5e9436b844d7b1f1138af5709e320220b8fbd19947f8a4035a39fe6e3b5c08ce"
     },
     {
         "affixes": [],
@@ -53104,20 +52725,15 @@
         "affix_carrier_source": "numeric:e1f099693649188982d032712d3fe89e072a659583b90ae73205c3b242b26982"
     },
     {
-        "affixes": [
-            {
-                "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Steel-Toed Steps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:1bae5b663121f0d6e00f421c375e2b6f8489e436efab1d8f38739d1760150d80"
+        "affix_carrier_source": "partial:lines:1bae5b663121f0d6e00f421c375e2b6f8489e436efab1d8f38739d1760150d80",
+        "literal_wiki_source": "0da2380e7ee9b9531e180b10c4cd0598552ebc26baf8854506ab1e3a5e2e55ce"
     },
     {
         "affixes": [],
@@ -53182,20 +52798,15 @@
         "affix_carrier_source": "numeric:ed9b16d8746ee9161a2491135489260272699bdf96204c86c5a4d0e529982099"
     },
     {
-        "affixes": [
-            {
-                "name": "Weighty Asset",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Stone Shoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:309877428a1ce465c7676e7101fd1c4afe6a4569948f8be920d15f49507391de"
+        "affix_carrier_source": "partial:item:passive:309877428a1ce465c7676e7101fd1c4afe6a4569948f8be920d15f49507391de",
+        "literal_wiki_source": "09fc1b7e9b5648d90d51ca7253668e7d6f7bca7d54f3d0eaec7d58c0876b72e5"
     },
     {
         "affixes": [],
@@ -53240,20 +52851,15 @@
         "affix_carrier_source": "partial:category:item:passive:48311bc4e33e988f53f5ab2c2af9cad323460496d07657ec7041fef123cd9d97"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Storm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:passive:7873c9e39432a70534f79e1f57cd7cd16ae924a6d2f11ee65e405bd3a6698a68",
-        "occurrence_source": "4086223d68f4a1e2dcdcb39b209e3743f0d65e8a5b34f8441405476e830e6ef8"
+        "occurrence_source": "4086223d68f4a1e2dcdcb39b209e3743f0d65e8a5b34f8441405476e830e6ef8",
+        "literal_wiki_source": "066fd017b727a085d7e2bceb2b3eab4b745aa6696ffae9d310b4cf2a7f4a7e84"
     },
     {
         "affixes": [],
@@ -53440,20 +53046,15 @@
         "affix_carrier_source": "partial:category:item:passive:216398fff9c5f9d76f5171bc584bdd2e572955b108275b114c540da5f4d254a2"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Inevitable Balance",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Sunken Radiance",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bd7fd520b0407b28fb1ed9a18584462820bad77afbc32c69482a18bd19cb885c",
         "affix_carrier_source": "partial:category:item:passive:0f7620fde86a0b85fa0a78d5dbdd30669a03ba8c97e65bf19979962ab2312c28",
-        "armor_effect_source": "80e35233fae1c7a8ef2c5f42380e3610cfab379d46b58c27d7dde12d2fca503d"
+        "armor_effect_source": "80e35233fae1c7a8ef2c5f42380e3610cfab379d46b58c27d7dde12d2fca503d",
+        "literal_wiki_source": "0a7a30fdc8869a0c9a5b69828819db645834e71a7af7340040e5055132f6ba01"
     },
     {
         "affixes": [],
@@ -54023,19 +53624,14 @@
         "affix_carrier_source": "numeric:8a2b11c28d20fbc71fc7a1906d82100ab38638962f36ab2c4e63299595019ad6"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "50"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Templar's Bastion",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:b8a8b7a2fc97f7329d93860d9181ccaf4c08c64008d311fd34bbf15c36c23fa4"
+        "affix_carrier_source": "partial:category:item:passive:b8a8b7a2fc97f7329d93860d9181ccaf4c08c64008d311fd34bbf15c36c23fa4",
+        "literal_wiki_source": "40e8f070d38cb355b9499bc2744a643e8494a5006855e49a3f9188e5ab390db8"
     },
     {
         "affixes": [],
@@ -54992,13 +54588,8 @@
         "lost_purpose_source": "72293632b14503a9aa73c23b0a45632950a6baffd6951af2a1e1b20496deb42e"
     },
     {
-        "affixes": [
-            {
-                "name": "Jerky clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "e6f2eef05486333cd713ab5d552c03c907d502dc9f205f577eb2828b0b4af188",
         "name": "Legendary Unkor's Cleaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -55328,20 +54919,15 @@
         "occurrence_source": "ba3f6507fb8c2eb7eb1bc6fc7f0777524f0212e1e46f7aa794c8dfc96ea1c1b5"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Manslayer",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Warden's Hand Turret",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f79a5ca0d45fc45be9df5a0279e93a476a1502082066bfc2e0df30dc9833dfda",
         "affix_carrier_source": "partial:category:item:passive:bb2766c2d900bdaa7bd7b5e610b744fb1d084bc43633c7583acde2d7615a0857",
-        "occurrence_source": "ed3447119378bda0d3f97562de9bfdffb78e35886f53a3d60db737f860f67e5a"
+        "occurrence_source": "ed3447119378bda0d3f97562de9bfdffb78e35886f53a3d60db737f860f67e5a",
+        "literal_wiki_source": "1a06b3642d801227e6132c3a49993bc63a1ff40258fedaeb7c04b9e03aa9a0e4"
     },
     {
         "affixes": [],
@@ -55441,11 +55027,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Crippling",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Webs of the Drow Penitent",
@@ -55456,7 +55037,8 @@
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "f0a3994dc1ca327086963c46a45f20598a6445698670c324bd944bc2b074996d",
         "affix_carrier_source": "partial:category:0:0:dedb4ee8c357af151652401caf6f06b74749c63d1496731e12d5b28c42395144",
-        "occurrence_source": "f09025bea57172ab159faf184030cabb10f2135cb058b231f941b1200cd77631"
+        "occurrence_source": "f09025bea57172ab159faf184030cabb10f2135cb058b231f941b1200cd77631",
+        "literal_wiki_source": "25b78bc55e498baaf56a84f94e85255f55965dd87f80327d9477ba7801422ff2"
     },
     {
         "affixes": [],
@@ -55783,19 +55365,14 @@
         "affix_carrier_source": "numeric:8ae4fb69a671361ff18fa4e36f9d92524f458f52f013c8687b37c9eb3a18f785"
     },
     {
-        "affixes": [
-            {
-                "name": "Woodsman's Guile",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lenses of the Woodsman",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "reward_pack_source": "071e6d55244351b87da365f31f4dc0ab4f89064f30451447118803d8e777cff8",
-        "armor_effect_source": "832ce2b877d923c36c9666d4dc794bfb4e9c1c7e7ac0c7762a5e74f64badfb84"
+        "armor_effect_source": "832ce2b877d923c36c9666d4dc794bfb4e9c1c7e7ac0c7762a5e74f64badfb84",
+        "literal_wiki_source": "59577209474dc4bdb51d2a4b4d65cbc7ed149848265f3f6c66ff828f7337219f"
     },
     {
         "affixes": [],
@@ -57434,20 +57011,15 @@
         "armor_effect_source": "fdaf3796047c48acbc11523d63e91ddf2a7162e560a30cba5878a80e16d0b546"
     },
     {
-        "affixes": [
-            {
-                "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Mace of the Wraith",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a710f4666873a2c2862f732ba101e5f87acfb33f3e54c2c5c8cc4515a46580f4",
         "affix_carrier_source": "partial:item:first:e3076438e7ede144698b86c88c79a2f3c92781f0db0ea119baafbfd1cb3ca1c8",
-        "armor_effect_source": "13c47233962c40f98feb72ba5d8dbbc20a31eac6bb5f08bfb312416fd308c0c7"
+        "armor_effect_source": "13c47233962c40f98feb72ba5d8dbbc20a31eac6bb5f08bfb312416fd308c0c7",
+        "literal_wiki_source": "c1e1c028fd7b81bd6335fab927f4b186c33c73b9b63be8319926a4308f610a63"
     },
     {
         "affixes": [],
@@ -58279,20 +57851,15 @@
         "affix_carrier_source": "partial:item:passive:9d3b49564bebbb27d5c5c1b27279ec5c0787b5146e4421d23ceec4e7f929e09a"
     },
     {
-        "affixes": [
-            {
-                "name": "Vertigo",
-                "type": "Quality",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Many-Hooked Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:90cf7f6dd6f77cf1136c0ade1c5e7ea485b3f2020580a643a45e68aab2d22d4f"
+        "affix_carrier_source": "partial:lines:90cf7f6dd6f77cf1136c0ade1c5e7ea485b3f2020580a643a45e68aab2d22d4f",
+        "literal_wiki_source": "f2734b23449d134a587096a2908dcbde42f44c353255b19d07527cb8878b756f"
     },
     {
         "affixes": [],
@@ -58565,20 +58132,15 @@
         "affix_carrier_source": "numeric:ba32a7131bb40794158648f76b9077a3cf9e13aae2fa426fecba3974ca6b926e"
     },
     {
-        "affixes": [
-            {
-                "name": "Cursespewing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Masthead",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:c8f8405bd45e18b4691d7f7dd4c1b2671e1b3ea597e0e40fa95e6e386b5588ba"
+        "affix_carrier_source": "partial:category:item:passive:c8f8405bd45e18b4691d7f7dd4c1b2671e1b3ea597e0e40fa95e6e386b5588ba",
+        "literal_wiki_source": "282a484253dcca441bf56818ea131c589035de47cdf190108f7f90589cc8cc7d"
     },
     {
         "affixes": [],
@@ -59522,19 +59084,14 @@
         "affix_carrier_source": "numeric:aec6c892b04eacad372c79912983f932af7fec6b1330abe6b6adb592587633c3"
     },
     {
-        "affixes": [
-            {
-                "name": "Proficiency: Greatclub",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moonhowl Axe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b93092ecf0335c63e745a92cc3485dcbf706f2fc2b9e9fd3adb862ac5ea699e2",
-        "affix_carrier_source": "partial:category:item:passive:f3479bd144da71638f5511e58cf33555db1f51519dff53ec81e4132ab5e03d23"
+        "affix_carrier_source": "partial:category:item:passive:f3479bd144da71638f5511e58cf33555db1f51519dff53ec81e4132ab5e03d23",
+        "literal_wiki_source": "0ebc0f4d84a350df61f05139d43d37d5894273e0e3c22b25dff2572ecda38350"
     },
     {
         "affixes": [],
@@ -60761,20 +60318,15 @@
         "affix_carrier_source": "numeric:b76aefa1b980860c16c0a4ec7942f10ddcd1e286ebc6e1cdd9fe0e2f00e866e5"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Exceptional",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Mythic Bone Crusher",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:de6b0326008b1739658b22a3815e912abc440466ffc7cfa96be8627faaf3030f"
+        "affix_carrier_source": "partial:category:item:passive:de6b0326008b1739658b22a3815e912abc440466ffc7cfa96be8627faaf3030f",
+        "literal_wiki_source": "a11846c7bd3051981cdb63821bfb9392540d7920d6f6f1624af8a8379c29027a"
     },
     {
         "affixes": [],
@@ -60963,20 +60515,15 @@
         "url_source": "wiki_socket_path:9df88cccbaf15ea5e78be29af9308389894f67d46826d486b1f21ffdee5954c3"
     },
     {
-        "affixes": [
-            {
-                "name": "Trap the Soul",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Necronomicannon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:0b61f0ed2dc03bbefa1aa7d5cf85710df4d1b332da9efd230a41d382c9a9f136"
+        "affix_carrier_source": "partial:item:passive:0b61f0ed2dc03bbefa1aa7d5cf85710df4d1b332da9efd230a41d382c9a9f136",
+        "literal_wiki_source": "2ba4c85bbbc4065a675645e9f8b95d4345b99768ae328e2ddee546cc349d5881"
     },
     {
         "affixes": [],
@@ -61089,11 +60636,6 @@
     {
         "affixes": [
             {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "5"
@@ -61104,15 +60646,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5bd7fb03b2b4304060eea1ef1e5f0f1baf4c1c79f9758dff86b6924e7565d1b8",
-        "affix_carrier_source": "partial:item:passive:6a641479818d5dd76371a96c9be024e659fca6c9d9de4daba68eef5d21eecd33"
+        "affix_carrier_source": "partial:item:passive:6a641479818d5dd76371a96c9be024e659fca6c9d9de4daba68eef5d21eecd33",
+        "literal_wiki_source": "edef3e9c01f0ac0f0484a4c8a055fb05048ba7b3a5633fc6ef914e782bce7dd9"
     },
     {
         "affixes": [
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
@@ -61124,15 +60662,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2eecd1ea3dd21c71782edb543d83e14d9ab0b1e048fed676e151595e7553d024",
-        "affix_carrier_source": "partial:item:passive:a5c10c3eabd3189f927850852070dc7fbe6b855058088b9562da99e33c973250"
+        "affix_carrier_source": "partial:item:passive:a5c10c3eabd3189f927850852070dc7fbe6b855058088b9562da99e33c973250",
+        "literal_wiki_source": "c173b41c7c5750d13dfed4347010173ab31fc852a669970518657b30bec75b4e"
     },
     {
         "affixes": [
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
@@ -61144,15 +60678,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:b234946ff92148690744424a2705494a2242aa3b992065fa3076d9efaa6f85b9"
+        "affix_carrier_source": "partial:item:passive:b234946ff92148690744424a2705494a2242aa3b992065fa3076d9efaa6f85b9",
+        "literal_wiki_source": "367ccc63a8a64794aac03358584d2132dbc8e15fabbe24cf2c5226682e8c6462"
     },
     {
         "affixes": [
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
@@ -61164,15 +60694,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:22650b18c0ebadaf6650a94d94221a966be1bbf5c3978b396dd64af61a10dea8"
+        "affix_carrier_source": "partial:item:passive:22650b18c0ebadaf6650a94d94221a966be1bbf5c3978b396dd64af61a10dea8",
+        "literal_wiki_source": "2e5330f124f04f822fb86fc2612420ea2093c1a2b634f9d4432675a53b32c009"
     },
     {
         "affixes": [
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
@@ -61184,7 +60710,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:3ced22706d6ba8965849df2427e59bc7c2e5b3271f599c6c29c13dce359107f9"
+        "affix_carrier_source": "partial:item:passive:3ced22706d6ba8965849df2427e59bc7c2e5b3271f599c6c29c13dce359107f9",
+        "literal_wiki_source": "db27778f956bc157011df3d77cec5e1f24dfa87422d6de086d85d65d9db8349c"
     },
     {
         "affixes": [],
@@ -64066,19 +63593,14 @@
         "affix_carrier_source": "numeric:63ef1d062b64371199020beee0ec81af0195b4fb1cf5ed87385edf049439fd3c"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse of Clumsiness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Piledriver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4ae2b4a41ebc11d2f4f769678328fc4c9474d236ef2067aa0c1e49b2fe7dd932",
-        "affix_carrier_source": "partial:category:item:passive:bd2ff934d8203a1905eef266f4f1021d15799759fb684f00ec6e45645912d339"
+        "affix_carrier_source": "partial:category:item:passive:bd2ff934d8203a1905eef266f4f1021d15799759fb684f00ec6e45645912d339",
+        "literal_wiki_source": "b8cec49f0ffc732d27ee7ea1ce2348f665b62e106142c370f6b182be9f12084c"
     },
     {
         "affixes": [
@@ -64467,13 +63989,7 @@
         "affix_carrier_source": "numeric:48dc08a9e8fb5fc0bf449e8187a06225357677a9fa15e99cdde046e8d0ae340a"
     },
     {
-        "affixes": [
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Poniard of Pain",
         "quest_source": "wiki",
         "rare": true,
@@ -64481,16 +63997,12 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:6ddadff3c84d909b537230891426de63932cd69f861061144d65b269f8a38ad1",
-        "armor_effect_source": "2a02e5633a175e944a0c78b2b1960b3156fea1ae9eebf294bf2576327d672ef0"
+        "armor_effect_source": "2a02e5633a175e944a0c78b2b1960b3156fea1ae9eebf294bf2576327d672ef0",
+        "literal_wiki_source": "aa3da2e588ed6df28b962267735a4cfbcd3902612386fa8064a731cd9a234c69"
     },
     {
-        "affixes": [
-            {
-                "name": "Jerky clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
+        "literal_wiki_source": "165644d53cb51e11a8cfb1fb63acc1d3256b1e8990fa7100cf0e25291bd99dd9",
         "name": "Pouch of Jerky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -65667,20 +65179,15 @@
         "armor_effect_source": "5c171ed0335f2746cbd3ef0ee7d1cfe72389c1ee923c514eb0246bd28a039d0d"
     },
     {
-        "affixes": [
-            {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rahl's Wrath",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:56b58f0c52f17cdde3b5068e1a9518e98adea1d68e38311320068bf3ba29883c",
         "pack_source": "wiki_quests_export:Ruins of Threnal",
-        "affix_carrier_source": "partial:category:item:passive:dc1f78b02f65d8b0353c7bf465b4018cc966f8afe90dfbabab0be620d39baaf4"
+        "affix_carrier_source": "partial:category:item:passive:dc1f78b02f65d8b0353c7bf465b4018cc966f8afe90dfbabab0be620d39baaf4",
+        "literal_wiki_source": "8ea98834b2e218094cb59f30192ba146a10ad2fba9e480fde450b277eebf47d5"
     },
     {
         "affixes": [],
@@ -65954,13 +65461,7 @@
         "affix_carrier_source": "numeric:696e13ad04cc2aecd9c616c81f14f21a8514d1b7576f130618742999ff9e0a69"
     },
     {
-        "affixes": [
-            {
-                "name": "Rebellion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Rebellion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -65969,7 +65470,8 @@
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:f70250f468c69e34b0171ea3b9b319bd4dbb2d5952a0afc1391d000e3ae86487",
         "occurrence_source": "5f8320517a175b45fad034a790ae583f6cdc08a5d3d2583e27d3c10952e3329f",
-        "armor_effect_source": "3da08b0d61ab3fa1fa8f81abc61ca1bd76da008495013f329369c5be36c1a3bb"
+        "armor_effect_source": "3da08b0d61ab3fa1fa8f81abc61ca1bd76da008495013f329369c5be36c1a3bb",
+        "literal_wiki_source": "98879f9d85a012695474a15edc9ffd10be49e59a3a97c552204f1e45d8c583bb"
     },
     {
         "affixes": [],
@@ -66115,11 +65617,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Radiance",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "The Crownblade's Blessing clicky",
                 "type": "Bool",
                 "value": 1
@@ -66131,7 +65628,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:74bee7185dad8a3dc9fa30cf51a7604be49d1e64ecb7da0e0527dda623ab9f60",
-        "affix_carrier_source": "partial:item:passive:8b761000f02c1bb8f2abe03f1d26fdd39fab65b742be691f7a2f117afd28a423"
+        "affix_carrier_source": "partial:item:passive:8b761000f02c1bb8f2abe03f1d26fdd39fab65b742be691f7a2f117afd28a423",
+        "literal_wiki_source": "3d10475dddbcbcc2b96a64855be9482c4f4e232c9de3f1f46d3f378951ab84b5"
     },
     {
         "affixes": [
@@ -66349,11 +65847,6 @@
     {
         "affixes": [
             {
-                "name": "Radiance",
-                "type": "Insight",
-                "value": "47"
-            },
-            {
                 "name": "Coalesced Flame",
                 "type": "Bool",
                 "value": 1
@@ -66366,7 +65859,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:a9f568cd512ea6ed0edc2162cee10e1e3392a00640019222ab7653ac03270ead"
+        "affix_carrier_source": "partial:lines:a9f568cd512ea6ed0edc2162cee10e1e3392a00640019222ab7653ac03270ead",
+        "literal_wiki_source": "3469a2c28cfe72bde729cd89d81bde16a84569504e36f38c05ca336b5c53e128"
     },
     {
         "affixes": [],
@@ -66616,18 +66110,13 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Alertness",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9fdbc6593ac9c15ff749c0f07a1bee84556ddbbfadf7110467dab4628cf23639",
-        "affix_carrier_source": "partial:lines:c491685b3236f2c76dd8aeed1829973acf539753b0eb66169aec967a2a16bb0f"
+        "affix_carrier_source": "partial:lines:c491685b3236f2c76dd8aeed1829973acf539753b0eb66169aec967a2a16bb0f",
+        "literal_wiki_source": "45daaa79d0bb19f1edb839192fa440ae672745f2819f0a95dfd87188f2eb80f6"
     },
     {
         "affixes": [
@@ -66760,7 +66249,7 @@
     {
         "affixes": [
             {
-                "name": "Increases spellcasting, melee, and ranged threat by 15%✔",
+                "name": "Increases spellcasting, melee, and ranged threat by 15%\u2714",
                 "type": "Bool",
                 "value": 1
             }
@@ -67209,91 +66698,61 @@
         "affix_carrier_source": "numeric:663b570f18750654b59abcd3af80a5c21e73dd4f5d58fcf9fe3f2ccd7b903c09"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Djinn (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a7c9003ec755856ab61160a4066da0da6e423ad692d07a0e04b06d9ab1c2d6a5",
-        "affix_carrier_source": "partial:lines:016ab1f27b4dcf96402b31aed3ec408a83aa81087b52d9d4364b436b3a1c741d"
+        "affix_carrier_source": "partial:lines:016ab1f27b4dcf96402b31aed3ec408a83aa81087b52d9d4364b436b3a1c741d",
+        "literal_wiki_source": "e3506aae76efcd3b226ed64a30d279114623b952789a72e46c30ef6462b57afa"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Djinn (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7f53b1c337b42b1593c5b017ebf3ae0b47105b962f8bdeea54133fc68697cb7b",
-        "affix_carrier_source": "partial:lines:06b065a248d586e49db7f45e6dec02593449f580ac49a7c0aa6fa0dfc1a70c12"
+        "affix_carrier_source": "partial:lines:06b065a248d586e49db7f45e6dec02593449f580ac49a7c0aa6fa0dfc1a70c12",
+        "literal_wiki_source": "d35e54353e4a044e049227fa27a617498d2532581ec1847d59207dede1eefc9f"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Djinn (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e8e9e361cc325d9c5f376135b4e5b0b009713dee0b1f6623632849d25e216de1",
-        "affix_carrier_source": "partial:lines:ad5d8b69556c6484c748f279e34668b69eedf301306cf172cc615a491a722b70"
+        "affix_carrier_source": "partial:lines:ad5d8b69556c6484c748f279e34668b69eedf301306cf172cc615a491a722b70",
+        "literal_wiki_source": "26663dec422b65ede2aa578dd04024cd2ccd115220a9c205920fda997d4ebf55"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Djinn (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f6244a3d6ece8574d750f8c13b61f76acbbc80b975b4c23c9b78a63f56d07d19",
-        "affix_carrier_source": "partial:lines:bbcb90e74122eebb8bcaacab0248a18834eb822da075aacc9f19102d3711de9c"
+        "affix_carrier_source": "partial:lines:bbcb90e74122eebb8bcaacab0248a18834eb822da075aacc9f19102d3711de9c",
+        "literal_wiki_source": "1953ac2702f631acb19e993b61c08cba5cb83a4bdbe337ed9edaa7605238e351"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Djinn (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6449ad03f05b52b182b8db18b042078f22bec1400bed71993f7bf7a911e15966",
-        "affix_carrier_source": "partial:lines:f56cddfdbe676aabedc608dc3f9b8dd331d493fb84b183a3d05e9ce12b024987"
+        "affix_carrier_source": "partial:lines:f56cddfdbe676aabedc608dc3f9b8dd331d493fb84b183a3d05e9ce12b024987",
+        "literal_wiki_source": "90c5d8beb777c542e440047ec4e7f6f1b31fe112a9e94dd716d091dc90d2e573"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Djinn (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:40f13c48e7613d8041f22922a7294a6cd4d383e06474e46e9f4bcd44f021efb5",
-        "affix_carrier_source": "partial:lines:830bf3ac6afb50e46f16debfd23eea557933ad976d3165e0af674cf56606ca94"
+        "affix_carrier_source": "partial:lines:830bf3ac6afb50e46f16debfd23eea557933ad976d3165e0af674cf56606ca94",
+        "literal_wiki_source": "4b0661e79deb8201e5befba53a888f798e8adebbab78c1f5205a56a0a463fed9"
     },
     {
         "affixes": [
@@ -68861,13 +68320,7 @@
         "affix_carrier_source": "numeric:4601bb3e2c85535b0f6f0d15680b794f7ce5f5f278d453809b4b32240244bf88"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Slicing Winds",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Salazar, Borne of Hemlock",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -68875,7 +68328,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:30a01201e00e02d54da76f29976607c8479aeebd18efa33047da47ef1128e4db",
-        "occurrence_source": "82c1435cdd5dbca4037611c483311cfe77541871842005dd9f003541f6589924"
+        "occurrence_source": "82c1435cdd5dbca4037611c483311cfe77541871842005dd9f003541f6589924",
+        "literal_wiki_source": "478ee60ab2bc4f243b863a9e3b4f43e405b930c9b87a311df39473afe3420aff"
     },
     {
         "affixes": [],
@@ -69869,18 +69323,13 @@
         "affix_carrier_source": "numeric:c7207bacc83bbcf57dd0fc565cf1f9bf26d847068faf325d620e5d8357124a0d"
     },
     {
-        "affixes": [
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:cc44e080d308a42e98addfe39b3d8aa6211d5cff917016ec7d8e9ec9a3baca93"
+        "affix_carrier_source": "partial:item:passive:cc44e080d308a42e98addfe39b3d8aa6211d5cff917016ec7d8e9ec9a3baca93",
+        "literal_wiki_source": "e6a6bd6644bf41003fd70774b7385314a7dcce08e518389f3ae2e826295f6278"
     },
     {
         "affixes": [],
@@ -70198,52 +69647,37 @@
         "url_source": "wiki_receipt_path:3cfe46560e8c46b07564effa832bacba7855f4ff2c21bb39812134c6300febd2"
     },
     {
-        "affixes": [
-            {
-                "name": "Flawed Shadowscale Armor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadow Dragonhide Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:2395e57b5fb73dddb2d486592346bfe741e3f0c3d590c2d777c69443b79ce26b",
-        "armor_effect_source": "79ecb5579b471d727a6fd805c969e337a9850a0de03a415dd1cf035deb2c3ac5"
+        "armor_effect_source": "79ecb5579b471d727a6fd805c969e337a9850a0de03a415dd1cf035deb2c3ac5",
+        "literal_wiki_source": "37b7d4f4da533cae00ce1d75dc3af3f8e28a6b4f94553e2e75f67406ea5f32ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Flawed Shadowscale Armor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadow Dragonplate Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:072832d62a7df9383eb05b56ff8aa3d0b9198ff4f6e3e9252b537b29fe07e324",
-        "armor_effect_source": "7e6a99fbfe377d97d5c3c783a92d84088582c9839fd71f6d9972d4952ce6efd7"
+        "armor_effect_source": "7e6a99fbfe377d97d5c3c783a92d84088582c9839fd71f6d9972d4952ce6efd7",
+        "literal_wiki_source": "1d16919cf968739f233fb22e6ffecad52f6621f5cdf6f816d7e7f3b0b14cb786"
     },
     {
-        "affixes": [
-            {
-                "name": "Flawed Shadowscale Armor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadow Dragonscale Armor",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:activated:8a1e47152c423143be86990351cee0c988efcb512816f3d148d5640cb12170ac",
-        "armor_effect_source": "06960ee1bf43191df4ac9ec2342790073be44020109c00c99aa20325fb4588a2"
+        "armor_effect_source": "06960ee1bf43191df4ac9ec2342790073be44020109c00c99aa20325fb4588a2",
+        "literal_wiki_source": "60993f89e7a46b6eec31870448e3046f3456e2f6121bd3b05b191ec0ea3c1fcb"
     },
     {
         "affixes": [],
@@ -70392,11 +69826,6 @@
     {
         "affixes": [
             {
-                "name": "Twilight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "7"
@@ -70409,16 +69838,11 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e1420fbb05070fdf90758f89900588ae278674a1400017e3ee5b34935a894192",
         "affix_carrier_source": "partial:category:0:0:9e9c16873957cb27952deca099979c1f44b91d57af4787b948fe6588b48fc345",
-        "occurrence_source": "a0a56fe8cc0bcf97ea0952cafb44c79d8487079b951d664b943f3572fb3170cf"
+        "occurrence_source": "a0a56fe8cc0bcf97ea0952cafb44c79d8487079b951d664b943f3572fb3170cf",
+        "literal_wiki_source": "522b2f9c46fec2d76f74501328aa9bf63a16ac61274ec9dc0634db75abee3acc"
     },
     {
-        "affixes": [
-            {
-                "name": "Twilight",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowmail (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -70426,16 +69850,11 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88e760a195a70e88d0d8088c590e09f377c98d6dde4605ceb6cb38a623eeb588",
         "affix_carrier_source": "partial:category:0:0:0c0f9bde9643046ba00a99f911532051494eeb18920ed49a1a61b21774750227",
-        "occurrence_source": "ea682094afc25fab28552414b8dbe292cd06ad7145dcca5cbb5535b69f3b334e"
+        "occurrence_source": "ea682094afc25fab28552414b8dbe292cd06ad7145dcca5cbb5535b69f3b334e",
+        "literal_wiki_source": "cee711cf58a1e7d67a794112d6020f05026dbcb1a33093d647623125d89a4af9"
     },
     {
-        "affixes": [
-            {
-                "name": "Twilight",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowmail (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -70443,15 +69862,11 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:015e561fb4fe2c5e0e5a8c47e045bdd075f61ad61b675b85d9695da9e49ac8d9",
         "affix_carrier_source": "partial:category:0:0:afdce4e55a7d8812b12922d5855ceef3f59e36484ca9fc231cc396a2511b00a1",
-        "occurrence_source": "dcaaeaf08c0fded99b4f69d90b58ccc42a32a9a36950f7025a26f45a665a96ce"
+        "occurrence_source": "dcaaeaf08c0fded99b4f69d90b58ccc42a32a9a36950f7025a26f45a665a96ce",
+        "literal_wiki_source": "4cf4019db0176d494eeb0e9c04f5ef72014afb9ab385433b78265ba3c1dac8f9"
     },
     {
         "affixes": [
-            {
-                "name": "Greater Twilight",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wizardry",
                 "type": "Enhancement",
@@ -70465,15 +69880,11 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bfad5d5f5cc6672c1b8d8b8c95efb4ecb22756be1adf5dbe5b0c0c4458ddbee1",
         "affix_carrier_source": "partial:category:0:0:c62d6c61bc2fa7e13ed770220340db1cb43cd937291dcb46ca35fbd14bccd3e7",
-        "occurrence_source": "f3126aa991a43c38fa673061a645134cbd6646654a50eea37ae092237ad90236"
+        "occurrence_source": "f3126aa991a43c38fa673061a645134cbd6646654a50eea37ae092237ad90236",
+        "literal_wiki_source": "8a4a95a9251ed595dd0c7911cef655d219e4c1e13301059bbf052527afb17977"
     },
     {
         "affixes": [
-            {
-                "name": "Greater Twilight",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wizardry",
                 "type": "Enhancement",
@@ -70487,16 +69898,11 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50b352a2a2818abd0a72681e00a892a875fe366cbfcea5cfc7412e8dd571cd26",
         "affix_carrier_source": "partial:category:0:0:7705faed227a60c7f2acbcdd0fb3e06022c71c192570ca31e75a1cd907b5b922",
-        "occurrence_source": "c393d16981952902985486a696dde775a90eddbad49e68ad5aeb5f9ec8d65e2f"
+        "occurrence_source": "c393d16981952902985486a696dde775a90eddbad49e68ad5aeb5f9ec8d65e2f",
+        "literal_wiki_source": "16343abf7697b29e81a1188266c3ad26fbac647140bf56a205be256a643166cf"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Twilight",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowmail (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -70504,7 +69910,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2da2d2183b3ea5d907bba2d3f8c639623b35d28b583c11eccd97900a6e21b3bf",
         "affix_carrier_source": "partial:category:0:0:657487bd846507f1bbb05b7101bd070fed8eff14b422300f6e0dfdbf95163fbb",
-        "occurrence_source": "4daa949d2264124a98bfadc2238c083e955d6031615e0616add8982dfc69f185"
+        "occurrence_source": "4daa949d2264124a98bfadc2238c083e955d6031615e0616add8982dfc69f185",
+        "literal_wiki_source": "4a4a8d8fd9dba0c1dcbe4fa2bb67e343a9c710b3ab996f2a9619a7fd184ffeb5"
     },
     {
         "affixes": [
@@ -70980,13 +70387,7 @@
         "armor_effect_source": "4a6434292ae8b6636447acfbd0b464f7a229b1edc5dac8b9349f8792de6beb36"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Lesser Sunburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -70996,16 +70397,11 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:05232b4032726c46ead4297d7a6aa6323addc36dcd2a769d1cc10a7b8d7196ab"
+        "affix_carrier_source": "partial:item:passive:05232b4032726c46ead4297d7a6aa6323addc36dcd2a769d1cc10a7b8d7196ab",
+        "literal_wiki_source": "d5514a26b8ad119c6ca484ee40a97ddd37ee42a620d12845c8cf74d0140bbf08"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Lesser Sunburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -71015,7 +70411,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:0ca67fa330d422a1a5ffca14705be33d2f341fa8a74d936d6c4c33b676c408b6"
+        "affix_carrier_source": "partial:item:passive:0ca67fa330d422a1a5ffca14705be33d2f341fa8a74d936d6c4c33b676c408b6",
+        "literal_wiki_source": "654eb4302d2f190093309bb6c8bd41513b8547c09a3a39be3e90cb85e3b848b8"
     },
     {
         "affixes": [],
@@ -71032,13 +70429,7 @@
         "armor_effect_source": "6d379b2f38179f8726024cb9be320cea3a3533e3bd927fc0c28426d527d5ad49"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Greater Sunburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -71048,16 +70439,11 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:ad1753e87a6564c3592a57f899e8fe90019370d84895239a16205a4105ca4399"
+        "affix_carrier_source": "partial:item:passive:ad1753e87a6564c3592a57f899e8fe90019370d84895239a16205a4105ca4399",
+        "literal_wiki_source": "d8ccfe53530bae14ebd955fcaf263e80ce53ffa3e4412939dd59ad2a7ec74476"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield of Greater Sunburst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -71067,7 +70453,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:59880fbcb72a06a4354eebc60c962ba2b7411b99b51d679e4d58765ab6e65959"
+        "affix_carrier_source": "partial:item:passive:59880fbcb72a06a4354eebc60c962ba2b7411b99b51d679e4d58765ab6e65959",
+        "literal_wiki_source": "2bffdffdce5561da34e4ce6aad92b18d59097515125edc65c71b20feca255efa"
     },
     {
         "affixes": [
@@ -75506,20 +74893,15 @@
         "armor_effect_source": "d4a8208a1eef0c1f07973fecc8143bda02d2fcb6a16ea7d1ba5a79d3ef232fa5"
     },
     {
-        "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Quality",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Storm's Harness",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:item:passive:446cd8c343c4434456ee414e5bae76bd32bf4db7a131bf184f67ea8b7664493d",
-        "armor_effect_source": "82116940e7993b26228e6bb08594926972be754923d79e21c42da9b3c1c01ad7"
+        "armor_effect_source": "82116940e7993b26228e6bb08594926972be754923d79e21c42da9b3c1c01ad7",
+        "literal_wiki_source": "142e150082c0658c8ddcdbf364edbf50de4685ed2b6d7655eef3d628af1d67e4"
     },
     {
         "affixes": [],
@@ -79522,11 +78904,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Negation",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Graz'zt's Magic: Trap the Soul",
                 "type": "Bool",
                 "value": 1
@@ -79539,7 +78916,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf",
         "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e",
-        "affix_carrier_source": "partial:item:passive:d51b5fd5cfc9de11963da34abf0c4a6058b442f3f102191e06a85f5173cb10c6"
+        "affix_carrier_source": "partial:item:passive:d51b5fd5cfc9de11963da34abf0c4a6058b442f3f102191e06a85f5173cb10c6",
+        "literal_wiki_source": "1c868ec1691e0cd1cc19b1539afccd01d653f9fab7d7fd69e4333f6345be607f"
     },
     {
         "affixes": [],
@@ -83221,13 +82599,7 @@
         "armor_effect_source": "fe65a77bb77944c97159a487bf49c6729f6b1ac38d48f53a84fbfa658fdf239e"
     },
     {
-        "affixes": [
-            {
-                "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Webs of the Drow Penitent",
         "quest_source": "wiki",
         "rare": true,
@@ -83237,7 +82609,8 @@
         "cloth_prefix_source": "0f1afdd3e18032914d4a03f51e69e4d1e0e9de1498d08bfd7b9a8da66b79ada6",
         "affix_carrier_source": "partial:category:0:0:97bcea3301f4b14ce066aa195aa89faee785bffa7f29fb0c533ae2da5fb105d4",
         "occurrence_source": "a22e19743982e106cf93c15a10ac112371c772e93e2e034070a3f17b315364b9",
-        "armor_effect_source": "bfe12048428a0253ffec5c1c52079e9829ea0e60150acbbe005e0a6ee2c67987"
+        "armor_effect_source": "bfe12048428a0253ffec5c1c52079e9829ea0e60150acbbe005e0a6ee2c67987",
+        "literal_wiki_source": "5b7928ee980bb3e4f40e4481d8bc6853bcfa92c193489e1e14a6e0e3ecc62b6b"
     },
     {
         "affixes": [],

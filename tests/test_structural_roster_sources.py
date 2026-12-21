@@ -2047,7 +2047,8 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     from src import wiki_affix_carriers as c
     hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
     receipts = json.loads(c.SHARD.read_text())["records"]
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 105
     assert sum(len(row["coordinates"]) for row in hosts.values()) == 337
@@ -2212,7 +2213,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     from src import wiki_affix_carriers as c
     rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
     receipts = json.loads(c.SHARD.read_text())["records"]
-    items = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    items = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
@@ -2566,7 +2568,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     from src import wiki_affix_carriers as carriers
     records = json.loads(carriers.SHARD.with_name("item_occurrence_prefixes.json").read_text())["records"]
     receipts = json.loads(carriers.SHARD.read_text())["records"]
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = [item for item in raw if "occurrence_source" in item]
     # First Course Finder has two matching ordinal hosts at each tier.
     from collections import Counter
@@ -2601,7 +2604,8 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
 def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
     assert len(records) == 740 and owners.keys() == records.keys()
@@ -5947,7 +5951,8 @@ def test_followon_rough_hide_undying_clickies_and_coins_keep_distinct_scope():
         (7185, "Souvenir Coin", "Seeker", "Exceptional", "3"),
         (5167, "Legendary Souvenir Coin", "Seeker", "Exceptional", "5"),
     )
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     recipes = json.loads(c.SHARD.read_text())["records"]
     rows = c.item_occurrence_hosts()
     variant_groups = {
@@ -5981,3 +5986,162 @@ def test_followon_rough_hide_undying_clickies_and_coins_keep_distinct_scope():
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(bind(dict(item, affixes=[*item["affixes"], grant]), row), recipe, row)
     assert len(expected) == 30
+
+
+def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    records = json.loads(source.RECEIPTS.read_bytes())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    selected = {item["name"]: item for item in raw if "literal_wiki_source" in item}
+    assert len(selected) == len(records) == 124
+    assert selected.keys() == records.keys()
+    assert sum(len(r["occurrences"]) for r in records.values()) == 129
+    types = {}
+    for name, proof in records.items():
+        item = selected[name]
+        restored = source.restore(item, metadata[name])
+        assert "literal_wiki_source" not in restored
+        indices = {o["raw"] for o in proof["occurrences"]}
+        assert [a for i, a in enumerate(restored["affixes"]) if i not in indices] == item["affixes"]
+        for o in proof["occurrences"]:
+            grant = restored["affixes"][o["raw"]]
+            assert grant == source.literal_grant(o["printed"], o["kind"])
+            assert restored["affixes"].count(grant) == 1
+            types[grant["type"]] = types.get(grant["type"], 0) + 1
+    assert types == {"Bool": 93, "Insight": 5, "Quality": 8, "Exceptional": 1,
+                     "-": 2, "Piercing": 6, "Chaotic": 1, "Evil": 5,
+                     "Adamantine": 1, "Bludgeoning": 1, "Lawful": 6}
+
+    n = "Legendary Corroded Iron Figurine"
+    item, meta, proof = selected[n], metadata[n], records[n]
+    negative = deepcopy(proof)
+    negative["occurrences"][0]["printed"] = "Insightful Stunning +60"
+    with TestCase().assertRaisesRegex(ValueError, "source field"):
+        source.restore(dict(item, literal_wiki_source=source.digest(negative)), meta, negative)
+    with TestCase().assertRaisesRegex(ValueError, "mismatched literal source identity"):
+        source.restore(item, dict(meta, revid=meta["revid"] + 1))
+    with TestCase().assertRaisesRegex(ValueError, "explicitly state"):
+        source.literal_grant("Stunning +6", "numeric")
+    with TestCase().assertRaisesRegex(ValueError, "explicitly state"):
+        source.literal_grant("Insightful Stunning -6", "numeric")
+    duplicate = source.literal_grant(proof["occurrences"][0]["printed"], "numeric")
+    tail = [*item["affixes"], duplicate]
+    bad_proof = dict(proof, residual=source.digest(tail))
+    with TestCase().assertRaisesRegex(ValueError, "duplicate literal source"):
+        source.restore(dict(item, affixes=tail, literal_wiki_source=source.digest(bad_proof)), meta, bad_proof)
+
+    with TestCase().assertRaisesRegex(ValueError, "one reviewed qualifier"):
+        source.literal_grant("DR 5/Good or Lawful", "damage_reduction")
+    with TestCase().assertRaisesRegex(ValueError, "one reviewed qualifier"):
+        source.literal_grant("Deathblock", "damage_reduction")
+
+
+def test_jerky_manual_clickies_bind_exact_item_tooltips_and_keep_other_hosts():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    proof_rows = json.loads(source.RECEIPTS.read_bytes())["records"]
+    grant = dict(name="Jerky clicky", type="Bool", value=1)
+    for i, name, rev, cl, charges in (
+            (2169, "Epic Pouch of Jerky", 630278, 30, 5),
+            (6304, "Pouch of Jerky", 634005, 10, 3)):
+        item, mp, proof = raw[i], metadata[name], proof_rows[name]
+        assert item["name"] == name and item["affixes"] == []
+        assert mp["revid"] == rev
+        binding = proof["occurrences"][0]["clicky_receipt"]
+        assert binding == dict(category="/page/Category:Jerky_clicky_items", charges=charges,
+                               uses_per_day=charges, caster_level=cl)
+        assert source.restore(item, mp, proof)["affixes"] == [grant]
+        for key, value in (("caster_level", 99), ("uses_per_day", 0),
+                           ("charges", 0), ("category", "/page/Jerky")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0]["clicky_receipt"][key] = value
+            with TestCase().assertRaisesRegex(ValueError, "changed manual Jerky"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), mp, bad)
+    for i in (2385,):
+        assert grant in raw[i]["affixes"] and raw[i]["name"] not in proof_rows
+
+
+def test_legendary_jerky_tooltips_keep_tier_recharges_and_retention_distinct():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    proofs = json.loads(source.RECEIPTS.read_bytes())["records"]
+    for i, name, rev, count, cl, has_suffix in (
+            (4872, "Legendary Pouch of Jerky", 632707, 5, 30, True),
+            (5373, "Legendary Unkor's Cleaver", 645952, 3, 10, False)):
+        row = raw[i]
+        assert row["name"] == name and metadata[name]["revid"] == rev
+        p = proofs[name]
+        [o] = p["occurrences"]
+        charge_line = f"Jerky — {count} Charges"
+        full = f"{charge_line} (Recharged/Day:{count})"
+        assert o["printed"] == (full if has_suffix else charge_line)
+        assert o["clicky_receipt"] == dict(category="/page/Category:Jerky_clicky_items",
+            charges=count, uses_per_day=count, caster_level=cl, recharge_per_day=count, displayed=full)
+        assert source.restore(row, metadata[name], p)["affixes"] == [
+            dict(name="Jerky clicky", type="Bool", value=1)]
+        for key, value in (("displayed", charge_line), ("recharge_per_day", 99), ("caster_level", 99)):
+            q = deepcopy(p)
+            q["occurrences"][0]["clicky_receipt"][key] = value
+            with TestCase().assertRaisesRegex(ValueError, "changed manual Jerky"):
+                source.restore(dict(row, literal_wiki_source=source.digest(q)), metadata[name], q)
+
+
+def test_epic_noxious_embers_manual_lesser_maximize_keeps_its_separate_enlarge():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())[2148]
+    name = "Epic Noxious Embers"
+    meta = HM.load()["records"][name]
+    proof = json.loads(source.RECEIPTS.read_bytes())["records"][name]
+    assert raw["name"] == name and not raw["affixes"] and meta["revid"] == 684823
+    assert source.restore(raw, meta, proof)["affixes"] == [
+        dict(name="Lesser Maximize clicky", type="Bool", value=1)]
+    for field, wrong in (("uses_per_day", 3), ("caster_level", 30), ("charges", 0)):
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["clicky_receipt"][field] = wrong
+        with TestCase().assertRaisesRegex(ValueError, "changed Lesser Maximize activation"):
+            source.restore(dict(raw, literal_wiki_source=source.digest(bad)), meta, bad)
+    with TestCase().assertRaises(ValueError):
+        source.literal_grant("Efficient Metamagic - Enlarge II", "lesser_maximize_clicky")
+
+
+def test_both_legendary_ornamented_daggers_keep_three_use_lesser_maximize():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    receipts = json.loads(source.RECEIPTS.read_bytes())["records"]
+    for ordinal, ml, revision in ((4800, 32, 718274), (4801, 36, 716978)):
+        name = f"Legendary Ornamented Dagger (level {ml})"
+        item, meta, proof = items[ordinal], metadata[name], receipts[name]
+        assert item["name"] == name and meta["revid"] == revision and not item["affixes"]
+        [o] = proof["occurrences"]
+        assert o["position"] == 5 and o["raw"] == 0 and o["printed"] == source.DAGGER_MAXIMIZE_TEXT
+        assert o["clicky_receipt"] == dict(category=source.LESSER_MAXIMIZE_CATEGORY,
+                                            charges=3, uses_per_day=3, caster_level=12)
+        assert source.restore(item, meta, proof)["affixes"] == [
+            dict(name="Lesser Maximize clicky", type="Bool", value=1)]
+        for field, wrong in (("charges", 5), ("caster_level", 30), ("uses_per_day", 2)):
+            changed = deepcopy(proof)
+            changed["occurrences"][0]["clicky_receipt"][field] = wrong
+            with TestCase().assertRaisesRegex(ValueError, "changed Lesser Maximize activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+    for ordinal in (2151, 2152):
+        assert dict(name="Lesser Maximize clicky", type="Bool", value=1) in items[ordinal]["affixes"]
+        assert items[ordinal]["name"] not in receipts

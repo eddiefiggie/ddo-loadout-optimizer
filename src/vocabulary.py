@@ -119,7 +119,7 @@ def iter_affixes(obj, *, assembled=False):
     if isinstance(obj, dict):
         if assembled and "wiki_groups" in obj and "groups" in obj:
             raise IntegrityError("Essence placement metadata supplied as assembled grants")
-        has_receipt = "affix_carrier_source" in obj or "armor_effect_source" in obj
+        has_receipt = any(k in obj for k in ("affix_carrier_source", "armor_effect_source", "literal_wiki_source"))
         if has_receipt:
             rows = _item_affixes(obj)
             yield from (_explicit_grants(rows) if assembled else rows)
@@ -898,6 +898,9 @@ def lint_affix_names(names, distinct_pairs=None):
 # --------------------------------------------------- U6.5 co-occurrence distinctness detector
 
 def _item_affixes(item):
+    if "literal_wiki_source" in item:
+        from src.wiki_literal_grants import resolve_raw
+        item = resolve_raw(item)
     if "affix_carrier_source" in item:
         from src.wiki_affix_carriers import carrier_affixes
         return carrier_affixes(item)[1]

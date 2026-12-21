@@ -1,0 +1,2193 @@
+{
+  "records": {
+    "Arraetrikos' Bane (level 15)": {
+      "revision": 628321,
+      "url": "/page/Item:Arraetrikos%27_Bane_(level_15)",
+      "ml": 15,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "Insightful Proof Against Poison +2",
+          "kind": "numeric"
+        },
+        {
+          "raw": 1,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Quality Proof Against Disease +1",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Arraetrikos' Bane (level 29)": {
+      "revision": 628322,
+      "url": "/page/Item:Arraetrikos%27_Bane_(level_29)",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "Insightful Proof Against Poison +4",
+          "kind": "numeric"
+        },
+        {
+          "raw": 1,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Quality Proof Against Disease +2",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Battleworn Chainmail": {
+      "revision": 708329,
+      "url": "/page/Item:Battleworn_Chainmail",
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 0,
+          "printed": "Masterwork",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Boots of Blessed Travels": {
+      "revision": 628666,
+      "url": "/page/Item:Boots_of_Blessed_Travels",
+      "ml": 26,
+      "slot": "Boots",
+      "type": "Feet items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Quality Armor Mastery +2",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bottled Rainstorm": {
+      "revision": 628698,
+      "url": "/page/Item:Bottled_Rainstorm",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Insightful Power of the Frozen Storm +74",
+          "kind": "numeric"
+        },
+        {
+          "raw": 1,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Quality Power of the Frozen Storm +36",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bugkickers": {
+      "revision": 685052,
+      "url": "/page/Item:Bugkickers",
+      "ml": 4,
+      "slot": "Boots",
+      "type": "Feet items",
+      "occurrences": [
+        {
+          "raw": 1,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Crippling",
+          "kind": "presence"
+        }
+      ],
+      "residual": "bd7bae960c1b6611feac10bcdca91302918ce0a1de1413d7990b6ab6de1d1b11"
+    },
+    "Club of the Holy Flame (starter)": {
+      "revision": 640746,
+      "url": "/page/Item:Club_of_the_Holy_Flame_(starter)",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Starter",
+          "kind": "presence"
+        }
+      ],
+      "residual": "2ef550bbc6474f308825b1c9766bb2d74fab75718d8dbafe0eabfb08adbdaff2"
+    },
+    "Emissary's Vestments": {
+      "revision": 708648,
+      "url": "/page/Item:Emissary%27s_Vestments",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Quality Stunning +1",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Bugkickers": {
+      "revision": 703079,
+      "url": "/page/Item:Legendary_Bugkickers",
+      "ml": 33,
+      "slot": "Boots",
+      "type": "Feet items",
+      "occurrences": [
+        {
+          "raw": 1,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Crippling",
+          "kind": "presence"
+        }
+      ],
+      "residual": "c01cebed4c30708df2b28a2a5cd633cfc96760740a0d69a10a6aacadaf511ae0"
+    },
+    "Legendary Corroded Iron Figurine": {
+      "revision": 691883,
+      "url": "/page/Item:Legendary_Corroded_Iron_Figurine",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Insightful Stunning +6",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Emissary's Vestments": {
+      "revision": 654027,
+      "url": "/page/Item:Legendary_Emissary%27s_Vestments",
+      "ml": 28,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Quality Stunning +3",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Webs of the Drow Penitent": {
+      "revision": 718242,
+      "url": "/page/Item:Legendary_Webs_of_the_Drow_Penitent",
+      "ml": 35,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "occurrences": [
+        {
+          "raw": 1,
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "printed": "Crippling",
+          "kind": "presence"
+        }
+      ],
+      "residual": "c01cebed4c30708df2b28a2a5cd633cfc96760740a0d69a10a6aacadaf511ae0"
+    },
+    "Many-Hooked Greaves": {
+      "revision": 633425,
+      "url": "/page/Item:Many-Hooked_Greaves",
+      "ml": 26,
+      "slot": "Boots",
+      "type": "Feet items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Quality Vertigo +3",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Mythic Bone Crusher": {
+      "revision": 633655,
+      "url": "/page/Item:Mythic_Bone_Crusher",
+      "ml": 26,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 5,
+          "printed": "Exceptional Stunning +2",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Resplendant Fury": {
+      "revision": 634196,
+      "url": "/page/Item:Resplendant_Fury",
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Insightful Radiance +47",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "87a4db5d28ca49e1516af1e7400aaba12b98444925c39eaf814463dbcc0ab33e"
+    },
+    "Ring of Alertness": {
+      "revision": 634225,
+      "url": "/page/Item:Ring_of_Alertness",
+      "ml": 1,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "Starter",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadow Dragonhide Armor": {
+      "revision": 708602,
+      "url": "/page/Item:Shadow_Dragonhide_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 7,
+          "printed": "Flawed Shadowscale Armor",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadow Dragonplate Armor": {
+      "revision": 708437,
+      "url": "/page/Item:Shadow_Dragonplate_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 7,
+          "printed": "Flawed Shadowscale Armor",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadow Dragonscale Armor": {
+      "revision": 708496,
+      "url": "/page/Item:Shadow_Dragonscale_Armor",
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 7,
+          "printed": "Flawed Shadowscale Armor",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowmail (level 16)": {
+      "revision": 708483,
+      "url": "/page/Item:Shadowmail_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Twilight",
+          "kind": "presence"
+        }
+      ],
+      "residual": "15160712ac2ba4e5d3fbf482709a1242c2cc0dff5a0a25ebab481ec12cd806cc"
+    },
+    "Shadowmail (level 17)": {
+      "revision": 708485,
+      "url": "/page/Item:Shadowmail_(level_17)",
+      "ml": 17,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Twilight",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowmail (level 18)": {
+      "revision": 708486,
+      "url": "/page/Item:Shadowmail_(level_18)",
+      "ml": 18,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Twilight",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowmail (level 23)": {
+      "revision": 708492,
+      "url": "/page/Item:Shadowmail_(level_23)",
+      "ml": 23,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Greater Twilight",
+          "kind": "presence"
+        }
+      ],
+      "residual": "56b5e31bd538c78d8d21f8812f8ee59ce99baa7e34f200ef06ddad13ae0904ac"
+    },
+    "Shadowmail (level 24)": {
+      "revision": 708494,
+      "url": "/page/Item:Shadowmail_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Greater Twilight",
+          "kind": "presence"
+        }
+      ],
+      "residual": "56b5e31bd538c78d8d21f8812f8ee59ce99baa7e34f200ef06ddad13ae0904ac"
+    },
+    "Shadowmail (level 25)": {
+      "revision": 708495,
+      "url": "/page/Item:Shadowmail_(level_25)",
+      "ml": 25,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Greater Twilight",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Storm's Harness": {
+      "revision": 699528,
+      "url": "/page/Item:Storm%27s_Harness",
+      "ml": 27,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 2,
+          "printed": "Quality Stunning +3",
+          "kind": "numeric"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Webs of the Drow Penitent": {
+      "revision": 708330,
+      "url": "/page/Item:Webs_of_the_Drow_Penitent",
+      "ml": 11,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "printed": "Crippling",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ball o' Yarn": {
+      "revision": 668179,
+      "url": "/page/Item:Ball_o%27_Yarn",
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Darts",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Slowburst",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Direbear Belt": {
+      "revision": 629534,
+      "url": "/page/Item:Direbear_Belt",
+      "ml": 5,
+      "slot": "Belt",
+      "type": "Waist items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "printed": "Roar",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Duelist's Leathers (legacy) (level 12)": {
+      "revision": 708561,
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 4,
+          "printed": "Superior Nimbleness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Duelist's Leathers (legacy) (level 16)": {
+      "revision": 708573,
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 4,
+          "printed": "Superior Nimbleness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Echo of Whelm": {
+      "revision": 629704,
+      "url": "/page/Item:Echo_of_Whelm",
+      "ml": 9,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Whelming Shockwave",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Echo of the Wand of Orcus": {
+      "revision": 714124,
+      "url": "/page/Item:Echo_of_the_Wand_of_Orcus",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Legendary Negation",
+          "kind": "presence"
+        }
+      ],
+      "residual": "cc12716714f35b7b946bb4ae1fa58b76986ef315d52322671865e6b712333da5"
+    },
+    "Epic Duelist's Leathers (legacy) (level 20)": {
+      "revision": 708579,
+      "url": "/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 4,
+          "printed": "Superior Nimbleness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Duelist's Leathers (legacy) (level 24)": {
+      "revision": 708597,
+      "url": "/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 4,
+          "printed": "Epic Nimbleness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Locus of Vol": {
+      "revision": 693990,
+      "url": "/page/Item:Epic_Locus_of_Vol",
+      "ml": 27,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 3,
+          "printed": "Manslayer",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Souleater": {
+      "revision": 640376,
+      "url": "/page/Item:Epic_Souleater",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Epic Trap the Soul",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Ball o' Yarn": {
+      "revision": 668225,
+      "url": "/page/Item:Legendary_Ball_o%27_Yarn",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Darts",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Legendary Slowburst",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Cruel Baton": {
+      "revision": 670016,
+      "url": "/page/Item:Legendary_Cruel_Baton",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 2,
+          "printed": "Legendary Manslayer",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Direbear Belt": {
+      "revision": 632114,
+      "url": "/page/Item:Legendary_Direbear_Belt",
+      "ml": 29,
+      "slot": "Belt",
+      "type": "Waist items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "printed": "Roar",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Echo of Whelm": {
+      "revision": 632152,
+      "url": "/page/Item:Legendary_Echo_of_Whelm",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Legendary Whelming Shockwave",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Masthead": {
+      "revision": 666249,
+      "url": "/page/Item:Legendary_Masthead",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Great Crossbows",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Legendary Cursespewing",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Necronomicannon": {
+      "revision": 722687,
+      "url": "/page/Item:Legendary_Necronomicannon",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Legendary Trap the Soul",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Souleater": {
+      "revision": 632963,
+      "url": "/page/Item:Legendary_Souleater",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Legendary Trap the Soul",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Warden's Hand Turret": {
+      "revision": 670766,
+      "url": "/page/Item:Legendary_Warden%27s_Hand_Turret",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Great Crossbows",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 2,
+          "printed": "Legendary Manslayer",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Masthead": {
+      "revision": 666207,
+      "url": "/page/Item:Masthead",
+      "ml": 7,
+      "slot": "Weapon",
+      "type": "Great Crossbows",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Cursespewing",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Necronomicannon": {
+      "revision": 676775,
+      "url": "/page/Item:Necronomicannon",
+      "ml": 5,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Trap the Soul",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Nether Grasps (level 17)": {
+      "revision": 649309,
+      "url": "/page/Item:Nether_Grasps_(level_17)",
+      "ml": 17,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Diversion 20% (Insight)",
+          "kind": "presence"
+        }
+      ],
+      "residual": "a118cf8c42c868b372572a1cf55beb898afee880f0b9f7952b62505dc154c4f8"
+    },
+    "Nether Grasps (level 18)": {
+      "revision": 649290,
+      "url": "/page/Item:Nether_Grasps_(level_18)",
+      "ml": 18,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Diversion 20% (Insight)",
+          "kind": "presence"
+        }
+      ],
+      "residual": "a118cf8c42c868b372572a1cf55beb898afee880f0b9f7952b62505dc154c4f8"
+    },
+    "Nether Grasps (level 23)": {
+      "revision": 649253,
+      "url": "/page/Item:Nether_Grasps_(level_23)",
+      "ml": 23,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Diversion 20% (Insight)",
+          "kind": "presence"
+        }
+      ],
+      "residual": "a118cf8c42c868b372572a1cf55beb898afee880f0b9f7952b62505dc154c4f8"
+    },
+    "Nether Grasps (level 24)": {
+      "revision": 649313,
+      "url": "/page/Item:Nether_Grasps_(level_24)",
+      "ml": 24,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Diversion 20% (Insight)",
+          "kind": "presence"
+        }
+      ],
+      "residual": "b488916e227e7e818a379fbe954d4fbfba952a8d8c3483f11789b4f5a20732bf"
+    },
+    "Nether Grasps (level 25)": {
+      "revision": 649311,
+      "url": "/page/Item:Nether_Grasps_(level_25)",
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Diversion 20% (Insight)",
+          "kind": "presence"
+        }
+      ],
+      "residual": "b488916e227e7e818a379fbe954d4fbfba952a8d8c3483f11789b4f5a20732bf"
+    },
+    "Shield of Morning (level 18)": {
+      "revision": 649742,
+      "url": "/page/Item:Shield_of_Morning_(level_18)",
+      "ml": 18,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Shield of Lesser Sunburst",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shield of Morning (level 19)": {
+      "revision": 649753,
+      "url": "/page/Item:Shield_of_Morning_(level_19)",
+      "ml": 19,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Shield of Lesser Sunburst",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shield of Morning (level 27)": {
+      "revision": 649756,
+      "url": "/page/Item:Shield_of_Morning_(level_27)",
+      "ml": 27,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Shield of Greater Sunburst",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shield of Morning (level 28)": {
+      "revision": 649757,
+      "url": "/page/Item:Shield_of_Morning_(level_28)",
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Shield of Greater Sunburst",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "The Shadow Lord's Arcana": {
+      "revision": 714344,
+      "url": "/page/Item:The_Shadow_Lord%27s_Arcana",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Legendary Negation",
+          "kind": "presence"
+        }
+      ],
+      "residual": "c85fb33ccc8bfea626849416d42b3bc205f1fb5d0517e724b730f44ffb17d707"
+    },
+    "Accomplice": {
+      "revision": 628141,
+      "url": "/page/Item:Accomplice",
+      "ml": 9,
+      "slot": "Cloak",
+      "type": "Back items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "Curse of Repulsiveness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Acrida, the Caustic Arbalest": {
+      "revision": 666239,
+      "url": "/page/Item:Acrida,_the_Caustic_Arbalest",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Great Crossbows",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Meltscale",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Antipode, Fist of the Horizon": {
+      "revision": 672325,
+      "url": "/page/Item:Antipode,_Fist_of_the_Horizon",
+      "ml": 23,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Antipodal",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Baphomet's Reign": {
+      "revision": 700300,
+      "url": "/page/Item:Baphomet%27s_Reign",
+      "ml": 35,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 4,
+          "printed": "Mind Drain",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Black Lace Blindfold": {
+      "revision": 628572,
+      "url": "/page/Item:Black_Lace_Blindfold",
+      "ml": 7,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "Curse of Clumsiness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Blightstaff": {
+      "revision": 688274,
+      "url": "/page/Item:Blightstaff",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 6,
+          "printed": "Inflict Blight",
+          "kind": "presence"
+        },
+        {
+          "raw": 1,
+          "table": "ordered_numeric_category_rows",
+          "position": 7,
+          "printed": "Legendary Earthgrab Guard",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Chains of Yeenoghu": {
+      "revision": 699244,
+      "url": "/page/Item:Chains_of_Yeenoghu",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Blood Rage",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Clouded Dreams": {
+      "revision": 690597,
+      "url": "/page/Item:Clouded_Dreams",
+      "ml": 28,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 4,
+          "printed": "Mind Drain",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Death's Touch": {
+      "revision": 690585,
+      "url": "/page/Item:Death%27s_Touch",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Negative Energy Spike",
+          "kind": "presence"
+        }
+      ],
+      "residual": "96a2e15475b94947f2a0f50db3a8cee352830e9a87a621121846f60c1b4f3f39"
+    },
+    "Epic Black Lace Blindfold": {
+      "revision": 629839,
+      "url": "/page/Item:Epic_Black_Lace_Blindfold",
+      "ml": 25,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 4,
+          "printed": "Curse of Clumsiness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Coronach": {
+      "revision": 699587,
+      "url": "/page/Item:Epic_Coronach",
+      "ml": 25,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Coronach",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Greatclub of the Scrag": {
+      "revision": 640436,
+      "url": "/page/Item:Epic_Greatclub_of_the_Scrag",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Greater Regeneration",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Headman's Hood": {
+      "revision": 630153,
+      "url": "/page/Item:Epic_Headman%27s_Hood",
+      "ml": 25,
+      "slot": "Helm",
+      "type": "Head items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Blood Rage",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Immaculate Globe": {
+      "revision": 630184,
+      "url": "/page/Item:Epic_Immaculate_Globe",
+      "ml": 20,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Permanent Efficacy",
+          "kind": "presence"
+        },
+        {
+          "raw": 1,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Superior Stability",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Noxious Fang": {
+      "revision": 713339,
+      "url": "/page/Item:Epic_Noxious_Fang",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 4,
+          "printed": "Large Scorpion Poison",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Fanged Wraps": {
+      "revision": 672352,
+      "url": "/page/Item:Fanged_Wraps",
+      "ml": 6,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Vicious",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Fate, the Knower of All": {
+      "revision": 667678,
+      "url": "/page/Item:Fate,_the_Knower_of_All",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Throwing Daggers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 1,
+          "printed": "Pick a Card",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Goggles of the Berserker": {
+      "revision": 685187,
+      "url": "/page/Item:Goggles_of_the_Berserker",
+      "ml": 13,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Blood Rage",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Gulthias Staff": {
+      "revision": 681353,
+      "url": "/page/Item:Gulthias_Staff",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Choked by Mother Night",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Immaculate Globe": {
+      "revision": 631527,
+      "url": "/page/Item:Immaculate_Globe",
+      "ml": 3,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Stability",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Jidz-Tet'ka": {
+      "revision": 696586,
+      "url": "/page/Item:Jidz-Tet%27ka",
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Tet-zik, The Enlightened Change",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Immaculate Globe": {
+      "revision": 632481,
+      "url": "/page/Item:Legendary_Immaculate_Globe",
+      "ml": 30,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 2,
+          "printed": "Superior Stability",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Repeating Light Crossbow of the Golden Age": {
+      "revision": 666477,
+      "url": "/page/Item:Legendary_Repeating_Light_Crossbow_of_the_Golden_Age",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "Sovereign Vorpal",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Splintermast": {
+      "revision": 668219,
+      "url": "/page/Item:Legendary_Splintermast",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Darts",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "Crushing Tsunami",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Steel-Toed Steps": {
+      "revision": 632980,
+      "url": "/page/Item:Legendary_Steel-Toed_Steps",
+      "ml": 32,
+      "slot": "Boots",
+      "type": "Feet items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "Diehard",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Stone Shoes": {
+      "revision": 632983,
+      "url": "/page/Item:Legendary_Stone_Shoes",
+      "ml": 29,
+      "slot": "Boots",
+      "type": "Feet items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Weighty Asset",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Storm": {
+      "revision": 666294,
+      "url": "/page/Item:Legendary_Storm",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Heavy Crossbows",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 2,
+          "printed": "Sovereign Lightning Strike",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Sunken Radiance": {
+      "revision": 672471,
+      "url": "/page/Item:Legendary_Sunken_Radiance",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 6,
+          "printed": "Legendary Inevitable Balance",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Lenses of the Woodsman": {
+      "revision": 633206,
+      "url": "/page/Item:Lenses_of_the_Woodsman",
+      "ml": 20,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 3,
+          "printed": "Woodsman's Guile",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Mace of the Wraith": {
+      "revision": 633354,
+      "url": "/page/Item:Mace_of_the_Wraith",
+      "ml": 6,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 1,
+          "printed": "Ghost Touch",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Moonhowl Axe": {
+      "revision": 633523,
+      "url": "/page/Item:Moonhowl_Axe",
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Proficiency: Greatclub",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Piledriver": {
+      "revision": 633964,
+      "url": "/page/Item:Piledriver",
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 2,
+          "printed": "Curse of Clumsiness",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Rahl's Wrath": {
+      "revision": 672478,
+      "url": "/page/Item:Rahl%27s_Wrath",
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "Absolute Law",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Rebellion": {
+      "revision": 677095,
+      "url": "/page/Item:Rebellion",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 1,
+          "printed": "Rebellion",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Reflection of the Crownblade": {
+      "revision": 634178,
+      "url": "/page/Item:Reflection_of_the_Crownblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "Legendary Radiance",
+          "kind": "presence"
+        }
+      ],
+      "residual": "d8c3ab197c6ad2d8bfe30fcef46561472506ac3604e8902d2df3bbe6ea600fe3"
+    },
+    "Salazar, Borne of Hemlock": {
+      "revision": 668741,
+      "url": "/page/Item:Salazar,_Borne_of_Hemlock",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "printed": "Legendary Slicing Winds",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Seraphim": {
+      "revision": 693998,
+      "url": "/page/Item:Seraphim",
+      "ml": 11,
+      "slot": "Helm",
+      "type": "Head items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Sacred",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Poniard of Pain": {
+      "revision": 678677,
+      "url": "/page/Item:Poniard_of_Pain",
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "armor_effect_prefixes",
+          "position": 2,
+          "printed": "Aligned",
+          "kind": "presence"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Adherence": {
+      "revision": 628160,
+      "url": "/page/Item:Adherence",
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "DR 5/-",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bastion (level 16)": {
+      "revision": 648860,
+      "url": "/page/Item:Bastion_(level_16)",
+      "ml": 16,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "DR 5/Piercing",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bastion (level 17)": {
+      "revision": 648863,
+      "url": "/page/Item:Bastion_(level_17)",
+      "ml": 17,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "DR 5/Piercing",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bastion (level 18)": {
+      "revision": 648865,
+      "url": "/page/Item:Bastion_(level_18)",
+      "ml": 18,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "DR 10/Piercing",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bastion (level 23)": {
+      "revision": 648867,
+      "url": "/page/Item:Bastion_(level_23)",
+      "ml": 23,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "DR 10/Piercing",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bastion (level 24)": {
+      "revision": 648895,
+      "url": "/page/Item:Bastion_(level_24)",
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "DR 10/Piercing",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Bastion (level 25)": {
+      "revision": 648892,
+      "url": "/page/Item:Bastion_(level_25)",
+      "ml": 25,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 3,
+          "printed": "DR 15/Piercing",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Berserker Bracers": {
+      "revision": 628556,
+      "url": "/page/Item:Berserker_Bracers",
+      "ml": 1,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "DR 1/-",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Cavalry Plate (legacy) (level 12)": {
+      "revision": 708400,
+      "url": "/page/Item:Cavalry_Plate_(legacy)_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "occurrences": [
+        {
+          "raw": 1,
+          "table": "item_occurrence_prefixes",
+          "position": 4,
+          "printed": "DR 1/Chaotic",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "497ad4667e3af9b8f6785d1d774a951a1c386ad9e5885daf955d00605ffa8f7f"
+    },
+    "Epic Templar's Bastion": {
+      "revision": 708417,
+      "url": "/page/Item:Epic_Templar%27s_Bastion",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "DR 15/Evil",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Tourney Armor": {
+      "revision": 630562,
+      "url": "/page/Item:Epic_Tourney_Armor",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 4,
+          "printed": "DR 15/Adamantine",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ghost-Waking Cloak (level 23)": {
+      "revision": 649171,
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_23)",
+      "ml": 23,
+      "slot": "Cloak",
+      "type": "Back items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "DR 10/Evil",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ghost-Waking Cloak (level 24)": {
+      "revision": 649173,
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_24)",
+      "ml": 24,
+      "slot": "Cloak",
+      "type": "Back items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "DR 10/Evil",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ghost-Waking Cloak (level 25)": {
+      "revision": 649162,
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_25)",
+      "ml": 25,
+      "slot": "Cloak",
+      "type": "Back items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 3,
+          "printed": "DR 15/Evil",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ironweave Tunic": {
+      "revision": 708291,
+      "url": "/page/Item:Ironweave_Tunic",
+      "ml": 6,
+      "slot": "Armor",
+      "type": "Light armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "DR 3/Bludgeoning",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Templar's Bastion": {
+      "revision": 633060,
+      "url": "/page/Item:Legendary_Templar%27s_Bastion",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 1,
+          "printed": "DR 50/Evil",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ring of the Djinn (level 12)": {
+      "revision": 650184,
+      "url": "/page/Item:Ring_of_the_Djinn_(level_12)",
+      "ml": 12,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "DR 3/Lawful",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ring of the Djinn (level 13)": {
+      "revision": 650183,
+      "url": "/page/Item:Ring_of_the_Djinn_(level_13)",
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "DR 3/Lawful",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ring of the Djinn (level 14)": {
+      "revision": 650190,
+      "url": "/page/Item:Ring_of_the_Djinn_(level_14)",
+      "ml": 14,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "DR 5/Lawful",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ring of the Djinn (level 23)": {
+      "revision": 650189,
+      "url": "/page/Item:Ring_of_the_Djinn_(level_23)",
+      "ml": 23,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "DR 10/Lawful",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ring of the Djinn (level 24)": {
+      "revision": 650191,
+      "url": "/page/Item:Ring_of_the_Djinn_(level_24)",
+      "ml": 24,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "DR 10/Lawful",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ring of the Djinn (level 25)": {
+      "revision": 649375,
+      "url": "/page/Item:Ring_of_the_Djinn_(level_25)",
+      "ml": 25,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 2,
+          "printed": "DR 15/Lawful",
+          "kind": "damage_reduction"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Pouch of Jerky": {
+      "revision": 630278,
+      "url": "/page/Item:Epic_Pouch_of_Jerky",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "printed": "Jerky — 5 Charges",
+          "kind": "jerky_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Jerky_clicky_items",
+            "charges": 5,
+            "uses_per_day": 5,
+            "caster_level": 30
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Pouch of Jerky": {
+      "revision": 634005,
+      "url": "/page/Item:Pouch_of_Jerky",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "printed": "Jerky — 3 Charges",
+          "kind": "jerky_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Jerky_clicky_items",
+            "charges": 3,
+            "uses_per_day": 3,
+            "caster_level": 10
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Pouch of Jerky": {
+      "revision": 632707,
+      "url": "/page/Item:Legendary_Pouch_of_Jerky",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "printed": "Jerky — 5 Charges (Recharged/Day:5)",
+          "kind": "jerky_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Jerky_clicky_items",
+            "charges": 5,
+            "uses_per_day": 5,
+            "caster_level": 30,
+            "recharge_per_day": 5,
+            "displayed": "Jerky — 5 Charges (Recharged/Day:5)"
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Unkor's Cleaver": {
+      "revision": 645952,
+      "url": "/page/Item:Legendary_Unkor%27s_Cleaver",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Battle Axes",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "passive_item_prefix_rows",
+          "position": 0,
+          "printed": "Jerky — 3 Charges",
+          "kind": "jerky_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Jerky_clicky_items",
+            "charges": 3,
+            "uses_per_day": 3,
+            "caster_level": 10,
+            "recharge_per_day": 3,
+            "displayed": "Jerky — 3 Charges (Recharged/Day:3)"
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Noxious Embers": {
+      "revision": 684823,
+      "url": "/page/Item:Epic_Noxious_Embers",
+      "ml": 26,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "printed": "Lesser Maximize — 5 Charges",
+          "kind": "lesser_maximize_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Lesser_Maximize_clicky_items",
+            "charges": 5,
+            "uses_per_day": 5,
+            "caster_level": 12
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Ornamented Dagger (level 32)": {
+      "revision": 718274,
+      "url": "/page/Item:Legendary_Ornamented_Dagger_(level_32)",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 5,
+          "printed": "Lesser Maximize — 3 Charges",
+          "kind": "lesser_maximize_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Lesser_Maximize_clicky_items",
+            "charges": 3,
+            "uses_per_day": 3,
+            "caster_level": 12
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Ornamented Dagger (level 36)": {
+      "revision": 716978,
+      "url": "/page/Item:Legendary_Ornamented_Dagger_(level_36)",
+      "ml": 36,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "ordered_numeric_category_rows",
+          "position": 5,
+          "printed": "Lesser Maximize — 3 Charges",
+          "kind": "lesser_maximize_clicky",
+          "clicky_receipt": {
+            "category": "/page/Category:Lesser_Maximize_clicky_items",
+            "charges": 3,
+            "uses_per_day": 3,
+            "caster_level": 12
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  }
+}
