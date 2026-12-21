@@ -412,6 +412,11 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
+        if "literal_wiki_source" in item:
+            from src.wiki_literal_grants import resolve_raw
+            if shard is None:
+                shard = load()
+            item = resolve_raw(item, shard["records"])
         structure_owner = item.get("structure_source")
         if "structure_source" in item and item["name"] in armor_hosts and "armor_effect_source" not in item:
             raise ValueError(f"{item['name']}: missing reviewed armor effect source")
