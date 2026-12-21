@@ -6022,7 +6022,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     selected = {item["name"]: item for item in raw if "literal_wiki_source" in item}
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
-             if all(o["table"] != source.DIRECT_DR for o in proof["occurrences"])}
+             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE} for o in proof["occurrences"])}
     assert len(prior) == 126
     assert sum(len(r["occurrences"]) for r in prior.values()) == 131
     for name, rev, position, raw_position, label, table in (
@@ -6229,3 +6229,28 @@ def test_both_legendary_ornamented_daggers_keep_three_use_lesser_maximize():
     for ordinal in (2151, 2152):
         assert dict(name="Lesser Maximize clicky", type="Bool", value=1) in items[ordinal]["affixes"]
         assert items[ordinal]["name"] not in receipts
+
+def test_exact_direct_passives_keep_neighbor_and_context_effects():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    original = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    m = HM.load()["records"]
+    for i, idx, name, effect, kind, amount in (
+        (2481, 1, "Faedark Faerielights", "Wizardry", "Quality", "67"),
+        (3376, 0, "Jeweled Cloak (level 12)", "Elemental Resistance", "Competence", "5"),
+        (1227, 1, "Daggertooth's Belt (level 12)", "Constitution", "Enhancement", "4"),
+    ):
+        item, meta = original[i], m[name]
+        assert item["name"] == name
+        proof = source._rows(source.RECEIPTS)[name]
+        (o,) = proof["occurrences"]
+        assert o["raw"] == idx and o["table"] == source.DIRECT_PASSIVE
+        result = source.restore(item, meta)["affixes"]
+        assert result[idx] == dict(name=effect, type=kind, value=amount)
+        assert result[:idx] + result[idx+1:] == item["affixes"]
+        wrong = deepcopy(proof)
+        wrong["occurrences"][0]["tooltip"] += " Sonic"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)

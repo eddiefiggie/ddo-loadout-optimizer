@@ -10,8 +10,9 @@ from urllib.parse import unquote
 SHARD = Path(__file__).resolve().parents[1] / "data" / "seed" / "compendium"
 RECEIPTS = SHARD / "literal_item_grants.json"
 DIRECT_DR = "direct_item_damage_reduction"
+DIRECT_PASSIVE = "direct_item_passive_values"
 CARRIERS = frozenset(("activated_prefix_rows", "armor_effect_prefixes", "item_occurrence_prefixes",
-                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR))
+                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR, DIRECT_PASSIVE))
 TYPES = {"Insightful": "Insight", "Quality": "Quality", "Exceptional": "Exceptional"}
 TYPED = re.compile(r"(Insightful|Quality|Exceptional) (.+) \+([1-9][0-9]*)")
 # The item-page enchantment tooltip and clicky category separately identify each
@@ -45,6 +46,17 @@ def digest(value):
 @lru_cache(maxsize=None)
 def _rows(path):
     return json.loads(path.read_bytes())["records"]
+
+
+# Each exact retained source licenses only this printed passive.
+_DIRECT_PASSIVE_FIELDS = {
+    'Faedark Faerielights': (686467, 2, 'Quality Wizardry +67',
+        'Quality Wizardry +67: +67 Quality bonus to spell points.', {'name': 'Wizardry', 'type': 'Quality', 'value': '67'}),
+    'Jeweled Cloak (level 12)': (650013, 0, 'Competence Elemental Resistance - 5',
+        'Competence Elemental Resistance - 5: This item provides a +5 Competence bonus to your Acid, Cold, Fire, and Electrical resistances.', {'name': 'Elemental Resistance', 'type': 'Competence', 'value': '5'}),
+    "Daggertooth's Belt (level 12)": (641402, 1, 'Constitution +4',
+        'This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution.', {'name': 'Constitution', 'type': 'Enhancement', 'value': '4'}),
+}
 
 
 def literal_grant(text, kind):
@@ -113,6 +125,18 @@ def restore(item, meta, receipt=None):
             tooltip = f"Damage Reduction {amount}/{qualifier}: {body}"
             if observed["tooltips"].get(str(pos)) != tooltip or o.get("tooltip") != tooltip:
                 raise ValueError(f"{name}: exact damage reduction tooltip or qualifier changed")
+        elif t == DIRECT_PASSIVE:
+            expected = _DIRECT_PASSIVE_FIELDS.get(name)
+            if (expected is None or o["kind"] != "direct_passive"
+                    or (r, pos, lines[pos], o.get("tooltip")) != expected[:4]
+                    or observed["tooltips"].get(str(pos)) != expected[3]):
+                raise ValueError(f"{name}: direct passive source or tooltip changed")
+            grant = dict(expected[4])
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif o["kind"] == "jerky_clicky":
             if name not in JERKY_CLICKIES:
                 raise ValueError(f"{name}: no verified manual Jerky use")
