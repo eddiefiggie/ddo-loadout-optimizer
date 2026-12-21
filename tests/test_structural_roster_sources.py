@@ -2059,6 +2059,9 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
         if "armor_effect_source" in item:
             from src import wiki_armor_effects as effects
             item = dict(item, affixes=effects.restore(item, effects.armor_effect_hosts()[name], HM.load()["records"][name]))
+        if "occurrence_source" in item:
+            # The independently sourced clicky is available before this activation carrier.
+            item = dict(item, affixes=c.restore_item_occurrences(item, receipt, c.item_occurrence_hosts()[name]))
         assert restored[0] == item["affixes"][0]
         first, *rest = row["coordinates"]
         for change in ({"activation": "Rage — 9 Charges"}, {"item_revision": 0}, {"category_revision": 0},
@@ -2568,12 +2571,12 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     # First Course Finder has two matching ordinal hosts at each tier.
     from collections import Counter
     owner_counts = Counter(item["name"] for item in owners)
-    assert len(owners) == 199 and len(records) == 197
+    assert len(owners) == 223 and len(records) == 221
     assert owner_counts.keys() == records.keys()
     assert {n: c for n, c in owner_counts.items() if c > 1} == {
         "First Course Finder": 2, "Legendary First Course Finder": 2,
     }
-    assert sum(len(row["positions"]) for row in records.values()) == 317
+    assert sum(len(row["positions"]) for row in records.values()) == 347
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2741,10 +2744,48 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert sum(a["name"] == stat and a["value"] == amount for a in carriers.carrier_affixes(item)[1]) == 1
         fourth_count += 1
     assert fourth_count == 31
+    fifth_count = 0
+    for i, stat, amount in (
+        (1111, "Armor Class", "3"),
+        (1112, "Armor Class", "4"),
+        (1113, "Armor Class", "4"),
+        (1114, "Armor Class", "5"),
+        (1115, "Armor Class", "6"),
+        (5666, "Remove Exhaustion clicky", 1),
+        (5305, "Armor Class", "5"),
+        (1110, "Armor Class", "3"),
+        (5667, "Remove Exhaustion clicky", 1),
+        (5668, "Remove Exhaustion clicky", 1),
+        (5669, "Remove Exhaustion clicky", 1),
+        (5670, "Remove Exhaustion clicky", 1),
+        (5671, "Remove Exhaustion clicky", 1),
+        (1839, "Undying", "195"),
+        (528, "Undying", "65"),
+        (3651, "Undying", "285"),
+        (1264, "Undying", "285"),
+        (1594, "Undying", "80"),
+        (4090, "Undying", "300"),
+        (3189, "Undying", "90"),
+        (4537, "Undying", "270"),
+        (517, "Undying", "50"),
+        (2938, "Seeker", "3"),
+        (4396, "Seeker", "5"),
+        (1453, "Armor Class", "3"),
+        (4044, "Armor Class", "5"),
+        (691, "Armor Class", "7"),
+        (3709, "Armor Class", "14"),
+        (7185, "Seeker", "3"),
+        (5167, "Seeker", "5"),
+    ):
+        item = raw[i]
+        assert not any(a["name"] == stat and a["value"] == amount for a in item["affixes"])
+        assert sum(a["name"] == stat and a["value"] == amount for a in carriers.carrier_affixes(item)[1]) == 1
+        fifth_count += 1
+    assert fifth_count == 30
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
-            + independent_third_count + fourth_count) == 2178 + 342
+            + independent_third_count + fourth_count + fifth_count) == 2178 + 342
     assert count == 1242
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
@@ -5832,7 +5873,10 @@ def test_followon_conditioning_and_warblade_scopes_stay_exact():
     for index, name, revision, position, percent in facts:
         item, row, recipe = raw[index], rows[name], recipes[name]
         assert item["name"] == name and row["revision"] == recipe["revid"] == revision
-        assert len(row["positions"]) == 1 and row["positions"][0][0] == position
+        if percent == 5 and "Fallen Age" in name:
+            assert position == 4 and row["positions"] == [[3, 2, 0], [4, 3, 1]]
+        else:
+            assert len(row["positions"]) == 1 and row["positions"][0][0] == position
 
         def bind(item, row):
             return dict(item, occurrence_source=hashlib.sha256(json.dumps(
@@ -5853,7 +5897,8 @@ def test_followon_conditioning_and_warblade_scopes_stay_exact():
         out = c.restore_item_occurrences(item, recipe, row)
         assert grant not in item["affixes"] and out.count(grant) == 1
         if percent == 5 and "Fallen Age" in name:
-            assert item["affixes"] == [g for g in out if g != grant]
+            assert not item["affixes"]
+            assert sum(g["name"] == "Armor Class" and g["type"] == "Primal Natural" for g in out) == 1
         for k, v in drifts:
             drift = deepcopy(row)
             drift[field][k] = v
@@ -5862,3 +5907,77 @@ def test_followon_conditioning_and_warblade_scopes_stay_exact():
         with TestCase().assertRaises(ValueError):
             c.restore_item_occurrences(bind(dict(item, affixes=[*item["affixes"], grant]), row), recipe, row)
     assert len(facts) == 31
+
+
+
+def test_followon_rough_hide_undying_clickies_and_coins_keep_distinct_scope():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    expected = (
+        (1111, "Corruption of Nature (level 16)", "Armor Class", "Primal Natural", "3"),
+        (1112, "Corruption of Nature (level 17)", "Armor Class", "Primal Natural", "4"),
+        (1113, "Corruption of Nature (level 22)", "Armor Class", "Primal Natural", "4"),
+        (1114, "Corruption of Nature (level 23)", "Armor Class", "Primal Natural", "5"),
+        (1115, "Corruption of Nature (level 24)", "Armor Class", "Primal Natural", "6"),
+        (5666, "Manacles of Ceaseless Toil (level 12)", "Remove Exhaustion clicky", "Bool", 1),
+        (5305, "Legendary Thorn Boots", "Armor Class", "Primal Natural", "5"),
+        (1110, "Corruption of Nature (level 15)", "Armor Class", "Primal Natural", "3"),
+        (5667, "Manacles of Ceaseless Toil (level 13)", "Remove Exhaustion clicky", "Bool", 1),
+        (5668, "Manacles of Ceaseless Toil (level 14)", "Remove Exhaustion clicky", "Bool", 1),
+        (5669, "Manacles of Ceaseless Toil (level 23)", "Remove Exhaustion clicky", "Bool", 1),
+        (5670, "Manacles of Ceaseless Toil (level 24)", "Remove Exhaustion clicky", "Bool", 1),
+        (5671, "Manacles of Ceaseless Toil (level 25)", "Remove Exhaustion clicky", "Bool", 1),
+        (1839, "Epic Blooming Gauntlets", "Undying", "Enhancement", "195"),
+        (528, "Bodysnatcher's Bracers", "Undying", "Enhancement", "65"),
+        (3651, "Legendary Bodysnatcher's Bracers", "Undying", "Enhancement", "285"),
+        (1264, "Death's Deferral", "Undying", "Enhancement", "285"),
+        (1594, "Drow Priestess' Mantle", "Undying", "Enhancement", "80"),
+        (4090, "Legendary Drow Priestess' Mantle", "Undying", "Enhancement", "300"),
+        (3189, "Helm of Eternal Day", "Undying", "Enhancement", "90"),
+        (4537, "Legendary Helm of Eternal Day", "Undying", "Enhancement", "270"),
+        (517, "Blooming Gauntlets", "Undying", "Enhancement", "50"),
+        (2938, "Golden Souvenir Coin", "Seeker", "Exceptional", "3"),
+        (4396, "Legendary Golden Souvenir Coin", "Seeker", "Exceptional", "5"),
+        (1453, "Direbear Belt", "Armor Class", "Primal Natural", "3"),
+        (4044, "Legendary Direbear Belt", "Armor Class", "Primal Natural", "5"),
+        (691, "Buckler of the Fallen Age", "Armor Class", "Primal Natural", "7"),
+        (3709, "Legendary Buckler of the Fallen Age", "Armor Class", "Primal Natural", "14"),
+        (7185, "Souvenir Coin", "Seeker", "Exceptional", "3"),
+        (5167, "Legendary Souvenir Coin", "Seeker", "Exceptional", "5"),
+    )
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    recipes = json.loads(c.SHARD.read_text())["records"]
+    rows = c.item_occurrence_hosts()
+    variant_groups = {
+        "Armor Class": ("rough_hide_receipt", "target", "maximum hit points"),
+        "Undying": ("undying_receipt", "target", "negative energy absorption"),
+        "Remove Exhaustion clicky": ("clicky_receipt", "charges", 99),
+        "Seeker": ("seeker_tooltip_receipt", "stated_bonus_type", "Exceptional"),
+    }
+    for index, name, stat, bonus, value in expected:
+        item, row, recipe = raw[index], rows[name], recipes[name]
+        assert item["name"] == name and row["revision"] == recipe["revid"]
+        field, key, wrong = variant_groups[stat]
+
+        def bind(item, row):
+            return dict(item, occurrence_source=hashlib.sha256(json.dumps(
+                [row, c.signature(name, recipe), item["affixes"], item["affix_carrier_source"]],
+                sort_keys=True, separators=(",", ":")).encode()).hexdigest())
+
+        grant = dict(name=stat, type=bonus, value=value)
+        rebuilt = c.restore_item_occurrences(item, recipe, row)
+        assert grant not in item["affixes"] and rebuilt.count(grant) == 1
+        if "Fallen Age" in name:
+            assert rebuilt.count(dict(name="False Life (%)", type="Legendary", value="5")) == 1
+        if stat == "Seeker":
+            # The Wiki overlay applies Insight, preserving the established raw storage alias.
+            assert row[field]["stated_bonus_type"] == "Insight" and bonus == "Exceptional"
+        tuned = deepcopy(row)
+        tuned[field][key] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(bind(item, tuned), recipe, tuned)
+        with TestCase().assertRaises(ValueError):
+            c.restore_item_occurrences(bind(dict(item, affixes=[*item["affixes"], grant]), row), recipe, row)
+    assert len(expected) == 30

@@ -5427,19 +5427,14 @@
         "affix_carrier_source": "partial:category:0:0:5d9927593dd1c64a16ed51991c6de41a6f0c32ab29fcb77d14c8fae730ce45fb"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "50"
-            }
-        ],
+        "affixes": [],
         "name": "Blooming Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00f09ea6b69219152f22a98a1bc0fb2925e203690464a9ebee687521dd7a350c",
-        "affix_carrier_source": "partial:lines:a705f7ec6b75063055cd96163a3b05da54301b1c405c9339846d534dc206e3b5"
+        "affix_carrier_source": "partial:lines:a705f7ec6b75063055cd96163a3b05da54301b1c405c9339846d534dc206e3b5",
+        "occurrence_source": "e73f48d72342a52a68ef68e0ed298f2f0f85b2cd039e35e6dd0def672a27a16f"
     },
     {
         "affixes": [],
@@ -5538,13 +5533,7 @@
         "affix_carrier_source": "partial:item:passive:7c3f2e96560688ede319cc04df1d48c4f78a8632f6471a0c609e484d0c0a92d8"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "65"
-            }
-        ],
+        "affixes": [],
         "name": "Bodysnatcher's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5552,7 +5541,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:429a7fc2673cf45ea938e4d1bb45ea980bd649cb8a96d238e786e00f74898eef",
         "wrist_prefix_source": "fb8b98a0c596147fe692320a69c4a68d0d630fa89a64b6c0a36d7c6bb33bb7e8",
-        "affix_carrier_source": "partial:item:passive:50f54ef80ea79a7c50c432710b11e5c59a25043a6026d0ca7319795d9b667fc6"
+        "affix_carrier_source": "partial:item:passive:50f54ef80ea79a7c50c432710b11e5c59a25043a6026d0ca7319795d9b667fc6",
+        "occurrence_source": "25f77edff22226b1ba3b7323646dbafe3ba075a1730e173c2189cb404d8f50bc"
     },
     {
         "affixes": [],
@@ -7187,13 +7177,7 @@
         "affix_carrier_source": "partial:category:item:passive:d542e61a89892f3df37760967b5db995b7ea87fe152d11b89fe2e6f11fafc7a7"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Buckler of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -7201,7 +7185,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:083711f22e99c2d207cdc4501a91403aa585e7d55f5d04c638ff2a5471bd10ed",
         "affix_carrier_source": "partial:category:item:passive:bc5ce108ceea8979658d5b10917b7f8d9d5ac24c8a944f13b8573c5322502dd9",
-        "occurrence_source": "c310d77e5ec32e44091e80110f52e6e04b0fef80d1a40a0d6d2ebf384338958c"
+        "occurrence_source": "1e96d057e90a3ddf94a08ddef16b4ebd3e98b0c29c1a2bdd03d6dbfc1620d94c"
     },
     {
         "affixes": [],
@@ -11415,94 +11399,64 @@
         "affix_carrier_source": "numeric:c777a288f920468c161b96dfc5d43f90efab058aff52d307a130043be387509f"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Corruption of Nature (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:656ca0b8d7d33e174da555d12b9c21214d63f55254bf8a3181c83275fcf2b146",
-        "affix_carrier_source": "partial:lines:32414ba3f0e18469117df94acbbd2468f24007e8d36b2986414dd504ddf01820"
+        "affix_carrier_source": "partial:lines:32414ba3f0e18469117df94acbbd2468f24007e8d36b2986414dd504ddf01820",
+        "occurrence_source": "807229b4c06b38455630e8f9f963f236a9c61394912e8f17d08efc6960322fac"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Corruption of Nature (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3606ba747f99000bc668d45f4e18916a291bce8959e92687a6d5336ff37cd6d",
-        "affix_carrier_source": "partial:lines:b7db6288789e53720569c90dc2aee5a3da39c474ba9a4b447b195d9101e370c7"
+        "affix_carrier_source": "partial:lines:b7db6288789e53720569c90dc2aee5a3da39c474ba9a4b447b195d9101e370c7",
+        "occurrence_source": "7ce98e74e9799fdce6959504b8d32a238bfd6e96c8016526cf6275d642d62a1d"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Corruption of Nature (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3db7484a7e943e5e13257ebdc98ce4cbdc6e384f778deb8a737ad93610429b5f",
-        "affix_carrier_source": "partial:lines:7c032f4d450412a79bd6a5ca87274f9086f6dc2e1382b85324aff55d640394de"
+        "affix_carrier_source": "partial:lines:7c032f4d450412a79bd6a5ca87274f9086f6dc2e1382b85324aff55d640394de",
+        "occurrence_source": "e12befb6d1ab6831f58dc790a4e9ec2731d91230d0a242ecbd4a31c058a2b0ef"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Corruption of Nature (level 22)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bb6a5456a738b26e7e3895161498e190c5de1329339e2e3bb60a8a7dfab0ec62",
-        "affix_carrier_source": "partial:lines:bae0d851e00f5b1c9c0d63482b8916063b75f2d0afe238fb51827bc646c9a1e8"
+        "affix_carrier_source": "partial:lines:bae0d851e00f5b1c9c0d63482b8916063b75f2d0afe238fb51827bc646c9a1e8",
+        "occurrence_source": "646c4e7e729b96ec0777392af59a0d34469067b0707e8a261933042d5bc4c37a"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Corruption of Nature (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:29485bc161954725837842dbe4764e4691573c7f328d6579d2509912d3ad49e9",
-        "affix_carrier_source": "partial:lines:21d37b7e6f4859fc2f7e3587c4ce5cede3d100772fb4ff91d3a521399d4b6d78"
+        "affix_carrier_source": "partial:lines:21d37b7e6f4859fc2f7e3587c4ce5cede3d100772fb4ff91d3a521399d4b6d78",
+        "occurrence_source": "aa0f102a6649ac8101a3b82761b9cf4feb750ae0dfe85894abe3e7009c80384e"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Corruption of Nature (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8fce5eef7a72be140edd5257b74a510dd91f33b04b65e523dd816e27d42c9eb2",
-        "affix_carrier_source": "partial:lines:2d4bc5a77fe5f2d8f79573ab8fb6fbbb899e3c0396b3d8ba594b827585c5cfbd"
+        "affix_carrier_source": "partial:lines:2d4bc5a77fe5f2d8f79573ab8fb6fbbb899e3c0396b3d8ba594b827585c5cfbd",
+        "occurrence_source": "571d3cde6fc1d6ab4ad35fb9371df905149b76346a35355412cfb84ed1d89aad"
     },
     {
         "affixes": [],
@@ -12988,13 +12942,7 @@
         "orb_prefix_source": "f6ac8f71c5f0d4d98e05e7796a1391fe591b80b0fe40e19c7d239e60b8d743bc"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "285"
-            }
-        ],
+        "affixes": [],
         "name": "Death's Deferral",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -13002,7 +12950,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e312171d39f61ffd8e2585b411993a87bb67c3aab0f3bb83049081d3827b85e1",
-        "affix_carrier_source": "partial:lines:c80d983bd9feaa79a2f8a6015e7833aec59964cac7a6becfcc6786e8f27b7a43"
+        "affix_carrier_source": "partial:lines:c80d983bd9feaa79a2f8a6015e7833aec59964cac7a6becfcc6786e8f27b7a43",
+        "occurrence_source": "a0aea75fcb5d8f7f238013a75bafc806e07163c543f6a0d38a194a9b6653f501"
     },
     {
         "affixes": [
@@ -14970,11 +14919,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            },
-            {
                 "name": "Roar",
                 "type": "Bool",
                 "value": 1
@@ -14987,7 +14931,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "1284df60141c982ed82420f1e55335b31f5c338765903dc0a916305705f288bc"
+        "occurrence_source": "61c46eff983dae47c4688396af914dc88cdd05c15f726241fdd23a3487b94aff"
     },
     {
         "affixes": [],
@@ -16420,13 +16364,7 @@
         "armor_effect_source": "220f24abb745a6c2ffbb766db3af17384e2ea461294974bc179f6c4c4cf71a53"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "80"
-            }
-        ],
+        "affixes": [],
         "name": "Drow Priestess' Mantle",
         "quest_source": "wiki",
         "rare": true,
@@ -16434,7 +16372,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "a1af6053bca78e203abe571b8e6ed9e5e6cf9c4869c743c1523016c1b9fcca73",
-        "affix_carrier_source": "partial:category:lines:64dfa8f3d86b6798ec89bf1b80ffcbc59c52604edb67fd4084a765b47af0543c"
+        "affix_carrier_source": "partial:category:lines:64dfa8f3d86b6798ec89bf1b80ffcbc59c52604edb67fd4084a765b47af0543c",
+        "occurrence_source": "c299d9ed828d52480c4df9d7161c44e5ee1fb96d9febbd015037e037e79edbd0"
     },
     {
         "affixes": [
@@ -19032,19 +18971,14 @@
         "affix_carrier_source": "numeric:d6c5f9357f6c462eac1b392e0708f690706e70be7053e6bd8459f9faf7a02dd7"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "195"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Blooming Gauntlets",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dff7aa6ad5c48c933a5a608c260069269876cb96a49ae4f783850ea360d0db57",
-        "affix_carrier_source": "partial:lines:79ac1caa4c59457d631565d211661ef12e0b169af92519f95c0183738a41fc31"
+        "affix_carrier_source": "partial:lines:79ac1caa4c59457d631565d211661ef12e0b169af92519f95c0183738a41fc31",
+        "occurrence_source": "583617a4023dc43a83d2a79a20394428e542a9f453103de949c3bdc42e8d9b06"
     },
     {
         "affixes": [],
@@ -30112,13 +30046,7 @@
         "affix_carrier_source": "partial:item:passive:131d206663ff7b6258d53b1b56deb8d792da9d91319d25d738ef3c1c954cd21a"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Golden Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -30126,7 +30054,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "ee8db83402a03bacdec777e84210b612552edc1aebcfbb6764948ff5a9195855",
-        "url_source": "wiki_receipt_path:aeed62af95258ad3dfa69c0bce5eb04c0966ce055a67577ec260ca0ef2855c5f"
+        "url_source": "wiki_receipt_path:aeed62af95258ad3dfa69c0bce5eb04c0966ce055a67577ec260ca0ef2855c5f",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "401c900b9e6ab2864d0463a93575b01bc25a0335b7cd81e5fdfbaaa0ec225eac"
     },
     {
         "affixes": [],
@@ -32562,20 +32492,15 @@
         "affix_carrier_source": "numeric:a9fbc1bd743cf05382520b2a5221313507598bc567c9a612eba6bc2fecde174f"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "90"
-            }
-        ],
+        "affixes": [],
         "name": "Helm of Eternal Day",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6517e1e0b1eedd44838c76f521756f376d65c507d54626d50a7eea01bbc50a43",
-        "affix_carrier_source": "partial:item:passive:6e51d0e7d5a3da0b003765e4e4a46c1ef7c83da2dce796b4309fa25b365ad529"
+        "affix_carrier_source": "partial:item:passive:6e51d0e7d5a3da0b003765e4e4a46c1ef7c83da2dce796b4309fa25b365ad529",
+        "occurrence_source": "c3d8c5727b4226b06463f73f25ffb37deb6374d2e03b68b73e824885a1ebc75e"
     },
     {
         "affixes": [],
@@ -37329,13 +37254,7 @@
         "affix_carrier_source": "partial:item:passive:efbe1c1586a0ef4e23b2bf4538038c8852901753537cc785e9e64287d7a2fa79"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "285"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Bodysnatcher's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37343,7 +37262,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:75c5b655958118039ca32abdf8020acc4edaf16a08dd4107e56075ff44284713",
         "wrist_prefix_source": "387475143462999ab521913d0e3b9f7b2fd9f4f5faead5442508e18565ef74b9",
-        "affix_carrier_source": "partial:item:passive:1fe78fa5344902b5ad717f05f8192af775ed19c801c57da242435d0b6e7802fb"
+        "affix_carrier_source": "partial:item:passive:1fe78fa5344902b5ad717f05f8192af775ed19c801c57da242435d0b6e7802fb",
+        "occurrence_source": "f725902c1629ee81713f6aa0d40184d88147ceb34aa33f6868cafdbc44f4bf65"
     },
     {
         "affixes": [],
@@ -37917,13 +37837,7 @@
         "affix_carrier_source": "numeric:2e77abd6766c9441c5c963f28a181114d10b79c2237e79a05ef8195c0dc49231"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "14"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Buckler of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37931,7 +37845,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6939e10f6fe7443c3487ea0affbcc4a8400234bf3e14abfabcda9d6b09dbb66f",
         "affix_carrier_source": "partial:category:item:passive:99d97413c7b2408c1afecc88dc58a848e4869a1f63ade086085f2618a08f5fc6",
-        "occurrence_source": "ce1139f7c3efd2d427a54c008d5c0b1a175fbeda4d1f22cd5dfa5747b9c82971"
+        "occurrence_source": "6b9641fbcb514a3651f75997b2b29f95c5dad98d78c7aa86692a4e2dd3c35ef4"
     },
     {
         "affixes": [],
@@ -41444,11 +41358,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "5"
-            },
-            {
                 "name": "Roar",
                 "type": "Bool",
                 "value": 1
@@ -41461,7 +41370,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "aaa3acad265e112cfffff487e96e03bd84dc742bbf30576501c3073bab1a06db"
+        "occurrence_source": "56dda341c38bbece17fe33a246ebd11e78fc3c6484b1c45082d66c9b100a9d56"
     },
     {
         "affixes": [],
@@ -41933,13 +41842,7 @@
         "occurrence_source": "3eb8f075951e798770b0fadc3c7cf3166db389a7c0e850546763d53fe07ef88c"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "300"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Drow Priestess' Mantle",
         "quest_source": "wiki",
         "rare": true,
@@ -41947,7 +41850,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "cloth_prefix_source": "5af001f1b96551b20624e76126b61d34265232fe832e47141c1b508f20bbe25d",
-        "affix_carrier_source": "partial:category:lines:3d18ceb8173e661113f44f403c67b7b81a5243af7174dfa38d67f06d3e0ca039"
+        "affix_carrier_source": "partial:category:lines:3d18ceb8173e661113f44f403c67b7b81a5243af7174dfa38d67f06d3e0ca039",
+        "occurrence_source": "b8b6a362977cb3cacbe3a80017b580f846f5776cce82d316ce597f08412d1f9c"
     },
     {
         "affixes": [],
@@ -45032,13 +44936,7 @@
         "affix_carrier_source": "numeric:9959c8e7a513b2d2e1edffd92514b6936e4e1edef0b43bff5795e55bb9591638"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Golden Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -45046,7 +44944,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "15db003dc88d99cf8c1445b56dcdcc6ad31ade3c7975ef7445907a555735ebdb",
-        "url_source": "wiki_receipt_path:6e8a30398dfcb9d530805fea90583e17834a2885d27d05f62da9e1291849e211"
+        "url_source": "wiki_receipt_path:6e8a30398dfcb9d530805fea90583e17834a2885d27d05f62da9e1291849e211",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "1c09ee00bb8cb8a2c3f27597df672f2f89b0ab35beb6963ccf72f766960f1b77"
     },
     {
         "affixes": [],
@@ -46437,20 +46337,15 @@
         "affix_carrier_source": "numeric:2f20ade588b9aa7274acd9b4846293094db56dbf31c892b2b00c469e6385f40b"
     },
     {
-        "affixes": [
-            {
-                "name": "Undying",
-                "type": "Enhancement",
-                "value": "270"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Helm of Eternal Day",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3511f66ac83199487088a7e9b89f81e8de552c485a85fc4d3e06f120141f9551",
-        "affix_carrier_source": "partial:item:passive:f278e09fbcccd681326df651f9003bec532d99feb27e83babaaceb581d69f2ad"
+        "affix_carrier_source": "partial:item:passive:f278e09fbcccd681326df651f9003bec532d99feb27e83babaaceb581d69f2ad",
+        "occurrence_source": "bdc33a58f28ac5b832600c77e5af97df4d4f567d7429be4e8c8ecee9275ef79a"
     },
     {
         "affixes": [],
@@ -52957,13 +52852,7 @@
         "affix_carrier_source": "partial:category:item:passive:a5745cdfff2ab8dacb086bb7798304fe1db3bba6d7475596730856e8608ebb78"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -52972,7 +52861,7 @@
         "trinket_prefix_source": "932d220c86c228961d70d44d07e075306738156dbf9e79bc9a90018804805303",
         "url_source": "wiki_receipt_path:c39f0e19905923149cc8d77e2fa715674f5835f179a9a8f750ef17e5542a2b19",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "3e49cdbd730d9fdcbc8887ac3417cc7705e5e97dee50a0ba9d3a3ef90c252935"
+        "occurrence_source": "51073f9fc785552b57bc344cc38e6ee14c0b0f2939379975a5ed2864945c966c"
     },
     {
         "affixes": [],
@@ -54410,20 +54299,15 @@
         "affix_carrier_source": "numeric:619015b722b29775af5dfab69dfc29163dfef01e6ab98073d1292d1f603cf721"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Thorn Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:b7c53a30e854c354204e8ee7c8ae73ff4590c307b52ac8544e0b3a7580c91202"
+        "affix_carrier_source": "partial:item:passive:b7c53a30e854c354204e8ee7c8ae73ff4590c307b52ac8544e0b3a7580c91202",
+        "occurrence_source": "bc92f9c1949accf59274dc2bfe4af3c6183203f91335bdd3d7ac99c09364c15b"
     },
     {
         "affixes": [],
@@ -58156,92 +58040,62 @@
         "affix_carrier_source": "numeric:61881976ff9f383d26b7ca8b9498e4d7d932a90852bfc0926ea7f9653b008a2b"
     },
     {
-        "affixes": [
-            {
-                "name": "Remove Exhaustion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Manacles of Ceaseless Toil (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ddc39fa2523a3129b416235f89b0b9dba8a4af33cbcb5f0aa7c2870021c701be",
-        "affix_carrier_source": "partial:item:activated:cabad0612e5d90dd9e4a3cb1a1d112fdb014a777abad8337ae4bee25644731c6"
+        "affix_carrier_source": "partial:item:activated:cabad0612e5d90dd9e4a3cb1a1d112fdb014a777abad8337ae4bee25644731c6",
+        "occurrence_source": "02f2e50256e5d47c025212a9828803e7531a49f05293033fd8f7b5cf38910607"
     },
     {
-        "affixes": [
-            {
-                "name": "Remove Exhaustion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Manacles of Ceaseless Toil (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:484d65e770ee2315380dd9a6e4d1f04773c7d4e97d7d576211136741d4ee8aaf",
-        "affix_carrier_source": "partial:item:activated:67aa3477da74e938209f0e5492e5ae4b63a05336c9f4fdccb98af142f2051197"
+        "affix_carrier_source": "partial:item:activated:67aa3477da74e938209f0e5492e5ae4b63a05336c9f4fdccb98af142f2051197",
+        "occurrence_source": "337610c01a83aafa2f7e92691afc97b01c7e40d8f395a5219cb7da3a003c1164"
     },
     {
-        "affixes": [
-            {
-                "name": "Remove Exhaustion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Manacles of Ceaseless Toil (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:559d30ab4a32f0abaf047cfd0bb53d5f6386ad8af8ab4707ec17bb5eb7f1da00",
-        "affix_carrier_source": "partial:item:activated:1d6c19a66b0fcafe3c9f84322f40e70e14f78084d1241a0500e3315aba97beae"
+        "affix_carrier_source": "partial:item:activated:1d6c19a66b0fcafe3c9f84322f40e70e14f78084d1241a0500e3315aba97beae",
+        "occurrence_source": "95b75a3d89c4cc73b016228fa37d917c60f6e10a6bf33f794a3a6b8044786916"
     },
     {
-        "affixes": [
-            {
-                "name": "Remove Exhaustion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Manacles of Ceaseless Toil (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:424df7fb1ea83146d8862045b53fbfaa50f2ed03baf27078023859b0810c2e4a",
-        "affix_carrier_source": "partial:item:activated:2a42fc4392661639ccddbf712c3cd8c27d4eb8c6006c3bb7d44f62a6cd57c667"
+        "affix_carrier_source": "partial:item:activated:2a42fc4392661639ccddbf712c3cd8c27d4eb8c6006c3bb7d44f62a6cd57c667",
+        "occurrence_source": "3d1735636463cc0d19c5133a48833ea7be1d026d5d8493d353eeb37e1e617ec8"
     },
     {
-        "affixes": [
-            {
-                "name": "Remove Exhaustion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Manacles of Ceaseless Toil (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3eba98dc3c43c9b7c7d275fa4e607cd9029b54f92824afc87e2f232bb70eea1b",
-        "affix_carrier_source": "partial:item:activated:65c80405af4217427e4cc77ed0864b74502b340d839deeaa820dffc7f22ba7ff"
+        "affix_carrier_source": "partial:item:activated:65c80405af4217427e4cc77ed0864b74502b340d839deeaa820dffc7f22ba7ff",
+        "occurrence_source": "ef8b5b4aaceba3af3b5dfc4ac29bf4549b207dd705f07a337ed7a1325d43c0ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Remove Exhaustion clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Manacles of Ceaseless Toil (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:162285a4ba07f6c90196b7249fd7c6aa1d17118a04743a9ebe28958af0cb0538",
-        "affix_carrier_source": "partial:item:activated:bf3bdff5c5fb49ea7ad2a972f9a607d0ec009307ec774ded2595b21c1f97aeec"
+        "affix_carrier_source": "partial:item:activated:bf3bdff5c5fb49ea7ad2a972f9a607d0ec009307ec774ded2595b21c1f97aeec",
+        "occurrence_source": "e133babdbcba91026a71108d2891cafc3f59e22766e60c01d510b25dac616358"
     },
     {
         "affixes": [],
@@ -73875,13 +73729,7 @@
         "affix_carrier_source": "numeric:e6137510d06680a5afb507dde6e93926cf91eefe2ff2c72e7b32814034f728c3"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -73890,7 +73738,7 @@
         "trinket_prefix_source": "4614e69ec429c932c84588b29eb26f563708fa131e7e9ce708d29f2c65dca694",
         "url_source": "wiki_receipt_path:9307798fe308bffd6b269e477fe658a60af35ad55c7fa2a40aa639114bf9a4bf",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "828e54eb071050a3b9b9fd8c098bb6c0aa456fce71b4dec33f82204938085f12"
+        "occurrence_source": "127d03cd226af20a7319f5ee0d7ef5345649fa947db3a05cfd1ffc43e340e1e1"
     },
     {
         "affixes": [],
