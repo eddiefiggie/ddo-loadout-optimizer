@@ -2528,6 +2528,41 @@
           "tooltip": "This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
         }
       ]
+    },
+    "Calitomes' Sash": {
+      "ml": 18,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Calitomes%27_Sash",
+      "revision": 628848,
+      "residual": "afa03fc7544a72c0a041514a00ac4b8bfbdb4488e857be40ab4a2fd5a6ae850d",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "printed": "Greater Spark - 3 Charges (Recharged/Day: 3)",
+          "kind": "direct_manual_activation",
+          "tooltip": "Greater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes."
+        }
+      ]
+    },
+    "Epic Dusk Heart": {
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Epic_Dusk_Heart",
+      "revision": 630010,
+      "residual": "6ca1d9c9d9d907c6588beae99a355a20961d78587e9b82ebc77053abbc216f38",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 1,
+          "raw": 1,
+          "printed": "Dusk",
+          "kind": "presence"
+        }
+      ]
     }
   }
 }

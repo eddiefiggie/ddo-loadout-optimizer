@@ -6022,10 +6022,11 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     selected = {item["name"]: item for item in raw if "literal_wiki_source" in item}
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
-             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE} for o in proof["occurrences"])}
-    assert len(prior) == 126
-    assert sum(len(r["occurrences"]) for r in prior.values()) == 131
+             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION} for o in proof["occurrences"])}
+    assert len(prior) == 127
+    assert sum(len(r["occurrences"]) for r in prior.values()) == 132
     for name, rev, position, raw_position, label, table in (
+        ("Epic Dusk Heart", 630010, 1, 1, "Dusk", "activated_prefix_rows"),
         ("Terror", 705514, 1, 0, "Fearsome", "armor_effect_prefixes"),
         ("Twilight, Element of Magic", 635634, 8, 1, "Attuned to Heroism", "ordered_numeric_category_rows"),
     ):
@@ -6053,7 +6054,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
             assert grant == source.literal_grant(o["printed"], o["kind"])
             assert restored["affixes"].count(grant) == 1
             types[grant["type"]] = types.get(grant["type"], 0) + 1
-    assert types == {"Bool": 95, "Insight": 5, "Quality": 8, "Exceptional": 1,
+    assert types == {"Bool": 96, "Insight": 5, "Quality": 8, "Exceptional": 1,
                      "-": 2, "Piercing": 6, "Chaotic": 1, "Evil": 5,
                      "Adamantine": 1, "Bludgeoning": 1, "Lawful": 6}
 
@@ -6254,3 +6255,46 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         wrong["occurrences"][0]["tooltip"] += " Sonic"
         with TestCase().assertRaisesRegex(ValueError, "direct passive"):
             source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
+
+
+def test_direct_greater_spark_is_manual_presence_on_exact_sash_only():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    item = raw[760]
+    name = "Calitomes' Sash"
+    assert item["name"] == name
+    residual = [dict(name="Wizardry", type="Enhancement", value="6")]
+    assert item["affixes"] == residual
+    meta = HM.load()["records"][name]
+    exact = source._rows(source.RECEIPTS)[name]
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Greater Spark clicky", type="Bool", value=1), *residual,
+    ]
+    for key, value in (("tooltip", "Passive Alchemical bonus"), ("raw", 1), ("printed", "Greater Spark")):
+        drift = deepcopy(exact)
+        drift["occurrences"][0][key] = value
+        with TestCase().assertRaisesRegex(ValueError, "direct activation|literal source field"):
+            source.restore(dict(item, literal_wiki_source=source.digest(drift)), meta, drift)
+
+
+def test_dusk_marker_does_not_own_death_ward_or_other_activated_lines():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    name = "Epic Dusk Heart"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[1968]
+    meta = HM.load()["records"][name]
+    proof = deepcopy(source._rows(source.RECEIPTS)[name])
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Death Ward, Mass clicky", type="Bool", value=1),
+        dict(name="Dusk", type="Bool", value=1),
+    ]
+    proof["occurrences"][0].update(position=0, raw=0, printed="Death Ward, Mass — 3 Charges")
+    with TestCase().assertRaisesRegex(ValueError, "explicit manual-use proof"):
+        source.restore(dict(item, literal_wiki_source=source.digest(proof)), meta, proof)
+    with TestCase().assertRaisesRegex(ValueError, "explicit manual-use proof"):
+        source.restore(dict(item, affix_carrier_source="partial:item:activated:wrong"), meta)

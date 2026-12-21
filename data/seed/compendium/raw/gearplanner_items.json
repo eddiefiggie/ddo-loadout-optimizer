@@ -7790,11 +7790,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Spark clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "6"
@@ -7804,7 +7799,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "f9805bc67bea4d2f4859cafe50c3d29bda29f5c7ec007f8ae2d95329dcdfb2bc"
     },
     {
         "affixes": [],
@@ -20043,18 +20039,14 @@
                 "name": "Death Ward, Mass clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dusk",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Dusk Heart",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:7e1d7c3c4a5059d45cd9c6d4fd322b87fc60230bda1f01049ef64621aa8377d5"
+        "affix_carrier_source": "partial:item:activated:7e1d7c3c4a5059d45cd9c6d4fd322b87fc60230bda1f01049ef64621aa8377d5",
+        "literal_wiki_source": "9f928092ad214d374c1bee1bd3e600478cdf8f8639ee4c0da827754a25ee89b3"
     },
     {
         "affixes": [],

@@ -1,0 +1,17 @@
+{
+  "records": {
+    "Calitomes' Sash": {
+      "ml": 18,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Calitomes%27_Sash",
+      "revision": 628848,
+      "lines": [
+        "Greater Spark - 3 Charges (Recharged/Day: 3)"
+      ],
+      "tooltips": {
+        "0": "Greater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes."
+      }
+    }
+  }
+}

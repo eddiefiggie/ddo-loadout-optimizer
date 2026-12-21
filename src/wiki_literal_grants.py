@@ -11,8 +11,9 @@ SHARD = Path(__file__).resolve().parents[1] / "data" / "seed" / "compendium"
 RECEIPTS = SHARD / "literal_item_grants.json"
 DIRECT_DR = "direct_item_damage_reduction"
 DIRECT_PASSIVE = "direct_item_passive_values"
+DIRECT_ACTIVATION = "direct_item_manual_activations"
 CARRIERS = frozenset(("activated_prefix_rows", "armor_effect_prefixes", "item_occurrence_prefixes",
-                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR, DIRECT_PASSIVE))
+                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR, DIRECT_PASSIVE, DIRECT_ACTIVATION))
 TYPES = {"Insightful": "Insight", "Quality": "Quality", "Exceptional": "Exceptional"}
 TYPED = re.compile(r"(Insightful|Quality|Exceptional) (.+) \+([1-9][0-9]*)")
 # The item-page enchantment tooltip and clicky category separately identify each
@@ -137,6 +138,19 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_ACTIVATION:
+            # Preserve the manual presence flag; never infer a passive grant.
+            label = 'Greater Spark - 3 Charges (Recharged/Day: 3)'
+            tooltip = 'Greater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes.'
+            if ((name, r, pos, raw, o["kind"]) != ("Calitomes' Sash", 628848, 0, 0, "direct_manual_activation")
+                    or lines[pos] != label or o.get("tooltip") != tooltip or observed["tooltips"].get("0") != tooltip):
+                raise ValueError(f"{name}: direct activation source, charges, or tooltip changed")
+            grant = dict(name="Greater Spark clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif o["kind"] == "jerky_clicky":
             if name not in JERKY_CLICKIES:
                 raise ValueError(f"{name}: no verified manual Jerky use")
@@ -176,7 +190,18 @@ def restore(item, meta, receipt=None):
             if not valid or raw != 0:
                 raise ValueError(f"{name}: changed Lesser Maximize activation or its separate legacy owner")
         elif t == "activated_prefix_rows":
-            raise ValueError(f"{name}: activated lines require explicit manual-use proof")
+            # A fixed printed marker on this exact carrier is adjacent to, not
+            # part of, its independently retained Death Ward activation.
+            separate_dusk = (
+                (name, r, pos, raw, o["kind"]) == ("Epic Dusk Heart", 630010, 1, 1, "presence")
+                and observed.get("activation") == "Death Ward, Mass — 3 Charges"
+                and lines[:2] == ["Death Ward, Mass — 3 Charges", "Dusk"]
+                and observed.get("coordinates") == [[2, 1, 2], [3, 2, 3], [4, 3, 4]]
+                and item.get("affix_carrier_source") == 'partial:item:activated:7e1d7c3c4a5059d45cd9c6d4fd322b87fc60230bda1f01049ef64621aa8377d5'
+                and out == [dict(name="Death Ward, Mass clicky", type="Bool", value=1)]
+            )
+            if not separate_dusk:
+                raise ValueError(f"{name}: activated lines require explicit manual-use proof")
         grant = literal_grant(lines[pos], o["kind"])
         if grant in out:
             raise ValueError(f"{name}: duplicate literal source effect")
