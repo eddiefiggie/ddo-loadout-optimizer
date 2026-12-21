@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12212026.1 sources 13 additional fixed damage reduction effects from literal, revision-bound DDO Wiki receipts. The generated item catalog is unchanged. Fixed coverage reaches 25,582 of 26,528 placements, leaving 946 fallbacks. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12202026.7 sources 129 additional fixed item effects from exact DDO Wiki receipts: typed numeric effects, named effects, damage reduction, and charges on seven item activations. Fixed coverage reaches 25,569 of 26,528 placements, leaving 959 fallbacks. The generated item catalog is unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12202026.6 sources 30 additional fixed item effects from exact DDO Wiki receipts: 11 Primal Rough Hide, nine Undying, six Manacles clicks, and four Souvenir Coin Seeker. Fixed coverage reaches 25,440 of 26,528 placements, leaving 1,088 fallbacks. Item and scoring output are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -216,7 +218,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12202026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12212026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

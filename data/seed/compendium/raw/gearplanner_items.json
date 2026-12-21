@@ -409,20 +409,15 @@
         "affix_carrier_source": "numeric:fada30534de9f77fba70d536088b230f9676b26f48a786298fecfe3b78582ab6"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Adamantine",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Adamantine Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:3275cb29347bccf77c37ec6d5c6f61271bf66b4817a2d295352c26bcdb3416d2"
+        "affix_carrier_source": "partial:item:passive:3275cb29347bccf77c37ec6d5c6f61271bf66b4817a2d295352c26bcdb3416d2",
+        "literal_wiki_source": "84f4bf2f935e6aba464016b6d33b0e859b25692023a987c8db6faf88e2bd4561"
     },
     {
         "affixes": [],
@@ -10019,109 +10014,74 @@
         "affix_carrier_source": "numeric:d3a95845d46229deeac60a30153805aed2328ded68f617310fb9f5a4dd65f327"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 12)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:d4bec012b3625a57195e4ee65e926472cb8365acfe638bfacae18b6e6238a059"
+        "affix_carrier_source": "partial:item:passive:d4bec012b3625a57195e4ee65e926472cb8365acfe638bfacae18b6e6238a059",
+        "literal_wiki_source": "d979c12664332fe75cf5914144ebae87a7643af9c9a5a4930ece2fe40f2a3411"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 16)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c5b8cac1ef6898774e21cf7954e5f80f3922affc36c784f83bbed7358bcb01f2"
+        "affix_carrier_source": "partial:item:passive:c5b8cac1ef6898774e21cf7954e5f80f3922affc36c784f83bbed7358bcb01f2",
+        "literal_wiki_source": "1d6f96552ba2c147e54ca3c58fdfd331f0592ccb3b2b6d3c4f9aa02a42548243"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:742c178630e5efc770e231c40235a7687c083f652d37bc38ad7cc56d98b6b32c"
+        "affix_carrier_source": "partial:item:passive:742c178630e5efc770e231c40235a7687c083f652d37bc38ad7cc56d98b6b32c",
+        "literal_wiki_source": "c69abd24b739fd8cf7f89282887908cf1b29077bf4d4ebf196dcdcbd168b7d04"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:bddd613ed34797c70f1b4735d2b4b61d253a5c3f90fb82d84eb85f5250aab650"
+        "affix_carrier_source": "partial:item:passive:bddd613ed34797c70f1b4735d2b4b61d253a5c3f90fb82d84eb85f5250aab650",
+        "literal_wiki_source": "bc2a779469ca7ef1dacb1c78d767b551710bdc67282fb595bcb0f52399b3bcde"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:495a135bf82ac975e13b6da5cfe2c274d1152cb031992b6b1a9747e8f202f62d"
+        "affix_carrier_source": "partial:item:passive:495a135bf82ac975e13b6da5cfe2c274d1152cb031992b6b1a9747e8f202f62d",
+        "literal_wiki_source": "efe980c590ad253a3c2663f133af5a8553831caaa508e3ea4d64ed852c959a57"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:d369c3066bf548c6cbfcd254d777f5bc2153f68ad596876b554d8ff2fdf61ad4"
+        "affix_carrier_source": "partial:item:passive:d369c3066bf548c6cbfcd254d777f5bc2153f68ad596876b554d8ff2fdf61ad4",
+        "literal_wiki_source": "4a8a0b402dda320bd60ac388a3145e1b8a19f8cb50ba44b4e9bc2992a673c5bc"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Lawful",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Mimic (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:9f385108e9da586fff9ee45f620b9b891d0533b2baa95906298cc3454e633571"
+        "affix_carrier_source": "partial:item:passive:9f385108e9da586fff9ee45f620b9b891d0533b2baa95906298cc3454e633571",
+        "literal_wiki_source": "f28408a8bdf5d60caa0009064a9cf96e718df1fffd9312196cbaa87ebbd47be6"
     },
     {
         "affixes": [],
@@ -20959,18 +20919,13 @@
         "affix_carrier_source": "numeric:11f572c8884953dce86c7250f34ef92919d9049e84c257cffb53a48c8c801a4a"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Golden Greaves",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:bf50714a2a40b81ce9867b8fcd92f5623a82c36499a92cff1608e7d67da468b7"
+        "affix_carrier_source": "partial:item:passive:bf50714a2a40b81ce9867b8fcd92f5623a82c36499a92cff1608e7d67da468b7",
+        "literal_wiki_source": "1623d3294ba0b087cfa2556040e62b3d3d143263aa8bef7edeb959bd0505dd9c"
     },
     {
         "affixes": [
@@ -29712,20 +29667,15 @@
         "affix_carrier_source": "numeric:f2beb2098ad356a8f697e12bd464b0b20d5ec1b58cbced44595bc7e60dc69763"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Golden Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:f3f2e1bf79c5aef7db074239b4ac7789b34044659e7f74217bc6bfec3246d327"
+        "affix_carrier_source": "partial:item:passive:f3f2e1bf79c5aef7db074239b4ac7789b34044659e7f74217bc6bfec3246d327",
+        "literal_wiki_source": "f7821b122ca941ab91981d08af0c10eea274efa5a40c9b9cbd403eaf2b236407"
     },
     {
         "affixes": [],
@@ -44580,18 +44530,13 @@
         "affix_carrier_source": "numeric:700451a022c1abfa43254ed261c6a7e234f6c9584b55dee4c8945398cf37fc59"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Golden Greaves",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:52c51559e18f7a483d9fa27b9af81a4c80559275e4374cb48a4f20d78464279e"
+        "affix_carrier_source": "partial:item:passive:52c51559e18f7a483d9fa27b9af81a4c80559275e4374cb48a4f20d78464279e",
+        "literal_wiki_source": "422df6d3a4508ef425716d98fa3467804ac252cf7cad9454579f7943bbe333aa"
     },
     {
         "affixes": [],
@@ -54129,18 +54074,13 @@
         "affix_carrier_source": "numeric:e9ce23de1ac63b10635191dcd2721bfbf9c19f64e117c1dddd134a3cda5fe3a9"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Adamantine",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Tourney Armor",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:69776c44be8a0611a0b96a9102a9a6cdd4244547eb027186ecedbe4e3d45da51"
+        "affix_carrier_source": "partial:category:item:passive:69776c44be8a0611a0b96a9102a9a6cdd4244547eb027186ecedbe4e3d45da51",
+        "literal_wiki_source": "7e6bab74de114a7d235cd996bd660f897b6e26dbd1655ad8fdd528d45c6ad180"
     },
     {
         "affixes": [],
@@ -62958,13 +62898,7 @@
         "affix_carrier_source": "numeric:2fa4da8cdb3c1726e0923c239eaedc666073aa9fd24a26f694dbd23ecb355bd8"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Evil",
-                "value": "50"
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "Perfected Bracers of the Demon's Consort",
         "quest_source": "wiki",
@@ -62972,7 +62906,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "95e03d46777f7b0efae4406acee0e5ca5585cac2106b5fe4413e5610d982094b"
+        "occurrence_source": "95e03d46777f7b0efae4406acee0e5ca5585cac2106b5fe4413e5610d982094b",
+        "literal_wiki_source": "c7859dede5ae6eecddc2d9497f6ca5da214e7dc6e317d9e49ffb4814bbd4527a"
     },
     {
         "affixes": [],

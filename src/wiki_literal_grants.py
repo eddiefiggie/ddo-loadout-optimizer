@@ -9,8 +9,9 @@ from urllib.parse import unquote
 
 SHARD = Path(__file__).resolve().parents[1] / "data" / "seed" / "compendium"
 RECEIPTS = SHARD / "literal_item_grants.json"
+DIRECT_DR = "direct_item_damage_reduction"
 CARRIERS = frozenset(("activated_prefix_rows", "armor_effect_prefixes", "item_occurrence_prefixes",
-                      "ordered_numeric_category_rows", "passive_item_prefix_rows"))
+                      "ordered_numeric_category_rows", "passive_item_prefix_rows", DIRECT_DR))
 TYPES = {"Insightful": "Insight", "Quality": "Quality", "Exceptional": "Exceptional"}
 TYPED = re.compile(r"(Insightful|Quality|Exceptional) (.+) \+([1-9][0-9]*)")
 # The item-page enchantment tooltip and clicky category separately identify each
@@ -102,7 +103,17 @@ def restore(item, meta, receipt=None):
                 or type(pos) is not int or not 0 <= pos < len(lines) or lines[pos] != o["printed"]
                 or type(raw) is not int or not before < raw <= len(out)):
             raise ValueError(f"{name}: literal source field or position changed")
-        if o["kind"] == "jerky_clicky":
+        if t == DIRECT_DR:
+            if o["kind"] != "damage_reduction":
+                raise ValueError(f"{name}: direct damage reduction table cannot supply another effect")
+            grant = literal_grant(lines[pos], "damage_reduction")
+            amount, qualifier = grant["value"], grant["type"]
+            body = (f"Reduces all physical damage by {amount}." if qualifier == "-"
+                    else f"Reduces  physical damage by {amount}, except from {qualifier} attacks.")
+            tooltip = f"Damage Reduction {amount}/{qualifier}: {body}"
+            if observed["tooltips"].get(str(pos)) != tooltip or o.get("tooltip") != tooltip:
+                raise ValueError(f"{name}: exact damage reduction tooltip or qualifier changed")
+        elif o["kind"] == "jerky_clicky":
             if name not in JERKY_CLICKIES:
                 raise ValueError(f"{name}: no verified manual Jerky use")
             revision, charges, caster_level, carrier, recharge, archive_has_recharge = JERKY_CLICKIES[name]
