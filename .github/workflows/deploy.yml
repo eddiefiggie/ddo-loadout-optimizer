@@ -20,11 +20,14 @@ jobs:
     permissions:
       contents: read
       pages: read
+      actions: read
+      pull-requests: read
     outputs:
       site_sha: ${{ steps.build.outputs.site_sha }}
       artifact_id: ${{ steps.package.outputs.artifact_id }}
       dataset_sha: ${{ steps.build.outputs.dataset_sha }}
       scope: ${{ steps.scope.outputs.scope || 'full' }}
+      python_gate: ${{ steps.python_gate.outputs.gate }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -54,6 +57,23 @@ jobs:
           site=$(python3 scripts/pages_site_manifest.py web)
           echo "site_sha=$site" >> "$GITHUB_OUTPUT"
           echo "dataset_sha=$(sha256sum web/data/items.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Reuse exact audited Python checks when possible
+        id: python_gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.before }}
+          SCOPE: ${{ steps.scope.outputs.scope }}
+          DATASET_SHA: ${{ steps.build.outputs.dataset_sha }}
+        run: |
+          gate=full
+          if [[ "$SCOPE" == source-only ]]; then
+            gate=sealed
+          elif [[ "$GITHUB_EVENT_NAME" == push ]] &&
+               run=$(python3 scripts/pages_ci_reuse.py "$BASE_SHA" "$GITHUB_SHA" "$DATASET_SHA"); then
+            gate=reused
+            echo "Reused all audited Python checks from CI run $run for the exact release tree and catalog." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "gate=$gate" >> "$GITHUB_OUTPUT"
       - name: Verify exact Wiki bindings and unchanged public catalog before packaging
         if: steps.scope.outputs.scope == 'source-only'
         env:
@@ -127,7 +147,7 @@ jobs:
 
   shard:
     needs: prepare
-    if: needs.prepare.outputs.scope == 'full'
+    if: needs.prepare.outputs.python_gate == 'full'
     env:
       HEAD_SHA: ${{ github.sha }}
       EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
@@ -175,7 +195,7 @@ jobs:
 
   audit:
     needs: [prepare, shard]
-    if: needs.prepare.outputs.scope == 'full'
+    if: needs.prepare.outputs.python_gate == 'full'
     env:
       HEAD_SHA: ${{ github.sha }}
       EXPECTED_DATA: ${{ needs.prepare.outputs.dataset_sha }}
@@ -242,12 +262,13 @@ jobs:
         env:
           PREPARE: ${{ needs.prepare.result }}
           SCOPE: ${{ needs.prepare.outputs.scope }}
+          PYTHON_GATE: ${{ needs.prepare.outputs.python_gate }}
           JAVASCRIPT: ${{ needs.javascript.result }}
           SHARD: ${{ needs.shard.result }}
           AUDIT: ${{ needs.audit.result }}
         run: |
-          case "$PREPARE/$SCOPE/$JAVASCRIPT/$SHARD/$AUDIT" in
-            success/full/success/success/success|success/source-only/success/skipped/skipped) exit 0 ;;
+          case "$PREPARE/$SCOPE/$PYTHON_GATE/$JAVASCRIPT/$SHARD/$AUDIT" in
+            success/full/full/success/success/success|success/full/reused/success/skipped/skipped|success/source-only/sealed/success/skipped/skipped) exit 0 ;;
             *) exit 1 ;;
           esac
 
