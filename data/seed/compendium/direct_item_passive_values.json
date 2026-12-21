@@ -1,0 +1,46 @@
+{
+  "records": {
+    "Faedark Faerielights": {
+      "ml": 29,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Faedark_Faerielights",
+      "revision": 686467,
+      "lines": [
+        null,
+        null,
+        "Quality Wizardry +67"
+      ],
+      "tooltips": {
+        "2": "Quality Wizardry +67: +67 Quality bonus to spell points."
+      }
+    },
+    "Jeweled Cloak (level 12)": {
+      "ml": 12,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Jeweled_Cloak_(level_12)",
+      "revision": 650013,
+      "lines": [
+        "Competence Elemental Resistance - 5"
+      ],
+      "tooltips": {
+        "0": "Competence Elemental Resistance - 5: This item provides a +5 Competence bonus to your Acid, Cold, Fire, and Electrical resistances."
+      }
+    },
+    "Daggertooth's Belt (level 12)": {
+      "ml": 12,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_12)",
+      "revision": 641402,
+      "lines": [
+        null,
+        "Constitution +4"
+      ],
+      "tooltips": {
+        "1": "This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
+      }
+    }
+  }
+}
