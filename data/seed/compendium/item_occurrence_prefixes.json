@@ -1150,21 +1150,30 @@
       ],
       "positions": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ],
         [
           2,
-          1,
+          2,
           2
         ],
         [
           3,
-          2,
+          3,
           3
         ]
-      ]
+      ],
+      "fixed_health_tooltip": {
+        "position": 0,
+        "text": "Improved Insightful False Life: Passive +20 Insight bonus to Hit Points."
+      }
     },
     "Epic Locus of Vol": {
       "name": "Epic Locus of Vol",
@@ -1664,7 +1673,8 @@
         "+12 Enhancement Bonus",
         "Dazing VII",
         "Impact",
-        "Quality Magical Sheltering +2"
+        "Quality Magical Sheltering +2",
+        "Melee Power +6"
       ],
       "positions": [
         [
@@ -1676,9 +1686,29 @@
           3,
           2,
           2
+        ],
+        [
+          4,
+          3,
+          3
         ]
       ],
-      "shield_bonus": 17
+      "shield_bonus": 17,
+      "melee_power_receipt": {
+        "position": 4,
+        "stat": "Melee Power",
+        "bonus_type": "Enhancement",
+        "value": 6,
+        "provider": "item",
+        "stated_trigger": null,
+        "preceding": "Quality Magical Sheltering +2",
+        "following": "Purple Augment Slot",
+        "quest": "Demon Assault",
+        "chest": "End chest",
+        "sockets": [
+          "Purple"
+        ]
+      }
     },
     "Epic Unkor's Cleaver": {
       "name": "Epic Unkor's Cleaver",
@@ -6226,6 +6256,44 @@
         "stated_bonus_type": "Insight",
         "confirmation": 5,
         "critical_damage_before_multipliers": 5
+      }
+    },
+    "Epic Buckler of the Demonic Soldier": {
+      "name": "Epic Buckler of the Demonic Soldier",
+      "revision": 629887,
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "prefix": [
+        "+12 Enhancement Bonus",
+        "Dazing VII",
+        "Impact",
+        "Quality Magical Sheltering +2",
+        "Melee Power +6"
+      ],
+      "url": "/page/Item:Epic_Buckler_of_the_Demonic_Soldier",
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "shield_bonus": 17,
+      "melee_power_receipt": {
+        "position": 4,
+        "stat": "Melee Power",
+        "bonus_type": "Enhancement",
+        "value": 6,
+        "provider": "item",
+        "stated_trigger": null,
+        "preceding": "Quality Magical Sheltering +2",
+        "following": "Purple Augment Slot",
+        "quest": "Demon Assault",
+        "chest": "End chest",
+        "sockets": [
+          "Purple"
+        ]
       }
     }
   }

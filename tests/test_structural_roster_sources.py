@@ -6005,8 +6005,24 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
              if all(o["table"] != source.DIRECT_DR for o in proof["occurrences"])}
-    assert len(prior) == 124
-    assert sum(len(r["occurrences"]) for r in prior.values()) == 129
+    assert len(prior) == 126
+    assert sum(len(r["occurrences"]) for r in prior.values()) == 131
+    for name, rev, position, raw_position, label, table in (
+        ("Terror", 705514, 1, 0, "Fearsome", "armor_effect_prefixes"),
+        ("Twilight, Element of Magic", 635634, 8, 1, "Attuned to Heroism", "ordered_numeric_category_rows"),
+    ):
+        item, meta, proof = selected[name], metadata[name], prior[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert proof["occurrences"] == [dict(
+            table=table, position=position, raw=raw_position, printed=label, kind="presence")]
+        expected = dict(name=label, type="Bool", value=1)
+        restored = source.restore(item, meta)
+        assert restored["affixes"][raw_position] == expected
+        assert restored["affixes"][:raw_position] + restored["affixes"][raw_position+1:] == item["affixes"]
+        changed = deepcopy(proof)
+        changed["occurrences"][0]["printed"] = label + " changed"
+        with TestCase().assertRaisesRegex(ValueError, "source field"):
+            source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
     types = {}
     for name, proof in prior.items():
         item = selected[name]
@@ -6019,7 +6035,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
             assert grant == source.literal_grant(o["printed"], o["kind"])
             assert restored["affixes"].count(grant) == 1
             types[grant["type"]] = types.get(grant["type"], 0) + 1
-    assert types == {"Bool": 93, "Insight": 5, "Quality": 8, "Exceptional": 1,
+    assert types == {"Bool": 95, "Insight": 5, "Quality": 8, "Exceptional": 1,
                      "-": 2, "Piercing": 6, "Chaotic": 1, "Evil": 5,
                      "Adamantine": 1, "Bludgeoning": 1, "Lawful": 6}
 
@@ -6058,6 +6074,7 @@ def test_direct_damage_reduction_preserves_exact_variant_and_tooltip():
         "Epic Golden Greaves": (630145, 20, "DR 15/-"),
         "Legendary Golden Greaves": (632353, 30, "DR 15/-"),
         "Legendary Tourney Armor": (633096, 30, "DR 30/Adamantine"),
+        "Light and Darkness": (633251, 18, "DR 3/-"),
         "Perfected Bracers of the Demon's Consort": (633915, 30, "DR 50/Evil"),
         **{f"Cloak of the Mimic (level {level})": (revision, level, f"DR {value}/Lawful")
            for level, revision, value in ((4, 648994, 5), (8, 648981, 5), (12, 648988, 5),

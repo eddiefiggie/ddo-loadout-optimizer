@@ -346,10 +346,17 @@
       ],
       "positions": [
         [
+          2,
+          0
+        ],
+        [
           3,
           1
         ]
-      ]
+      ],
+      "tooltips": {
+        "Vitality +20": "Passive: +20 Vitality bonus to Hit Points."
+      }
     },
     "Leathers of the Celestial Archer": {
       "name": "Leathers of the Celestial Archer",

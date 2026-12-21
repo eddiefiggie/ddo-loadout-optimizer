@@ -280,6 +280,28 @@
         "file": "tourney-armor-perfected-demon-consort-dr.jsonl",
         "line": 2
       }
+    },
+    "Light and Darkness": {
+      "revision": 633251,
+      "url": "/page/Item:Light_and_Darkness",
+      "ml": 18,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "DR 3/-"
+      ],
+      "tooltips": {
+        "4": "Damage Reduction 3/-: Reduces all physical damage by 3."
+      },
+      "evidence": {
+        "commit": "e20938988e030ffbc6b1025e8b61fdfe85cfaec3",
+        "file": "light-and-darkness-marilith-chain-dr.jsonl",
+        "line": 1
+      }
     }
   }
 }

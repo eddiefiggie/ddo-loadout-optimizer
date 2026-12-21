@@ -2422,6 +2422,58 @@
         }
       ],
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Light and Darkness": {
+      "revision": 633251,
+      "url": "/page/Item:Light_and_Darkness",
+      "ml": 18,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "occurrences": [
+        {
+          "raw": 0,
+          "table": "direct_item_damage_reduction",
+          "position": 4,
+          "printed": "DR 3/-",
+          "kind": "damage_reduction",
+          "tooltip": "Damage Reduction 3/-: Reduces all physical damage by 3."
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Terror": {
+      "url": "/page/Item:Terror",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "revision": 705514,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "armor_effect_prefixes",
+          "position": 1,
+          "raw": 0,
+          "printed": "Fearsome",
+          "kind": "presence"
+        }
+      ]
+    },
+    "Twilight, Element of Magic": {
+      "url": "/page/Item:Twilight,_Element_of_Magic",
+      "ml": 23,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 635634,
+      "residual": "9c5579d080ad20e60155df7871f5a033b54a2bc643ad496732ed7fc1cf0c5643",
+      "occurrences": [
+        {
+          "table": "ordered_numeric_category_rows",
+          "position": 8,
+          "raw": 1,
+          "printed": "Attuned to Heroism",
+          "kind": "presence"
+        }
+      ]
     }
   }
 }
