@@ -1992,6 +1992,17 @@ def restore(item, row, metadata):
                 or row["positions"] != coords or tail != residual
                 or row.get("metamagic_receipt") != _NOXIOUS_ENLARGE_RULE):
             raise ValueError(f"{item['name']}: changed Enlarge source, identity, or ownership")
+    goristro = row["name"] == "Hide of the Goristro"
+    if goristro and (
+            (row["url"], row["revision"], row["ml"], row["slot"], row["type"], row["armor_bonus"])
+            != ("/page/Item:Hide_of_the_Goristro", 708590, 22, "Armor", "Light armor", 14)
+            or row["positions"] != [[2, 0], [3, 1]]
+            or row["prefix"] != ["+6 Enhancement Bonus", "One of STR/DEX/CON +8 or Insightful +3",
+                                 "Vitality +20", "Rough Hide +3"]
+            or row.get("tooltips") != {"Vitality +20": "Passive: +20 Vitality bonus to Hit Points."}
+            or tail != [{"name": "Upgrade", "type": "Bool", "value": 1}]):
+        raise ValueError("Hide of the Goristro: changed fixed Vitality evidence or owner")
+
     last_printed = last_raw = -1
     for printed, raw in row["positions"]:
         if not (last_printed < printed < len(row["prefix"]) and last_raw < raw <= len(tail)):
@@ -2001,6 +2012,8 @@ def restore(item, row, metadata):
         if steady_seeker and printed == 1:
             # Engraved intake alias only; #697 already normalizes to tooltip Insight.
             grants = [("Seeker", "Exceptional", str(steady_seeker[2]))]
+        elif goristro and printed == 2:
+            grants = [("False Life", "Vitality", "20")]
         elif shadow_health and printed == 2:
             # Preserve the existing optimizer stacking bucket, not a bonus type
             # asserted by the printed item tooltip.

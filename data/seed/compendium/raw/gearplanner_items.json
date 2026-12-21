@@ -19053,11 +19053,6 @@
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Melee Power",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Epic Buckler of the Demonic Soldier",
@@ -19066,7 +19061,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9fbac28055dd3e0e15d957eaba4397d04f135e2165aac55ed31791c2f44f37e1",
-        "affix_carrier_source": "partial:category:item:passive:98d8e614ed215d3cf00b89733c33a278c0cbd478f3352d395f6bc8afed16ceaa"
+        "affix_carrier_source": "partial:category:item:passive:98d8e614ed215d3cf00b89733c33a278c0cbd478f3352d395f6bc8afed16ceaa",
+        "occurrence_source": "125e75b0896e6ae4dba2254c4544a49ad0d16816bd35d5c95d404d4494fc2ed6"
     },
     {
         "affixes": [],
@@ -21438,13 +21434,7 @@
         "affix_carrier_source": "partial:item:passive:56577c2777cf40e50f149fe7a956f00fe1b9243de795158976551c09a735dc88"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Insight",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Lion's Mane",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -21452,7 +21442,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:542eb89c355396aa264e9b50405e02e46d163186a8645b12dba469a23e7b0b7c",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "754b4f820a8dc173f7504a6260d2e46bda81f92e1b64ed44a891ebddf6ea75a0"
+        "occurrence_source": "481d3506c85ad46f0b8d412f19f7a54919b89f25990d6b63544b6d30af630b19"
     },
     {
         "affixes": [],
@@ -22926,11 +22916,6 @@
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Melee Power",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Epic Shield of the Demonic Soldier",
@@ -22940,7 +22925,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7365c33fcf9754110c44c73ec6de3d45641cc64e32c9f389168ec9f38d55d920",
         "affix_carrier_source": "partial:category:0:0:c5b99f1f5903b67eb91b844fed91be26e5db4145414a62399a06eb79c174fa8a",
-        "occurrence_source": "82e4ce1b45349e7c206e23221e609e0310d2c784ea0198588d44aac0d09fdcdd"
+        "occurrence_source": "a3d34728699919606e3fe447642c645266085895a0050bf3d1ba5f366677cb43"
     },
     {
         "affixes": [],
@@ -32578,11 +32563,6 @@
     {
         "affixes": [
             {
-                "name": "False Life",
-                "type": "Vitality",
-                "value": "20"
-            },
-            {
                 "name": "Upgrade",
                 "type": "Bool",
                 "value": 1
@@ -32595,7 +32575,7 @@
         "url_source": "wiki_item_revision",
         "ordered_roll_source": "f2f9e7197e0eca6bc675d9e8087dd983fb4cbae17407db0e1a56064914914fb5",
         "affix_carrier_source": "partial:category:0:0:022b8fd100c48a09e66d34b6e50b119602eb0623d330fb80fd074512516e0b65",
-        "armor_effect_source": "d481fb12dcc9db9d9cf5c7c7dd457c4c55edd993daf243ae4392d0beba60d44a"
+        "armor_effect_source": "980b025e72a9108cd2689e9c0d30c1d5b693f561b0d0671660f5833d28a49a1d"
     },
     {
         "affixes": [],
@@ -55786,19 +55766,14 @@
         "affix_carrier_source": "numeric:0382de6877f50e747ee0c53016a36577b3fb8783b784a10654695c0bbc552ccf"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Light and Darkness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:5746a93bfcfada685ed8dcbabafa70ac5f72250200e3d9f70c601eb2a9c80806"
+        "affix_carrier_source": "partial:category:item:passive:5746a93bfcfada685ed8dcbabafa70ac5f72250200e3d9f70c601eb2a9c80806",
+        "literal_wiki_source": "430a4c387d367ee3af8fcd843e211ea6b9d3dc121e1e31f05b8e1ff781e81bc8"
     },
     {
         "affixes": [],
@@ -76699,20 +76674,15 @@
         "pack_source": "wiki_access:311edecac9ca2e515a4a4d79c1718094a72e2ac37a45e497fb1d094a07fa6773"
     },
     {
-        "affixes": [
-            {
-                "name": "Fearsome",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Terror",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:01999470309040cbece03a290e63de34f0c12c3cf44ee34f78d84400320900cf",
-        "armor_effect_source": "f2676b04eb6825f032ca0824ee5760f71cd79f603fc66755bd742af67e415a10"
+        "armor_effect_source": "f2676b04eb6825f032ca0824ee5760f71cd79f603fc66755bd742af67e415a10",
+        "literal_wiki_source": "df78b887a14e03452316f423b13f0db71a421650a3d59eb714fff84ab6690f33"
     },
     {
         "affixes": [
@@ -81073,11 +81043,6 @@
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Attuned to Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Twilight, Element of Magic",
@@ -81085,7 +81050,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:546565482e55c232fb4ddbf6f640e0021a33e6c29b7283028676dcad3d2de3d1",
-        "affix_carrier_source": "partial:lines:364f456b6daca9712fbbde4e9be3e634e30dc36becb63aa5dd828e578ab37ae2"
+        "affix_carrier_source": "partial:lines:364f456b6daca9712fbbde4e9be3e634e30dc36becb63aa5dd828e578ab37ae2",
+        "literal_wiki_source": "f00f7cba03849bf4317a2e89f3a32bc1025663a0234202f66d323e92b27f0e3d"
     },
     {
         "affixes": [],

@@ -4029,6 +4029,42 @@ def restore_item_occurrences(item, receipt, row):
                 or grants != [["Resistance", "Resistance", 7]]
                 or tail != [dict(name="Negative Energy Absorption clicky", type="Bool", value=1)]):
             raise ValueError(f"{name}: changed Death's Locket Resistance source or ownership")
+    if name in ("Epic Buckler of the Demonic Soldier", "Epic Shield of the Demonic Soldier"):
+        buckler = name.startswith("Epic Buckler")
+        rev, item_type = (629887, "Bucklers") if buckler else (630410, "Small shields")
+        path = "/page/Item:" + name.replace(" ", "_")
+        typed = [["Enhancement Bonus (Armor)", "Enhancement", 12], ["Impact", "Bool", 1],
+                 ["Magical Sheltering", "Quality", 2]]
+        prefix = ["+12 Enhancement Bonus", "Dazing VII", "Impact", "Quality Magical Sheltering +2", "Melee Power +6"]
+        positions = [[4, 3, 1]] if buckler else [[2, 1, 1], [3, 2, 2], [4, 3, 3]]
+        power = dict(position=4, stat="Melee Power", bonus_type="Enhancement", value=6, provider="item",
+                     stated_trigger=None, preceding="Quality Magical Sheltering +2", following="Purple Augment Slot",
+                     quest="Demon Assault", chest="End chest", sockets=["Purple"])
+        # Preserve the separate raw Dazing fallback; its stacking type is not
+        # independently established by the Melee Power tooltip.
+        expected_tail = [dict(name="Dazing", type="Enhancement", value="12")]
+        expected_owner = "partial:category:item:passive:" if buckler else "partial:category:0:0:"
+        if (tail != expected_tail or (row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                (path, rev, 28, "Offhand", item_type)
+                or not item["affix_carrier_source"].startswith(expected_owner)
+                or row.get("shield_bonus") != 17 or row["positions"] != positions or row["prefix"] != prefix
+                or grants != typed or row.get("melee_power_receipt") != power):
+            raise ValueError(f"{name}: changed scoped Melee Power source or ownership")
+        grants = [*grants, ["Melee Power", "Enhancement", 6]]
+    if name == "Epic Lion's Mane":
+        printed = "Improved Insightful False Life"
+        tooltip = {"position": 0, "text": f"{printed}: Passive +20 Insight bonus to Hit Points."}
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"])
+                != ("/page/Item:Epic_Lion%27s_Mane", 630208, 28, "Necklace", "Neck items")
+                or row["prefix"] != [printed, "Insightful Constitution +4",
+                                     "Insightful Natural Armor Bonus +5", "Insightful Fortitude Save +3"]
+                or row["positions"] != [[0, 0, 0], [1, 1, 1], [2, 2, 2], [3, 3, 3]]
+                or row.get("fixed_health_tooltip") != tooltip or tail
+                or item["affix_carrier_source"] != "partial:item:occurrences"
+                or grants != [["Constitution", "Insight", 4], ["Armor Class", "Insight Natural", 5],
+                              ["Fortitude Save", "Insight", 3]]):
+            raise ValueError(f"{name}: changed explicit Insightful False Life source or owner")
+        grants = [["False Life", "Insight", 20], *grants]
     previous = (-1, -1, -1)
     for printed, typed, residual in row["positions"]:
         if (not all(a < b for a, b in zip(previous, (printed, typed, residual)))
