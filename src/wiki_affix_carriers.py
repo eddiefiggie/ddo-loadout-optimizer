@@ -3449,6 +3449,309 @@ def restore_item_occurrences(item, receipt, row):
         # Only the existing save-bonus row changes source. Record the tooltip's
         # other effects as evidence, not as additional modeled bonuses.
         grants = [*grants, ["Proof Against Poison", "Quality", value]]
+    crownblade = {
+        "Cloak of the Crownblade": (685088, 13, 69, 23, 7,
+            "partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062"),
+        "Legendary Cloak of the Crownblade": (685292, 33, 133, 44, 14,
+            "partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569"),
+    }.get(name)
+    if crownblade:
+        rev, ml, incite, reduced, armor, owner = crownblade
+        proof = dict(position=4, bonus_type="Legendary", value_percent=15, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Cloak", "Back items")
+                or item["affix_carrier_source"] != owner or item.get("rare") is not True
+                or row["prefix"] != [f"Incite +{incite}", f"Distant Incite +{reduced}",
+                    f"Mystic Incite +{reduced}", f"Natural Armor +{armor}", "Legendary Conditioning +15%"]
+                or grants != [["Incite", "Enhancement", incite], ["Distant Incite", "Enhancement", reduced],
+                              ["Mystic Incite", "Enhancement", reduced], ["Armor Class", "Natural", armor]]
+                or tail != [dict(name="Distant Incite", value=str(reduced))]
+                or row["positions"] != [[4, 4, 1]] or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed Crownblade Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 15]]
+    if name == "Duergarcraft Buckler":
+        proof = dict(position=2, bonus_type="Legendary", value_percent=5,
+                     target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:Duergarcraft_Buckler", 719252, 11, "Offhand", "Bucklers")
+                or item["affix_carrier_source"] != "partial:category:item:passive:5f2b34ad18f13c8c8c53d1b2d91d9cd6a4eae1050a01dcababd9e43501e89ee3"
+                or tail != [dict(name="Diversion", type="Insight", value="4")]
+                or row["shield_bonus"] != 13 or row["positions"] != [[2, 2, 0]]
+                or row["prefix"] != ["+5 Enhancement Bonus", "Shield Bashing +9%",
+                                     "Legendary Conditioning +5%", "Guardbreaking"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", 5],
+                              ["Guardbreaking", "Bool", 1]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed Duergarcraft Buckler Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 5]]
+    duergar_large = {
+        "Duergarcraft Large Shield": (719253, 11, 15, 5, 9, 11,
+            "partial:category:item:passive:61fbade29dc19493ed11c58b12384fb609332e3b3a76fa2e446b98b36350a3ba"),
+        "Legendary Duergarcraft Large Shield": (719247, 35, 38, 16, 24, 31,
+            "partial:category:item:passive:9dea4b2a1dd0f312b0987fab9d08b15a489e160882933f226e0b6537150bb8e2"),
+    }.get(name)
+    if duergar_large:
+        rev, ml, shield, enh, bashing, incite, owner = duergar_large
+        proof = dict(position=2, bonus_type="Legendary", value_percent=15, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Large shields")
+                or item["affix_carrier_source"] != owner or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[2, 3, 0]]
+                or row["prefix"] != [f"+{enh} Enhancement Bonus", f"Shield Bashing +{bashing}%",
+                                     "Legendary Conditioning +15%", "Guardbreaking", f"Quality Incite +{incite}"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enh], ["Guardbreaking", "Bool", 1],
+                              ["Incite", "Quality", incite]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed large-shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 15]]
+    duergar = {
+        "Duergarcraft Small Shield": (719254, 11, 13, 5, 9, 4,
+            "partial:category:item:passive:88d99f94c2f735d7087f39ecc5eb168ccc58fc9195e2c2cdfed71e676199553d"),
+        "Legendary Duergarcraft Small Shield": (719249, 35, 35, 16, 24, 11,
+            "partial:category:item:passive:449f05796d08d420dd858024904c28f0a5df0957dac0984b021870bd3e0f20a4"),
+    }.get(name)
+    if duergar:
+        rev, ml, shield, enh, bashing, diversion, owner = duergar
+        proof = dict(position=2, bonus_type="Legendary", value_percent=10, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Small shields")
+                or item["affix_carrier_source"] != owner or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[2, 3, 0]]
+                or row["prefix"] != [f"+{enh} Enhancement Bonus", f"Shield Bashing +{bashing}%",
+                                     "Legendary Conditioning +10%", "Guardbreaking", f"Insightful Diversion +{diversion}%"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enh], ["Guardbreaking", "Bool", 1],
+                              ["Diversion", "Insight", diversion]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed small-shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 10]]
+    duergar_tower = {
+        "Duergarcraft Tower Shield": (719251, 11, 17, 5, 23, 11,
+            "partial:category:item:passive:2cd70806f0aa8f6e9a07b838d2e065916c6cbc36a1f69b4a26ad54fda770d7c8"),
+        "Legendary Duergarcraft Tower Shield": (719250, 35, 41, 16, 62, 31,
+            "partial:category:item:passive:4b559d706e42333d30d798bd93ecc9e93647da512f26f394bb653bc22d3830a8"),
+    }.get(name)
+    if duergar_tower:
+        rev, ml, shield, enh, insight, quality, owner = duergar_tower
+        proof = dict(position=2, bonus_type="Legendary", value_percent=20, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Tower shields")
+                or item["affix_carrier_source"] != owner or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[2, 4, 0]]
+                or row["prefix"] != [f"+{enh} Enhancement Bonus", f"Insightful Incite +{insight}",
+                                     "Legendary Conditioning +20%", "Guardbreaking", f"Quality Incite +{quality}"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enh], ["Incite", "Insight", insight],
+                              ["Guardbreaking", "Bool", 1], ["Incite", "Quality", quality]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed tower-shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 20]]
+    fallen_age_buckler = {
+        "Buckler of the Fallen Age": (628824, 13, 13, 5, 11, 7,
+            "partial:category:item:passive:bc5ce108ceea8979658d5b10917b7f8d9d5ac24c8a944f13b8573c5322502dd9"),
+        "Legendary Buckler of the Fallen Age": (631900, 33, 34, 15, 23, 14,
+            "partial:category:item:passive:99d97413c7b2408c1afecc88dc58a848e4869a1f63ade086085f2618a08f5fc6"),
+    }.get(name)
+    if fallen_age_buckler:
+        rev, ml, shield, enhancement, bashing, armor, owner = fallen_age_buckler
+        proof = dict(position=4, bonus_type="Legendary", value_percent=5,
+                     target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Bucklers")
+                or item["affix_carrier_source"] != owner or row["shield_bonus"] != shield
+                or tail != [dict(name="Armor Class", type="Primal Natural", value=str(armor))]
+                or row["positions"] != [[4, 2, 1]] or row.get("conditioning_receipt") != proof
+                or row["prefix"] != [f"+{enhancement} Enhancement Bonus", f"Shield Bashing +{bashing}%",
+                                     "Shield Spikes", f"Rough Hide +{armor}", "Legendary Conditioning +5%"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enhancement],
+                              ["Shield Spikes", "Bool", 1]]):
+            raise ValueError(f"{name}: changed Fallen Age Buckler Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 5]]
+    fallen_age_large_shield = {
+        "Large Shield of the Fallen Age": (631716, 13, 15, 5, 11, 27, 23,
+            "partial:category:item:passive:62ac5bbf54921d37c161b3576056d585f31d3d22878a9a45955611095797f3f2"),
+        "Legendary Large Shield of the Fallen Age": (700338, 33, 37, 15, 23, 59, 49,
+            "partial:category:item:passive:d49cc1921b2f9c5bedfecac5552d81d47f6535f6889429114b398717b0c966cf"),
+    }.get(name)
+    if fallen_age_large_shield:
+        rev, ml, shield, enhancement, bashing, incite, flat_hp, owner = fallen_age_large_shield
+        proof = dict(position=4, bonus_type="Legendary", value_percent=15,
+                     target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Large shields")
+                or item["affix_carrier_source"] != owner or tail or row["shield_bonus"] != shield
+                or row["positions"] != [[4, 3, 0]] or row.get("conditioning_receipt") != proof
+                or row["prefix"] != [f"+{enhancement} Enhancement Bonus", f"Shield Bashing +{bashing}%",
+                                     f"Insightful Incite +{incite}", f"Profane Lifeforce +{flat_hp}",
+                                     "Legendary Conditioning +15%"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enhancement],
+                              ["Incite", "Insight", incite], ["False Life", "Profane", flat_hp]]):
+            raise ValueError(f"{name}: changed Fallen Age Large Shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 15]]
+    fiendish = {
+        "Fiendish Requisition": (699485, 11, 17, 5, "Bleeding 3", 10, 3,
+            "partial:category:item:passive:b665abdbf26fd29087453a7b54e8010ddd0624676966e9daae71b37b0a929985"),
+        "Legendary Fiendish Requisition": (700227, 35, 41, 16, "Revel in Blood (Piercing)", 25, 7,
+            "partial:category:item:passive:780fcd4b052fd8d9400c7a0535f04adc764f7069834eb8bf9fd4839c743d6efa"),
+    }.get(name)
+    if fiendish:
+        rev, ml, shield, enh, intermediate, bashing, unholy, owner = fiendish
+        proof = dict(position=2, bonus_type="Legendary", value_percent=20, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Tower shields")
+                or item["affix_carrier_source"] != owner or item.get("rare") is not True or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[2, 2, 0]]
+                or row["prefix"] != [f"+{enh} Enhancement Bonus", intermediate,
+                                     "Legendary Conditioning +20%", f"Shield Bashing +{bashing}%", f"Unholy {unholy}"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enh], ["Unholy", "Bool", 1]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 20]]
+    golden_buckler = {
+        "Buckler of the Golden Age": (678597, 13, 14, 5, 11,
+            "partial:category:item:passive:ab35348b208f50e99678a9ae47c7f94ca21256d9cb92d47a7b60ea76c35e3961"),
+        "Legendary Buckler of the Golden Age": (678632, 33, 35, 15, 23,
+            "partial:category:item:passive:2f7cb5336778b3b0b8d1013d250434f37a90a15a1b778ca1ca514b5c3611fed1"),
+    }.get(name)
+    if golden_buckler:
+        rev, ml, shield, enh, bashing, owner = golden_buckler
+        proof = dict(position=2, bonus_type="Legendary", value_percent=5, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Bucklers")
+                or item["affix_carrier_source"] != owner or item.get("rare") is not True or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[2, 3, 0]]
+                or row["prefix"] != [f"+{enh} Enhancement Bonus", f"Shield Bashing +{bashing}%",
+                                     "Legendary Conditioning +5%", "Shield Spikes", "Guardbreaking"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enh], ["Shield Spikes", "Bool", 1],
+                              ["Guardbreaking", "Bool", 1]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed Golden Age buckler Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 5]]
+    golden_large = {
+        "Large Shield of the Golden Age": (678599, 13, 18, 5, 11,
+            "partial:category:item:passive:340f36f514cf3edd692aed93e60af2b6e691995138bf83027f530b20647ce5e3"),
+        "Legendary Large Shield of the Golden Age": (678633, 33, 38, 15, 23,
+            "partial:category:item:passive:48b1508c409ee6ece473f67b5230488b02a0562374c2c5a872ee661ec322da10"),
+    }.get(name)
+    if golden_large:
+        rev, ml, shield, enh, bashing, owner = golden_large
+        proof = dict(position=2, bonus_type="Legendary", value_percent=15, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Offhand", "Large shields")
+                or item["affix_carrier_source"] != owner or item.get("rare") is not True or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[2, 3, 0]]
+                or row["prefix"] != [f"+{enh} Enhancement Bonus", f"Shield Bashing +{bashing}%",
+                                     "Legendary Conditioning +15%", "Shield Spikes", "Guardbreaking"]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enh], ["Shield Spikes", "Bool", 1],
+                              ["Guardbreaking", "Bool", 1]]
+                or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed Golden Age large shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", 15]]
+    golden_legendary_shield = {
+        "Legendary Small Shield of the Golden Age": (678634, 35, 10, 2, "Small shields",
+            "partial:category:item:passive:51a5b16657fa4f2b3af07d3c4c61c3f3f71a491f2e7b156f933ee17c582d1bd0"),
+        "Legendary Tower Shield of the Golden Age": (678622, 41, 20, 1, "Tower shields",
+            "partial:category:item:passive:eb10d93a4e6d871fe1ad53f5efb7b319e3ce57a20c50567f96979ad4e1d075cb"),
+    }.get(name)
+    if golden_legendary_shield:
+        rev, shield, percent, pos, kind, owner = golden_legendary_shield
+        proof = dict(position=pos, bonus_type="Legendary", value_percent=percent, target="Maximum Hit Points")
+        expected = [["Enhancement Bonus (Armor)", "Enhancement", 15]]
+        if kind == "Small shields":
+            expected += [["Shield Spikes", "Bool", 1], ["Guardbreaking", "Bool", 1]]
+            prefix = ["+15 Enhancement Bonus", "Shield Bashing +23%", "Legendary Conditioning +10%",
+                      "Shield Spikes", "Guardbreaking"]
+        else:
+            expected += [["Incite", "Insight", 59], ["False Life", "Profane", 49], ["Intimidate", "Insight", 10]]
+            prefix = ["+15 Enhancement Bonus", "Legendary Conditioning +20%", "Insightful Incite +59",
+                      "Profane Lifeforce +49", "Insightful Intimidate +10"]
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, 33, "Offhand", kind)
+                or item["affix_carrier_source"] != owner or item.get("rare") is not True or tail
+                or row["shield_bonus"] != shield or row["positions"] != [[pos, len(expected), 0]]
+                or row["prefix"] != prefix or grants != expected or row.get("conditioning_receipt") != proof):
+            raise ValueError(f"{name}: changed Golden Age Legendary shield Conditioning scope or occurrence ownership")
+        grants = [*grants, ["False Life (%)", "Legendary", percent]]
+    if name in ("Baphomet's Reign", "Legendary Heartshard"):
+        ring = name == "Baphomet's Reign"
+        expected = dict(position=0, bonus_type="Legendary", value_percent=15, target="Maximum Hit Points")
+        label = "Legendary Conditioning +15%"
+        if ring:
+            ident = ("/page/Item:Baphomet%27s_Reign", 700300, 35, "Ring", "Finger items")
+            prefix = [label, "Legendary Deadly +3", "Unstoppable Staggering Blow",
+                      "Quality Sheltering +11", "Mind Drain"]
+            residual = [dict(name="Mind Drain", type="Bool", value=1)]
+            owner = "partial:item:passive:f4f367b3c9bc3c2d843eaafc4d98807f200ce8a69ead6dc525119f63f46b0e23"
+            typed = [["Deadly", "Legendary", 3], ["Sheltering", "Quality", 11]]
+            prior = item.get("artifact_source") == "wiki"
+        else:
+            ident = ("/page/Item:Legendary_Heartshard", 685361, 34, "Trinket", "Trinket items")
+            prefix = [label, "Lamordia: Melancholic Slot (Accessory)", "Lamordia: Dolorous Slot (Accessory)",
+                      "Lamordia: Miserable Slot (Accessory)", "Green Augment Slot", "Colorless Augment Slot",
+                      "Sun Augment Slot"]
+            residual, owner, typed = [], "partial:item:occurrences", []
+            prior = (item.get("rare") is True and item.get("socket_source") == "wiki_tail"
+                     and item.get("trinket_prefix_source") == "40f3f2ec534d24cea5c03572d73cfee79cbbb20227d519d87f4ef61dad608ae4")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) != ident
+                or not prior or item["affix_carrier_source"] != owner or tail != residual or grants != typed
+                or row["positions"] != [[0, 0, 0]] or row["prefix"] != prefix
+                or row.get("conditioning_receipt") != expected):
+            raise ValueError(f"{name}: changed first-line Conditioning scope or occurrence ownership")
+        grants = [["False Life (%)", "Legendary", 15], *grants]
+    chains = {
+        "Chains of Yeenoghu": (699244, 11, 2, 62, "Blood Rage", "Blood Rage",
+            "partial:item:passive:48511394a2bcf0b1e0cce625dea425eefa65722e4dcdc6803f0a1fc817da239c"),
+        "Legendary Chains of Yeenoghu": (700046, 35, 5, 140, "Enhanced Bloodrage", "Bloodrage",
+            "partial:item:passive:aeb9d353d82ff303cdc73263e8cfe0defc8630f2acb249af9335a4ba11f69b54"),
+    }.get(name)
+    if chains:
+        rev, ml, accuracy, incite, printed_proc, residual_proc, owner = chains
+        prefix = [f"Quality Accuracy +{accuracy}", printed_proc,
+                  f"Incite +{incite}", "Legendary Conditioning +10%"]
+        if ml == 11:
+            prefix.append("Blue Augment Slot")
+        expected = dict(position=3, bonus_type="Legendary", value_percent=10, target="Maximum Hit Points")
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + name.replace(" ", "_"), rev, ml, "Necklace", "Neck items")
+                or item["affix_carrier_source"] != owner
+                or grants != [["Accuracy", "Quality", accuracy], ["Incite", "Enhancement", incite]]
+                or tail != [dict(name=residual_proc, type="Bool", value=1)]
+                or row["positions"] != [[3, 2, 1]] or row["prefix"] != prefix
+                or row.get("conditioning_receipt") != expected):
+            raise ValueError(f"{name}: changed Conditioning scope or occurrence ownership")
+        # Carry the exact legacy storage literal to the unchanged Conditioning normalization.
+        grants = [*grants, ["False Life (%)", "Legendary", 10]]
+    reflection = {
+        "Robe of the Warblade's Reflection": (685527, "Cloth armor",
+            "e27855d434e4f02078f88eb062246f63073cda7822276755f5320fcad6cc3cc5"),
+        "Docent of the Warblade's Reflection": (685123, "Docents",
+            "e5baa54e8ec6b0359b2cadb126f5e14fb9d1817f4a3d8ba86c37e56dcb13c6de"),
+        "Heavy Armor of the Warblade's Reflection": (685226, "Heavy armor",
+            "19cd3c231f5ebcf5c50f00a080d517abe7e8e3c7c963b7525fd6b2d3c9e02b85"),
+        "Light Armor of the Warblade's Reflection": (685449, "Light armor",
+            "89f59cd09cd1823b8bfd51030df1aab81e5127ba28e1b8f3d6f21bdda365a0e5"),
+        "Medium Armor of the Warblade's Reflection": (685466, "Medium armor",
+            "6571ee97f360b26933a9ad328d1bcc92d43be390579cb4aec98f1507604fe280"),
+        "Outfit of the Warblade's Reflection": (685488, "Cloth armor",
+            "8d11116a6155afae7735ced3cf7b4591445b7dd895da6800d84ae57a0c9f6f64"),
+    }.get(name)
+    if reflection:
+        revision, armor_type, owner = reflection
+        url = "/page/Item:" + name.replace(" ", "_").replace("'", "%27")
+        prefix = ["+15 Enhancement Bonus", "Accuracy +24", "Deadly +12",
+                  "Shadow Striker", "Legendary Armor-Piercing 5%"]
+        proof = dict(position=3, activation="Passive", components=[
+            ["Doublestrike", "Profane", 3], ["Doubleshot", "Profane", 3],
+            ["Melee Attack Speed", "Enhancement", 15], ["Ranged Attack Speed", "Enhancement", 20],
+        ])
+        if ((row["url"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                (url, revision, 33, "Armor", armor_type)
+                or item["affix_carrier_source"] != "partial:category:item:passive:" + owner
+                or tail or row["positions"] != [[3, 4, 0]] or row["prefix"] != prefix
+                or row.get("shadow_striker_receipt") != proof
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", 15], ["Accuracy", "Competence", 24],
+                              ["Deadly", "Competence", 12], ["Armor-Piercing", "Legendary", 5]]):
+            raise ValueError(f"{name}: changed Shadow Striker scope or occurrence ownership")
+        # Preserve the existing presence flag and its downstream component expansion.
+        grants = [*grants, ["Shadow Striker", "Bool", 1]]
     charge_rate = {
         "Echoes of Night": (691101, 4, 5, "II", 56, 8, 2),
         "Legendary Echoes of Night": (690528, 33, 30, "V", 156, 23, 11),

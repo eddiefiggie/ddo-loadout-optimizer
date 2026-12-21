@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12202026.5 sources 31 additional fixed item effects from exact DDO Wiki receipts: 25 Legendary Conditioning and six Warblade Shadow Striker. Fixed coverage reaches 25,410 of 26,528 placements, leaving 1,118 fallbacks. Item and scoring output are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12202026.4 sources 30 additional fixed item effects from reviewed DDO Wiki receipts: 18 Cooking By the Book placements, six Rune Arm Charge Rate, three Resistance, two Proof Against Poison, and one Ranged Power. Fixed coverage reaches 25,379 of 26,528 placements, leaving 1,149 fallbacks. Item and scoring output are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12202026.3 sources 30 additional fixed item effects from reviewed DDO Wiki receipts: 20 metamagic, eight Seeker, and two Ranged Power. Fixed coverage reaches 25,349 of 26,528 placements, leaving 1,179 fallbacks. Item and scoring output are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -210,7 +212,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12202026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12202026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

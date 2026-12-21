@@ -3286,11 +3286,6 @@
     {
         "affixes": [
             {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            },
-            {
                 "name": "Mind Drain",
                 "type": "Bool",
                 "value": 1
@@ -3303,7 +3298,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:f4f367b3c9bc3c2d843eaafc4d98807f200ce8a69ead6dc525119f63f46b0e23"
+        "affix_carrier_source": "partial:item:passive:f4f367b3c9bc3c2d843eaafc4d98807f200ce8a69ead6dc525119f63f46b0e23",
+        "occurrence_source": "839c1cace3e5f409a67446a16b12dff4d5a0322d9ca0b5ff037cb646ed6e4322"
     },
     {
         "affixes": [
@@ -7196,11 +7192,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "7"
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Buckler of the Fallen Age",
@@ -7209,16 +7200,11 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:083711f22e99c2d207cdc4501a91403aa585e7d55f5d04c638ff2a5471bd10ed",
-        "affix_carrier_source": "partial:category:item:passive:bc5ce108ceea8979658d5b10917b7f8d9d5ac24c8a944f13b8573c5322502dd9"
+        "affix_carrier_source": "partial:category:item:passive:bc5ce108ceea8979658d5b10917b7f8d9d5ac24c8a944f13b8573c5322502dd9",
+        "occurrence_source": "c310d77e5ec32e44091e80110f52e6e04b0fef80d1a40a0d6d2ebf384338958c"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Buckler of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -7226,7 +7212,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:03a1ccb0e22248d0a8262d32433a611baca733af7dca0f1ff09021b86b56dd07",
-        "affix_carrier_source": "partial:category:item:passive:ab35348b208f50e99678a9ae47c7f94ca21256d9cb92d47a7b60ea76c35e3961"
+        "affix_carrier_source": "partial:category:item:passive:ab35348b208f50e99678a9ae47c7f94ca21256d9cb92d47a7b60ea76c35e3961",
+        "occurrence_source": "040eed085b5fb42de6ddd032c156ac5c1027142006c46f7760bb757b2fed4e1b"
     },
     {
         "affixes": [],
@@ -8854,11 +8841,6 @@
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
             }
         ],
         "name": "Chains of Yeenoghu",
@@ -8867,7 +8849,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:91b0b6f79824c37f2b24259eb176f35646540d27908fa7398d3bfcc24bb664de",
-        "affix_carrier_source": "partial:item:passive:48511394a2bcf0b1e0cce625dea425eefa65722e4dcdc6803f0a1fc817da239c"
+        "affix_carrier_source": "partial:item:passive:48511394a2bcf0b1e0cce625dea425eefa65722e4dcdc6803f0a1fc817da239c",
+        "occurrence_source": "b640fd1eddb62c47a4193becec1c2d925c56e645947f426987cd14edc6f8f623"
     },
     {
         "affixes": [],
@@ -10124,11 +10107,6 @@
             {
                 "name": "Distant Incite",
                 "value": "23"
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
             }
         ],
         "name": "Cloak of the Crownblade",
@@ -10138,7 +10116,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9008694bd8af315851bd1024085202900a3ad1547a154760b9fa9b21185b23b3",
-        "affix_carrier_source": "partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062"
+        "affix_carrier_source": "partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062",
+        "occurrence_source": "38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9"
     },
     {
         "affixes": [],
@@ -15425,19 +15404,14 @@
         "affix_carrier_source": "numeric:8704ddeb446239fe4b7270224e5ba55b350f3f982185bea005713df6fa03ef89"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Docent of the Warblade's Reflection",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:002db4d56dad13fa650a2109e8f100f679e6c42ebfa753e3376982ddf07c501c",
-        "affix_carrier_source": "partial:category:item:passive:e5baa54e8ec6b0359b2cadb126f5e14fb9d1817f4a3d8ba86c37e56dcb13c6de"
+        "affix_carrier_source": "partial:category:item:passive:e5baa54e8ec6b0359b2cadb126f5e14fb9d1817f4a3d8ba86c37e56dcb13c6de",
+        "occurrence_source": "bf7776397b27a07d4021f50bc87ab7436451a835083e390ba303018c356b19ad"
     },
     {
         "affixes": [],
@@ -16776,11 +16750,6 @@
     {
         "affixes": [
             {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "5"
-            },
-            {
                 "name": "Diversion",
                 "type": "Insight",
                 "value": "4"
@@ -16792,7 +16761,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c3ceaf68ac0ce2426fe0dfcaf2d7a0564c9fce48337bd0aff0f8df74a287dba8",
-        "affix_carrier_source": "partial:category:item:passive:5f2b34ad18f13c8c8c53d1b2d91d9cd6a4eae1050a01dcababd9e43501e89ee3"
+        "affix_carrier_source": "partial:category:item:passive:5f2b34ad18f13c8c8c53d1b2d91d9cd6a4eae1050a01dcababd9e43501e89ee3",
+        "occurrence_source": "3fa7e67426e8dfe816e6ac6a164214dcd2698b63dace79f75e51920ed4d9b653"
     },
     {
         "affixes": [],
@@ -17021,20 +16991,15 @@
         "affix_carrier_source": "numeric:8bfaed1641858ba7f1b1ef8cf2f64e5b28b33460f921c1484bac76cf33d722b4"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Duergarcraft Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c07847b231c7513d4fbd42016657db51f5575572916d54f4fc4d214fb9a90ba3",
-        "affix_carrier_source": "partial:category:item:passive:61fbade29dc19493ed11c58b12384fb609332e3b3a76fa2e446b98b36350a3ba"
+        "affix_carrier_source": "partial:category:item:passive:61fbade29dc19493ed11c58b12384fb609332e3b3a76fa2e446b98b36350a3ba",
+        "occurrence_source": "9645c5e5aaf4defef0a069c4f13d351e721435c01020281101cebb268a22d990"
     },
     {
         "affixes": [],
@@ -17271,20 +17236,15 @@
         "affix_carrier_source": "numeric:08f85019f5f597e3b706512f1569160fb573c2a37c02a0b079dae1a46c070cc2"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Duergarcraft Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3f8368ec1933852fe7b157ca215a17a11ecc7c33f8d041d037fdf6c0fce5be4d",
-        "affix_carrier_source": "partial:category:item:passive:88d99f94c2f735d7087f39ecc5eb168ccc58fc9195e2c2cdfed71e676199553d"
+        "affix_carrier_source": "partial:category:item:passive:88d99f94c2f735d7087f39ecc5eb168ccc58fc9195e2c2cdfed71e676199553d",
+        "occurrence_source": "133f65a49429c7622db71cf3975f22a34261a4649e5a3eadaf17619c08e935d0"
     },
     {
         "affixes": [],
@@ -17317,20 +17277,15 @@
         "affix_carrier_source": "numeric:0b2c3e78ca25f491d616a48095d8b0db5ac842d75f3af6b082381f6da3bbe9d5"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Duergarcraft Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7bb277790a350cf96fb48818d9d9444bac44bdba6edeb1723eae03ba89233986",
-        "affix_carrier_source": "partial:category:item:passive:2cd70806f0aa8f6e9a07b838d2e065916c6cbc36a1f69b4a26ad54fda770d7c8"
+        "affix_carrier_source": "partial:category:item:passive:2cd70806f0aa8f6e9a07b838d2e065916c6cbc36a1f69b4a26ad54fda770d7c8",
+        "occurrence_source": "67227e0822d75cfe153ff5873bf0061bedf7c9502ea993edd4f7d6a6abefe9a7"
     },
     {
         "affixes": [],
@@ -26263,20 +26218,15 @@
         "affix_carrier_source": "numeric:55ee418e7887ebd66ef35c20b426054a8606731df289bc3d80a90e5266cd5e1d"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Fiendish Requisition",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:b665abdbf26fd29087453a7b54e8010ddd0624676966e9daae71b37b0a929985"
+        "affix_carrier_source": "partial:category:item:passive:b665abdbf26fd29087453a7b54e8010ddd0624676966e9daae71b37b0a929985",
+        "occurrence_source": "67f0af8dd94ff95d62694e2eb7e50b26f6c1d08c37044c9a41bb13f2de4cfbaa"
     },
     {
         "affixes": [
@@ -32405,19 +32355,14 @@
         "affix_carrier_source": "numeric:1cccd1bd3428b05fcdca2285c3e352abe443db26ba12cf285b7a33150dbdb084"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Heavy Armor of the Warblade's Reflection",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00ea0e789a9548956c603c87656af50338ac7eed323b0ee7cfe97793ac5b4ca6",
-        "affix_carrier_source": "partial:category:item:passive:19cd3c231f5ebcf5c50f00a080d517abe7e8e3c7c963b7525fd6b2d3c9e02b85"
+        "affix_carrier_source": "partial:category:item:passive:19cd3c231f5ebcf5c50f00a080d517abe7e8e3c7c963b7525fd6b2d3c9e02b85",
+        "occurrence_source": "1e07d4779ac109da90663cdd3b1548be08b96e7c6248e5bd14961c3ebfde4019"
     },
     {
         "affixes": [],
@@ -35797,29 +35742,18 @@
         "armor_effect_source": "9e044517ebbd202057e8cff78216489ee451a32496c18bda8a24be507d3d378e"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Large Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d5c8cf334f6c56e55a1ebe151d378ad8d12791efed8bef21a41d02124396ae1b",
-        "affix_carrier_source": "partial:category:item:passive:62ac5bbf54921d37c161b3576056d585f31d3d22878a9a45955611095797f3f2"
+        "affix_carrier_source": "partial:category:item:passive:62ac5bbf54921d37c161b3576056d585f31d3d22878a9a45955611095797f3f2",
+        "occurrence_source": "6a65a59167e8b53d81befde1fe3a21a4816da642f1d1fe3071993c8b958b6e66"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Large Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35827,7 +35761,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:790b7bc6b35ebe46b8d69a04bf0079fe299a28998756485a44bc29057460150c",
-        "affix_carrier_source": "partial:category:item:passive:340f36f514cf3edd692aed93e60af2b6e691995138bf83027f530b20647ce5e3"
+        "affix_carrier_source": "partial:category:item:passive:340f36f514cf3edd692aed93e60af2b6e691995138bf83027f530b20647ce5e3",
+        "occurrence_source": "421a3840514ff89eeb514767f781b48ebe747bac9b742c12d0758d77c218b295"
     },
     {
         "affixes": [],
@@ -37987,11 +37922,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "14"
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Legendary Buckler of the Fallen Age",
@@ -38000,16 +37930,11 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6939e10f6fe7443c3487ea0affbcc4a8400234bf3e14abfabcda9d6b09dbb66f",
-        "affix_carrier_source": "partial:category:item:passive:99d97413c7b2408c1afecc88dc58a848e4869a1f63ade086085f2618a08f5fc6"
+        "affix_carrier_source": "partial:category:item:passive:99d97413c7b2408c1afecc88dc58a848e4869a1f63ade086085f2618a08f5fc6",
+        "occurrence_source": "ce1139f7c3efd2d427a54c008d5c0b1a175fbeda4d1f22cd5dfa5747b9c82971"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Buckler of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -38017,7 +37942,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:52e40f2a0ffcdd8481579c70ef25d94abbebcbc3e45df0df5f991e018768c236",
-        "affix_carrier_source": "partial:category:item:passive:2f7cb5336778b3b0b8d1013d250434f37a90a15a1b778ca1ca514b5c3611fed1"
+        "affix_carrier_source": "partial:category:item:passive:2f7cb5336778b3b0b8d1013d250434f37a90a15a1b778ca1ca514b5c3611fed1",
+        "occurrence_source": "22af5ae959c1cec24ea7e9b3c40ae3e452b1e6f35938d5780e4f794d9d8fb248"
     },
     {
         "affixes": [],
@@ -39347,11 +39273,6 @@
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
             }
         ],
         "name": "Legendary Chains of Yeenoghu",
@@ -39360,7 +39281,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b33adf9f0a4bc54b77680390bc5152843d6c9ff2041dc172873375d79a206458",
-        "affix_carrier_source": "partial:item:passive:aeb9d353d82ff303cdc73263e8cfe0defc8630f2acb249af9335a4ba11f69b54"
+        "affix_carrier_source": "partial:item:passive:aeb9d353d82ff303cdc73263e8cfe0defc8630f2acb249af9335a4ba11f69b54",
+        "occurrence_source": "b767b23f8ffb43157e33d6cb662c2157952c32a56e9c5cfda09f062c080dccb3"
     },
     {
         "affixes": [],
@@ -39701,11 +39623,6 @@
             {
                 "name": "Distant Incite",
                 "value": "44"
-            },
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
             }
         ],
         "name": "Legendary Cloak of the Crownblade",
@@ -39715,7 +39632,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:40d2e3313a8caed8eb6fbd5ec6a391ba0ddc352a3bcbba95a6ac03dfcf8393d2",
-        "affix_carrier_source": "partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569"
+        "affix_carrier_source": "partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569",
+        "occurrence_source": "fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69"
     },
     {
         "affixes": [
@@ -42387,20 +42305,15 @@
         "affix_carrier_source": "numeric:0fe2a45ee98f42b156c0f2991514d3f933494542849d63eb856b58b02367395f"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Duergarcraft Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aff6ffa025247c7f5b906aa5e3bfdce326e497ba8a88f7cbb911f9c7b50223e2",
-        "affix_carrier_source": "partial:category:item:passive:9dea4b2a1dd0f312b0987fab9d08b15a489e160882933f226e0b6537150bb8e2"
+        "affix_carrier_source": "partial:category:item:passive:9dea4b2a1dd0f312b0987fab9d08b15a489e160882933f226e0b6537150bb8e2",
+        "occurrence_source": "710a624e6e4531917861d1f2c8bf7c34e86261575b7aee92c37611c1ba500862"
     },
     {
         "affixes": [],
@@ -42637,20 +42550,15 @@
         "affix_carrier_source": "numeric:0730b56136c1cb5b0b84a230ddb0bbfece04c9c6c1e75a541d25bac855753167"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Duergarcraft Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:13dc1341d7a6356f782e69df0c689e9fd05060c402f0a69a87bd10cea4ea7a76",
-        "affix_carrier_source": "partial:category:item:passive:449f05796d08d420dd858024904c28f0a5df0957dac0984b021870bd3e0f20a4"
+        "affix_carrier_source": "partial:category:item:passive:449f05796d08d420dd858024904c28f0a5df0957dac0984b021870bd3e0f20a4",
+        "occurrence_source": "30e4eea6065d723a461cd83b20926f64cb9e5276ed1882501f89645fba3cd0c9"
     },
     {
         "affixes": [],
@@ -42683,20 +42591,15 @@
         "affix_carrier_source": "numeric:ba90bb6dc58cf32a913ee832971d98074d884d861e216d945afc4fefb42d19f9"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Duergarcraft Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:737b89be9bee93f51d78d31e0125832ad4658502d24e24e26a10605620ba3567",
-        "affix_carrier_source": "partial:category:item:passive:4b559d706e42333d30d798bd93ecc9e93647da512f26f394bb653bc22d3830a8"
+        "affix_carrier_source": "partial:category:item:passive:4b559d706e42333d30d798bd93ecc9e93647da512f26f394bb653bc22d3830a8",
+        "occurrence_source": "522e6fa2b17474ce9a8d6337d024bfd7932db577e8b529c807a3661953a7ff84"
     },
     {
         "affixes": [],
@@ -43778,20 +43681,15 @@
         "affix_carrier_source": "numeric:a40aae0c66d983c65f954f2d19b5d94c035b60ffc6692acad9ce4ea799107ab7"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Fiendish Requisition",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:780fcd4b052fd8d9400c7a0535f04adc764f7069834eb8bf9fd4839c743d6efa"
+        "affix_carrier_source": "partial:category:item:passive:780fcd4b052fd8d9400c7a0535f04adc764f7069834eb8bf9fd4839c743d6efa",
+        "occurrence_source": "0028952169550957d9fc4721872714b28e35a856522166c6df9780937bf6daef"
     },
     {
         "affixes": [],
@@ -46325,13 +46223,7 @@
         "occurrence_source": "936cfe17a4431a555f67dfbca54f529e3ec49b03e750a09e55e33df6c4845d66"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Heartshard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -46339,7 +46231,9 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "40f3f2ec534d24cea5c03572d73cfee79cbbb20227d519d87f4ef61dad608ae4",
-        "url_source": "wiki_receipt_path:574aee6393c001ff446e10bd73ef4ed8418cc2e6304ce0a90812da26bd13a237"
+        "url_source": "wiki_receipt_path:574aee6393c001ff446e10bd73ef4ed8418cc2e6304ce0a90812da26bd13a237",
+        "affix_carrier_source": "partial:item:occurrences",
+        "occurrence_source": "bfbfcc5cce64f08de8101e79842b48246b1a8f9c3d44d3e602d4786de7454813"
     },
     {
         "affixes": [],
@@ -47657,29 +47551,18 @@
         "armor_effect_source": "9983c579f280f49a94ba21bec7cada8d02f256c29fbba153afafdd8e6548fd7b"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Large Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:96bd7171918ef27c4b007ed039b9b147c66a3aff046aead49e25f34a0d28ded1",
-        "affix_carrier_source": "partial:category:item:passive:d49cc1921b2f9c5bedfecac5552d81d47f6535f6889429114b398717b0c966cf"
+        "affix_carrier_source": "partial:category:item:passive:d49cc1921b2f9c5bedfecac5552d81d47f6535f6889429114b398717b0c966cf",
+        "occurrence_source": "9ccdb78def7f3dcf9c0cb7b57c5b6c3b43bb0355048b18cc5aedea449a0f24ad"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Large Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -47687,7 +47570,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88044390e6c2d24c5a3397bb0267d0a1b251a24633eaf9b270c86379afc04ecc",
-        "affix_carrier_source": "partial:category:item:passive:48b1508c409ee6ece473f67b5230488b02a0562374c2c5a872ee661ec322da10"
+        "affix_carrier_source": "partial:category:item:passive:48b1508c409ee6ece473f67b5230488b02a0562374c2c5a872ee661ec322da10",
+        "occurrence_source": "d0917293c9e068d9a7f9408ca36e5bb9daeededab7f7b94a3623df878666a1dc"
     },
     {
         "affixes": [],
@@ -52905,13 +52789,7 @@
         "armor_effect_source": "945b5eabcd12fc38aa739c46f3d1f0841764f7e2a2f3fb97c9ae52b493d5a710"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Small Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -52919,7 +52797,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b68834d096a51462f5052e5289697f11aafa3c2c87dd4581f95a33c168483680",
-        "affix_carrier_source": "partial:category:item:passive:51a5b16657fa4f2b3af07d3c4c61c3f3f71a491f2e7b156f933ee17c582d1bd0"
+        "affix_carrier_source": "partial:category:item:passive:51a5b16657fa4f2b3af07d3c4c61c3f3f71a491f2e7b156f933ee17c582d1bd0",
+        "occurrence_source": "3f9c14a541d1579c4ad8023853b5cac3350085acd9d0f46c3ac1dbc6d25f351e"
     },
     {
         "affixes": [],
@@ -54805,13 +54684,7 @@
         "armor_effect_source": "cd1881eb12a8d7e162bb55b101cadbcb1bad8a2eb9eea63d753c16046b1b4b4a"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life (%)",
-                "type": "Legendary",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Tower Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -54819,7 +54692,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:726df44daa6a236a335c9042da48e28f306b495af3df052211449f5b6c965167",
-        "affix_carrier_source": "partial:category:item:passive:eb10d93a4e6d871fe1ad53f5efb7b319e3ce57a20c50567f96979ad4e1d075cb"
+        "affix_carrier_source": "partial:category:item:passive:eb10d93a4e6d871fe1ad53f5efb7b319e3ce57a20c50567f96979ad4e1d075cb",
+        "occurrence_source": "7d7381933b16445ed84bab4fd3d3bee2524b7844be9501a2ec5fe825b3d57ee9"
     },
     {
         "affixes": [],
@@ -56323,19 +56197,14 @@
         "affix_carrier_source": "numeric:50969037e0cd3fe6a4552b0f03d642c71ee3133a306c7d55f78086966c9a5616"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Light Armor of the Warblade's Reflection",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c1b1378edeeea15f4020481e122cbc59b1853a79089cae049db1e126a50b9caa",
-        "affix_carrier_source": "partial:category:item:passive:89f59cd09cd1823b8bfd51030df1aab81e5127ba28e1b8f3d6f21bdda365a0e5"
+        "affix_carrier_source": "partial:category:item:passive:89f59cd09cd1823b8bfd51030df1aab81e5127ba28e1b8f3d6f21bdda365a0e5",
+        "occurrence_source": "a74f1d1372d51d3daba5be99f7be105496b1fc5202df38d7c79892526309893e"
     },
     {
         "affixes": [],
@@ -59038,19 +58907,14 @@
         "affix_carrier_source": "numeric:37c04609d48a41f6a1cf84b069d38345a7630e174577f7fca58bc4ddf52ad8ed"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Medium Armor of the Warblade's Reflection",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fee81182d5a47049a1ff84be243c96bfb3aa6ebae8f5218529df2a148fa077f5",
-        "affix_carrier_source": "partial:category:item:passive:6571ee97f360b26933a9ad328d1bcc92d43be390579cb4aec98f1507604fe280"
+        "affix_carrier_source": "partial:category:item:passive:6571ee97f360b26933a9ad328d1bcc92d43be390579cb4aec98f1507604fe280",
+        "occurrence_source": "461fbc46288f0fd352672e1e12559819c9cf9bbd17c5bb61225e1dee41720843"
     },
     {
         "affixes": [
@@ -63019,19 +62883,14 @@
         "affix_carrier_source": "numeric:a28932d9bd5337982d61d02ee881053fa6d135bfbb2151200147262dc2304bf2"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Outfit of the Warblade's Reflection",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:181252d33506a4cd147ab9ceabb6a25c9afe708712bd3be3092dd59f8a877edd",
-        "affix_carrier_source": "partial:category:item:passive:8d11116a6155afae7735ced3cf7b4591445b7dd895da6800d84ae57a0c9f6f64"
+        "affix_carrier_source": "partial:category:item:passive:8d11116a6155afae7735ced3cf7b4591445b7dd895da6800d84ae57a0c9f6f64",
+        "occurrence_source": "ce30874003baf4d87158777c3062dcdaf05770dbf088aa36890ad85091513901"
     },
     {
         "affixes": [],
@@ -68272,19 +68131,14 @@
         "affix_carrier_source": "numeric:f04d571c1b5c7a6a4a1ded58bd072eb720080e2991635afb87d7a8d8c7f2654d"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Striker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Robe of the Warblade's Reflection",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9bf2e0d052f088c6f030e1fdc1ee2b97f6a53ff1f7bfe33e039dbcf1a79b5f61",
-        "affix_carrier_source": "partial:category:item:passive:e27855d434e4f02078f88eb062246f63073cda7822276755f5320fcad6cc3cc5"
+        "affix_carrier_source": "partial:category:item:passive:e27855d434e4f02078f88eb062246f63073cda7822276755f5320fcad6cc3cc5",
+        "occurrence_source": "dbf77e2f44a75532bc2a704ea0da30d809c6bafe3e6e9e5ef6f550d959b2f20b"
     },
     {
         "affixes": [],

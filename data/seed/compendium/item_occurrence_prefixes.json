@@ -4497,6 +4497,1013 @@
         "affected_rune_arm": "this rune arm",
         "stat": "charge rate"
       }
+    },
+    "Cloak of the Crownblade": {
+      "name": "Cloak of the Crownblade",
+      "url": "/page/Item:Cloak_of_the_Crownblade",
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 685088,
+      "prefix": [
+        "Incite +69",
+        "Distant Incite +23",
+        "Mystic Incite +23",
+        "Natural Armor +7",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        [
+          4,
+          4,
+          1
+        ]
+      ],
+      "conditioning_receipt": {
+        "position": 4,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Cloak of the Crownblade": {
+      "name": "Legendary Cloak of the Crownblade",
+      "url": "/page/Item:Legendary_Cloak_of_the_Crownblade",
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 685292,
+      "prefix": [
+        "Incite +133",
+        "Distant Incite +44",
+        "Mystic Incite +44",
+        "Natural Armor +14",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        [
+          4,
+          4,
+          1
+        ]
+      ],
+      "conditioning_receipt": {
+        "position": 4,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Duergarcraft Buckler": {
+      "name": "Duergarcraft Buckler",
+      "url": "/page/Item:Duergarcraft_Buckler",
+      "ml": 11,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "revision": 719252,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +5%",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "shield_bonus": 13,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 5,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Duergarcraft Large Shield": {
+      "name": "Duergarcraft Large Shield",
+      "url": "/page/Item:Duergarcraft_Large_Shield",
+      "ml": 11,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 719253,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +15%",
+        "Guardbreaking",
+        "Quality Incite +11"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 15,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Duergarcraft Large Shield": {
+      "name": "Legendary Duergarcraft Large Shield",
+      "url": "/page/Item:Legendary_Duergarcraft_Large_Shield",
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 719247,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning +15%",
+        "Guardbreaking",
+        "Quality Incite +31"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 38,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Duergarcraft Small Shield": {
+      "name": "Duergarcraft Small Shield",
+      "url": "/page/Item:Duergarcraft_Small_Shield",
+      "ml": 11,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "revision": 719254,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +10%",
+        "Guardbreaking",
+        "Insightful Diversion +4%"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 13,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 10,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Duergarcraft Small Shield": {
+      "name": "Legendary Duergarcraft Small Shield",
+      "url": "/page/Item:Legendary_Duergarcraft_Small_Shield",
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "revision": 719249,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning +10%",
+        "Guardbreaking",
+        "Insightful Diversion +11%"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 35,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 10,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Duergarcraft Tower Shield": {
+      "name": "Duergarcraft Tower Shield",
+      "url": "/page/Item:Duergarcraft_Tower_Shield",
+      "ml": 11,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "revision": 719251,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Insightful Incite +23",
+        "Legendary Conditioning +20%",
+        "Guardbreaking",
+        "Quality Incite +11"
+      ],
+      "positions": [
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "shield_bonus": 17,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 20,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Duergarcraft Tower Shield": {
+      "name": "Legendary Duergarcraft Tower Shield",
+      "url": "/page/Item:Legendary_Duergarcraft_Tower_Shield",
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "revision": 719250,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Insightful Incite +62",
+        "Legendary Conditioning +20%",
+        "Guardbreaking",
+        "Quality Incite +31"
+      ],
+      "positions": [
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "shield_bonus": 41,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 20,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Buckler of the Fallen Age": {
+      "name": "Buckler of the Fallen Age",
+      "url": "/page/Item:Buckler_of_the_Fallen_Age",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "revision": 628824,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Shield Spikes",
+        "Rough Hide +7",
+        "Legendary Conditioning +5%"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "shield_bonus": 13,
+      "conditioning_receipt": {
+        "position": 4,
+        "bonus_type": "Legendary",
+        "value_percent": 5,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Buckler of the Fallen Age": {
+      "name": "Legendary Buckler of the Fallen Age",
+      "url": "/page/Item:Legendary_Buckler_of_the_Fallen_Age",
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "revision": 631900,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Shield Spikes",
+        "Rough Hide +14",
+        "Legendary Conditioning +5%"
+      ],
+      "positions": [
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "shield_bonus": 34,
+      "conditioning_receipt": {
+        "position": 4,
+        "bonus_type": "Legendary",
+        "value_percent": 5,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Large Shield of the Fallen Age": {
+      "name": "Large Shield of the Fallen Age",
+      "url": "/page/Item:Large_Shield_of_the_Fallen_Age",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 631716,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Insightful Incite +27",
+        "Profane Lifeforce +23",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 15,
+      "conditioning_receipt": {
+        "position": 4,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Large Shield of the Fallen Age": {
+      "name": "Legendary Large Shield of the Fallen Age",
+      "url": "/page/Item:Legendary_Large_Shield_of_the_Fallen_Age",
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 700338,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Insightful Incite +59",
+        "Profane Lifeforce +49",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 37,
+      "conditioning_receipt": {
+        "position": 4,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Fiendish Requisition": {
+      "name": "Fiendish Requisition",
+      "url": "/page/Item:Fiendish_Requisition",
+      "ml": 11,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "revision": 699485,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Bleeding 3",
+        "Legendary Conditioning +20%",
+        "Shield Bashing +10%",
+        "Unholy 3"
+      ],
+      "positions": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "shield_bonus": 17,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 20,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Fiendish Requisition": {
+      "name": "Legendary Fiendish Requisition",
+      "url": "/page/Item:Legendary_Fiendish_Requisition",
+      "ml": 35,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "revision": 700227,
+      "prefix": [
+        "+16 Enhancement Bonus",
+        "Revel in Blood (Piercing)",
+        "Legendary Conditioning +20%",
+        "Shield Bashing +25%",
+        "Unholy 7"
+      ],
+      "positions": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "shield_bonus": 41,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 20,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Buckler of the Golden Age": {
+      "name": "Buckler of the Golden Age",
+      "url": "/page/Item:Buckler_of_the_Golden_Age",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "revision": 678597,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Legendary Conditioning +5%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 14,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 5,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Buckler of the Golden Age": {
+      "name": "Legendary Buckler of the Golden Age",
+      "url": "/page/Item:Legendary_Buckler_of_the_Golden_Age",
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "revision": 678632,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Legendary Conditioning +5%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 35,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 5,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Large Shield of the Golden Age": {
+      "name": "Large Shield of the Golden Age",
+      "url": "/page/Item:Large_Shield_of_the_Golden_Age",
+      "ml": 13,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 678599,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Legendary Conditioning +15%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 18,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Large Shield of the Golden Age": {
+      "name": "Legendary Large Shield of the Golden Age",
+      "url": "/page/Item:Legendary_Large_Shield_of_the_Golden_Age",
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 678633,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Legendary Conditioning +15%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 38,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Small Shield of the Golden Age": {
+      "name": "Legendary Small Shield of the Golden Age",
+      "url": "/page/Item:Legendary_Small_Shield_of_the_Golden_Age",
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "revision": 678634,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Legendary Conditioning +10%",
+        "Shield Spikes",
+        "Guardbreaking"
+      ],
+      "positions": [
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "shield_bonus": 35,
+      "conditioning_receipt": {
+        "position": 2,
+        "bonus_type": "Legendary",
+        "value_percent": 10,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Tower Shield of the Golden Age": {
+      "name": "Legendary Tower Shield of the Golden Age",
+      "url": "/page/Item:Legendary_Tower_Shield_of_the_Golden_Age",
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "revision": 678622,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Legendary Conditioning +20%",
+        "Insightful Incite +59",
+        "Profane Lifeforce +49",
+        "Insightful Intimidate +10"
+      ],
+      "positions": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "shield_bonus": 41,
+      "conditioning_receipt": {
+        "position": 1,
+        "bonus_type": "Legendary",
+        "value_percent": 20,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Baphomet's Reign": {
+      "name": "Baphomet's Reign",
+      "url": "/page/Item:Baphomet%27s_Reign",
+      "ml": 35,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 700300,
+      "prefix": [
+        "Legendary Conditioning +15%",
+        "Legendary Deadly +3",
+        "Unstoppable Staggering Blow",
+        "Quality Sheltering +11",
+        "Mind Drain"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "conditioning_receipt": {
+        "position": 0,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Heartshard": {
+      "name": "Legendary Heartshard",
+      "url": "/page/Item:Legendary_Heartshard",
+      "ml": 34,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "revision": 685361,
+      "prefix": [
+        "Legendary Conditioning +15%",
+        "Lamordia: Melancholic Slot (Accessory)",
+        "Lamordia: Dolorous Slot (Accessory)",
+        "Lamordia: Miserable Slot (Accessory)",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "conditioning_receipt": {
+        "position": 0,
+        "bonus_type": "Legendary",
+        "value_percent": 15,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Chains of Yeenoghu": {
+      "name": "Chains of Yeenoghu",
+      "url": "/page/Item:Chains_of_Yeenoghu",
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 699244,
+      "prefix": [
+        "Quality Accuracy +2",
+        "Blood Rage",
+        "Incite +62",
+        "Legendary Conditioning +10%",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "conditioning_receipt": {
+        "position": 3,
+        "bonus_type": "Legendary",
+        "value_percent": 10,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Legendary Chains of Yeenoghu": {
+      "name": "Legendary Chains of Yeenoghu",
+      "url": "/page/Item:Legendary_Chains_of_Yeenoghu",
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 700046,
+      "prefix": [
+        "Quality Accuracy +5",
+        "Enhanced Bloodrage",
+        "Incite +140",
+        "Legendary Conditioning +10%"
+      ],
+      "positions": [
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "conditioning_receipt": {
+        "position": 3,
+        "bonus_type": "Legendary",
+        "value_percent": 10,
+        "target": "Maximum Hit Points"
+      }
+    },
+    "Robe of the Warblade's Reflection": {
+      "name": "Robe of the Warblade's Reflection",
+      "url": "/page/Item:Robe_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 685527,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "shadow_striker_receipt": {
+        "position": 3,
+        "activation": "Passive",
+        "components": [
+          [
+            "Doublestrike",
+            "Profane",
+            3
+          ],
+          [
+            "Doubleshot",
+            "Profane",
+            3
+          ],
+          [
+            "Melee Attack Speed",
+            "Enhancement",
+            15
+          ],
+          [
+            "Ranged Attack Speed",
+            "Enhancement",
+            20
+          ]
+        ]
+      }
+    },
+    "Docent of the Warblade's Reflection": {
+      "name": "Docent of the Warblade's Reflection",
+      "url": "/page/Item:Docent_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 685123,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "shadow_striker_receipt": {
+        "position": 3,
+        "activation": "Passive",
+        "components": [
+          [
+            "Doublestrike",
+            "Profane",
+            3
+          ],
+          [
+            "Doubleshot",
+            "Profane",
+            3
+          ],
+          [
+            "Melee Attack Speed",
+            "Enhancement",
+            15
+          ],
+          [
+            "Ranged Attack Speed",
+            "Enhancement",
+            20
+          ]
+        ]
+      }
+    },
+    "Heavy Armor of the Warblade's Reflection": {
+      "name": "Heavy Armor of the Warblade's Reflection",
+      "url": "/page/Item:Heavy_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "revision": 685226,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "shadow_striker_receipt": {
+        "position": 3,
+        "activation": "Passive",
+        "components": [
+          [
+            "Doublestrike",
+            "Profane",
+            3
+          ],
+          [
+            "Doubleshot",
+            "Profane",
+            3
+          ],
+          [
+            "Melee Attack Speed",
+            "Enhancement",
+            15
+          ],
+          [
+            "Ranged Attack Speed",
+            "Enhancement",
+            20
+          ]
+        ]
+      }
+    },
+    "Light Armor of the Warblade's Reflection": {
+      "name": "Light Armor of the Warblade's Reflection",
+      "url": "/page/Item:Light_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "slot": "Armor",
+      "type": "Light armor",
+      "revision": 685449,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "shadow_striker_receipt": {
+        "position": 3,
+        "activation": "Passive",
+        "components": [
+          [
+            "Doublestrike",
+            "Profane",
+            3
+          ],
+          [
+            "Doubleshot",
+            "Profane",
+            3
+          ],
+          [
+            "Melee Attack Speed",
+            "Enhancement",
+            15
+          ],
+          [
+            "Ranged Attack Speed",
+            "Enhancement",
+            20
+          ]
+        ]
+      }
+    },
+    "Medium Armor of the Warblade's Reflection": {
+      "name": "Medium Armor of the Warblade's Reflection",
+      "url": "/page/Item:Medium_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 685466,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "shadow_striker_receipt": {
+        "position": 3,
+        "activation": "Passive",
+        "components": [
+          [
+            "Doublestrike",
+            "Profane",
+            3
+          ],
+          [
+            "Doubleshot",
+            "Profane",
+            3
+          ],
+          [
+            "Melee Attack Speed",
+            "Enhancement",
+            15
+          ],
+          [
+            "Ranged Attack Speed",
+            "Enhancement",
+            20
+          ]
+        ]
+      }
+    },
+    "Outfit of the Warblade's Reflection": {
+      "name": "Outfit of the Warblade's Reflection",
+      "url": "/page/Item:Outfit_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 685488,
+      "prefix": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "positions": [
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "shadow_striker_receipt": {
+        "position": 3,
+        "activation": "Passive",
+        "components": [
+          [
+            "Doublestrike",
+            "Profane",
+            3
+          ],
+          [
+            "Doubleshot",
+            "Profane",
+            3
+          ],
+          [
+            "Melee Attack Speed",
+            "Enhancement",
+            15
+          ],
+          [
+            "Ranged Attack Speed",
+            "Enhancement",
+            20
+          ]
+        ]
+      }
     }
   }
 }
