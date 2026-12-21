@@ -2576,12 +2576,12 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     # First Course Finder has two matching ordinal hosts at each tier.
     from collections import Counter
     owner_counts = Counter(item["name"] for item in owners)
-    assert len(owners) == 223 and len(records) == 221
+    assert len(owners) == 224 and len(records) == 222
     assert owner_counts.keys() == records.keys()
     assert {n: c for n, c in owner_counts.items() if c > 1} == {
         "First Course Finder": 2, "Legendary First Course Finder": 2,
     }
-    assert sum(len(row["positions"]) for row in records.values()) == 347
+    assert sum(len(row["positions"]) for row in records.values()) == 350
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -2788,11 +2788,29 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert sum(a["name"] == stat and a["value"] == amount for a in carriers.carrier_affixes(item)[1]) == 1
         fifth_count += 1
     assert fifth_count == 30
+    # The three new occurrence-owned placements are outside the armor subtotal.
+    # Goristro Vitality is inside that subtotal, and the three literal proofs
+    # were already restored in raw by resolve_raw above.
+    sixth_count = 0
+    for i, name, revision, position, grant in (
+        (1870, "Epic Buckler of the Demonic Soldier", 629887, 4,
+         dict(name="Melee Power", type="Enhancement", value="6")),
+        (2259, "Epic Shield of the Demonic Soldier", 630410, 4,
+         dict(name="Melee Power", type="Enhancement", value="6")),
+        (2110, "Epic Lion's Mane", 630208, 0,
+         dict(name="False Life", type="Insight", value="20")),
+    ):
+        item = raw[i]
+        rev, restored = carriers.carrier_affixes(item)
+        assert item["name"] == name and rev == revision and grant not in item["affixes"]
+        assert restored[position] == grant and restored.count(grant) == 1
+        sixth_count += 1
+    assert sixth_count == 3
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
-            + independent_third_count + fourth_count + fifth_count) == 2178 + 342
-    assert count == 1242
+            + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
+    assert count == 1243
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
