@@ -6289,7 +6289,7 @@ def test_direct_greater_spark_is_manual_presence_on_exact_sash_only():
             source.restore(dict(item, literal_wiki_source=source.digest(drift)), meta, drift)
 
 
-def test_dusk_marker_does_not_own_death_ward_or_other_activated_lines():
+def test_dusk_marker_and_death_ward_have_independent_exact_occurrences():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -6302,6 +6302,7 @@ def test_dusk_marker_does_not_own_death_ward_or_other_activated_lines():
         dict(name="Death Ward, Mass clicky", type="Bool", value=1),
         dict(name="Dusk", type="Bool", value=1),
     ]
+    proof["occurrences"].pop(0)
     proof["occurrences"][0].update(position=0, raw=0, printed="Death Ward, Mass — 3 Charges")
     with TestCase().assertRaisesRegex(ValueError, "explicit manual-use proof"):
         source.restore(dict(item, literal_wiki_source=source.digest(proof)), meta, proof)
@@ -6650,3 +6651,134 @@ def test_epic_dice_restores_only_exact_epic_item_marker():
     altered["occurrences"][0]["tooltip"] = o["tooltip"].replace("both items", "one item")
     with TestCase().assertRaisesRegex(ValueError, "qualifier"):
         source.restore(dict(item, literal_wiki_source=source.digest(altered)), metadata[name], altered)
+
+
+def test_diadem_clickies_preserve_each_base_charge_and_residual():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, ml, charges, residual in (
+        (1350, "Deific Diadem", 690596, 13, 3, []),
+        (1940, "Epic Deific Diadem", 690645, 26, 5,
+         [dict(name="Deific Focus", type="Sacred", value="2")]),
+    ):
+        item = roster[index]
+        assert item["name"] == name and item["affixes"] == residual
+        meta = metadata[name]
+        assert (meta["revid"], meta["ml"]) == (revision, ml)
+        proof = source._rows(source.RECEIPTS)[name]
+        (o,) = proof["occurrences"]
+        assert (o["position"], o["raw"], o["printed"]) == (0, 0, f"Lesser Heighten — {charges} Charges")
+        assert source.resolve_raw(item, metadata)["affixes"] == [
+            dict(name="Lesser Heighten clicky", type="Bool", value=1), *residual,
+        ]
+        for key, value in (("charges", 8 - charges), ("uses_per_day", 8 - charges), ("caster_level", 13)):
+            altered = deepcopy(proof)
+            altered["occurrences"][0]["clicky_receipt"][key] = value
+            with TestCase().assertRaisesRegex(ValueError, "activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(altered)), meta, altered)
+
+
+def test_marshreed_camo_uses_each_variants_exact_caster_level():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, ml, caster_level in (
+        (5696, "Marshreed Cloak", 633433, 3, 10),
+        (4731, "Legendary Marshreed Cloak", 632597, 30, 30),
+    ):
+        item = roster[index]
+        assert item["name"] == name and item["affixes"] == []
+        meta = metadata[name]
+        assert (meta["revid"], meta["ml"]) == (revision, ml)
+        proof = source._rows(source.RECEIPTS)[name]
+        (o,) = proof["occurrences"]
+        assert (o["position"], o["raw"], o["printed"]) == (0, 0, "Camouflage — 3 Charges (Recharged/Day:3)")
+        assert source.resolve_raw(item, metadata)["affixes"] == [dict(name="Camouflage clicky", type="Bool", value=1)]
+        for key, value in (("caster_level", 40 - caster_level), ("charges", 5), ("recharge_per_day", 2)):
+            altered = deepcopy(proof)
+            altered["occurrences"][0]["clicky_receipt"][key] = value
+            with TestCase().assertRaisesRegex(ValueError, "activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(altered)), meta, altered)
+
+
+def test_legendary_ruby_gauntlets_restore_exact_meteor_swarm_while_epic_is_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    name = "Legendary Ruby Encrusted Gauntlets"
+    item, epic = roster[4972], roster[2218]
+    grant = dict(name="Meteor Swarm clicky", type="Bool", value=1)
+    assert item["name"] == name and item["affixes"] == []
+    assert (metadata[name]["revid"], metadata[name]["ml"]) == (632799, 30)
+    assert epic["name"] == "Epic Ruby Encrusted Gauntlets"
+    assert metadata[epic["name"]]["revid"] == 630349
+    assert epic["affixes"] == [grant] and "literal_wiki_source" not in epic
+    proof = source._rows(source.RECEIPTS)[name]
+    (o,) = proof["occurrences"]
+    assert (o["position"], o["raw"], o["printed"]) == (0, 0, "Meteor Swarm — 5 Charges (Recharged/Day:5)")
+    assert source.resolve_raw(item, metadata)["affixes"] == [grant]
+    for key, value in (("charges", 4), ("recharge_per_day", 3), ("caster_level", 19)):
+        altered = deepcopy(proof)
+        altered["occurrences"][0]["clicky_receipt"][key] = value
+        with TestCase().assertRaisesRegex(ValueError, "activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(altered)), metadata[name], altered)
+
+
+def test_tragedy_masks_restore_exact_crushing_despair_without_inheriting_fields():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, rev, ml, charges, cl, day in (
+        (5700, "Mask of Tragedy", 633437, 4, 3, 7, None),
+        (4733, "Legendary Mask of Tragedy", 632599, 30, 5, 30, 5),
+    ):
+        item = roster[index]
+        assert item["name"] == name and item["affixes"] == []
+        meta = metadata[name]
+        assert (meta["revid"], meta["ml"]) == (rev, ml)
+        proof = source._rows(source.RECEIPTS)[name]
+        (o,) = proof["occurrences"]
+        assert (o["position"], o["raw"]) == (0, 0)
+        assert o["clicky_receipt"].get("printed_recharge_per_day") == day
+        assert source.resolve_raw(item, metadata)["affixes"] == [
+            dict(name="Crushing Despair clicky", type="Bool", value=1),
+        ]
+        for key, value in (("caster_level", 37 - cl), ("uses_per_day", 8 - charges),
+                           ("charges", 8 - charges), ("printed_recharge_per_day", 3)):
+            changed = deepcopy(proof)
+            changed["occurrences"][0]["clicky_receipt"][key] = value
+            with TestCase().assertRaisesRegex(ValueError, "activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+
+def test_dusk_ironweave_clickies_reject_any_receipt_drift():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, spell in ((1968, "Epic Dusk Heart", "Death Ward, Mass"),
+                                (4588, "Legendary Ironweave Robe", "Greater Spark")):
+        item = roster[index]
+        assert item["name"] == name and item["affixes"] == []
+        meta = metadata[name]
+        exact = source._rows(source.RECEIPTS)[name]
+        assert source.restore(item, meta)["affixes"][0] == dict(name=spell+" clicky", type="Bool", value=1)
+        for key in ("category", "tooltip_exact_dom_text"):
+            changed = deepcopy(exact)
+            changed["occurrences"][0]["clicky_receipt"][key] += " "
+            with TestCase().assertRaisesRegex(ValueError, "activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)

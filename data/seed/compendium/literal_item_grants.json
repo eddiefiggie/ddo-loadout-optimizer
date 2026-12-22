@@ -2561,8 +2561,19 @@
       "type": "Trinket items",
       "url": "/page/Item:Epic_Dusk_Heart",
       "revision": 630010,
-      "residual": "6ca1d9c9d9d907c6588beae99a355a20961d78587e9b82ebc77053abbc216f38",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "dusk_ironweave_clicky",
+          "printed": "Death Ward, Mass — 3 Charges",
+          "clicky_receipt": {
+            "category": "Death Ward, Mass clicky items",
+            "tooltip_exact_dom_text": "Death Ward, MassDeath Ward, MassCaster level: 15Charges: 3 (3/day)"
+          }
+        },
         {
           "table": "activated_prefix_rows",
           "position": 1,
@@ -3151,6 +3162,196 @@
           "kind": "presence",
           "printed": "Epic Slice 'n Dice Set",
           "tooltip": "Epic Slice 'n Dice Set: While wearing both items from the Epic Slice 'n Dice Set, you gain:+2 Quality bonus to Seeker+2 Quality bonus to Sneak AttackThey make julienne fries."
+        }
+      ]
+    },
+    "Deific Diadem": {
+      "ml": 13,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Deific_Diadem",
+      "revision": 690596,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "lesser_heighten_clicky",
+          "printed": "Lesser Heighten — 3 Charges",
+          "clicky_receipt": {
+            "category": "/page/Category:Lesser_Heighten_clicky_items",
+            "charges": 3,
+            "uses_per_day": 3,
+            "caster_level": 12,
+            "tooltip_exact_dom_text": "Lesser HeightenLesser HeightenCaster level: 12Charges: 3 (3/day)"
+          }
+        }
+      ]
+    },
+    "Epic Deific Diadem": {
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Epic_Deific_Diadem",
+      "revision": 690645,
+      "residual": "442f400dec52ad6d141abc483820c329e1198a4b44c05f6e29b842f4963247ca",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "lesser_heighten_clicky",
+          "printed": "Lesser Heighten — 5 Charges",
+          "clicky_receipt": {
+            "category": "/page/Category:Lesser_Heighten_clicky_items",
+            "charges": 5,
+            "uses_per_day": 5,
+            "caster_level": 12,
+            "tooltip_exact_dom_text": "Lesser HeightenLesser HeightenCaster level: 12Charges: 5 (5/day)"
+          }
+        }
+      ]
+    },
+    "Marshreed Cloak": {
+      "ml": 3,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Marshreed_Cloak",
+      "revision": 633433,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "marshreed_camouflage_clicky",
+          "printed": "Camouflage — 3 Charges (Recharged/Day:3)",
+          "clicky_receipt": {
+            "category": "/page/Category:Camouflage_clicky_items",
+            "charges": 3,
+            "recharge_per_day": 3,
+            "caster_level": 10,
+            "tooltip_exact_dom_text": "CamouflageCamouflageCaster level: 10Charges: 3 (3/day)"
+          }
+        }
+      ]
+    },
+    "Legendary Marshreed Cloak": {
+      "ml": 30,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Marshreed_Cloak",
+      "revision": 632597,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "marshreed_camouflage_clicky",
+          "printed": "Camouflage — 3 Charges (Recharged/Day:3)",
+          "clicky_receipt": {
+            "category": "/page/Category:Camouflage_clicky_items",
+            "charges": 3,
+            "recharge_per_day": 3,
+            "caster_level": 30,
+            "tooltip_exact_dom_text": "CamouflageCamouflageCaster level: 30Charges: 3 (3/day)"
+          }
+        }
+      ]
+    },
+    "Legendary Ruby Encrusted Gauntlets": {
+      "ml": 30,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Legendary_Ruby_Encrusted_Gauntlets",
+      "revision": 632799,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "ruby_meteor_swarm_clicky",
+          "printed": "Meteor Swarm — 5 Charges (Recharged/Day:5)",
+          "clicky_receipt": {
+            "category": "/page/Category:Meteor_Swarm_clicky_items",
+            "charges": 5,
+            "recharge_per_day": 5,
+            "caster_level": 17,
+            "tooltip_exact_dom_text": "Meteor SwarmMeteor SwarmCaster level: 17Charges: 5 (5/day)"
+          }
+        }
+      ]
+    },
+    "Mask of Tragedy": {
+      "ml": 4,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Mask_of_Tragedy",
+      "revision": 633437,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "tragedy_crushing_despair_clicky",
+          "printed": "Crushing Despair — 3 Charges",
+          "clicky_receipt": {
+            "category": "/page/Category:Crushing_Despair_clicky_items",
+            "charges": 3,
+            "uses_per_day": 3,
+            "caster_level": 7,
+            "tooltip_exact_dom_text": "Crushing DespairCrushing DespairCaster level: 7Charges: 3 (3/day)"
+          }
+        }
+      ]
+    },
+    "Legendary Mask of Tragedy": {
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Legendary_Mask_of_Tragedy",
+      "revision": 632599,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "tragedy_crushing_despair_clicky",
+          "printed": "Crushing Despair — 5 Charges (Recharged/Day:5)",
+          "clicky_receipt": {
+            "category": "/page/Category:Crushing_Despair_clicky_items",
+            "charges": 5,
+            "uses_per_day": 5,
+            "caster_level": 30,
+            "tooltip_exact_dom_text": "Crushing DespairCrushing DespairCaster level: 30Charges: 5 (5/day)",
+            "printed_recharge_per_day": 5
+          }
+        }
+      ]
+    },
+    "Legendary Ironweave Robe": {
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Legendary_Ironweave_Robe",
+      "revision": 632498,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "dusk_ironweave_clicky",
+          "printed": "Greater Spark — 3 Charges (Recharged/Day:3)",
+          "clicky_receipt": {
+            "category": "Greater Spark clicky items",
+            "tooltip_exact_dom_text": "Greater SparkGreater SparkCaster level: 1Charges: 3 (3/day)"
+          }
         }
       ]
     }
