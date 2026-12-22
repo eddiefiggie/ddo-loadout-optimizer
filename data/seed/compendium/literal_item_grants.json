@@ -2499,7 +2499,7 @@
       "type": "Back items",
       "url": "/page/Item:Jeweled_Cloak_(level_12)",
       "revision": 650013,
-      "residual": "83cdadc5ee79638fcf8948562689b6132baa8cb0919d9069987fdb6da16c2ee8",
+      "residual": "aac61529a100c1ebd7d0b1a6e74a3def373e59e687c6c762d02e77f1520466ee",
       "occurrences": [
         {
           "table": "direct_item_passive_values",
@@ -2508,6 +2508,14 @@
           "printed": "Competence Elemental Resistance - 5",
           "kind": "direct_passive",
           "tooltip": "Competence Elemental Resistance - 5: This item provides a +5 Competence bonus to your Acid, Cold, Fire, and Electrical resistances."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Magnetism +66 (only from chest)",
+          "tooltip": "Magnetism +66: Passive: +66 Equipment bonus to Electricity Spell Power."
         }
       ]
     },
@@ -2721,6 +2729,138 @@
           "kind": "damage_reduction",
           "printed": "DR 1/-",
           "tooltip": "Damage Reduction 1/-: Reduces all physical damage by 1."
+        }
+      ]
+    },
+    "Necromantic Robe": {
+      "ml": 2,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Necromantic_Robe",
+      "revision": 708622,
+      "residual": "9c3a54e5f483f4e94c7a3008a42e6c37021b242f76f99bff5533c86bb196089b",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "raw": 1,
+          "position": 2,
+          "printed": "Power II",
+          "kind": "direct_passive",
+          "tooltip": "Power II: Passive: +20 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)"
+        }
+      ]
+    },
+    "Goggles of the Inquisition": {
+      "ml": 3,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Goggles_of_the_Inquisition",
+      "revision": 631188,
+      "residual": "58c1dec4fb6eca0854080e4d7aec0736ca0bd49c776a92fcde332bed8ad2f27a",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "raw": 1,
+          "position": 1,
+          "printed": "Intimidate +5",
+          "kind": "direct_passive",
+          "tooltip": "Intimidate +5: Passive: +5 Competence bonus to the Intimidate skill."
+        }
+      ]
+    },
+    "Emerald Claw Talisman": {
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 629778,
+      "url": "/page/Item:Emerald_Claw_Talisman",
+      "residual": "ec7dc6190b7cb3d339f0e14b2ced79e3aaebaa67447ed5f750f6d497467cc46c",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 1,
+          "position": 3,
+          "kind": "presence",
+          "printed": "Fearsome",
+          "tooltip": "Fearsome: This item causes those who strike the user to be overcome with terror, as from the Fear spell."
+        }
+      ]
+    },
+    "Skybreaker, Hand of the Stormreaver": {
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "revision": 634856,
+      "url": "/page/Item:Skybreaker,_Hand_of_the_Stormreaver",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 0,
+          "position": 2,
+          "kind": "presence",
+          "printed": "The Reaver's Resolve",
+          "tooltip": "The Reaver's Resolve: While the Stormreaver was a guest of The Celestial One, Ternathear, some know that he wallowed for a time in drink. He had lost everything he had once held dear- even his prized blade, Cloudburst. After a group of adventurers defeated his former lieutenant, the storm giant lich Sor'jek Incanni, the Stormreaver resolved to take matters into his own two hands.(This enchantment has no effect.)"
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 1,
+          "position": 3,
+          "kind": "presence",
+          "printed": "Attuned to Heroism",
+          "tooltip": "This relic is attuned to heroic actions."
+        }
+      ]
+    },
+    "Vestments of the Sun Soul": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708529,
+      "url": "/page/Item:Vestments_of_the_Sun_Soul",
+      "residual": "bd7bae960c1b6611feac10bcdca91302918ce0a1de1413d7990b6ab6de1d1b11",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "raw": 0,
+          "position": 1,
+          "kind": "direct_passive",
+          "printed": "Resistance +6",
+          "tooltip": "Resistance +6: Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 2,
+          "position": 4,
+          "kind": "presence",
+          "printed": "Way of the Sun Soul",
+          "tooltip": "Way of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."
+        }
+      ]
+    },
+    "Slice": {
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671155,
+      "url": "/page/Item:Slice",
+      "residual": "b856ff365869c3541a3357470fbb286fd6768f15fdb5f484acd5e80146adb6ce",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "raw": 1,
+          "position": 4,
+          "kind": "direct_passive",
+          "printed": "+5 Enhancement Bonus",
+          "tooltip": "+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 2,
+          "position": 5,
+          "kind": "presence",
+          "printed": "Slice 'n Dice Set",
+          "tooltip": "Slice 'n Dice Set: While wearing both items from the Slice 'n Dice Set, you gain:+1 Quality bonus to Seeker+1 Quality bonus to Sneak AttackThey make julienne fries."
         }
       ]
     }

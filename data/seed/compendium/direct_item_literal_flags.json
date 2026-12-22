@@ -73,6 +73,127 @@
         ]
       ],
       "source_revision_url": "https://ddowiki.com/index.php?title=Item:Jeweled_Cloak_(level_23)&oldid=650027"
+    },
+    "Jeweled Cloak (level 12)": {
+      "ml": 12,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Jeweled_Cloak_(level_12)",
+      "revision": 650013,
+      "lines": [
+        null,
+        "Magnetism +66 (only from chest)"
+      ],
+      "tooltips": {
+        "1": "Magnetism +66: Passive: +66 Equipment bonus to Electricity Spell Power."
+      },
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Jeweled_Cloak_(level_12)&oldid=650013"
+    },
+    "Emerald Claw Talisman": {
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 629778,
+      "url": "/page/Item:Emerald_Claw_Talisman",
+      "lines": [
+        null,
+        null,
+        null,
+        "Fearsome"
+      ],
+      "tooltips": {
+        "3": "Fearsome: This item causes those who strike the user to be overcome with terror, as from the Fear spell."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Emerald_Claw_Talisman&oldid=629778"
+    },
+    "Skybreaker, Hand of the Stormreaver": {
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "revision": 634856,
+      "url": "/page/Item:Skybreaker,_Hand_of_the_Stormreaver",
+      "lines": [
+        null,
+        null,
+        "The Reaver's Resolve",
+        "Attuned to Heroism"
+      ],
+      "tooltips": {
+        "2": "The Reaver's Resolve: While the Stormreaver was a guest of The Celestial One, Ternathear, some know that he wallowed for a time in drink. He had lost everything he had once held dear- even his prized blade, Cloudburst. After a group of adventurers defeated his former lieutenant, the storm giant lich Sor'jek Incanni, the Stormreaver resolved to take matters into his own two hands.(This enchantment has no effect.)",
+        "3": "This relic is attuned to heroic actions."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Skybreaker,_Hand_of_the_Stormreaver&oldid=634856"
+    },
+    "Vestments of the Sun Soul": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708529,
+      "url": "/page/Item:Vestments_of_the_Sun_Soul",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "Way of the Sun Soul"
+      ],
+      "tooltips": {
+        "4": "Way of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Vestments_of_the_Sun_Soul&oldid=708529",
+      "positions": [
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    "Slice": {
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671155,
+      "url": "/page/Item:Slice",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Slice 'n Dice Set"
+      ],
+      "tooltips": {
+        "5": "Slice 'n Dice Set: While wearing both items from the Slice 'n Dice Set, you gain:+1 Quality bonus to Seeker+1 Quality bonus to Sneak AttackThey make julienne fries."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Slice&oldid=671155",
+      "positions": [
+        [
+          5,
+          2
+        ]
+      ]
     }
   }
 }
