@@ -161,6 +161,21 @@
         "4": "+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls."
       },
       "source_revision_url": "https://ddowiki.com/index.php?title=Item:Slice&oldid=671155"
+    },
+    "Black Pearl Ring": {
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Black_Pearl_Ring",
+      "revision": 628574,
+      "lines": [
+        null,
+        "Frozen Depths Lore +22%"
+      ],
+      "tooltips": {
+        "1": "Frozen Depths Lore +22: Passive: Your Negative, Poison and Cold spells gain a +22% Equipment bonus to their chance to critical hit."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Black_Pearl_Ring&oldid=628574"
     }
   }
 }

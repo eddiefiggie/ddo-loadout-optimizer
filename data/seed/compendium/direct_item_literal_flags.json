@@ -194,6 +194,296 @@
           2
         ]
       ]
+    },
+    "Dice": {
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "url": "/page/Item:Dice",
+      "revision": 677125,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Slice 'n Dice Set"
+      ],
+      "tooltips": {
+        "5": "Slice 'n Dice Set: While wearing both items from the Slice 'n Dice Set, you gain:+1 Quality bonus to Seeker+1 Quality bonus to Sneak AttackThey make julienne fries."
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dice&oldid=677125"
+    },
+    "Epic Purifying Quiver": {
+      "ml": 29,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Epic_Purifying_Quiver",
+      "revision": 630281,
+      "lines": [
+        "Burning Ammunition - 1d8",
+        "Blunted Ammunition"
+      ],
+      "tooltips": {
+        "0": "Burning Ammunition - 1d8: On Ranged Attack: 1d81 to 8 Fire damage.",
+        "1": "Blunted Ammunition: While you are wearing this item, ammunition fired from your main hand deals blunt damage in addition to its normal damage types."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Purifying_Quiver&oldid=630281"
+    },
+    "Duality, The Moral Compass": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Duality,_The_Moral_Compass",
+      "revision": 672341,
+      "lines": [
+        null,
+        "The Moral Compass",
+        "Impact"
+      ],
+      "tooltips": {
+        "1": "An oft repeated mantra of the Shintao is written on these sacred handwraps:\"True strength comes from within, and true power comes from rising above.\"While wearing these Handwraps, Monks will gain additional power and bonuses based on their Philosophy.\nGrants the following bonuses to characters with at least 3 Monk levels:\nAxiomatic 6\nHoly 6 if on the Path of Inevitable Dominion\nUnholy 6 if on the Path of Harmonious Balance\nEnhanced Ki +3 if character has 20 Monk levels",
+        "2": "Impact:  Passive: The base critical threat range of this weapon is doubled. This does not stack with Improved Critical feat. Vorpal Strikes by this weapon also bypass all Fortification."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Duality,_The_Moral_Compass&oldid=672341",
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "Epic Envenomed Blade": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "url": "/page/Item:Epic_Envenomed_Blade",
+      "revision": 640352,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "Deadly Spider Venom",
+        "Enervation"
+      ],
+      "tooltips": {
+        "4": "Deadly Spider Venom: This item is steeped in deadly spider venom. On an attack roll of 20 which is confirmed as a critical hit it will inflict the target with a poison that deals 10d610 to 60 poison damage every 2 seconds for 6 seconds. When the poison wears off, it also deals 3d63 to 18  Constitution damage to the target. A successful Fortitude save (DC 34) negates the Constitution damage.",
+        "5": "Enervation: This weapon stores a menacing, ravenous power deep within. When this weapon is used, this power occasionally comes to the surface, draining the life force of the enemy and giving negative levels."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Envenomed_Blade&oldid=640352",
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "Dawn's Herald-Charm": {
+      "ml": 10,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Dawn%27s_Herald-Charm",
+      "revision": 629324,
+      "lines": [
+        null,
+        null,
+        "Sacred"
+      ],
+      "tooltips": {
+        "2": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
+      },
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dawn%27s_Herald-Charm&oldid=629324"
+    },
+    "Legendary Dawn's Herald-Charm": {
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+      "revision": 632037,
+      "lines": [
+        null,
+        null,
+        "Sacred"
+      ],
+      "tooltips": {
+        "2": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
+      },
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dawn%27s_Herald-Charm&oldid=632037"
+    },
+    "Echo of Heartcleaver": {
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Dwarven War Axes",
+      "url": "/page/Item:Echo_of_Heartcleaver",
+      "revision": 714112,
+      "lines": [
+        null,
+        "Legendary Dust",
+        null,
+        null,
+        "Baphomet's Tactics"
+      ],
+      "tooltips": {
+        "1": "Legendary Dust: Your attacks and offensive spells have a chance to reduce enemy Physical Resistance Rating and Positive Healing Amplification.",
+        "4": "Baphomet's Tactics: +13 Enhancement bonus to the DC to resist the character's Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow, and Stunning Fist attempts. In addition, on hit with this weapon, you deal an extra 15d6 Bludgeoning Damage to Bosses and creatures who have been knocked down."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Echo_of_Heartcleaver&oldid=714112"
+    },
+    "Shadowscale Docent": {
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Shadowscale_Docent",
+      "revision": 687524,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Flawed Shadowscale Armor"
+      ],
+      "tooltips": {
+        "7": "Flawed Shadowscale Armor: This Shadowscale Armor is not at its full potential. Another run through the forge could improve it.\n50 Shadow Dragon Scales and 240 Commendations of Valor adds:\nShadow Caster\nShadow Disciple\nShadow Killer\nShadow Striker\nShadow Guardian\nShadow Construct"
+      },
+      "positions": [
+        [
+          7,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowscale_Docent&oldid=687524"
+    },
+    "Shadowscale Outfit": {
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Shadowscale_Outfit",
+      "revision": 708532,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Flawed Shadowscale Armor"
+      ],
+      "tooltips": {
+        "8": "Flawed Shadowscale Armor: This Shadowscale Armor is not at its full potential. Another run through the forge could improve it.\n50 Shadow Dragon Scales and 240 Commendations of Valor adds:\nShadow Caster\nShadow Disciple"
+      },
+      "positions": [
+        [
+          8,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowscale_Outfit&oldid=708532"
+    },
+    "Shadowscale Robe": {
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Shadowscale_Robe",
+      "revision": 708683,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Flawed Shadowscale Armor"
+      ],
+      "tooltips": {
+        "8": "Flawed Shadowscale Armor: This Shadowscale Armor is not at its full potential. Another run through the forge could improve it.\n50 Shadow Dragon Scales and 240 Commendations of Valor adds:\nShadow Caster\nShadow Disciple"
+      },
+      "positions": [
+        [
+          8,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowscale_Robe&oldid=708683"
+    },
+    "Epic Dice": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "url": "/page/Item:Epic_Dice",
+      "revision": 677116,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Epic Slice 'n Dice Set"
+      ],
+      "tooltips": {
+        "6": "Epic Slice 'n Dice Set: While wearing both items from the Epic Slice 'n Dice Set, you gain:+2 Quality bonus to Seeker+2 Quality bonus to Sneak AttackThey make julienne fries."
+      },
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Dice&oldid=677116"
     }
   }
 }

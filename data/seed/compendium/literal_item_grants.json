@@ -2863,6 +2863,296 @@
           "tooltip": "Slice 'n Dice Set: While wearing both items from the Slice 'n Dice Set, you gain:+1 Quality bonus to Seeker+1 Quality bonus to Sneak AttackThey make julienne fries."
         }
       ]
+    },
+    "Dice": {
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "url": "/page/Item:Dice",
+      "revision": 677125,
+      "residual": "5a0300d07519c6702c14426107183f6d9f04961ffded45a658ab48146a481907",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 1,
+          "position": 5,
+          "printed": "Slice 'n Dice Set",
+          "kind": "presence",
+          "tooltip": "Slice 'n Dice Set: While wearing both items from the Slice 'n Dice Set, you gain:+1 Quality bonus to Seeker+1 Quality bonus to Sneak AttackThey make julienne fries."
+        }
+      ]
+    },
+    "Epic Purifying Quiver": {
+      "ml": 29,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Epic_Purifying_Quiver",
+      "revision": 630281,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 0,
+          "position": 0,
+          "printed": "Burning Ammunition - 1d8",
+          "kind": "presence",
+          "tooltip": "Burning Ammunition - 1d8: On Ranged Attack: 1d81 to 8 Fire damage."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 1,
+          "position": 1,
+          "printed": "Blunted Ammunition",
+          "kind": "presence",
+          "tooltip": "Blunted Ammunition: While you are wearing this item, ammunition fired from your main hand deals blunt damage in addition to its normal damage types."
+        }
+      ]
+    },
+    "Duality, The Moral Compass": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Duality,_The_Moral_Compass",
+      "revision": 672341,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 0,
+          "position": 1,
+          "printed": "The Moral Compass",
+          "kind": "presence",
+          "tooltip": "An oft repeated mantra of the Shintao is written on these sacred handwraps:\"True strength comes from within, and true power comes from rising above.\"While wearing these Handwraps, Monks will gain additional power and bonuses based on their Philosophy.\nGrants the following bonuses to characters with at least 3 Monk levels:\nAxiomatic 6\nHoly 6 if on the Path of Inevitable Dominion\nUnholy 6 if on the Path of Harmonious Balance\nEnhanced Ki +3 if character has 20 Monk levels"
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "raw": 1,
+          "position": 2,
+          "printed": "Impact",
+          "kind": "presence",
+          "tooltip": "Impact:  Passive: The base critical threat range of this weapon is doubled. This does not stack with Improved Critical feat. Vorpal Strikes by this weapon also bypass all Fortification."
+        }
+      ]
+    },
+    "Epic Envenomed Blade": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "url": "/page/Item:Epic_Envenomed_Blade",
+      "revision": 640352,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "presence",
+          "printed": "Deadly Spider Venom",
+          "tooltip": "Deadly Spider Venom: This item is steeped in deadly spider venom. On an attack roll of 20 which is confirmed as a critical hit it will inflict the target with a poison that deals 10d610 to 60 poison damage every 2 seconds for 6 seconds. When the poison wears off, it also deals 3d63 to 18  Constitution damage to the target. A successful Fortitude save (DC 34) negates the Constitution damage."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 5,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Enervation",
+          "tooltip": "Enervation: This weapon stores a menacing, ravenous power deep within. When this weapon is used, this power occasionally comes to the surface, draining the life force of the enemy and giving negative levels."
+        }
+      ]
+    },
+    "Black Pearl Ring": {
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Black_Pearl_Ring",
+      "revision": 628574,
+      "residual": "38e1f740b967ca6fecd7912735336d448ba1fe5e8ef49a71db1309dac18af73e",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Frozen Depths Lore +22%",
+          "tooltip": "Frozen Depths Lore +22: Passive: Your Negative, Poison and Cold spells gain a +22% Equipment bonus to their chance to critical hit."
+        }
+      ]
+    },
+    "Dawn's Herald-Charm": {
+      "ml": 10,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Dawn%27s_Herald-Charm",
+      "revision": 629324,
+      "residual": "4a26f265ed414a029f02930dd689c1ab0088700710ba03bf4d38ebb6460fcf59",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Sacred",
+          "tooltip": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
+        }
+      ]
+    },
+    "Legendary Dawn's Herald-Charm": {
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+      "revision": 632037,
+      "residual": "4a26f265ed414a029f02930dd689c1ab0088700710ba03bf4d38ebb6460fcf59",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Sacred",
+          "tooltip": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
+        }
+      ]
+    },
+    "Echo of Heartcleaver": {
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Dwarven War Axes",
+      "url": "/page/Item:Echo_of_Heartcleaver",
+      "revision": 714112,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "presence",
+          "printed": "Legendary Dust",
+          "tooltip": "Legendary Dust: Your attacks and offensive spells have a chance to reduce enemy Physical Resistance Rating and Positive Healing Amplification."
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Baphomet's Tactics",
+          "tooltip": "Baphomet's Tactics: +13 Enhancement bonus to the DC to resist the character's Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow, and Stunning Fist attempts. In addition, on hit with this weapon, you deal an extra 15d6 Bludgeoning Damage to Bosses and creatures who have been knocked down."
+        }
+      ]
+    },
+    "Shadowscale Docent": {
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Shadowscale_Docent",
+      "revision": 687524,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "shadow_phase_clicky",
+          "printed": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+          "clicky_receipt": {
+            "category": "/page/Category:Shadow_Phase_clicky_items",
+            "charges": 3,
+            "recharge_per_day": 3,
+            "caster_level": 30,
+            "tooltip": "Shadow PhaseShadow PhaseCaster level: 30Charges: 3 (3/day)"
+          }
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 7,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Flawed Shadowscale Armor",
+          "tooltip": "Flawed Shadowscale Armor: This Shadowscale Armor is not at its full potential. Another run through the forge could improve it.\n50 Shadow Dragon Scales and 240 Commendations of Valor adds:\nShadow Caster\nShadow Disciple\nShadow Killer\nShadow Striker\nShadow Guardian\nShadow Construct"
+        }
+      ]
+    },
+    "Shadowscale Outfit": {
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Shadowscale_Outfit",
+      "revision": 708532,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "shadow_phase_clicky",
+          "printed": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+          "clicky_receipt": {
+            "category": "/page/Category:Shadow_Phase_clicky_items",
+            "charges": 3,
+            "recharge_per_day": 3,
+            "caster_level": 30,
+            "tooltip": "Shadow PhaseShadow PhaseCaster level: 30Charges: 3 (3/day)"
+          }
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 8,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Flawed Shadowscale Armor",
+          "tooltip": "Flawed Shadowscale Armor: This Shadowscale Armor is not at its full potential. Another run through the forge could improve it.\n50 Shadow Dragon Scales and 240 Commendations of Valor adds:\nShadow Caster\nShadow Disciple"
+        }
+      ]
+    },
+    "Shadowscale Robe": {
+      "ml": 26,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Shadowscale_Robe",
+      "revision": 708683,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "activated_prefix_rows",
+          "position": 0,
+          "raw": 0,
+          "kind": "shadow_phase_clicky",
+          "printed": "Shadow Phase — 3 Charges (Recharged/Day:3)",
+          "clicky_receipt": {
+            "category": "/page/Category:Shadow_Phase_clicky_items",
+            "charges": 3,
+            "recharge_per_day": 3,
+            "caster_level": 30,
+            "tooltip": "Shadow PhaseShadow PhaseCaster level: 30Charges: 3 (3/day)"
+          }
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 8,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Flawed Shadowscale Armor",
+          "tooltip": "Flawed Shadowscale Armor: This Shadowscale Armor is not at its full potential. Another run through the forge could improve it.\n50 Shadow Dragon Scales and 240 Commendations of Valor adds:\nShadow Caster\nShadow Disciple"
+        }
+      ]
+    },
+    "Epic Dice": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "url": "/page/Item:Epic_Dice",
+      "revision": 677116,
+      "residual": "fd5337d732b4a7c4b97e9be18adc9c6c233ab9c53500c5e6c3ace49a1f43e787",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 6,
+          "raw": 1,
+          "kind": "presence",
+          "printed": "Epic Slice 'n Dice Set",
+          "tooltip": "Epic Slice 'n Dice Set: While wearing both items from the Epic Slice 'n Dice Set, you gain:+2 Quality bonus to Seeker+2 Quality bonus to Sneak AttackThey make julienne fries."
+        }
+      ]
     }
   }
 }

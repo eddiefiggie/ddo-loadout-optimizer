@@ -39,6 +39,15 @@ DAGGER_MAXIMIZE_PROOF = dict(category=LESSER_MAXIMIZE_CATEGORY, charges=3,
                             uses_per_day=3, caster_level=12)
 
 
+# These reviewed item revisions print the same charge line and clicky
+# category independently. The adjacent forge marker is a separate occurrence.
+_SHADOW_PHASE_REVISIONS = {"Shadowscale Docent": 687524, "Shadowscale Outfit": 708532,
+                           "Shadowscale Robe": 708683}
+_SHADOW_PHASE_TEXT = "Shadow Phase — 3 Charges (Recharged/Day:3)"
+_SHADOW_PHASE_PROOF = dict(category="/page/Category:Shadow_Phase_clicky_items",
+                           charges=3, recharge_per_day=3, caster_level=30,
+                           tooltip="Shadow PhaseShadow PhaseCaster level: 30Charges: 3 (3/day)")
+
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
@@ -52,6 +61,7 @@ def _rows(path):
 
 # Each exact retained source licenses only this printed passive.
 _DIRECT_PASSIVE_FIELDS = {
+    'Black Pearl Ring': (628574, 1, 'Frozen Depths Lore +22%', 'Frozen Depths Lore +22: Passive: Your Negative, Poison and Cold spells gain a +22% Equipment bonus to their chance to critical hit.', {'name': 'Frozen Depths Lore', 'type': 'Equipment', 'value': '22'}),
     'Slice': (671155, 4, '+5 Enhancement Bonus',
         '+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls.', {'name': 'Enhancement Bonus (Weapon)', 'type': 'Enhancement', 'value': '+5'}),
     'Vestments of the Sun Soul': (708529, 1, 'Resistance +6',
@@ -193,6 +203,21 @@ def restore(item, meta, receipt=None):
                     or o.get("clicky_receipt") != expected
                     or not item.get("affix_carrier_source", "").startswith(f"partial:item:{owner_kind}:")):
                 raise ValueError(f"{name}: changed manual Jerky source or activation fields")
+        elif o["kind"] == "shadow_phase_clicky":
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or _SHADOW_PHASE_REVISIONS.get(name) != r or proof["ml"] != 26
+                    or lines[pos] != _SHADOW_PHASE_TEXT
+                    or observed.get("activation") != _SHADOW_PHASE_TEXT
+                    or observed.get("caster_level") != 30
+                    or o.get("clicky_receipt") != _SHADOW_PHASE_PROOF
+                    or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed Shadow Phase activation or source identity")
+            grant = dict(name="Shadow Phase clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif o["kind"] == "lesser_maximize_clicky":
             identity = (proof["revision"], proof["ml"], proof["slot"], proof["type"])
             if name == "Epic Noxious Embers":
