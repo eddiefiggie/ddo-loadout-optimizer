@@ -4724,11 +4724,6 @@
     {
         "affixes": [
             {
-                "name": "Frozen Depths Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -4741,7 +4736,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:f22dfd152cb595c874b66c62a82027bd8e263ea7b5d3699c15a56d2d96e5baf5"
+        "affix_carrier_source": "partial:item:passive:f22dfd152cb595c874b66c62a82027bd8e263ea7b5d3699c15a56d2d96e5baf5",
+        "literal_wiki_source": "05d90e224770b028e053f244365bbe5be8d16be52cef1b33c1f52c7b679e7a71"
     },
     {
         "affixes": [],
@@ -12645,11 +12641,6 @@
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Dawn's Herald-Charm",
@@ -12658,7 +12649,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:bbfaa326b8872a5bde44d5b5e6a362d067602bd62c88bd60f69d0906546094fd"
+        "affix_carrier_source": "partial:item:passive:bbfaa326b8872a5bde44d5b5e6a362d067602bd62c88bd60f69d0906546094fd",
+        "literal_wiki_source": "1a420f0cc90be4b2eca301246a89c800c1bae5caf1cc13192c5edcfd92e2c61e"
     },
     {
         "affixes": [],
@@ -14006,11 +13998,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Slice 'n Dice Set",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Dice",
@@ -14019,7 +14006,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:c7503a889be835ff55c55ea9b360372cbaf129bf32fd1fd9604219980d5cd767"
+        "affix_carrier_source": "partial:category:0:0:c7503a889be835ff55c55ea9b360372cbaf129bf32fd1fd9604219980d5cd767",
+        "literal_wiki_source": "5b8a89437d133efbf272054746695cfd94814a385a754a147246e05f749ed85f"
     },
     {
         "affixes": [],
@@ -16287,25 +16275,15 @@
         "affix_carrier_source": "partial:category:item:passive:cdf34efeb2658e3c84b85682e73db30e9186d2529bc8539bcac13d2b11a48793"
     },
     {
-        "affixes": [
-            {
-                "name": "The Moral Compass",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Duality, The Moral Compass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:574f912f1ff833ec8adb56c9c855a1877f61e680017b4b7ba010d9206f5db7be",
-        "affix_carrier_source": "partial:category:0:0:a2ec310c0a5fcf3d5e9cc7553468acbb399aa4b7798f409b01214cbdce78d6fe"
+        "affix_carrier_source": "partial:category:0:0:a2ec310c0a5fcf3d5e9cc7553468acbb399aa4b7798f409b01214cbdce78d6fe",
+        "literal_wiki_source": "c462c8b9f917dad31cc66012edcb4dff62385c63c02b374a8c2d73d242f1b669"
     },
     {
         "affixes": [],
@@ -17245,25 +17223,15 @@
         "affix_carrier_source": "numeric:ef782f9a5655ae6ee33625653fe64e99d1639e2f2d204b32f07c1e3f63058ef0"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Dust",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Baphomet's Tactics",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Echo of Heartcleaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:0c3da4cf925f9dc5c9b6611d2040860842a228c6c627c97b5b716c8905a06d05"
+        "affix_carrier_source": "partial:category:0:0:0c3da4cf925f9dc5c9b6611d2040860842a228c6c627c97b5b716c8905a06d05",
+        "literal_wiki_source": "85b2416fff130bc258b627ec163181678071333f761674e53f7e9ab5b890f01f"
     },
     {
         "affixes": [],
@@ -19816,11 +19784,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Epic Slice 'n Dice Set",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Dice",
@@ -19829,7 +19792,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:60454d356b3326131853c7b6e37668909e5ab7855f1dc3fdcbbbc77c1cc32160"
+        "affix_carrier_source": "partial:category:0:0:60454d356b3326131853c7b6e37668909e5ab7855f1dc3fdcbbbc77c1cc32160",
+        "literal_wiki_source": "a9a79267af3837abd0734ced584ed77efec3e032d0fad73e55015a7d4dc3d7d9"
     },
     {
         "affixes": [
@@ -20177,24 +20141,14 @@
         "upgrade_host_source": "9f1c797a9895355176a72ff73e59070fbc45ef93096c9c5bb6a2cf8902c43c5e"
     },
     {
-        "affixes": [
-            {
-                "name": "Deadly Spider Venom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enervation",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Envenomed Blade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:a67a032cd03e3db8dba2daa0286a79b2855083361b56a099c1114083f75cfc82"
+        "affix_carrier_source": "partial:category:item:passive:a67a032cd03e3db8dba2daa0286a79b2855083361b56a099c1114083f75cfc82",
+        "literal_wiki_source": "1286db34b2ec41ada5f3dd4c9ed3b1f67212c2327cf74661355e7962d84d4bc9"
     },
     {
         "affixes": [],
@@ -21992,23 +21946,13 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Burning Ammunition - 1d8",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blunted Ammunition",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Purifying Quiver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ad63b925d8849d5bc4fb0e7c7b0ce49d737f63dd54ffc0476dd1e2843a7c6c46"
+        "url_source": "wiki_receipt_path:ad63b925d8849d5bc4fb0e7c7b0ce49d737f63dd54ffc0476dd1e2843a7c6c46",
+        "literal_wiki_source": "5a4f405ea50f86b619b398ae93294b638cbd5e7f7fc6b9616b9e491053c3f7bd"
     },
     {
         "affixes": [
@@ -40042,11 +39986,6 @@
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Dawn's Herald-Charm",
@@ -40055,7 +39994,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:65317530e90d0ffba43775b4a2e46ea5c46c9e73ef8586327e8b40350b4a702e"
+        "affix_carrier_source": "partial:item:passive:65317530e90d0ffba43775b4a2e46ea5c46c9e73ef8586327e8b40350b4a702e",
+        "literal_wiki_source": "d53df6c0c7cb6c6fbbd7f79c117d86c1ca2ac5cfd132400fc8f0122f1d4dc1f3"
     },
     {
         "affixes": [
@@ -69742,64 +69682,34 @@
         "literal_wiki_source": "4a4a8d8fd9dba0c1dcbe4fa2bb67e343a9c710b3ab996f2a9619a7fd184ffeb5"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flawed Shadowscale Armor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowscale Docent",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:531db82fe07a4ebc6b6eeaf9bb3efc2653794a142be469144db8fd30b736fb81"
+        "affix_carrier_source": "partial:item:activated:531db82fe07a4ebc6b6eeaf9bb3efc2653794a142be469144db8fd30b736fb81",
+        "literal_wiki_source": "1a4bc45a71ed9c6f2340e8c5a8079856ed2624fbb55c95ae4b198b5fa3091b31"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flawed Shadowscale Armor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowscale Outfit",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:25c001c69d29c6173574b6b0196918dae3207a36d9f48f2fb0c10bc5f2abb26c"
+        "affix_carrier_source": "partial:item:activated:25c001c69d29c6173574b6b0196918dae3207a36d9f48f2fb0c10bc5f2abb26c",
+        "literal_wiki_source": "7e3b1b1a94f943f445ae90050903d5f7192fd2020f2985c7558d6ffc579a277c"
     },
     {
-        "affixes": [
-            {
-                "name": "Shadow Phase clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flawed Shadowscale Armor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowscale Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:b0c8e80ee6e785200100280ef0f61c2adcde0054bbfa5fafa3903d34842e28e0"
+        "affix_carrier_source": "partial:item:activated:b0c8e80ee6e785200100280ef0f61c2adcde0054bbfa5fafa3903d34842e28e0",
+        "literal_wiki_source": "84c824f86e1a4b760fc2f74611c529db2d660f709baeb70632e63be901f2c34b"
     },
     {
         "affixes": [],
