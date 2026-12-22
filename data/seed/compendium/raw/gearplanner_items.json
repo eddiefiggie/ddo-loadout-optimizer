@@ -18087,11 +18087,6 @@
                 "name": "Symbol of Fear clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fearsome",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Emerald Claw Talisman",
@@ -18099,7 +18094,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:878026fbc5a20cc85d7f54bc1f6b30e97c4b6adf1f2e89f47c4ea08e7e92b0e3",
         "pack_source": "wiki_quests_export:The Necropolis, Part 3",
-        "affix_carrier_source": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e"
+        "affix_carrier_source": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e",
+        "literal_wiki_source": "ba1f89920b941a8e1b686f94a031d2d0e0ef72b6fc2551798bad74e4f47e54a0"
     },
     {
         "affixes": [],
@@ -29545,11 +29541,6 @@
                 "name": "Rage Charges",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Goggles of the Inquisition",
@@ -29557,7 +29548,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:af404b3544b806d640b6ab570b665c779fd3dde86dbdd7bb72996c606ee2f632"
+        "url_source": "wiki_socket_path:af404b3544b806d640b6ab570b665c779fd3dde86dbdd7bb72996c606ee2f632",
+        "literal_wiki_source": "5f47780aff54891c9527c64542a14a14c98abc688d7926efd758535b575acd8d"
     },
     {
         "affixes": [],
@@ -34005,11 +33997,6 @@
     {
         "affixes": [
             {
-                "name": "Magnetism +66 (only from chest)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -34021,7 +34008,7 @@
         "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cf48413708db5d30e33478aa787eaae3205750f963e083f277d5a03072a85445",
-        "literal_wiki_source": "1181bf8248e907bbe745057a7407c9fb543ea16b0f6097947ec7ef17f5a64370"
+        "literal_wiki_source": "9e3bb145e62d1568dea3b677bfcfe0cbb6ec0dc5901f1f44b7f3d0bf9619136d"
     },
     {
         "affixes": [
@@ -60350,11 +60337,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "name": "Necromantic Robe",
@@ -60362,7 +60344,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9df88cccbaf15ea5e78be29af9308389894f67d46826d486b1f21ffdee5954c3"
+        "url_source": "wiki_socket_path:9df88cccbaf15ea5e78be29af9308389894f67d46826d486b1f21ffdee5954c3",
+        "literal_wiki_source": "1fb6b4914cc159d099383bf96450c8d3dc77f5355ab974c640564f2aa8bfd833"
     },
     {
         "affixes": [],
@@ -72487,24 +72470,14 @@
         "affix_carrier_source": "numeric:6991d53777b34d40f3488bd5f84f1449f9f72db934e079c36ad7641042b137fd"
     },
     {
-        "affixes": [
-            {
-                "name": "The Reaver's Resolve",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Attuned to Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Skybreaker, Hand of the Stormreaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:97567192543a953194ac28e1332b1a671141bfa02b5d1376dca37005ffabc22b"
+        "affix_carrier_source": "partial:category:0:0:97567192543a953194ac28e1332b1a671141bfa02b5d1376dca37005ffabc22b",
+        "literal_wiki_source": "e273ed17adce382274208541e2fa54e0343e72e206d570b5c53c58a14bc42949"
     },
     {
         "affixes": [],
@@ -72653,16 +72626,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "3"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Slice 'n Dice Set",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Slice",
@@ -72671,7 +72634,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3e0596bbad0302632f8b29301e37d79f43e9cbf18b16c291adbe9b7ced116e44",
-        "affix_carrier_source": "partial:item:passive:f5a3e19e49932740a50d6d7510e9a157ac7f90beeab4bef85d5fd110ba11824f"
+        "affix_carrier_source": "partial:item:passive:f5a3e19e49932740a50d6d7510e9a157ac7f90beeab4bef85d5fd110ba11824f",
+        "literal_wiki_source": "327d5d85d0faa56e3d0794f761016399b204619507eb017b85e4239cec363c30"
     },
     {
         "affixes": [],
@@ -81725,26 +81689,17 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Way of the Sun Soul",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Vestments of the Sun Soul",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "reward_pack_source": "2ab466d1c99f49ab58d2e10a870d359529a24209449614869d9bb0f161c7c2d8"
+        "reward_pack_source": "2ab466d1c99f49ab58d2e10a870d359529a24209449614869d9bb0f161c7c2d8",
+        "literal_wiki_source": "6e31db53060f25ea98dd870491034998d2bebfc5baba2405faa7df7a4045fb68"
     },
     {
         "affixes": [

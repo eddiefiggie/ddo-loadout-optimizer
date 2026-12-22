@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12212026.7 sources ten more fixed item fields from exact revision-bound DDO Wiki text, including the ML12 Jeweled Cloak chest-only marker, Necromantic Robe Power II, Inquisition Goggles Intimidate, two Skybreaker markers, Emerald Claw Talisman Fearsome, and the existing native Vestments and Slice fields. The generated item catalog is unchanged. Fixed-effect Wiki coverage reaches 25,614 of 26,528 (96.55%), leaving 914 fixed fallbacks. Named-set definitions, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12212026.6 moves ten fixed item effects to exact, revision-bound DDO Wiki fields. The emitted 9,232-item catalog remains byte-identical. No optimizer scoring, crafting, sets, or item behavior changed.
 
 Build 12212026.5 lets Pages reuse the full pull-request Python checks when GitHub verifies the same signed release tree and catalog bytes. Otherwise Pages runs the existing full checks. No catalog, scoring, or inventory changes.
@@ -228,7 +230,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12212026.6 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12212026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

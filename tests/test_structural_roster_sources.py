@@ -6242,6 +6242,8 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
     m = HM.load()["records"]
     for i, idx, name, effect, kind, amount in (
         (174, 0, 'Arcane Goggles', 'Concentration', 'Competence', '3'),
+        (5958, 1, "Necromantic Robe", "Power", "Enhancement", "2"),
+        (2929, 1, "Goggles of the Inquisition", "Intimidate", "Competence", "5"),
         (2887, 1, "Gloves of Titan's Grip", 'Strength', 'Enhancement', '6'),
         (3820, 1, 'Legendary Cavernous Chill', 'Wizardry', 'Enhancement', '319'),
         (2493, 1, "Fanged Gloves", "Strength", "Enhancement", "6"),
@@ -6252,11 +6254,12 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         item, meta = original[i], m[name]
         assert item["name"] == name
         proof = source._rows(source.RECEIPTS)[name]
-        (o,) = proof["occurrences"]
+        (o,) = (entry for entry in proof["occurrences"] if entry["table"] == source.DIRECT_PASSIVE)
         assert o["raw"] == idx and o["table"] == source.DIRECT_PASSIVE
         result = source.restore(item, meta)["affixes"]
         assert result[idx] == dict(name=effect, type=kind, value=amount)
-        assert result[:idx] + result[idx+1:] == item["affixes"]
+        positions = {entry["raw"] for entry in proof["occurrences"]}
+        assert [affix for i, affix in enumerate(result) if i not in positions] == item["affixes"]
         wrong = deepcopy(proof)
         wrong["occurrences"][0]["tooltip"] += " Sonic"
         with TestCase().assertRaisesRegex(ValueError, "direct passive"):
@@ -6361,3 +6364,84 @@ def test_jeweled_cloak_magnetism_remains_chest_only_presence():
     wrong["occurrences"][0]["tooltip"] += " "
     with TestCase().assertRaisesRegex(ValueError, "qualifier"):
         source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
+
+
+def test_followon_jeweled_cloak_12_chest_marker_keeps_neighboring_owners():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[3376]
+    name = "Jeweled Cloak (level 12)"
+    assert item["name"] == name and item["socket_source"] == "wiki_origin_union"
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert meta["revid"] == proof["revision"] == 650013
+    assert [(o["table"], o["raw"]) for o in proof["occurrences"]] == [
+        (source.DIRECT_PASSIVE, 0), (source.DIRECT_FLAGS, 1),
+    ]
+    assert item["affixes"] == [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+    assert source.restore(item, meta, proof)["affixes"] == [
+        dict(name="Elemental Resistance", type="Competence", value="5"),
+        dict(name="Magnetism +66 (only from chest)", type="Bool", value=1),
+        item["affixes"][0],
+    ]
+    bad = deepcopy(proof)
+    bad["occurrences"][1]["printed"] = "Magnetism +66"
+    with TestCase().assertRaisesRegex(ValueError, "source field"):
+        source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_talisman_and_skybreaker_flags_leave_clicky_and_upgrades_unchanged():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, revision, positions, residual, expected in (
+        (1778, 629778, [(3, 1)], ["Symbol of Fear clicky"],
+         ["Symbol of Fear clicky", "Fearsome"]),
+        (7140, 634856, [(2, 0), (3, 1)], [],
+         ["The Reaver's Resolve", "Attuned to Heroism"]),
+    ):
+        item = items[index]
+        meta = metadata[item["name"]]
+        proof = source._rows(source.RECEIPTS)[item["name"]]
+        assert proof["revision"] == meta["revid"] == revision
+        assert [(o["position"], o["raw"]) for o in proof["occurrences"]] == positions
+        assert [a["name"] for a in item["affixes"]] == residual
+        assert source.restore(item, meta, proof)["affixes"] == [
+            dict(name=label, type="Bool", value=1) for label in expected
+        ]
+        wrong = deepcopy(proof)
+        wrong["occurrences"][-1]["tooltip"] += " Tier 2"
+        with TestCase().assertRaisesRegex(ValueError, "qualifier"):
+            source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
+
+
+def test_vestments_and_slice_restore_order_without_inferring_ki_seeker_or_set_rules():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, revision, placement, remaining, full in (
+        (8067, 708529, [(1, 0), (4, 2)], ["Ki"],
+         ["Resistance", "Ki", "Way of the Sun Soul"]),
+        (7154, 671155, [(4, 1), (5, 2)], ["Seeker"],
+         ["Seeker", "Enhancement Bonus (Weapon)", "Slice 'n Dice Set"]),
+    ):
+        item = items[index]
+        meta = metadata[item["name"]]
+        proof = source._rows(source.RECEIPTS)[item["name"]]
+        assert proof["revision"] == meta["revid"] == revision
+        assert [(o["position"], o["raw"]) for o in proof["occurrences"]] == placement
+        assert [a["name"] for a in item["affixes"]] == remaining
+        assert [a["name"] for a in source.restore(item, meta, proof)["affixes"]] == full
+        for occurrence in range(2):
+            wrong = deepcopy(proof)
+            wrong["occurrences"][occurrence]["tooltip"] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)

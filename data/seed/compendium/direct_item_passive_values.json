@@ -97,6 +97,70 @@
       "tooltips": {
         "2": "+319 Enhancement bonus to spell points."
       }
+    },
+    "Necromantic Robe": {
+      "ml": 2,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Necromantic_Robe",
+      "revision": 708622,
+      "lines": [
+        null,
+        null,
+        "Power II"
+      ],
+      "tooltips": {
+        "2": "Power II: Passive: +20 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Necromantic_Robe&oldid=708622"
+    },
+    "Goggles of the Inquisition": {
+      "ml": 3,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Goggles_of_the_Inquisition",
+      "revision": 631188,
+      "lines": [
+        null,
+        "Intimidate +5"
+      ],
+      "tooltips": {
+        "1": "Intimidate +5: Passive: +5 Competence bonus to the Intimidate skill."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Goggles_of_the_Inquisition&oldid=631188"
+    },
+    "Vestments of the Sun Soul": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708529,
+      "url": "/page/Item:Vestments_of_the_Sun_Soul",
+      "lines": [
+        null,
+        "Resistance +6"
+      ],
+      "tooltips": {
+        "1": "Resistance +6: Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Vestments_of_the_Sun_Soul&oldid=708529"
+    },
+    "Slice": {
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 671155,
+      "url": "/page/Item:Slice",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "+5 Enhancement Bonus"
+      ],
+      "tooltips": {
+        "4": "+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls."
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Slice&oldid=671155"
     }
   }
 }

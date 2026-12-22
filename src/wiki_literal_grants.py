@@ -52,6 +52,15 @@ def _rows(path):
 
 # Each exact retained source licenses only this printed passive.
 _DIRECT_PASSIVE_FIELDS = {
+    'Slice': (671155, 4, '+5 Enhancement Bonus',
+        '+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls.', {'name': 'Enhancement Bonus (Weapon)', 'type': 'Enhancement', 'value': '+5'}),
+    'Vestments of the Sun Soul': (708529, 1, 'Resistance +6',
+        'Resistance +6: Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.', {'name': 'Resistance', 'type': 'Resistance', 'value': '6'}),
+    'Goggles of the Inquisition': (631188, 1, 'Intimidate +5',
+        'Intimidate +5: Passive: +5 Competence bonus to the Intimidate skill.', {'name': 'Intimidate', 'type': 'Competence', 'value': '5'}),
+    # Preserve the printed rank; fixed_power converts it to +20 SP after assembly.
+    'Necromantic Robe': (708622, 2, 'Power II',
+        'Power II: Passive: +20 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', {'name': 'Power', 'type': 'Enhancement', 'value': '2'}),
     'Faedark Faerielights': (686467, 2, 'Quality Wizardry +67',
         'Quality Wizardry +67: +67 Quality bonus to spell points.', {'name': 'Wizardry', 'type': 'Quality', 'value': '67'}),
     'Jeweled Cloak (level 12)': (650013, 0, 'Competence Elemental Resistance - 5',
