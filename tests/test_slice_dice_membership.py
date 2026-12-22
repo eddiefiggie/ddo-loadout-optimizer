@@ -13,6 +13,15 @@ def raw_items():
     return json.loads((ROOT / 'data/seed/compendium/raw/gearplanner_items.json').read_text())
 
 
+def resolved_pair_items():
+    names = {member for members, _ in PAIRS.values() for member in members}
+    # Membership correction consumes resolved item structure, not the
+    # fallback affix list from before Wiki-owned fields are restored.
+    return harvest_meta.resolve_structure(
+        [item for item in raw_items() if item['name'] in names], harvest_meta.load()
+    )
+
+
 def rejects(fn, phrase):
     try:
         fn()
@@ -96,7 +105,7 @@ def test_catalog_drift_is_rejected_instead_of_guessing_or_silently_dropping():
 
 
 def test_item_source_drift_and_upstream_repair_require_review():
-    item = next(i for i in raw_items() if i['name'] == 'Slice')
+    item = next(i for i in resolved_pair_items() if i['name'] == 'Slice')
     for mutation in ['missing', 'duplicate', 'wrong type', 'wrong value', 'already fixed']:
         changed = copy.deepcopy(item)
         flag = next(a for a in changed['affixes'] if a['name'] == "Slice 'n Dice Set")
@@ -115,7 +124,7 @@ def test_catalog_population_guard_rejects_zero_missing_duplicate_or_extra_member
     # Reach the build's check through its public owner; base lacks this contract.
     check = getattr(SC, 'check_slice_dice_members', None)
     assert callable(check), 'membership population needs a non-vacuous build guard'
-    records = [PI._record(i, set()) for i in raw_items() if i['name'] in ['Slice','Dice','Epic Slice','Epic Dice']]
+    records = [PI._record(item, set()) for item in resolved_pair_items()]
     check(records)
     for changed in [[], records[1:], records + [records[0]], records + [{**records[0], 'name': 'Unreviewed'}]]:
         rejects(lambda: check(changed), 'membership population changed')
