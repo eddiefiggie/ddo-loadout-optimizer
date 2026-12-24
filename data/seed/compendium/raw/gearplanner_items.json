@@ -1750,22 +1750,12 @@
         "affix_carrier_source": "numeric:9c022791db1c0703fc8c80b0f86cf585a6c6c243c05989882b6bfb1e9bf18c54"
     },
     {
-        "affixes": [
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Archivist's Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "5a6a4bd57f146266c6c3ddd77a7b6ad45a77a035912825478f79efebec6035d4"
     },
     {
         "affixes": [
@@ -8838,24 +8828,14 @@
         "affix_carrier_source": "numeric:eb2c9860f2c0f9351066deecc418ac0d12812e5a34f6b0091a446e99b69858f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Puncturing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Chieftain's Spear",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:72d5aac5cccc0b510bac1a03164a4d0607702e579d66ab8d607ab28781bdaa66",
-        "affix_carrier_source": "partial:category:0:0:6e3f1af93ecb68e25733cc93f6ae10963cf926aac25e2440329d5f1be5ad3ad3"
+        "affix_carrier_source": "partial:category:0:0:a260ccfa336a5e3916bf67abbe55c086addb613a85eda8669154bacb796a45aa",
+        "literal_wiki_source": "abe0635aa07fe9d76b749aabd28647e4842cd94ce5f7058cd2f9ce34c84a0d2c"
     },
     {
         "affixes": [],
@@ -11191,24 +11171,14 @@
         "affix_carrier_source": "numeric:1528277b9939fd0b819a320452c23932f835a8f3c9b867b6aa31e74640a597fc"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Elemental Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Hardened Spikes",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cranium Cracker",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3668f987dfbfba22fc79435b13cae9e17803fa6886bdcfb1273366dc2097588f",
-        "affix_carrier_source": "partial:category:0:0:9b7c1cacd7e7d3d7b5694e4eead1a9f340e7bae833225074d733ec0b03cfc2e7"
+        "affix_carrier_source": "partial:category:0:0:cff49ad1f839b507bc8db14c2b2281f2fd7f0014f823ea90a1c909b13266dadf",
+        "literal_wiki_source": "e8956a8f000e02fd5e0bf3b307e9feba0e6e4841ce3d98d5919ac477bdf9c905"
     },
     {
         "affixes": [],
@@ -16657,19 +16627,14 @@
         "affix_carrier_source": "numeric:444480dcbf20c725915cd79f2baf61958754ac4da31de9840654be0fdb860f01"
     },
     {
-        "affixes": [
-            {
-                "name": "If equipped on a character with Follower of the Blood of Vol",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dull Dagger",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:135a2eb58feaab2cbe8cd77b6a707d15367521f6ec7dd7d3e64d56e7558c71b7"
+        "affix_carrier_source": "partial:category:item:passive:135a2eb58feaab2cbe8cd77b6a707d15367521f6ec7dd7d3e64d56e7558c71b7",
+        "literal_wiki_source": "bcaa6de95cdbcf0aec27a97bec77e9329ed62f4eea46615e30bfe746356f0a84"
     },
     {
         "affixes": [],
@@ -17755,21 +17720,6 @@
     {
         "affixes": [
             {
-                "name": "Dark Chocolate 'Magma' Truffle (Lasting Haste, 3 minutes)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nut-hull Toffee Surprise (Lasting Stoneskin, CL 10, 10 minutes)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Choco-Bacon-Berry Dream Bar (Lasting Bear's Endurance and Lasting Bear's Stamina, 1 hour)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Glacial Mint Bon Bon (Cone of Cold, CL",
                 "value": "10"
             }
@@ -17777,7 +17727,8 @@
         "name": "Enchanted Chocolates by Fabiano & Zelda",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:996482ce04245a3f2212ebbc9d77da67746f77fc7fb6c544a660cec3c9d6a99a"
+        "url_source": "wiki_receipt_path:996482ce04245a3f2212ebbc9d77da67746f77fc7fb6c544a660cec3c9d6a99a",
+        "literal_wiki_source": "70197003d9b89f0599ad18c576dfd1e8624a0e9e33bfa3144f2ceb734d9bf12c"
     },
     {
         "affixes": [],
@@ -18996,24 +18947,14 @@
         "affix_carrier_source": "numeric:0f1fb6c553b69f3194f794fed60dfc94c63c86c782e7209598b0df1ae5a2c4a1"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Elemental Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Hardened Spikes",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Cranium Cracker",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c58a7f6abf01b6a85a59b78e6abec37a52081f62e3e43620953f02a95127dfec",
-        "affix_carrier_source": "partial:category:0:0:1eca2d1805474ef50938653b933dcabdd5660e84dfa992899822f7b13eead7b6"
+        "affix_carrier_source": "partial:category:0:0:bcdca940bc4199008115094db79db1e7bc42670c3da27f81bc5105aa2657a102",
+        "literal_wiki_source": "c884897a75bbe9b4e472fe8ef11b1c81f394762402fc54fcecd3c38fea86a4b6"
     },
     {
         "affixes": [],
@@ -64700,20 +64641,15 @@
         "affix_carrier_source": "numeric:490834d18a559b307175c3bcb5ef4b86a19f807efff5f651a7f650bd29c2ed9b"
     },
     {
-        "affixes": [
-            {
-                "name": "Increases spellcasting, melee, and ranged threat by 15%\u2714",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Lies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f947bb5547bd56d949b5ac1b59e2d2e97f0deabddf586e5fb5061e34bc57a004",
         "fixed_raid_source": "535f5395f7973b2c53e9629e770ce1748165d6afda5e0a4795ac0c440d45980a",
-        "affix_carrier_source": "partial:lines:a588f81307eee57322edeff4d983d26632c668770e0a19cd7bb6b61602b7ce73"
+        "affix_carrier_source": "partial:lines:a588f81307eee57322edeff4d983d26632c668770e0a19cd7bb6b61602b7ce73",
+        "literal_wiki_source": "5f36d89e51702d946016fb2c6a3e039594de311578e8211ca9cadd16a0484a39"
     },
     {
         "affixes": [],
@@ -71415,13 +71351,7 @@
         "armor_effect_source": "da50fd4f0aba415682fc8400bfd02aa151a5dbbc6f1baa08bb63a086c840c1bf"
     },
     {
-        "affixes": [
-            {
-                "name": "If your character's deity is the Lord of Blades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spear of the Mournlands",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -71429,7 +71359,8 @@
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
         "occurrence_source": "4a51d33913be0f3d08b316d0032b9bb1a40287f4ac3f4f56160f64ab1597471a",
-        "armor_effect_source": "42cab28c7bdfde973fd40fe44e11f44ffe0cc50e432c2054cb9958492af702bd"
+        "armor_effect_source": "42cab28c7bdfde973fd40fe44e11f44ffe0cc50e432c2054cb9958492af702bd",
+        "literal_wiki_source": "0235ea39b370fac755d5ce1079ae749f447548caf1f64fd67ba7125062e2186d"
     },
     {
         "affixes": [],
@@ -73336,20 +73267,15 @@
         "affix_carrier_source": "numeric:5cb736fb29bd9c65278054f90d9d68ded66ada7b8b2ac591a7475d55f3055785"
     },
     {
-        "affixes": [
-            {
-                "name": "+2 vs Evil",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Sun Blade",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:367e2a97280e8fa2bf92fb1731a94c777c59cb2fb3ef850171e727ca2092a117",
         "affix_carrier_source": "partial:category:0:0:c6310c8181385d7c9769d90e0d6d1555c6bcac719e03d77e692b088d383665ef",
-        "armor_effect_source": "63105d1d609d4b52d417da4e8ba1c42c6fbc57e1c087aa14f24af51d24570928"
+        "armor_effect_source": "63105d1d609d4b52d417da4e8ba1c42c6fbc57e1c087aa14f24af51d24570928",
+        "literal_wiki_source": "fc8785346d457b3db0c3f1b1fbae5aa7d308ba36bcee68f45cfbbe5be5f3f0d5"
     },
     {
         "affix_carrier_source": "404b9b51b4652015656dbf041c548cf0776ea5bd462478cd445b383d1dc042af",
@@ -74663,18 +74589,13 @@
         "literal_wiki_source": "250b8d2f3c56d4e612501166d1f3a090f05fdee3f443cf326d2ee351b8705ff0"
     },
     {
-        "affixes": [
-            {
-                "name": "A Mysterious Effect",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Tainted Helm of Mystery",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e5d90f45565454061d4fe322d4195d7e6eabe46f6bbc88dbc40976e66a23a708",
-        "affix_carrier_source": "partial:item:passive:cf3749c7f58d26320dfffd94b7b0960dd2905be9fa93db3d5649b70ef4709c2c"
+        "affix_carrier_source": "partial:item:passive:cf3749c7f58d26320dfffd94b7b0960dd2905be9fa93db3d5649b70ef4709c2c",
+        "literal_wiki_source": "8e715af60f7c71da41443a61933656ac8424966b82e9b34b67cf46803884596b"
     },
     {
         "affixes": [],
@@ -78770,13 +78691,7 @@
         "armor_effect_source": "4356cefbf29601c27702487223443c450b611f1f72e7d5ba1862e9bee7580b19"
     },
     {
-        "affixes": [
-            {
-                "name": "Missing Parts",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Toven's Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -78784,7 +78699,8 @@
         "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29",
         "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "decfc070bccc54b1ad6cc58f44037c5a2e08a5bb7a2e8270cb2a4927e8428c67"
+        "armor_effect_source": "decfc070bccc54b1ad6cc58f44037c5a2e08a5bb7a2e8270cb2a4927e8428c67",
+        "literal_wiki_source": "dbcea71312bcc63acb219e3e5fd566ae5d4b4fd81b137d31813ff27a88e5ce86"
     },
     {
         "affixes": [],
@@ -79054,13 +78970,7 @@
         "affix_carrier_source": "numeric:ae0523deab9ce6c3a15970cc8ce86489313fe94902d204eef69128dd1ed629a4"
     },
     {
-        "affixes": [
-            {
-                "name": "Treason",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Treason",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -79068,7 +78978,8 @@
         "url_source": "wiki_item_revision",
         "fixed_raid_source": "043c16cb463aba14dff10fa06d4dc855fa74c7b39592f2ddd8c249250bd262b0",
         "affix_carrier_source": "partial:category:0:0:201b4e37ea1f991f48b6ef7c061cd849910bcf867b06b697e1560ca1cd96e423",
-        "armor_effect_source": "045e449522c2c9a709d3bb44b1323d68525c269709d8e6250c01687c505427c7"
+        "armor_effect_source": "045e449522c2c9a709d3bb44b1323d68525c269709d8e6250c01687c505427c7",
+        "literal_wiki_source": "a14780b7092206a3ca211c18b260efeb00291ffeeb31190ce45a8a419ceb76a2"
     },
     {
         "affixes": [],
