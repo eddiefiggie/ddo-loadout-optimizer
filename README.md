@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12242026.3 sources 19 more fixed item effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,972 of 26,528 (97.90%), leaving 556 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12242026.2 sources 311 more fixed item effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,953 of 26,528 (97.83%), leaving 575 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12242026.1 sources nine fixed activation effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,642 of 26,528 (96.66%), leaving 886 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -236,7 +238,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12242026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12242026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

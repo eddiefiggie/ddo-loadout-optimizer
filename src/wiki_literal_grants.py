@@ -130,6 +130,24 @@ _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
     ('Maul of Might', 1): (633452, 1, 'Force', 'ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit.', {'name': 'Force', 'type': 'Bool', 'value': 1}),
     ('Legendary Shard of Vollun', 4): (632846, 4, 'Hidden effect: Radiance Guard', 'Hidden effect: Radiance GuardRadiance Guard: This item is imbued with a brilliant, radiant power. When the wearer of this item is successfully attacked in melee, the attacker has a chance of being hit by 4d6 points of light damage and has a chance of being blinded.', {'name': 'Radiance Guard', 'type': 'Bool', 'value': 1}),
     ("Hyrsam's Fiddle", 6): (631504, 6, 'Inspiration of the Inferno', 'Inspiration of the InfernoInspiration of the Inferno: While this Fiddle is equipped, you will use it to perform your Bardic Music.', {'name': 'Inspiration of the Inferno', 'type': 'Bool', 'value': 1}),
+    ('Signet of the Shining Sun', 3): (634762, 3, "Amaunator's Blessing", "Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.", {'name': "Amaunator's Blessing", 'type': 'Bool', 'value': 1}),
+    ('Symbol of the Shining Sun', 3): (635197, 3, "Amaunator's Blessing", "Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.", {'name': "Amaunator's Blessing", 'type': 'Bool', 'value': 1}),
+    ('Purifying Quiver', 0): (634069, 0, 'Burning Ammunition - 1d2', 'Burning Ammunition - 1d2Burning Ammunition - 1d2: On Ranged Attack: 1d21 to 2 Fire damage.', {'name': 'Burning Ammunition - 1d2', 'type': 'Bool', 'value': 1}),
+    ('Quivering Quiver', 0): (634101, 0, 'Arrow Spitting', 'Arrow SpittingArrow Spitting: While this item is equipped and an enemy hits you, there is a chance that this item will produce a stack of 20 arrows of a random type. Where exactly the arrows come from remains a mystery.', {'name': 'Arrow Spitting', 'type': 'Bool', 'value': 1}),
+    ('Legendary Crocodile Maw', 3): (672375, 3, 'Lifedrinker', 'LifedrinkerLifedrinker: This weapon uses the power of water to draw out the life essence of its targets. On an attack roll of 20 which is confirmed as a critical hit, this power comes to the surface, granting 25 temporary hit points to the wielder and dealing 5d5+2025 to 45 damage to the target. Creatures with the Fire trait take double this damage instead.', {'name': 'Lifedrinker', 'type': 'Bool', 'value': 1}),
+    ('Boots of the Woodsman', 3): (628684, 3, "Woodsman's Guile", "Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.", {'name': "Woodsman's Guile", 'type': 'Bool', 'value': 1}),
+    ('Battleworn Shield of Cyre', 1): (628499, 1, 'Darkwood', 'DarkwoodDarkwood: Darkwood is an unusually light and hardy type of wood. It is half the weight of normal wood, but +1 hardness. Armor check penalty reduced by 2.', {'name': 'Darkwood', 'type': 'Bool', 'value': 1}),
+    ('Docent of Blood', 1): (684569, 1, 'Blood', 'BloodBlood: This Docent converts a portion of the wood and metal structure of the Warforged to living flesh. The Warforged will benefit more from positive energy healing such as cure spells and potions (+20 Positive Healing Amplification) but will also be more subject to critical hits (-10% fortification).', {'name': 'Blood', 'type': 'Bool', 'value': 1}),
+    ("Doctor Lifestone's Hunting Horn", 5): (720046, 5, 'Spell: Summon Raptor', "Spell: Summon RaptorSpell: Summon Raptor: Rawr I'm a raptor!(This enchantment has no effect.)", {'name': 'Spell: Summon Raptor', 'type': 'Bool', 'value': 1}),
+    ('Drow Quarterstaff of the Weapon Master', 1): (693656, 1, 'Maiming', 'MaimingMaiming: This weapon has a twisted haft or grip and spikes along its blade, head, or point. Whenever you score a critical hit with this weapon it deals an amount of extra untyped damage depending on its critical multiplier: x2 - 1 to 6, x3 - 2 to 12, x4 - 3 to 18.', {'name': 'Maiming', 'type': 'Bool', 'value': 1}),
+    ('Echo of the Wand of Orcus', 5): (714124, 5, "Orcus' Magic: Nightmares", "Orcus' Magic: NightmaresOrcus' Magic: Nightmares: The tremendous power of the Wand sits within this Echo. When you hit an enemy with an offensive spell, there is a small chance this power rises to the surface. When it does, if your target has fewer than 3,420 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell if it fails a DC 122 Will saving throw.If your target has above 3,420 Hit Points, they take 15d2015 to 300 Force damage.", {'name': "Orcus' Magic: Nightmares", 'type': 'Bool', 'value': 1}),
+    ('Elyd Charm', 3): (629763, 3, 'Melody: Imperial Resonance', 'Melody: Imperial ResonanceMelody: Imperial Resonance: This powerful item is attuned to your ability to perform musical magic. If you have 15 or more bonus effective Bard levels from Feats, additional Bard songs, or enhancements, it provides 30 Exceptional Sonic Spell Power and 15% Exceptional Sonic Spell Lore.', {'name': 'Melody: Imperial Resonance', 'type': 'Bool', 'value': 1}),
+    ('Legendary Stonework Beam', 1): (679865, 1, 'Percussive Maintenance 3', "Percussive Maintenance 3Percussive Maintenance 3: Each strike from this weapon vibrates with disruptive levels of energy, interrupting your target's concentration. This weapon's strikes deal 3 Wisdom damage on each hit.", {'name': 'Percussive Maintenance', 'type': 'Bool', 'value': 1}),
+    ('Legendary Stygian Wrath', 5): (632998, 5, 'Sinister Chill', 'Sinister ChillSinister Chill: Whenever you cast a Negative or Cold spell, you gain +50 Temporary Spell Points that last for 30 seconds. This can only trigger once every 45 seconds.', {'name': 'Sinister Chill', 'type': 'Bool', 'value': 1}),
+    ("Malchor's Undersun Goggles", 0): (633394, 0, 'Undersun', 'UndersunUndersun: While this item is equipped in areas with Underdark radiation, your sight is augmented to allow you to discern your surroundings even with little or no light.', {'name': 'Undersun', 'type': 'Bool', 'value': 1}),
+    ('Omniscience', 1): (633814, 1, 'Exceptional Resistance +2 (Reflex)', 'Exceptional Resistance +2 (Reflex)Exceptional Resistance +2 (Reflex): Passive: +2 bonus to Reflex saves that stacks with all other bonuses except Exceptional Resistance +2 (Reflex)', {'name': 'Resistance +2 (Reflex)', 'type': 'Bool', 'value': 1}),
+    ('The Cleaving Claw', 1): (678377, 1, 'Murderous Edge', 'Murderous EdgeMurderous Edge: On hit: 16d6 Slashing Damage. This item is considered Metalline, bypassing all kinds of material damage resistance.', {'name': 'Murderous Edge', 'type': 'Bool', 'value': 1}),
+    ("The Shadow Lord's Arcana", 5): (714344, 5, "Graz'zt's Magic: Trap the Soul", "Graz'zt's Magic: Trap the SoulGraz'zt's Magic: Trap the Soul: This weapon stores the innate magic of the Dark Prince. When you hit an enemy with an offensive spell, this power occasionally comes to the surface, sucking out the life force of an enemy with Hit Points less than 3,420 and imprisoning the essence of their body and soul in a gem if they fail a DC 122 Will saving throw.", {'name': "Graz'zt's Magic: Trap the Soul", 'type': 'Bool', 'value': 1}),
     ('Faedark Faerielights', 1): (686467, 1, 'Illusory Death 3', 'Illusory Death 3Illusory Death 3: Increases your caster level when casting illusion and necromancy spells by 3.', {'name': 'Illusory Death', 'value': '3'}),
     ("Legendary Tailara's Wraps", 4): (683276, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
     ("Tailara's Wraps", 6): (683275, 6, "Dragon's Edge 3", "Dragon's Edge 3Dragon's Edge 3: +9% Enhancement bonus to bypass enemy Fortification. On Crit: 3d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '3'}),
@@ -615,6 +633,135 @@ def restore(item, meta, receipt=None):
                         or observed.get("rank_categories") != ['Inspiration of the Inferno items'] or o.get("rank_categories") != ['Inspiration of the Inferno items']
                         or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Hyrsam%27s_Fiddle&oldid=631504'):
                     raise ValueError(f"{name}: changed exact Inspiration of the Inferno field")
+            if name == 'Signet of the Shining Sun':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (634762, 20, 'Ring', 'Finger items', 3, 1)
+                        or observed.get("positions") != [[3, 1]]
+                        or observed.get("rank_categories") != ["Amaunator's Blessing set items"] or o.get("rank_categories") != ["Amaunator's Blessing set items"]
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Signet_of_the_Shining_Sun&oldid=634762'):
+                    raise ValueError(f"{name}: changed exact Amaunator set marker")
+            if name == 'Symbol of the Shining Sun':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (635197, 20, 'Necklace', 'Neck items', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ["Amaunator's Blessing set items"] or o.get("rank_categories") != ["Amaunator's Blessing set items"]
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Symbol_of_the_Shining_Sun&oldid=635197'):
+                    raise ValueError(f"{name}: changed exact Amaunator set marker")
+            if name == 'Purifying Quiver':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (634069, 10, 'Quiver', 'Quiver items', 0, 0)
+                        or observed.get("positions") != [[0, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 10 armor', 'Burning Ammunition items', 'Quiver items'] or o.get("rank_categories") != ['Minimum level 10 armor', 'Burning Ammunition items', 'Quiver items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Purifying_Quiver&oldid=634069'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'printed_ml': '10', 'item_type': 'Quiver / Thin Quiver', 'description': 'While using this quiver, your ranged weapons will burn with enchanted flames.'}.items())):
+                    raise ValueError(f"{name}: changed exact quiver field")
+            if name == 'Quivering Quiver':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (634101, 1, 'Quiver', 'Quiver items', 0, 0)
+                        or observed.get("positions") != [[0, 0]]
+                        or observed.get("rank_categories") != ['No minimum level armor', 'Arrow Spitting items', 'Quiver items'] or o.get("rank_categories") != ['No minimum level armor', 'Arrow Spitting items', 'Quiver items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Quivering_Quiver&oldid=634101'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'printed_ml': 'None', 'item_type': 'Quiver / Wide Quiver', 'note': 'Randomly produces stacks of 20 arrows (never bolts) of the following if you are hit:'}.items())):
+                    raise ValueError(f"{name}: changed exact quiver field")
+            if name == 'Legendary Crocodile Maw':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (672375, 30, 'Weapon', 'Handwraps', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 30 weapons', 'Lifedrinker items', 'Handwraps', 'Handwraps (level 30)'] or o.get("rank_categories") != ['Minimum level 30 weapons', 'Lifedrinker items', 'Handwraps', 'Handwraps (level 30)']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Crocodile_Maw&oldid=672375'):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == 'Boots of the Woodsman':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (628684, 20, 'Boots', 'Feet items', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 20 items', "Woodsman's Guile set items", 'Feet items'] or o.get("rank_categories") != ['Minimum level 20 items', "Woodsman's Guile set items", 'Feet items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Boots_of_the_Woodsman&oldid=628684'):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == 'Battleworn Shield of Cyre':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (628499, 1, 'Offhand', 'Large shields', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['No minimum level large shields', 'Special event items loot', 'Darkwood items', 'Large shields'] or o.get("rank_categories") != ['No minimum level large shields', 'Special event items loot', 'Darkwood items', 'Large shields']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Battleworn_Shield_of_Cyre&oldid=628499'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'printed_ml': 'None', 'material': 'Wood', 'shield_type': 'Large Shield'}.items())):
+                    raise ValueError(f"{name}: changed exact Darkwood field")
+            if name == 'Docent of Blood':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (684569, 4, 'Armor', 'Docents', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Blood items', 'Minimum level 4 docents', 'Docents'] or o.get("rank_categories") != ['Blood items', 'Minimum level 4 docents', 'Docents']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Docent_of_Blood&oldid=684569'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'race_requirement': 'Warforged'}.items())):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == "Doctor Lifestone's Hunting Horn":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (720046, 31, 'Trinket', 'Trinket items', 5, 0)
+                        or observed.get("positions") != [[5, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 31 items', 'Summon Legendary Dinosaur clicky items', 'Spell: Summon Raptor items', 'Trinket items'] or o.get("rank_categories") != ['Minimum level 31 items', 'Summon Legendary Dinosaur clicky items', 'Spell: Summon Raptor items', 'Trinket items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Doctor_Lifestone%27s_Hunting_Horn&oldid=720046'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'activation_tooltip': 'Summon Legendary DinosaurSummon Legendary DinosaurCharges: 1 (1/day) — 1 Charges (Recharged/Day:1)', 'note': 'Although the enhancements state this item summons a raptor, it also has a chance to summon other dinosaurs, such as a Dread Protoceratops or a Dread Polecanthus.'}.items())):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == 'Drow Quarterstaff of the Weapon Master':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (693656, 21, 'Weapon', 'Quarterstaffs', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 21 weapons', 'Maiming items', 'Quarterstaffs', 'Quarterstaffs (level 21)'] or o.get("rank_categories") != ['Minimum level 21 weapons', 'Maiming items', 'Quarterstaffs', 'Quarterstaffs (level 21)']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Drow_Quarterstaff_of_the_Weapon_Master&oldid=693656'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'separate_roll': ['Insightful Combat Mastery +5', 'Shatter +10', 'Stunning +10', 'Vertigo +10', 'Tendon Slice 10%']}.items())
+                        or item.get("ordered_roll_source") != "94bb7b4b39584928fe602fe620dd40d37bf00a26e5e9d4083a2f0393dc26fcbe"):
+                    raise ValueError(f"{name}: changed exact fixed Maiming or independent roll")
+            if name == 'Echo of the Wand of Orcus':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (714124, 35, 'Weapon', 'Clubs', 5, 1)
+                        or out != [dict(name="Legendary Negation", type="Bool", value=1)]
+                        or observed.get("positions") != [[5, 1]]
+                        or observed.get("rank_categories") != ['Minimum level 35 weapons', "Orcus' Magic: Nightmares items", 'Clubs', 'Clubs (level 35)'] or o.get("rank_categories") != ['Minimum level 35 weapons', "Orcus' Magic: Nightmares items", 'Clubs', 'Clubs (level 35)']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Echo_of_the_Wand_of_Orcus&oldid=714124'):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == 'Elyd Charm':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (629763, 28, 'Necklace', 'Neck items', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 28 items', 'Melody: Imperial Resonance items', 'Neck items'] or o.get("rank_categories") != ['Minimum level 28 items', 'Melody: Imperial Resonance items', 'Neck items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Elyd_Charm&oldid=629763'):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == 'Legendary Stonework Beam':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (679865, 28, 'Weapon', 'Quarterstaffs', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 28 weapons', 'Percussive Maintenance 3 items', 'Quarterstaffs', 'Quarterstaffs (level 28)'] or o.get("rank_categories") != ['Minimum level 28 weapons', 'Percussive Maintenance 3 items', 'Quarterstaffs', 'Quarterstaffs (level 28)']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Stonework_Beam&oldid=679865'):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == 'Legendary Stygian Wrath':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (632998, 29, 'Offhand', 'Orbs', 5, 0)
+                        or observed.get("positions") != [[5, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 29 orbs', 'Sinister Chill items', 'Orbs'] or o.get("rank_categories") != ['Minimum level 29 orbs', 'Sinister Chill items', 'Orbs']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Stygian_Wrath&oldid=632998'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'printed_choices': ['Insightful Intelligence +6', 'Insightful Wisdom +6', 'Insightful Charisma +6']}.items())
+                        or item.get("finish_source") != 632998):
+                    raise ValueError(f"{name}: changed exact item effect field")
+            if name == "Malchor's Undersun Goggles":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (633394, 1, 'Goggles', 'Eye items', 0, 0)
+                        or observed.get("positions") != [[0, 0]]
+                        or observed.get("rank_categories") != ['No minimum level items', 'Undersun items', 'Eye items', 'Quest items'] or o.get("rank_categories") != ['No minimum level items', 'Undersun items', 'Eye items', 'Quest items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Malchor%27s_Undersun_Goggles&oldid=633394'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'wiki_minimum_level_literal': 'None', 'no_ml_census_row': "24553\tMalchor's Undersun Goggles\titems\tcatalog\t.27 catalog identity", 'source_note': 'This item cannot be fed to sentient jewels.', 'source_acquisition': 'This item is obtained from Beli Bragason (Optics Merchant) in The Underdark.'}.items())
+                        or "24553\tMalchor's Undersun Goggles\titems\tcatalog\t.27 catalog identity" not in (SHARD.parents[2] / 'docs/wiki-evidence/no-minimum-level-census.tsv').read_text(encoding='utf-8').splitlines()):
+                    raise ValueError(f"{name}: changed exact Undersun or no-minimum-level field")
+            if name == 'Omniscience':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (633814, 20, 'Ring', 'Finger items', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 20 items', 'Exceptional Resistance (Reflex) +2 items', 'Finger items'] or o.get("rank_categories") != ['Minimum level 20 items', 'Exceptional Resistance (Reflex) +2 items', 'Finger items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Omniscience&oldid=633814'
+                        or lines != ['Heightened Awareness 4', 'Exceptional Resistance +2 (Reflex)', 'Exceptional Fortification (+25%)']
+                        or item.get("affix_carrier_source") != 'partial:item:passive:9439088b199c1d1344a7bc1947169e21e8bd51ce328905b2b0013948584fabad'):
+                    raise ValueError(f"{name}: changed exact Reflex save field or adjacent carrier")
+            if name == 'The Cleaving Claw':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (678377, 34, 'Weapon', 'Kamas', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Minimum level 34 weapons', 'Murderous Edge items', 'Kamas', 'Kamas (level 34)'] or o.get("rank_categories") != ['Minimum level 34 weapons', 'Murderous Edge items', 'Kamas', 'Kamas (level 34)']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:The_Cleaving_Claw&oldid=678377'
+                        or item.get("affix_carrier_source") != 'partial:0:0:c383a4ec2a9a41f77ee3e7220c74dc0116bebfba2c8e0156b1ad81f7fe0fbd9a'
+                        or lines != ['+15 Enhancement Bonus', 'Murderous Edge', 'Revel in Blood (Slashing)', 'Lamordia: Melancholic Slot (Weapon)', 'Lamordia: Dolorous Slot (Weapon)', 'Lamordia: Miserable Slot (Weapon)', 'Lamordia: Woeful Slot (Weapon)', 'Orange\xa0Augment\xa0Slot', 'Purple\xa0Augment\xa0Slot']
+                        or item.get("unique_weapon_prefix_source") != '28fe2488b958c3bc346f07e0953211ee063fa4f17c6d2b9637e7aacb2a6c57eb'):
+                    raise ValueError(f"{name}: changed exact item effect field or adjacent carrier")
+            if name == "The Shadow Lord's Arcana":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (714344, 35, 'Weapon', 'Clubs', 5, 1)
+                        or observed.get("positions") != [[5, 1]]
+                        or observed.get("rank_categories") != ['Minimum level 35 weapons', "Graz'zt's Magic: Trap the Soul items", 'Clubs', 'Clubs (level 35)'] or o.get("rank_categories") != ['Minimum level 35 weapons', "Graz'zt's Magic: Trap the Soul items", 'Clubs', 'Clubs (level 35)']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:The_Shadow_Lord%27s_Arcana&oldid=714344'
+                        or item.get("affix_carrier_source") != 'partial:item:passive:d51b5fd5cfc9de11963da34abf0c4a6058b442f3f102191e06a85f5173cb10c6'
+                        or out != [dict(name="Legendary Negation", type="Bool", value=1)]
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'printed_choices': ['Abjuration Focus +14', 'Conjuration Focus +14', 'Enchantment Focus +14', 'Evocation Focus +14', 'Illusion Focus +14', 'Necromancy Focus +14', 'Transmutation Focus +14']}.items())
+                        or item.get("club_prefix_source") != '8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e'):
+                    raise ValueError(f"{name}: changed exact item effect field or adjacent carrier")
             if name in ("Claws of Phinorae", "Legendary Claws of Phinorae"):
                 # Two exact printed ranks, not inferred bonus magnitudes. The
                 # existing Dragon's Edge splitter owns the explicit bypass.
@@ -987,6 +1134,14 @@ def restore(item, meta, receipt=None):
                     or not isinstance(tip, str) or not tip or o.get("tooltip") != tip
                     or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
                 raise ValueError(f"{name}: changed direct literal flag source or qualifier")
+            if name == 'Epic Ring of Spell Storing':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (630325, 20, 'Ring', 'Finger items', 0, 0)
+                        or lines[pos] != 'Major Mnemonic Aid (CL:15, 3/day)' or tip != 'Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 3 (3/day) (CL:15, 3/day)'
+                        or observed.get("positions") != [[0, 0]]
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Epic_Ring_of_Spell_Storing&oldid=630325'
+                        or observed.get("source_notes") != ["This ring is capable of storing the magical energy necessary to cast spells. When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell."] or o.get("source_note") != "This ring is capable of storing the magical energy necessary to cast spells. When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell."
+                        or observed.get("rank_categories") != ['Minimum level 20 items', 'Mnemonic Aid items', 'Finger items'] or o.get("rank_categories") != ['Minimum level 20 items', 'Mnemonic Aid items', 'Finger items']):
+                    raise ValueError(f"{name}: changed exact Mnemonic Aid field")
             if o["kind"] == "direct_ranked_bane_presence":
                 # Preserve the exact printed rank and target in evidence; the existing
                 # Template:Bane representation stores only the named presence.

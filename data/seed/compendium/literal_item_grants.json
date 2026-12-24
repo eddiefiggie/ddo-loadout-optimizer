@@ -578,9 +578,23 @@
           "position": 2,
           "printed": "Legendary Negation",
           "kind": "presence"
+        },
+        {
+          "table": "direct_item_passive_values",
+          "position": 5,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Orcus' Magic: Nightmares",
+          "tooltip": "Orcus' Magic: NightmaresOrcus' Magic: Nightmares: The tremendous power of the Wand sits within this Echo. When you hit an enemy with an offensive spell, there is a small chance this power rises to the surface. When it does, if your target has fewer than 3,420 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell if it fails a DC 122 Will saving throw.If your target has above 3,420 Hit Points, they take 15d2015 to 300 Force damage.",
+          "rank_categories": [
+            "Minimum level 35 weapons",
+            "Orcus' Magic: Nightmares items",
+            "Clubs",
+            "Clubs (level 35)"
+          ]
         }
       ],
-      "residual": "cc12716714f35b7b946bb4ae1fa58b76986ef315d52322671865e6b712333da5"
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Epic Duelist's Leathers (legacy) (level 20)": {
       "revision": 708579,
@@ -986,9 +1000,32 @@
           "position": 2,
           "printed": "Legendary Negation",
           "kind": "presence"
+        },
+        {
+          "table": "direct_item_passive_values",
+          "position": 5,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Graz'zt's Magic: Trap the Soul",
+          "tooltip": "Graz'zt's Magic: Trap the SoulGraz'zt's Magic: Trap the Soul: This weapon stores the innate magic of the Dark Prince. When you hit an enemy with an offensive spell, this power occasionally comes to the surface, sucking out the life force of an enemy with Hit Points less than 3,420 and imprisoning the essence of their body and soul in a gem if they fail a DC 122 Will saving throw.",
+          "rank_categories": [
+            "Minimum level 35 weapons",
+            "Graz'zt's Magic: Trap the Soul items",
+            "Clubs",
+            "Clubs (level 35)"
+          ],
+          "printed_choices": [
+            "Abjuration Focus +14",
+            "Conjuration Focus +14",
+            "Enchantment Focus +14",
+            "Evocation Focus +14",
+            "Illusion Focus +14",
+            "Necromancy Focus +14",
+            "Transmutation Focus +14"
+          ]
         }
       ],
-      "residual": "c85fb33ccc8bfea626849416d42b3bc205f1fb5d0517e724b730f44ffb17d707"
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Accomplice": {
       "revision": 628141,
@@ -4874,7 +4911,7 @@
       "type": "Finger items",
       "revision": 634762,
       "url": "/page/Item:Signet_of_the_Shining_Sun",
-      "residual": "a92a1623bca2b1721c44ff8f06ec9e33f92b2c2a97cb64d0e1ed49d637d179e2",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
         {
           "table": "ordered_numeric_category_rows",
@@ -4890,6 +4927,17 @@
             "to": "16",
             "category": "Category:Healing Lore VI items"
           }
+        },
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Amaunator's Blessing",
+          "tooltip": "Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.",
+          "rank_categories": [
+            "Amaunator's Blessing set items"
+          ]
         }
       ]
     },
@@ -9346,6 +9394,408 @@
           "tooltip": "Inspiration of the InfernoInspiration of the Inferno: While this Fiddle is equipped, you will use it to perform your Bardic Music.",
           "rank_categories": [
             "Inspiration of the Inferno items"
+          ]
+        }
+      ]
+    },
+    "Symbol of the Shining Sun": {
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Symbol_of_the_Shining_Sun",
+      "revision": 635197,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Amaunator's Blessing",
+          "tooltip": "Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.",
+          "rank_categories": [
+            "Amaunator's Blessing set items"
+          ]
+        }
+      ]
+    },
+    "Purifying Quiver": {
+      "ml": 10,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Purifying_Quiver",
+      "revision": 634069,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Burning Ammunition - 1d2",
+          "tooltip": "Burning Ammunition - 1d2Burning Ammunition - 1d2: On Ranged Attack: 1d21 to 2 Fire damage.",
+          "rank_categories": [
+            "Minimum level 10 armor",
+            "Burning Ammunition items",
+            "Quiver items"
+          ],
+          "printed_ml": "10",
+          "item_type": "Quiver / Thin Quiver",
+          "description": "While using this quiver, your ranged weapons will burn with enchanted flames."
+        }
+      ]
+    },
+    "Quivering Quiver": {
+      "ml": 1,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Quivering_Quiver",
+      "revision": 634101,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Arrow Spitting",
+          "tooltip": "Arrow SpittingArrow Spitting: While this item is equipped and an enemy hits you, there is a chance that this item will produce a stack of 20 arrows of a random type. Where exactly the arrows come from remains a mystery.",
+          "rank_categories": [
+            "No minimum level armor",
+            "Arrow Spitting items",
+            "Quiver items"
+          ],
+          "printed_ml": "None",
+          "item_type": "Quiver / Wide Quiver",
+          "note": "Randomly produces stacks of 20 arrows (never bolts) of the following if you are hit:"
+        }
+      ]
+    },
+    "Legendary Crocodile Maw": {
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Legendary_Crocodile_Maw",
+      "revision": 672375,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Lifedrinker",
+          "tooltip": "LifedrinkerLifedrinker: This weapon uses the power of water to draw out the life essence of its targets. On an attack roll of 20 which is confirmed as a critical hit, this power comes to the surface, granting 25 temporary hit points to the wielder and dealing 5d5+2025 to 45 damage to the target. Creatures with the Fire trait take double this damage instead.",
+          "rank_categories": [
+            "Minimum level 30 weapons",
+            "Lifedrinker items",
+            "Handwraps",
+            "Handwraps (level 30)"
+          ]
+        }
+      ]
+    },
+    "Boots of the Woodsman": {
+      "ml": 20,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Boots_of_the_Woodsman",
+      "revision": 628684,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Woodsman's Guile",
+          "tooltip": "Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.",
+          "rank_categories": [
+            "Minimum level 20 items",
+            "Woodsman's Guile set items",
+            "Feet items"
+          ]
+        }
+      ]
+    },
+    "Battleworn Shield of Cyre": {
+      "ml": 1,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "url": "/page/Item:Battleworn_Shield_of_Cyre",
+      "revision": 628499,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Darkwood",
+          "tooltip": "DarkwoodDarkwood: Darkwood is an unusually light and hardy type of wood. It is half the weight of normal wood, but +1 hardness. Armor check penalty reduced by 2.",
+          "rank_categories": [
+            "No minimum level large shields",
+            "Special event items loot",
+            "Darkwood items",
+            "Large shields"
+          ],
+          "printed_ml": "None",
+          "material": "Wood",
+          "shield_type": "Large Shield"
+        }
+      ]
+    },
+    "Docent of Blood": {
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Docent_of_Blood",
+      "revision": 684569,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Blood",
+          "tooltip": "BloodBlood: This Docent converts a portion of the wood and metal structure of the Warforged to living flesh. The Warforged will benefit more from positive energy healing such as cure spells and potions (+20 Positive Healing Amplification) but will also be more subject to critical hits (-10% fortification).",
+          "rank_categories": [
+            "Blood items",
+            "Minimum level 4 docents",
+            "Docents"
+          ],
+          "race_requirement": "Warforged"
+        }
+      ]
+    },
+    "Doctor Lifestone's Hunting Horn": {
+      "ml": 31,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+      "revision": 720046,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 5,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Spell: Summon Raptor",
+          "tooltip": "Spell: Summon RaptorSpell: Summon Raptor: Rawr I'm a raptor!(This enchantment has no effect.)",
+          "rank_categories": [
+            "Minimum level 31 items",
+            "Summon Legendary Dinosaur clicky items",
+            "Spell: Summon Raptor items",
+            "Trinket items"
+          ],
+          "activation_tooltip": "Summon Legendary DinosaurSummon Legendary DinosaurCharges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "note": "Although the enhancements state this item summons a raptor, it also has a chance to summon other dinosaurs, such as a Dread Protoceratops or a Dread Polecanthus."
+        }
+      ]
+    },
+    "Drow Quarterstaff of the Weapon Master": {
+      "ml": 21,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Drow_Quarterstaff_of_the_Weapon_Master",
+      "revision": 693656,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Maiming",
+          "tooltip": "MaimingMaiming: This weapon has a twisted haft or grip and spikes along its blade, head, or point. Whenever you score a critical hit with this weapon it deals an amount of extra untyped damage depending on its critical multiplier: x2 - 1 to 6, x3 - 2 to 12, x4 - 3 to 18.",
+          "rank_categories": [
+            "Minimum level 21 weapons",
+            "Maiming items",
+            "Quarterstaffs",
+            "Quarterstaffs (level 21)"
+          ],
+          "separate_roll": [
+            "Insightful Combat Mastery +5",
+            "Shatter +10",
+            "Stunning +10",
+            "Vertigo +10",
+            "Tendon Slice 10%"
+          ]
+        }
+      ]
+    },
+    "Elyd Charm": {
+      "ml": 28,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Elyd_Charm",
+      "revision": 629763,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Melody: Imperial Resonance",
+          "tooltip": "Melody: Imperial ResonanceMelody: Imperial Resonance: This powerful item is attuned to your ability to perform musical magic. If you have 15 or more bonus effective Bard levels from Feats, additional Bard songs, or enhancements, it provides 30 Exceptional Sonic Spell Power and 15% Exceptional Sonic Spell Lore.",
+          "rank_categories": [
+            "Minimum level 28 items",
+            "Melody: Imperial Resonance items",
+            "Neck items"
+          ]
+        }
+      ]
+    },
+    "Epic Ring of Spell Storing": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 630325,
+      "url": "/page/Item:Epic_Ring_of_Spell_Storing",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "presence",
+          "printed": "Major Mnemonic Aid (CL:15, 3/day)",
+          "tooltip": "Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 3 (3/day) (CL:15, 3/day)",
+          "source_note": "This ring is capable of storing the magical energy necessary to cast spells. When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell.",
+          "rank_categories": [
+            "Minimum level 20 items",
+            "Mnemonic Aid items",
+            "Finger items"
+          ]
+        }
+      ]
+    },
+    "Legendary Stonework Beam": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Legendary_Stonework_Beam",
+      "revision": 679865,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Percussive Maintenance 3",
+          "tooltip": "Percussive Maintenance 3Percussive Maintenance 3: Each strike from this weapon vibrates with disruptive levels of energy, interrupting your target's concentration. This weapon's strikes deal 3 Wisdom damage on each hit.",
+          "rank_categories": [
+            "Minimum level 28 weapons",
+            "Percussive Maintenance 3 items",
+            "Quarterstaffs",
+            "Quarterstaffs (level 28)"
+          ]
+        }
+      ]
+    },
+    "Legendary Stygian Wrath": {
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Legendary_Stygian_Wrath",
+      "revision": 632998,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 5,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Sinister Chill",
+          "tooltip": "Sinister ChillSinister Chill: Whenever you cast a Negative or Cold spell, you gain +50 Temporary Spell Points that last for 30 seconds. This can only trigger once every 45 seconds.",
+          "rank_categories": [
+            "Minimum level 29 orbs",
+            "Sinister Chill items",
+            "Orbs"
+          ],
+          "printed_choices": [
+            "Insightful Intelligence +6",
+            "Insightful Wisdom +6",
+            "Insightful Charisma +6"
+          ]
+        }
+      ]
+    },
+    "Malchor's Undersun Goggles": {
+      "ml": 1,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Malchor%27s_Undersun_Goggles",
+      "revision": 633394,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Undersun",
+          "tooltip": "UndersunUndersun: While this item is equipped in areas with Underdark radiation, your sight is augmented to allow you to discern your surroundings even with little or no light.",
+          "rank_categories": [
+            "No minimum level items",
+            "Undersun items",
+            "Eye items",
+            "Quest items"
+          ],
+          "wiki_minimum_level_literal": "None",
+          "no_ml_census_row": "24553\tMalchor's Undersun Goggles\titems\tcatalog\t.27 catalog identity",
+          "source_note": "This item cannot be fed to sentient jewels.",
+          "source_acquisition": "This item is obtained from Beli Bragason (Optics Merchant) in The Underdark."
+        }
+      ]
+    },
+    "Omniscience": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Omniscience",
+      "revision": 633814,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Exceptional Resistance +2 (Reflex)",
+          "tooltip": "Exceptional Resistance +2 (Reflex)Exceptional Resistance +2 (Reflex): Passive: +2 bonus to Reflex saves that stacks with all other bonuses except Exceptional Resistance +2 (Reflex)",
+          "rank_categories": [
+            "Minimum level 20 items",
+            "Exceptional Resistance (Reflex) +2 items",
+            "Finger items"
+          ]
+        }
+      ]
+    },
+    "The Cleaving Claw": {
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "url": "/page/Item:The_Cleaving_Claw",
+      "revision": 678377,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Murderous Edge",
+          "tooltip": "Murderous EdgeMurderous Edge: On hit: 16d6 Slashing Damage. This item is considered Metalline, bypassing all kinds of material damage resistance.",
+          "rank_categories": [
+            "Minimum level 34 weapons",
+            "Murderous Edge items",
+            "Kamas",
+            "Kamas (level 34)"
           ]
         }
       ]

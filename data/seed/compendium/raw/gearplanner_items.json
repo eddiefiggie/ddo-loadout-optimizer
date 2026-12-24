@@ -3971,18 +3971,13 @@
         "affix_carrier_source": "partial:item:passive:3f068524d3c658e3d52f114828844f6134c49727e69637115ef7c6c5fed74b8b"
     },
     {
-        "affixes": [
-            {
-                "name": "Darkwood",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Battleworn Shield of Cyre",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e48e3c621164e07c703bde9b997bf3a505a89cbd39c15c528e93b8cabe99fe0d"
+        "affix_carrier_source": "partial:category:0:0:e48e3c621164e07c703bde9b997bf3a505a89cbd39c15c528e93b8cabe99fe0d",
+        "literal_wiki_source": "3d8a1d34b8c90275bdc4367f7c1d11d8bf2e268956c586450c0e9d98227c3d0e"
     },
     {
         "affixes": [],
@@ -5583,19 +5578,14 @@
         "affix_carrier_source": "numeric:b9a961b191a41760db603a1bb0a4fd1d20adb3c8c43994c5c673923de38d4dad"
     },
     {
-        "affixes": [
-            {
-                "name": "Woodsman's Guile",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Boots of the Woodsman",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "reward_pack_source": "8a459b370cdde62e8746032a367de595f9fe70f981a7d27a85b3a2f35d404277",
-        "affix_carrier_source": "partial:item:passive:12978c787c02b27d437927420935d79d91154a247465a5e58ab99a377dc99599"
+        "affix_carrier_source": "partial:item:passive:12978c787c02b27d437927420935d79d91154a247465a5e58ab99a377dc99599",
+        "literal_wiki_source": "75524e0d38c4fb3da6d6e0b3e167cb6ed4209500f59fc452fd16520235e9bee9"
     },
     {
         "affixes": [
@@ -14589,20 +14579,15 @@
         "affix_carrier_source": "numeric:d36bda9543600c54f25d616cd6cc9f1e8d601d8278a4cfeba98f7aa853d3defc"
     },
     {
-        "affixes": [
-            {
-                "name": "Blood",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Docent of Blood",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:34d847aa90f1fb1270b274ccd3759d045bce26c32172df591169137dfcb35ef8",
         "pack_source": "wiki_quests_export:The Necropolis, Part 1",
-        "affix_carrier_source": "partial:category:0:0:605633c8b8e5a9dc7b46ec5fb4c46ed38e98e0e53119a1d1bec902c2fcebb9a5"
+        "affix_carrier_source": "partial:category:0:0:605633c8b8e5a9dc7b46ec5fb4c46ed38e98e0e53119a1d1bec902c2fcebb9a5",
+        "literal_wiki_source": "2be977760adeb58188c9879ab9ab0f6e2b2c03333b014a92f886fc710f9e3c66"
     },
     {
         "affixes": [],
@@ -14911,13 +14896,7 @@
         "affix_carrier_source": "numeric:a0e43a0befb42d7dc724f1f5c344678a8294f4f71f5fe3b5e4b51c06c6a83deb"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell: Summon Raptor",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Doctor Lifestone's Hunting Horn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -14925,7 +14904,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:activated:84bf353ce968c1fbf5b8ba59ca7ed37935507ff5afc11d9459c28b6679a54f61",
-        "armor_effect_source": "1b52d0276462e0dcd73cdf031a0f081f73597e79f6614c69f555d8e3b946d4f0"
+        "armor_effect_source": "1b52d0276462e0dcd73cdf031a0f081f73597e79f6614c69f555d8e3b946d4f0",
+        "literal_wiki_source": "43d611ff413351553dda5c173f28789cad9d022162d450ce45796a795c63fc85"
     },
     {
         "affixes": [],
@@ -15851,20 +15831,15 @@
         "occurrence_source": "c299d9ed828d52480c4df9d7161c44e5ee1fb96d9febbd015037e037e79edbd0"
     },
     {
-        "affixes": [
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Drow Quarterstaff of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2b5d4c6b2515e2c56cf5de0b2607d78dc4334fb0b4c9a6ffb66af257ae3c59ab",
         "ordered_roll_source": "94bb7b4b39584928fe602fe620dd40d37bf00a26e5e9d4083a2f0393dc26fcbe",
-        "affix_carrier_source": "partial:category:0:0:253682048b48547de22aa8d5b068b2df2c2c9eca8f875837453bb6229c7b41b7"
+        "affix_carrier_source": "partial:category:0:0:253682048b48547de22aa8d5b068b2df2c2c9eca8f875837453bb6229c7b41b7",
+        "literal_wiki_source": "46f994bc90f41794953f0f633e666b6af73fab6203288038043544f0e9c3edac"
     },
     {
         "affixes": [],
@@ -17020,13 +16995,7 @@
         "affix_carrier_source": "numeric:5fefac75c4bc55dfe85c21191d863d5c43371cb692d5bbffb71cecf9867f8231"
     },
     {
-        "affixes": [
-            {
-                "name": "Orcus' Magic: Nightmares",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Echo of the Wand of Orcus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -17034,7 +17003,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:passive:7a32ccb3d2c23bae3cb848f649838470473ba29ccd1ed773f600710be8a10b63",
-        "literal_wiki_source": "ff71a93fb43ed30661a8e819a6be47935f6deaff9768d41325d34f5a0098d95d"
+        "literal_wiki_source": "dfc146825a882ff3796b9e7d1c13e2cd596939d9d416d54cb5742f1622723bfb"
     },
     {
         "affixes": [],
@@ -17551,20 +17520,15 @@
         "affix_carrier_source": "numeric:238965a64c4f48c23c978a9b3e2be62e9f051585176036ab1685982f56d98933"
     },
     {
-        "affixes": [
-            {
-                "name": "Melody: Imperial Resonance",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Elyd Charm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c11efda34d9b4c760d49c9a35d683d8adb02a83097dce4b1fd57aa645f87dd98",
-        "affix_carrier_source": "partial:lines:3352864e6b828b86bb853029db3ef178eb4849dbf9872766219248007ac3d21b"
+        "affix_carrier_source": "partial:lines:3352864e6b828b86bb853029db3ef178eb4849dbf9872766219248007ac3d21b",
+        "literal_wiki_source": "5dc20a650a882cecc78bfa8356cbd7a9001b009c1c7ad9c6f247a2181b7cde4e"
     },
     {
         "affixes": [],
@@ -21717,17 +21681,12 @@
         "url_source": "wiki_receipt_path:c818c0d11e8695f165d488a8da04a43de9625b603b48b75172e2815ae94b124a"
     },
     {
-        "affixes": [
-            {
-                "name": "Major Mnemonic Aid (CL:15, 3/day)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of Spell Storing",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "9753f5046d0669f5f342dcb970707dca78171e3449ba47663b4e4bee9157574d"
     },
     {
         "affixes": [],
@@ -38908,20 +38867,15 @@
         "affix_carrier_source": "numeric:7e2d7233098bc2aae69b444b77ffc252f251e64425dc673b15e2625e4b11865e"
     },
     {
-        "affixes": [
-            {
-                "name": "Lifedrinker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Crocodile Maw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:afc7360bbe5e952d1b41c679cad54fc2048eb27b5697f165a2afe20eb6b22703",
-        "affix_carrier_source": "partial:category:item:passive:244923eb366e2f1dfb38f258dfd3c7b64cef21b8e2b82793a366afda95fa2414"
+        "affix_carrier_source": "partial:category:item:passive:244923eb366e2f1dfb38f258dfd3c7b64cef21b8e2b82793a366afda95fa2414",
+        "literal_wiki_source": "df54443c0452e758653d92a9f43462a295848f74bc4986e5174a48b91cb60d64"
     },
     {
         "affixes": [],
@@ -51707,19 +51661,14 @@
         "affix_carrier_source": "numeric:f2504210b22ebacb8d38f661574763d7767608c4a70d14ec1b599c7eb5f14a7c"
     },
     {
-        "affixes": [
-            {
-                "name": "Percussive Maintenance",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Stonework Beam",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:48311bc4e33e988f53f5ab2c2af9cad323460496d07657ec7041fef123cd9d97"
+        "affix_carrier_source": "partial:category:item:passive:48311bc4e33e988f53f5ab2c2af9cad323460496d07657ec7041fef123cd9d97",
+        "literal_wiki_source": "c75eca80785bb51879007e32970ece81f499c95cb01a5c94729550acd82676b8"
     },
     {
         "affixes": [],
@@ -51824,13 +51773,7 @@
         "affix_carrier_source": "numeric:f2549d32f004a7625f46e99dfecdbd0a83634e6265322bd75c5de242f9f97822"
     },
     {
-        "affixes": [
-            {
-                "name": "Sinister Chill",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "finish_source": 632998,
         "name": "Legendary Stygian Wrath",
         "pack_source": "wiki_quests",
@@ -51838,7 +51781,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f8fdbdf27bf59f1804e88162ac086ac7562987767453470770510dcb8b71eff0",
-        "affix_carrier_source": "partial:lines:1621380cef77ea0cdc841315539af47933356edd87815ebee4217edeff6b2199"
+        "affix_carrier_source": "partial:lines:1621380cef77ea0cdc841315539af47933356edd87815ebee4217edeff6b2199",
+        "literal_wiki_source": "17623140666660927d15d2eb20734577972de3ff47fac8671aa30d4e3e3ce491"
     },
     {
         "affixes": [],
@@ -56237,18 +56181,13 @@
         "affix_carrier_source": "numeric:f48b5768b9821a641cd1e3888f0bc8e05c75da2d2126876d9b0ad0655812e648"
     },
     {
-        "affixes": [
-            {
-                "name": "Undersun",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Malchor's Undersun Goggles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:63314967ab3a3e3db7a29c34532913287e3ec287d9eacd3a3f093dec6023bb39"
+        "url_source": "wiki_receipt_path:63314967ab3a3e3db7a29c34532913287e3ec287d9eacd3a3f093dec6023bb39",
+        "literal_wiki_source": "336a67985c30fdfbb42fe43754360b65fb8390ee61ea257cccb506809bddf2eb"
     },
     {
         "affixes": [],
@@ -60567,19 +60506,14 @@
         "armor_effect_source": "0ee2f9cf3fa6fb5e521c54776bde71e10d45f1a6c6ef5b4f6b477d4057b04971"
     },
     {
-        "affixes": [
-            {
-                "name": "Resistance +2 (Reflex)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Omniscience",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:9439088b199c1d1344a7bc1947169e21e8bd51ce328905b2b0013948584fabad"
+        "affix_carrier_source": "partial:item:passive:9439088b199c1d1344a7bc1947169e21e8bd51ce328905b2b0013948584fabad",
+        "literal_wiki_source": "593bc65615a2389580d315e1025d8fa0a8c24d9b477a31260a64550df0427791"
     },
     {
         "affixes": [],
@@ -63282,18 +63216,13 @@
         "armor_effect_source": "90b6a8f9c6d48d429ed5db98744e139e6a6b19f7e5ff0ee5c3f7668bea21859d"
     },
     {
-        "affixes": [
-            {
-                "name": "Burning Ammunition - 1d2",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Purifying Quiver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:520d666752843419072a7a662f90b6f70b7e4bf5172e9271bc2899a10607f60c"
+        "url_source": "wiki_receipt_path:520d666752843419072a7a662f90b6f70b7e4bf5172e9271bc2899a10607f60c",
+        "literal_wiki_source": "05ca80ed5f7413a0cef1fa6ea57722a03ff0b7e1947f046f6de6539936ac04ef"
     },
     {
         "affixes": [],
@@ -63515,18 +63444,13 @@
         "literal_wiki_source": "828e2bdac08b076c4a7029ceab3debf17245e25bad133dbbabc4aaf459d71c49"
     },
     {
-        "affixes": [
-            {
-                "name": "Arrow Spitting",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Quivering Quiver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8d3980fa82c971cf052be7da2e0b57c28df770b31768b86bd44abe40f87416ed"
+        "url_source": "wiki_receipt_path:8d3980fa82c971cf052be7da2e0b57c28df770b31768b86bd44abe40f87416ed",
+        "literal_wiki_source": "ff88d43d43565f4c2ef2a27e69d8ec31dc9c396b42fcb12a7e45afb8df6d2e03"
     },
     {
         "affixes": [
@@ -70105,20 +70029,14 @@
         "armor_effect_source": "36feb16a0ee46e50fe4727c7847beda79aa25c011780df65cf6b4d7f575a5f50"
     },
     {
-        "affixes": [
-            {
-                "name": "Amaunator's Blessing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Signet of the Shining Sun",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6d778050b5d52d605ed42dd4eadc9d31a66a16034c8c0cba122ee86dbb1380e7",
         "reward_pack_source": "ad8c1ff5093c79c06067d6e83d8ef20edd3b5d94a718ff92fb91511a913768a5",
         "affix_carrier_source": "partial:lines:52be8454afb193a12759452bebe31fae7ccc5a0805b512db805f8eedf534d61a",
-        "literal_wiki_source": "8d203e0436fb9d43a95859548354f9f25502c2014ce4863e362960916fb28da2"
+        "literal_wiki_source": "f6467c08ba62dfe889090067816a2e8661b573a1f2d129bebec5df4fb5cbf5e2"
     },
     {
         "affixes": [],
@@ -74276,19 +74194,14 @@
         "affix_carrier_source": "numeric:924b30746f34be03f64b17cdb4775754344f04366b0b502ae7e1f500b362f427"
     },
     {
-        "affixes": [
-            {
-                "name": "Amaunator's Blessing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Symbol of the Shining Sun",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5cfe6840ded0b5be93c71c45eff93189edaff04fb76a6fd2ce8cc37fe5ce30ee",
         "reward_pack_source": "d79066a4d8dd650d60389d48441b526e1efda4ad6c7c4465f043ca17d640fd61",
-        "affix_carrier_source": "partial:lines:c3b644bf3e095225abf447d2cdc39303aae1bd1073158a222973ccb4edd20ef6"
+        "affix_carrier_source": "partial:lines:c3b644bf3e095225abf447d2cdc39303aae1bd1073158a222973ccb4edd20ef6",
+        "literal_wiki_source": "afb80ff02da39ee6caa228cd041e1ad46c0210433deab3e48785f95f0a0bbe62"
     },
     {
         "affixes": [],
@@ -75503,13 +75416,7 @@
         "affix_carrier_source": "numeric:b14c97374c6a3c2f1da9aee22fa4887435a8eccad8675baac2f67b8aad846e45"
     },
     {
-        "affixes": [
-            {
-                "name": "Murderous Edge",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Cleaving Claw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75517,7 +75424,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "unique_weapon_prefix_source": "28fe2488b958c3bc346f07e0953211ee063fa4f17c6d2b9637e7aacb2a6c57eb",
-        "affix_carrier_source": "partial:0:0:c383a4ec2a9a41f77ee3e7220c74dc0116bebfba2c8e0156b1ad81f7fe0fbd9a"
+        "affix_carrier_source": "partial:0:0:c383a4ec2a9a41f77ee3e7220c74dc0116bebfba2c8e0156b1ad81f7fe0fbd9a",
+        "literal_wiki_source": "cb8765c1e4c53d4baa5a7300906a937a94cead18a3f17452dfdfa32093af7ae3"
     },
     {
         "affixes": [],
@@ -77102,13 +77010,7 @@
         "light_prefix_source": "37387d4bc56853b1568f01b1d811ca2dd2ebbb02b6954b07e612d559041c2070"
     },
     {
-        "affixes": [
-            {
-                "name": "Graz'zt's Magic: Trap the Soul",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Shadow Lord's Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -77117,7 +77019,7 @@
         "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf",
         "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e",
         "affix_carrier_source": "partial:item:passive:d51b5fd5cfc9de11963da34abf0c4a6058b442f3f102191e06a85f5173cb10c6",
-        "literal_wiki_source": "1c868ec1691e0cd1cc19b1539afccd01d653f9fab7d7fd69e4333f6345be607f"
+        "literal_wiki_source": "b7bbd58600a50a6e26db864287cb6a7fb06a77ac64cf0a30fd52b6e8eba09c1f"
     },
     {
         "affixes": [],

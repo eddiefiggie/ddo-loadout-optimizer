@@ -2601,6 +2601,547 @@
       "rank_categories": [
         "Inspiration of the Inferno items"
       ]
+    },
+    "Signet of the Shining Sun": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Signet_of_the_Shining_Sun",
+      "revision": 634762,
+      "lines": [
+        "Charisma +7",
+        "Insightful Wisdom +2",
+        "Healing Lore VI",
+        "Amaunator's Blessing"
+      ],
+      "tooltips": {
+        "3": "Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Signet_of_the_Shining_Sun&oldid=634762",
+      "rank_categories": [
+        "Amaunator's Blessing set items"
+      ]
+    },
+    "Symbol of the Shining Sun": {
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Symbol_of_the_Shining_Sun",
+      "revision": 635197,
+      "lines": [
+        "Wisdom +7",
+        "Insightful Charisma +2",
+        "Concentration +15",
+        "Amaunator's Blessing"
+      ],
+      "tooltips": {
+        "3": "Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Symbol_of_the_Shining_Sun&oldid=635197",
+      "rank_categories": [
+        "Amaunator's Blessing set items"
+      ]
+    },
+    "Purifying Quiver": {
+      "ml": 10,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Purifying_Quiver",
+      "revision": 634069,
+      "lines": [
+        "Burning Ammunition - 1d2"
+      ],
+      "tooltips": {
+        "0": "Burning Ammunition - 1d2Burning Ammunition - 1d2: On Ranged Attack: 1d21 to 2 Fire damage."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Purifying_Quiver&oldid=634069",
+      "rank_categories": [
+        "Minimum level 10 armor",
+        "Burning Ammunition items",
+        "Quiver items"
+      ],
+      "printed_ml": "10",
+      "item_type": "Quiver / Thin Quiver",
+      "description": "While using this quiver, your ranged weapons will burn with enchanted flames."
+    },
+    "Quivering Quiver": {
+      "ml": 1,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Quivering_Quiver",
+      "revision": 634101,
+      "lines": [
+        "Arrow Spitting"
+      ],
+      "tooltips": {
+        "0": "Arrow SpittingArrow Spitting: While this item is equipped and an enemy hits you, there is a chance that this item will produce a stack of 20 arrows of a random type. Where exactly the arrows come from remains a mystery."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quivering_Quiver&oldid=634101",
+      "rank_categories": [
+        "No minimum level armor",
+        "Arrow Spitting items",
+        "Quiver items"
+      ],
+      "printed_ml": "None",
+      "item_type": "Quiver / Wide Quiver",
+      "note": "Randomly produces stacks of 20 arrows (never bolts) of the following if you are hit:"
+    },
+    "Legendary Crocodile Maw": {
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Legendary_Crocodile_Maw",
+      "revision": 672375,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Animal Bane 6",
+        "Feeding 30",
+        "Lifedrinker"
+      ],
+      "tooltips": {
+        "3": "LifedrinkerLifedrinker: This weapon uses the power of water to draw out the life essence of its targets. On an attack roll of 20 which is confirmed as a critical hit, this power comes to the surface, granting 25 temporary hit points to the wielder and dealing 5d5+2025 to 45 damage to the target. Creatures with the Fire trait take double this damage instead."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Crocodile_Maw&oldid=672375",
+      "rank_categories": [
+        "Minimum level 30 weapons",
+        "Lifedrinker items",
+        "Handwraps",
+        "Handwraps (level 30)"
+      ]
+    },
+    "Boots of the Woodsman": {
+      "ml": 20,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Boots_of_the_Woodsman",
+      "revision": 628684,
+      "lines": [
+        "Striding +30%",
+        "Insightful Dexterity +2",
+        "Move Silently +15",
+        "Woodsman's Guile"
+      ],
+      "tooltips": {
+        "3": "Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Boots_of_the_Woodsman&oldid=628684",
+      "rank_categories": [
+        "Minimum level 20 items",
+        "Woodsman's Guile set items",
+        "Feet items"
+      ]
+    },
+    "Battleworn Shield of Cyre": {
+      "ml": 1,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "url": "/page/Item:Battleworn_Shield_of_Cyre",
+      "revision": 628499,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Darkwood"
+      ],
+      "tooltips": {
+        "1": "DarkwoodDarkwood: Darkwood is an unusually light and hardy type of wood. It is half the weight of normal wood, but +1 hardness. Armor check penalty reduced by 2."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Battleworn_Shield_of_Cyre&oldid=628499",
+      "rank_categories": [
+        "No minimum level large shields",
+        "Special event items loot",
+        "Darkwood items",
+        "Large shields"
+      ],
+      "printed_ml": "None",
+      "material": "Wood",
+      "shield_type": "Large Shield"
+    },
+    "Docent of Blood": {
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Docent_of_Blood",
+      "revision": 684569,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Blood"
+      ],
+      "tooltips": {
+        "1": "BloodBlood: This Docent converts a portion of the wood and metal structure of the Warforged to living flesh. The Warforged will benefit more from positive energy healing such as cure spells and potions (+20 Positive Healing Amplification) but will also be more subject to critical hits (-10% fortification)."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Docent_of_Blood&oldid=684569",
+      "rank_categories": [
+        "Blood items",
+        "Minimum level 4 docents",
+        "Docents"
+      ],
+      "race_requirement": "Warforged"
+    },
+    "Doctor Lifestone's Hunting Horn": {
+      "ml": 31,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+      "revision": 720046,
+      "lines": [
+        "Summon Legendary Dinosaur — 1 Charges (Recharged/Day:1)",
+        "Constitution +14",
+        "Sheltering +37",
+        "Deception +12",
+        "Speed +30%",
+        "Spell: Summon Raptor"
+      ],
+      "tooltips": {
+        "5": "Spell: Summon RaptorSpell: Summon Raptor: Rawr I'm a raptor!(This enchantment has no effect.)"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Doctor_Lifestone%27s_Hunting_Horn&oldid=720046",
+      "rank_categories": [
+        "Minimum level 31 items",
+        "Summon Legendary Dinosaur clicky items",
+        "Spell: Summon Raptor items",
+        "Trinket items"
+      ],
+      "activation_tooltip": "Summon Legendary DinosaurSummon Legendary DinosaurCharges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+      "note": "Although the enhancements state this item summons a raptor, it also has a chance to summon other dinosaurs, such as a Dread Protoceratops or a Dread Polecanthus."
+    },
+    "Drow Quarterstaff of the Weapon Master": {
+      "ml": 21,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Drow_Quarterstaff_of_the_Weapon_Master",
+      "revision": 693656,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Maiming"
+      ],
+      "tooltips": {
+        "1": "MaimingMaiming: This weapon has a twisted haft or grip and spikes along its blade, head, or point. Whenever you score a critical hit with this weapon it deals an amount of extra untyped damage depending on its critical multiplier: x2 - 1 to 6, x3 - 2 to 12, x4 - 3 to 18."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Drow_Quarterstaff_of_the_Weapon_Master&oldid=693656",
+      "rank_categories": [
+        "Minimum level 21 weapons",
+        "Maiming items",
+        "Quarterstaffs",
+        "Quarterstaffs (level 21)"
+      ],
+      "separate_roll": [
+        "Insightful Combat Mastery +5",
+        "Shatter +10",
+        "Stunning +10",
+        "Vertigo +10",
+        "Tendon Slice 10%"
+      ]
+    },
+    "Echo of the Wand of Orcus": {
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Echo_of_the_Wand_of_Orcus",
+      "revision": 714124,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Legendary Negation",
+        "Power of the Blight +169",
+        "Insightful Nullification +84",
+        "Orcus' Magic: Nightmares"
+      ],
+      "tooltips": {
+        "5": "Orcus' Magic: NightmaresOrcus' Magic: Nightmares: The tremendous power of the Wand sits within this Echo. When you hit an enemy with an offensive spell, there is a small chance this power rises to the surface. When it does, if your target has fewer than 3,420 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell if it fails a DC 122 Will saving throw.If your target has above 3,420 Hit Points, they take 15d2015 to 300 Force damage."
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Echo_of_the_Wand_of_Orcus&oldid=714124",
+      "rank_categories": [
+        "Minimum level 35 weapons",
+        "Orcus' Magic: Nightmares items",
+        "Clubs",
+        "Clubs (level 35)"
+      ]
+    },
+    "Elyd Charm": {
+      "ml": 28,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Elyd_Charm",
+      "revision": 629763,
+      "lines": [
+        "Anthem",
+        "Charisma +13",
+        "Insightful Devotion +72",
+        "Melody: Imperial Resonance"
+      ],
+      "tooltips": {
+        "3": "Melody: Imperial ResonanceMelody: Imperial Resonance: This powerful item is attuned to your ability to perform musical magic. If you have 15 or more bonus effective Bard levels from Feats, additional Bard songs, or enhancements, it provides 30 Exceptional Sonic Spell Power and 15% Exceptional Sonic Spell Lore."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Elyd_Charm&oldid=629763",
+      "rank_categories": [
+        "Minimum level 28 items",
+        "Melody: Imperial Resonance items",
+        "Neck items"
+      ]
+    },
+    "Legendary Stonework Beam": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Legendary_Stonework_Beam",
+      "revision": 679865,
+      "lines": [
+        "+13 Enhancement Bonus",
+        "Percussive Maintenance 3"
+      ],
+      "tooltips": {
+        "1": "Percussive Maintenance 3Percussive Maintenance 3: Each strike from this weapon vibrates with disruptive levels of energy, interrupting your target's concentration. This weapon's strikes deal 3 Wisdom damage on each hit."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Stonework_Beam&oldid=679865",
+      "rank_categories": [
+        "Minimum level 28 weapons",
+        "Percussive Maintenance 3 items",
+        "Quarterstaffs",
+        "Quarterstaffs (level 28)"
+      ]
+    },
+    "Legendary Stygian Wrath": {
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Legendary_Stygian_Wrath",
+      "revision": 632998,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Nullification +71",
+        "Insightful Void Lore +13%",
+        "Sinister Chill"
+      ],
+      "tooltips": {
+        "5": "Sinister ChillSinister Chill: Whenever you cast a Negative or Cold spell, you gain +50 Temporary Spell Points that last for 30 seconds. This can only trigger once every 45 seconds."
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Stygian_Wrath&oldid=632998",
+      "rank_categories": [
+        "Minimum level 29 orbs",
+        "Sinister Chill items",
+        "Orbs"
+      ],
+      "printed_choices": [
+        "Insightful Intelligence +6",
+        "Insightful Wisdom +6",
+        "Insightful Charisma +6"
+      ]
+    },
+    "Malchor's Undersun Goggles": {
+      "ml": 1,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Malchor%27s_Undersun_Goggles",
+      "revision": 633394,
+      "lines": [
+        "Undersun"
+      ],
+      "tooltips": {
+        "0": "UndersunUndersun: While this item is equipped in areas with Underdark radiation, your sight is augmented to allow you to discern your surroundings even with little or no light."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Malchor%27s_Undersun_Goggles&oldid=633394",
+      "rank_categories": [
+        "No minimum level items",
+        "Undersun items",
+        "Eye items",
+        "Quest items"
+      ],
+      "wiki_minimum_level_literal": "None",
+      "no_ml_census_row": "24553\tMalchor's Undersun Goggles\titems\tcatalog\t.27 catalog identity",
+      "source_note": "This item cannot be fed to sentient jewels.",
+      "source_acquisition": "This item is obtained from Beli Bragason (Optics Merchant) in The Underdark."
+    },
+    "Omniscience": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Omniscience",
+      "revision": 633814,
+      "lines": [
+        "Heightened Awareness 4",
+        "Exceptional Resistance +2 (Reflex)",
+        "Exceptional Fortification (+25%)"
+      ],
+      "tooltips": {
+        "1": "Exceptional Resistance +2 (Reflex)Exceptional Resistance +2 (Reflex): Passive: +2 bonus to Reflex saves that stacks with all other bonuses except Exceptional Resistance +2 (Reflex)"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Omniscience&oldid=633814",
+      "rank_categories": [
+        "Minimum level 20 items",
+        "Exceptional Resistance (Reflex) +2 items",
+        "Finger items"
+      ]
+    },
+    "The Cleaving Claw": {
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "url": "/page/Item:The_Cleaving_Claw",
+      "revision": 678377,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Murderous Edge",
+        "Revel in Blood (Slashing)",
+        "Lamordia: Melancholic Slot (Weapon)",
+        "Lamordia: Dolorous Slot (Weapon)",
+        "Lamordia: Miserable Slot (Weapon)",
+        "Lamordia: Woeful Slot (Weapon)",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "tooltips": {
+        "1": "Murderous EdgeMurderous Edge: On hit: 16d6 Slashing Damage. This item is considered Metalline, bypassing all kinds of material damage resistance."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Cleaving_Claw&oldid=678377",
+      "rank_categories": [
+        "Minimum level 34 weapons",
+        "Murderous Edge items",
+        "Kamas",
+        "Kamas (level 34)"
+      ]
+    },
+    "The Shadow Lord's Arcana": {
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:The_Shadow_Lord%27s_Arcana",
+      "revision": 714344,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Legendary Negation",
+        "Conjuration Focus +14",
+        "Nearly Complete: Spell Focus",
+        "Graz'zt's Magic: Trap the Soul"
+      ],
+      "tooltips": {
+        "5": "Graz'zt's Magic: Trap the SoulGraz'zt's Magic: Trap the Soul: This weapon stores the innate magic of the Dark Prince. When you hit an enemy with an offensive spell, this power occasionally comes to the surface, sucking out the life force of an enemy with Hit Points less than 3,420 and imprisoning the essence of their body and soul in a gem if they fail a DC 122 Will saving throw."
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Shadow_Lord%27s_Arcana&oldid=714344",
+      "rank_categories": [
+        "Minimum level 35 weapons",
+        "Graz'zt's Magic: Trap the Soul items",
+        "Clubs",
+        "Clubs (level 35)"
+      ],
+      "printed_choices": [
+        "Abjuration Focus +14",
+        "Conjuration Focus +14",
+        "Enchantment Focus +14",
+        "Evocation Focus +14",
+        "Illusion Focus +14",
+        "Necromancy Focus +14",
+        "Transmutation Focus +14"
+      ]
     }
   }
 }
