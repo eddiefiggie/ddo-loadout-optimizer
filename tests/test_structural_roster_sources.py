@@ -1134,8 +1134,9 @@ def test_final_weapon_receipts_require_the_exact_menu_and_complete_affix_carrier
     resolved, = HM.resolve_structure([maul])
     assert [v["name"] for v in resolved["affixes"]] == [
         "Enhancement Bonus (Weapon)", "Murderous Swing", "Revel in Blood (Bludgeoning)"]
+    from src.wiki_literal_grants import resolve_raw
     for name in ("The Reaper of Lives", "The Cleaving Claw"):
-        assert [a["name"] for a in hosts[name]["affixes"]] == ["Murderous Edge"]
+        assert [a["name"] for a in resolve_raw(hosts[name])["affixes"]] == ["Murderous Edge"]
         assert hosts[name]["affix_carrier_source"].startswith("partial:0:0:")
     for invalid in (dict(maul, crafting=[]), dict(maul, affix_carrier_source="viktranium:bad"),
                     dict(maul, unique_weapon_prefix_source=hosts["The Bloody End"]["unique_weapon_prefix_source"])):
@@ -2131,7 +2132,8 @@ def test_activated_items_reject_changed_intervening_effects_and_rank_ownership()
     from src import wiki_affix_carriers as c
     hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
     receipts = json.loads(c.SHARD.read_text())["records"]
-    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    from src.wiki_literal_grants import resolve_raw
+    items = {r["name"]: resolve_raw(r) for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, printed in (("Gorgon Armor", 3), ("Legendary Gorgon Armor", 3), ("Perfected Darkstorm Helm", 2), ("Perfected Helm of the Red Dragon", 3),
                           ("Epic Dragon's Eye", 2), ("Perfected Dragon's Eye", 4),
                           ("Epic Deific Diadem", 1), ("Mindfury Symbiont", 2)):
@@ -2356,6 +2358,8 @@ def test_abishai_spell_power_channels_and_school_bonus_types_are_distinct():
     row = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"][name]
     receipt = json.loads(c.SHARD.read_text())["records"][name]
     item = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    from src.wiki_literal_grants import resolve_raw
+    item = resolve_raw(item)
     _, rebuilt = c.carrier_affixes(item)
     assert [(a["name"], a["type"]) for a in rebuilt[:3]] == [
         ("Negative Spell Power", "Insight"), ("Negative Spell Power", "Quality"), ("Necromancy Focus", "Equipment")]
@@ -2610,14 +2614,15 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 740 and owners.keys() == records.keys()
+    assert len(records) == 746 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
         item = dict(owners[name], **{k: row[k] for k in ("ml", "type", "url", "slot")})
         restored = effects.restore(item, row, meta[name])
         count += len(restored) - len(item["affixes"])
-        for changed in (dict(row, prefix=row["prefix"][1:]), dict(row, positions=[]),
+        for changed in (dict(row, prefix=row["prefix"][1:] if row["prefix"] else ["Unexpected field"]),
+                        dict(row, positions=[] if row["positions"] else [[0, 0]]),
                         dict(row, revision=row["revision"] + 1)):
             with TestCase().assertRaises(ValueError):
                 effects.restore(item, changed, meta[name])
@@ -2810,7 +2815,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    assert count == 1243
+    assert count == 1253
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -3689,13 +3694,15 @@ def test_forge_and_resplendence_exclude_fired_shot_life_shield_and_menu():
         with TestCase().assertRaises(ValueError):
             effects.restore(item, dict(row, positions=[[1, 0], *row["positions"][1:]]), HM.load()["records"][name])
 
-def test_wave_staff_shield_charges_leave_activation_unverified():
+def test_wave_staff_shield_charges_stay_separate_from_armor_receipts():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
+    from src.wiki_literal_grants import resolve_raw
     rows = effects.armor_effect_hosts()
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, grant_map in effects.WAVE_STAFF_GRANTS.items():
-        item, row = raw[name], rows[name]
+        assert raw[name]["affixes"] == [] and "literal_wiki_source" in raw[name]
+        item, row = resolve_raw(raw[name]), rows[name]
         assert [row["prefix"][p] for p, _ in row["positions"]] == list(grant_map)
         assert item["affixes"] == [dict(name="Swirling Icy Shield clicky", type="Bool", value=1)]
         with TestCase().assertRaises(ValueError):
@@ -3907,7 +3914,8 @@ def test_ratkiller_base_grants_and_hammer_charges_stay_separate():
         assert row["positions"] == [[1, 0], [2, 1], [3, 2]]
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, upgrades={}), HM.load()["records"][name])
-    assert owners["Legendary Hammer of Life"]["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
+    from src.wiki_literal_grants import resolve_raw
+    assert resolve_raw(owners["Legendary Hammer of Life"])["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
 
 
 def test_epic_ratkiller_stunning_upgrade_is_not_the_base_grant():
@@ -4019,7 +4027,8 @@ def test_heavy_mace_critical_effects_reject_unprinted_qualifiers():
 def test_weapon_presence_effects_reject_unverified_amounts():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
-    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    from src.wiki_literal_grants import resolve_raw
+    owners = {r["name"]: resolve_raw(r) for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, effect, unsupported in (
         ("Savior, the Breaker of Chains", "Memory of Chains Broken", "DC 100 negates paralysis."),
         ("Grix's Gouger", "Electric Vulnerability", "Increases electric damage only."),
@@ -5307,11 +5316,12 @@ def test_sourced_dream_visors_restore_only_spot_and_reject_resigned_drift():
     import hashlib
     from unittest import TestCase
     from src import wiki_affix_carriers as c
+    from src.wiki_literal_grants import resolve_raw
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     receipts = json.loads(c.SHARD.read_text())["records"]
     rows = c.item_occurrence_hosts()
     for i, ml, rank, value in ((1571, 12, 1, 10), (1572, 13, 1, 13), (1573, 14, 2, 15), (1574, 23, 3, 17), (1575, 24, 4, 20), (1576, 25, 5, 20)):
-        item = raw[i]; name = f"Dream Visor (level {ml})"
+        item = resolve_raw(raw[i]); name = f"Dream Visor (level {ml})"
         row, receipt = rows[name], receipts[name]
         vision = dict(name="Dream Vision",type="Competence",value=str(rank))
         spot = dict(name="Spot",type="Competence",value=str(value))
@@ -5492,7 +5502,8 @@ def test_flash_transferal_empower_preserves_independent_rune_arm_facts():
 def test_fixed_empower_migration_owns_exact_ranks_and_preserves_adjacent_grants():
     from unittest import TestCase
     from src import wiki_affix_carriers as c, wiki_armor_effects as armor
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(r) for r in json.loads(Path(planner_items.RAW_PATH).read_text())]
     receipts = json.loads(c.SHARD.read_text())["records"]
     numeric = c.ordered_numeric_hosts()
     passive = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
@@ -5614,7 +5625,8 @@ def test_artblade_maximize_source_leaves_creeping_dust_and_sheltering_intact():
     rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
     for i, rank, dust, mrr, prr, rev in ((3194, "1", "87", "17", "8", 685230),
                                         (4541, "2", "156", "37", "18", 685368)):
-        item = raw[i]
+        from src.wiki_literal_grants import resolve_raw
+        item = resolve_raw(raw[i])
         n = item["name"]
         row = rows[n]
         exact = [dict(name="Power of Creeping Dust", type="Equipment", value=dust),
@@ -5658,7 +5670,8 @@ def test_red_abishai_maximize_source_binds_exact_host_without_changing_fire_stat
 def test_mantle_maximize_rejects_changed_binding_and_duplicate_raw_owner():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
-    item = json.loads(Path(planner_items.RAW_PATH).read_text())[5679]
+    from src.wiki_literal_grants import resolve_raw
+    item = resolve_raw(json.loads(Path(planner_items.RAW_PATH).read_text())[5679])
     n = item["name"]
     assert n == "Mantle of the Deep"
     row = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"][n]
@@ -6570,21 +6583,23 @@ def test_dawn_charms_restore_sacred_without_conflating_insightful_faith():
     ):
         item = items[index]
         faith = dict(name="Faith", type="Bool", value=1)
-        assert item["name"] == name and item["affixes"] == [faith]
+        assert item["name"] == name and item["affixes"] == ([] if ml == 10 else [faith])
         assert (metadata[name]["ml"], metadata[name]["revid"]) == (ml, revision)
         proof = source._rows(source.RECEIPTS)[name]
-        (entry,) = proof["occurrences"]
+        entry = next(o for o in proof["occurrences"] if o["printed"] == "Sacred")
+        entry_index = proof["occurrences"].index(entry)
+        assert [(o["position"], o["raw"]) for o in proof["occurrences"]] == ([(1, 0), (2, 1)] if ml == 10 else [(2, 1)])
         assert (entry["position"], entry["raw"], entry["printed"]) == (2, 1, "Sacred")
         assert source.resolve_raw(item, metadata)["affixes"] == [
             faith, dict(name="Sacred", type="Bool", value=1),
         ]
         for text in ("Sacred ", "Insightful Faith"):
             bad = deepcopy(proof)
-            bad["occurrences"][0]["printed"] = text
+            bad["occurrences"][entry_index]["printed"] = text
             with TestCase().assertRaisesRegex(ValueError, "source field"):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), metadata[name], bad)
         bad = deepcopy(proof)
-        bad["occurrences"][0]["tooltip"] = entry["tooltip"].replace("assists only wearers", "assists all wearers")
+        bad["occurrences"][entry_index]["tooltip"] = entry["tooltip"].replace("assists only wearers", "assists all wearers")
         with TestCase().assertRaisesRegex(ValueError, "qualifier"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), metadata[name], bad)
 
