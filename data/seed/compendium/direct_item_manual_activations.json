@@ -2059,6 +2059,120 @@
       "printed_ml": "32",
       "ml_category": "Minimum level 32 items",
       "description": "This page, filled with knowledge and power from other tomes across Eberron, gained so much power it somehow manifested into a Cloak. It now seeks purpose."
+    },
+    "Ring of Waterbreathing": {
+      "ml": 1,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_Waterbreathing",
+      "revision": 741890,
+      "lines": [
+        "Water Breathing — 1 Charges (Recharged/Day:1)",
+        "Starter"
+      ],
+      "tooltips": {
+        "0": "Water BreathingWater BreathingCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Waterbreathing&oldid=741890",
+      "prior_metadata_revision": 634273,
+      "prior_typed_affix_receipt": {
+        "affixes": [],
+        "revid": 634273
+      },
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "printed_item_type": "Jewelry / Ring",
+      "printed_slot": "Finger",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_location": "The Grotto, Sahuagin High Priestess's chest",
+      "printed_description": "This simple gold band is engraved with the image of waves.",
+      "printed_tips": "This item cannot be fed to sentient jewels.",
+      "rank_categories": [
+        "No minimum level items",
+        "Binds to character",
+        "Binds on acquire",
+        "Gold items",
+        "The Grotto loot",
+        "Water Breathing clicky items",
+        "Non-sentient food items",
+        "Starter items",
+        "Finger items"
+      ],
+      "category": "Water Breathing clicky items",
+      "caster_level": 5,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1
+    },
+    "Ring of the Ancestors": {
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_the_Ancestors",
+      "revision": 731231,
+      "lines": [
+        "Required Trait: Good (UMD: 0)",
+        "Raise Dead  — 1 Charges (Recharged/Day:1)",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": "Required Trait: Good (UMD: 0)",
+        "1": "Raise Dead Raise Dead Caster level: 9Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_the_Ancestors&oldid=731231",
+      "prior_metadata_revision": 634276,
+      "prior_typed_affix_receipt": {
+        "affixes": [],
+        "revid": 634276
+      },
+      "printed_ml": "11",
+      "ml_category": "Minimum level 11 items",
+      "printed_item_type": "Jewelry / Ring",
+      "printed_slot": "Finger",
+      "printed_binding": "Unbound",
+      "printed_location": "Slavers of the Shrieking Mines, Lord Ythrixid's chest",
+      "printed_description": "Wildman lore dictates that this ancient ring was created by an incredibly intelligent elder. They say it has the power to bring one back from the dead. Fearing it could be used by their quori slavers, he forged the ring such that only one pure of heart could utilize its power.",
+      "printed_tips": "The (UMD: 0) remark refers to the fact you cannot equip this ring at all if your alignment is not good, no matter how high your UMD is.",
+      "rank_categories": [
+        "Minimum level 11 items",
+        "Unbound",
+        "Silver items",
+        "Slavers of the Shrieking Mines loot",
+        "Raise Dead clicky items",
+        "Generic Reaper Bonus items",
+        "Reaper Ring Enchantment items",
+        "Finger items"
+      ],
+      "printed_conditional_reaper": [
+        "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+        "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+        "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+        "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+      ],
+      "categories": {
+        "0": null,
+        "1": "Raise Dead clicky items"
+      },
+      "caster_level": 9,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1
     }
   }
 }

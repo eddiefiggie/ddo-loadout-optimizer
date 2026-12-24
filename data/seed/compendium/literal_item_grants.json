@@ -10522,6 +10522,571 @@
           "printed_set": "Archivist"
         }
       ]
+    },
+    "Moldy Longbow": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "url": "/page/Item:Moldy_Longbow",
+      "revision": 743880,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Starter",
+          "tooltip": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "No minimum level weapons",
+            "Shipwreck Shore loot",
+            "Non-sentient food items",
+            "Starter items",
+            "Long Bows",
+            "Long Bows (no minimum level)"
+          ],
+          "prior_metadata_revision": 640773,
+          "printed_ml": "None",
+          "level_category_row": "116629\tMoldy Longbow\tweapons\tcatalog\t.27 catalog identity",
+          "printed_weapon_type": "Long Bow / Ranged weapons",
+          "printed_location": "Shipwreck Shore, Jeets Shimis",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_damage": "[1d8] - 1 Pierce",
+          "printed_critical": "20 / x3",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels.",
+            "This is one of the starting weapon selection choices from the Rogue, Jeets Shimis in the game's starting area, Shipwreck Shore."
+          ],
+          "duplicate_raw_positions": [
+            5799,
+            5800
+          ]
+        }
+      ]
+    },
+    "Jolly Roger Bomb": {
+      "ml": 5,
+      "slot": "Weapon",
+      "type": "Darts",
+      "url": "/page/Item:Jolly_Roger_Bomb",
+      "revision": 743117,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Special: Casts Slay Living at caster level 10.",
+          "tooltip": "Special: Casts Slay Living at caster level 10.",
+          "rank_categories": [
+            "Minimum level 5 weapons",
+            "Treasure of Crystal Cove reward items",
+            "Darts",
+            "Darts (level 5)",
+            "Euphonia's Barter Box items"
+          ],
+          "prior_metadata_revision": 716588,
+          "printed_location": "Treasure of Crystal Cove, Turn in 100  Silver Doubloon at Euphonia's Barter Box",
+          "printed_weapon_type": "Dart / Thrown weapons",
+          "printed_damage": "[1] + 0 Bludgeon",
+          "printed_critical": "20 / x1",
+          "printed_umd": "20",
+          "printed_binding": "Unbound",
+          "printed_description": "A glass flask filled with a dark gas. When it breaks on impact, nearby enemies are subjected to a Slay Living effect. (Slays any living enemy or deals 12 to 18 damage on a successful Fortitude save.\nD&D Dice: Slay a living enemy of deals 3d3+9 damage on a successful Fort save.)"
+        }
+      ]
+    },
+    "Greater Vial of Seafog": {
+      "ml": 5,
+      "slot": "Weapon",
+      "type": "Darts",
+      "url": "/page/Item:Greater_Vial_of_Seafog",
+      "revision": 742911,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Special: Casts Solid Fog at caster level 10.",
+          "tooltip": "Special: Casts Solid Fog at caster level 10.",
+          "rank_categories": [
+            "Minimum level 5 weapons",
+            "Treasure of Crystal Cove reward items",
+            "Darts",
+            "Darts (level 5)",
+            "Euphonia's Barter Box items"
+          ],
+          "prior_metadata_revision": 716582,
+          "printed_location": "Treasure of Crystal Cove, Turn in 25  Golden Doubloon at Euphonia's Barter Box",
+          "printed_weapon_type": "Dart / Thrown weapons",
+          "printed_damage": "[2d6] + 0 Bludgeon",
+          "printed_critical": "20 / x1",
+          "printed_umd": "20",
+          "printed_binding": "Unbound",
+          "printed_description": "A glass vial filled with water and thick mist. When it breaks on impact, a bank of Solid Fog is created on the enemy it struck."
+        }
+      ]
+    },
+    "Runed Ogre Femur": {
+      "ml": 12,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Runed_Ogre_Femur",
+      "revision": 744139,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Anti-Magic Runes",
+          "tooltip": "Anti-Magic RunesAnti-Magic Runes: The runes inscribed on this weapon activate on a critical hit and attempt to suppress the spell casting abilities of the target. The target must make a DC 20 Fortitude save or be unable to cast spells for 18 seconds.",
+          "rank_categories": [
+            "Minimum level 12 weapons",
+            "Flesh Maker's Laboratory loot",
+            "Anti-Magic Runes items",
+            "Purple augment slot items",
+            "Clubs",
+            "Clubs (level 12)"
+          ],
+          "prior_metadata_revision": 634407,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                5
+              ]
+            ],
+            "revid": 634407
+          },
+          "prior_category_enhancement_receipt": {
+            "item": "Runed Ogre Femur",
+            "path": "/page/Item:Runed_Ogre_Femur",
+            "category": "Clubs",
+            "category_revision": "671051",
+            "item_revision": "634407",
+            "ml": "12",
+            "line": "+5 Enhancement Bonus"
+          },
+          "prior_affix_carrier": "partial:category:0:0:09b32d1ae59703692cd5e609807d5b3d247b8f611bb4a242417825cb10a54f75",
+          "current_affix_carrier": "partial:category:0:0:e5b438cd6c29d61131a3f8f8dd7304a3da5eda0c9f355afa89bc9727c52dc25c",
+          "printed_first_enhancement": "+5 Enhancement Bonus+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls.",
+          "printed_location": "Flesh Maker's Laboratory, End chest",
+          "printed_weapon_type": "Club / Bludgeoning weapons",
+          "printed_damage": "1.40[1d8] + 5 Bludgeon, Magic",
+          "printed_critical": "20 / x2"
+        }
+      ]
+    },
+    "Savage Sword": {
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Bastard Swords",
+      "url": "/page/Item:Savage_Sword",
+      "revision": 744150,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Enfeebling",
+          "tooltip": "EnfeeblingEnfeebling: Critical hits by this weapon deal an extra 1d61 to 6 points of Strength damage.",
+          "rank_categories": [
+            "Minimum level 4 weapons",
+            "Redwillow's Ruins loot",
+            "Enfeebling items",
+            "Red augment slot items",
+            "Bastard Swords",
+            "Bastard Swords (level 4)"
+          ],
+          "prior_metadata_revision": 634465,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                2
+              ]
+            ],
+            "revid": 634465
+          },
+          "prior_category_enhancement_receipt": {
+            "item": "Savage Sword",
+            "path": "/page/Item:Savage_Sword",
+            "category": "Bastard Swords",
+            "category_revision": "670917",
+            "item_revision": "634465",
+            "ml": "4",
+            "line": "+2 Enhancement Bonus"
+          },
+          "prior_affix_carrier": "partial:category:0:0:f80539fc3accacffcfa2b439a95d41b3feca7eadc95f9563c86e1de6f60e5b37",
+          "current_affix_carrier": "partial:category:0:0:c0f070e6db7741ededbc5ef6350283e39b2a65cdea531a4d422c37404bb74f0d",
+          "printed_first_enhancement": "+2 Enhancement Bonus+2 Enhancement Bonus: +2 enhancement bonus to attack and damage rolls.",
+          "printed_location": "Redwillow's Ruins, Savage Tooth's Chest",
+          "printed_weapon_type": "Bastard Sword / Slashing weapons",
+          "printed_damage": "[1d10] + 2 Slash, Magic",
+          "printed_critical": "19-20 / x2"
+        }
+      ]
+    },
+    "+1 Starter Longbow": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "url": "/page/Item:%2B1_Starter_Longbow",
+      "revision": 741913,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 2,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Starter",
+          "tooltip": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "Minimum level 2 weapons",
+            "The Voyage reward items",
+            "Flaming items",
+            "Non-sentient food items",
+            "Starter items",
+            "Long Bows",
+            "Long Bows (level 2)"
+          ],
+          "prior_metadata_revision": 627674,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                1
+              ],
+              [
+                "Flaming",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 627674
+          },
+          "prior_passive_receipt": {
+            "name": "+1 Starter Longbow",
+            "url": "/page/Item:%2B1_Starter_Longbow",
+            "ml": 2,
+            "slot": "Weapon",
+            "type": "Long Bows",
+            "item_revision": 627674,
+            "lines": [
+              "+1 Enhancement Bonus",
+              "Flaming"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "category_revision": 671066
+          },
+          "prior_affix_carrier": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76",
+          "current_affix_carrier": "partial:category:item:passive:6ed6c8d0784f79ea210805f8faa6a77fafe3f7a30349ac33663cfd8abb16be54",
+          "printed_ml": "2",
+          "printed_weapon_type": "Long Bow / Ranged weapons",
+          "printed_location": "The Voyage, End reward",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_damage": "[1d8] + 1 Pierce, Magic",
+          "printed_critical": "20 / x3",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels."
+          ],
+          "duplicate_raw_positions": [
+            11,
+            12
+          ],
+          "printed_adjacent_tooltips": [
+            "+1 Enhancement Bonus+1 Enhancement Bonus: +1 enhancement bonus to attack and damage rolls.",
+            "FlamingFlaming: This weapon is sheathed in fire. A flaming weapon deals an extra 1d61 to 6 fire damage on a successful hit."
+          ],
+          "prior_category_enhancement_receipt": {
+            "item": "+1 Starter Longbow",
+            "path": "/page/Item:%2B1_Starter_Longbow",
+            "category": "Long Bows",
+            "category_revision": "671066",
+            "item_revision": "627674",
+            "ml": "2",
+            "line": "+1 Enhancement Bonus"
+          }
+        }
+      ]
+    },
+    "Ember Longbow": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "url": "/page/Item:Ember_Longbow",
+      "revision": 742407,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 2,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Starter",
+          "tooltip": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "No minimum level weapons",
+            "Fire Touch items",
+            "Non-sentient food items",
+            "Starter items",
+            "Long Bows",
+            "Long Bows (no minimum level)"
+          ],
+          "prior_metadata_revision": 679657,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Masterwork",
+                "Bool",
+                1
+              ],
+              [
+                "Fire Touch",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 679657
+          },
+          "prior_passive_receipt": {
+            "name": "Ember Longbow",
+            "url": "/page/Item:Ember_Longbow",
+            "ml": 1,
+            "slot": "Weapon",
+            "type": "Long Bows",
+            "item_revision": 679657,
+            "lines": [
+              "Masterwork",
+              "Fire Touch"
+            ],
+            "coordinates": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ]
+          },
+          "prior_affix_carrier": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae",
+          "current_affix_carrier": "partial:item:passive:402e3632fb63dcc429e55cbe7ba2f529e2f06c5007b1897644adfbc7ad73e5fc",
+          "printed_ml": "None",
+          "printed_weapon_type": "Long Bow / Ranged weapons",
+          "printed_location": "The Grotto",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_damage": "[1d8] + 0 Pierce",
+          "printed_critical": "20 / x3",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels.",
+            "All Barbarians, Bards, Fighters, Rangers, and Rogues get this automatically upon completing (or electing to skip) The Grotto."
+          ],
+          "duplicate_raw_positions": [
+            1767,
+            1768
+          ],
+          "printed_adjacent_tooltips": [
+            "MasterworkMasterwork: This weapon is more finely crafted than normal, providing a +1 enhancement bonus on attack rolls.",
+            "Fire TouchFire Touch: This weapon gives off a faint aura of warmth. A fire touch weapon deals an additional +1 fire damage on a successful hit."
+          ],
+          "level_category_row": "89381\tEmber Longbow\tweapons\tcatalog\t.27 catalog identity"
+        }
+      ]
+    },
+    "Ring of Waterbreathing": {
+      "ml": 1,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_Waterbreathing",
+      "revision": 741890,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_ring_clicky",
+          "printed": "Water Breathing — 1 Charges (Recharged/Day:1)",
+          "tooltip": "Water BreathingWater BreathingCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Waterbreathing&oldid=741890",
+          "prior_metadata_revision": 634273,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634273
+          },
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "The Grotto, Sahuagin High Priestess's chest",
+          "printed_description": "This simple gold band is engraved with the image of waves.",
+          "printed_tips": "This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Gold items",
+            "The Grotto loot",
+            "Water Breathing clicky items",
+            "Non-sentient food items",
+            "Starter items",
+            "Finger items"
+          ],
+          "category": "Water Breathing clicky items",
+          "caster_level": 5,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        },
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Starter",
+          "tooltip": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.",
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Waterbreathing&oldid=741890",
+          "prior_metadata_revision": 634273,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634273
+          },
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "The Grotto, Sahuagin High Priestess's chest",
+          "printed_description": "This simple gold band is engraved with the image of waves.",
+          "printed_tips": "This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Gold items",
+            "The Grotto loot",
+            "Water Breathing clicky items",
+            "Non-sentient food items",
+            "Starter items",
+            "Finger items"
+          ]
+        }
+      ]
+    },
+    "Ring of the Ancestors": {
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_the_Ancestors",
+      "revision": 731231,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_ancestor_trait",
+          "printed": "Required Trait: Good (UMD: 0)",
+          "tooltip": "Required Trait: Good (UMD: 0)",
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_the_Ancestors&oldid=731231",
+          "prior_metadata_revision": 634276,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634276
+          },
+          "printed_ml": "11",
+          "ml_category": "Minimum level 11 items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_binding": "Unbound",
+          "printed_location": "Slavers of the Shrieking Mines, Lord Ythrixid's chest",
+          "printed_description": "Wildman lore dictates that this ancient ring was created by an incredibly intelligent elder. They say it has the power to bring one back from the dead. Fearing it could be used by their quori slavers, he forged the ring such that only one pure of heart could utilize its power.",
+          "printed_tips": "The (UMD: 0) remark refers to the fact you cannot equip this ring at all if your alignment is not good, no matter how high your UMD is.",
+          "rank_categories": [
+            "Minimum level 11 items",
+            "Unbound",
+            "Silver items",
+            "Slavers of the Shrieking Mines loot",
+            "Raise Dead clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Ring Enchantment items",
+            "Finger items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "category": null
+        },
+        {
+          "table": "direct_item_manual_activations",
+          "position": 1,
+          "raw": 1,
+          "kind": "direct_exact_ring_clicky",
+          "printed": "Raise Dead  — 1 Charges (Recharged/Day:1)",
+          "tooltip": "Raise Dead Raise Dead Caster level: 9Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_the_Ancestors&oldid=731231",
+          "prior_metadata_revision": 634276,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634276
+          },
+          "printed_ml": "11",
+          "ml_category": "Minimum level 11 items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_binding": "Unbound",
+          "printed_location": "Slavers of the Shrieking Mines, Lord Ythrixid's chest",
+          "printed_description": "Wildman lore dictates that this ancient ring was created by an incredibly intelligent elder. They say it has the power to bring one back from the dead. Fearing it could be used by their quori slavers, he forged the ring such that only one pure of heart could utilize its power.",
+          "printed_tips": "The (UMD: 0) remark refers to the fact you cannot equip this ring at all if your alignment is not good, no matter how high your UMD is.",
+          "rank_categories": [
+            "Minimum level 11 items",
+            "Unbound",
+            "Silver items",
+            "Slavers of the Shrieking Mines loot",
+            "Raise Dead clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Ring Enchantment items",
+            "Finger items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "category": "Raise Dead clicky items",
+          "caster_level": 9,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        }
+      ]
     }
   }
 }

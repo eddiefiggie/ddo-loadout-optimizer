@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12242026.5 sources 14 additional fixed placements from exact revision-bound DDO Wiki fields, including Starter bow markers, ring requirements and manual activations, two throwable special effects, Anti-Magic Runes, and Enfeebling. All 9,232 gear variants in the generated catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,004 of 26,528 (98.02%), leaving 524 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12242026.4 sources 18 more fixed item effects from exact revision-bound DDO Wiki fields, including five explicitly reconciled current item identities. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,990 of 26,528 (97.97%), leaving 538 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12242026.3 sources 19 more fixed item effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,972 of 26,528 (97.90%), leaving 556 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -240,7 +242,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12242026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12242026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

@@ -2463,7 +2463,7 @@ def passive_item_carrier(item, receipt, row):
     if bow:
         revision = row["item_revision"]
         bow_labels = {
-            627674: ("Flaming",), 679657: ("Masterwork", "Fire Touch"),
+            741913: ("Flaming",), 742407: ("Masterwork", "Fire Touch"),
             629307: ("Screaming", "Construct Bane"),
             660423: ("Elasticity", "Corrosive Salt", "Fiery 4", "Animal Bane 4"),
             632248: ("Elasticity", "Concentrated Corrosive Salt", "Fiery 6", "Animal Bane 6"),

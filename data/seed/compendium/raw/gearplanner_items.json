@@ -96,32 +96,22 @@
         "armor_effect_source": "e3bedf9d36a3784183bdb4b17857b294d529d6fc72fba8ab9a50526fa070c315"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974",
-        "affix_carrier_source": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76"
+        "affix_carrier_source": "partial:category:item:passive:6ed6c8d0784f79ea210805f8faa6a77fafe3f7a30349ac33663cfd8abb16be54",
+        "literal_wiki_source": "c2b67463ccb8c8e98c11fceb21e85a53b61be580a218d20d7392ac98ee525a75"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974",
-        "affix_carrier_source": "partial:category:item:passive:acd60dffce351869809435fb55e885130688a3c7ce09c6a65302175200857f76"
+        "affix_carrier_source": "partial:category:item:passive:6ed6c8d0784f79ea210805f8faa6a77fafe3f7a30349ac33663cfd8abb16be54",
+        "literal_wiki_source": "c2b67463ccb8c8e98c11fceb21e85a53b61be580a218d20d7392ac98ee525a75"
     },
     {
         "affixes": [],
@@ -17524,32 +17514,22 @@
         "armor_effect_source": "87641d5a1887dd6614b310f36508eca1959b2cc7b387a0453dc9941220774c82"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04",
-        "affix_carrier_source": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae"
+        "affix_carrier_source": "partial:item:passive:402e3632fb63dcc429e55cbe7ba2f529e2f06c5007b1897644adfbc7ad73e5fc",
+        "literal_wiki_source": "f65de17d8e86e06c85b8319c11b9d3bec9a44152bfa3c829c4ebcff1eca206e9"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04",
-        "affix_carrier_source": "partial:item:passive:5d52a57b5f7079e56585807871208af10344ae2860860f660bed0502f6bc59ae"
+        "affix_carrier_source": "partial:item:passive:402e3632fb63dcc429e55cbe7ba2f529e2f06c5007b1897644adfbc7ad73e5fc",
+        "literal_wiki_source": "f65de17d8e86e06c85b8319c11b9d3bec9a44152bfa3c829c4ebcff1eca206e9"
     },
     {
         "affixes": [],
@@ -29772,17 +29752,12 @@
         "affix_carrier_source": "numeric:7d76951bf62cd0545196da1faac22ff788fffa42a8d311d301d784ca767d0c0e"
     },
     {
-        "affixes": [
-            {
-                "name": "Special: Casts Solid Fog at caster level 10.",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Greater Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a7e9a9738b88238b580c578bc6051721f916fc95a9a196a83630230840bb821b"
+        "url_source": "wiki_receipt_path:a7e9a9738b88238b580c578bc6051721f916fc95a9a196a83630230840bb821b",
+        "literal_wiki_source": "9f5fdedc5d224048818a5012c520810d630462ec4b88e9990ed0689706eb2f67"
     },
     {
         "affixes": [],
@@ -33360,17 +33335,12 @@
         "affix_carrier_source": "partial:category:item:passive:86fe1a6a539834141b2cdce2dde8bcc4471ae43476a5a787d8e0c2b0f6f47cab"
     },
     {
-        "affixes": [
-            {
-                "name": "Special: Casts Slay Living at caster level 10.",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jolly Roger Bomb",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3f699c075e0afae3d85418878714cfc680d199e5c65e57775682eeb8e8763a5e"
+        "url_source": "wiki_receipt_path:3f699c075e0afae3d85418878714cfc680d199e5c65e57775682eeb8e8763a5e",
+        "literal_wiki_source": "3ea35d04a41cf4d8f1ea882d7ed7a30c0dad28d9e74cf89ac352164a39cf3eb1"
     },
     {
         "affixes": [],
@@ -57561,30 +57531,20 @@
         "armor_effect_source": "1ff2f06283b401e2d80e9062b039bc092db4ccc01fe2ff07cea94d7ddc8e5228"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moldy Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
+        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7",
+        "literal_wiki_source": "5aa14785b7a03edd9754a2149b517edacb4d2c10739a3370f6ac5ce75a0ef661"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Moldy Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
+        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7",
+        "literal_wiki_source": "5aa14785b7a03edd9754a2149b517edacb4d2c10739a3370f6ac5ce75a0ef661"
     },
     {
         "affixes": [],
@@ -64959,22 +64919,12 @@
         "affix_carrier_source": "numeric:41f4485c262215548cd2b3460ba1cebd04d3788cc7e079e953b8fae3584267de"
     },
     {
-        "affixes": [
-            {
-                "name": "Water Breathing clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Waterbreathing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:afd2f92d97367146223837ed8c7c385fddf60632dcf4a848f14297227166bf25"
+        "url_source": "wiki_receipt_path:afd2f92d97367146223837ed8c7c385fddf60632dcf4a848f14297227166bf25",
+        "literal_wiki_source": "3d1e21d9ff0f6373de4c21396023d6190be0fdb9fbd257ebe97462ec7d9ba735"
     },
     {
         "affixes": [],
@@ -64996,22 +64946,13 @@
         "affix_carrier_source": "numeric:0d157de4f51ac0a71c102a38aa81d222271d4830223bef81f1247279bcc2e840"
     },
     {
-        "affixes": [
-            {
-                "name": "Required Trait: Good (UMD",
-                "value": "0"
-            },
-            {
-                "name": "Raise Dead clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Ancestors",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:72f621f7e1e627a24a55bbf3757171f6b2bf528e49e1cd823ef61ce97ad870df"
+        "url_source": "wiki_receipt_path:72f621f7e1e627a24a55bbf3757171f6b2bf528e49e1cd823ef61ce97ad870df",
+        "literal_wiki_source": "f53ba6a6b35afc9223e40dbd9eb04875f97d3cf00d5828e216ea0e49694ed168"
     },
     {
         "affixes": [],
@@ -66295,20 +66236,15 @@
         "literal_wiki_source": "17203ada88ae0fb3e20899bdeb640f33c473395d7cc85ae6f21d72357cd6104a"
     },
     {
-        "affixes": [
-            {
-                "name": "Anti-Magic Runes",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Runed Ogre Femur",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7063103a5722e7f5e10b39de1f1238ec5d11f1f88f37e7ade933e1fe306d2c88",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:category:0:0:09b32d1ae59703692cd5e609807d5b3d247b8f611bb4a242417825cb10a54f75"
+        "affix_carrier_source": "partial:category:0:0:e5b438cd6c29d61131a3f8f8dd7304a3da5eda0c9f355afa89bc9727c52dc25c",
+        "literal_wiki_source": "b0b2a7eccd1b63bfa02e47eeb983618eb35d2bbc38d6060d515a17b7e61266a1"
     },
     {
         "affixes": [],
@@ -66809,19 +66745,14 @@
         "literal_wiki_source": "98751ffd67b1bc0c23d294d20efcbe65c1c141cde59b8788b9305ea8f327bcf1"
     },
     {
-        "affixes": [
-            {
-                "name": "Enfeebling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Savage Sword",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:700d3574d2ead1acd7de29a5fc40da02971c2d465091e4791d56b3370697b2e5",
-        "affix_carrier_source": "partial:category:0:0:f80539fc3accacffcfa2b439a95d41b3feca7eadc95f9563c86e1de6f60e5b37"
+        "affix_carrier_source": "partial:category:0:0:c0f070e6db7741ededbc5ef6350283e39b2a65cdea531a4d422c37404bb74f0d",
+        "literal_wiki_source": "cdc56119717ef6f810f4e687176b9b60476bf6dcc55529567e1bcfc6a8711dde"
     },
     {
         "affixes": [],

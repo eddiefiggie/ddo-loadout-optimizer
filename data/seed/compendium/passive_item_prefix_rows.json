@@ -8640,7 +8640,7 @@
       "ml": 2,
       "slot": "Weapon",
       "type": "Long Bows",
-      "item_revision": 627674,
+      "item_revision": 741913,
       "lines": [
         "+1 Enhancement Bonus",
         "Flaming"
@@ -8660,7 +8660,7 @@
       "ml": 1,
       "slot": "Weapon",
       "type": "Long Bows",
-      "item_revision": 679657,
+      "item_revision": 742407,
       "lines": [
         "Masterwork",
         "Fire Touch"

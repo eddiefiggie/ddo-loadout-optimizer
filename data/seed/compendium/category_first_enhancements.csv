@@ -271,7 +271,7 @@ Rod of Heal Moderate Wounds,/page/Item:Rod_of_Heal_Moderate_Wounds,Clubs,671051,
 Rod of Heal Serious Wounds,/page/Item:Rod_of_Heal_Serious_Wounds,Clubs,671051,642884,5,+2 Enhancement Bonus
 Rod of Superior Healing,/page/Item:Rod_of_Superior_Healing,Clubs,671051,642548,17,+3 Enhancement Bonus
 Rod of Teleport,/page/Item:Rod_of_Teleport,Clubs,671051,714591,1,+1 Enhancement Bonus
-Runed Ogre Femur,/page/Item:Runed_Ogre_Femur,Clubs,671051,634407,12,+5 Enhancement Bonus
+Runed Ogre Femur,/page/Item:Runed_Ogre_Femur,Clubs,671051,744139,12,+5 Enhancement Bonus
 Scorpion Staff,/page/Item:Scorpion_Staff,Quarterstaffs,671052,634517,2,+2 Enhancement Bonus
 Shadowblade (level 10),/page/Item:Shadowblade_(level_10),Short Swords,706056,707117,10,+4 Enhancement Bonus
 Shadowblade (level 15),/page/Item:Shadowblade_(level_15),Short Swords,706056,707118,15,+6 Enhancement Bonus
@@ -302,7 +302,7 @@ Treason,/page/Item:Treason,Short Swords,706056,677097,14,+5 Enhancement Bonus
 Ultimatum,/page/Item:Ultimatum,Tower shields,326878,713836,26,+13 Enhancement Bonus
 Watcher's Blade,/page/Item:Watcher%27s_Blade,Long Swords,671061,663193,16,+5 Enhancement Bonus
 +1 Starter Handwraps,/page/Item:%2B1_Starter_Handwraps,Handwraps,670930,672410,2,+1 Enhancement Bonus
-+1 Starter Longbow,/page/Item:%2B1_Starter_Longbow,Long Bows,671066,627674,2,+1 Enhancement Bonus
++1 Starter Longbow,/page/Item:%2B1_Starter_Longbow,Long Bows,671066,741913,2,+1 Enhancement Bonus
 +1 Starter Scimitar,/page/Item:%2B1_Starter_Scimitar,Scimitars,671063,672713,2,+1 Enhancement Bonus
 "Antipode, Fist of the Horizon","/page/Item:Antipode,_Fist_of_the_Horizon",Handwraps,670930,672325,23,+7 Enhancement Bonus
 Bloody War Bow,/page/Item:Bloody_War_Bow,Long Bows,671066,628632,12,+5 Enhancement Bonus
@@ -461,7 +461,7 @@ Lynnabel's Bug Killer (level 5),/page/Item:Lynnabel%27s_Bug_Killer_(level_5),Thr
 Madness of the Demon Lords,/page/Item:Madness_of_the_Demon_Lords,Great Swords,671062,699487,11,+5 Enhancement Bonus
 Masthead,/page/Item:Masthead,Great Crossbows,670931,666207,7,+3 Enhancement Bonus
 Morningstar of the Heretic,/page/Item:Morningstar_of_the_Heretic,Morningstars,671055,633584,2,+2 Enhancement Bonus
-Savage Sword,/page/Item:Savage_Sword,Bastard Swords,670917,634465,4,+2 Enhancement Bonus
+Savage Sword,/page/Item:Savage_Sword,Bastard Swords,670917,744150,4,+2 Enhancement Bonus
 Savaran's Tooth,/page/Item:Savaran%27s_Tooth,Rapiers,670919,683741,10,+5 Enhancement Bonus
 "Savior, the Breaker of Chains","/page/Item:Savior,_the_Breaker_of_Chains",Light Hammers,670922,672578,28,+15 Enhancement Bonus
 Shrieking Star,/page/Item:Shrieking_Star,Morningstars,671055,634732,8,+4 Enhancement Bonus
