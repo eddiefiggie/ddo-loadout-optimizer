@@ -3421,13 +3421,15 @@ def test_horn_and_belt_activations_preserve_charge_scope():
         assert row["revision"] == revision and row["positions"] == [[0, 0]]
         assert row["tooltips"] == {row["prefix"][0]: tip}
         residual = [dict(name="Spell: Summon Raptor", type="Bool", value=1)] if revision == 720046 else []
-        assert raw[name]["affixes"] == residual
         meta = HM.load()["records"][name]
-        assert effects.restore(raw[name], row, meta) == [
+        from src.wiki_literal_grants import resolve_raw
+        owner = resolve_raw(raw[name], metadata={name: meta})
+        assert owner["affixes"] == residual
+        assert effects.restore(owner, row, meta) == [
             dict(name=spell + " clicky", type="Bool", value=1), *residual,
         ]
         with TestCase().assertRaises(ValueError):
-            effects.restore(raw[name], dict(row, tooltips={row["prefix"][0]: "Passive"}), meta)
+            effects.restore(owner, dict(row, tooltips={row["prefix"][0]: "Passive"}), meta)
     with TestCase().assertRaises(ValueError):
         effects.printed_grants("Spell: Summon Raptor")
 
