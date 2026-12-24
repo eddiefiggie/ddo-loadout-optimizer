@@ -137,7 +137,7 @@ ITEM_FIRST_GRANTS = {
     'Poison-Tipped Crossbow': ('Poison-Tipped_Crossbow', 4, 'Light Crossbows', 666311, '+3 Enhancement Bonus', 3),
     "Belashyrra's Cleansed Scepter": ('Belashyrra%27s_Cleansed_Scepter', 16, 'Light Hammers', 690948, '+5 Enhancement Bonus', 5),
     "The Butcher's Tongue": ('The_Butcher%27s_Tongue', 35, 'Light Maces', 714117, '+16 Enhancement Bonus', 16),
-    '+1 Starter Shortbow': ('%2B1_Starter_Shortbow', 2, 'Short Bows', 627679, '+1 Enhancement Bonus', 1),
+    '+1 Starter Shortbow': ('%2B1_Starter_Shortbow', 2, 'Short Bows', 741918, '+1 Enhancement Bonus', 1),
     'Scorpion Tail Shortbow': ('Scorpion_Tail_Shortbow', 4, 'Short Bows', 634518, '+2 Enhancement Bonus', 2),
     'Gnashtooth Sickle': ('Gnashtooth_Sickle', 2, 'Sickles', 672926, '+2 Enhancement Bonus', 2),
     'Shining Crescents': ('Shining_Crescents', 10, 'Sickles', 722377, '+5 Enhancement Bonus', 5),
@@ -1630,10 +1630,10 @@ _SERIES_WEAPON_LINES = {
     672553: ('Light Hammers', 25, 'Negative Energy Absorption +31%', 'Negative Resistance +44', 'Blazing 12', 'Coruscating 5'),
     672554: ('Light Hammers', 30, 'Negative Energy Absorption +35%', 'Negative Resistance +51', 'Blazing 14', 'Coruscating 6'),
     707103: ('Scimitars', 10, 'Flameblade', 'Fiery 3', 'Flaming Blast 3'),
-    707104: ('Scimitars', 15, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
-    707105: ('Scimitars', 20, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
-    707106: ('Scimitars', 25, 'Flameblade', 'Fiery 5', 'Flaming Blast 5'),
-    707107: ('Scimitars', 30, 'Flameblade', 'Fiery 9', 'Flaming Blast 9'),
+    742748: ('Scimitars', 15, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
+    742749: ('Scimitars', 20, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
+    742750: ('Scimitars', 25, 'Flameblade', 'Fiery 5', 'Flaming Blast 5'),
+    742751: ('Scimitars', 30, 'Flameblade', 'Fiery 9', 'Flaming Blast 9'),
     707096: ('Scimitars', 10, 'Thornblade', 'Acidic 3', 'Poison Blast 3'),
     707097: ('Scimitars', 15, 'Thornblade', 'Acidic 4', 'Poison Blast 4'),
     707098: ('Scimitars', 20, 'Thornblade', 'Acidic 4', 'Poison Blast 4'),
@@ -2321,7 +2321,7 @@ def passive_item_carrier(item, receipt, row):
         retained[f"{element} Intensity +{value}%"] = (element + " Intensity", "Enhancement", str(value))
         if element == "Acid":
             ranked["Eversight"] = ["Eversight", "Bool", 1]
-    if revision == 628265:
+    if revision == 741880:
         retained["Expeditious Retreat — 2 Charges"] = ("Expeditious Retreat clicky", "Bool", 1)
     berserker = {685187: ("Blood Rage", "Blood Rage", 22, 719036),
                  685337: ("Enhanced Bloodrage", "Bloodrage", 37, 719046)}.get(revision)
@@ -2572,7 +2572,7 @@ def passive_item_carrier(item, receipt, row):
                 output.append(armor)
                 raw_index = 1
             ranked[label] = ["Enhancement Bonus (Armor)", "Enhancement", enhancement]
-        elif revision == 628498:
+        elif revision == 741895:
             if (name != "Battleworn Shield" or row["url"] != "/page/Item:Battleworn_Shield" or row["ml"] != 1
                     or row.get("printed_ml") != "None" or row.get("shield_bonus") != 2
                     or row["lines"] != ["Masterwork"] or row["type"] != "Small shields"):
@@ -2829,7 +2829,7 @@ def passive_item_carrier(item, receipt, row):
                     or anchors[0]["copies"] != "1" or any(a["name"] == "Silver" for a in tail)):
                 raise ValueError(f"{name}: changed silver material occurrence")
             continue
-        if revision == 628265 and printed == 1:
+        if revision == 741880 and printed == 1:
             with SHARD.with_name("fixed_category_memberships.csv").open(newline="") as stream:
                 owners = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
             if (row["ml"] != 1 or row["name"] != "Anger's Step" or row["type"] != "Feet items"

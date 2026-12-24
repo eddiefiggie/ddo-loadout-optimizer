@@ -4186,6 +4186,784 @@
         "Starter items",
         "Finger items"
       ]
+    },
+    "Flame Blade (level 15)": {
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "url": "/page/Item:Flame_Blade_(level_15)",
+      "revision": 742748,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 4",
+        "Flaming Blast 4",
+        "Incineration",
+        "Blinding Embers"
+      ],
+      "tooltips": {
+        "4": "IncinerationIncineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with massive fire damage.",
+        "5": " Blinding Embers Blinding Embers: This weapon sheds tiny embers that can impair a creatures sight. If you roll a 20 when attacking and confirm the critical hit, the target will become blinded by a burst of fiery sparks."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "printed_location": "",
+      "printed_weapon_type": "Scimitar / Slashing weapons",
+      "printed_damage": "2[1d6] + 6 Fire",
+      "printed_critical": "18-20 / x2",
+      "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+      "printed_umd": "No UMD needed",
+      "printed_description": "A blazing beam of red hot fire that sprang forth from your hands with the casting of the Flame Blade spell. The flames respond to the willpower and intuition of the wielder. As the Flame Blade is not physical, monks may use it without becoming uncentered.",
+      "printed_tips": [
+        "Does not uncenter monks.",
+        "Immune to durability damage."
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flame_Blade_(level_15)&oldid=742748",
+      "rank_categories": [
+        "Minimum level 15 weapons",
+        "Binds to character",
+        "Binds on acquire",
+        "Destroyed on Leaving Adventure",
+        "Destroyed on Death",
+        "Destroyed after Logout",
+        "Fire items",
+        "Energy Weapons",
+        "Flameblade items",
+        "Fiery 4 items",
+        "Flaming Blast 4 items",
+        "Incineration items",
+        "Blinding Embers items",
+        "Weapons",
+        "Scimitars",
+        "Slashing weapons",
+        "One-handed weapons",
+        "Martial weapons",
+        "Light weapons",
+        "Scimitars (level 15)",
+        "Weapons with a WIS attack modifier",
+        "Weapons with a WIS damage modifier",
+        "Named items"
+      ],
+      "printed_adjacent_tooltips": [
+        "+6 Enhancement Bonus+6 Enhancement Bonus: +6 enhancement bonus to attack and damage rolls.",
+        "FlamebladeFlameblade: This blade is made of pure fire and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+        "Fiery 4Fiery 4: This effect causes the edges of this weapon to burn with enchanted flames, dealing 4d6 Fire damage on each hit.",
+        "Flaming Blast 4Flaming Blast 4: This weapon burns with deadly magical fire, dealing 4d64 to 24 Fire damage on a successful hit, and an additional 4d64 to 24 Fire damage on a critical hit."
+      ],
+      "prior_metadata_revision": 707104,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            6
+          ],
+          [
+            "Flameblade",
+            "Bool",
+            1
+          ],
+          [
+            "Fiery",
+            "Bool",
+            1
+          ],
+          [
+            "Flaming Blast",
+            "Bool",
+            1
+          ]
+        ],
+        "revid": 707104
+      },
+      "prior_passive_receipt": {
+        "name": "Flame Blade (level 15)",
+        "url": "/page/Item:Flame_Blade_(level_15)",
+        "ml": 15,
+        "type": "Scimitars",
+        "slot": "Weapon",
+        "item_revision": 707104,
+        "category_revision": 671063,
+        "lines": [
+          "+6 Enhancement Bonus",
+          "Flameblade",
+          "Fiery 4",
+          "Flaming Blast 4"
+        ],
+        "coordinates": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "prior_category_enhancement_receipt": {
+        "item": "Flame Blade (level 15)",
+        "path": "/page/Item:Flame_Blade_(level_15)",
+        "category": "Scimitars",
+        "category_revision": "671063",
+        "item_revision": "707104",
+        "ml": "15",
+        "line": "+6 Enhancement Bonus"
+      },
+      "prior_affix_carrier": "partial:category:item:passive:8275c4df3fbc65d4edac41950280d69507be29e4a6cd2ee5b59d79e2f5aaa045",
+      "current_affix_carrier": "partial:category:item:passive:023a540fc6f77e9233aa5606876042ae78bf4a654458a7e12328f94b685ac09f"
+    },
+    "Flame Blade (level 20)": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "url": "/page/Item:Flame_Blade_(level_20)",
+      "revision": 742749,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 4",
+        "Flaming Blast 4",
+        "Overwhelming Incineration",
+        "Blinding Embers"
+      ],
+      "tooltips": {
+        "4": "Overwhelming IncinerationOverwhelming Incineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with overwhelming fire damage.",
+        "5": " Blinding Embers Blinding Embers: This weapon sheds tiny embers that can impair a creatures sight. If you roll a 20 when attacking and confirm the critical hit, the target will become blinded by a burst of fiery sparks."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "printed_location": "",
+      "printed_weapon_type": "Scimitar / Slashing weapons",
+      "printed_damage": "3[1d6] + 8 Fire",
+      "printed_critical": "18-20 / x2",
+      "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+      "printed_umd": "No UMD needed",
+      "printed_description": "A blazing beam of red hot fire that sprang forth from your hands with the casting of the Flame Blade spell. The flames respond to the willpower and intuition of the wielder. As the Flame Blade is not physical, monks may use it without becoming uncentered.",
+      "printed_tips": [
+        "Does not uncenter monks.",
+        "Immune to durability damage."
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flame_Blade_(level_20)&oldid=742749",
+      "rank_categories": [
+        "Minimum level 20 weapons",
+        "Binds to character",
+        "Binds on acquire",
+        "Destroyed on Leaving Adventure",
+        "Destroyed on Death",
+        "Destroyed after Logout",
+        "Fire items",
+        "Energy Weapons",
+        "Flameblade items",
+        "Fiery 4 items",
+        "Flaming Blast 4 items",
+        "Overwhelming Incineration items",
+        "Blinding Embers items",
+        "Weapons",
+        "Scimitars",
+        "Slashing weapons",
+        "One-handed weapons",
+        "Martial weapons",
+        "Light weapons",
+        "Scimitars (level 20)",
+        "Weapons with a WIS attack modifier",
+        "Weapons with a WIS damage modifier",
+        "Named items"
+      ],
+      "printed_adjacent_tooltips": [
+        "+8 Enhancement Bonus+8 Enhancement Bonus: +8 enhancement bonus to attack and damage rolls.",
+        "FlamebladeFlameblade: This blade is made of pure fire and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+        "Fiery 4Fiery 4: This effect causes the edges of this weapon to burn with enchanted flames, dealing 4d6 Fire damage on each hit.",
+        "Flaming Blast 4Flaming Blast 4: This weapon burns with deadly magical fire, dealing 4d64 to 24 Fire damage on a successful hit, and an additional 4d64 to 24 Fire damage on a critical hit."
+      ],
+      "prior_metadata_revision": 707105,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            8
+          ],
+          [
+            "Flameblade",
+            "Bool",
+            1
+          ],
+          [
+            "Fiery",
+            "Bool",
+            1
+          ],
+          [
+            "Flaming Blast",
+            "Bool",
+            1
+          ]
+        ],
+        "revid": 707105
+      },
+      "prior_passive_receipt": {
+        "name": "Flame Blade (level 20)",
+        "url": "/page/Item:Flame_Blade_(level_20)",
+        "ml": 20,
+        "type": "Scimitars",
+        "slot": "Weapon",
+        "item_revision": 707105,
+        "category_revision": 671063,
+        "lines": [
+          "+8 Enhancement Bonus",
+          "Flameblade",
+          "Fiery 4",
+          "Flaming Blast 4"
+        ],
+        "coordinates": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "prior_category_enhancement_receipt": {
+        "item": "Flame Blade (level 20)",
+        "path": "/page/Item:Flame_Blade_(level_20)",
+        "category": "Scimitars",
+        "category_revision": "671063",
+        "item_revision": "707105",
+        "ml": "20",
+        "line": "+8 Enhancement Bonus"
+      },
+      "prior_affix_carrier": "partial:category:item:passive:3aa328dd631ccd8771bb21e9c654a94f1455c4225427cc04a2156486702b35c3",
+      "current_affix_carrier": "partial:category:item:passive:1d9f269aaa5904cccc9842f29c18f85687f64907ba581b34d0a9d0f5e201e106"
+    },
+    "Flame Blade (level 25)": {
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "url": "/page/Item:Flame_Blade_(level_25)",
+      "revision": 742750,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 5",
+        "Flaming Blast 5",
+        "Overwhelming Incineration",
+        "Blinding Embers"
+      ],
+      "tooltips": {
+        "4": "Overwhelming IncinerationOverwhelming Incineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with overwhelming fire damage.",
+        "5": " Blinding Embers Blinding Embers: This weapon sheds tiny embers that can impair a creatures sight. If you roll a 20 when attacking and confirm the critical hit, the target will become blinded by a burst of fiery sparks."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "printed_location": "",
+      "printed_weapon_type": "Scimitar / Slashing weapons",
+      "printed_damage": "4[1d6] + 10 Fire",
+      "printed_critical": "18-20 / x2",
+      "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+      "printed_umd": "No UMD needed",
+      "printed_description": "A blazing beam of red hot fire that sprang forth from your hands with the casting of the Flame Blade spell. The flames respond to the willpower and intuition of the wielder. As the Flame Blade is not physical, monks may use it without becoming uncentered.",
+      "printed_tips": [
+        "Does not uncenter monks.",
+        "Immune to durability damage."
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flame_Blade_(level_25)&oldid=742750",
+      "rank_categories": [
+        "Minimum level 25 weapons",
+        "Binds to character",
+        "Binds on acquire",
+        "Destroyed on Leaving Adventure",
+        "Destroyed on Death",
+        "Destroyed after Logout",
+        "Fire items",
+        "Energy Weapons",
+        "Flameblade items",
+        "Fiery 5 items",
+        "Flaming Blast 5 items",
+        "Overwhelming Incineration items",
+        "Blinding Embers items",
+        "Weapons",
+        "Scimitars",
+        "Slashing weapons",
+        "One-handed weapons",
+        "Martial weapons",
+        "Light weapons",
+        "Scimitars (level 25)",
+        "Weapons with a WIS attack modifier",
+        "Weapons with a WIS damage modifier",
+        "Named items"
+      ],
+      "printed_adjacent_tooltips": [
+        "+10 Enhancement Bonus+10 Enhancement Bonus: +10 enhancement bonus to attack and damage rolls.",
+        "FlamebladeFlameblade: This blade is made of pure fire and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+        "Fiery 5Fiery 5: This effect causes the edges of this weapon to burn with enchanted flames, dealing 5d6 Fire damage on each hit.",
+        "Flaming Blast 5Flaming Blast 5: This weapon burns with deadly magical fire, dealing 5d65 to 30 Fire damage on a successful hit, and an additional 5d65 to 30 Fire damage on a critical hit."
+      ],
+      "prior_metadata_revision": 707106,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            10
+          ],
+          [
+            "Flameblade",
+            "Bool",
+            1
+          ],
+          [
+            "Fiery",
+            "Bool",
+            1
+          ],
+          [
+            "Flaming Blast",
+            "Bool",
+            1
+          ]
+        ],
+        "revid": 707106
+      },
+      "prior_passive_receipt": {
+        "name": "Flame Blade (level 25)",
+        "url": "/page/Item:Flame_Blade_(level_25)",
+        "ml": 25,
+        "type": "Scimitars",
+        "slot": "Weapon",
+        "item_revision": 707106,
+        "category_revision": 671063,
+        "lines": [
+          "+10 Enhancement Bonus",
+          "Flameblade",
+          "Fiery 5",
+          "Flaming Blast 5"
+        ],
+        "coordinates": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "prior_category_enhancement_receipt": {
+        "item": "Flame Blade (level 25)",
+        "path": "/page/Item:Flame_Blade_(level_25)",
+        "category": "Scimitars",
+        "category_revision": "671063",
+        "item_revision": "707106",
+        "ml": "25",
+        "line": "+10 Enhancement Bonus"
+      },
+      "prior_affix_carrier": "partial:category:item:passive:ce8e5e613f4a63dfc6c47ae1e0836fa7668a77a761aef34a2950ba5ad012f8b4",
+      "current_affix_carrier": "partial:category:item:passive:a4623d6714ab1379aa565240b15aab08a1ead8785b62d06fda1438c432dc4f6a"
+    },
+    "Flame Blade (level 30)": {
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "url": "/page/Item:Flame_Blade_(level_30)",
+      "revision": 742751,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 9",
+        "Flaming Blast 9",
+        "Overwhelming Incineration",
+        "Legendary Blinding Embers"
+      ],
+      "tooltips": {
+        "4": "Overwhelming IncinerationOverwhelming Incineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with overwhelming fire damage.",
+        "5": "Legendary Blinding EmbersLegendary Blinding Embers: This weapon sheds tiny embers that can impair a creatures sight. If you roll a 20 when attacking and confirm the critical hit, the target will become blinded by a burst of fiery sparks."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "printed_location": "",
+      "printed_weapon_type": "Scimitar / Slashing weapons",
+      "printed_damage": "5[1d6+2] + 15 Fire",
+      "printed_critical": "18-20 / x2",
+      "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+      "printed_umd": "No UMD needed",
+      "printed_description": "A blazing beam of red hot fire that sprang forth from your hands with the casting of the Flame Blade spell. The flames respond to the willpower and intuition of the wielder. As the Flame Blade is not physical, monks may use it without becoming uncentered.",
+      "printed_tips": [
+        "Does not uncenter monks.",
+        "Immune to durability damage."
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flame_Blade_(level_30)&oldid=742751",
+      "rank_categories": [
+        "Minimum level 30 weapons",
+        "Binds to character",
+        "Binds on acquire",
+        "Destroyed on Leaving Adventure",
+        "Destroyed on Death",
+        "Destroyed after Logout",
+        "Fire items",
+        "Energy Weapons",
+        "Flameblade items",
+        "Fiery 9 items",
+        "Flaming Blast 9 items",
+        "Overwhelming Incineration items",
+        "Legendary Blinding Embers items",
+        "Weapons",
+        "Scimitars",
+        "Slashing weapons",
+        "One-handed weapons",
+        "Martial weapons",
+        "Light weapons",
+        "Scimitars (level 30)",
+        "Weapons with a WIS attack modifier",
+        "Weapons with a WIS damage modifier",
+        "Named items"
+      ],
+      "printed_adjacent_tooltips": [
+        "+15 Enhancement Bonus+15 Enhancement Bonus: +15 enhancement bonus to attack and damage rolls.",
+        "FlamebladeFlameblade: This blade is made of pure fire and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+        "Fiery 9Fiery 9: This effect causes the edges of this weapon to burn with enchanted flames, dealing 9d6 Fire damage on each hit.",
+        "Flaming Blast 9Flaming Blast 9: This weapon burns with deadly magical fire, dealing 9d69 to 54 Fire damage on a successful hit, and an additional 9d69 to 54 Fire damage on a critical hit."
+      ],
+      "prior_metadata_revision": 707107,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            15
+          ],
+          [
+            "Flameblade",
+            "Bool",
+            1
+          ],
+          [
+            "Fiery",
+            "Bool",
+            1
+          ],
+          [
+            "Flaming Blast",
+            "Bool",
+            1
+          ]
+        ],
+        "revid": 707107
+      },
+      "prior_passive_receipt": {
+        "name": "Flame Blade (level 30)",
+        "url": "/page/Item:Flame_Blade_(level_30)",
+        "ml": 30,
+        "type": "Scimitars",
+        "slot": "Weapon",
+        "item_revision": 707107,
+        "category_revision": 671063,
+        "lines": [
+          "+15 Enhancement Bonus",
+          "Flameblade",
+          "Fiery 9",
+          "Flaming Blast 9"
+        ],
+        "coordinates": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "prior_category_enhancement_receipt": {
+        "item": "Flame Blade (level 30)",
+        "path": "/page/Item:Flame_Blade_(level_30)",
+        "category": "Scimitars",
+        "category_revision": "671063",
+        "item_revision": "707107",
+        "ml": "30",
+        "line": "+15 Enhancement Bonus"
+      },
+      "prior_affix_carrier": "partial:category:item:passive:1371a51c88a7e53e995a9e631f74ab62839e25915520f3109a1b80bbbf660b00",
+      "current_affix_carrier": "partial:category:item:passive:b4ea6c6c79501166321fa0554f9e63e6a89c1e8a0e465b60bbc374928b1f9087"
+    },
+    "Apprentice's Robe": {
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Apprentice%27s_Robe",
+      "revision": 741897,
+      "lines": [
+        "Concentration +1",
+        "Lesser Arcane Augmentation I",
+        "Starter"
+      ],
+      "tooltips": {
+        "0": "Concentration +1Concentration +1: Passive: +1 Competence bonus to the Concentration skill.",
+        "2": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Apprentice%27s_Robe&oldid=741897",
+      "printed_ml": "None",
+      "printed_armor_type": "Clothing",
+      "printed_armor_bonus": "+0",
+      "printed_race_excluded": "Warforged",
+      "printed_location": "The Grotto, Sahuagin High Priestess's chest, Alchemists, Sorcerers, Warlocks, and Wizards",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_description": "This slightly tattered cloth robe is said to provide assistance to those studying the arcane.",
+      "printed_notes": "All new non-Veteran, non-Warforged Alchemists, Sorcerers, Wizards, or Warlocks get this automatically upon completing (or electing to skip) The Grotto.",
+      "printed_tips": "This item cannot be fed to sentient jewels.",
+      "rank_categories": [
+        "Binds to character",
+        "Binds on acquire",
+        "Cloth items",
+        "Concentration +1 items",
+        "Lesser Arcane Augmentation I items",
+        "Non-sentient food items",
+        "Starter items",
+        "The Grotto loot",
+        "No minimum level armor",
+        "Items",
+        "Cloth armor"
+      ],
+      "prior_metadata_revision": 708620,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Concentration",
+            "Competence",
+            1
+          ]
+        ],
+        "revid": 708620
+      },
+      "prior_url_source": "wiki_receipt_path:4b10991d299f897942ae5af90ad06421f9f29fafb9230723e74e312481901046",
+      "current_url_source": "wiki_receipt_path:4b10991d299f897942ae5af90ad06421f9f29fafb9230723e74e312481901046",
+      "held_augmentation_tooltip": "Lesser Arcane Augmentation I Arcane Augmentation I: This item increases your caster level when casting  first level sorcerer or wizard spells by one."
+    },
+    "+1 Starter Shortbow": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Short Bows",
+      "url": "/page/Item:%2B1_Starter_Shortbow",
+      "revision": 741918,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Starter"
+      ],
+      "tooltips": {
+        "1": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:%2B1_Starter_Shortbow&oldid=741918",
+      "printed_ml": "2",
+      "printed_weapon_type": "Short Bow / Ranged weapons",
+      "printed_damage": "[1d6] + 1 Pierce, Magic",
+      "printed_critical": "20 / x3",
+      "printed_umd": "No UMD needed",
+      "printed_location": "The Voyage, End reward",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_description": "A smaller wooden bow with a shorter firing distance.",
+      "printed_tips": "This item is also a Veteran Award Starter Item for Fighter, Barbarian, Paladin, Ranger, Rogue or Bard.",
+      "printed_non_sentient": "This item cannot be fed to sentient jewels.",
+      "rank_categories": [
+        "Non-sentient food items",
+        "Minimum level 2 weapons",
+        "Binds to character",
+        "Binds on acquire",
+        "Wood items",
+        "The Voyage reward items",
+        "Starter items",
+        "Weapons",
+        "Short Bows",
+        "Ranged weapons",
+        "Martial weapons",
+        "Short Bows (level 2)"
+      ],
+      "prior_metadata_revision": 627679,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            1
+          ]
+        ],
+        "revid": 627679
+      },
+      "prior_url_source": "wiki_receipt_path:cafe1fc9a01ee3acc502d7076ba5a621a05d77ad84254d81516347efb24c2786",
+      "current_url_source": "wiki_receipt_path:a90d325e714c1c57118bebd6a2019f81cc7cc5d022b360f113bc02b04c163fce",
+      "prior_affix_carrier": "partial:item:first:0f136658c02a7ef9c4084b9bae5ce68e29a29a0726d60266b703f0e26bc786ff",
+      "current_affix_carrier": "partial:item:first:c648b55522a761d8335c6ea0d06f00cde643dd2cbc534ec5428700dcd12987a6",
+      "prior_individual_url_receipt": {
+        "item_path": "/page/Item:%2B1_Starter_Shortbow",
+        "canonical_path": "/page/Item:%2B1_Starter_Shortbow",
+        "ml": "2",
+        "revision": "627679",
+        "metadata_revision": "627679",
+        "category": "Short Bows",
+        "slot": "Weapon"
+      },
+      "printed_first_enhancement": "+1 Enhancement Bonus+1 Enhancement Bonus: +1 enhancement bonus to attack and damage rolls."
+    },
+    "Battleworn Shield": {
+      "ml": 1,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "url": "/page/Item:Battleworn_Shield",
+      "revision": 741895,
+      "lines": [
+        "Masterwork",
+        "Starter"
+      ],
+      "tooltips": {
+        "1": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Battleworn_Shield&oldid=741895",
+      "printed_ml": "None",
+      "printed_shield_type": "Small Shield",
+      "printed_shield_bonus": "+2",
+      "printed_damage_reduction": "2",
+      "printed_damage": "[1d6] + 0 Bludgeon",
+      "printed_critical": "20 / x2",
+      "printed_location": "The Grotto, Sahuagin High Priestess's chest, Non-Warforged Clerics, Favored Souls, Fighters, and Paladins",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_description": "This light steel shield appears to be of exceptional quality despite years of use.",
+      "printed_tips": [
+        "This item cannot be fed to sentient jewels.",
+        "All new non-Veteran Clerics, Favored Souls, Fighters, and Paladins get this automatically upon completing (or electing to skip) The Grotto."
+      ],
+      "rank_categories": [
+        "No minimum level small shields",
+        "Binds to character",
+        "Binds on acquire",
+        "Steel items",
+        "The Grotto loot",
+        "Non-sentient food items",
+        "Starter items",
+        "Named shields",
+        "Small shields"
+      ],
+      "prior_metadata_revision": 628498,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Masterwork",
+            "Bool",
+            1
+          ]
+        ],
+        "revid": 628498
+      },
+      "prior_passive_receipt": {
+        "name": "Battleworn Shield",
+        "url": "/page/Item:Battleworn_Shield",
+        "ml": 1,
+        "slot": "Offhand",
+        "type": "Small shields",
+        "item_revision": 628498,
+        "shield_bonus": 2,
+        "printed_ml": "None",
+        "lines": [
+          "Masterwork"
+        ],
+        "coordinates": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "prior_affix_carrier": "partial:item:passive:3f068524d3c658e3d52f114828844f6134c49727e69637115ef7c6c5fed74b8b",
+      "current_affix_carrier": "partial:item:passive:61754de664d1b161e8ca745d3ff51d3c1000e525bda4a700c930ceb140869ae3",
+      "printed_adjacent_tooltips": [
+        "MasterworkMasterwork: This armor is more finely crafted than normal, reducing the Armom Check Penalty by 1."
+      ]
     }
   }
 }

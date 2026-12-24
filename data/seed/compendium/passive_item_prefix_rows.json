@@ -11698,7 +11698,7 @@
       "ml": 15,
       "type": "Scimitars",
       "slot": "Weapon",
-      "item_revision": 707104,
+      "item_revision": 742748,
       "category_revision": 671063,
       "lines": [
         "+6 Enhancement Bonus",
@@ -11730,7 +11730,7 @@
       "ml": 20,
       "type": "Scimitars",
       "slot": "Weapon",
-      "item_revision": 707105,
+      "item_revision": 742749,
       "category_revision": 671063,
       "lines": [
         "+8 Enhancement Bonus",
@@ -11762,7 +11762,7 @@
       "ml": 25,
       "type": "Scimitars",
       "slot": "Weapon",
-      "item_revision": 707106,
+      "item_revision": 742750,
       "category_revision": 671063,
       "lines": [
         "+10 Enhancement Bonus",
@@ -11794,7 +11794,7 @@
       "ml": 30,
       "type": "Scimitars",
       "slot": "Weapon",
-      "item_revision": 707107,
+      "item_revision": 742751,
       "category_revision": 671063,
       "lines": [
         "+15 Enhancement Bonus",
@@ -15429,7 +15429,7 @@
       "ml": 1,
       "type": "Feet items",
       "slot": "Boots",
-      "item_revision": 628265,
+      "item_revision": 741880,
       "lines": [
         "Expeditious Retreat — 2 Charges",
         "Anger's Wrath",
@@ -20161,7 +20161,7 @@
       "ml": 1,
       "slot": "Offhand",
       "type": "Small shields",
-      "item_revision": 628498,
+      "item_revision": 741895,
       "shield_bonus": 2,
       "printed_ml": "None",
       "lines": [
