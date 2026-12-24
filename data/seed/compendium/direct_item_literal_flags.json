@@ -2611,6 +2611,34 @@
       "source_revision_url": "https://ddowiki.com/index.php?title=Item:Coronach&oldid=682849",
       "category": "Coronach items",
       "required_trait": "Required Trait\tArtificer Rune Arm Use"
+    },
+    "Epic Ring of Spell Storing": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 630325,
+      "url": "/page/Item:Epic_Ring_of_Spell_Storing",
+      "lines": [
+        "Major Mnemonic Aid (CL:15, 3/day)"
+      ],
+      "tooltips": {
+        "0": "Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 3 (3/day) (CL:15, 3/day)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Ring_of_Spell_Storing&oldid=630325",
+      "source_notes": [
+        "This ring is capable of storing the magical energy necessary to cast spells. When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell."
+      ],
+      "rank_categories": [
+        "Minimum level 20 items",
+        "Mnemonic Aid items",
+        "Finger items"
+      ]
     }
   }
 }

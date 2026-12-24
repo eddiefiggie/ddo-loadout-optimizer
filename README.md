@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12242026.3 sources 19 more fixed item effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,972 of 26,528 (97.90%), leaving 556 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12242026.2 sources 311 more fixed item effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,953 of 26,528 (97.83%), leaving 575 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12242026.1 sources nine fixed activation effects from exact revision-bound DDO Wiki fields. All 9,232 gear variants in the public catalog are byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 25,642 of 26,528 (96.66%), leaving 886 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)

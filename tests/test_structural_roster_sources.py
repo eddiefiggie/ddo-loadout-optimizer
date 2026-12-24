@@ -6051,15 +6051,15 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
                        if o["kind"] in {"pinned_roman_lore", "direct_exact_activation_clicky", "dusk_ironweave_clicky", "lesser_heighten_clicky",
                                         "marshreed_camouflage_clicky", "ruby_meteor_swarm_clicky",
                                         "tragedy_crushing_despair_clicky"})
-    assert specific == {"pinned_roman_lore": 5, "direct_exact_activation_clicky": 23, "dusk_ironweave_clicky": 2, "lesser_heighten_clicky": 2,
+    assert specific == {"pinned_roman_lore": 4, "direct_exact_activation_clicky": 23, "dusk_ironweave_clicky": 2, "lesser_heighten_clicky": 2,
                         "marshreed_camouflage_clicky": 2, "ruby_meteor_swarm_clicky": 1,
                         "tragedy_crushing_despair_clicky": 2}
     classic = {name: [o for o in proof["occurrences"] if o["kind"] not in specific]
                for name, proof in prior.items()}
     classic = {name: occurrences for name, occurrences in classic.items() if occurrences}
-    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (161, 169)
-    assert len(classic) == 127
-    assert sum(len(occurrences) for occurrences in classic.values()) == 132
+    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (158, 166)
+    assert len(classic) == 125
+    assert sum(len(occurrences) for occurrences in classic.values()) == 130
     for name, rev, position, raw_position, label, table in (
         ("Epic Dusk Heart", 630010, 1, 1, "Dusk", "activated_prefix_rows"),
         ("Terror", 705514, 1, 0, "Fearsome", "armor_effect_prefixes"),
@@ -6090,7 +6090,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
             assert grant == source.literal_grant(o["printed"], o["kind"])
             assert restored["affixes"].count(grant) == 1
             types[grant["type"]] = types.get(grant["type"], 0) + 1
-    assert types == {"Bool": 96, "Insight": 5, "Quality": 8, "Exceptional": 1,
+    assert types == {"Bool": 94, "Insight": 5, "Quality": 8, "Exceptional": 1,
                      "-": 2, "Piercing": 6, "Chaotic": 1, "Evil": 5,
                      "Adamantine": 1, "Bludgeoning": 1, "Lawful": 6}
 
@@ -7008,6 +7008,8 @@ def test_exact_misc_named_flags_retain_printed_fields_and_qualifiers():
          "Power Drain", "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul).", "You can remove the Power Drain penalty with a Sustaining Symbiont."),
         (4499, "Legendary Grip of the Marilith", 707235, 2, 0,
          "Improved Metamagic: Heighten", "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast.", None),
+        (2194, 'Epic Ring of Spell Storing', 630325, 0, 0,
+         'Major Mnemonic Aid (CL:15, 3/day)', 'Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 3 (3/day) (CL:15, 3/day)', "This ring is capable of storing the magical energy necessary to cast spells. When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell."),
         (4929, "Legendary Ring of Spell Storing", 704131, 0, 0,
          "Major Mnemonic Aid (CL:15, 5/day)", "Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 5 (5/day)", "When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell."),
         (3007, "Greatclub of the Scrag", 713466, 3, 0,
@@ -7382,9 +7384,18 @@ def test_signet_and_shroud_roman_lore_preserve_original_order_and_scope():
         assert source.restore(item, meta)["affixes"] == expected
         for o in proof["occurrences"]:
             bad = deepcopy(proof)
-            next(x for x in bad["occurrences"] if x["raw"] == o["raw"])["member"]["category"] += " "
-            with TestCase().assertRaisesRegex(ValueError, "Roman Lore"):
-                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+            selected = next(x for x in bad["occurrences"] if x["raw"] == o["raw"])
+            if o["kind"] == "pinned_roman_lore":
+                selected["member"]["category"] += " "
+                with TestCase().assertRaisesRegex(ValueError, "Roman Lore"):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+            else:
+                assert name == "Signet of the Shining Sun" and o["kind"] == "direct_passive"
+                for field in ("tooltip", "rank_categories", "position", "raw"):
+                    altered = deepcopy(proof)
+                    altered["occurrences"][1][field] = "changed"
+                    with TestCase().assertRaises(ValueError):
+                        source.restore(dict(item, literal_wiki_source=source.digest(altered)), meta, altered)
 
 
 def test_tattered_gloves_and_lindal_direct_fields_keep_literal_type_and_rank():
@@ -9116,6 +9127,21 @@ def test_exact_bewildering_smoke():
         (5715, 'Maul of Might', 633452, [{'name': 'Force', 'type': 'Bool', 'value': 1}]),
         (5033, 'Legendary Shard of Vollun', 632846, [{'name': 'Radiance Guard', 'type': 'Bool', 'value': 1}]),
         (3265, "Hyrsam's Fiddle", 631504, [{'name': 'Inspiration of the Inferno', 'type': 'Bool', 'value': 1}]),
+        (7487, 'Symbol of the Shining Sun', 635197, [{'name': "Amaunator's Blessing", 'type': 'Bool', 'value': 1}]),
+        (6364, 'Purifying Quiver', 634069, [{'name': 'Burning Ammunition - 1d2', 'type': 'Bool', 'value': 1}]),
+        (6387, 'Quivering Quiver', 634101, [{'name': 'Arrow Spitting', 'type': 'Bool', 'value': 1}]),
+        (3918, 'Legendary Crocodile Maw', 672375, [{'name': 'Lifedrinker', 'type': 'Bool', 'value': 1}]),
+        (560, 'Boots of the Woodsman', 628684, [{'name': "Woodsman's Guile", 'type': 'Bool', 'value': 1}]),
+        (394, 'Battleworn Shield of Cyre', 628499, [{'name': 'Darkwood', 'type': 'Bool', 'value': 1}]),
+        (1468, 'Docent of Blood', 684569, [{'name': 'Blood', 'type': 'Bool', 'value': 1}]),
+        (1501, "Doctor Lifestone's Hunting Horn", 720046, [{'name': 'Spell: Summon Raptor', 'type': 'Bool', 'value': 1}]),
+        (1595, 'Drow Quarterstaff of the Weapon Master', 693656, [{'name': 'Maiming', 'type': 'Bool', 'value': 1}]),
+        (1763, 'Elyd Charm', 629763, [{'name': 'Melody: Imperial Resonance', 'type': 'Bool', 'value': 1}]),
+        (5201, 'Legendary Stonework Beam', 679865, [{'name': 'Percussive Maintenance', 'type': 'Bool', 'value': 1}]),
+        (5212, 'Legendary Stygian Wrath', 632998, [{'name': 'Sinister Chill', 'type': 'Bool', 'value': 1}]),
+        (5651, "Malchor's Undersun Goggles", 633394, [{'name': 'Undersun', 'type': 'Bool', 'value': 1}]),
+        (6095, 'Omniscience', 633814, [{'name': 'Resistance +2 (Reflex)', 'type': 'Bool', 'value': 1}]),
+        (7612, 'The Cleaving Claw', 678377, [{'name': 'Murderous Edge', 'type': 'Bool', 'value': 1}]),
         (2481, 'Faedark Faerielights', 686467, [{'name': 'Illusory Death', 'value': '3'}, {'name': 'Wizardry', 'type': 'Quality', 'value': '67'}]),
         (5276, "Legendary Tailara's Wraps", 683276, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}]),
         (5173, 'Legendary Spectre Deflector (level 32)', 722690, [{'name': 'Protection from Evil', 'type': 'Deflection', 'value': '6'}]),
@@ -9128,7 +9154,7 @@ def test_exact_bewildering_smoke():
         assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
         assert source.restore(item, meta)["affixes"] == grants
         for i, o in enumerate(proof["occurrences"]):
-            for field in ("tooltip", "position", "raw") + (("rank_category",) if "rank_category" in o else ()) + (("rank_categories",) if "rank_categories" in o else ()) + (("description", "qualifier", "host_categories") if name == "Rose Colored Goggles" else ()):
+            for field in ("tooltip", "position", "raw") + (("rank_category",) if "rank_category" in o else ()) + (("rank_categories",) if "rank_categories" in o else ()) + (("description", "qualifier", "host_categories") if name == "Rose Colored Goggles" else ()) + (tuple(k for k in ("printed_ml", "item_type", "description", "note") if k in o) if name in ("Purifying Quiver", "Quivering Quiver") else ()) + (("printed_ml", "material", "shield_type") if name == "Battleworn Shield of Cyre" else ()) + (tuple(k for k in ("race_requirement", "activation_tooltip", "note") if k in o) if name in ("Docent of Blood", "Doctor Lifestone's Hunting Horn") else ()) + (("separate_roll",) if name == "Drow Quarterstaff of the Weapon Master" else ()):
                 bad = deepcopy(proof)
                 bad["occurrences"][i][field] = "changed"
                 with TestCase().assertRaises(ValueError):
@@ -9238,3 +9264,48 @@ def test_exact_breeze_quarantine():
             bad["occurrences"][0][field] = "changed"
             with TestCase().assertRaisesRegex(ValueError, "changed exact proc presence"):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_shadow_lord_arcana_preserves_negation_and_trap_soul_order():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    name = "The Shadow Lord's Arcana"
+    item = raw[7767]
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert item["name"] == name and item["affixes"] == []
+    assert proof["revision"] == meta["revid"] == 714344
+    assert proof["occurrences"][0] == dict(raw=0, table="passive_item_prefix_rows", position=2, printed="Legendary Negation", kind="presence")
+    assert (proof["occurrences"][1]["position"], proof["occurrences"][1]["raw"]) == (5, 1)
+    assert source.restore(item, meta)["affixes"] == [dict(name="Legendary Negation", type="Bool", value=1), dict(name="Graz'zt's Magic: Trap the Soul", type="Bool", value=1)]
+    for field in ("printed", "tooltip", "printed_choices"):
+        bad = deepcopy(proof)
+        value = bad["occurrences"][1][field]
+        bad["occurrences"][1][field] = value + (["changed"] if isinstance(value, list) else " changed")
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_echo_orcus_nightmares_preserves_independent_negation_order():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[1709]
+    name = "Echo of the Wand of Orcus"
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert item["name"] == name and item["affixes"] == []
+    assert proof["revision"] == meta["revid"] == 714124
+    assert proof["occurrences"][0] == dict(raw=0, table="passive_item_prefix_rows", position=2,
+                                           printed="Legendary Negation", kind="presence")
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Legendary Negation", type="Bool", value=1),
+        dict(name="Orcus' Magic: Nightmares", type="Bool", value=1),
+    ]
+    for idx, field in ((0, "printed"), (1, "tooltip"), (1, "rank_categories"), (1, "position"), (1, "raw")):
+        bad = deepcopy(proof)
+        bad["occurrences"][idx][field] = "changed"
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
