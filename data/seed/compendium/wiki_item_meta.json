@@ -165,7 +165,7 @@
    "quests": [
     "The Voyage"
    ],
-   "revid": 627679
+   "revid": 741918
   },
   "+1 Starter Shortsword": {
    "ml": 2,
@@ -1353,7 +1353,7 @@
    "quests": [
     "Sacrifices"
    ],
-   "revid": 628265
+   "revid": 741880
   },
   "Animated Rope": {
    "ml": 17,
@@ -1443,7 +1443,7 @@
    "quests": [
     "The Grotto"
    ],
-   "revid": 708620
+   "revid": 741897
   },
   "Aquatic Bracers (level 12)": {
    "ml": 12,
@@ -3503,7 +3503,7 @@
    "quests": [
     "The Grotto"
    ],
-   "revid": 628498,
+   "revid": 741895,
    "ml": 1
   },
   "Battleworn Shield of Cyre": {
@@ -22799,28 +22799,28 @@
    "ml": 15,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707104,
+   "revid": 742748,
    "quests": []
   },
   "Flame Blade (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707105,
+   "revid": 742749,
    "quests": []
   },
   "Flame Blade (level 25)": {
    "ml": 25,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707106,
+   "revid": 742750,
    "quests": []
   },
   "Flame Blade (level 30)": {
    "ml": 30,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707107,
+   "revid": 742751,
    "quests": []
   },
   "Flame Blade (level 5)": {
@@ -72260,10 +72260,10 @@
   "Flame Blade (level 1)": 707101,
   "Flame Blade (level 5)": 707102,
   "Flame Blade (level 10)": 707103,
-  "Flame Blade (level 15)": 707104,
-  "Flame Blade (level 20)": 707105,
-  "Flame Blade (level 25)": 707106,
-  "Flame Blade (level 30)": 707107,
+  "Flame Blade (level 15)": 742748,
+  "Flame Blade (level 20)": 742749,
+  "Flame Blade (level 25)": 742750,
+  "Flame Blade (level 30)": 742751,
   "Mindcleaver (level 1)": 707108,
   "Mindcleaver (level 5)": 707109,
   "Mindcleaver (level 10)": 707110,

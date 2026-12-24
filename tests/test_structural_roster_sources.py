@@ -8353,7 +8353,7 @@ def test_brooch_waterbreathing_exact_no_minimum_and_ring_revision_reconciled():
     assert source.restore(ring, metadata[ring["name"]])["affixes"] == [dict(name="Water Breathing clicky", type="Bool", value=1), dict(name="Starter", type="Bool", value=1)]
 
 
-def test_giyar_expeditious_retreat_exact_and_angers_step_held():
+def test_giyar_expeditious_retreat_exact_and_angers_step_reconciled():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -8369,8 +8369,9 @@ def test_giyar_expeditious_retreat_exact_and_angers_step_held():
         with TestCase().assertRaisesRegex(ValueError, "changed exact Giyar Expeditious Retreat activation"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
     angers = raw[152]
-    assert angers["name"] == "Anger's Step" and metadata[angers["name"]]["revid"] == 628265
-    assert angers["affixes"] == [dict(name="Expeditious Retreat clicky", type="Bool", value=1)]
+    assert angers["name"] == "Anger's Step" and metadata[angers["name"]]["revid"] == 741880
+    assert angers["affixes"] == []
+    assert source.restore(angers, metadata[angers["name"]])["affixes"] == [dict(name="Expeditious Retreat clicky", type="Bool", value=1)]
 
 
 def test_expeditious_boots_and_onyx_exact_independent_activation():
@@ -9592,5 +9593,93 @@ def test_exact_ring_family_current_revision():
                 bad["occurrences"][i][field] = "changed"
                 with TestCase().assertRaises(ValueError):
                     source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=prior))
+
+
+def test_exact_flame_blade_current_revisions():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, prior, effect, embers in (
+        (2607, "Flame Blade (level 15)", 742748, 707104, "Incineration", "Blinding Embers"),
+        (2608, "Flame Blade (level 20)", 742749, 707105, "Overwhelming Incineration", "Blinding Embers"),
+        (2609, "Flame Blade (level 25)", 742750, 707106, "Overwhelming Incineration", "Blinding Embers"),
+        (2610, "Flame Blade (level 30)", 742751, 707107, "Overwhelming Incineration", "Legendary Blinding Embers"),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name=effect, type="Bool", value=1),
+            dict(name=embers, type="Bool", value=1)]
+        for i, occurrence in enumerate(proof["occurrences"]):
+            for field in ("tooltip", "position", "raw", "printed_binding", "printed_location",
+                          "printed_adjacent_tooltips", "rank_categories", "prior_typed_affix_receipt",
+                          "prior_passive_receipt", "current_affix_carrier"):
+                bad = deepcopy(proof)
+                bad["occurrences"][i][field] = "changed"
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=prior))
+
+
+def test_exact_apprentice_robe_and_starter_shortbow_current_revisions():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    held = dict(name="Lesser Arcane Augmentation", type="Untyped", value="1")
+    for idx, name, rev, prior, residual, grants in (
+        (162, "Apprentice's Robe", 741897, 708620, [held], [
+            dict(name="Concentration", type="Competence", value="1"), held,
+            dict(name="Starter", type="Bool", value=1)]),
+        (17, "+1 Starter Shortbow", 741918, 627679, [], [
+            dict(name="Starter", type="Bool", value=1)]),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == residual
+        assert source.restore(item, meta)["affixes"] == grants
+        for i, occurrence in enumerate(proof["occurrences"]):
+            for field in ("tooltip", "position", "raw", "printed_binding", "printed_location",
+                          "rank_categories", "held_augmentation_tooltip", "prior_typed_affix_receipt",
+                          "current_url_source", "current_affix_carrier", "printed_first_enhancement"):
+                if field not in occurrence:
+                    continue
+                bad = deepcopy(proof)
+                bad["occurrences"][i][field] = "changed"
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=prior))
+
+
+def test_exact_battleworn_shield_and_angers_step_current_revisions():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, prior, label in (
+        (393, "Battleworn Shield", 741895, 628498, "Starter"),
+        (152, "Anger's Step", 741880, 628265, "Expeditious Retreat clicky"),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=label, type="Bool", value=1)]
+        for field in ("tooltip", "position", "raw", "printed_location", "printed_tips",
+                      "printed_adjacent_tooltips", "rank_categories", "prior_typed_affix_receipt",
+                      "current_affix_carrier", "caster_level", "charges", "uses_per_day",
+                      "printed_recharge_per_day", "printed_shield_bonus"):
+            if field not in proof["occurrences"][0]:
+                continue
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
         with TestCase().assertRaises(ValueError):
             source.restore(item, dict(meta, revid=prior))

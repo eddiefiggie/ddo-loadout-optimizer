@@ -150,18 +150,13 @@
         "armor_effect_source": "1565d425b8d5081451a99fdad83d55a7b9f1f2e4f6da00a1cf9067d2fd17c4ef"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "+1 Starter Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:cafe1fc9a01ee3acc502d7076ba5a621a05d77ad84254d81516347efb24c2786",
-        "affix_carrier_source": "partial:item:first:0f136658c02a7ef9c4084b9bae5ce68e29a29a0726d60266b703f0e26bc786ff"
+        "url_source": "wiki_receipt_path:a90d325e714c1c57118bebd6a2019f81cc7cc5d022b360f113bc02b04c163fce",
+        "affix_carrier_source": "partial:item:first:c648b55522a761d8335c6ea0d06f00cde643dd2cbc534ec5428700dcd12987a6",
+        "literal_wiki_source": "cc26640e090326073daf74330d027895df1552ecf63542e68225f351c3253724"
     },
     {
         "affixes": [],
@@ -1457,18 +1452,13 @@
         "affix_carrier_source": "numeric:11a8ec9a158c2106b411a5cff4e665ade420d961e1b8bf092b110e0e7fc49ff9"
     },
     {
-        "affixes": [
-            {
-                "name": "Expeditious Retreat clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Anger's Step",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:8db7f89ed060e0ea91570e28726b0079dded0947f3c1d61e1b1dcba85519c303"
+        "affix_carrier_source": "partial:item:passive:6d81bad20f9675b62500d4bda19de50b366ac9da5029dbe7afe34f647b9e8160",
+        "literal_wiki_source": "440fea3cc09dbe36eafd9e87fdf878cf4d664c8a74b85d0b68caa1edf9575d94"
     },
     {
         "affixes": [],
@@ -1563,25 +1553,16 @@
     {
         "affixes": [
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "1"
-            },
-            {
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4b10991d299f897942ae5af90ad06421f9f29fafb9230723e74e312481901046"
+        "url_source": "wiki_receipt_path:4b10991d299f897942ae5af90ad06421f9f29fafb9230723e74e312481901046",
+        "literal_wiki_source": "ed233119fffbe6ee6aa188fc3675702b524791109ef079b7cfece8a58f1f74f7"
     },
     {
         "affixes": [],
@@ -3937,18 +3918,13 @@
         "affix_carrier_source": "numeric:27ee6653804f5357e962e943045ea82e7342ee2608e51e990fdd79d7f39c25bc"
     },
     {
-        "affixes": [
-            {
-                "name": "Starter",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Battleworn Shield",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e8a115ccc7cef540365849ec2e5adcf9f187c4b0b9f95807ffc17c0b84eb6dac",
-        "affix_carrier_source": "partial:item:passive:3f068524d3c658e3d52f114828844f6134c49727e69637115ef7c6c5fed74b8b"
+        "affix_carrier_source": "partial:item:passive:61754de664d1b161e8ca745d3ff51d3c1000e525bda4a700c930ceb140869ae3",
+        "literal_wiki_source": "45a378923a662a83a35cd148050da768203d0f5d77be9712c2b2e29b62cd8f6b"
     },
     {
         "affixes": [],
@@ -25602,76 +25578,36 @@
         "affix_carrier_source": "partial:category:item:passive:55dc96375743c9e409bc5a608a24abed1bddbc5fe5f78490ee6e8e56b2a7ebcb"
     },
     {
-        "affixes": [
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flame Blade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c11bb40da27227cc1304e60111ea673d0707014d57da7b92f2f89ef5c4c36581",
-        "affix_carrier_source": "partial:category:item:passive:8275c4df3fbc65d4edac41950280d69507be29e4a6cd2ee5b59d79e2f5aaa045"
+        "affix_carrier_source": "partial:category:item:passive:023a540fc6f77e9233aa5606876042ae78bf4a654458a7e12328f94b685ac09f",
+        "literal_wiki_source": "0a2a324dfdccb3b4ad57bff064e19c7faceba173fdccd05ee1eb05e38bf36c51"
     },
     {
-        "affixes": [
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flame Blade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c91364b7fa05721b4f694a077c421a4c68619373c6ec6906b466f36638e45b3",
-        "affix_carrier_source": "partial:category:item:passive:3aa328dd631ccd8771bb21e9c654a94f1455c4225427cc04a2156486702b35c3"
+        "affix_carrier_source": "partial:category:item:passive:1d9f269aaa5904cccc9842f29c18f85687f64907ba581b34d0a9d0f5e201e106",
+        "literal_wiki_source": "56fa7c6894bd65693f6ec78b0e5ac23aa021f052a855b826eb7e56ff44c2dff2"
     },
     {
-        "affixes": [
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flame Blade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b35f7a274bedf71d8570093fc538cce427555e60574bb9f4520fd1be7144912",
-        "affix_carrier_source": "partial:category:item:passive:ce8e5e613f4a63dfc6c47ae1e0836fa7668a77a761aef34a2950ba5ad012f8b4"
+        "affix_carrier_source": "partial:category:item:passive:a4623d6714ab1379aa565240b15aab08a1ead8785b62d06fda1438c432dc4f6a",
+        "literal_wiki_source": "95f980b966ff0d60b91411b3ca1b5416177d0b82ccfb07466113c9e99843fdbf"
     },
     {
-        "affixes": [
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flame Blade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fafede536583a0aa6d9c37106efb6a3ec57525f7fd1429daa0593112cfbc6948",
-        "affix_carrier_source": "partial:category:item:passive:1371a51c88a7e53e995a9e631f74ab62839e25915520f3109a1b80bbbf660b00"
+        "affix_carrier_source": "partial:category:item:passive:b4ea6c6c79501166321fa0554f9e63e6a89c1e8a0e465b60bbc374928b1f9087",
+        "literal_wiki_source": "2949f272d9cb34eb1111d2b372151c2fd1be33b027ac4ff526c3a4f835f36961"
     },
     {
         "affixes": [],

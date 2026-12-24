@@ -2173,6 +2173,93 @@
       "charges": 1,
       "uses_per_day": 1,
       "printed_recharge_per_day": 1
+    },
+    "Anger's Step": {
+      "ml": 1,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Anger%27s_Step",
+      "revision": 741880,
+      "lines": [
+        "Expeditious Retreat — 2 Charges",
+        "Anger's Wrath",
+        "Jump +3"
+      ],
+      "tooltips": {
+        "0": "Expeditious RetreatExpeditious RetreatCaster level: 1Charges: 2 (2/day) — 2 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Anger%27s_Step&oldid=741880",
+      "printed_ml": "None",
+      "printed_item_type": "Clothing / Boots",
+      "printed_slot": "Feet",
+      "printed_location": "Sacrifices, End reward",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_description": "This pair of boots is said to give speed to hearty warriors when they are called upon.",
+      "printed_tips": [
+        "This item cannot be fed to sentient jewels.",
+        "Very useful at early levels, even if not taken as a set, because of its Expeditious Retreat ability.",
+        "Also available as part of Veteran I and Veteran II starter equipment sets for Barbarians."
+      ],
+      "rank_categories": [
+        "No minimum level items",
+        "Binds to character",
+        "Binds on acquire",
+        "Leather items",
+        "Sacrifices reward items",
+        "Expeditious Retreat clicky items",
+        "Anger's Wrath set items",
+        "Jump +3 items",
+        "Non-sentient food items",
+        "Feet items"
+      ],
+      "prior_metadata_revision": 628265,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Jump",
+            "Competence",
+            3
+          ]
+        ],
+        "revid": 628265
+      },
+      "prior_passive_receipt": {
+        "name": "Anger's Step",
+        "url": "/page/Item:Anger%27s_Step",
+        "ml": 1,
+        "type": "Feet items",
+        "slot": "Boots",
+        "item_revision": 628265,
+        "lines": [
+          "Expeditious Retreat — 2 Charges",
+          "Anger's Wrath",
+          "Jump +3"
+        ],
+        "coordinates": [
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      },
+      "prior_affix_carrier": "partial:item:passive:8db7f89ed060e0ea91570e28726b0079dded0947f3c1d61e1b1dcba85519c303",
+      "current_affix_carrier": "partial:item:passive:6d81bad20f9675b62500d4bda19de50b366ac9da5029dbe7afe34f647b9e8160",
+      "printed_adjacent_tooltips": [
+        "Anger's WrathAnger's Wrath: To-Hit Bonus +2 (Untyped, stacks with competence)",
+        "Jump +3Jump +3: Passive: +3 Competence bonus to the Jump skill."
+      ],
+      "category": "Expeditious Retreat clicky items",
+      "caster_level": 1,
+      "charges": 2,
+      "uses_per_day": 2,
+      "printed_recharge_per_day": null
     }
   }
 }
