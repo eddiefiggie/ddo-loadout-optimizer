@@ -1134,8 +1134,9 @@ def test_final_weapon_receipts_require_the_exact_menu_and_complete_affix_carrier
     resolved, = HM.resolve_structure([maul])
     assert [v["name"] for v in resolved["affixes"]] == [
         "Enhancement Bonus (Weapon)", "Murderous Swing", "Revel in Blood (Bludgeoning)"]
+    from src.wiki_literal_grants import resolve_raw
     for name in ("The Reaper of Lives", "The Cleaving Claw"):
-        assert [a["name"] for a in hosts[name]["affixes"]] == ["Murderous Edge"]
+        assert [a["name"] for a in resolve_raw(hosts[name])["affixes"]] == ["Murderous Edge"]
         assert hosts[name]["affix_carrier_source"].startswith("partial:0:0:")
     for invalid in (dict(maul, crafting=[]), dict(maul, affix_carrier_source="viktranium:bad"),
                     dict(maul, unique_weapon_prefix_source=hosts["The Bloody End"]["unique_weapon_prefix_source"])):
@@ -2131,7 +2132,8 @@ def test_activated_items_reject_changed_intervening_effects_and_rank_ownership()
     from src import wiki_affix_carriers as c
     hosts = json.loads(c.SHARD.with_name("activated_prefix_rows.json").read_text())["records"]
     receipts = json.loads(c.SHARD.read_text())["records"]
-    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    from src.wiki_literal_grants import resolve_raw
+    items = {r["name"]: resolve_raw(r) for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, printed in (("Gorgon Armor", 3), ("Legendary Gorgon Armor", 3), ("Perfected Darkstorm Helm", 2), ("Perfected Helm of the Red Dragon", 3),
                           ("Epic Dragon's Eye", 2), ("Perfected Dragon's Eye", 4),
                           ("Epic Deific Diadem", 1), ("Mindfury Symbiont", 2)):
@@ -2356,6 +2358,8 @@ def test_abishai_spell_power_channels_and_school_bonus_types_are_distinct():
     row = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"][name]
     receipt = json.loads(c.SHARD.read_text())["records"][name]
     item = next(r for r in json.loads(Path(planner_items.RAW_PATH).read_text()) if r["name"] == name)
+    from src.wiki_literal_grants import resolve_raw
+    item = resolve_raw(item)
     _, rebuilt = c.carrier_affixes(item)
     assert [(a["name"], a["type"]) for a in rebuilt[:3]] == [
         ("Negative Spell Power", "Insight"), ("Negative Spell Power", "Quality"), ("Necromancy Focus", "Equipment")]
@@ -2610,14 +2614,15 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 740 and owners.keys() == records.keys()
+    assert len(records) == 746 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
         item = dict(owners[name], **{k: row[k] for k in ("ml", "type", "url", "slot")})
         restored = effects.restore(item, row, meta[name])
         count += len(restored) - len(item["affixes"])
-        for changed in (dict(row, prefix=row["prefix"][1:]), dict(row, positions=[]),
+        for changed in (dict(row, prefix=row["prefix"][1:] if row["prefix"] else ["Unexpected field"]),
+                        dict(row, positions=[] if row["positions"] else [[0, 0]]),
                         dict(row, revision=row["revision"] + 1)):
             with TestCase().assertRaises(ValueError):
                 effects.restore(item, changed, meta[name])
@@ -2810,7 +2815,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    assert count == 1243
+    assert count == 1253
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -3483,7 +3488,15 @@ def test_three_robe_receipts_preserve_separate_body_ac():
         meta = HM.load()["records"][name]
         assert row["revision"] == revision and row["positions"] == [[i, i + 1] for i in range(6)]
         body = [dict(name="Armor Class", type="Armor", value=armor)]
-        assert item["affixes"] == ([] if revision == 632780 else body)
+        assert item["affixes"] == []
+        if revision != 632780:
+            assert row["body_armor_cells"] == ["Armor Bonus", "+6"]
+            assert row["race_exclusion_cells"] == ["Race Absolutely Excluded", "Warforged"]
+            for key, value in (("body_armor_cells", ["Armor Bonus", "+7"]),
+                               ("race_exclusion_cells", ["Race Absolutely Excluded", "None"])):
+                bad = dict(row, **{key: value})
+                with TestCase().assertRaisesRegex(ValueError, "exact robe body armor"):
+                    effects.restore(dict(item, armor_effect_source=effects.signature(bad, [], item["affix_carrier_source"])), bad, meta)
         restored = effects.restore(item, row, meta)
         assert restored[:1] == body and len(restored) == 7
         names = ["Greater Spark clicky"] if name == "Epic Ironweave Robe" else ["Spell Resonance", "Soundproof"]
@@ -3681,13 +3694,15 @@ def test_forge_and_resplendence_exclude_fired_shot_life_shield_and_menu():
         with TestCase().assertRaises(ValueError):
             effects.restore(item, dict(row, positions=[[1, 0], *row["positions"][1:]]), HM.load()["records"][name])
 
-def test_wave_staff_shield_charges_leave_activation_unverified():
+def test_wave_staff_shield_charges_stay_separate_from_armor_receipts():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
+    from src.wiki_literal_grants import resolve_raw
     rows = effects.armor_effect_hosts()
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, grant_map in effects.WAVE_STAFF_GRANTS.items():
-        item, row = raw[name], rows[name]
+        assert raw[name]["affixes"] == [] and "literal_wiki_source" in raw[name]
+        item, row = resolve_raw(raw[name]), rows[name]
         assert [row["prefix"][p] for p, _ in row["positions"]] == list(grant_map)
         assert item["affixes"] == [dict(name="Swirling Icy Shield clicky", type="Bool", value=1)]
         with TestCase().assertRaises(ValueError):
@@ -3899,7 +3914,8 @@ def test_ratkiller_base_grants_and_hammer_charges_stay_separate():
         assert row["positions"] == [[1, 0], [2, 1], [3, 2]]
         with TestCase().assertRaises(ValueError):
             effects.restore(owners[name], dict(row, upgrades={}), HM.load()["records"][name])
-    assert owners["Legendary Hammer of Life"]["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
+    from src.wiki_literal_grants import resolve_raw
+    assert resolve_raw(owners["Legendary Hammer of Life"])["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
 
 
 def test_epic_ratkiller_stunning_upgrade_is_not_the_base_grant():
@@ -4011,7 +4027,8 @@ def test_heavy_mace_critical_effects_reject_unprinted_qualifiers():
 def test_weapon_presence_effects_reject_unverified_amounts():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
-    owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    from src.wiki_literal_grants import resolve_raw
+    owners = {r["name"]: resolve_raw(r) for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     for name, effect, unsupported in (
         ("Savior, the Breaker of Chains", "Memory of Chains Broken", "DC 100 negates paralysis."),
         ("Grix's Gouger", "Electric Vulnerability", "Increases electric damage only."),
@@ -5299,11 +5316,12 @@ def test_sourced_dream_visors_restore_only_spot_and_reject_resigned_drift():
     import hashlib
     from unittest import TestCase
     from src import wiki_affix_carriers as c
+    from src.wiki_literal_grants import resolve_raw
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     receipts = json.loads(c.SHARD.read_text())["records"]
     rows = c.item_occurrence_hosts()
     for i, ml, rank, value in ((1571, 12, 1, 10), (1572, 13, 1, 13), (1573, 14, 2, 15), (1574, 23, 3, 17), (1575, 24, 4, 20), (1576, 25, 5, 20)):
-        item = raw[i]; name = f"Dream Visor (level {ml})"
+        item = resolve_raw(raw[i]); name = f"Dream Visor (level {ml})"
         row, receipt = rows[name], receipts[name]
         vision = dict(name="Dream Vision",type="Competence",value=str(rank))
         spot = dict(name="Spot",type="Competence",value=str(value))
@@ -5484,7 +5502,8 @@ def test_flash_transferal_empower_preserves_independent_rune_arm_facts():
 def test_fixed_empower_migration_owns_exact_ranks_and_preserves_adjacent_grants():
     from unittest import TestCase
     from src import wiki_affix_carriers as c, wiki_armor_effects as armor
-    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    from src.wiki_literal_grants import resolve_raw
+    raw = [resolve_raw(r) for r in json.loads(Path(planner_items.RAW_PATH).read_text())]
     receipts = json.loads(c.SHARD.read_text())["records"]
     numeric = c.ordered_numeric_hosts()
     passive = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
@@ -5606,7 +5625,8 @@ def test_artblade_maximize_source_leaves_creeping_dust_and_sheltering_intact():
     rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
     for i, rank, dust, mrr, prr, rev in ((3194, "1", "87", "17", "8", 685230),
                                         (4541, "2", "156", "37", "18", 685368)):
-        item = raw[i]
+        from src.wiki_literal_grants import resolve_raw
+        item = resolve_raw(raw[i])
         n = item["name"]
         row = rows[n]
         exact = [dict(name="Power of Creeping Dust", type="Equipment", value=dust),
@@ -5650,7 +5670,8 @@ def test_red_abishai_maximize_source_binds_exact_host_without_changing_fire_stat
 def test_mantle_maximize_rejects_changed_binding_and_duplicate_raw_owner():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
-    item = json.loads(Path(planner_items.RAW_PATH).read_text())[5679]
+    from src.wiki_literal_grants import resolve_raw
+    item = resolve_raw(json.loads(Path(planner_items.RAW_PATH).read_text())[5679])
     n = item["name"]
     assert n == "Mantle of the Deep"
     row = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"][n]
@@ -6027,16 +6048,16 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     # literal_grant() deliberately does not infer a generic activation mapping.
     from collections import Counter
     specific = Counter(o["kind"] for proof in prior.values() for o in proof["occurrences"]
-                       if o["kind"] in {"dusk_ironweave_clicky", "lesser_heighten_clicky",
+                       if o["kind"] in {"pinned_roman_lore", "direct_exact_activation_clicky", "dusk_ironweave_clicky", "lesser_heighten_clicky",
                                         "marshreed_camouflage_clicky", "ruby_meteor_swarm_clicky",
                                         "tragedy_crushing_despair_clicky"})
-    assert specific == {"dusk_ironweave_clicky": 2, "lesser_heighten_clicky": 2,
+    assert specific == {"pinned_roman_lore": 5, "direct_exact_activation_clicky": 23, "dusk_ironweave_clicky": 2, "lesser_heighten_clicky": 2,
                         "marshreed_camouflage_clicky": 2, "ruby_meteor_swarm_clicky": 1,
                         "tragedy_crushing_despair_clicky": 2}
     classic = {name: [o for o in proof["occurrences"] if o["kind"] not in specific]
                for name, proof in prior.items()}
     classic = {name: occurrences for name, occurrences in classic.items() if occurrences}
-    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (135, 141)
+    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (161, 169)
     assert len(classic) == 127
     assert sum(len(occurrences) for occurrences in classic.values()) == 132
     for name, rev, position, raw_position, label, table in (
@@ -6269,7 +6290,7 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         item, meta = original[i], m[name]
         assert item["name"] == name
         proof = source._rows(source.RECEIPTS)[name]
-        (o,) = (entry for entry in proof["occurrences"] if entry["table"] == source.DIRECT_PASSIVE)
+        (o,) = (entry for entry in proof["occurrences"] if entry["table"] == source.DIRECT_PASSIVE and entry["raw"] == idx)
         assert o["raw"] == idx and o["table"] == source.DIRECT_PASSIVE
         result = source.restore(item, meta)["affixes"]
         assert result[idx] == dict(name=effect, type=kind, value=amount)
@@ -6562,21 +6583,23 @@ def test_dawn_charms_restore_sacred_without_conflating_insightful_faith():
     ):
         item = items[index]
         faith = dict(name="Faith", type="Bool", value=1)
-        assert item["name"] == name and item["affixes"] == [faith]
+        assert item["name"] == name and item["affixes"] == ([] if ml == 10 else [faith])
         assert (metadata[name]["ml"], metadata[name]["revid"]) == (ml, revision)
         proof = source._rows(source.RECEIPTS)[name]
-        (entry,) = proof["occurrences"]
+        entry = next(o for o in proof["occurrences"] if o["printed"] == "Sacred")
+        entry_index = proof["occurrences"].index(entry)
+        assert [(o["position"], o["raw"]) for o in proof["occurrences"]] == ([(1, 0), (2, 1)] if ml == 10 else [(2, 1)])
         assert (entry["position"], entry["raw"], entry["printed"]) == (2, 1, "Sacred")
         assert source.resolve_raw(item, metadata)["affixes"] == [
             faith, dict(name="Sacred", type="Bool", value=1),
         ]
         for text in ("Sacred ", "Insightful Faith"):
             bad = deepcopy(proof)
-            bad["occurrences"][0]["printed"] = text
+            bad["occurrences"][entry_index]["printed"] = text
             with TestCase().assertRaisesRegex(ValueError, "source field"):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), metadata[name], bad)
         bad = deepcopy(proof)
-        bad["occurrences"][0]["tooltip"] = entry["tooltip"].replace("assists only wearers", "assists all wearers")
+        bad["occurrences"][entry_index]["tooltip"] = entry["tooltip"].replace("assists only wearers", "assists all wearers")
         with TestCase().assertRaisesRegex(ValueError, "qualifier"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), metadata[name], bad)
 
@@ -6797,3 +6820,2421 @@ def test_dusk_ironweave_clickies_reject_any_receipt_drift():
             changed["occurrences"][0]["clicky_receipt"][key] += " "
             with TestCase().assertRaisesRegex(ValueError, "activation"):
                 source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+
+
+def test_direct_exact_activation_clickies_preserve_exact_field_and_owner():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, grant_name in (
+        (1777, "Emerald Claw Pendant", "Symbol of Fear clicky"),
+        (1938, "Epic Darkstorm Helm", "Call Lightning Storm clicky"),
+        (6204, "Perfected Darkstorm Helm", "Call Lightning Storm clicky"),
+        (6788, "Scorched Bracers", "Fireball clicky"),
+        (5012, "Legendary Scorched Bracers", "Fire Storm clicky"),
+        (1960, "Epic Dragon's Eye", "Greater Efficacy clicky"),
+        (6205, "Perfected Dragon's Eye", "Superior Efficacy clicky"),
+        (5041, "Legendary Shimmering Pendant", "Charm Person clicky"),
+        (1831, "Epic Big Top", "Otto's Irresistible Dance clicky"),
+        (5766, "Mindfury Symbiont", "Greater Efficacy clicky"),
+        (6661, "Rose Quartz Sigil Stone", "Death Ward clicky"),
+        (6689, "Rust-Laden Pendant", "Longstrider clicky"),
+        (6737, "Sapphire Studded Buckles", "Shield clicky"),
+        (6751, "Scales of the Ancestors", "Scare clicky"),
+        (1388, "Diabolist's Robe", "Summon Monster III clicky"),
+        (1702, "Echo of The Tome of Strahd", "Dark Discorporation clicky"),
+        (4735, "Legendary Master Transmuter's Staff", "Disintegrate clicky"),
+        (5156, "Legendary Smuggler's Gear", "Displacement clicky"),
+        (5433, "Legendary Wolf Whistle", "Summon Legendary Werewolf clicky"),
+        (5443, "Lenses of Doom", "Boneshatter clicky"),
+        (6222, "Perfected Torc of Prince Raiyum-de II", "Control Undead clicky"),
+        (5005, "Legendary Scepter of the Fleshweaver", "Stone to Flesh clicky"),
+        (5006, "Legendary Scepter of the Ogre Magi", "Cone of Cold clicky"),
+    ):
+        item = roster[index]
+        assert item["name"] == name
+        meta = metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        residual = [dict(name="Summon Legendary Werewolf", type="Bool", value=1)] if index == 5433 else []
+        assert item["affixes"] == residual
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name=grant_name, type="Bool", value=1), *residual,
+        ]
+        for key in ("category", "tooltip_exact_dom_text"):
+            changed = deepcopy(proof)
+            changed["occurrences"][0]["clicky_receipt"][key] += " "
+            with TestCase().assertRaisesRegex(ValueError, "activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+        changed = deepcopy(proof)
+        changed["occurrences"][0]["printed"] += " "
+        with TestCase().assertRaisesRegex(ValueError, "literal source field"):
+            source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+
+
+def test_direct_exact_named_presence_markers_preserve_qualifiers_and_duplicate_owner():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (408, "Belashyrra's Cleansed Scepter", 690948, 2, 0, "Single-Mindedness",
+         [], "You can remove the Single-Mindedness penalty with a Sustaining Symbiont."),
+        (515, "Bloody War Bow", 628632, 4, 2, "Life Shield (Weapon)",
+         [], None),
+        (516, "Bloody War Bow", 628632, 4, 2, "Life Shield (Weapon)",
+         [], None),
+        (6896, "Shamanic Staff", 679486, 2, 0, "True Chaos", [], "Required Trait\tChaotic"),
+        (1237, "Dampened Shatterbow", 629307, 0, 0, "Dampened", [], "Upgradeable?\tDampened to Shatterbow"),
+        (1238, "Dampened Shatterbow", 629307, 0, 0, "Dampened", [], "Upgradeable?\tDampened to Shatterbow"),
+    )
+    assert roster[515] == roster[516]
+    assert roster[1237] == roster[1238]
+    for index, name, revision, pos, raw_pos, label, residual, qualifier in cases:
+        item = roster[index]
+        meta = metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        occurrence = next(o for o in proof["occurrences"] if o["raw"] == raw_pos)
+        assert item["name"] == name and item["affixes"] == residual
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (pos, raw_pos, label)
+        if qualifier is not None:
+            assert occurrence["source_note"] == qualifier
+            assert direct[name]["source_notes"] == [qualifier]
+        expected = list(residual)
+        for o in proof["occurrences"]:
+            expected.insert(o["raw"], dict(name="Monstrous Humanoid Bane" if o["kind"] == "direct_ranked_bane_presence" else o["printed"], type="Bool", value=1))
+        assert source.restore(item, meta)["affixes"] == expected
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(proof)
+            next(o for o in bad["occurrences"] if o["raw"] == raw_pos)[key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_named_markers_keep_target_proc_and_rune_arm_qualifiers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (7656, "The Faceless Lord's Reach", 718141, 1, "Legendary Slime", None),
+        (7657, "The Faceless Lord's Reach", 718141, 1, "Legendary Slime", None),
+        (7760, "The Reaper of Lives", 700887, 1, "Murderous Edge", None),
+        (4885, "Legendary Quarantine", 690535, 5, "Occasional Overcooling",
+         "Required Trait\tArtificer Rune Arm Use"),
+    )
+    assert roster[7656] == roster[7657]
+    for index, name, revision, position, marker, qualifier in cases:
+        item = roster[index]
+        meta = metadata[name]
+        receipt = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name and item["affixes"] == []
+        assert meta["revid"] == receipt["revision"] == direct[name]["revision"] == revision
+        occurrence = receipt["occurrences"][0]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (position, 0, marker)
+        if qualifier is not None:
+            assert occurrence["source_note"] == qualifier and direct[name]["source_notes"] == [qualifier]
+        assert source.restore(item, meta)["affixes"] == [dict(name=marker, type="Bool", value=1)]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(receipt)
+            bad["occurrences"][0][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_quiver_poison_variants_retain_printed_dice_and_tooltips():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (6381, 12, 722401, "Venomed Ammunition - 1d2",
+         "Venomed Ammunition - 1d2Venomed Ammunition - 1d2: On Ranged Attack: 1d21 to 2 Poison Damage"),
+        (6382, 13, 722403, "Venomed Ammunition - 1d3",
+         "Venomed Ammunition - 1d3Venomed Ammunition - 1d3: On Ranged Attack: 1d31 to 3 Poison Damage"),
+        (6383, 14, 722404, "Venomed Ammunition - 1d4",
+         "Venomed Ammunition - 1d4Venomed Ammunition - 1d4: On Ranged Attack: 1d41 to 4 Poison Damage"),
+        (6384, 23, 722405, "Venomed Ammunition - 1d6",
+         "Venomed Ammunition - 1d6Venomed Ammunition - 1d6: On Ranged Attack: 1d61 to 6 Poison Damage"),
+        (6385, 24, 722406, "Venomed Ammunition - 1d8",
+         "Venomed Ammunition - 1d8Venomed Ammunition - 1d8: On Ranged Attack: 1d81 to 8 Poison Damage"),
+        (6386, 25, 722407, "Venomed Ammunition - 1d10",
+         "Venomed Ammunition - 1d10Venomed Ammunition - 1d10: On Ranged Attack: 1d101 to 10 Poison Damage"),
+    )
+    for index, ml, revision, marker, tooltip in cases:
+        name = f"Quiver of Poison (level {ml})"
+        item = roster[index]
+        meta = metadata[name]
+        receipt = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name and item["affixes"] == []
+        assert sum(x["name"] == name for x in roster) == 1
+        assert meta["revid"] == receipt["revision"] == direct[name]["revision"] == revision
+        assert (meta["ml"], meta["slot"], meta["type"]) == (ml, "Quiver", "Quiver items")
+        occurrence = receipt["occurrences"][0]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"], occurrence["tooltip"]) == (0, 0, marker, tooltip)
+        assert direct[name]["lines"] == [marker] and direct[name]["tooltips"]["0"] == tooltip
+        assert "for as long as this quiver is equipped." in occurrence["source_note"]
+        assert "Bug: The Quiver of Poison's poison damage does not appear in the combat log." in direct[name]["source_notes"]
+        assert source.restore(item, meta)["affixes"] == [dict(name=marker, type="Bool", value=1)]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(receipt)
+            bad["occurrences"][0][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_misc_named_flags_retain_printed_fields_and_qualifiers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (3319, "Infused Chaosrobe", 708654, 3, 1,
+         "Power Drain", "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul).", "You can remove the Power Drain penalty with a Sustaining Symbiont."),
+        (4499, "Legendary Grip of the Marilith", 707235, 2, 0,
+         "Improved Metamagic: Heighten", "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast.", None),
+        (4929, "Legendary Ring of Spell Storing", 704131, 0, 0,
+         "Major Mnemonic Aid (CL:15, 5/day)", "Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 5 (5/day)", "When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell."),
+        (3007, "Greatclub of the Scrag", 713466, 3, 0,
+         "Regeneration", " Regeneration Regeneration: Causes the wearer to regenerate 1 hit point a minute using positive energy.", "Cleansed version of Dampened Greatclub of the Scrag"),
+        (565, "Bottled Fear", 720460, 0, 0,
+         "AoE Phantasmal Killer", "Phantasmal KillerPhantasmal KillerCaster level: 10", "A glass flask filled with writhing vapor. When it breaks on impact, nearby enemies are subjected to a Phantasmal Killer effect. (Creates a phantasmal image of the most fearsome creature imaginable by forming the fears of the enemy's subconscious mind into something that its conscious mind can visualize. Enemies must make a Will save to disbelieve the spell and then a Fortitude save or die from fear. A successful Fortitude save still results in 3d6 damage."),
+    )
+    for index, name, revision, position, raw_position, marker, tooltip, qualifier in cases:
+        item, meta = roster[index], metadata[name]
+        receipt = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name
+        assert meta["revid"] == receipt["revision"] == direct[name]["revision"] == revision
+        i = 1 if name == "Infused Chaosrobe" else 0
+        occurrence = receipt["occurrences"][i]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"], occurrence["tooltip"]) == (position, raw_position, marker, tooltip)
+        assert direct[name]["lines"][position] == marker and direct[name]["tooltips"][str(position)] == tooltip
+        if qualifier is not None:
+            assert occurrence["source_note"] == qualifier and qualifier in direct[name]["source_notes"]
+        restored = source.restore(item, meta)["affixes"]
+        assert restored[raw_position] == dict(name=marker, type="Bool", value=1)
+        if name == "Infused Chaosrobe":
+            assert restored == [dict(name="Lesser Evocation Augmentation", value="9"), dict(name="Power Drain", type="Bool", value=1)] and item["affixes"] == []
+        else:
+            assert restored[:raw_position] + restored[raw_position+1:] == item["affixes"]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(receipt)
+            bad["occurrences"][i][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_war_wizard_flags_preserve_elemental_and_set_presence_exactly():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (8105, "War Wizard's Amulet", 690579, (
+            (2, 0, "Greater Elemental Spell Power", "Greater Elemental Spell PowerGreater Elemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +100 bonus to your maximum spell points. This stacks with all other bonuses except Greater Elemental Spell Power."),
+            (3, 1, "Battle Arcanist", "Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."),
+        )),
+        (8106, "War Wizard's Bracers", 635768, (
+            (2, 0, "Elemental Spell Power", "Elemental Spell PowerElemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +50 bonus to your maximum spell points. This stacks with all other bonuses except  Elemental Spell Power."),
+            (4, 1, "Battle Arcanist", "Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."),
+        )),
+    )
+    for index, name, revision, fields in cases:
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name and item["affixes"] == []
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        assert len(proof["occurrences"]) == len(fields)
+        assert source.restore(item, meta)["affixes"] == [dict(name=f[2], type="Bool", value=1) for f in fields]
+        for j, (position, raw, printed, tooltip) in enumerate(fields):
+            o = proof["occurrences"][j]
+            assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, raw, printed, tooltip)
+            assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
+            for key in ("printed", "tooltip"):
+                bad = deepcopy(proof)
+                bad["occurrences"][j][key] += " "
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_heighten_variants_preserve_independently_observed_fields():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    printed = "Improved Metamagic: Heighten"
+    tooltip = "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+    for index, name, revision, position in (
+        (3083, "Grip of the Marilith", 707249, 2),
+        (6566, "Ring of the Green Abishai", 690558, 3),
+        (2203, "Epic Ring of the Green Abishai", 690517, 3),
+        (4943, "Legendary Ring of the Green Abishai", 690539, 3),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name and not item["affixes"]
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        (o,) = proof["occurrences"]
+        assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, 0, printed, tooltip)
+        assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
+        assert source.restore(item, meta)["affixes"] == [dict(name=printed, type="Bool", value=1)]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_gaze_marro_staff_dagger_exact_flags_preserve_residual_order():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (268, "Attunement's Gaze", 691213, 3, 1,
+         "Improved Metamagic: Heighten", "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."),
+        (5695, "Marro, the Bone of Demons", 633431, 5, 0,
+         "Greater Elemental Spell Power", "Greater Elemental Spell PowerGreater Elemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +100 bonus to your maximum spell points. This stacks with all other bonuses except Greater Elemental Spell Power."),
+        (73, "Alarphon's Staff", 688154, 2, 0,
+         "Elemental Manipulation", "Elemental ManipulationElemental Manipulation: This item provides a +90 Equipment bonus to your Acid, Cold, Electric, and Fire Spell Power."),
+        (3944, "Legendary Dagger of the Liturgist", 687362, 3, 1,
+         "Blood Rage", "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated."),
+    )
+    for index, name, revision, position, raw_position, printed, tooltip in cases:
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        (o,) = proof["occurrences"]
+        assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, raw_position, printed, tooltip)
+        assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
+        restored = source.restore(item, meta)["affixes"]
+        assert restored[raw_position] == dict(name=printed, type="Bool", value=1)
+        assert restored[:raw_position] + restored[raw_position+1:] == item["affixes"]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_robe_docent_fleshshapers_and_blood_rage_exact_fields():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (8107, "War Wizard's Robes", 708669, 4, 0, "Battle Arcanist", "Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.", None),
+        (3318, "Infused Chaos Docent", 687196, 3, 1, "Power Drain", "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul).", None),
+        (2688, "Fleshshaper's Brigandine", 708282, 5, 1, "Power Drain", "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul).", "You can remove the Power Drain penalty with a Sustaining Symbiont."),
+        (2689, "Fleshshaper's Docent", 630955, 5, 1, "Power Drain", "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul).", "You can remove the Power Drain penalty with a Sustaining Symbiont."),
+        (502, "Blood-Stained Doctor's Gloves", 685039, 3, 0, "Blood Rage", "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated.", None),
+        (6803, "Scourge Choker", 634531, 1, 0, "Blood Rage", "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated.", None),
+    )
+    for index, name, revision, position, raw, printed, tooltip, note in cases:
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        i = 1 if name == "Infused Chaos Docent" else 0
+        assert len(proof["occurrences"]) == i + 1
+        o = proof["occurrences"][i]
+        assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, raw, printed, tooltip)
+        assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
+        if note is not None:
+            assert o["source_note"] == note and note in direct[name]["source_notes"]
+        restored = source.restore(item, meta)["affixes"]
+        assert restored[raw] == dict(name=printed, type="Bool", value=1)
+        if name == "Infused Chaos Docent":
+            assert restored == [dict(name="Lesser Evocation Augmentation", value="9"), dict(name="Power Drain", type="Bool", value=1)] and item["affixes"] == []
+        else:
+            assert restored[:raw] + restored[raw+1:] == item["affixes"]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(proof)
+            bad["occurrences"][i][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_cloven_and_sun_soul_exact_flags_preserve_per_host_conditions():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    assert roster[1006] == roster[1007]
+    cases = (
+        (1006, "Cloven-jaw Longbow", 629073, 1, "Force", "ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit."),
+        (1007, "Cloven-jaw Longbow", 629073, 1, "Force", "ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit."),
+        (441, "Belt of the Sun Soul", 628550, 3, "Way of the Sun Soul", "Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."),
+        (613, "Bracers of the Sun Soul", 628741, 3, "Way of the Sun Soul", "Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."),
+    )
+    for index, name, revision, position, printed, tooltip in cases:
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        (o,) = proof["occurrences"]
+        assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, 0, printed, tooltip)
+        assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=printed, type="Bool", value=1)]
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_melody_and_sunken_markers_preserve_exact_source_position():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))
+    cases = (
+        (2866, 'Glittering Waistwrap', 631119, 3, 0, 'Melody: Bulwark', 'Melody: BulwarkMelody: Bulwark: Your Inspire Greatness grants you and your allies an additional +3 PRR.', 'https://ddowiki.com/index.php?title=Item:Glittering_Waistwrap&oldid=631119'),
+        (4375, 'Legendary Glittering Waistwrap', 632337, 3, 0, 'Melody: Bulwark', 'Melody: BulwarkMelody: Bulwark: Your Inspire Greatness grants you and your allies an additional +3 PRR.', 'https://ddowiki.com/index.php?title=Item:Legendary_Glittering_Waistwrap&oldid=632337'),
+        (5165, 'Legendary Song-Chime Locket', 632962, 3, 0, 'Melody: Bulwark', 'Melody: BulwarkMelody: Bulwark: Your Inspire Greatness grants you and your allies an additional +3 PRR.', 'https://ddowiki.com/index.php?title=Item:Legendary_Song-Chime_Locket&oldid=632962'),
+        (7401, 'Sunken Obscurity', 672483, 6, 1, 'Inevitable Balance', 'Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Sunken_Obscurity&oldid=672483'),
+        (5218, 'Legendary Sunken Obscurity', 672470, 6, 1, 'Legendary Inevitable Balance', 'Legendary Inevitable BalanceLegendary Inevitable Balance: You represent balance beneath the depths... +10 Melee Power, 10% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Legendary_Sunken_Obscurity&oldid=672470'),
+        (5216, 'Legendary Sunken Blasphemy', 672469, 6, 0, 'Legendary Inevitable Balance', 'Legendary Inevitable BalanceLegendary Inevitable Balance: You represent balance beneath the depths... +10 Melee Power, 10% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Legendary_Sunken_Blasphemy&oldid=672469'),
+        (515, 'Bloody War Bow', 628632, 1, 0, 'Crippling', 'CripplingCrippling: A crippling weapon is infused with binding power so that when a target is critically hit their movement is slowed by half.Note: Real slowdown is only 25%', 'https://ddowiki.com/index.php?title=Item:Bloody_War_Bow&oldid=628632'),
+        (516, 'Bloody War Bow', 628632, 1, 0, 'Crippling', 'CripplingCrippling: A crippling weapon is infused with binding power so that when a target is critically hit their movement is slowed by half.Note: Real slowdown is only 25%', 'https://ddowiki.com/index.php?title=Item:Bloody_War_Bow&oldid=628632'),
+        (515, 'Bloody War Bow', 628632, 4, 2, 'Life Shield (Weapon)', 'Life Shield (Weapon)Life Shield (Weapon): Every time you are hit while wielding a Life Shield weapon there is a 10% chance you gain 15 temporary hitpoints that last for up to 1 minute.', 'https://ddowiki.com/index.php?title=Item:Bloody_War_Bow&oldid=628632'),
+        (516, 'Bloody War Bow', 628632, 4, 2, 'Life Shield (Weapon)', 'Life Shield (Weapon)Life Shield (Weapon): Every time you are hit while wielding a Life Shield weapon there is a 10% chance you gain 15 temporary hitpoints that last for up to 1 minute.', 'https://ddowiki.com/index.php?title=Item:Bloody_War_Bow&oldid=628632'),
+        (7399, 'Sunken Blasphemy', 672482, 6, 0, 'Inevitable Balance', 'Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Sunken_Blasphemy&oldid=672482'),
+        (7402, 'Sunken Radiance', 672484, 6, 0, 'Inevitable Balance', 'Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Sunken_Radiance&oldid=672484'),
+        (7404, 'Sunken Virtue', 672485, 6, 0, 'Inevitable Balance', 'Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Sunken_Virtue&oldid=672485'),
+        (5221, 'Legendary Sunken Virtue', 672472, 6, 0, 'Legendary Inevitable Balance', 'Legendary Inevitable BalanceLegendary Inevitable Balance: You represent balance beneath the depths... +10 Melee Power, 10% Doublestrike, Your Sneak Attacks do additional Bane damage', 'https://ddowiki.com/index.php?title=Item:Legendary_Sunken_Virtue&oldid=672472'),
+    )
+    for index, name, revision, position, raw, printed, tooltip, url in cases:
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
+        assert direct[name]["source_revision_url"] == url
+        o = next(o for o in proof["occurrences"] if o["raw"] == raw)
+        assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, raw, printed, tooltip)
+        assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
+        restored = source.restore(item, meta)["affixes"]
+        assert restored[raw] == dict(name=printed, type="Bool", value=1)
+        positions = {o["raw"] for o in proof["occurrences"]}
+        assert [grant for i, grant in enumerate(restored) if i not in positions] == item["affixes"]
+        if name == "Bloody War Bow":
+            assert item["affixes"] == []
+        for key in ("printed", "tooltip"):
+            bad = deepcopy(proof)
+            next(o for o in bad["occurrences"] if o["raw"] == raw)[key] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_sunken_improved_deception_explicit_bluff_not_proc_damage():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    passive = source._rows(source.SHARD / (source.DIRECT_PASSIVE + ".json"))
+    tip = "Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time."
+    for index, name, revision, marker in (
+        (7401, "Sunken Obscurity", 672483, "Inevitable Balance"),
+        (5218, "Legendary Sunken Obscurity", 672470, "Legendary Inevitable Balance"),
+    ):
+        item = roster[index]
+        meta = metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert meta["revid"] == proof["revision"] == passive[name]["revision"] == revision
+        assert passive[name]["source_revision_url"].endswith(f"&oldid={revision}")
+        assert proof["occurrences"][0] == dict(table=source.DIRECT_PASSIVE, position=3, raw=0, kind="direct_passive", printed="Improved Deception", tooltip=tip)
+        assert passive[name]["tooltips"]["3"] == tip and passive[name]["lines"][3] == "Improved Deception"
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Improved Deception", type="Enhancement", value="5"),
+            dict(name=marker, type="Bool", value=1),
+        ]
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = tip.replace("Bluff checks", "damage")
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_bloody_war_bow_preserves_exact_ranked_bane_source_and_legacy_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    name = "Bloody War Bow"
+    meta = metadata[name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert roster[515] == roster[516]
+    assert roster[515]["affixes"] == []
+    assert meta["revid"] == proof["revision"] == 628632
+    o = proof["occurrences"][1]
+    tip = 'Monstrous Humanoid Bane 3Monstrous Humanoid Bane 3: This weapon is attuned specifically to hunt those who are descended from monsters dealing an additional 3d10 bane damage vs. Monstrous Humanoids.'
+    assert o == dict(table=source.DIRECT_FLAGS, position=3, raw=1, kind="direct_ranked_bane_presence", printed="Monstrous Humanoid Bane 3", tooltip=tip)
+    direct = source._rows(source.SHARD / (source.DIRECT_FLAGS + ".json"))[name]
+    assert direct["lines"][3] == "Monstrous Humanoid Bane 3" and direct["tooltips"]["3"] == tip
+    result = source.restore(roster[515], meta)["affixes"]
+    assert result == [dict(name=n, type="Bool", value=1) for n in ("Crippling", "Monstrous Humanoid Bane", "Life Shield (Weapon)")]
+    for key in ("printed", "tooltip"):
+        bad = deepcopy(proof)
+        bad["occurrences"][1][key] += " "
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(roster[515], literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_void_conjure_ice_arrow_requires_exact_clicky_identity_and_charges():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]["Void, the Endless Cold"]
+    proof = source._rows(source.RECEIPTS)["Void, the Endless Cold"]
+    evidence = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))["Void, the Endless Cold"]
+    assert proof["revision"] == meta["revid"] == evidence["revision"] == 635734
+    assert evidence["lines"][4] == "Conjure Ice Arrow — 1 Charges (Recharged/Day:1)"
+    assert evidence["tooltips"]["4"] == "Conjure Ice ArrowConjure Ice ArrowCharges: 1 (1/day)"
+    for index in (8086, 8087):
+        item = roster[index]
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Conjure Ice Arrow clicky", type="Bool", value=1)]
+        for key, altered in (("charges", 2), ("recharge_per_day", 2), ("category", "/page/Category:Conjure_Ice_Arrow_items"), ("tooltip", "Conjure Ice Arrow")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = altered
+            with TestCase().assertRaisesRegex(ValueError, "activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_brine_pinned_roman_lore_reads_exact_order_and_type_from_original_revision():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    item = roster[661]
+    meta = HM.load()["records"][item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert item["name"] == "Brine Shaman's Staff"
+    assert proof["revision"] == meta["revid"] == 628794
+    assert item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Cold Lore", type="Equipment", value="1"),
+        dict(name="Lightning Lore", type="Equipment", value="1"),
+    ]
+    for i in (0, 1):
+        bad = deepcopy(proof)
+        bad["occurrences"][i]["member"]["numeral"] = "II"
+        with TestCase().assertRaisesRegex(ValueError, "Roman Lore"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        bad = deepcopy(proof)
+        bad["occurrences"][i]["lore_receipt"] += "x"
+        with TestCase().assertRaisesRegex(ValueError, "Roman Lore"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_signet_and_shroud_roman_lore_preserve_original_order_and_scope():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, expected in (
+        (7056, "Signet of the Shining Sun", 634762, [dict(name="Healing Lore", type="Equipment", value="6"), dict(name="Amaunator's Blessing", type="Bool", value=1)]),
+        (7025, "Shroud of the Abbot", 708661, [dict(name="Negative Lore", type="Equipment", value="5"), dict(name="Lightning Lore", type="Equipment", value="5")]),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert source.restore(item, meta)["affixes"] == expected
+        for o in proof["occurrences"]:
+            bad = deepcopy(proof)
+            next(x for x in bad["occurrences"] if x["raw"] == o["raw"])["member"]["category"] += " "
+            with TestCase().assertRaisesRegex(ValueError, "Roman Lore"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_tattered_gloves_and_lindal_direct_fields_keep_literal_type_and_rank():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, expected in (
+        (7546, "Tattered Gloves", 635252, [dict(name="Power", type="Enhancement", value="2"), dict(name="Fire Lore", type="Equipment", value="2")]),
+        (5504, "Lindal's Mighty Belt", 633258, [dict(name="Extra Lay on Hands", value="3"), dict(name="Smite Evil Charges", type="Untyped", value="3")]),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert source.restore(item, meta)["affixes"] == expected
+        # Missing bonus type is kept missing; the neighboring smite isn't migrated.
+        assert len(item["affixes"]) == (1 if index == 5504 else 0)
+        for o in proof["occurrences"]:
+            bad = deepcopy(proof)
+            next(x for x in bad["occurrences"] if x["raw"] == o["raw"])["tooltip"] += " "
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_intricate_and_heirloom_exact_fields_leave_untyped_extend_and_proc_numbers_uninferred():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, expected in (
+        (3333, "Intricate Lenses", 631572, [dict(name="Intelligence", type="Enhancement", value="6"), dict(name="Efficient Metamagic - Extend", type="Enhancement", value="2")]),
+        (22, "+5 Heirloom Spelltouched Dart", 668202, [dict(name="Steam", type="Bool", value=1), dict(name="Strength Sapping", type="Bool", value=1)]),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert source.restore(item, meta)["affixes"] == expected
+        assert len(item["affixes"]) == (1 if index == 3333 else 0)
+        for o in proof["occurrences"]:
+            bad = deepcopy(proof)
+            next(x for x in bad["occurrences"] if x["raw"] == o["raw"])["tooltip"] += " "
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_power_pair_preserves_exact_rank_and_existing_no_minimum_level_receipt():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, rank in (
+        (1197, "Crystallized Widow's Eye", 629265, "10"),
+        (8178, "Witchdoctor's Mantle", 635841, "2"),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["name"] == name and proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Power", type="Enhancement", value=rank)]
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] += " "
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        if index == 8178:
+            for field, value in (("wiki_minimum_level_literal", "1"), ("level_identity_receipt", "changed")):
+                bad = deepcopy(proof)
+                bad["occurrences"][0][field] = value
+                with TestCase().assertRaisesRegex(ValueError, "minimum-level"):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_arcane_goggles_power_preserves_original_order_and_literal_no_minimum_level():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    item = roster[174]
+    meta = HM.load()["records"][item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert item["name"] == "Arcane Goggles"
+    assert proof["revision"] == meta["revid"] == 628287
+    assert item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Concentration", type="Competence", value="3"),
+        dict(name="Power", type="Enhancement", value="1"),
+    ]
+    for field, value in (("wiki_minimum_level_literal", "1"), ("level_category_row", "changed"), ("tooltip", "Power I")):
+        bad = deepcopy(proof)
+        bad["occurrences"][1][field] = value
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_legacy_cavalry_resistance_keeps_untyped_false_life_and_upgrades_separate():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, value in (
+        (818, "Cavalry Plate (legacy) (level 16)", 708410, "4"),
+        (1886, "Epic Cavalry Plate (legacy) (level 20)", 708416, "5"),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == [dict(name="False Life", type="Enhancement", value="30")]
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="False Life", type="Enhancement", value="30"),
+            dict(name="Resistance", type="Resistance", value=value),
+        ]
+        assert proof["occurrences"][0]["position"] == 5
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] += " "
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_draconic_and_molb_wiki_passives_preserve_exact_type_and_lore_rank():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, expected in (
+        (1522, "Draconic Necklace", 629595, [dict(name="Constitution", type="Enhancement", value="6")]),
+        (5797, "Molb's Fist", 633513, [dict(name="Wizardry", type="Enhancement", value="2"), dict(name="Cold Lore", type="Equipment", value="3")]),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert source.restore(item, meta)["affixes"] == expected
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] += " "
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        if index == 5797:
+            assert item["affixes"] == expected[:1]
+            bad = deepcopy(proof)
+            bad["occurrences"][0]["lore_member"]["numeral"] = "II"
+            with TestCase().assertRaisesRegex(ValueError, "Roman Lore"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_bold_trinket_variant_damage_bonus_is_exact_competence_one():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision in (
+        (3010, "Greater Bold Trinket", 631232),
+        (5452, "Lesser Bold Trinket", 633209),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Deadly", type="Competence", value="1")]
+        assert proof["occurrences"][0]["position"] == 1
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Damage Bonus +1"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_enhanced_phiarlan_exact_infobox_and_passive_absorption_receipts():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_armor_effects as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    rows = source.armor_effect_hosts()
+    for index, name, rev in (
+        (1795, "Enhanced Phiarlan Veil Shield (angular)", 675788),
+        (1796, "Enhanced Phiarlan Veil Shield (round)", 675793),
+    ):
+        item, meta, row = roster[index], metadata[name], rows[name]
+        assert item["name"] == name and row["revision"] == meta["revid"] == rev
+        assert item["affixes"] == []
+        expected = [dict(name="Armor Class", type="Shield", value="6"),
+                    dict(name="Absorb Enchantment Spells clicky", type="Bool", value=1)]
+        assert source.restore(item, row, meta) == expected
+        for key, value in (
+            ("shield_bonus_cells", ["Shield Bonus", "+7"]),
+            ("absorb_receipt", dict(row["absorb_receipt"], charges=6)),
+            ("absorb_receipt", dict(row["absorb_receipt"], recharge_per_day=4)),
+            ("absorb_receipt", dict(row["absorb_receipt"], category="Absorb Enchantment Spells clicky items")),
+        ):
+            bad = dict(row, **{key: value})
+            with TestCase().assertRaisesRegex(ValueError, "Enhanced Phiarlan shield"):
+                source.restore(dict(item, armor_effect_source=source.signature(bad, [], item["affix_carrier_source"])), bad, meta)
+
+
+def test_duskbone_ring_variants_keep_exact_profane_hardened_exterior():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision in (
+        (1682, "Duskbone Ring", 629682),
+        (4157, "Legendary Duskbone Ring", 632143),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Hardened Exterior", type="Profane", value="2")]
+        assert proof["occurrences"][0]["position"] == 3
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Hardened Exterior 2"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_karissa_goggles_keep_exact_bluff_and_hold_conflicting_diversion():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, bluff, diversion in (
+        (3407, "Karissa's Goggles", 685240, "7", "2"),
+        (4600, "Legendary Karissa's Goggles", 685377, "21", "11"),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == [dict(name="Diversion", type="Insight", value=diversion)]
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Improved Deception", type="Enhancement", value=bluff),
+            dict(name="Diversion", type="Insight", value=diversion),
+        ]
+        assert proof["occurrences"][0]["position"] == 2
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Improved Deception"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_increased_potential_exact_orb_shield_infobox():
+    from unittest import TestCase
+    from src import wiki_armor_effects as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, rev, amount in (
+        (3299, "Increased Potential", 690650, "3"),
+        (2089, "Epic Increased Potential", 690652, "6"),
+        (1266, "Death's Handiwork", 690654, "3"),
+        (3960, "Legendary Death's Handiwork", 690658, "6"),
+    ):
+        item, meta, row = roster[index], metadata[name], source.armor_effect_hosts()[name]
+        assert item["name"] == name and row["revision"] == meta["revid"] == rev
+        assert item["affixes"] == []
+        assert source.restore(item, row, meta) == [dict(name="Armor Class", type="Shield", value=amount)]
+        resolved = dict(item, url=row["url"])
+        resolved.pop("url_source")
+        assert source.restore(resolved, row, meta) == [dict(name="Armor Class", type="Shield", value=amount)]
+        with TestCase().assertRaisesRegex(ValueError, "changed armor effect receipt"):
+            source.restore(dict(resolved, url="/page/Item:Wrong"), row, meta)
+        with TestCase().assertRaisesRegex(ValueError, "exact orb shield"):
+            source.restore(dict(item, url_source="wrong"), row, meta)
+        for key, value in (("shield_bonus_cells", ["Orb Bonus", "+" + amount]),
+                           ("infobox_shield_bonus", 7), ("wiki_type", "Large Shield"),
+                           ("positions", [[0, 0]])):
+            bad = dict(row, **{key: value})
+            with TestCase().assertRaisesRegex(ValueError, "exact orb shield"):
+                source.restore(dict(item, armor_effect_source=source.signature(bad, [], item["affix_carrier_source"])), bad, meta)
+
+
+def test_robe_insight_and_giantcraft_docent_exact_distinct_armor():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, category, amount, key, pos in (
+        (2212, "Epic Robe of Insight", 630345, "Quality", "4", "quality_correction_note", 4),
+        (6608, "Robe of Insight", 708651, "Quality", "2", "quality_correction_note", 4),
+        (2813, "Giantcraft Docent", 668404, "Armor", "5", "body_armor_cells", 0),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Armor Class", type=category, value=amount)]
+        assert proof["occurrences"][0]["position"] == pos
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_artblade_exact_named_presence_keeps_curse_absorption_separate():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    name = "Reflection of the Artblade"
+    item, meta = raw[6450], HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert item["name"] == name and proof["revision"] == meta["revid"] == 634177
+    assert item["affixes"] == [dict(name="Curse Absorption clicky", type="Bool", value=1)]
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="The Artblade's Gift", type="Bool", value=1),
+        *item["affixes"],
+    ]
+    assert proof["occurrences"][0]["position"] == 3
+    bad = deepcopy(proof)
+    bad["occurrences"][0]["tooltip"] = "Unconditional spell points"
+    with TestCase().assertRaisesRegex(ValueError, "direct literal flag"):
+        source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_phinorae_exact_ranked_critical_effects():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, rev, cor, rank, bypass in (
+        (928, "Claws of Phinorae", 683319, "7", "3", "9"),
+        (3845, "Legendary Claws of Phinorae", 683321, "16", "7", "23"),
+    ):
+        item, meta = raw[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["affixes"] == [] and proof["revision"] == meta["revid"] == rev
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Corroding", value=cor),
+            dict(name="Dragon's Edge", type="Enhancement", value=rank),
+        ]
+        for k in (0, 1):
+            assert proof["occurrences"][k]["position"] == (2, 4)[k]
+            wrong = deepcopy(proof)
+            wrong["occurrences"][k]["tooltip"] += " on every hit"
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
+            wrong = deepcopy(proof)
+            wrong["occurrences"][k]["rank_categories"][-1] = "Armor-Piercing - 99% items"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact rank"):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
+
+def test_demonic_resurrector_exact_blighted_lore_keeps_caster_level_separate():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, rev, value, augmentation in (
+        (7301, "Staff of the Demonic Resurrector", 699660, "13", "Lesser Arcane Augmentation"),
+        (5185, "Legendary Staff of the Demonic Resurrector", 700285, "25", "Arcane Augmentation"),
+    ):
+        item, meta = raw[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["affixes"] == [dict(name=augmentation, type="Untyped", value="9")]
+        assert proof["revision"] == meta["revid"] == rev
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Blighted Lore", type="Equipment", value=value), *item["affixes"],
+        ]
+        assert proof["occurrences"][0]["position"] == 3
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Applies to all schools"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_creeping_dust_conduits_keep_exact_dual_element_spell_power():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, rev, value in (
+        (1141, "Creeping Dust Conduit", 689887, "94"),
+        (3909, "Legendary Creeping Dust Conduit", 688276, "142"),
+    ):
+        item, meta = raw[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["affixes"] == [dict(name="Arcane Augmentation", type="Untyped", value="9")]
+        assert proof["revision"] == meta["revid"] == rev
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Power of Creeping Dust", type="Equipment", value=value), *item["affixes"],
+        ]
+        assert proof["occurrences"][0]["position"] == 3
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Universal Spell Power"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_artblade_helms_exact_dual_element_spell_power():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, rev, value in (
+        (3194, "Helm of the Artblade", 685230, "87"),
+        (4541, "Legendary Helm of the Artblade", 685368, "156"),
+    ):
+        item, meta = raw[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["affixes"] == [] and item.get("rare") is True
+        assert proof["revision"] == meta["revid"] == rev
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Power of Creeping Dust", type="Equipment", value=value),
+        ]
+        assert proof["occurrences"][0]["position"] == 0
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] += " and Fire"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_sign_of_xoriat_exact_separate_trait_and_shout():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[7042]
+    meta = HM.load()["records"]["Sign of Xoriat"]
+    proof = source._rows(source.RECEIPTS)["Sign of Xoriat"]
+    assert item["affixes"] == []
+    assert proof["revision"] == meta["revid"] == 634749
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Required Trait: Chaotic (UMD", value="20"),
+        dict(name="Shout clicky", type="Bool", value=1),
+    ]
+    for i in (0, 1):
+        bad = deepcopy(proof)
+        bad["occurrences"][i]["tooltip"] += " changed"
+        with TestCase().assertRaisesRegex(ValueError, "exact trait or activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_adherent_pendants_exact_class_requirement_keeps_action_boost_separate():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, umd in (
+        (50, "Adherent's Pendant", 628161, "0"),
+        (1810, "Epic Adherent's Pendant", 629817, "16"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == [dict(name="Action Boost Charges", type="Enhancement", value="3")]
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Required Class: Paladin (UMD", value=umd), *item["affixes"],
+        ]
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] += " changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed direct class requirement"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_entropic_heartstones_exact_chaotic_trait():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev in (
+        (1803, "Entropic Heartstone", 629812),
+        (4184, "Legendary Entropic Heartstone", 632167),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Required Trait: Chaotic (UMD", value="0"),
+        ]
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Required Trait: Lawful (UMD: 0)"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact docent trait"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_chaosgarde_and_remlins_step_exact_lawful_trait():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev in ((863, "Chaosgarde", 628940), (6457, "Remlin's Step", 634183)):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name="Required Trait: Lawful (UMD", value="20"),
+        ]
+        bad = deepcopy(proof)
+        bad["occurrences"][0]["tooltip"] = "Required Trait: Chaotic (UMD: 20)"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact lawful trait"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_magi_class_and_starter_mace_fields():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, expected in (
+        (6634, "Robe of the Magi", 708657, [dict(name="Class Required: Wizard, Sorcerer, Bard (UMD", value="0")]),
+        (7, "+1 Starter Heavy Mace", 627668, [
+            dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="+1"),
+            dict(name="Starter", type="Bool", value=1),
+        ]),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == expected
+        for i in range(len(proof["occurrences"])):
+            bad = deepcopy(proof)
+            bad["occurrences"][i]["tooltip"] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_divine_artillery_exact_eldritch_rank_keeps_deception_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, deception, eldritch in (
+        (1464, "Divine Artillery", 666220, "3", "3"),
+        (1951, "Epic Divine Artillery", 666232, "9", "6"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == [dict(name="Deception", value=deception)]
+        assert source.restore(item, meta)["affixes"] == [
+            *item["affixes"], dict(name="Eldritch", value=eldritch),
+        ]
+        for field in ("tooltip", "rank_category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_legendary_blood_of_demons_exact_presence_keeps_raging_strength_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item = raw[5291]
+    meta = metadata[item["name"]]
+    assert meta["revid"] == 699724 and item["rare"] is True
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert item["affixes"] == [dict(name="Raging Strength", type="Untyped", value="3")]
+    assert source.restore(item, meta)["affixes"] == [dict(name="Bloodrage", type="Bool", value=1), *item["affixes"]]
+    assert raw[7599]["affixes"] == [dict(name="Raging Strength", type="Untyped", value="1")]
+    for key in ("tooltip", "category"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] += " changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact enhanced bloodrage"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_emerald_claw_amulet_and_headmans_hood_exact_separate_fear_clickies():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell in (
+        (1776, "Emerald Claw Amulet", 629776, "Cause Fear"),
+        (3156, "Headman's Hood", 631378, "Fear"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for key in ("tooltip", "category", "charges", "caster_level", "uses_per_day", "printed_recharge_per_day"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact fear activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_hooves_of_orcus_exact_shadow_walk_keeps_epic_unkor_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item = raw[3241]
+    meta = metadata[item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 699691
+    assert item["affixes"] == [] and item["rare"] is True
+    assert source.restore(item, meta)["affixes"] == [dict(name="Shadow Walk clicky", type="Bool", value=1)]
+    assert metadata["Epic Unkor's Cleaver"]["revid"] == 645951
+    assert raw[2385]["affixes"] == [dict(name="Jerky clicky", type="Bool", value=1)]
+    for key in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Shadow Walk"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_epic_crocodile_maw_and_epic_cloak_of_ice_exact_proc_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in (
+        (1924, "Epic Crocodile Maw", 672344, "Lifedrinker"),
+        (1900, "Epic Cloak of Ice", 684809, "Freezing Ice"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact proc presence"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_epic_linen_and_stinkpelt_exact_separate_curse_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in (
+        (2109, "Epic Linen Wraps", 630207, "Curse of Clumsiness"),
+        (2308, "Epic Stinkpelt's Hide", 630478, "Curse of Repulsiveness"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact curse presence"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    assert raw[2308]["armor_effect_source"] == "a4e9cdd6e7f1fd9581c2b25d012bd8de8889dabbf63536584444dbfb2d6696f4"
+
+
+def test_epic_weathered_targe_and_fernian_wraps_exact_material_stance_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in (
+        (2394, "Epic Weathered Targe", 630590, "Densewood"),
+        (2512, "Fernian Wraps", 672353, "Path of the Fire Dragon"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed material or stance flag"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_epic_scraps_exact_reinforced_fists_keeps_historical_kukri_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item = raw[2245]
+    meta = metadata[item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 672348 and item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Greater Reinforced Fists", type="Bool", value=1)]
+    assert raw[2562]["affixes"] == [dict(name="Unraveling Enchantments", type="Bool", value=1)]
+    assert "literal_wiki_source" not in raw[2562]
+    for key in ("tooltip", "category"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] += " changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact reinforced fists"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_ivy_wraps_and_epic_jidz_exact_poison_and_stance_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in (
+        (3362, "Ivy Wraps (level 15)", 672364, "Constitution Poison, Lesser"),
+        (2097, "Epic Jidz-Tet'ka", 696587, "Tet-zik, The Enlightened Change"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact poison or stance flag"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_girdle_of_giants_and_philter_exact_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect, error in (
+        (2836, "Girdle of Giants' Brawn (level 14)", 649423, "Curse of Dullness", "changed exact curse presence"),
+        (2867, "Gloaming Philter", 668211, "Special: Deals 10 to 60 Negative Energy Damage to nearby enemies, and possibly inflicting a negative level.", "changed exact philter presence"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category") + (("description",) if idx == 2867 else ()):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, error):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_linen_wraps_and_legendary_targe_exact_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect, error in (
+        (5505, "Linen Wraps", 633260, "Curse of Clumsiness", "changed exact curse presence"),
+        (5416, "Legendary Weathered Targe", 633177, "Densewood", "changed material or stance flag"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, error):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_ivy_wraps_level16_and_legendary_jidz_exact_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in (
+        (3363, "Ivy Wraps (level 16)", 672365, "Constitution Poison, Lesser"),
+        (4595, "Legendary Jidz-Tet'ka", 632500, "Legendary Tet-zik, The Enlightened Change"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact poison or stance flag"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_ivy_wraps_level17_and_perfected_jidz_exact_presence():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in (
+        (3364, "Ivy Wraps (level 17)", 672366, "Constitution Poison, Greater"),
+        (6211, "Perfected Jidz-Tet'ka", 633923, "Legendary Tet-zik, The Enlightened Change"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] += " changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact poison or stance flag"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_quarterstaff_curse_and_legendary_hooves_shadow_walk():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect, error, fields in (
+        (23, "-1 Quarterstaff of Lesser Halfling Bane", 682638, "Curse of Weakness", "changed exact curse presence", ("tooltip", "category", "printed_ml", "ml_category")),
+        (4552, "Legendary Hooves of Orcus", 699693, "Shadow Walk clicky", "changed exact Shadow Walk activation", ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day")),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in fields:
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, error):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_insightful_faith_preserves_turning_qualifiers_and_sacred_order():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, tail in (
+        (1257, "Dawn's Herald-Charm", 629324, [dict(name="Sacred", type="Bool", value=1)]),
+        (1604, "Drowned Priest's Torch", 629663, []),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Faith", type="Bool", value=1)] + tail
+        for field in ("tooltip", "category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Insightful Faith source"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_warblade_exact_blade_barrier_distinct_caster_levels():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, cl in (
+        (1710, "Echo of the Warblade", 678603, 13),
+        (4170, "Legendary Echo of the Warblade", 678637, 15),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["caster_level"] == cl
+        assert source.restore(item, meta)["affixes"] == [dict(name="Blade Barrier clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Blade Barrier activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_crownblade_exact_distinct_healing_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, cl in (
+        (1706, "Echo of the Crownblade", 678602, "Cure Moderate Wounds", 13),
+        (4169, "Legendary Echo of the Crownblade", 678636, "Heal", 15),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["caster_level"] == cl
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Crownblade healing activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_hammer_of_life_exact_mass_heal_charge_capacity_and_recharge():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, pos in (
+        (2067, "Epic Hammer of Life", 640358, 5),
+        (4503, "Legendary Hammer of Life", 632426, 0),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["position"] == pos
+        assert proof["occurrences"][0]["charges"] == 3
+        assert proof["occurrences"][0]["printed_recharge_per_day"] == 1
+        assert source.restore(item, meta)["affixes"] == [dict(name="Heal, Mass clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Mass Heal activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_dread_seas_exact_solid_fog_distinct_caster_levels():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, cl in (
+        (6565, "Ring of the Dread Seas", 634294, 5),
+        (4942, "Legendary Ring of the Dread Seas", 632771, 30),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["caster_level"] == cl
+        assert source.restore(item, meta)["affixes"] == [dict(name="Solid Fog clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Solid Fog activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_brooch_waterbreathing_exact_no_minimum_and_ring_revision_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = raw[681], metadata["Brooch of Waterbreathing"]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 628814 and item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Water Breathing clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Water Breathing activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    ring = raw[6548]
+    assert ring["name"] == "Ring of Waterbreathing" and metadata[ring["name"]]["revid"] == 634273
+    assert ring["affixes"] == [dict(name="Water Breathing clicky", type="Bool", value=1), dict(name="Starter", type="Bool", value=1)]
+
+
+def test_giyar_expeditious_retreat_exact_and_angers_step_held():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = raw[2841], metadata["Giyar's Boots of Dashing"]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 631095 and item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Expeditious Retreat clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Giyar Expeditious Retreat activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    angers = raw[152]
+    assert angers["name"] == "Anger's Step" and metadata[angers["name"]]["revid"] == 628265
+    assert angers["affixes"] == [dict(name="Expeditious Retreat clicky", type="Bool", value=1)]
+
+
+def test_expeditious_boots_and_onyx_exact_independent_activation():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, uses in (
+        (2459, "Expeditious Boots", 713827, "Expeditious Retreat", 1),
+        (6096, "Onyx of the Twelve", 633815, "Raise Dead", None),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["uses_per_day"] == uses
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact boot or Onyx activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_scepter_cone_of_cold_exact_and_mask_revision_hold():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = raw[6771], metadata["Scepter of the Ogre Magi"]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 634493 and item["affixes"] == []
+    assert proof["occurrences"][0]["position"] == 6
+    assert source.restore(item, meta)["affixes"] == [dict(name="Cone of Cold clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Scepter Cone of Cold activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    mask = raw[6667]
+    assert mask["name"] == "Royal Guard Mask" and metadata[mask["name"]]["revid"] == 693826
+    assert mask["affixes"] == [dict(name="Teleport clicky", type="Bool", value=1)]
+
+
+def test_jade_and_sapphire_twelve_exact_distinct_healing_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, cl, charges in (
+        (1389, "Diamond of the Twelve", 629471, "Cure Serious Wounds, Mass", 14, 5),
+        (3369, "Jade of the Twelve", 631611, "Panacea", 9, 2),
+        (6738, "Sapphire of the Twelve", 634464, "Cure Critical Wounds, Mass", 16, 5),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["caster_level"] == cl
+        assert proof["occurrences"][0]["charges"] == charges
+        assert proof["occurrences"][0]["uses_per_day"] is None
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Twelve healing activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_barbarian_spirit_exact_rage_and_ring_revision_hold():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = raw[315], metadata["Barbarian's Spirit"]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 628426 and item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Rage clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Barbarian's Spirit Rage activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    ring = raw[6530]
+    assert ring["name"] == "Ring of Rage" and metadata[ring["name"]]["revid"] == 634254
+    assert ring["affixes"] == [dict(name="Rage clicky", type="Bool", value=1)]
+
+
+def test_mystic_belt_exact_shield_and_protective_gloves_revision_hold():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = raw[5934], metadata["Mystic Belt"]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert proof["revision"] == meta["revid"] == 633650 and item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Shield clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Mystic Belt Shield activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    gloves = raw[6351]
+    assert gloves["name"] == "Protective Gloves" and metadata[gloves["name"]]["revid"] == 634055
+    assert gloves["affixes"] == [dict(name="Shield clicky", type="Bool", value=1)]
+
+
+def test_exact_searing_light_activation_variants():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, pos, recharge in (
+        (5769, "Minor Circlet of Blasting", 633497, 0, None),
+        (6264, "Pillar of Light", 633965, 6, 1),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["position"] == pos
+        assert proof["occurrences"][0]["printed_recharge_per_day"] == recharge
+        assert source.restore(item, meta)["affixes"] == [dict(name="Searing Light clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Searing Light activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_shard_trinket_activation_variants():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, charges in (
+        (6901, "Shard Trinket of Greater Restoration", 634618, "Greater Restoration", 20),
+        (6902, "Shard Trinket of Mass Hold Person", 634619, "Hold Person, Mass", 10),
+        (6903, "Shard Trinket of Mass Protection Elements", 634620, "Protection from Elements, Mass", 20),
+        (6905, "Shard Trinket of Summon Monster VII", 634622, "Summon Monster VII", 20),
+        (6906, "Shard Trinket of Sunburst", 714703, "Sunburst", 20),
+        (5733, "Medium Shard Trinket", 714702, "Cure Critical Wounds, Mass", 20),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["charges"] == charges
+        assert proof["occurrences"][0]["uses_per_day"] is None
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact shard trinket activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_dream_visor_exact_variants_preserve_compound_grant():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, ml, revision, value in ((1571, 12, 649061, "1"), (1572, 13, 649052, "1"),
+                                       (1573, 14, 649045, "2"), (1574, 23, 649066, "3"),
+                                       (1575, 24, 649050, "4"), (1576, 25, 649069, "5")):
+        name = f"Dream Visor (level {ml})"
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Dream Vision", type="Competence", value=value)]
+        assert proof["occurrences"][0]["position"] == 0
+        for key, value in (("tooltip", "Dream Vision +1"), ("rank_category", "Dream Vision 99 items")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = value
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_jellysight_exact_acid_intensity_both_variants():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, value in ((3372,"Jellysight",707455,"12"), (4591,"Legendary Jellysight",707452,"24")):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Acid Intensity", type="Enhancement", value=value)]
+        assert proof["occurrences"][0]["position"] == 0
+        for key, changed in (("tooltip", "Acid Intensity"), ("rank_category", "Acid Intensity +99% items")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = changed
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_muck_ascension_exact_acid_intensity_both_variants():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, value in ((5910,"Muck's Ascension",701975,"13"), (4772,"Legendary Muck's Ascension",701999,"25")):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Acid Intensity", type="Enhancement", value=value)]
+        assert proof["occurrences"][0]["position"] == 3
+        for key, changed in (("tooltip", "Acid Intensity"), ("rank_category", "Acid Intensity +99% items")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = changed
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_sceptre_oozing_hunger_exact_enhancement_intensity_keeps_insight():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, pos, value in (
+        (6782,"Sceptre of the Oozing Hunger",703490,5,"12"),
+        (5007,"Legendary Sceptre of the Oozing Hunger",703495,6,"25"),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name="Acid Intensity", type="Enhancement", value=value)]
+        assert proof["occurrences"][0]["position"] == pos
+        for key, changed in (("tooltip", "Acid Intensity"), ("rank_category", "Acid Intensity +99% items"), ("insight_tooltip", "Acid Intensity")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = changed
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_legendary_symbol_cube_intensity_printed_channels():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, effect in (
+        (3906,"Legendary Cracked Symbol of Lolth",707449,"Void Intensity"),
+        (4599,"Legendary Karazikar's Cube",711509,"Repair Intensity"),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Enhancement", value="24")]
+        assert proof["occurrences"][0]["position"] == 0
+        for key, changed in (("tooltip", effect), ("rank_category", "Intensity +99% items")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = changed
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_lightning_soles_manacles_intensity_printed_channels():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for index, name, revision, effect in (
+        (5502,"Lightning Soles",707450,"Lightning Intensity"),
+        (5610,"Mad Angels' Manacles",707448,"Radiance Intensity"),
+    ):
+        item, meta = roster[index], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == revision
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Enhancement", value="12")]
+        assert proof["occurrences"][0]["position"] == 0
+        for key, changed in (("tooltip", effect), ("rank_category", "Intensity +99% items")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = changed
+            with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_minotaur_horn_intensity_preserves_ruler_hold():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = roster[5780], metadata["Minotaur Calling Horn"]
+    proof = source._rows(source.RECEIPTS)["Minotaur Calling Horn"]
+    assert proof["revision"] == meta["revid"] == 707453
+    assert item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Sonic Intensity", type="Enhancement", value="12")]
+    assert proof["occurrences"][0]["position"] == 0
+    for key, changed in (("tooltip", "Sonic Intensity"), ("rank_category", "Intensity +99% items")):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = changed
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    assert roster[6680]["affixes"] == [dict(name="Kinetic Intensity", type="Enhancement", value="12")]
+
+
+def test_exact_legendary_cavernous_chill_intensity_and_wizardry_separate():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    item, meta = roster[3820], metadata["Legendary Cavernous Chill"]
+    proof = source._rows(source.RECEIPTS)["Legendary Cavernous Chill"]
+    assert proof["revision"] == meta["revid"] == 707457
+    assert item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Ice Intensity", type="Enhancement", value="24"),
+        dict(name="Wizardry", type="Enhancement", value="319"),
+    ]
+    assert [o["position"] for o in proof["occurrences"]] == [0, 2]
+    for key, changed in (("tooltip", "Ice Intensity"), ("rank_category", "Intensity +99% items")):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = changed
+        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    assert roster[2856]["affixes"] == [dict(name="Ki", type="Untyped", value="1")]
+
+
+def test_exact_lost_seekers_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, pos, charges, recharge in (
+        (2919, "Goggles of Grabbing", 631179, "Hold Person", 0, 1, None),
+        (5735, "Melt Wood Staff", 633476, "Melf's Acid Arrow", 1, 3, 1),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"]) == (pos, charges, 1, recharge)
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Lost Seekers activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_web_jump_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, charges, level in (
+        (5786, "Misery's Web", 633504, "Web", 1, 3),
+        (5815, "Morah's Belt", 633529, "Jump", 3, 15),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, charges, charges, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Web or Jump activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_doom_fireball_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, pos, charges, daily, level in (
+        (5866, "Morningstar of the Heretic", 633584, "Doom", 2, 3, 3, 1),
+        (5946, "Necklace of Fireballs", 633666, "Fireball", 0, 5, None, 5),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (pos, charges, daily, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Doom or Fireball activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_slumber_protection_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, spell, charges, level in (
+        (5995, "Night Hag's Heartstone", 633716, "Deep Slumber", 5, 5),
+        (6001, "Nightforge Darkhelm", 633722, "Protection from Evil", 3, 1),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, charges, charges, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=spell+" clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Slumber or Protection activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_penny_whistle_activation():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    name = "Penny Whistle"
+    item, meta = raw[6196], metadata[name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert proof["revision"] == meta["revid"] == 633912 and item["affixes"] == []
+    o = proof["occurrences"][0]
+    assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, 5, 5, None, 5)
+    assert source.restore(item, meta)["affixes"] == [dict(name="Summon Monster III clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Penny Whistle activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    ring = raw[6551]
+    assert ring["name"] == "Ring of the Ancestors" and metadata[ring["name"]]["revid"] == 634276
+    assert ring["affixes"] == [{"name": "Required Trait: Good (UMD", "value": "0"}, dict(name="Raise Dead clicky", type="Bool", value=1)]
+
+
+def test_exact_scorpion_mnemonic_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grant, pos, charges, daily, level in (
+        (6790, "Scorpion Staff", 634517, "Summon Monster II clicky", 1, 1, 1, 3),
+        (6904, "Shard Trinket of Mnemonic Enhancement", 634621, "Major Mnemonic Enhancer , No Recharges clicky", 0, 20, None, 15),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (pos, charges, daily, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        fields = ["tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"]
+        if idx == 6904:
+            assert o["printed_no_recharges"] == "No Recharges"
+            fields.append("printed_no_recharges")
+        for field in fields:
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact scorpion or mnemonic activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_mielikki_protection_variants():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, value in (
+        (3270, "Icon of Mielikki", 685236, "1"),
+        (2085, "Epic Icon of Mielikki", 685172, "5"),
+        (6685, 'Rune-Sigiled Belt', 634406, '2'),
+        (4978, 'Legendary Rune-Sigiled Belt', 632804, '6'),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["raw"]) == (3, 0) and "Resistance bonus to Saves vs Evil Monsters." in o["tooltip"]
+        assert source.restore(item, meta)["affixes"] == [dict(name="Protection from Evil", type="Deflection", value=value)]
+        for field in ("tooltip", "rank_category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "direct passive source or tooltip changed|changed direct Protection from Evil receipt"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_transmuter_hellfire_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grant, pos, level in (
+        (5704, "Master Transmuter's Staff", 691215, "Disintegrate clicky", 8, 11),
+        (4535, "Legendary Hellfire Crossbow", 668710, "Scorching Ray clicky", 5, 30),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (pos, 3, 3, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact transmuter or hellfire activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_blood_bellows_activation():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]["Blood's Bellows"]
+    item = raw[500]
+    proof = source._rows(source.RECEIPTS)["Blood's Bellows"]
+    assert proof["revision"] == meta["revid"] == 628620 and item["affixes"] == []
+    o = proof["occurrences"][0]
+    assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, 3, 3, None, 14)
+    assert source.restore(item, meta)["affixes"] == [dict(name="Greater Shout clicky", type="Bool", value=1)]
+    for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaisesRegex(ValueError, "changed exact Blood's Bellows activation"):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_teleport_rod_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grant, level, daily in (
+        (6650, "Rod of Greater Teleport", 659192, "Greater Teleport clicky", 15, None),
+        (6657, "Rod of Teleport", 714591, "Teleport clicky", 9, "None/day"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_daily"], o["printed_recharge_per_day"], o["caster_level"]) == (1, 50, None, daily, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_daily", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact teleport rod activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_healing_rod_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grant, level in (
+        (6652, "Rod of Heal Light Wounds", 634372, "Heal Light Wounds clicky", 3),
+        (6653, "Rod of Heal Moderate Wounds", 642882, "Heal Moderate Wounds clicky", 5),
+        (6654, 'Rod of Heal Serious Wounds', 642884, 'Heal Serious Wounds clicky', 7),
+        (6651, 'Rod of Heal Critical Wounds', 642549, 'Heal Critical Wounds clicky', 9),
+        (6656, 'Rod of Superior Healing', 642548, 'Superior Healing clicky', 9),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (1, 50, None, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact healing rod activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_broom_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grant, charges, level in (
+        (5528, 'Long Broom of Mystery', 720737, 'Flaming Sphere clicky', 5, 5),
+        (7014, 'Short Broom of Mystery', 720798, 'Purple Faerie Fire clicky', 3, 3),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, charges, 1, 1, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact broom activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_helm_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grant, charges, daily, extra in (
+        (6764, "Scary Festival Mask", 722275, "Scare clicky", 8, None, "historical_charge_note"),
+        (3239, "Hood of Unrest", 720821, "Move like the Night clicky", 1, 1, "cooldown_note"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, charges, daily, None, 3)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description", extra):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact helm activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_night_horrors():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, typ, extra in (
+        (1353, "Delighter's Docent", 720822, "Docents", "race_requirement"),
+        (6495, "Reveler's Regalia", 720800, "Cloth armor", "race_exclusion"),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["type"] == typ
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, 1, 1, None, 3)
+        assert source.restore(item, meta)["affixes"] == [dict(name="Night Horrors clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description", "binding", extra):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Night Horrors activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_death_lomizir_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, typ, grant, cl, charges, extra in (
+        (1273, "Death's Smile", 720805, "Head items", "Shadow Weapons clicky", 1, 1, ("duration_note", "sentient_note")),
+        (5527, "Lomizir's To-Do List", 633280, "Trinket items", "Order's Wrath clicky", 10, 3, ("name_note", "introduction_note")),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["type"] == typ
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (0, charges, charges, None, cl)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description", "binding", *extra):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Death's Smile / Lomizir activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_swirl_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, pos, cl, charges in (
+        (1703, "Echo of Wave", 722304, 8, "N/A", 1),
+        (4166, "Legendary Echo of Wave", 722378, 9, None, 1),
+        (6448, "Reflection of Wave", 654939, 7, None, 3),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level_printed"]) == (pos, charges, charges, None, cl)
+        assert source.restore(item, meta)["affixes"] == [dict(name="Swirling Icy Shield clicky", type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level_printed", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "unequip_note", "mechanic"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Swirling Icy Shield activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        for field in o["mechanic"]:
+            bad = deepcopy(proof)
+            bad["occurrences"][0]["mechanic"][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Swirling Icy Shield activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_bewildering_smoke():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, grants in (
+        (7715, "The Legendary Willbreaker", 713490, [dict(name="Critical Bewildering", value="3"), dict(name="Bewildering", type="Bool", value=1)]),
+        (2941, "Goristro-Hide Bracers", 707422, [dict(name="Smoke Screen", type="Enhancement", value="21")]),
+        (5174, 'Legendary Spectre Deflector (level 36)', 722691, [{'name': 'Protection from Evil', 'type': 'Deflection', 'value': '7'}]),
+        (4883, 'Legendary Purple Chiton Pouch', 707321, [{'name': 'Power in Pact', 'type': 'Enhancement', 'value': '3'}]),
+        (319, "Baron Aubrecker's Family Amulet", 691087, [{'name': 'Power in Pact', 'type': 'Enhancement', 'value': '1'}]),
+        (3591, "Legendary Baron Aubrecker's Family Amulet", 689834, [{'name': 'Power in Pact', 'type': 'Enhancement', 'value': '3'}]),
+        (6086, 'Official Kobold Union Buckle', 685479, [{'name': 'Speed', 'type': 'Enhancement', 'value': '15'}]),
+        (5679, 'Mantle of the Deep', 690655, [{'name': 'Feather Falling', 'type': 'Bool', 'value': 1}]),
+        (707, 'Burning Blade of Estelar', 682900, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '2'}]),
+        (3717, 'Legendary Burning Blade of Estelar', 683341, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}]),
+        (1606, "Drysvayla's Razor", 683734, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '2'}]),
+        (4095, "Legendary Drysvayla's Razor", 683735, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}]),
+        (7537, "Tailara's Wraps", 683275, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '3'}]),
+        (5295, 'Legendary The Dragon Dagger', 718182, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}]),
+        (3127, 'Hallowsphere', 631350, [{'name': 'Illusory Death', 'value': '1'}]),
+        (4502, 'Legendary Hallowsphere', 632425, [{'name': 'Illusory Death', 'value': '3'}]),
+        (29, 'Abyssal Arbalest', 700102, [{'name': 'Vampirism', 'type': 'Bool', 'value': 1}]),
+        (1245, 'Dark Star of the Deep', 707037, [{'name': 'Vampirism', 'type': 'Bool', 'value': 1}]),
+        (653, 'Brightgaze', 691049, [{'name': 'Radiant Glory', 'value': '2'}]),
+        (3490, 'Lantern Ring', 693982, [{'name': 'Radiant Glory', 'value': '2'}]),
+        (160, 'Antithesis', 708653, [{'name': 'Ice Guard', 'value': '2'}]),
+        (2754, 'Frozen Plate', 708371, [{'name': 'Ice Guard', 'value': '2'}]),
+        (6140, "Page Regalia: Divinity's Hand", 691073, [{'name': 'Purifying Flame Lore', 'type': 'Equipment', 'value': '23'}]),
+        (7298, 'Staff of Irian', 690675, [{'name': 'Purifying Flame Lore', 'type': 'Equipment', 'value': '21'}]),
+        (5149, "Legendary Slave Master's Staff", 690661, [{'name': 'Elemental Resonance', 'type': 'Equipment', 'value': '142'}]),
+        (3318, 'Infused Chaos Docent', 687196, [{'name': 'Lesser Evocation Augmentation', 'value': '9'}, {'name': 'Power Drain', 'type': 'Bool', 'value': 1}]),
+        (3319, 'Infused Chaosrobe', 708654, [{'name': 'Lesser Evocation Augmentation', 'value': '9'}, {'name': 'Power Drain', 'type': 'Bool', 'value': 1}]),
+        (6219, 'Perfected Salt-Pearl Ring', 691050, [{'name': 'Anthem Melody: La Victoria!', 'type': 'Bool', 'value': 1}]),
+        (7491, 'Syne, the Way of the Melody', 691393, [{'name': 'Anthem Melody: La Victoria!', 'type': 'Bool', 'value': 1}]),
+        (6367, 'Purple Dragon Gauntlets', 634071, [{'name': "Knight's Loyalty", 'type': 'Bool', 'value': 1}]),
+        (6368, 'Purple Dragon Helm', 634072, [{'name': "Knight's Loyalty", 'type': 'Bool', 'value': 1}]),
+        (6298, 'Poison-Tipped Crossbow', 666311, [{'name': 'Poison', 'type': 'Bool', 'value': 1}]),
+        (6791, 'Scorpion Tail Shortbow', 634518, [{'name': 'Poison', 'type': 'Bool', 'value': 1}]),
+        (6660, 'Rose Colored Goggles', 722359, [{'name': 'Echoes of 2006: Take a trip into the past!', 'type': 'Bool', 'value': 1}]),
+        (196, "Arlyn's Staff", 628309, [{'name': 'Force', 'type': 'Bool', 'value': 1}]),
+        (5715, 'Maul of Might', 633452, [{'name': 'Force', 'type': 'Bool', 'value': 1}]),
+        (5033, 'Legendary Shard of Vollun', 632846, [{'name': 'Radiance Guard', 'type': 'Bool', 'value': 1}]),
+        (3265, "Hyrsam's Fiddle", 631504, [{'name': 'Inspiration of the Inferno', 'type': 'Bool', 'value': 1}]),
+        (2481, 'Faedark Faerielights', 686467, [{'name': 'Illusory Death', 'value': '3'}, {'name': 'Wizardry', 'type': 'Quality', 'value': '67'}]),
+        (5276, "Legendary Tailara's Wraps", 683276, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}]),
+        (5173, 'Legendary Spectre Deflector (level 32)', 722690, [{'name': 'Protection from Evil', 'type': 'Deflection', 'value': '6'}]),
+        (6748, 'Scales of Demogorgon', 699161, [{'name': 'Smoke Screen', 'type': 'Enhancement', 'value': '21'}]),
+        (4997, 'Legendary Scales of Demogorgon', 699722, [dict(name="Smoke Screen", type="Enhancement", value="39")]),
+        (4399, 'Legendary Goristro-Hide Bracers', 707400, [dict(name="Smoke Screen", type="Enhancement", value="39")]),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == grants
+        for i, o in enumerate(proof["occurrences"]):
+            for field in ("tooltip", "position", "raw") + (("rank_category",) if "rank_category" in o else ()) + (("rank_categories",) if "rank_categories" in o else ()) + (("description", "qualifier", "host_categories") if name == "Rose Colored Goggles" else ()):
+                bad = deepcopy(proof)
+                bad["occurrences"][i][field] = "changed"
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_exact_enhanced_bloodrage_chains_goggles():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, pos in (
+        (5289, "Legendary The Baron's Bandolier", 685437, 0),
+        (3641, "Legendary Blood-Stained Doctor's Gloves", 685273, 3),
+        (4893, 'Legendary Raptor Teeth Necklace', 632725, 0),
+        (7692, 'The Labrythine Edge', 722370, 7),
+        (3831, "Legendary Chains of Yeenoghu", 700046, 1),
+        (4390, "Legendary Goggles of the Berserker", 685337, 0),
+    ):
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["position"] == pos
+        assert source.restore(item, meta)["affixes"] == [dict(name="Bloodrage", type="Bool", value=1)]
+        for key in ("tooltip", "category", "position", "raw"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+
+def test_exact_breastplate_flute_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, pos, grant, charges, level in [(6278, 'Planar Gird', 693921, 0, 'Greater Heroism clicky', 1, 11), (1533, 'Dragoncrafted Breastplate', 708269, 1, 'Cure Serious Wounds clicky', 1, 7), (1842, 'Epic Boneshard Flute', 708893, 5, 'Control Undead clicky', 3, 14)]:
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (pos, charges, charges, None, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description") + (("history_notice", "history_category") if "history_notice" in o else ()):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact breastplate/flute activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+
+def test_exact_seafog_specials():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in [(5459, 'Lesser Vial of Seafog', 716580, 'Special: Casts Obscuring Mist at caster level 10.'), (8068, 'Vial of Seafog', 716581, 'Special: Casts Fog Cloud at caster level 10.')]:
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category", "description", "page_heading", "item_table_heading", "damage"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact Seafog special"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+
+def test_exact_travel_page_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, pos, grant, charges, day, recharge, level in [(5457, 'Lesser Pendant of Travel', 682639, 0, 'Warp Time clicky', 20, None, None, 10), (6142, 'Page Regalia: Unsanctioned Arcana', 689074, 0, 'Turn the Page clicky', 5, 5, 5, 12)]:
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        o = proof["occurrences"][0]
+        assert (o["position"], o["charges"], o["uses_per_day"], o["printed_recharge_per_day"], o["caster_level"]) == (pos, charges, day, recharge, level)
+        assert source.restore(item, meta)["affixes"] == [dict(name=grant, type="Bool", value=1)]
+        for field in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml", "ml_category", "description") + (("scope_note",) if "scope_note" in o else ()):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact travel/page activation"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+
+def test_exact_breeze_quarantine():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, rev, effect in [(1098, 'Coronach', 682849, 'Coronach'), (644, 'Breeze', 691302, 'Slicing Winds'), (6373, 'Quarantine', 690554, 'Occasional Overcooling')]:
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for field in ("tooltip", "category", "required_trait"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaisesRegex(ValueError, "changed exact proc presence"):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)

@@ -81,6 +81,9 @@ _DIRECT_PASSIVE_FIELDS = {
         'Resistance +6: Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.', {'name': 'Resistance', 'type': 'Resistance', 'value': '6'}),
     'Goggles of the Inquisition': (631188, 1, 'Intimidate +5',
         'Intimidate +5: Passive: +5 Competence bonus to the Intimidate skill.', {'name': 'Intimidate', 'type': 'Competence', 'value': '5'}),
+    # Both variants independently state +5 enhancement Bluff; the existing proc is not scored.
+    'Sunken Obscurity': (672483, 3, "Improved Deception", 'Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.', {'name': 'Improved Deception', 'type': 'Enhancement', 'value': '5'}),
+    'Legendary Sunken Obscurity': (672470, 3, "Improved Deception", 'Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.', {'name': 'Improved Deception', 'type': 'Enhancement', 'value': '5'}),
     # Preserve the printed rank; fixed_power converts it to +20 SP after assembly.
     'Necromantic Robe': (708622, 2, 'Power II',
         'Power II: Passive: +20 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', {'name': 'Power', 'type': 'Enhancement', 'value': '2'}),
@@ -98,6 +101,110 @@ _DIRECT_PASSIVE_FIELDS = {
         'This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength.', {'name': 'Strength', 'type': 'Enhancement', 'value': '6'}),
     'Legendary Cavernous Chill': (707457, 2, 'Wizardry +319',
         '+319 Enhancement bonus to spell points.', {'name': 'Wizardry', 'type': 'Enhancement', 'value': '319'}),
+}
+
+
+_DIRECT_PASSIVE_FIELDS_BY_POSITION = {
+    ('Legendary The Dragon Dagger', 4): (718182, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
+    ('Hallowsphere', 3): (631350, 3, 'Illusory Death 1', 'Illusory Death 1Illusory Death 1: Increases your caster level when casting illusion and necromancy spells by 1.', {'name': 'Illusory Death', 'value': '1'}),
+    ('Legendary Hallowsphere', 3): (632425, 3, 'Illusory Death 3', 'Illusory Death 3Illusory Death 3: Increases your caster level when casting illusion and necromancy spells by 3.', {'name': 'Illusory Death', 'value': '3'}),
+    ('Abyssal Arbalest', 4): (700102, 4, 'Vampirism 1', 'Vampirism 1Vampirism 1: This weapon thirsts for the blood of your enemies, healing you for +1d2 hit points with each hit.Note: internal cooldown of 1 second.', {'name': 'Vampirism', 'type': 'Bool', 'value': 1}),
+    ('Dark Star of the Deep', 4): (707037, 4, 'Vampirism 1', 'Vampirism 1Vampirism 1: This weapon thirsts for the blood of your enemies, healing you for +1d2 hit points with each hit.Note: internal cooldown of 1 second.', {'name': 'Vampirism', 'type': 'Bool', 'value': 1}),
+    ('Brightgaze', 3): (691049, 3, 'Radiant Glory 2', 'Radiant Glory 2Radiant Glory 2: On Harmful Spellcast: Do an additional 2d62 to 12 Light damage. This effect scales with Light Spell Power. Cooldown: 1 second.', {'name': 'Radiant Glory', 'value': '2'}),
+    ('Lantern Ring', 2): (693982, 2, 'Radiant Glory 2', 'Radiant Glory 2Radiant Glory 2: On Harmful Spellcast: Do an additional 2d62 to 12 Light damage. This effect scales with Light Spell Power. Cooldown: 1 second.', {'name': 'Radiant Glory', 'value': '2'}),
+    ('Antithesis', 4): (708653, 4, 'Ice Guard II', 'Ice Guard IIIce Guard II: When Hit in Melee: Deals 2 to 8 Cold damage to your attacker.', {'name': 'Ice Guard', 'value': '2'}),
+    ('Frozen Plate', 4): (708371, 4, 'Ice Guard II', 'Ice Guard IIIce Guard II: When Hit in Melee: Deals 2 to 8 Cold damage to your attacker.', {'name': 'Ice Guard', 'value': '2'}),
+    ("Page Regalia: Divinity's Hand", 1): (691073, 1, 'Purifying Flame Lore +23%', 'Purifying Flame Lore +23%Purifying Flame Lore +23: Passive: Your Fire and Light spells gain a +23% Equipment bonus to their chance to critical hit.', {'name': 'Purifying Flame Lore', 'type': 'Equipment', 'value': '23'}),
+    ('Staff of Irian', 3): (690675, 3, 'Purifying Flame Lore +21%', 'Purifying Flame Lore +21%Purifying Flame Lore +21: Passive: Your Fire and Light spells gain a 21% Equipment bonus to their chance to critical hit.', {'name': 'Purifying Flame Lore', 'type': 'Equipment', 'value': '21'}),
+    ("Legendary Slave Master's Staff", 6): (690661, 6, 'Elemental Resonance +142', 'Elemental Resonance +142Elemental Resonance +142: Passive: +142 Equipment bonus to Acid, Fire, Electric and Cold Spell Power.', {'name': 'Elemental Resonance', 'type': 'Equipment', 'value': '142'}),
+    ('Infused Chaos Docent', 1): (687196, 1, 'Lesser Evocation Augmentation IX', 'Lesser Evocation Augmentation IX Evocation Augmentation IX: This item increases your caster level when casting  ninth level or lower evocation spells by one.', {'name': 'Lesser Evocation Augmentation', 'value': '9'}),
+    ('Infused Chaosrobe', 1): (708654, 1, 'Lesser Evocation Augmentation IX', 'Lesser Evocation Augmentation IX Evocation Augmentation IX: This item increases your caster level when casting  ninth level or lower evocation spells by one.', {'name': 'Lesser Evocation Augmentation', 'value': '9'}),
+    ('Perfected Salt-Pearl Ring', 5): (691050, 5, 'Anthem Melody: La Victoria!', 'Anthem Melody: La Victoria!Anthem Melody: La Victoria!: Sing the anthem of your heart! Your Inspire Courage grants you and your allies +1 additional attack, damage, saves versus Fear, and +3 additional Universal Spell Power.', {'name': 'Anthem Melody: La Victoria!', 'type': 'Bool', 'value': 1}),
+    ('Syne, the Way of the Melody', 1): (691393, 1, 'Anthem Melody: La Victoria!', 'Anthem Melody: La Victoria!Anthem Melody: La Victoria!: Sing the anthem of your heart! Your Inspire Courage grants you and your allies +1 additional attack, damage, saves versus Fear, and +3 additional Universal Spell Power.', {'name': 'Anthem Melody: La Victoria!', 'type': 'Bool', 'value': 1}),
+    ('Purple Dragon Gauntlets', 3): (634071, 3, "Knight's Loyalty", "Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.", {'name': "Knight's Loyalty", 'type': 'Bool', 'value': 1}),
+    ('Purple Dragon Helm', 3): (634072, 3, "Knight's Loyalty", "Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.", {'name': "Knight's Loyalty", 'type': 'Bool', 'value': 1}),
+    ('Poison-Tipped Crossbow', 1): (666311, 1, 'Poison', 'PoisonPoison: This weapon is dripping with poison. It deals an additional 1d61 to 6 poison damage on a successful hit.', {'name': 'Poison', 'type': 'Bool', 'value': 1}),
+    ('Scorpion Tail Shortbow', 1): (634518, 1, 'Poison', 'PoisonPoison: This weapon is dripping with poison. It deals an additional 1d61 to 6 poison damage on a successful hit.', {'name': 'Poison', 'type': 'Bool', 'value': 1}),
+    ('Rose Colored Goggles', 0): (722359, 0, 'Echoes of 2006: Take a trip into the past!', 'Echoes of 2006: Take a trip into the past!', {'name': 'Echoes of 2006: Take a trip into the past!', 'type': 'Bool', 'value': 1}),
+    ("Arlyn's Staff", 2): (628309, 2, 'Force', 'ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit.', {'name': 'Force', 'type': 'Bool', 'value': 1}),
+    ('Maul of Might', 1): (633452, 1, 'Force', 'ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit.', {'name': 'Force', 'type': 'Bool', 'value': 1}),
+    ('Legendary Shard of Vollun', 4): (632846, 4, 'Hidden effect: Radiance Guard', 'Hidden effect: Radiance GuardRadiance Guard: This item is imbued with a brilliant, radiant power. When the wearer of this item is successfully attacked in melee, the attacker has a chance of being hit by 4d6 points of light damage and has a chance of being blinded.', {'name': 'Radiance Guard', 'type': 'Bool', 'value': 1}),
+    ("Hyrsam's Fiddle", 6): (631504, 6, 'Inspiration of the Inferno', 'Inspiration of the InfernoInspiration of the Inferno: While this Fiddle is equipped, you will use it to perform your Bardic Music.', {'name': 'Inspiration of the Inferno', 'type': 'Bool', 'value': 1}),
+    ('Faedark Faerielights', 1): (686467, 1, 'Illusory Death 3', 'Illusory Death 3Illusory Death 3: Increases your caster level when casting illusion and necromancy spells by 3.', {'name': 'Illusory Death', 'value': '3'}),
+    ("Legendary Tailara's Wraps", 4): (683276, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
+    ("Tailara's Wraps", 6): (683275, 6, "Dragon's Edge 3", "Dragon's Edge 3Dragon's Edge 3: +9% Enhancement bonus to bypass enemy Fortification. On Crit: 3d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '3'}),
+    ("Legendary Drysvayla's Razor", 4): (683735, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
+    ("Drysvayla's Razor", 4): (683734, 4, "Dragon's Edge 2", "Dragon's Edge 2Dragon's Edge 2: +8% Enhancement bonus to bypass enemy Fortification. On Crit: 2d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '2'}),
+    ('Legendary Burning Blade of Estelar', 4): (683341, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
+    ('Burning Blade of Estelar', 4): (682900, 4, "Dragon's Edge 2", "Dragon's Edge 2Dragon's Edge 2: +8% Enhancement bonus to bypass enemy Fortification. On Crit: 2d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '2'}),
+    ('Mantle of the Deep', 2): (690655, 2, 'Feather Falling', 'Feather FallingFeather Falling: This item is engraved with feathers and bestows a powerful magical effect. Whenever the wearer begins to fall from any height, this effect slows the descent dramatically, causing the wearer to fall like a feather.', {'name': 'Feather Falling', 'type': 'Bool', 'value': 1}),
+    ('Official Kobold Union Buckle', 0): (685479, 0, 'Speed +15%', ' Speed +15% Speed +15%: +15% enhancement bonus to movement speed, 5% bonus to attack speed.', {'name': 'Speed', 'type': 'Enhancement', 'value': '15'}),
+    ("Legendary Baron Aubrecker's Family Amulet", 0): (689834, 0, 'Power in Pact +3', ' Power in Pact +3 Power in Pact +3: You gain a +3 Enhancement bonus to Pact Dice.', {'name': 'Power in Pact', 'type': 'Enhancement', 'value': '3'}),
+    ("Baron Aubrecker's Family Amulet", 0): (691087, 0, 'Power in Pact +1', ' Power in Pact +1 Power in Pact +1: You gain a +1 Enhancement bonus to Pact Dice.', {'name': 'Power in Pact', 'type': 'Enhancement', 'value': '1'}),
+    ('Legendary Purple Chiton Pouch', 0): (707321, 0, 'Power in Pact +3', ' Power in Pact +3 Power in Pact +3: You gain a +3 Enhancement bonus to Pact Dice.', {'name': 'Power in Pact', 'type': 'Enhancement', 'value': '3'}),
+    ('Legendary Spectre Deflector (level 36)', 1): (722691, 1, 'Protection from Evil +7', 'Protection from Evil +7Protection from Evil +7: You have a +7 Deflection bonus to AC, and a +7 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '7'}),
+    ('Scales of Demogorgon', 5): (699161, 5, 'Smoke Screen +21%', 'Smoke Screen +21%Smoke Screen +21%: +21% Enhancement bonus to Concealment Percentage.', {'name': 'Smoke Screen', 'type': 'Enhancement', 'value': '21'}),
+    ('Legendary Spectre Deflector (level 32)', 1): (722690, 1, 'Protection from Evil +6', 'Protection from Evil +6Protection from Evil +6: You have a +6 Deflection bonus to AC, and a +6 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '6'}),
+    ('Legendary Goristro-Hide Bracers', 2): (707400, 2, 'Smoke Screen +39%', 'Smoke Screen +39%Smoke Screen +39%: +39% Enhancement bonus to Concealment Percentage.', {'name': 'Smoke Screen', 'type': 'Enhancement', 'value': '39'}),
+    ('Legendary Scales of Demogorgon', 5): (699722, 5, 'Smoke Screen +39%', 'Smoke Screen +39%Smoke Screen +39%: +39% Enhancement bonus to Concealment Percentage.', {'name': 'Smoke Screen', 'type': 'Enhancement', 'value': '39'}),
+    ('The Legendary Willbreaker', 3): (713490, 3, 'Critical Bewildering 3', 'Critical Bewildering 3Critical Bewildering 3: This deadly weapon saps the willpower and sense from your enemies, dealing 3 Wisdom damage on each critical hit.', {'name': 'Critical Bewildering', 'value': '3'}),
+    ('The Legendary Willbreaker', 4): (713490, 4, 'Bewildering 3', 'Bewildering 3Bewildering 3: This weapon saps the willpower and sense from your enemies, dealing 3 Wisdom damage on each hit.', {'name': 'Bewildering', 'type': 'Bool', 'value': 1}),
+    ('Goristro-Hide Bracers', 2): (707422, 2, 'Smoke Screen +21%', 'Smoke Screen +21%Smoke Screen +21%: +21% Enhancement bonus to Concealment Percentage.', {'name': 'Smoke Screen', 'type': 'Enhancement', 'value': '21'}),
+    ('Rune-Sigiled Belt', 3): (634406, 3, 'Protection from Evil +2', 'Protection from Evil +2Protection from Evil +2: You have a +2 Deflection bonus to AC, and a +2 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '2'}),
+    ('Legendary Rune-Sigiled Belt', 3): (632804, 3, 'Protection from Evil +6', 'Protection from Evil +6Protection from Evil +6: You have a +6 Deflection bonus to AC, and a +6 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '6'}),
+    ('Icon of Mielikki', 3): (685236, 3, 'Protection from Evil +1', 'Protection from Evil +1Protection from Evil +1: You have a +1 Deflection bonus to AC, and a +1 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '1'}),
+    ('Epic Icon of Mielikki', 3): (685172, 3, 'Protection from Evil +5', 'Protection from Evil +5Protection from Evil +5: You have a +5 Deflection bonus to AC, and a +5 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '5'}),
+    ('Legendary Cavernous Chill', 0): (707457, 0, 'Ice Intensity +24%', ' Ice Intensity +24% Ice Intensity +24%: +24% Enhancement bonus to critical damage with Cold spells.', {'name': 'Ice Intensity', 'type': 'Enhancement', 'value': '24'}),
+    ('Minotaur Calling Horn', 0): (707453, 0, 'Sonic Intensity +12%', ' Sonic Intensity +12% Sonic Intensity +12%: +12% Enhancement bonus to critical damage with Sonic spells.', {'name': 'Sonic Intensity', 'type': 'Enhancement', 'value': '12'}),
+    ('Lightning Soles', 0): (707450, 0, 'Lightning Intensity +12%', ' Lightning Intensity +12% Lightning Intensity +12%: +12% Enhancement bonus to critical damage with Electric spells.', {'name': 'Lightning Intensity', 'type': 'Enhancement', 'value': '12'}),
+    ("Mad Angels' Manacles", 0): (707448, 0, 'Radiance Intensity +12%', ' Radiance Intensity +12% Radiance Intensity +12%: +12% Enhancement bonus to critical damage with Light and Alignment spells.', {'name': 'Radiance Intensity', 'type': 'Enhancement', 'value': '12'}),
+    ('Legendary Cracked Symbol of Lolth', 0): (707449, 0, 'Void Intensity +24%', ' Void Intensity +24% Void Intensity +24%: +24% Enhancement bonus to critical damage with Negative and Poison spells.', {'name': 'Void Intensity', 'type': 'Enhancement', 'value': '24'}),
+    ("Legendary Karazikar's Cube", 0): (711509, 0, 'Repair Intensity +24%', ' Repair Intensity +24% Repair Intensity +24%: +24% Enhancement bonus to critical damage with Repair and Rust spells.', {'name': 'Repair Intensity', 'type': 'Enhancement', 'value': '24'}),
+    ('Sceptre of the Oozing Hunger', 5): (703490, 5, 'Acid Intensity +12%', ' Acid Intensity +12% Acid Intensity +12%: +12% Enhancement bonus to critical damage with Acid spells.', {'name': 'Acid Intensity', 'type': 'Enhancement', 'value': '12'}),
+    ('Legendary Sceptre of the Oozing Hunger', 6): (703495, 6, 'Acid Intensity +25%', ' Acid Intensity +25% Acid Intensity +25%: +25% Enhancement bonus to critical damage with Acid spells.', {'name': 'Acid Intensity', 'type': 'Enhancement', 'value': '25'}),
+    ("Muck's Ascension", 3): (701975, 3, 'Acid Intensity +13%', ' Acid Intensity +13% Acid Intensity +13%: +13% Enhancement bonus to critical damage with Acid spells.', {'name': 'Acid Intensity', 'type': 'Enhancement', 'value': '13'}),
+    ("Legendary Muck's Ascension", 3): (701999, 3, 'Acid Intensity +25%', ' Acid Intensity +25% Acid Intensity +25%: +25% Enhancement bonus to critical damage with Acid spells.', {'name': 'Acid Intensity', 'type': 'Enhancement', 'value': '25'}),
+    ('Jellysight', 0): (707455, 0, 'Acid Intensity +12%', ' Acid Intensity +12% Acid Intensity +12%: +12% Enhancement bonus to critical damage with Acid spells.', {'name': 'Acid Intensity', 'type': 'Enhancement', 'value': '12'}),
+    ('Legendary Jellysight', 0): (707452, 0, 'Acid Intensity +24%', ' Acid Intensity +24% Acid Intensity +24%: +24% Enhancement bonus to critical damage with Acid spells.', {'name': 'Acid Intensity', 'type': 'Enhancement', 'value': '24'}),
+    ('Dream Visor (level 24)', 0): (649050, 0, 'Dream Vision +4', 'Dream Vision +4Dream Vision +4: Passive: +4 Competence bonus to Attack and Damage rolls.  your melee and ranged attacks are also able to bypass the miss chance for attacking Incorporeal enemies as if they had Ghost Touch.', {'name': 'Dream Vision', 'type': 'Competence', 'value': '4'}),
+    ('Dream Visor (level 25)', 0): (649069, 0, 'Dream Vision +5', 'Dream Vision +5Dream Vision +5: Passive: +5 Competence bonus to Attack and Damage rolls.  your melee and ranged attacks are also able to bypass the miss chance for attacking Incorporeal enemies as if they had Ghost Touch.', {'name': 'Dream Vision', 'type': 'Competence', 'value': '5'}),
+    ('Dream Visor (level 14)', 0): (649045, 0, 'Dream Vision +2', 'Dream Vision +2Dream Vision +2: Passive: +2 Competence bonus to Attack and Damage rolls.  your melee and ranged attacks are also able to bypass the miss chance for attacking Incorporeal enemies as if they had Ghost Touch.', {'name': 'Dream Vision', 'type': 'Competence', 'value': '2'}),
+    ('Dream Visor (level 23)', 0): (649066, 0, 'Dream Vision +3', 'Dream Vision +3Dream Vision +3: Passive: +3 Competence bonus to Attack and Damage rolls.  your melee and ranged attacks are also able to bypass the miss chance for attacking Incorporeal enemies as if they had Ghost Touch.', {'name': 'Dream Vision', 'type': 'Competence', 'value': '3'}),
+    ('Dream Visor (level 12)', 0): (649061, 0, 'Dream Vision +1', 'Dream Vision +1Dream Vision +1: Passive: +1 Competence bonus to Attack and Damage rolls.  your melee and ranged attacks are also able to bypass the miss chance for attacking Incorporeal enemies as if they had Ghost Touch.', {'name': 'Dream Vision', 'type': 'Competence', 'value': '1'}),
+    ('Dream Visor (level 13)', 0): (649052, 0, 'Dream Vision +1', 'Dream Vision +1Dream Vision +1: Passive: +1 Competence bonus to Attack and Damage rolls.  your melee and ranged attacks are also able to bypass the miss chance for attacking Incorporeal enemies as if they had Ghost Touch.', {'name': 'Dream Vision', 'type': 'Competence', 'value': '1'}),
+    ('Divine Artillery', 2): (666220, 2, 'Eldritch III', 'Eldritch IIIEldritch III: On Hit: 3d43 to 12 Force Damage.', {'name': 'Eldritch', 'value': '3'}),
+    ('Epic Divine Artillery', 2): (666232, 2, 'Eldritch VI', 'Eldritch VIEldritch VI: On Hit: 6d46 to 24 Force Damage.', {'name': 'Eldritch', 'value': '6'}),
+    ('+1 Starter Heavy Mace', 1): (627668, 1, '+1 Enhancement Bonus', '+1 Enhancement Bonus+1 Enhancement Bonus: +1 enhancement bonus to attack and damage rolls.', {'name': 'Enhancement Bonus (Weapon)', 'type': 'Enhancement', 'value': '+1'}),
+    ('Helm of the Artblade', 0): (685230, 0, 'Power of Creeping Dust +87', 'Power of Creeping Dust +87Power of Creeping Dust +87: Passive: +87 Equipment bonus to Cold and Acid Power.', {'name': 'Power of Creeping Dust', 'type': 'Equipment', 'value': '87'}),
+    ('Legendary Helm of the Artblade', 0): (685368, 0, 'Power of Creeping Dust +156', 'Power of Creeping Dust +156Power of Creeping Dust +156: Passive: +156 Equipment bonus to Cold and Acid Power.', {'name': 'Power of Creeping Dust', 'type': 'Equipment', 'value': '156'}),
+    ('Creeping Dust Conduit', 3): (689887, 3, 'Power of Creeping Dust +94', 'Power of Creeping Dust +94Power of Creeping Dust +94: Passive: +94 Equipment bonus to Cold and Acid Power.', {'name': 'Power of Creeping Dust', 'type': 'Equipment', 'value': '94'}),
+    ('Legendary Creeping Dust Conduit', 3): (688276, 3, 'Power of Creeping Dust +142', 'Power of Creeping Dust +142Power of Creeping Dust +142: Passive: +142 Equipment bonus to Cold and Acid Power.', {'name': 'Power of Creeping Dust', 'type': 'Equipment', 'value': '142'}),
+    ('Staff of the Demonic Resurrector', 3): (699660, 3, 'Blighted Lore +13%', 'Blighted Lore +13%Blighted Lore +13: Passive: Your Acid, Negative, Poison and Evil spells gain a 13% Equipment bonus to their chance to critical hit.', {'name': 'Blighted Lore', 'type': 'Equipment', 'value': '13'}),
+    ('Legendary Staff of the Demonic Resurrector', 3): (700285, 3, 'Blighted Lore +25%', 'Blighted Lore +25%Blighted Lore +25: Passive: Your Acid, Negative, Poison and Evil spells gain a 25% Equipment bonus to their chance to critical hit.', {'name': 'Blighted Lore', 'type': 'Equipment', 'value': '25'}),
+    ('Claws of Phinorae', 2): (683319, 2, 'Corroding 7', 'Corroding 7Corroding 7: This effect causes the edges of this weapon to drip with acid, dealing 7d6 Acid damage on each critical hit.', {'name': 'Corroding', 'value': '7'}),
+    ('Claws of Phinorae', 4): (683319, 4, "Dragon's Edge 3", "Dragon's Edge 3Dragon's Edge 3: +9% Enhancement bonus to bypass enemy Fortification. On Crit: 3d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '3'}),
+    ('Legendary Claws of Phinorae', 2): (683321, 2, 'Corroding 16', 'Corroding 16Corroding 16: This effect causes the edges of this weapon to drip with acid, dealing 16d6 Acid damage on each critical hit.', {'name': 'Corroding', 'value': '16'}),
+    ('Legendary Claws of Phinorae', 4): (683321, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
+    ('Robe of Insight', 4): (708651, 4, 'Quality\xa0Armor Bonus +2', 'Quality\xa0Armor Bonus +2Quality\xa0Armor Bonus +2: This item surrounds the wearer with an invisible but tangible field of force, granting +2 armor bonus to AC, just as though he were wearing armor.', {'name': 'Armor Class', 'type': 'Quality', 'value': '2'}),
+    ('Epic Robe of Insight', 4): (630345, 4, 'Quality\xa0Armor Bonus +4', 'Quality\xa0Armor Bonus +4Quality\xa0Armor Bonus +4: This item surrounds the wearer with an invisible but tangible field of force, granting +4 armor bonus to AC, just as though he were wearing armor.', {'name': 'Armor Class', 'type': 'Quality', 'value': '4'}),
+    ('Giantcraft Docent', 0): (668404, 0, 'Armor Bonus +5', 'Armor Bonus +5Armor Bonus +5: This item surrounds the wearer with an invisible but tangible field of force, granting +5 armor bonus to AC, just as though he were wearing armor.', {'name': 'Armor Class', 'type': 'Armor', 'value': '5'}),
+    ("Legendary Karissa's Goggles", 2): (685377, 2, 'Improved Deception +21', 'Improved Deception +21Improved Deception: This item makes your weapons hard to focus upon and thus provides a +21 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.', {'name': 'Improved Deception', 'type': 'Enhancement', 'value': '21'}),
+    ("Karissa's Goggles", 2): (685240, 2, 'Improved Deception +7', 'Improved Deception +7Improved Deception: This item makes your weapons hard to focus upon and thus provides a +7 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.', {'name': 'Improved Deception', 'type': 'Enhancement', 'value': '7'}),
+    ('Legendary Duskbone Ring', 3): (632143, 3, 'Hardened Exterior 2', 'Hardened Exterior 2Hardened Exterior 2: You gain a +2 profane bonus to AC.', {'name': 'Hardened Exterior', 'type': 'Profane', 'value': '2'}),
+    ('Duskbone Ring', 3): (629682, 3, 'Hardened Exterior 2', 'Hardened Exterior 2Hardened Exterior 2: You gain a +2 profane bonus to AC.', {'name': 'Hardened Exterior', 'type': 'Profane', 'value': '2'}),
+    ('Lesser Bold Trinket', 1): (633209, 1, 'Damage Bonus +1', 'Damage Bonus +1Damage Bonus +1: Provides a +1 competence bonus to damage.', {'name': 'Deadly', 'type': 'Competence', 'value': '1'}),
+    ('Greater Bold Trinket', 1): (631232, 1, 'Damage Bonus +1', 'Damage Bonus +1Damage Bonus +1: Provides a +1 competence bonus to damage.', {'name': 'Deadly', 'type': 'Competence', 'value': '1'}),
+    ("Molb's Fist", 2): (633513, 2, 'Ice Lore III', 'Ice Lore IIIIce Lore III: Passive: Your Cold spells gain a 13% Equipment bonus to their chance to critical hit.', {'name': 'Cold Lore', 'type': 'Equipment', 'value': '3'}),
+    ('Draconic Necklace', 1): (629595, 1, 'Constitution +6', ' Constitution +6 Constitution +6: This item gives the wearer improved health, granting a +6 Enhancement bonus to Constitution.', {'name': 'Constitution', 'type': 'Enhancement', 'value': '6'}),
+    ('Epic Cavalry Plate (legacy) (level 20)', 5): (708416, 5, 'Resistance +5', ' Resistance +5 Resistance +5: Passive: +5 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.', {'name': 'Resistance', 'type': 'Resistance', 'value': '5'}),
+    ('Cavalry Plate (legacy) (level 16)', 5): (708410, 5, 'Resistance +4', ' Resistance +4 Resistance +4: Passive: +4 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.', {'name': 'Resistance', 'type': 'Resistance', 'value': '4'}),
+    ('Arcane Goggles', 1): (628287, 1, 'Power I', 'Power IPower I: Passive: +10 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', {'name': 'Power', 'type': 'Enhancement', 'value': '1'}),
+    ("Witchdoctor's Mantle", 1): (635841, 1, 'Power II', 'Power IIPower II: Passive: +20 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', {'name': 'Power', 'type': 'Enhancement', 'value': '2'}),
+    ("Crystallized Widow's Eye", 0): (629265, 0, 'Power X', 'Power XPower X: Passive: +100 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', {'name': 'Power', 'type': 'Enhancement', 'value': '10'}),
+    ('Intricate Lenses', 0): (631572, 0, 'Intelligence +6', " Intelligence +6 Intelligence +6: This item focuses the power of the wearer's mind, granting a +6 Enhancement bonus to Intelligence.", {'name': 'Intelligence', 'type': 'Enhancement', 'value': '6'}),
+    ('Tattered Gloves', 0): (635252, 0, 'Power II', 'Power IIPower II: Passive: +20 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', {'name': 'Power', 'type': 'Enhancement', 'value': '2'}),
+    ('Tattered Gloves', 1): (635252, 1, 'Fire Lore II', 'Fire Lore IIFire Lore II: Passive: Your Fire spells gain a 12% Equipment bonus to their chance to critical hit.', {'name': 'Fire Lore', 'type': 'Equipment', 'value': '2'}),
+    ("Lindal's Mighty Belt", 0): (633258, 0, 'Extra Lay on Hands +3', 'Extra Lay on Hands +3Extra Lay on Hands +3: You have +3 Lay on Hands charges.', {'name': 'Extra Lay on Hands', 'value': '3'}),
 }
 
 
@@ -167,13 +274,708 @@ def restore(item, meta, receipt=None):
             tooltip = f"Damage Reduction {amount}/{qualifier}: {body}"
             if observed["tooltips"].get(str(pos)) != tooltip or o.get("tooltip") != tooltip:
                 raise ValueError(f"{name}: exact damage reduction tooltip or qualifier changed")
+        elif o["kind"] == "pinned_roman_lore":
+            # Exact pinned item text, typed Wiki harvest, and original category
+            # membership distinguish printed rank from Equipment percentage.
+            from src.wiki_affix_carriers import lore_rank_carrier, _lore_members
+            from src.harvest_affixes import fmt, _shroud_void_lore
+            members_path = SHARD / "roman_element_lore.json"
+            member_rows = _lore_members(members_path, members_path.stat().st_mtime_ns)
+            cases = {
+                ("Brine Shaman's Staff", 4, 0): ("ordered_numeric_category_rows", 628794, 6, "Weapon", "Quarterstaffs", "Ice Lore I", "Ice Lore", "Cold Lore", "1", 4, "lore:03fd4098e9330935761c6c081ebb6e3b54e419581d6e1517295eb6042385ad5d"),
+                ("Brine Shaman's Staff", 5, 1): ("ordered_numeric_category_rows", 628794, 6, "Weapon", "Quarterstaffs", "Lightning Lore I", "Lightning Lore", "Lightning Lore", "1", 5, "lore:03fd4098e9330935761c6c081ebb6e3b54e419581d6e1517295eb6042385ad5d"),
+                ("Signet of the Shining Sun", 2, 0): ("ordered_numeric_category_rows", 634762, 20, "Ring", "Finger items", "Healing Lore VI", "Healing Lore", "Healing Lore", "6", 2, "lore:47bd26f676c53d3fb400356a5e90f4883b9cb4e439c617a59b1db3696c009d35"),
+                ("Shroud of the Abbot", 3, 0): ("item_occurrence_prefixes", 708661, 14, "Armor", "Cloth armor", "Void Lore V", "Void Lore", "Negative Lore", "5", 1, "void:937a95c8bd977be38a89ac08d757ede569eba0b7b759840b56e46b14567a49f9"),
+                ("Shroud of the Abbot", 4, 1): ("item_occurrence_prefixes", 708661, 14, "Armor", "Cloth armor", "Lightning Lore V", "Lightning Lore", "Lightning Lore", "5", 2, "lore:b2723ba0b2b7eb512b9077be0b7454c0ee0f48bb8a287ac6c1c3935e62bd031b"),
+            }
+            expected = cases.get((name, pos, raw))
+            if expected is None or (t, r, proof["ml"], proof["slot"], proof["type"], lines[pos]) != expected[:6]:
+                raise ValueError(f"{name}: exact pinned Roman Lore identity or printed rank changed")
+            stat, raw_name, rank, typed_index, expected_token = expected[6:]
+            members = member_rows.get(name, [])
+            member = [m for m in members if m.get("stat") == stat]
+            if len(member) != 1 or o.get("member") != member[0] or member[0].get("from") != rank:
+                raise ValueError(f"{name}: exact pinned Roman Lore category or rank changed")
+            item_receipt = _rows(SHARD / "wiki_item_affixes.json")[name]
+            grant = dict(name=raw_name, type="Equipment", value=rank)
+            if stat == "Void Lore":
+                # This exact host already has a reviewed Void/Negative + Poison owner.
+                # Reuse its typed grant test, keeping only the original raw rank here.
+                token = "void:" + digest([item_receipt, member[0]])
+                typed = [dict(name=n, type=b, value=fmt(n, v, b)) for n, b, v in item_receipt["affixes"]]
+                typed_grant = _shroud_void_lore((path, proof["ml"], proof["type"], name, proof["slot"]), typed, item_receipt["revid"])
+                if typed[typed_index] != typed_grant or str(typed_grant["value"]) != member[0]["to"]:
+                    raise ValueError(f"{name}: pinned Roman Void Lore representation disagrees")
+            else:
+                identity = [path, proof["ml"], proof["type"], proof["slot"], r]
+                token, typed = lore_rank_carrier(name, item_receipt, members if name == "Brine Shaman's Staff" else member, identity)
+                if typed[typed_index] != grant:
+                    raise ValueError(f"{name}: pinned Roman Lore representation disagrees")
+            if token != o.get("lore_receipt") or token != expected_token or grant in out:
+                raise ValueError(f"{name}: exact pinned Roman Lore category or typed receipt changed")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_PASSIVE:
-            expected = _DIRECT_PASSIVE_FIELDS.get(name)
+            expected = _DIRECT_PASSIVE_FIELDS_BY_POSITION.get((name, pos), _DIRECT_PASSIVE_FIELDS.get(name))
             if (expected is None or o["kind"] != "direct_passive"
                     or (r, pos, lines[pos], o.get("tooltip")) != expected[:4]
                     or observed["tooltips"].get(str(pos)) != expected[3]):
                 raise ValueError(f"{name}: direct passive source or tooltip changed")
+            if name in ("The Legendary Willbreaker", "Goristro-Hide Bracers", "Legendary Goristro-Hide Bracers", "Legendary Scales of Demogorgon", "Scales of Demogorgon", "Legendary Spectre Deflector (level 32)", 'Legendary Spectre Deflector (level 36)', 'Legendary Purple Chiton Pouch', "Baron Aubrecker's Family Amulet", "Legendary Baron Aubrecker's Family Amulet", 'Official Kobold Union Buckle', 'Mantle of the Deep', 'Burning Blade of Estelar', 'Legendary Burning Blade of Estelar', "Drysvayla's Razor", "Legendary Drysvayla's Razor", "Tailara's Wraps", "Legendary Tailara's Wraps", "Legendary The Dragon Dagger"):
+                # Preserve exact per-position Wisdom damage, concealment and defense modifiers.
+                hosts = {
+                    "The Legendary Willbreaker": (713490, 29, "Weapon", "Short Swords", [[3, 0], [4, 1]], {"3": "Critical Bewildering 3 items", "4": "Bewildering 3 items"}, "https://ddowiki.com/index.php?title=Item:The_Legendary_Willbreaker&oldid=713490"),
+                    'Legendary Goristro-Hide Bracers': (707400, 35, 'Bracers', 'Wrist items', [[2, 0]], {'2': 'Smoke Screen +39% items'}, 'https://ddowiki.com/index.php?title=Item:Legendary_Goristro-Hide_Bracers&oldid=707400'),
+                    'Legendary Scales of Demogorgon': (699722, 35, 'Armor', 'Heavy armor', [[5, 0]], {'5': 'Smoke Screen +39% items'}, 'https://ddowiki.com/index.php?title=Item:Legendary_Scales_of_Demogorgon&oldid=699722'),
+                    'Scales of Demogorgon': (699161, 11, 'Armor', 'Heavy armor', [[5, 0]], {'5': 'Smoke Screen +21% items'}, 'https://ddowiki.com/index.php?title=Item:Scales_of_Demogorgon&oldid=699161'),
+                    'Legendary Spectre Deflector (level 36)': (722691, 36, 'Offhand', 'Bucklers', [[1, 0]], {'1': 'Protection from Evil +7 items'}, 'https://ddowiki.com/index.php?title=Item:Legendary_Spectre_Deflector_(level_36)&oldid=722691'),
+                    'Legendary Purple Chiton Pouch': (707321, 35, 'Trinket', 'Trinket items', [[0, 0]], {'0': 'Power in Pact 3 items'}, 'https://ddowiki.com/index.php?title=Item:Legendary_Purple_Chiton_Pouch&oldid=707321'),
+                    "Baron Aubrecker's Family Amulet": (691087, 8, 'Necklace', 'Neck items', [[0, 0]], {'0': 'Power in Pact 1 items'}, 'https://ddowiki.com/index.php?title=Item:Baron_Aubrecker%27s_Family_Amulet&oldid=691087'),
+                    "Legendary Baron Aubrecker's Family Amulet": (689834, 34, 'Necklace', 'Neck items', [[0, 0]], {'0': 'Power in Pact 3 items'}, 'https://ddowiki.com/index.php?title=Item:Legendary_Baron_Aubrecker%27s_Family_Amulet&oldid=689834'),
+                    'Official Kobold Union Buckle': (685479, 3, 'Belt', 'Waist items', [[0, 0]], {'0': 'Speed 15% items'}, 'https://ddowiki.com/index.php?title=Item:Official_Kobold_Union_Buckle&oldid=685479'),
+                    'Mantle of the Deep': (690655, 15, 'Cloak', 'Back items', [[2, 0]], {'2': 'Feather Falling items'}, 'https://ddowiki.com/index.php?title=Item:Mantle_of_the_Deep&oldid=690655'),
+                    'Burning Blade of Estelar': (682900, 10, 'Weapon', 'Long Swords', [[4, 0]], {'4': "Dragon's Edge 2 items"}, 'https://ddowiki.com/index.php?title=Item:Burning_Blade_of_Estelar&oldid=682900'),
+                    'Legendary Burning Blade of Estelar': (683341, 34, 'Weapon', 'Long Swords', [[4, 0]], {'4': "Dragon's Edge 7 items"}, 'https://ddowiki.com/index.php?title=Item:Legendary_Burning_Blade_of_Estelar&oldid=683341'),
+                    "Drysvayla's Razor": (683734, 10, 'Weapon', 'Long Swords', [[4, 0]], {'4': "Dragon's Edge 2 items"}, 'https://ddowiki.com/index.php?title=Item:Drysvayla%27s_Razor&oldid=683734'),
+                    "Legendary Drysvayla's Razor": (683735, 34, 'Weapon', 'Long Swords', [[4, 0]], {'4': "Dragon's Edge 7 items"}, 'https://ddowiki.com/index.php?title=Item:Legendary_Drysvayla%27s_Razor&oldid=683735'),
+                    "Tailara's Wraps": (683275, 10, 'Weapon', 'Handwraps', [[6, 0]], {'6': "Dragon's Edge 3 items"}, 'https://ddowiki.com/index.php?title=Item:Tailara%27s_Wraps&oldid=683275'),
+                    "Legendary Tailara's Wraps": (683276, 34, 'Weapon', 'Handwraps', [[4, 0]], {'4': "Dragon's Edge 7 items"}, 'https://ddowiki.com/index.php?title=Item:Legendary_Tailara%27s_Wraps&oldid=683276'),
+                    'Legendary The Dragon Dagger': (718182, 34, 'Weapon', 'Daggers', [[4, 0]], {'4': "Dragon's Edge 7 items"}, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Dragon_Dagger&oldid=718182'),
+                    'Legendary Spectre Deflector (level 32)': (722690, 32, 'Offhand', 'Bucklers', [[1, 0]], {'1': 'Protection from Evil +6 items'}, 'https://ddowiki.com/index.php?title=Item:Legendary_Spectre_Deflector_(level_32)&oldid=722690'),
+                    "Goristro-Hide Bracers": (707422, 11, "Bracers", "Wrist items", [[2, 0]], {"2": "Smoke Screen +21% items"}, "https://ddowiki.com/index.php?title=Item:Goristro-Hide_Bracers&oldid=707422"),
+                }
+                rev, ml, slot, typ, positions, categories, perma = hosts[name]
+                if ((r, proof["ml"], proof["slot"], proof["type"]) != (rev, ml, slot, typ)
+                        or observed.get("positions") != positions or [pos, raw] not in positions
+                        or observed.get("categories") != categories or o.get("rank_category") != categories[str(pos)]
+                        or observed.get("source_revision_url") != perma):
+                    raise ValueError(f"{name}: changed exact Bewildering or Smoke Screen receipt")
+            if name in ("Icon of Mielikki", "Epic Icon of Mielikki", "Rune-Sigiled Belt", "Legendary Rune-Sigiled Belt"):
+                # Keep both explicitly printed Deflection AC and Resistance saves versus Evil in the tooltip.
+                category, permalink = {
+                    "Icon of Mielikki": ("Protection from Evil +1 items", "https://ddowiki.com/index.php?title=Item:Icon_of_Mielikki&oldid=685236"),
+                    'Rune-Sigiled Belt': ('Protection from Evil +2 items', 'https://ddowiki.com/index.php?title=Item:Rune-Sigiled_Belt&oldid=634406'),
+                    'Legendary Rune-Sigiled Belt': ('Protection from Evil +6 items', 'https://ddowiki.com/index.php?title=Item:Legendary_Rune-Sigiled_Belt&oldid=632804'),
+                    "Epic Icon of Mielikki": ("Protection from Evil +5 items", "https://ddowiki.com/index.php?title=Item:Epic_Icon_of_Mielikki&oldid=685172"),
+                }[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("source_revision_url") != permalink):
+                    raise ValueError(f"{name}: changed direct Protection from Evil receipt")
+            if name in ("Dream Visor (level 12)", "Dream Visor (level 13)",
+                        "Dream Visor (level 14)", "Dream Visor (level 23)",
+                        "Dream Visor (level 24)", "Dream Visor (level 25)"):
+                # The exact item tooltip gives both combat bonuses and incorporeal bypass.
+                # Preserve the existing compound grant and the separately sourced Spot.
+                category = {"Dream Visor (level 12)": "Dream Vision 1 items",
+                            "Dream Visor (level 13)": "Dream Vision 1 items",
+                            "Dream Visor (level 14)": "Dream Vision 2 items",
+                            "Dream Visor (level 23)": "Dream Vision 3 items",
+                            "Dream Visor (level 24)": "Dream Vision 4 items",
+                            "Dream Visor (level 25)": "Dream Vision 5 items"}[name]
+                if (observed.get("rank_category") != category
+                        or o.get("rank_category") != category
+                        or observed.get("positions") != [[0, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: direct passive Dream Vision receipt changed")
+            if name in ("Jellysight", "Legendary Jellysight"):
+                # The exact item tooltips state Enhancement, critical damage, Acid spells.
+                category = {"Jellysight": "Acid Intensity +12% items",
+                            "Legendary Jellysight": "Acid Intensity +24% items"}[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("positions") != [[0, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive acid intensity receipt")
+            if name in ("Muck's Ascension", "Legendary Muck's Ascension"):
+                # Independently observed exact item tooltip and category, not an inherited rank.
+                category = {"Muck's Ascension": "Acid Intensity +13% items",
+                            "Legendary Muck's Ascension": "Acid Intensity +25% items"}[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("positions") != [[3, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive acid intensity receipt")
+            if name in ("Sceptre of the Oozing Hunger", "Legendary Sceptre of the Oozing Hunger"):
+                # Explicit adjacent Insightful and Enhancement grants are separate.
+                category, insight_category, insight_tip = {
+                    "Sceptre of the Oozing Hunger": (
+                        "Acid Intensity +12% items", "Insightful Acid Intensity +7% items",
+                        "Insightful Acid Intensity +7%Insightful Acid Intensity +7%: +7% Insightful bonus to critical damage with Acid spells."),
+                    "Legendary Sceptre of the Oozing Hunger": (
+                        "Acid Intensity +25% items", "Insightful Acid Intensity +14% items",
+                        "Insightful Acid Intensity +14%Insightful Acid Intensity +14%: +14% Insightful bonus to critical damage with Acid spells."),
+                }[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("insight_category") != insight_category
+                        or o.get("insight_category") != insight_category
+                        or observed["tooltips"].get(str(pos - 1)) != insight_tip
+                        or o.get("insight_tooltip") != insight_tip
+                        or observed.get("positions") != [[pos, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive acid intensity receipt")
+            if name in ("Legendary Cracked Symbol of Lolth", "Legendary Karazikar's Cube"):
+                # Exact item tooltips preserve both explicitly printed spell channels.
+                category = {"Legendary Cracked Symbol of Lolth": "Void Intensity +24% items",
+                            "Legendary Karazikar's Cube": "Repair Intensity +24% items"}[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("positions") != [[0, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive intensity receipt")
+            if name in ("Lightning Soles", "Mad Angels' Manacles"):
+                # Retain explicit item-specific Electric or Light/Alignment critical damage.
+                category = {"Lightning Soles": "Lightning Intensity +12% items",
+                            "Mad Angels' Manacles": "Radiance Intensity +12% items"}[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("positions") != [[0, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive intensity receipt")
+            if name == "Minotaur Calling Horn":
+                if (observed.get("rank_category") != "Sonic Intensity +12% items"
+                        or o.get("rank_category") != "Sonic Intensity +12% items"
+                        or observed.get("positions") != [[0, 0]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive intensity receipt")
+            if (name, pos) == ("Legendary Cavernous Chill", 0):
+                # The separate Wizardry grant at position 2 is unchanged.
+                if (observed.get("rank_category") != "Ice Intensity +24% items"
+                        or o.get("rank_category") != "Ice Intensity +24% items"
+                        or observed.get("positions") != [[0, 0], [2, 1]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive intensity receipt")
+            if name in ("Divine Artillery", "Epic Divine Artillery"):
+                # Printed rank only, not a new inferred damage value or bonus type.
+                category = {"Divine Artillery": "Eldritch III items",
+                            "Epic Divine Artillery": "Eldritch VI items"}[name]
+                if (observed.get("rank_category") != category or o.get("rank_category") != category
+                        or observed.get("positions") != [[2, 1]]
+                        or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed exact Eldritch rank or occurrence")
+            if name in ('Burning Blade of Estelar', 'Legendary Burning Blade of Estelar'):
+                categories = {'Burning Blade of Estelar': ["Dragon's Edge 2 items", 'Armor-Piercing - 8% items'], 'Legendary Burning Blade of Estelar': ["Dragon's Edge 7 items", 'Armor-Piercing - 23% items']}[name]
+                if observed.get("rank_categories") != categories or o.get("rank_categories") != categories:
+                    raise ValueError(f"{name}: changed Dragon Edge bypass category")
+            if name in ("Drysvayla's Razor", "Legendary Drysvayla's Razor"):
+                categories = {"Drysvayla's Razor": ["Dragon's Edge 2 items", 'Armor-Piercing - 8% items'], "Legendary Drysvayla's Razor": ["Dragon's Edge 7 items", 'Armor-Piercing - 23% items']}[name]
+                if observed.get("rank_categories") != categories or o.get("rank_categories") != categories:
+                    raise ValueError(f"{name}: changed Dragon Edge bypass category")
+            if name in ("Tailara's Wraps", "Legendary Tailara's Wraps"):
+                categories = {"Tailara's Wraps": ["Dragon's Edge 3 items", 'Armor-Piercing - 9% items'], "Legendary Tailara's Wraps": ["Dragon's Edge 7 items", 'Armor-Piercing - 23% items']}[name]
+                if observed.get("rank_categories") != categories or o.get("rank_categories") != categories:
+                    raise ValueError(f"{name}: changed Dragon Edge bypass category")
+            if name == 'Legendary The Dragon Dagger':
+                if observed.get("rank_categories") != ["Dragon's Edge 7 items", 'Armor-Piercing - 23% items'] or o.get("rank_categories") != ["Dragon's Edge 7 items", 'Armor-Piercing - 23% items']:
+                    raise ValueError(f"{name}: changed Dragon Edge bypass category")
+            if (name, pos) == ('Faedark Faerielights', 1):
+                if ((r, proof["ml"], proof["slot"], proof["type"], raw) != (686467, 29, 'Helm', 'Head items', 0)
+                        or observed.get("positions") != [[1, 0], [2, 1]]
+                        or observed.get("categories") != {"1": 'Illusory Death 3 items'} or o.get("rank_category") != 'Illusory Death 3 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Faedark_Faerielights&oldid=686467'):
+                    raise ValueError(f"{name}: changed Illusory Death rank or occurrence")
+            if name == 'Hallowsphere':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (631350, 5, 'Offhand', 'Orbs', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("categories") != {'3': 'Illusory Death 1 items'} or o.get("rank_category") != 'Illusory Death 1 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Hallowsphere&oldid=631350'):
+                    raise ValueError(f"{name}: changed Illusory Death rank or occurrence")
+            if name == 'Legendary Hallowsphere':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (632425, 29, 'Offhand', 'Orbs', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("categories") != {'3': 'Illusory Death 3 items'} or o.get("rank_category") != 'Illusory Death 3 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Hallowsphere&oldid=632425'):
+                    raise ValueError(f"{name}: changed Illusory Death rank or occurrence")
+            if name == 'Abyssal Arbalest':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (700102, 11, 'Weapon', 'Repeating Heavy Crossbows', 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("categories") != {'4': 'Vampirism 1 items'} or o.get("rank_category") != 'Vampirism 1 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Abyssal_Arbalest&oldid=700102'):
+                    raise ValueError(f"{name}: changed Vampirism rank or occurrence")
+            if name == 'Dark Star of the Deep':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (707037, 11, 'Weapon', 'Shurikens', 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("categories") != {'4': 'Vampirism 1 items'} or o.get("rank_category") != 'Vampirism 1 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Dark_Star_of_the_Deep&oldid=707037'):
+                    raise ValueError(f"{name}: changed Vampirism rank or occurrence")
+            if name == 'Brightgaze':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (691049, 29, 'Goggles', 'Eye items', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("categories") != {'3': 'Radiant Glory 2 items'} or o.get("rank_category") != 'Radiant Glory 2 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Brightgaze&oldid=691049'):
+                    raise ValueError(f"{name}: changed Radiant Glory base rank or occurrence")
+            if name == 'Lantern Ring':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (693982, 26, 'Ring', 'Finger items', 2, 0)
+                        or observed.get("positions") != [[2, 0]]
+                        or observed.get("categories") != {'2': 'Radiant Glory 2 items'} or o.get("rank_category") != 'Radiant Glory 2 items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Lantern_Ring&oldid=693982'):
+                    raise ValueError(f"{name}: changed Radiant Glory base rank or occurrence")
+            if name == 'Antithesis':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (708653, 12, 'Armor', 'Cloth armor', 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("categories") != {'4': 'Ice Guard II items'} or o.get("rank_category") != 'Ice Guard II items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Antithesis&oldid=708653'):
+                    raise ValueError(f"{name}: changed Ice Guard rank or occurrence")
+            if name == 'Frozen Plate':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (708371, 6, 'Armor', 'Heavy armor', 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("categories") != {'4': 'Ice Guard II items'} or o.get("rank_category") != 'Ice Guard II items'
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Frozen_Plate&oldid=708371'):
+                    raise ValueError(f"{name}: changed Ice Guard rank or occurrence")
+            if name == "Page Regalia: Divinity's Hand":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (691073, 32, 'Cloak', 'Back items', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Purifying Flame Lore +23 items', 'Fire Lore +23 items', 'Radiance Lore +23 items'] or o.get("rank_categories") != ['Purifying Flame Lore +23 items', 'Fire Lore +23 items', 'Radiance Lore +23 items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Page_Regalia:_Divinity%27s_Hand&oldid=691073'):
+                    raise ValueError(f"{name}: changed exact Purifying Flame Lore")
+            if name == 'Staff of Irian':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (690675, 28, 'Weapon', 'Quarterstaffs', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ['Purifying Flame Lore +21 items', 'Fire Lore +21 items', 'Radiance Lore +21 items'] or o.get("rank_categories") != ['Purifying Flame Lore +21 items', 'Fire Lore +21 items', 'Radiance Lore +21 items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Staff_of_Irian&oldid=690675'):
+                    raise ValueError(f"{name}: changed exact Purifying Flame Lore")
+            if name == "Legendary Slave Master's Staff":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (690661, 28, 'Weapon', 'Quarterstaffs', 6, 0)
+                        or observed.get("positions") != [[6, 0]]
+                        or observed.get("rank_categories") != ['Elemental Resonance items'] or o.get("rank_categories") != ['Elemental Resonance items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Slave_Master%27s_Staff&oldid=690661'):
+                    raise ValueError(f"{name}: changed exact Elemental Resonance")
+            if name == 'Infused Chaos Docent':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (687196, 14, 'Armor', 'Docents', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Lesser Evocation Augmentation IX items'] or o.get("rank_categories") != ['Lesser Evocation Augmentation IX items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Infused_Chaos_Docent&oldid=687196'):
+                    raise ValueError(f"{name}: changed exact Lesser Evocation Augmentation rank")
+            if name == 'Infused Chaosrobe':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (708654, 14, 'Armor', 'Cloth armor', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Lesser Evocation Augmentation IX items'] or o.get("rank_categories") != ['Lesser Evocation Augmentation IX items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Infused_Chaosrobe&oldid=708654'):
+                    raise ValueError(f"{name}: changed exact Lesser Evocation Augmentation rank")
+            if name == 'Perfected Salt-Pearl Ring':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (691050, 30, 'Ring', 'Finger items', 5, 0)
+                        or observed.get("positions") != [[5, 0]]
+                        or observed.get("rank_categories") != ['Anthem Melody: La Victoria! items'] or o.get("rank_categories") != ['Anthem Melody: La Victoria! items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Perfected_Salt-Pearl_Ring&oldid=691050'):
+                    raise ValueError(f"{name}: changed exact Anthem Melody")
+            if name == 'Syne, the Way of the Melody':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (691393, 33, 'Goggles', 'Eye items', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Anthem Melody: La Victoria! items'] or o.get("rank_categories") != ['Anthem Melody: La Victoria! items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Syne,_the_Way_of_the_Melody&oldid=691393'):
+                    raise ValueError(f"{name}: changed exact Anthem Melody")
+            if name == 'Purple Dragon Gauntlets':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (634071, 20, 'Gloves', 'Hand items', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ["Knight's Loyalty set items"] or o.get("rank_categories") != ["Knight's Loyalty set items"]
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Purple_Dragon_Gauntlets&oldid=634071'):
+                    raise ValueError(f"{name}: changed exact Knight's Loyalty set marker")
+            if name == 'Purple Dragon Helm':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (634072, 20, 'Helm', 'Head items', 3, 0)
+                        or observed.get("positions") != [[3, 0]]
+                        or observed.get("rank_categories") != ["Knight's Loyalty set items"] or o.get("rank_categories") != ["Knight's Loyalty set items"]
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Purple_Dragon_Helm&oldid=634072'):
+                    raise ValueError(f"{name}: changed exact Knight's Loyalty set marker")
+            if name == 'Poison-Tipped Crossbow':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (666311, 4, 'Weapon', 'Light Crossbows', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Poison items'] or o.get("rank_categories") != ['Poison items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Poison-Tipped_Crossbow&oldid=666311'):
+                    raise ValueError(f"{name}: changed exact Poison effect")
+            if name == 'Scorpion Tail Shortbow':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (634518, 4, 'Weapon', 'Short Bows', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Poison items'] or o.get("rank_categories") != ['Poison items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Scorpion_Tail_Shortbow&oldid=634518'):
+                    raise ValueError(f"{name}: changed exact Poison effect")
+            if name == 'Rose Colored Goggles':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (722359, 30, 'Goggles', 'Eye items', 0, 0)
+                        or observed.get("positions") != [[0, 0]]
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Rose_Colored_Goggles&oldid=722359'
+                        or any(observed.get(k) != v or o.get(k) != v for k, v in {'description': 'Feeling nostalgic? Put these on to bring yourself back to 2006, where things were so much simpler.', 'qualifier': 'Does not actually lower level instead will inflict 20 negative levels, as such a fun but generally useless item.', 'host_categories': ['Minimum level 30 items', 'Anniversary Party reward items', 'Eye items']}.items())):
+                    raise ValueError(f"{name}: changed exact Echoes of 2006 marker")
+            if name == "Arlyn's Staff":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (628309, 6, 'Weapon', 'Quarterstaffs', 2, 0)
+                        or observed.get("positions") != [[2, 0]]
+                        or observed.get("rank_categories") != ['Force items'] or o.get("rank_categories") != ['Force items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Arlyn%27s_Staff&oldid=628309'):
+                    raise ValueError(f"{name}: changed exact Force effect")
+            if name == 'Maul of Might':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (633452, 4, 'Weapon', 'Mauls', 1, 0)
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Force items'] or o.get("rank_categories") != ['Force items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Maul_of_Might&oldid=633452'):
+                    raise ValueError(f"{name}: changed exact Force effect")
+            if name == 'Legendary Shard of Vollun':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (632846, 30, 'Trinket', 'Trinket items', 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("rank_categories") != ['Radiance Guard items'] or o.get("rank_categories") != ['Radiance Guard items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Shard_of_Vollun&oldid=632846'):
+                    raise ValueError(f"{name}: changed exact hidden Radiance Guard effect")
+            if name == "Hyrsam's Fiddle":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (631504, 29, 'Offhand', 'Orbs', 6, 0)
+                        or observed.get("positions") != [[6, 0]]
+                        or observed.get("rank_categories") != ['Inspiration of the Inferno items'] or o.get("rank_categories") != ['Inspiration of the Inferno items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Hyrsam%27s_Fiddle&oldid=631504'):
+                    raise ValueError(f"{name}: changed exact Inspiration of the Inferno field")
+            if name in ("Claws of Phinorae", "Legendary Claws of Phinorae"):
+                # Two exact printed ranks, not inferred bonus magnitudes. The
+                # existing Dragon's Edge splitter owns the explicit bypass.
+                categories = {
+                    "Claws of Phinorae": ["Corroding 7 items", "Dragon's Edge 3 items", "Armor-Piercing - 9% items"],
+                    "Legendary Claws of Phinorae": ["Corroding 16 items", "Dragon's Edge 7 items", "Armor-Piercing - 23% items"],
+                }[name]
+                if (observed.get("rank_categories") != categories or o.get("rank_categories") != categories
+                        or [pos, raw] not in observed["positions"]):
+                    raise ValueError(f"{name}: changed exact rank categories or occurrence")
+            if (name, pos) == ("Arcane Goggles", 1):
+                # Direct item revision prints None; the already-reviewed category
+                # census names this exact existing catalog identity.
+                category_row = '9664\tArcane Goggles\titems\tcatalog\t.27 catalog identity'
+                if (observed.get("wiki_minimum_level_literal") != "None"
+                        or o.get("wiki_minimum_level_literal") != "None"
+                        or observed.get("level_category_row") != category_row
+                        or o.get("level_category_row") != category_row
+                        or not observed.get("source_revision_url", "").endswith("&oldid=628287")):
+                    raise ValueError(f"{name}: exact direct passive minimum-level receipt changed")
+            if name in ("Epic Robe of Insight", "Robe of Insight"):
+                # The item page itself explicitly resolves the misleading armor-type tooltip.
+                note = 'Minor bug: Description reads armor bonus to AC, but item gives quality bonus to AC. Categorized as "Misc" in Armor Class breakdown in character sheet.'
+                if observed.get("quality_correction_note") != note or o.get("quality_correction_note") != note:
+                    raise ValueError(f"{name}: changed source quality correction")
+            if name == "Giantcraft Docent":
+                # Keep the separately printed body-specific AC values distinct from the enchantment.
+                cells = ['Armor Bonus', 'Adamantine Body:\t+12\nMithral Body:\t+5\nComposite Plating:\t+1']
+                if observed.get("body_armor_cells") != cells or o.get("body_armor_cells") != cells:
+                    raise ValueError("Giantcraft Docent: changed body armor context")
+            if name == "Molb's Fist":
+                # Exact direct item tooltip supplies 13% Equipment Cold critical chance.
+                # Reuse the signed same-revision typed harvest and archived Roman
+                # membership to preserve the original rank carrier (not a new value).
+                from src.wiki_affix_carriers import lore_rank_carrier, _lore_members
+                lore_path = SHARD / "roman_element_lore.json"
+                members = _lore_members(lore_path, lore_path.stat().st_mtime_ns)[name]
+                member = {'stat': 'Ice Lore', 'numeral': 'III', 'from': '3', 'to': '13', 'category': 'Category:Ice Lore III items'}
+                typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+                identity = [path, proof["ml"], proof["type"], proof["slot"], r]
+                token, grants = lore_rank_carrier(name, typed, members, identity)
+                if (members != [member] or o.get("lore_member") != member
+                        or observed.get("lore_member") != member
+                        or token != 'lore:a7473f43db4d65915c6b81885e90ed660cf91f33fd1cc310af5a9582aa1d0140' or o.get("lore_receipt") != token
+                        or observed.get("lore_receipt") != token
+                        or grants[1] != expected[4]):
+                    raise ValueError(f"{name}: changed exact Roman Lore source or rank")
+            if name == "Witchdoctor's Mantle":
+                # The existing same-revision armor receipt already pins literal None
+                # to the catalog's ML1 representation; retain that evidence verbatim.
+                level_owner = _rows(SHARD / "armor_effect_prefixes.json")[name]
+                expected_level_owner = '13a7ebc704a861c6b49f4c32634baf95fa7e6bafb1dc37fa9e2c6a6a6df1c1ed'
+                if (observed.get("wiki_minimum_level_literal") != "None" or o.get("wiki_minimum_level_literal") != "None"
+                        or observed.get("level_identity_receipt") != expected_level_owner
+                        or o.get("level_identity_receipt") != expected_level_owner
+                        or digest(level_owner) != expected_level_owner):
+                    raise ValueError(f"{name}: exact direct passive minimum-level receipt changed")
             grant = dict(expected[4])
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] in ("direct_magi_class", "direct_starter_presence"):
+            # Preserve the two independent exact printed requirements/flags.
+            if o["kind"] == "direct_magi_class":
+                identity = ("Robe of the Magi", 708657, 14, "Armor", "Cloth armor", 0, 0)
+                label = "Class Required: Wizard, Sorcerer, Bard (UMD: 0)"
+                tip = label
+                grant = dict(name="Class Required: Wizard, Sorcerer, Bard (UMD", value="0")
+            else:
+                identity = ("+1 Starter Heavy Mace", 627668, 2, "Weapon", "Heavy Maces", 3, 1)
+                label = "Starter"
+                tip = "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels."
+                if o.get("category") != "Starter items" or observed.get("category") != "Starter items":
+                    raise ValueError(f"{name}: changed exact starter category")
+                grant = dict(name="Starter", type="Bool", value=1)
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, raw]]
+                    or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                raise ValueError(f"{name}: changed exact class or starter field")
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_poison_stance_presence":
+            # Preserve complete critical-hit and centered stance qualifiers,
+            # not unconditional stat grants or inferred damage.
+            exact = {
+                'Ivy Wraps (level 15)': (672364, 15, 'Weapon', 'Handwraps', 'Constitution Poison, Lesser', 'Constitution Poison, Lesser', 'Constitution Poison, LesserConstitution Poison, Lesser:  The deadly poison coating this weapon deals an extra 1d61 to 6 constitution damage when you score a critical hit on an enemy. Some creatures may be immune or resistant to ability damage.', 'https://ddowiki.com/index.php?title=Item:Item:Ivy_Wraps_(level_15)&oldid=672364', 'Constitution Poison, Lesser items'),
+                "Epic Jidz-Tet'ka": (696587, 20, 'Bracers', 'Wrist items', 'Tet-zik, The Enlightened Change', 'Tet-zik, The Enlightened Change\nKos-zik, The Air-Change\nRiik-zik, The Fire-Change\nThok-zik, The Earth-Change\nSed-zik, The Water-Change', 'Tet-zik, The Enlightened ChangeWhile you are centered, this item grants you a bonus depending on your current monk stance.\nKos-zik, The Air-Change+10 Insight bonus to Jump.\nRiik-zik, The Fire-Change+50 Insight bonus to Healing Amplification.\nThok-zik, The Earth-ChangeReinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one half die.\nSed-zik, The Water-ChangeOn unarmed vorpal: helpless paralysis poison (DC 17 fortitude save negates), then 1d61 to 6 DEX damage.', 'https://ddowiki.com/index.php?title=Item:Item:Epic_Jidz-Tet%27ka&oldid=696587', 'Tet-zik, the Enlightened Change items'),
+                'Ivy Wraps (level 16)': (672365, 16, 'Weapon', 'Handwraps', 'Constitution Poison, Lesser', 'Constitution Poison, Lesser', 'Constitution Poison, LesserConstitution Poison, Lesser:  The deadly poison coating this weapon deals an extra 1d61 to 6 constitution damage when you score a critical hit on an enemy. Some creatures may be immune or resistant to ability damage.', 'https://ddowiki.com/index.php?title=Item:Ivy_Wraps_(level_16)&oldid=672365', 'Constitution Poison, Lesser items'),
+                "Legendary Jidz-Tet'ka": (632500, 30, 'Bracers', 'Wrist items', 'Legendary Tet-zik, The Enlightened Change', 'Legendary Tet-zik, The Enlightened Change\nKos-zik, The Air-Change\nRiik-zik, The Fire-Change\nThok-zik, The Earth-Change\nSed-zik, The Water-Change', 'Legendary Tet-zik, The Enlightened ChangeWhile you are centered, this item grants you a bonus depending on your current monk stance.\nKos-zik, The Air-Change+20 Insight Bonus to Jump and Tumble, +5 Insight Bonus to Sneak Attack and Damage\nRiik-zik, The Fire-ChangeGrants Superior Reinforced Fists\nThok-zik, The Earth-Change+10 PRR, +5 to critical confirmation rolls\nSed-zik, The Water-Change+10 MRR cap, +5 Luck bonus to Attacks and Saves', 'https://ddowiki.com/index.php?title=Item:Legendary_Jidz-Tet%27ka&oldid=632500', 'Legendary Tet-zik, the Enlightened Change items'),
+                'Ivy Wraps (level 17)': (672366, 17, 'Weapon', 'Handwraps', 'Constitution Poison, Greater', 'Constitution Poison, Greater', 'Constitution Poison, GreaterConstitution Poison, Greater:  The deadly poison coating this weapon deals one point of constitution damage every time it strikes an enemy. Some creatures may be immune or resistant to ability damage.', 'https://ddowiki.com/index.php?title=Item:Ivy_Wraps_(level_17)&oldid=672366', 'Constitution Poison, Greater items'),
+                "Perfected Jidz-Tet'ka": (633923, 30, 'Bracers', 'Wrist items', 'Legendary Tet-zik, The Enlightened Change', 'Legendary Tet-zik, The Enlightened Change\nKos-zik, The Air-Change\nRiik-zik, The Fire-Change\nThok-zik, The Earth-Change\nSed-zik, The Water-Change', 'Legendary Tet-zik, The Enlightened ChangeWhile you are centered, this item grants you a bonus depending on your current monk stance.\nKos-zik, The Air-Change+20 Insight Bonus to Jump and Tumble, +5 Insight Bonus to Sneak Attack and Damage\nRiik-zik, The Fire-ChangeGrants Superior Reinforced Fists\nThok-zik, The Earth-Change+10 PRR, +5 to critical confirmation rolls\nSed-zik, The Water-Change+10 MRR cap, +5 Luck bonus to Attacks and Saves', 'https://ddowiki.com/index.php?title=Item:Perfected_Jidz-Tet%27ka&oldid=633923', 'Legendary Tet-zik, the Enlightened Change items'),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unsupported poison or stance flag")
+            rev, ml, slot, typ, effect, label, tip, permalink, category = exact
+            position = 5 if name == "Perfected Jidz-Tet'ka" else 4
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, position, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(position)) != tip
+                    or observed.get("positions") != [[position, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or o.get("category") != category or observed.get("category") != category):
+                raise ValueError(f"{name}: changed exact poison or stance flag")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_reinforced_fists":
+            label = "Greater Reinforced Fists"
+            tip = "Greater Reinforced FistsReinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one die."
+            category = "Greater Reinforced Fists items"
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw)
+                    != ("Epic Scraps of Enlightenment", 672348, 28, "Weapon", "Handwraps", 4, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("4") != tip
+                    or observed.get("positions") != [[4, 0]]
+                    or observed.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Epic_Scraps_of_Enlightenment&oldid=672348"
+                    or o.get("category") != category or observed.get("category") != category):
+                raise ValueError(f"{name}: changed exact reinforced fists presence")
+            grant = dict(name=label, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_material_stance_presence":
+            # Direct enchantment placement, not an inferred material-based
+            # bonus or an unconditional +54 fire spell power.
+            exact = {
+                'Epic Weathered Targe': (630590, 20, 'Offhand', 'Small shields', 5, 'Densewood', 'DensewoodDensewood: Densewood is a particularly hardy type of wood often used for shields. It is heavier than normal wood, but has much higher hardness.', 'https://ddowiki.com/index.php?title=Item:Epic_Weathered_Targe&oldid=630590', 'Densewood items'),
+                'Fernian Wraps': (672353, 8, 'Weapon', 'Handwraps', 3, 'Path of the Fire Dragon', 'Path of the Fire DragonPath of the Fire Dragon: While wearing this item and in sun stance, you gain a +54 Equipment bonus to Fire Spell Power , which increases damage from spells and fire finishing moves such as Breath of the Fire Dragon.', 'https://ddowiki.com/index.php?title=Item:Fernian_Wraps&oldid=672353', 'Path of the Fire Dragon items'),
+                'Legendary Weathered Targe': (633177, 30, 'Offhand', 'Small shields', 5, 'Densewood', 'DensewoodDensewood: Densewood is a particularly hardy type of wood often used for shields. It is heavier than normal wood, but has much higher hardness.', 'https://ddowiki.com/index.php?title=Item:Legendary_Weathered_Targe&oldid=633177', 'Densewood items'),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unsupported material or stance flag")
+            rev, ml, slot, typ, position, effect, tip, permalink, category = exact
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, position, 0)
+                    or lines[pos] != effect or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or o.get("category") != category or observed.get("category") != category):
+                raise ValueError(f"{name}: changed material or stance flag")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_insightful_faith":
+            # Existing Insightful Faith -> Faith presence mapping, with all
+            # three turning bonuses and the eligible wearer qualifier retained.
+            exact = {
+                "Dawn's Herald-Charm": (629324, 10, "Necklace", "Neck items", 1, "https://ddowiki.com/index.php?title=Item:Dawn%27s_Herald-Charm&oldid=629324", [[1, 0], [2, 1]]),
+                "Drowned Priest's Torch": (629663, 24, "Weapon", "Clubs", 3, "https://ddowiki.com/index.php?title=Item:Drowned_Priest%27s_Torch&oldid=629663", [[3, 0]]),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unsupported exact Insightful Faith")
+            rev, ml, slot, typ, position, permalink, positions = exact
+            tip = "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4."
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, position, 0)
+                    or lines[pos] != "Insightful Faith" or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(position)) != tip
+                    or observed.get("positions") != positions
+                    or observed.get("source_revision_url") != permalink
+                    or o.get("category") != "Insightful Faith items" or observed.get("category") != "Insightful Faith items"):
+                raise ValueError(f"{name}: changed exact Insightful Faith source")
+            grant = dict(name="Faith", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_curse_presence":
+            # Retain the actual penalty and lowered-ML text, without changing
+            # the existing named presence or the separate armor/level owner.
+            exact = {
+                'Epic Linen Wraps': (630207, 25, 'Gloves', 'Hand items', 4, 'Curse of Clumsiness', 'Curse of ClumsinessCurse of Clumsiness: Passive -1 Penalty to Dexterity. (The minimum level required to equip this item is lower than normal due to this curse.)', 'https://ddowiki.com/index.php?title=Item:Epic_Linen_Wraps&oldid=630207', 'Curse of Clumsiness items'),
+                "Epic Stinkpelt's Hide": (630478, 20, 'Armor', 'Medium armor', 6, 'Curse of Repulsiveness', 'Curse of RepulsivenessCurse of Repulsiveness: Passive -1 Penalty to Charisma. (The minimum level required to equip this item is lower than normal due to this curse.)', 'https://ddowiki.com/index.php?title=Item:Epic_Stinkpelt%27s_Hide&oldid=630478', 'Curse of Repulsiveness items'),
+                "Girdle of Giants' Brawn (level 14)": (649423, 14, 'Belt', 'Waist items', 1, 'Curse of Dullness', 'Curse of DullnessCurse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)', 'https://ddowiki.com/index.php?title=Item:Girdle_of_Giants%27_Brawn_(level_14)&oldid=649423', 'Curse of Dullness items'),
+                'Linen Wraps': (633260, 7, 'Gloves', 'Hand items', 2, 'Curse of Clumsiness', 'Curse of ClumsinessCurse of Clumsiness: Passive -1 Penalty to Dexterity. (The minimum level required to equip this item is lower than normal due to this curse.)', 'https://ddowiki.com/index.php?title=Item:Linen_Wraps&oldid=633260', 'Curse of Clumsiness items'),
+                '-1 Quarterstaff of Lesser Halfling Bane': (682638, 1, 'Weapon', 'Quarterstaffs', 2, 'Curse of Weakness', 'Curse of WeaknessCurse of Weakness: Passive -1 Penalty to Strength. (The minimum level required to equip this item is lower than normal due to this curse.)', 'https://ddowiki.com/index.php?title=Item:-1_Quarterstaff_of_Lesser_Halfling_Bane&oldid=682638', 'Curse of Weakness items'),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unsupported exact curse")
+            rev, ml, slot, typ, position, effect, tip, permalink, category = exact
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, position, 0)
+                    or lines[pos] != effect or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or o.get("category") != category or observed.get("category") != category):
+                raise ValueError(f"{name}: changed exact curse presence")
+            if name == "-1 Quarterstaff of Lesser Halfling Bane" and any(o.get(k) != v or observed.get(k) != v for k, v in {"printed_ml": "None", "ml_category": "No minimum level weapons"}.items()):
+                raise ValueError(f"{name}: changed exact curse presence")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_philter_presence":
+            # Preserve the exact special line and impact description. No separate
+            # damage or negative level score is inferred from this presence.
+            effect = 'Special: Deals 10 to 60 Negative Energy Damage to nearby enemies, and possibly inflicting a negative level.'
+            description = 'Doubly-enchanted glass containing pure water from a Shadowfell spring. Breaks on impact, dealing 10 to 60 Negative Energy Damage to nearby enemies, and possibly inflicting a negative level on them.\nCaution: Do Not Drink.'
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ('Gloaming Philter', 668211, 27, 'Weapon', 'Darts', 1, 0)
+                    or lines[pos] != effect or o.get("tooltip") != effect
+                    or observed["tooltips"].get("1") != effect
+                    or o.get("description") != description or observed.get("description") != description
+                    or observed.get("positions") != [[1, 0]]
+                    or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Gloaming_Philter&oldid=668211'
+                    or o.get("category") != "Darts" or observed.get("category") != "Darts"):
+                raise ValueError(f"{name}: changed exact philter presence")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_seafog_special":
+            # Preserve each literal cast-on-impact marker and variant identity;
+            # no inferred hit, damage, duration, or area behavior is added.
+            variants = {'Lesser Vial of Seafog': ((716580, 5, 'Weapon', 'Darts', 0, 0), 'Special: Casts Obscuring Mist at caster level 10.', 'https://ddowiki.com/index.php?title=Item:Lesser_Vial_of_Seafog&oldid=716580', {'description': 'A glass vial filled with water and thick mist. When it breaks on impact, a bank of Obscuring Mist is created on the enemy it struck.', 'category': 'Darts', 'page_heading': 'Item:Lesser Vial of Seafog', 'item_table_heading': 'Vial of Seafog', 'damage': '[1d4] + 0 Bludgeon'}), 'Vial of Seafog': ((716581, 5, 'Weapon', 'Darts', 0, 0), 'Special: Casts Fog Cloud at caster level 10.', 'https://ddowiki.com/index.php?title=Item:Vial_of_Seafog&oldid=716581', {'description': 'A glass vial filled with water and thick mist. When it breaks on impact, a Fog Cloud is created on the enemy it struck.', 'category': 'Darts', 'page_heading': 'Item:Vial of Seafog', 'item_table_heading': 'Vial of Seafog', 'damage': '[1d8] + 0 Bludgeon'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact Seafog special")
+            identity, effect, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != effect or o.get("tooltip") != effect
+                    or observed["tooltips"].get(str(pos)) != effect
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Seafog special")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_breeze_quarantine":
+            # Exact proc presence; preserve rune-arm scope and base weapon text.
+            variants = {'Coronach': ((682849, 7, 'Offhand', 'Rune Arms', 3, 0), 'Coronach', 'CoronachCoronach: While wearing this item, your melee and ranged weapons gain Critical Hit Effect: Critical hit with this weapon will fascinate an undead opponent. (Will DC: 20 Negates)', 'https://ddowiki.com/index.php?title=Item:Coronach&oldid=682849', {'category': 'Coronach items', 'required_trait': 'Required Trait\tArtificer Rune Arm Use'}), 'Breeze': ((691302, 14, 'Weapon', 'Quarterstaffs', 4, 0), 'Slicing Winds', ' Slicing Winds Slicing Winds: This weapon stores the cyclonic might of a windstorm within. When this weapon is used, this power can come to the surface as a series of rushing, cutting winds that deal slashing damage to the target over several seconds.', 'https://ddowiki.com/index.php?title=Item:Breeze&oldid=691302', {'category': 'Slicing Winds items', 'required_trait': 'Required Trait\tNone'}), 'Quarantine': ((690554, 14, 'Offhand', 'Rune Arms', 5, 0), 'Occasional Overcooling', 'Occasional OvercoolingOccasional Overcooling: Your shots from this Rune Arm have a 15% chance of freezing your target solid for six seconds. (Fortitude Save negates, DC is equal to your Rune Arm shots, +2 per Charge Tier the shot was fired at).', 'https://ddowiki.com/index.php?title=Item:Quarantine&oldid=690554', {'category': 'Occasional Overcooling items', 'required_trait': 'Required Trait\tArtificer Rune Arm Use'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact proc")
+            identity, effect, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != effect or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact proc presence")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_proc_presence":
+            # Exact proc presence only; preserve whitespace, all qualifiers, and
+            # item/weapon distinction without adding any scored or inferred values.
+            exact = {
+                'Epic Crocodile Maw': (672344, 20, 'Weapon', 'Handwraps', 'Lifedrinker', 'Lifedrinker', 'LifedrinkerLifedrinker: This weapon uses the power of water to draw out the life essence of its targets. On an attack roll of 20 which is confirmed as a critical hit, this power comes to the surface, granting 25 temporary hit points to the wielder and dealing 5d5+2025 to 45 damage to the target. Creatures with the Fire trait take double this damage instead.', 'https://ddowiki.com/index.php?title=Item:Epic_Crocodile_Maw&oldid=672344', 'Lifedrinker items'),
+                'Epic Cloak of Ice': (684809, 27, 'Cloak', 'Back items', 'Freezing Ice', 'Freezing Ice ', ' Freezing Ice  Freezing Ice : On items: While you are wearing this item, your melee, ranged, and unarmed attacks gain the  Freezing Ice ability. (When the weapon is used, an icy power occasionally comes to the surface, attempting to freeze an enemy solid and encase them in ice.) - (duration: 9 seconds)On weapons: This Weapon stores the pitiless immovable power of the ice deep within. When this weapon is used, this power occasionally comes to the surface, attempting to freeze an enemy solid and encase them in ice.', 'https://ddowiki.com/index.php?title=Item:Epic_Cloak_of_Ice&oldid=684809', 'Freezing Ice items'),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unsupported exact proc presence")
+            rev, ml, slot, typ, effect, label, tip, permalink, category = exact
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, 3, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("3") != tip
+                    or observed.get("positions") != [[3, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or o.get("category") != category or observed.get("category") != category):
+                raise ValueError(f"{name}: changed exact proc presence")
+            grant = dict(name=effect, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_enhanced_bloodrage":
+            # Existing Enhanced Bloodrage -> Bloodrage presence mapping. No
+            # magnitudes, chance or uptime are inferred from this tooltip.
+            tip = 'Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class.'
+            hosts = {'Legendary The Blood of Demons': (699724, 35, 'Necklace', 'Neck items', 1, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Blood_of_Demons&oldid=699724'), 'Legendary Chains of Yeenoghu': (700046, 35, 'Necklace', 'Neck items', 1, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Chains_of_Yeenoghu&oldid=700046'), 'Legendary Goggles of the Berserker': (685337, 33, 'Goggles', 'Eye items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Goggles_of_the_Berserker&oldid=685337'), "Legendary The Baron's Bandolier": (685437, 34, 'Belt', 'Waist items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Baron%27s_Bandolier&oldid=685437'), "Legendary Blood-Stained Doctor's Gloves": (685273, 34, 'Gloves', 'Hand items', 3, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Blood-Stained_Doctor%27s_Gloves&oldid=685273'), 'Legendary Raptor Teeth Necklace': (632725, 29, 'Necklace', 'Neck items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Raptor_Teeth_Necklace&oldid=632725'), 'The Labrythine Edge': (722370, 29, 'Weapon', 'Kukris', 7, 0, 'https://ddowiki.com/index.php?title=Item:The_Labrythine_Edge&oldid=722370')}
+            exact = hosts.get(name)
+            if (exact != (r, proof["ml"], proof["slot"], proof["type"], pos, raw, observed.get("source_revision_url"))
+                    or lines[pos] != "Enhanced Bloodrage" or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, raw]]
+                    or o.get("category") != "Enhanced Bloodrage items"
+                    or observed.get("category") != "Enhanced Bloodrage items"):
+                raise ValueError(f"{name}: changed exact enhanced bloodrage source")
+            grant = dict(name="Bloodrage", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_lawful_trait":
+            exact = {"Chaosgarde": (628940, "Bracers", "Wrist items"),
+                     "Remlin's Step": (634183, "Boots", "Feet items")}.get(name)
+            label = "Required Trait: Lawful (UMD: 20)"
+            if (exact != (r, proof["slot"], proof["type"]) or (proof["ml"], pos, raw) != (9, 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != label
+                    or observed["tooltips"].get("0") != label
+                    or observed.get("positions") != [[0, 0]]
+                    or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                raise ValueError(f"{name}: changed exact lawful trait")
+            grant = dict(name="Required Trait: Lawful (UMD", value="20")
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_docent_chaotic_trait":
+            # Capture both exact item variants independently; UMD 0 is a literal requirement.
+            exact = {"Entropic Heartstone": (629812, 15),
+                     "Legendary Entropic Heartstone": (632167, 28)}.get(name)
+            label = "Required Trait: Chaotic (UMD: 0)"
+            if (exact != (r, proof["ml"]) or (proof["slot"], proof["type"], pos, raw) != ("Armor", "Docents", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != label
+                    or observed["tooltips"].get("0") != label
+                    or observed.get("positions") != [[0, 0]]
+                    or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                raise ValueError(f"{name}: changed exact docent trait")
+            grant = dict(name="Required Trait: Chaotic (UMD", value="0")
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_required_class":
+            # The printed class and UMD requirement is not a positive stat or a bonus type.
+            exact = {"Adherent's Pendant": (628161, 11, "0"),
+                     "Epic Adherent's Pendant": (629817, 20, "16")}.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unsupported exact class requirement")
+            revision, ml, umd = exact
+            label = f"Required Class: Paladin (UMD: {umd})"
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw)
+                    != (revision, ml, "Necklace", "Neck items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != label
+                    or observed["tooltips"].get("0") != label
+                    or observed.get("positions") != [[0, 0]]
+                    or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                raise ValueError(f"{name}: changed direct class requirement")
+            grant = dict(name="Required Class: Paladin (UMD", value=umd)
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")
             out.insert(raw, grant)
@@ -181,10 +983,721 @@ def restore(item, meta, receipt=None):
             continue
         elif t == DIRECT_FLAGS:
             tip = observed["tooltips"].get(str(pos))
-            if (o["kind"] != "presence" or [pos, raw] not in observed["positions"]
+            if (o["kind"] not in {"presence", "direct_ranked_bane_presence"} or [pos, raw] not in observed["positions"]
                     or not isinstance(tip, str) or not tip or o.get("tooltip") != tip
                     or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
                 raise ValueError(f"{name}: changed direct literal flag source or qualifier")
+            if o["kind"] == "direct_ranked_bane_presence":
+                # Preserve the exact printed rank and target in evidence; the existing
+                # Template:Bane representation stores only the named presence.
+                label = "Monstrous Humanoid Bane 3"
+                tooltip = 'Monstrous Humanoid Bane 3Monstrous Humanoid Bane 3: This weapon is attuned specifically to hunt those who are descended from monsters dealing an additional 3d10 bane damage vs. Monstrous Humanoids.'
+                if (name, r, pos, raw, lines[pos], tip) != ("Bloody War Bow", 628632, 3, 1, label, tooltip):
+                    raise ValueError(f"{name}: changed exact ranked Bane item or tooltip")
+                from src.wiki_enchantments import m_bane
+                (effect, category, value), = m_bane(["Monstrous Humanoid", "3"], {})
+                grant = dict(name=effect, type=category, value=value)
+                if grant in out:
+                    raise ValueError(f"{name}: duplicate literal source effect")
+                out.insert(raw, grant)
+                before = raw
+                continue
+        elif t == DIRECT_ACTIVATION and o["kind"] in ("direct_required_trait", "direct_exact_shout"):
+            # Exact separate item requirement and manual clicky fields, both from the same revision.
+            exact = {
+                "direct_required_trait": (0, "Required Trait: Chaotic (UMD: 20)",
+                    "Required Trait: Chaotic (UMD: 20)", None,
+                    dict(name="Required Trait: Chaotic (UMD", value="20")),
+                "direct_exact_shout": (1, "Shout  — 3 Charges",
+                    "Shout Shout Caster level: 7Charges: 3 (3/day) — 3 Charges",
+                    "Shout clicky items", dict(name="Shout clicky", type="Bool", value=1)),
+            }[o["kind"]]
+            at, label, full, category, grant = exact
+            if ((name, r, pos, raw) != ("Sign of Xoriat", 634749, at, at)
+                    or lines[pos] != label or observed["tooltips"].get(str(pos)) != full
+                    or o.get("tooltip") != full or o.get("category") != category
+                    or observed.get("categories", {}).get(str(pos)) != category
+                    or observed.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Sign_of_Xoriat&oldid=634749"):
+                raise ValueError(f"{name}: exact trait or activation source changed")
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_shadow_walk":
+            label = "Shadow Walk — 3 Charges"
+            tip = "Shadow WalkShadow WalkCaster level: 14Charges: 3 (3/day) — 3 Charges"
+            fields = {"category": "Shadow Walk clicky items", "caster_level": 14, "charges": 3,
+                      "uses_per_day": 3, "printed_recharge_per_day": None}
+            exact = {
+                "Hooves of Orcus": (699691, 11, "Boots", "Feet items", 0, 0),
+                "Legendary Hooves of Orcus": (699693, 35, "Boots", "Feet items", 0, 0),
+            }.get(name)
+            if (exact is None or (r, proof["ml"], proof["slot"], proof["type"], pos, raw) != exact
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != {"Hooves of Orcus": "https://ddowiki.com/index.php?title=Item:Hooves_of_Orcus&oldid=699691", "Legendary Hooves of Orcus": "https://ddowiki.com/index.php?title=Item:Legendary_Hooves_of_Orcus&oldid=699693"}.get(name)
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v
+                           for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Shadow Walk activation")
+            grant = dict(name="Shadow Walk clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_blade_barrier":
+            # Each variant prints a different caster level. Do not inherit it
+            # from the other item or infer it from minimum level.
+            exact = {
+                "Echo of the Warblade": (678603, 13, 13, "https://ddowiki.com/index.php?title=Item:Echo_of_the_Warblade&oldid=678603"),
+                "Legendary Echo of the Warblade": (678637, 33, 15, "https://ddowiki.com/index.php?title=Item:Legendary_Echo_of_the_Warblade&oldid=678637"),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact Blade Barrier activation")
+            revision, ml, cl, permalink = exact
+            label = "Blade Barrier — 3 Charges (Recharged/Day:3)"
+            tip = f"Blade BarrierBlade BarrierCaster level: {cl}Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+            fields = dict(category="Blade Barrier clicky items", caster_level=cl, charges=3, uses_per_day=3, printed_recharge_per_day=3)
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (revision, ml, "Weapon", "Long Swords", 5, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("5") != tip
+                    or observed.get("positions") != [[5, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Blade Barrier activation")
+            grant = dict(name="Blade Barrier clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_crownblade_healing":
+            # The heroic and legendary variants have distinct spells and levels.
+            exact = {
+                "Echo of the Crownblade": (678602, 13, "Cure Moderate Wounds", 13, "https://ddowiki.com/index.php?title=Item:Echo_of_the_Crownblade&oldid=678602"),
+                "Legendary Echo of the Crownblade": (678636, 33, "Heal", 15, "https://ddowiki.com/index.php?title=Item:Legendary_Echo_of_the_Crownblade&oldid=678636"),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact Crownblade healing activation")
+            revision, ml, spell, cl, permalink = exact
+            label = f"{spell} — 3 Charges (Recharged/Day:3)"
+            tip = f"{spell}{spell}Caster level: {cl}Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+            fields = dict(category=spell+" clicky items", caster_level=cl, charges=3, uses_per_day=3, printed_recharge_per_day=3)
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (revision, ml, "Weapon", "Long Swords", 6, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("6") != tip
+                    or observed.get("positions") != [[6, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Crownblade healing activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_mass_heal":
+            # Charge capacity and daily recharge differ; preserve both and the
+            # variant-specific effect position rather than treating them as 3/day.
+            exact = {
+                "Epic Hammer of Life": (640358, 20, 5, "https://ddowiki.com/index.php?title=Item:Epic_Hammer_of_Life&oldid=640358"),
+                "Legendary Hammer of Life": (632426, 30, 0, "https://ddowiki.com/index.php?title=Item:Legendary_Hammer_of_Life&oldid=632426"),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact Mass Heal activation")
+            revision, ml, position, permalink = exact
+            label = "Heal, Mass — 3 Charges (Recharged/Day:1)"
+            tip = "Heal, MassHeal, MassCaster level: 17Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)"
+            fields = dict(category="Heal, Mass clicky items", caster_level=17, charges=3, uses_per_day=1, printed_recharge_per_day=1)
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (revision, ml, "Weapon", "Mauls", position, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(position)) != tip
+                    or observed.get("positions") != [[position, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Mass Heal activation")
+            grant = dict(name="Heal, Mass clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_solid_fog":
+            # The two exact ring revisions explicitly state different caster levels.
+            exact = {
+                "Ring of the Dread Seas": (634294, 6, 5, "https://ddowiki.com/index.php?title=Item:Ring_of_the_Dread_Seas&oldid=634294"),
+                "Legendary Ring of the Dread Seas": (632771, 29, 30, "https://ddowiki.com/index.php?title=Item:Legendary_Ring_of_the_Dread_Seas&oldid=632771"),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact Solid Fog activation")
+            revision, ml, cl, permalink = exact
+            label = "Solid Fog — 3 Charges (Recharged/Day:3)"
+            tip = f"Solid FogSolid FogCaster level: {cl}Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+            fields = dict(category="Solid Fog clicky items", caster_level=cl, charges=3, uses_per_day=3, printed_recharge_per_day=3)
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (revision, ml, "Ring", "Finger items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Solid Fog activation")
+            grant = dict(name="Solid Fog clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_water_breathing":
+            # Retain no-minimum-level and the printed tavern/shrine recharge note.
+            label = "Water Breathing — 1 Charges (Recharged/Day:1)"
+            tip = "Water BreathingWater BreathingCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+            fields = dict(category="Water Breathing clicky items", caster_level=5, charges=1, uses_per_day=1, printed_recharge_per_day=1, printed_ml="None", ml_category="No minimum level items", description="This enchanted brooch can be recharged by spending time in a tavern or using a Rest Shrine.")
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Brooch of Waterbreathing", 628814, 1, "Trinket", "Trinket items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Brooch_of_Waterbreathing&oldid=628814"
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Water Breathing activation")
+            grant = dict(name="Water Breathing clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_giyar_retreat":
+            # Direct no-minimum-level activation; no inferred recharge line.
+            label = 'Expeditious Retreat — 3 Charges'
+            tip = 'Expeditious RetreatExpeditious RetreatCaster level: 1Charges: 3 (3/day) — 3 Charges'
+            fields = {'category': 'Expeditious Retreat clicky items', 'caster_level': 1, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'These will help you acquire some additional, necessary velocity.'}
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Giyar's Boots of Dashing", 631095, 1, "Boots", "Feet items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Giyar%27s_Boots_of_Dashing&oldid=631095'
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Giyar Expeditious Retreat activation")
+            grant = dict(name="Expeditious Retreat clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_boot_onyx":
+            # Preserve separate printed qualifiers, including unknown recharge/uses per day.
+            exact = {
+                'Expeditious Boots': (713827, 1, 'Boots', 'Feet items', 'Expeditious Retreat', 'Expeditious Retreat — 1 Charges', 'Expeditious RetreatExpeditious RetreatCaster level: 1Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Expeditious_Boots&oldid=713827', {'category': 'Expeditious Retreat clicky items', 'caster_level': 1, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'These magical boots are said to make a person capable of amazing boosts of speed.'}),
+                'Onyx of the Twelve': (633815, 13, 'Trinket', 'Trinket items', 'Raise Dead', 'Raise Dead  — 1 Charges', 'Raise Dead Raise Dead Caster level: 9Charges: 1 — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Onyx_of_the_Twelve&oldid=633815', {'category': 'Raise Dead clicky items', 'caster_level': 9, 'charges': 1, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '13', 'ml_category': 'Minimum level 13 items', 'description': 'This fragment of a gemstone is infused with the power from The Twelve.'}),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact boot or Onyx activation")
+            rev, ml, slot, typ, spell, label, tip, permalink, fields = exact
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact boot or Onyx activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_scepter_cone_cold":
+            # Exact position and qualifiers, unrelated weapon-mechanics notes not used.
+            label = 'Cone of Cold  — 3 Charges'
+            tip = 'Cone of Cold Cone of Cold Caster level: 9Charges: 3 (3/day) — 3 Charges'
+            fields = {'category': 'Cone of Cold clicky items', 'caster_level': 9, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '12', 'ml_category': 'Minimum level 12 weapons'}
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ('Scepter of the Ogre Magi', 634493, 12, "Weapon", "Clubs", 6, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("6") != tip
+                    or observed.get("positions") != [[6, 0]]
+                    or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Scepter_of_the_Ogre_Magi&oldid=634493'
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Scepter Cone of Cold activation")
+            grant = dict(name="Cone of Cold clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_twelve_healing":
+            # Distinct spells, caster levels and capacity; recharge unspecified.
+            exact = {
+                'Diamond of the Twelve': (629471, 'Cure Serious Wounds, Mass', 'Cure Serious Wounds, Mass  — 5 Charges', 'Cure Serious Wounds, Mass Cure Serious Wounds, Mass Caster level: 14Charges: 5 — 5 Charges', 'https://ddowiki.com/index.php?title=Item:Diamond_of_the_Twelve&oldid=629471', {'category': 'Cure Serious Wounds, Mass clicky items', 'caster_level': 14, 'charges': 5, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '13', 'ml_category': 'Minimum level 13 items', 'description': 'This fragment of a gemstone is infused with the power from The Twelve.'}),
+                'Jade of the Twelve': (631611, 'Panacea', 'Panacea  — 2 Charges', 'Panacea Panacea Caster level: 9Charges: 2 — 2 Charges', 'https://ddowiki.com/index.php?title=Item:Jade_of_the_Twelve&oldid=631611', {'category': 'Panacea clicky items', 'caster_level': 9, 'charges': 2, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '13', 'ml_category': 'Minimum level 13 items', 'description': 'This fragment of a gemstone is infused with the power from The Twelve.'}),
+                'Sapphire of the Twelve': (634464, 'Cure Critical Wounds, Mass', 'Cure Critical Wounds, Mass  — 5 Charges', 'Cure Critical Wounds, Mass Cure Critical Wounds, Mass Caster level: 16Charges: 5 — 5 Charges', 'https://ddowiki.com/index.php?title=Item:Sapphire_of_the_Twelve&oldid=634464', {'category': 'Cure Critical Wounds, Mass clicky items', 'caster_level': 16, 'charges': 5, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '13', 'ml_category': 'Minimum level 13 items', 'description': 'This fragment of a gemstone is infused with the power from The Twelve.'}),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact Twelve healing activation")
+            rev, spell, label, tip, permalink, fields = exact
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, 13, "Trinket", "Trinket items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Twelve healing activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_barbarian_rage":
+            # Explicit spell activation, not the barbarian's class ability.
+            label = 'Rage — 1 Charges (Recharged/Day:1)'
+            tip = 'RageRageCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)'
+            fields = {'category': 'Rage clicky items', 'caster_level': 5, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': 1, 'printed_ml': '5', 'ml_category': 'Minimum level 5 items', 'description': "These bracers allow their user to periodically mimic a barbarian's frenzy."}
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Barbarian's Spirit", 628426, 5, "Bracers", "Wrist items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Barbarian%27s_Spirit&oldid=628426'
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Barbarian's Spirit Rage activation")
+            grant = dict(name="Rage clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_mystic_shield":
+            label = 'Shield — 2 Charges'
+            tip = 'ShieldShieldCaster level: 1Charges: 2 (2/day) — 2 Charges'
+            fields = {'category': 'Shield clicky items', 'caster_level': 1, 'charges': 2, 'uses_per_day': 2, 'printed_recharge_per_day': None, 'printed_ml': '9', 'ml_category': 'Minimum level 9 items'}
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Mystic Belt", 633650, 9, "Belt", "Waist items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Mystic_Belt&oldid=633650'
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Mystic Belt Shield activation")
+            grant = dict(name="Shield clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_searing_light":
+            variants = {'Minor Circlet of Blasting': ((633497, 5, 'Helm', 'Head items', 0, 0), 'Searing Light  — 1 Charges', 'Searing Light Searing Light Caster level: 5Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Minor_Circlet_of_Blasting&oldid=633497', {'category': 'Searing Light clicky items', 'caster_level': 5, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '5', 'ml_category': 'Minimum level 5 items'}), 'Pillar of Light': ((633965, 2, 'Weapon', 'Quarterstaffs', 6, 0), 'Searing Light — 1 Charges (Recharged/Day:1)', 'Searing LightSearing LightCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)', 'https://ddowiki.com/index.php?title=Item:Pillar_of_Light&oldid=633965', {'category': 'Searing Light clicky items', 'caster_level': 5, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': 1, 'printed_ml': '2', 'ml_category': 'Minimum level 2 weapons'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown Searing Light host")
+            identity, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Searing Light activation")
+            grant = dict(name="Searing Light clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_shard_trinket":
+            variants = {'Shard Trinket of Greater Restoration': (634618, 'Greater Restoration', 'Greater Restoration  — 20 Charges', 'Greater Restoration Greater Restoration Caster level: 15Charges: 20 — 20 Charges', 'https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Greater_Restoration&oldid=634618', {'category': 'Greater Restoration clicky items', 'caster_level': 15, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically casts greater restoration.'}), 'Shard Trinket of Mass Hold Person': (634619, 'Hold Person, Mass', 'Hold Person, Mass  — 10 Charges', 'Hold Person, Mass Hold Person, Mass Caster level: 15Charges: 10 — 10 Charges', 'https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Mass_Hold_Person&oldid=634619', {'category': 'Hold Person, Mass clicky items', 'caster_level': 15, 'charges': 10, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically casts mass hold person.'}), 'Shard Trinket of Mass Protection Elements': (634620, 'Protection from Elements, Mass', 'Protection from Elements, Mass  — 20 Charges', 'Protection from Elements, Mass Protection from Elements, Mass Caster level: 15Charges: 20 — 20 Charges', 'https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Mass_Protection_Elements&oldid=634620', {'category': 'Protection from Elements, Mass clicky items', 'caster_level': 15, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically casts mass protection elements.'}), 'Shard Trinket of Summon Monster VII': (634622, 'Summon Monster VII', 'Summon Monster VII — 20 Charges', 'Summon Monster VIISummon Monster VIICaster level: 15Charges: 20 — 20 Charges', 'https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Summon_Monster_VII&oldid=634622', {'category': 'Summon Monster VII clicky items', 'caster_level': 15, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically casts summon monster VII.'}), 'Shard Trinket of Sunburst': (714703, 'Sunburst', 'Sunburst — 20 Charges', 'SunburstSunburstCaster level: 13Charges: 20 — 20 Charges', 'https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Sunburst&oldid=714703', {'category': 'Sunburst clicky items', 'caster_level': 13, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically casts sunburst.'}), 'Medium Shard Trinket': (714702, 'Cure Critical Wounds, Mass', 'Cure Critical Wounds, Mass  — 20 Charges', 'Cure Critical Wounds, Mass Cure Critical Wounds, Mass Caster level: 16Charges: 20 — 20 Charges', 'https://ddowiki.com/index.php?title=Item:Medium_Shard_Trinket&oldid=714702', {'category': 'Cure Critical Wounds, Mass clicky items', 'caster_level': 16, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically casts mass cure critical wounds.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown shard trinket")
+            rev, spell, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, 1, "Trinket", "Trinket items", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact shard trinket activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_lost_seekers_activations":
+            # The staff has three charges but explicitly recharges one per day.
+            variants = {'Goggles of Grabbing': ((631179, 3, 'Goggles', 'Eye items', 0, 0), 'Hold Person', 'Hold Person — 1 Charges', 'Hold PersonHold PersonCaster level: 3Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Goggles_of_Grabbing&oldid=631179', {'category': 'Hold Person clicky items', 'caster_level': 3, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '3', 'ml_category': 'Minimum level 3 items', 'description': 'The Clan Tunnelworm Warden would sometimes use these goggles to halt a potential prisoner in their tracks, simply by staring them down.'}), 'Melt Wood Staff': ((633476, 2, 'Weapon', 'Quarterstaffs', 1, 0), "Melf's Acid Arrow", "Melf's Acid Arrow — 3 Charges (Recharged/Day:1)", "Melf's Acid ArrowMelf's Acid ArrowCaster level: 3Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)", 'https://ddowiki.com/index.php?title=Item:Melt_Wood_Staff&oldid=633476', {'category': "Melf's Acid Arrow clicky items", 'caster_level': 3, 'charges': 3, 'uses_per_day': 1, 'printed_recharge_per_day': 1, 'printed_ml': '2', 'ml_category': 'Minimum level 2 weapons', 'description': 'The hollowed out gem embedded in this staff houses a small reservoir of acid, which refills very slowly. It was the favorite weapon of a notable Gnashtooth Kobold Shaman.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown Lost Seekers activation")
+            identity, spell, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Lost Seekers activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_web_jump":
+            variants = {"Misery's Web": ((633504, 3, 'Trinket', 'Trinket items', 0, 0), 'Web', 'Web  — 1 Charges', 'Web Web Caster level: 3Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Misery%27s_Web&oldid=633504', {'category': 'Web clicky items', 'caster_level': 3, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '3', 'ml_category': 'Minimum level 3 items', 'description': 'Created from fine silk of the great Black Widow queen, Misery. This trinket projects thick strands of spider silk at a target.'}), "Morah's Belt": ((633529, 18, 'Belt', 'Waist items', 0, 0), 'Jump', 'Jump — 3 Charges', 'JumpJumpCaster level: 15Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Morah%27s_Belt&oldid=633529', {'category': 'Jump clicky items', 'caster_level': 15, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '18', 'ml_category': 'Minimum level 18 items', 'description': 'This thin leather belt is braided with scarves of many different colors. It was worn by the famous street performer Morah when she disappeared through a portal to Shavarath.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown Web or Jump activation")
+            identity, spell, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Web or Jump activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_doom_fireball":
+            # Preserve the necklace's explicit depletion description; never infer a daily recharge.
+            variants = {'Morningstar of the Heretic': ((633584, 2, 'Weapon', 'Morningstars', 2, 0), 'Doom', 'Doom — 3 Charges', 'DoomDoomCaster level: 1Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Morningstar_of_the_Heretic&oldid=633584', {'category': 'Doom clicky items', 'caster_level': 1, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '2', 'ml_category': 'Minimum level 2 weapons', 'description': 'This morningstar was wielded by a once-great Cardinal of the Silver Flame, who was disgraced after his dealings with the Lords of Dust were exposed.'}), 'Necklace of Fireballs': ((633666, 5, 'Necklace', 'Neck items', 0, 0), 'Fireball', 'Fireball — 5 Charges', 'FireballFireballCaster level: 5Charges: 5 — 5 Charges', 'https://ddowiki.com/index.php?title=Item:Necklace_of_Fireballs&oldid=633666', {'category': 'Fireball clicky items', 'caster_level': 5, 'charges': 5, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '5', 'ml_category': 'Minimum level 5 items', 'description': 'A golden Necklace with a number of fiery red gems. The necklace will crumble into dust when the last charge is expended.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown Doom or Fireball activation")
+            identity, spell, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Doom or Fireball activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_slumber_protection":
+            # These are explicit manual activations, not passive guards.
+            variants = {"Night Hag's Heartstone": ((633716, 12, 'Trinket', 'Trinket items', 0, 0), 'Deep Slumber', 'Deep Slumber — 5 Charges', 'Deep SlumberDeep SlumberCaster level: 5Charges: 5 (5/day) — 5 Charges', 'https://ddowiki.com/index.php?title=Item:Night_Hag%27s_Heartstone&oldid=633716', {'category': 'Deep Slumber clicky items', 'caster_level': 5, 'charges': 5, 'uses_per_day': 5, 'printed_recharge_per_day': None, 'printed_ml': '12', 'ml_category': 'Minimum level 12 items', 'description': "The night hags of Droaam carry these vile gems with them wherever they go, which allow them to enter the dreams of others. This particular specimen can exhaust the wearer's foes, putting them to sleep or damaging their minds with terrible nightmares."}), 'Nightforge Darkhelm': ((633722, 9, 'Helm', 'Head items', 0, 0), 'Protection from Evil', 'Protection from Evil  — 3 Charges', 'Protection from Evil Protection from Evil Caster level: 1Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Nightforge_Darkhelm&oldid=633722', {'category': 'Protection from Evil clicky items', 'caster_level': 1, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '9', 'ml_category': 'Minimum level 9 items', 'description': 'The final piece of the armor worn by the most celebrated of the Duergar, the Darkhelm protects its wearer from mental attack.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown Slumber or Protection activation")
+            identity, spell, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Slumber or Protection activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_penny_whistle":
+            label = 'Summon Monster III — 5 Charges'
+            tip = 'Summon Monster IIISummon Monster IIICaster level: 5Charges: 5 (5/day) — 5 Charges'
+            fields = {'category': 'Summon Monster III clicky items', 'caster_level': 5, 'charges': 5, 'uses_per_day': 5, 'printed_recharge_per_day': None, 'printed_ml': '9', 'ml_category': 'Minimum level 9 items', 'description': 'A pennywhistle stamped out of cheap tin.'}
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ('Penny Whistle', 633912, 9, 'Trinket', 'Trinket items', 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Penny_Whistle&oldid=633912'
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Penny Whistle activation")
+            grant = dict(name="Summon Monster III clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_scorpion_mnemonic":
+            # Preserve separate source spell and exact non-recharging mnemonic activation.
+            variants = {'Scorpion Staff': ((634517, 2, 'Weapon', 'Quarterstaffs', 1, 0), 'Summon Monster II clicky', 'Summon Monster II — 1 Charges', 'Summon Monster IISummon Monster IICaster level: 3Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Scorpion_Staff&oldid=634517', {'category': 'Summon Monster II clicky items', 'caster_level': 3, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '2', 'ml_category': 'Minimum level 2 weapons', 'description': 'Intricate Carvings of insects and scorpions decorate the length of this staff. When struck on the ground, it will summon a scorpion to fight for its wielder.'}), 'Shard Trinket of Mnemonic Enhancement': ((634621, 1, 'Trinket', 'Trinket items', 0, 0), 'Major Mnemonic Enhancer , No Recharges clicky', 'Major Mnemonic Enhancer - 20 Charges, No Recharges', 'Major  Mnemonic EnhancerRestores 105-600 spell points\xa0and dispels feeblemind.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 20 - 20 Charges, No Recharges', 'https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Mnemonic_Enhancement&oldid=634621', {'category': 'Mnemonic Enhancer items', 'caster_level': 15, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_no_recharges': 'No Recharges', 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This trinket periodically replenishes some of your spell points.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown scorpion or mnemonic activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact scorpion or mnemonic activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_transmuter_hellfire":
+            # Preserve each spell's explicit caster level, charges, and printed field.
+            variants = {"Master Transmuter's Staff": ((691215, 12, 'Weapon', 'Quarterstaffs', 8, 0), 'Disintegrate clicky', 'Disintegrate — 3 Charges', 'DisintegrateDisintegrateCaster level: 11Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Master_Transmuter%27s_Staff&oldid=691215', {'category': 'Disintegrate clicky items', 'caster_level': 11, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '12', 'ml_category': 'Minimum level 12 weapons'}), 'Legendary Hellfire Crossbow': ((668710, 30, 'Weapon', 'Repeating Heavy Crossbows', 5, 0), 'Scorching Ray clicky', 'Scorching Ray — 3 Charges', 'Scorching RayScorching RayCaster level: 30Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Legendary_Hellfire_Crossbow&oldid=668710', {'category': 'Scorching Ray clicky items', 'caster_level': 30, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '30', 'ml_category': 'Minimum level 30 weapons'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact transmuter or hellfire activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact transmuter or hellfire activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_blood_bellows":
+            # Preserve Greater Shout's exact printed spaces and charges without modifying the shield.
+            label = 'Greater Shout  — 3 Charges'
+            tip = 'Greater Shout Greater Shout Caster level: 14Charges: 3 (3/day) — 3 Charges'
+            fields = {'category': 'Greater Shout clicky items', 'caster_level': 14, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '16', 'ml_category': 'Minimum level 16 large shields'}
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Blood's Bellows", 628620, 16, "Offhand", "Large shields", 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Blood%27s_Bellows&oldid=628620"
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Blood's Bellows activation")
+            grant = dict(name="Greater Shout clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_teleport_rods":
+            # Retain the printed difference between absent daily limit and "None/day".
+            # Greater Teleport also expressly requires a private instance.
+            variants = {'Rod of Greater Teleport': ((659192, 1, 'Weapon', 'Clubs', 1, 0), 'Greater Teleport clicky', 'Greater Teleport — 50 Charges', 'Greater TeleportGreater TeleportCaster level: 15Charges: 50 — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Greater_Teleport&oldid=659192', {'category': 'Greater Teleport clicky items', 'caster_level': 15, 'charges': 50, 'uses_per_day': None, 'printed_daily': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'description': 'A sceptre containing multiple charges of Greater Teleport. This spell can instantly transport you and your party to a variety of far flung locations. You will need to enter a private instance to use this spell.', 'ml_category': 'No minimum level weapons'}), 'Rod of Teleport': ((714591, 1, 'Weapon', 'Clubs', 1, 0), 'Teleport clicky', 'Teleport — 50 Charges', 'TeleportTeleportCaster level: 9Charges: 50 (None/day) — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Teleport&oldid=714591', {'category': 'Teleport clicky items', 'caster_level': 9, 'charges': 50, 'uses_per_day': None, 'printed_daily': 'None/day', 'printed_recharge_per_day': None, 'printed_ml': 'None', 'description': 'A sceptre containing multiple charges of Teleport. This spell can instantly transport you to a variety of locations.', 'ml_category': 'No minimum level weapons'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact teleport rod")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact teleport rod activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_healing_rods":
+            # Keep each literal Heal Wounds spell, not an inferred Cure spell;
+            # charging and caster level are specific to its exact item.
+            variants = {'Rod of Heal Light Wounds': ((634372, 1, 'Weapon', 'Clubs', 1, 0), 'Heal Light Wounds clicky', 'Heal Light Wounds — 50 Charges', 'Heal Light WoundsHeal Light WoundsCaster level: 3Charges: 50 — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Light_Wounds&oldid=634372', {'category': 'Heal Light Wounds clicky items', 'caster_level': 3, 'charges': 50, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level weapons', 'description': 'A sceptre containing multiple charges of Heal Light Wounds.'}), 'Rod of Heal Moderate Wounds': ((642882, 3, 'Weapon', 'Clubs', 1, 0), 'Heal Moderate Wounds clicky', 'Heal Moderate Wounds — 50 Charges', 'Heal Moderate WoundsHeal Moderate WoundsCaster level: 5Charges: 50 — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Moderate_Wounds&oldid=642882', {'category': 'Heal Moderate Wounds clicky items', 'caster_level': 5, 'charges': 50, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '3', 'ml_category': 'Minimum level 3 weapons', 'description': 'A sceptre containing multiple charges of Heal Moderate Wounds.'}), 'Rod of Heal Serious Wounds': ((642884, 5, 'Weapon', 'Clubs', 1, 0), 'Heal Serious Wounds clicky', 'Heal Serious Wounds — 50 Charges', 'Heal Serious WoundsHeal Serious WoundsCaster level: 7Charges: 50 — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Serious_Wounds&oldid=642884', {'category': 'Heal Serious Wounds clicky items', 'caster_level': 7, 'charges': 50, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '5', 'ml_category': 'Minimum level 5 weapons', 'description': 'A sceptre containing multiple charges of Heal Serious Wounds.'}), 'Rod of Heal Critical Wounds': ((642549, 8, 'Weapon', 'Clubs', 1, 0), 'Heal Critical Wounds clicky', 'Heal Critical Wounds — 50 Charges', 'Heal Critical WoundsHeal Critical WoundsCaster level: 9Charges: 50 — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Critical_Wounds&oldid=642549', {'category': 'Heal Critical Wounds clicky items', 'caster_level': 9, 'charges': 50, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '8', 'ml_category': 'Minimum level 8 weapons', 'description': 'A sceptre containing multiple charges of Heal Critical Wounds.'}), 'Rod of Superior Healing': ((642548, 17, 'Weapon', 'Clubs', 1, 0), 'Superior Healing clicky', 'Superior Healing — 50 Charges', ' Superior Healing Superior HealingCaster level: 9Charges: 50 — 50 Charges', 'https://ddowiki.com/index.php?title=Item:Rod_of_Superior_Healing&oldid=642548', {'category': 'Superior Healing clicky items', 'caster_level': 9, 'charges': 50, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': '17', 'ml_category': 'Minimum level 17 weapons', 'description': 'A sceptre containing multiple charges of Superior Healing.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact healing rod")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact healing rod activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_broom_activations":
+            # The printed recharge is one per day, not the full charge capacity.
+            variants = {'Long Broom of Mystery': ((720737, 1, 'Weapon', 'Quarterstaffs', 0, 0), 'Flaming Sphere clicky', 'Flaming Sphere — 5 Charges (Recharged/Day:1)', 'Flaming SphereFlaming SphereCaster level: 5Charges: 5 (1/day) — 5 Charges (Recharged/Day:1)', 'https://ddowiki.com/index.php?title=Item:Long_Broom_of_Mystery&oldid=720737', {'category': 'Flaming Sphere clicky items', 'caster_level': 5, 'charges': 5, 'uses_per_day': 1, 'printed_recharge_per_day': 1, 'printed_ml': 'None', 'ml_category': 'No minimum level weapons', 'description': 'The carved handle of this broom is hot to the touch; a firey power lives deep inside it.'}), 'Short Broom of Mystery': ((720798, 1, 'Weapon', 'Clubs', 0, 0), 'Purple Faerie Fire clicky', 'Purple Faerie Fire — 3 Charges (Recharged/Day:1)', 'Purple Faerie FirePurple Faerie FireCaster level: 3Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)', 'https://ddowiki.com/index.php?title=Item:Short_Broom_of_Mystery&oldid=720798', {'category': 'Purple Faerie Fire clicky items', 'caster_level': 3, 'charges': 3, 'uses_per_day': 1, 'printed_recharge_per_day': 1, 'printed_ml': 'None', 'ml_category': 'No minimum level weapons', 'description': 'This short broom is home to some dark energies.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact broom activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact broom activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_death_lomizir":
+            # Exact named event item manual activations; retain specific duration and charge details.
+            variants = {"Death's Smile": ((720805, 1, 'Helm', 'Head items', 0, 0), 'Shadow Weapons clicky', 'Shadow Weapons — 1 Charges', 'Shadow WeaponsShadow WeaponsCaster level: 1Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Death%27s_Smile&oldid=720805', {'category': 'Shadow Weapons clicky items', 'caster_level': 1, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'A look that penetrates the soul.', 'binding': 'Bound to Account\xa0on Acquire, Exclusive', 'duration_note': "The buff's duration is 5 minutes.", 'sentient_note': 'This item cannot be fed to sentient jewels.'}), "Lomizir's To-Do List": ((633280, 5, 'Trinket', 'Trinket items', 0, 0), "Order's Wrath clicky", "Order's Wrath — 3 Charges", "Order's WrathOrder's WrathCaster level: 10Charges: 3 (3/day) — 3 Charges", 'https://ddowiki.com/index.php?title=Item:Lomizir%27s_To-Do_List&oldid=633280', {'category': "Order's Wrath clicky items", 'caster_level': 10, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '5', 'ml_category': 'Minimum level 5 items', 'description': 'Fear its terrible wrath!', 'binding': 'Bound to Account\xa0on Acquire', 'name_note': "(there was a typo in the item name and when the 14th Anniversary Party first came out, the item was originally called Lozimir's To-Do List, but was subsequently corrected in a later patch)", 'introduction_note': 'Introduced with the celebration of the 14th Anniversary (February 2020).'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact Death's Smile / Lomizir activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Death's Smile / Lomizir activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_swirl":
+            # Direct item charge fields and the linked exact Wiki spell mechanics; preserve only existing Bool.
+            variants = {'Echo of Wave': ((722304, 9, 'Weapon', 'Quarterstaffs', 8, 0), 'Swirling Icy Shield clicky', 'Swirling Icy Shield — 1 Charges\nDispelled if item is unequipped.🗄\u2009Old DDO Forums post\u2009🗄', 'Swirling Icy ShieldSwirling Icy ShieldCaster level: N/ACharges: 1 (1/day) — 1 Charges\nDispelled if item is unequipped.🗄\u2009Old DDO Forums post\u2009🗄Old DDO Forums post…archival of……/showthread.php?p=6131687%23post6131687', 'https://ddowiki.com/index.php?title=Item:Echo_of_Wave&oldid=722304', {'category': 'Swirling Icy Shield clicky items', 'caster_level_printed': 'N/A', 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '9', 'ml_category': 'Minimum level 9 weapons', 'unequip_note': 'Dispelled if item is unequipped.', 'mechanic': {'source': 'https://ddowiki.com/index.php?title=Swirling_Icy_Shield&oldid=678071', 'name': 'Swirling Icy Shield', 'caster_level': 'N/A', 'charges': '1/day or 3/day', 'target': 'Self', 'duration': '1 minute', 'school': 'Abjuration', 'description': 'You are surrounded in a sphere of icy wind that reduces all damage (except for untyped damage) you take by 25% for one minute.', 'notes': 'Removed early if item source is unequipped.', 'found_on': ['Echo of Wave', 'Legendary Echo of Wave', 'Reflection of Wave'], 'category': 'Swirling Icy Shield clicky items'}}), 'Legendary Echo of Wave': ((722378, 29, 'Weapon', 'Quarterstaffs', 9, 0), 'Swirling Icy Shield clicky', 'Swirling Icy Shield — 1 Charges\nDispelled if item is unequipped.🗄\u2009Old DDO Forums post\u2009🗄', 'Swirling Icy ShieldSwirling Icy ShieldCharges: 1 (1/day) — 1 Charges\nDispelled if item is unequipped.🗄\u2009Old DDO Forums post\u2009🗄Old DDO Forums post…archival of……/showthread.php?p=6131687%23post6131687', 'https://ddowiki.com/index.php?title=Item:Legendary_Echo_of_Wave&oldid=722378', {'category': 'Swirling Icy Shield clicky items', 'caster_level_printed': None, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '29', 'ml_category': 'Minimum level 29 weapons', 'unequip_note': 'Dispelled if item is unequipped.', 'mechanic': {'source': 'https://ddowiki.com/index.php?title=Swirling_Icy_Shield&oldid=678071', 'name': 'Swirling Icy Shield', 'caster_level': 'N/A', 'charges': '1/day or 3/day', 'target': 'Self', 'duration': '1 minute', 'school': 'Abjuration', 'description': 'You are surrounded in a sphere of icy wind that reduces all damage (except for untyped damage) you take by 25% for one minute.', 'notes': 'Removed early if item source is unequipped.', 'found_on': ['Echo of Wave', 'Legendary Echo of Wave', 'Reflection of Wave'], 'category': 'Swirling Icy Shield clicky items'}}), 'Reflection of Wave': ((654939, 29, 'Weapon', 'Quarterstaffs', 7, 0), 'Swirling Icy Shield clicky', 'Swirling Icy Shield — 3 Charges', 'Swirling Icy ShieldSwirling Icy ShieldCharges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Reflection_of_Wave&oldid=654939', {'category': 'Swirling Icy Shield clicky items', 'caster_level_printed': None, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '29', 'ml_category': 'Minimum level 29 weapons', 'unequip_note': None, 'mechanic': {'source': 'https://ddowiki.com/index.php?title=Swirling_Icy_Shield&oldid=678071', 'name': 'Swirling Icy Shield', 'caster_level': 'N/A', 'charges': '1/day or 3/day', 'target': 'Self', 'duration': '1 minute', 'school': 'Abjuration', 'description': 'You are surrounded in a sphere of icy wind that reduces all damage (except for untyped damage) you take by 25% for one minute.', 'notes': 'Removed early if item source is unequipped.', 'found_on': ['Echo of Wave', 'Legendary Echo of Wave', 'Reflection of Wave'], 'category': 'Swirling Icy Shield clicky items'}})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact Swirling Icy Shield activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Swirling Icy Shield activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_night_horrors":
+            # Two armor hosts, same exact activation, with distinct race eligibility.
+            variants = {"Delighter's Docent": ((720822, 1, 'Armor', 'Docents', 0, 0), 'Night Horrors clicky', 'Night Horrors — 1 Charges', 'Night HorrorsNight HorrorsCaster level: 3Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Delighter%27s_Docent&oldid=720822', {'category': 'Night Horrors clicky items', 'caster_level': 3, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level docents', 'description': 'Despite being constructed from shadows and sugar, this docent radiates arcane power.', 'race_requirement': 'Warforged', 'binding': 'Bound to Account\xa0on Acquire, Exclusive'}), "Reveler's Regalia": ((720800, 1, 'Armor', 'Cloth armor', 0, 0), 'Night Horrors clicky', 'Night Horrors — 1 Charges', 'Night HorrorsNight HorrorsCaster level: 3Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Reveler%27s_Regalia&oldid=720800', {'category': 'Night Horrors clicky items', 'caster_level': 3, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level armor', 'description': 'Despite being woven from shadows and sugar, this Robe radiates arcane power.', 'race_exclusion': 'Warforged', 'binding': 'Bound to Account\xa0on Acquire, Exclusive'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact Night Horrors activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Night Horrors activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_breastplate_flute":
+            # Preserve exact clicky fields; the historical armor is not newly obtainable.
+            variants = {'Planar Gird': ((693921, 9, 'Belt', 'Waist items', 0, 0), 'Greater Heroism clicky', 'Greater Heroism — 1 Charges', 'Greater HeroismGreater HeroismCaster level: 11Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Planar_Gird&oldid=693921', {'category': 'Greater Heroism clicky items', 'caster_level': 11, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '9', 'ml_category': 'Minimum level 9 items', 'description': 'This belt of interlocking silver disks is emblazoned with a mark of True Law. Several pieces are bent and blistered from intense heat.'}), 'Dragoncrafted Breastplate': ((708269, 10, 'Armor', 'Medium armor', 1, 0), 'Cure Serious Wounds clicky', 'Cure Serious Wounds  — 1 Charges', 'Cure Serious Wounds Cure Serious Wounds Caster level: 7Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Dragoncrafted_Breastplate&oldid=708269', {'category': 'Cure Serious Wounds clicky items', 'caster_level': 7, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': '10', 'ml_category': 'Minimum level 10 armor', 'description': 'A Breastplate imbued with the power of the ancient dragons for the few humanoids they favored.', 'history_notice': 'This page is about an item that no longer drops in-game.', 'history_category': 'Historical items'}), 'Epic Boneshard Flute': ((708893, 25, 'Weapon', 'Clubs', 5, 0), 'Control Undead clicky', 'Control Undead — 3 Charges', 'Control UndeadControl UndeadCaster level: 14Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Epic_Boneshard_Flute&oldid=708893', {'category': 'Control Undead clicky items', 'caster_level': 14, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None, 'printed_ml': '25', 'ml_category': 'Minimum level 25 weapons', 'description': 'A hollowed-out femur bone inscribed with draconic runes. Voices from beyond the grave whisper in your ear while you hold the flute.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact breastplate/flute activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact breastplate/flute activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_travel_page":
+            # Preserve public-area-only Warp Time and the explicit Page recharge.
+            variants = {'Lesser Pendant of Travel': ((682639, 1, 'Necklace', 'Neck items', 0, 0), 'Warp Time clicky', 'Warp Time — 20 Charges', 'Warp TimeWarp TimeCaster level: 10Charges: 20 — 20 Charges', 'https://ddowiki.com/index.php?title=Item:Lesser_Pendant_of_Travel&oldid=682639', {'category': 'Warp Time clicky items', 'caster_level': 10, 'charges': 20, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This intricate pendant has semi-precious stones around the border that remind you of the face of a fine clock.', 'scope_note': 'This clicky provides a permanent +50% enhancement bonus to Run speed. Duration is unlimited, however it only useable in public areas and will be removed upon entering any quest/adventure, and annoyingly upon login - if you were logged out for more than 2 hours.'}), 'Page Regalia: Unsanctioned Arcana': ((689074, 32, 'Cloak', 'Back items', 0, 0), 'Turn the Page clicky', 'Turn the Page — 5 Charges (Recharged/Day:5)', 'Turn the PageTurn the PageCaster level: 12Charges: 5 (5/day) — 5 Charges (Recharged/Day:5)', 'https://ddowiki.com/index.php?title=Item:Page_Regalia:_Unsanctioned_Arcana&oldid=689074', {'category': 'Turn the Page clicky items', 'caster_level': 12, 'charges': 5, 'uses_per_day': 5, 'printed_recharge_per_day': 5, 'printed_ml': '32', 'ml_category': 'Minimum level 32 items', 'description': 'This page, filled with knowledge and power from other tomes across Eberron, gained so much power it somehow manifested into a Cloak. It now seeks purpose.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact travel/page activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact travel/page activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_helm_activations":
+            # Exact item-specific charge capacity, historical note and cooldown.
+            variants = {'Scary Festival Mask': ((722275, 1, 'Helm', 'Head items', 0, 0), 'Scare clicky', 'Scare — 8 Charges', 'ScareScareCaster level: 3Charges: 8 — 8 Charges', 'https://ddowiki.com/index.php?title=Item:Scary_Festival_Mask&oldid=722275', {'category': 'Scare clicky items', 'caster_level': 3, 'charges': 8, 'uses_per_day': None, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This is a scary festival mask.', 'historical_charge_note': 'An earlier version of this item had three charges, but the current version as of 2026 has eight charges.'}), 'Hood of Unrest': ((720821, 1, 'Helm', 'Head items', 0, 0), 'Move like the Night clicky', 'Move like the Night — 1 Charges', 'Move like the NightMove like the NightCaster level: 3Charges: 1 (1/day) — 1 Charges', 'https://ddowiki.com/index.php?title=Item:Hood_of_Unrest&oldid=720821', {'category': 'Move like the Night clicky items', 'caster_level': 3, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None, 'printed_ml': 'None', 'ml_category': 'No minimum level items', 'description': 'This black cowl drives even the laziest to action.', 'cooldown_note': 'As of Update 65 the clicky effect on this item has a 10 minute cooldown. According to Cordovan this was to eliminate an unspecified exploit.'})}
+            expected = variants.get(name)
+            if expected is None:
+                raise ValueError(f"{name}: unknown exact helm activation")
+            identity, grant_name, label, tip, perma, fields = expected
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != identity
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get(str(pos)) != tip
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != perma
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact helm activation")
+            grant = dict(name=grant_name, type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_fear":
+            # Separate exact spells; no shared charge or caster-level assumption.
+            exact = {
+                'Emerald Claw Amulet': (629776, 5, 'Necklace', 'Neck items', 'Cause Fear', 'Cause Fear  — 3 Charges', 'Cause Fear Cause Fear Caster level: 1Charges: 3 (3/day) — 3 Charges', 'https://ddowiki.com/index.php?title=Item:Emerald_Claw_Amulet&oldid=629776', {'category': 'Cause Fear clicky items', 'caster_level': 1, 'charges': 3, 'uses_per_day': 3, 'printed_recharge_per_day': None}),
+                "Headman's Hood": (631378, 7, 'Helm', 'Head items', 'Fear', 'Fear — 1 Charges (Recharged/Day:1)', 'FearFearCaster level: 7Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)', 'https://ddowiki.com/index.php?title=Item:Headman%27s_Hood&oldid=631378', {'category': 'Fear clicky items', 'caster_level': 7, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': 1}),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact fear activation")
+            rev, ml, slot, typ, spell, label, tip, permalink, fields = exact
+            if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (rev, ml, slot, typ, 0, 0)
+                    or lines[pos] != label or o.get("tooltip") != tip
+                    or observed["tooltips"].get("0") != tip
+                    or observed.get("positions") != [[0, 0]]
+                    or observed.get("source_revision_url") != permalink
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v
+                           for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact fear activation")
+            grant = dict(name=spell+" clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_conjure_ice_arrow":
+            label = "Conjure Ice Arrow — 1 Charges (Recharged/Day:1)"
+            tip = "Conjure Ice ArrowConjure Ice ArrowCharges: 1 (1/day)"
+            category = "/page/Category:Conjure_Ice_Arrow_clicky_items"
+            identity = ("Void, the Endless Cold", 635734, 4, 0)
+            if ((name, r, pos, raw) != identity or lines[pos] != label
+                    or observed["tooltips"].get("4") != tip or o.get("tooltip") != tip
+                    or [pos, raw] not in observed["positions"]
+                    or observed.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Void,_the_Endless_Cold&oldid=635734"
+                    or any(o.get(k) != v or observed.get(k) != v for k, v in
+                           (("category", category), ("charges", 1), ("recharge_per_day", 1)))):
+                raise ValueError(f"{name}: exact Conjure Ice Arrow activation or charge fields changed")
+            grant = dict(name="Conjure Ice Arrow clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_ACTIVATION:
             # Preserve the manual presence flag; never infer a passive grant.
             label = 'Greater Spark - 3 Charges (Recharged/Day: 3)'
@@ -226,6 +1739,48 @@ def restore(item, meta, receipt=None):
                     or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
                 raise ValueError(f"{name}: changed Shadow Phase activation or source identity")
             grant = dict(name="Shadow Phase clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif o["kind"] == "direct_exact_activation_clicky":
+            exact = {
+                'Emerald Claw Pendant': (629777, 9, 'Necklace', 'Neck items', 'Symbol of Fear', 'Symbol of Fear — 3 Charges', 'Symbol of Fear clicky items', 'Symbol of FearSymbol of FearCaster level: 11Charges: 3 (3/day)'),
+                'Epic Darkstorm Helm': (699104, 20, 'Helm', 'Head items', 'Call Lightning Storm', 'Call Lightning Storm — 3 Charges', 'Call Lightning Storm clicky items', 'Call Lightning StormCall Lightning StormCaster level: 30Charges: 3 (3/day)'),
+                'Perfected Darkstorm Helm': (633918, 30, 'Helm', 'Head items', 'Call Lightning Storm', 'Call Lightning Storm — 3 Charges (Recharged/Day:3)', 'Call Lightning Storm clicky items', 'Call Lightning StormCall Lightning StormCaster level: 30Charges: 3 (3/day)'),
+                'Scorched Bracers': (678372, 5, 'Bracers', 'Wrist items', 'Fireball', 'Fireball — 3 Charges', 'Fireball clicky items', 'FireballFireballCaster level: 5Charges: 3 (3/day)'),
+                'Legendary Scorched Bracers': (720070, 30, 'Bracers', 'Wrist items', 'Fire Storm', 'Fire Storm — 5 Charges (Recharged/Day:5)', 'Fire Storm clicky items', 'Fire StormFire StormCaster level: 17Charges: 5 (5/day)'),
+                "Epic Dragon's Eye": (630002, 20, 'Trinket', 'Trinket items', 'Greater Efficacy', 'Greater Efficacy — 3 Charges (Recharged/Day:3)', 'Greater Efficacy clicky items', 'Greater EfficacyGreater EfficacyCaster level: 1Charges: 3 (3/day)'),
+                "Perfected Dragon's Eye": (633919, 30, 'Trinket', 'Trinket items', 'Superior Efficacy', 'Superior Efficacy — 5 Charges (Recharged/Day:5)', 'Superior Efficacy clicky items', 'Superior EfficacySuperior EfficacyCaster level: 1Charges: 5 (5/day)'),
+                'Legendary Shimmering Pendant': (632851, 30, 'Necklace', 'Neck items', 'Charm Person', 'Charm Person — 3 Charges (Recharged/Day:3)', 'Charm Person clicky items', 'Charm PersonCharm PersonCaster level: 30Charges: 3 (3/day)'),
+                'Epic Big Top': (629838, 20, 'Helm', 'Head items', "Otto's Irresistible Dance", "Otto's Irresistible Dance — 3 Charges", "Otto's Irresistible Dance clicky items", "Otto's Irresistible DanceOtto's Irresistible DanceCaster level: 20Charges: 3 (3/day)"),
+                'Mindfury Symbiont': (690580, 15, 'Trinket', 'Trinket items', 'Greater Efficacy', 'Greater Efficacy — 3 Charges (Recharged/Day:3)', 'Greater Efficacy clicky items', 'Greater EfficacyGreater EfficacyCaster level: 1Charges: 3 (3/day)'),
+                'Rose Quartz Sigil Stone': (634382, 9, 'Necklace', 'Neck items', 'Death Ward', 'Death Ward — 1 Charges', 'Death Ward clicky items', 'Death WardDeath WardCaster level: 7Charges: 1 (1/day)'),
+                'Rust-Laden Pendant': (634410, 18, 'Necklace', 'Neck items', 'Longstrider', 'Longstrider — 1 Charges', 'Longstrider clicky items', 'LongstriderLongstriderCaster level: 1Charges: 1 (1/day)'),
+                'Sapphire Studded Buckles': (634463, 6, 'Belt', 'Waist items', 'Shield', 'Shield — 3 Charges (Recharged/Day:3)', 'Shield clicky items', 'ShieldShieldCaster level: 1Charges: 3 (3/day)'),
+                'Scales of the Ancestors': (708477, 2, 'Armor', 'Medium armor', 'Scare', 'Scare — 3 Charges', 'Scare clicky items', 'ScareScareCaster level: 3Charges: 3 (3/day)'),
+                "Diabolist's Robe": (690586, 4, 'Armor', 'Cloth armor', 'Summon Monster III', 'Summon Monster III — 1 Charges', 'Summon Monster III clicky items', 'Summon Monster IIISummon Monster IIICaster level: 5Charges: 1 (1/day)'),
+                'Echo of The Tome of Strahd': (629702, 28, 'Offhand', 'Orbs', 'Dark Discorporation', 'Dark Discorporation — 3 Charges (Recharged/Day:3)', 'Dark Discorporation clicky items', 'Dark DiscorporationDark DiscorporationCaster level: 29Charges: 3 (3/day)'),
+                "Legendary Master Transmuter's Staff": (688279, 31, 'Weapon', 'Quarterstaffs', 'Disintegrate', 'Disintegrate — 3 Charges', 'Disintegrate clicky items', 'DisintegrateDisintegrateCaster level: 11Charges: 3 (3/day)'),
+                'Legendary Scepter of the Fleshweaver': (689643, 31, 'Weapon', 'Clubs', 'Stone to Flesh', 'Stone to Flesh — 5 Charges', 'Stone to Flesh clicky items', 'Stone to FleshStone to FleshCaster level: 5Charges: 5 (5/day)'),
+                'Legendary Scepter of the Ogre Magi': (632827, 31, 'Weapon', 'Clubs', 'Cone of Cold', 'Cone of Cold — 3 Charges (Recharged/Day:3)', 'Cone of Cold clicky items', 'Cone of ColdCone of ColdCaster level: 9Charges: 3 (3/day)'),
+                "Legendary Smuggler's Gear": (632955, 30, 'Armor', 'Light armor', 'Displacement', 'Displacement — 3 Charges (Recharged/Day:3)', 'Displacement clicky items', 'DisplacementDisplacementCaster level: 25Charges: 3 (3/day)'),
+                'Legendary Wolf Whistle': (633192, 30, 'Necklace', 'Neck items', 'Summon Legendary Werewolf', 'Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)', 'Summon Legendary Werewolf clicky items', 'Summon Legendary WerewolfSummon Legendary WerewolfCaster level: 30Charges: 1 (1/day)'),
+                'Lenses of Doom': (633201, 13, 'Goggles', 'Eye items', 'Boneshatter', 'Boneshatter — 3 Charges', 'Boneshatter clicky items', 'BoneshatterBoneshatterCaster level: 14Charges: 3 (3/day)'),
+                'Perfected Torc of Prince Raiyum-de II': (690213, 30, 'Necklace', 'Neck items', 'Control Undead', 'Control Undead — 3 Charges', 'Control Undead clicky items', 'Control UndeadControl UndeadCaster level: 30Charges: 3 (3/day)'),
+            }.get(name)
+            if exact is None:
+                raise ValueError(f"{name}: unknown exact clicky activation owner")
+            revision, ml, slot, item_type, spell, label, category, tooltip = exact
+            expected = dict(category=category, tooltip_exact_dom_text=tooltip)
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or (r, proof["ml"], proof["slot"], proof["type"]) != (revision, ml, slot, item_type)
+                    or lines[pos] != label or observed.get("activation") != label
+                    or o.get("clicky_receipt") != expected
+                    or not (item.get("affix_carrier_source") or "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed exact activation")
+            grant = dict(name=f"{spell} clicky", type="Bool", value=1)
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")
             out.insert(raw, grant)

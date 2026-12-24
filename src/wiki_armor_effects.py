@@ -1541,6 +1541,47 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    # Exact orb-host infobox fields; not the separate Orb Bonus enchantment.
+    exact_orb_infobox = {
+        'Increased Potential': (690650, '/page/Item:Increased_Potential', 14, '3', 'partial:item:passive:f2cb37ccfed7d9ffde0f64a7f05f078b6367c2950b485777b5d9be7654c667d0', 'wiki_socket_path:7d69fac391ae1f068f6247e3836938b0aae3756c9c0241262de47e04b2f42c61'),
+        'Epic Increased Potential': (690652, '/page/Item:Epic_Increased_Potential', 28, '6', 'partial:item:passive:78cfa27443128b4bb179adc768d45509f05fe827bf48d49adb3be7bc8f238739', 'wiki_socket_path:2a49e551dacc9a97e4ed0a4553490d83bc29f6e00c09cd1cb38566ea055c149a'),
+        "Death's Handiwork": (690654, '/page/Item:Death%27s_Handiwork', 15, '3', 'partial:item:passive:837b0202eb70d6c11cb14a13dee31679aaa2d4332b4466a5ef0dac047b4bdeae', 'wiki_socket_path:2110a7b131903b972c5ade2ed3cbed9e82d78f8ffaf7da323de1accec4eeb949'),
+        "Legendary Death's Handiwork": (690658, '/page/Item:Legendary_Death%27s_Handiwork', 29, '6', 'partial:item:passive:ce0cdb995e6958076292a66899ad1b00a909911655ebdbb5ed0348c8254e8292', 'wiki_socket_path:49c52351764c8f0e3345133d48fd9ebe781ac99602778352e8d20fc5d6923d6f'),
+    }.get(row["name"])
+    if exact_orb_infobox:
+        revision, path, ml, amount, owner, urlsource = exact_orb_infobox
+        # Structural assembly validates and removes url_source before the
+        # carrier is restored. Require its exact token in raw records, or the
+        # exact resolved URL after that owner has validated it.
+        url_ok = (item.get("url_source") == urlsource if "url_source" in item
+                  else item.get("url") == path)
+        if (tail or item.get("affix_carrier_source") != owner or not url_ok
+                or (row["revision"], row["url"], row["ml"], row["slot"], row["type"], row["wiki_type"]) !=
+                    (revision, path, ml, "Offhand", "Orbs", "Orb")
+                or row.get("shield_bonus_cells") != ["Shield Bonus", "+" + amount]
+                or row.get("infobox_shield_bonus") != int(amount)
+                or row["prefix"] != [] or row["positions"] != []
+                or row.get("source_revision_url") != "https://ddowiki.com/index.php?title=" + path.removeprefix("/page/") + f"&oldid={revision}"):
+            raise ValueError(f"{row['name']}: changed exact orb shield infobox")
+        return [dict(name="Armor Class", type="Shield", value=amount)]
+    enhanced_phiarlan = {'Enhanced Phiarlan Veil Shield (angular)': (675788, '/page/Item:Enhanced_Phiarlan_Veil_Shield_(angular)', 'partial:item:passive:873451f163b28f3de4587893262186cc5a6d3601cb5e32187a5dc46f97c25fb2'), 'Enhanced Phiarlan Veil Shield (round)': (675793, '/page/Item:Enhanced_Phiarlan_Veil_Shield_(round)', 'partial:item:passive:9737eb0c5c786272bc9d0dcaac4c371f349f087fe626714cbacb7d2beb71298c')}.get(row["name"])
+    if enhanced_phiarlan:
+        revision, path, owner = enhanced_phiarlan
+        label = 'Absorb Enchantment Spells - 5 Charges (Recharged/Day: 5)'
+        absorption = {'position': 2, 'printed': 'Absorb Enchantment Spells - 5 Charges (Recharged/Day: 5)', 'tooltip': 'Absorb Enchantment Spells - 5 Charges (Recharged/Day:  5)Absorb Enchantment Spells:  This effect absorbs most enchantment-based spells. Only a few such spells can be absorbed before the item ceases to function and must have time to dissipate the absorbed energy.', 'charges': 5, 'recharge_per_day': 5, 'category': 'Absorb Enchantment Spells items'}
+        if (tail or item.get("affix_carrier_source") != owner
+                or (row["revision"], row["url"], row["ml"], row["slot"], row["type"], row["wiki_type"]) !=
+                    (revision, path, 4, "Offhand", "Large shields", "Large Shield")
+                or row.get("shield_bonus_cells") != ["Shield Bonus", "+6"]
+                or row.get("infobox_shield_bonus") != 6
+                or row["prefix"] != ["+3 Enhancement Bonus", "Acid Guard +2", label]
+                or row["positions"] != [[2, 1]] or row.get("absorb_receipt") != absorption
+                or not row.get("source_revision_url", "").endswith(f"&oldid={revision}")):
+            raise ValueError(f"{row['name']}: changed Enhanced Phiarlan shield source or charge fields")
+        # The legacy raw label is normalized to a passive presence by the existing
+        # Phiarlan owner in harvest_affixes. Do not score a new clicky or capacity.
+        return [dict(name="Armor Class", type="Shield", value="6"),
+                dict(name="Absorb Enchantment Spells clicky", type="Bool", value=1)]
     quiver_power = {
         'Dynamistic Quiver': ('/page/Item:Dynamistic_Quiver', 14, 629693, 5, 2),
         'Epic Dynamistic Quiver': ('/page/Item:Epic_Dynamistic_Quiver', 28, 630012, 8, 4),
@@ -1937,6 +1978,23 @@ def restore(item, row, metadata):
         if tail:
             raise ValueError(f"{item['name']}: unexpected residual rune arm grants")
         return _projector_grants(row)
+    # Exact same-revision body armor cells, distinct from enchantment bonus.
+    epic_robe_revision = {
+        "Epic Ironweave Robe": 686723,
+        "Epic Robe of Dissonance": 630342,
+    }.get(row["name"])
+    if epic_robe_revision:
+        path = "/page/Item:" + row["name"].replace(" ", "_")
+        if (tail or (row["revision"], row["url"], row["ml"], row["slot"], row["type"], row["wiki_type"]) !=
+                (epic_robe_revision, path, 20, "Armor", "Cloth armor", "Clothing")
+                or row.get("body_infobox") != {"armor_bonus": 6, "race_absolutely_excluded": "Warforged"}
+                or row.get("body_armor_cells") != ["Armor Bonus", "+6"]
+                or row.get("race_exclusion_cells") != ["Race Absolutely Excluded", "Warforged"]
+                or row.get("source_revision_url") != "https://ddowiki.com/index.php?title=" + path.removeprefix("/page/") + f"&oldid={epic_robe_revision}"
+                or row["positions"] != [[i, i + 1] for i in range(6)]
+                or item.get("affix_carrier_source") != "partial:item:armor"):
+            raise ValueError(f"{row['name']}: changed exact robe body armor infobox")
+        tail.insert(0, dict(name="Armor Class", type="Armor", value="6"))
     if row["name"] == "Legendary Robe of Dissonance":
         if (row["revision"] != 632780 or row["type"] != "Cloth armor"
                 or row.get("body_infobox") != {"armor_bonus": 15, "race_absolutely_excluded": "Warforged"}):
