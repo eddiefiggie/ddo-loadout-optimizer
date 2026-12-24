@@ -12,6 +12,2053 @@
       "tooltips": {
         "0": "Greater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes."
       }
+    },
+    "Void, the Endless Cold": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 635734,
+      "url": "/page/Item:Void,_the_Endless_Cold",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "Conjure Ice Arrow — 1 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "4": "Conjure Ice ArrowConjure Ice ArrowCharges: 1 (1/day)"
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Void,_the_Endless_Cold&oldid=635734",
+      "category": "/page/Category:Conjure_Ice_Arrow_clicky_items",
+      "charges": 1,
+      "recharge_per_day": 1
+    },
+    "Sign of Xoriat": {
+      "ml": 9,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Sign_of_Xoriat",
+      "revision": 634749,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 20)",
+        "Shout  — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Required Trait: Chaotic (UMD: 20)",
+        "1": "Shout Shout Caster level: 7Charges: 3 (3/day) — 3 Charges"
+      },
+      "categories": {
+        "0": null,
+        "1": "Shout clicky items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sign_of_Xoriat&oldid=634749"
+    },
+    "Emerald Claw Amulet": {
+      "ml": 5,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Emerald_Claw_Amulet",
+      "revision": 629776,
+      "lines": [
+        "Cause Fear  — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Cause Fear Cause Fear Caster level: 1Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Emerald_Claw_Amulet&oldid=629776",
+      "category": "Cause Fear clicky items",
+      "caster_level": 1,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null
+    },
+    "Headman's Hood": {
+      "ml": 7,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Headman%27s_Hood",
+      "revision": 631378,
+      "lines": [
+        "Fear — 1 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "0": "FearFearCaster level: 7Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Headman%27s_Hood&oldid=631378",
+      "category": "Fear clicky items",
+      "caster_level": 7,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1
+    },
+    "Hooves of Orcus": {
+      "ml": 11,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Hooves_of_Orcus",
+      "revision": 699691,
+      "lines": [
+        "Shadow Walk — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Shadow WalkShadow WalkCaster level: 14Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Hooves_of_Orcus&oldid=699691",
+      "category": "Shadow Walk clicky items",
+      "caster_level": 14,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null
+    },
+    "Legendary Hooves of Orcus": {
+      "ml": 35,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Legendary_Hooves_of_Orcus",
+      "revision": 699693,
+      "lines": [
+        "Shadow Walk — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Shadow WalkShadow WalkCaster level: 14Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Hooves_of_Orcus&oldid=699693",
+      "category": "Shadow Walk clicky items",
+      "caster_level": 14,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null
+    },
+    "Echo of the Warblade": {
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "url": "/page/Item:Echo_of_the_Warblade",
+      "revision": 678603,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Legendary Accuracy +2",
+        "Slashing 4",
+        "Gashing 8",
+        "Fiery 4",
+        "Blade Barrier — 3 Charges (Recharged/Day:3)"
+      ],
+      "tooltips": {
+        "5": "Blade BarrierBlade BarrierCaster level: 13Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Echo_of_the_Warblade&oldid=678603",
+      "category": "Blade Barrier clicky items",
+      "caster_level": 13,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": 3
+    },
+    "Legendary Echo of the Warblade": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "url": "/page/Item:Legendary_Echo_of_the_Warblade",
+      "revision": 678637,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Accuracy +5",
+        "Slashing 7",
+        "Gashing 16",
+        "Dripping with Magma",
+        "Blade Barrier — 3 Charges (Recharged/Day:3)"
+      ],
+      "tooltips": {
+        "5": "Blade BarrierBlade BarrierCaster level: 15Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Echo_of_the_Warblade&oldid=678637",
+      "category": "Blade Barrier clicky items",
+      "caster_level": 15,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": 3
+    },
+    "Echo of the Crownblade": {
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "url": "/page/Item:Echo_of_the_Crownblade",
+      "revision": 678602,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Exceptional Alluring Skills Bonus +7",
+        "Felling the Oak",
+        "Coruscating 4",
+        "Electrifying 4",
+        "Blazing 8",
+        "Cure Moderate Wounds — 3 Charges (Recharged/Day:3)"
+      ],
+      "tooltips": {
+        "6": "Cure Moderate WoundsCure Moderate WoundsCaster level: 13Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Echo_of_the_Crownblade&oldid=678602",
+      "category": "Cure Moderate Wounds clicky items",
+      "caster_level": 13,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": 3
+    },
+    "Legendary Echo of the Crownblade": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "url": "/page/Item:Legendary_Echo_of_the_Crownblade",
+      "revision": 678636,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Exceptional Alluring Skills Bonus +11",
+        "Felling the Oak",
+        "Coruscating 7",
+        "Electrifying 7",
+        "Blazing 16",
+        "Heal — 3 Charges (Recharged/Day:3)"
+      ],
+      "tooltips": {
+        "6": "HealHealCaster level: 15Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Echo_of_the_Crownblade&oldid=678636",
+      "category": "Heal clicky items",
+      "caster_level": 15,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": 3
+    },
+    "Epic Hammer of Life": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "url": "/page/Item:Epic_Hammer_of_Life",
+      "revision": 640358,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Greater Disruption",
+        "Greater Disruption Guard",
+        "Heal +17",
+        "Repair +17",
+        "Heal, Mass — 3 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "5": "Heal, MassHeal, MassCaster level: 17Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Hammer_of_Life&oldid=640358",
+      "category": "Heal, Mass clicky items",
+      "caster_level": 17,
+      "charges": 3,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1
+    },
+    "Legendary Hammer of Life": {
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Mauls",
+      "url": "/page/Item:Legendary_Hammer_of_Life",
+      "revision": 632426,
+      "lines": [
+        "Heal, Mass — 3 Charges (Recharged/Day:1)",
+        "+15 Enhancement Bonus",
+        "Greater Disruption",
+        "Greater Disruption Guard",
+        "Heal +21",
+        "Repair +21"
+      ],
+      "tooltips": {
+        "0": "Heal, MassHeal, MassCaster level: 17Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Hammer_of_Life&oldid=632426",
+      "category": "Heal, Mass clicky items",
+      "caster_level": 17,
+      "charges": 3,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1
+    },
+    "Ring of the Dread Seas": {
+      "ml": 6,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_the_Dread_Seas",
+      "revision": 634294,
+      "lines": [
+        "Solid Fog — 3 Charges (Recharged/Day:3)"
+      ],
+      "tooltips": {
+        "0": "Solid FogSolid FogCaster level: 5Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_the_Dread_Seas&oldid=634294",
+      "category": "Solid Fog clicky items",
+      "caster_level": 5,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": 3
+    },
+    "Legendary Ring of the Dread Seas": {
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Legendary_Ring_of_the_Dread_Seas",
+      "revision": 632771,
+      "lines": [
+        "Solid Fog — 3 Charges (Recharged/Day:3)"
+      ],
+      "tooltips": {
+        "0": "Solid FogSolid FogCaster level: 30Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Ring_of_the_Dread_Seas&oldid=632771",
+      "category": "Solid Fog clicky items",
+      "caster_level": 30,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": 3
+    },
+    "Brooch of Waterbreathing": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Brooch_of_Waterbreathing",
+      "revision": 628814,
+      "lines": [
+        "Water Breathing — 1 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "0": "Water BreathingWater BreathingCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Brooch_of_Waterbreathing&oldid=628814",
+      "category": "Water Breathing clicky items",
+      "caster_level": 5,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This enchanted brooch can be recharged by spending time in a tavern or using a Rest Shrine."
+    },
+    "Giyar's Boots of Dashing": {
+      "ml": 1,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Giyar%27s_Boots_of_Dashing",
+      "revision": 631095,
+      "lines": [
+        "Expeditious Retreat — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Expeditious RetreatExpeditious RetreatCaster level: 1Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Giyar%27s_Boots_of_Dashing&oldid=631095",
+      "category": "Expeditious Retreat clicky items",
+      "caster_level": 1,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "These will help you acquire some additional, necessary velocity."
+    },
+    "Expeditious Boots": {
+      "ml": 1,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Expeditious_Boots",
+      "revision": 713827,
+      "lines": [
+        "Expeditious Retreat — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Expeditious RetreatExpeditious RetreatCaster level: 1Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Expeditious_Boots&oldid=713827",
+      "category": "Expeditious Retreat clicky items",
+      "caster_level": 1,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "These magical boots are said to make a person capable of amazing boosts of speed."
+    },
+    "Onyx of the Twelve": {
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Onyx_of_the_Twelve",
+      "revision": 633815,
+      "lines": [
+        "Raise Dead  — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Raise Dead Raise Dead Caster level: 9Charges: 1 — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Onyx_of_the_Twelve&oldid=633815",
+      "category": "Raise Dead clicky items",
+      "caster_level": 9,
+      "charges": 1,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "13",
+      "ml_category": "Minimum level 13 items",
+      "description": "This fragment of a gemstone is infused with the power from The Twelve."
+    },
+    "Scepter of the Ogre Magi": {
+      "ml": 12,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Scepter_of_the_Ogre_Magi",
+      "revision": 634493,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+5 Enhancement Bonus",
+        "Potency +52",
+        "Concentration +14",
+        "Healing Lore +12%",
+        "Fragmented",
+        "Cone of Cold  — 3 Charges"
+      ],
+      "tooltips": {
+        "6": "Cone of Cold Cone of Cold Caster level: 9Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Scepter_of_the_Ogre_Magi&oldid=634493",
+      "category": "Cone of Cold clicky items",
+      "caster_level": 9,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "12",
+      "ml_category": "Minimum level 12 weapons"
+    },
+    "Jade of the Twelve": {
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Jade_of_the_Twelve",
+      "revision": 631611,
+      "lines": [
+        "Panacea  — 2 Charges"
+      ],
+      "tooltips": {
+        "0": "Panacea Panacea Caster level: 9Charges: 2 — 2 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Jade_of_the_Twelve&oldid=631611",
+      "category": "Panacea clicky items",
+      "caster_level": 9,
+      "charges": 2,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "13",
+      "ml_category": "Minimum level 13 items",
+      "description": "This fragment of a gemstone is infused with the power from The Twelve."
+    },
+    "Sapphire of the Twelve": {
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Sapphire_of_the_Twelve",
+      "revision": 634464,
+      "lines": [
+        "Cure Critical Wounds, Mass  — 5 Charges"
+      ],
+      "tooltips": {
+        "0": "Cure Critical Wounds, Mass Cure Critical Wounds, Mass Caster level: 16Charges: 5 — 5 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sapphire_of_the_Twelve&oldid=634464",
+      "category": "Cure Critical Wounds, Mass clicky items",
+      "caster_level": 16,
+      "charges": 5,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "13",
+      "ml_category": "Minimum level 13 items",
+      "description": "This fragment of a gemstone is infused with the power from The Twelve."
+    },
+    "Barbarian's Spirit": {
+      "ml": 5,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Barbarian%27s_Spirit",
+      "revision": 628426,
+      "lines": [
+        "Rage — 1 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "0": "RageRageCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Barbarian%27s_Spirit&oldid=628426",
+      "category": "Rage clicky items",
+      "caster_level": 5,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1,
+      "printed_ml": "5",
+      "ml_category": "Minimum level 5 items",
+      "description": "These bracers allow their user to periodically mimic a barbarian's frenzy."
+    },
+    "Mystic Belt": {
+      "ml": 9,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Mystic_Belt",
+      "revision": 633650,
+      "lines": [
+        "Shield — 2 Charges"
+      ],
+      "tooltips": {
+        "0": "ShieldShieldCaster level: 1Charges: 2 (2/day) — 2 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Mystic_Belt&oldid=633650",
+      "category": "Shield clicky items",
+      "caster_level": 1,
+      "charges": 2,
+      "uses_per_day": 2,
+      "printed_recharge_per_day": null,
+      "printed_ml": "9",
+      "ml_category": "Minimum level 9 items"
+    },
+    "Minor Circlet of Blasting": {
+      "ml": 5,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Minor_Circlet_of_Blasting",
+      "revision": 633497,
+      "lines": [
+        "Searing Light  — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Searing Light Searing Light Caster level: 5Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Minor_Circlet_of_Blasting&oldid=633497",
+      "category": "Searing Light clicky items",
+      "caster_level": 5,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "5",
+      "ml_category": "Minimum level 5 items"
+    },
+    "Pillar of Light": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Pillar_of_Light",
+      "revision": 633965,
+      "lines": [
+        "Spellcasting Implement +2",
+        "+2 Enhancement Bonus",
+        "Silver Flame Lore +6%",
+        "Power of the Silver Flame +43",
+        "Holy 1",
+        "Orange Augment Slot",
+        "Searing Light — 1 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "6": "Searing LightSearing LightCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Pillar_of_Light&oldid=633965",
+      "category": "Searing Light clicky items",
+      "caster_level": 5,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1,
+      "printed_ml": "2",
+      "ml_category": "Minimum level 2 weapons"
+    },
+    "Shard Trinket of Greater Restoration": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Shard_Trinket_of_Greater_Restoration",
+      "revision": 634618,
+      "lines": [
+        "Greater Restoration  — 20 Charges"
+      ],
+      "tooltips": {
+        "0": "Greater Restoration Greater Restoration Caster level: 15Charges: 20 — 20 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Greater_Restoration&oldid=634618",
+      "category": "Greater Restoration clicky items",
+      "caster_level": 15,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically casts greater restoration."
+    },
+    "Shard Trinket of Mass Hold Person": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Shard_Trinket_of_Mass_Hold_Person",
+      "revision": 634619,
+      "lines": [
+        "Hold Person, Mass  — 10 Charges"
+      ],
+      "tooltips": {
+        "0": "Hold Person, Mass Hold Person, Mass Caster level: 15Charges: 10 — 10 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Mass_Hold_Person&oldid=634619",
+      "category": "Hold Person, Mass clicky items",
+      "caster_level": 15,
+      "charges": 10,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically casts mass hold person."
+    },
+    "Shard Trinket of Mass Protection Elements": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Shard_Trinket_of_Mass_Protection_Elements",
+      "revision": 634620,
+      "lines": [
+        "Protection from Elements, Mass  — 20 Charges"
+      ],
+      "tooltips": {
+        "0": "Protection from Elements, Mass Protection from Elements, Mass Caster level: 15Charges: 20 — 20 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Mass_Protection_Elements&oldid=634620",
+      "category": "Protection from Elements, Mass clicky items",
+      "caster_level": 15,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically casts mass protection elements."
+    },
+    "Shard Trinket of Summon Monster VII": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Shard_Trinket_of_Summon_Monster_VII",
+      "revision": 634622,
+      "lines": [
+        "Summon Monster VII — 20 Charges"
+      ],
+      "tooltips": {
+        "0": "Summon Monster VIISummon Monster VIICaster level: 15Charges: 20 — 20 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Summon_Monster_VII&oldid=634622",
+      "category": "Summon Monster VII clicky items",
+      "caster_level": 15,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically casts summon monster VII."
+    },
+    "Shard Trinket of Sunburst": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Shard_Trinket_of_Sunburst",
+      "revision": 714703,
+      "lines": [
+        "Sunburst — 20 Charges"
+      ],
+      "tooltips": {
+        "0": "SunburstSunburstCaster level: 13Charges: 20 — 20 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Sunburst&oldid=714703",
+      "category": "Sunburst clicky items",
+      "caster_level": 13,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically casts sunburst."
+    },
+    "Medium Shard Trinket": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Medium_Shard_Trinket",
+      "revision": 714702,
+      "lines": [
+        "Cure Critical Wounds, Mass  — 20 Charges"
+      ],
+      "tooltips": {
+        "0": "Cure Critical Wounds, Mass Cure Critical Wounds, Mass Caster level: 16Charges: 20 — 20 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Medium_Shard_Trinket&oldid=714702",
+      "category": "Cure Critical Wounds, Mass clicky items",
+      "caster_level": 16,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically casts mass cure critical wounds."
+    },
+    "Diamond of the Twelve": {
+      "ml": 13,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Diamond_of_the_Twelve",
+      "revision": 629471,
+      "lines": [
+        "Cure Serious Wounds, Mass  — 5 Charges"
+      ],
+      "tooltips": {
+        "0": "Cure Serious Wounds, Mass Cure Serious Wounds, Mass Caster level: 14Charges: 5 — 5 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Diamond_of_the_Twelve&oldid=629471",
+      "category": "Cure Serious Wounds, Mass clicky items",
+      "caster_level": 14,
+      "charges": 5,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "13",
+      "ml_category": "Minimum level 13 items",
+      "description": "This fragment of a gemstone is infused with the power from The Twelve."
+    },
+    "Goggles of Grabbing": {
+      "ml": 3,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Goggles_of_Grabbing",
+      "revision": 631179,
+      "lines": [
+        "Hold Person — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Hold PersonHold PersonCaster level: 3Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Goggles_of_Grabbing&oldid=631179",
+      "category": "Hold Person clicky items",
+      "caster_level": 3,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "3",
+      "ml_category": "Minimum level 3 items",
+      "description": "The Clan Tunnelworm Warden would sometimes use these goggles to halt a potential prisoner in their tracks, simply by staring them down."
+    },
+    "Melt Wood Staff": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Melt_Wood_Staff",
+      "revision": 633476,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Melf's Acid Arrow — 3 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "1": "Melf's Acid ArrowMelf's Acid ArrowCaster level: 3Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Melt_Wood_Staff&oldid=633476",
+      "category": "Melf's Acid Arrow clicky items",
+      "caster_level": 3,
+      "charges": 3,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1,
+      "printed_ml": "2",
+      "ml_category": "Minimum level 2 weapons",
+      "description": "The hollowed out gem embedded in this staff houses a small reservoir of acid, which refills very slowly. It was the favorite weapon of a notable Gnashtooth Kobold Shaman."
+    },
+    "Misery's Web": {
+      "ml": 3,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Misery%27s_Web",
+      "revision": 633504,
+      "lines": [
+        "Web  — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Web Web Caster level: 3Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Misery%27s_Web&oldid=633504",
+      "category": "Web clicky items",
+      "caster_level": 3,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "3",
+      "ml_category": "Minimum level 3 items",
+      "description": "Created from fine silk of the great Black Widow queen, Misery. This trinket projects thick strands of spider silk at a target."
+    },
+    "Morah's Belt": {
+      "ml": 18,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Morah%27s_Belt",
+      "revision": 633529,
+      "lines": [
+        "Jump — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "JumpJumpCaster level: 15Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Morah%27s_Belt&oldid=633529",
+      "category": "Jump clicky items",
+      "caster_level": 15,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "18",
+      "ml_category": "Minimum level 18 items",
+      "description": "This thin leather belt is braided with scarves of many different colors. It was worn by the famous street performer Morah when she disappeared through a portal to Shavarath."
+    },
+    "Morningstar of the Heretic": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Morningstars",
+      "url": "/page/Item:Morningstar_of_the_Heretic",
+      "revision": 633584,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Bodyfeeder",
+        "Doom — 3 Charges"
+      ],
+      "tooltips": {
+        "2": "DoomDoomCaster level: 1Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Morningstar_of_the_Heretic&oldid=633584",
+      "category": "Doom clicky items",
+      "caster_level": 1,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "2",
+      "ml_category": "Minimum level 2 weapons",
+      "description": "This morningstar was wielded by a once-great Cardinal of the Silver Flame, who was disgraced after his dealings with the Lords of Dust were exposed."
+    },
+    "Necklace of Fireballs": {
+      "ml": 5,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Necklace_of_Fireballs",
+      "revision": 633666,
+      "lines": [
+        "Fireball — 5 Charges"
+      ],
+      "tooltips": {
+        "0": "FireballFireballCaster level: 5Charges: 5 — 5 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Necklace_of_Fireballs&oldid=633666",
+      "category": "Fireball clicky items",
+      "caster_level": 5,
+      "charges": 5,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "5",
+      "ml_category": "Minimum level 5 items",
+      "description": "A golden Necklace with a number of fiery red gems. The necklace will crumble into dust when the last charge is expended."
+    },
+    "Night Hag's Heartstone": {
+      "ml": 12,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Night_Hag%27s_Heartstone",
+      "revision": 633716,
+      "lines": [
+        "Deep Slumber — 5 Charges"
+      ],
+      "tooltips": {
+        "0": "Deep SlumberDeep SlumberCaster level: 5Charges: 5 (5/day) — 5 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Night_Hag%27s_Heartstone&oldid=633716",
+      "category": "Deep Slumber clicky items",
+      "caster_level": 5,
+      "charges": 5,
+      "uses_per_day": 5,
+      "printed_recharge_per_day": null,
+      "printed_ml": "12",
+      "ml_category": "Minimum level 12 items",
+      "description": "The night hags of Droaam carry these vile gems with them wherever they go, which allow them to enter the dreams of others. This particular specimen can exhaust the wearer's foes, putting them to sleep or damaging their minds with terrible nightmares."
+    },
+    "Nightforge Darkhelm": {
+      "ml": 9,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Nightforge_Darkhelm",
+      "revision": 633722,
+      "lines": [
+        "Protection from Evil  — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Protection from Evil Protection from Evil Caster level: 1Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Nightforge_Darkhelm&oldid=633722",
+      "category": "Protection from Evil clicky items",
+      "caster_level": 1,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "9",
+      "ml_category": "Minimum level 9 items",
+      "description": "The final piece of the armor worn by the most celebrated of the Duergar, the Darkhelm protects its wearer from mental attack."
+    },
+    "Penny Whistle": {
+      "ml": 9,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Penny_Whistle",
+      "revision": 633912,
+      "lines": [
+        "Summon Monster III — 5 Charges"
+      ],
+      "tooltips": {
+        "0": "Summon Monster IIISummon Monster IIICaster level: 5Charges: 5 (5/day) — 5 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Penny_Whistle&oldid=633912",
+      "category": "Summon Monster III clicky items",
+      "caster_level": 5,
+      "charges": 5,
+      "uses_per_day": 5,
+      "printed_recharge_per_day": null,
+      "printed_ml": "9",
+      "ml_category": "Minimum level 9 items",
+      "description": "A pennywhistle stamped out of cheap tin."
+    },
+    "Scorpion Staff": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Scorpion_Staff",
+      "revision": 634517,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Summon Monster II — 1 Charges"
+      ],
+      "tooltips": {
+        "1": "Summon Monster IISummon Monster IICaster level: 3Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Scorpion_Staff&oldid=634517",
+      "category": "Summon Monster II clicky items",
+      "caster_level": 3,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "2",
+      "ml_category": "Minimum level 2 weapons",
+      "description": "Intricate Carvings of insects and scorpions decorate the length of this staff. When struck on the ground, it will summon a scorpion to fight for its wielder."
+    },
+    "Shard Trinket of Mnemonic Enhancement": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Shard_Trinket_of_Mnemonic_Enhancement",
+      "revision": 634621,
+      "lines": [
+        "Major Mnemonic Enhancer - 20 Charges, No Recharges"
+      ],
+      "tooltips": {
+        "0": "Major  Mnemonic EnhancerRestores 105-600 spell points and dispels feeblemind.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 20 - 20 Charges, No Recharges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shard_Trinket_of_Mnemonic_Enhancement&oldid=634621",
+      "category": "Mnemonic Enhancer items",
+      "caster_level": 15,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_no_recharges": "No Recharges",
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This trinket periodically replenishes some of your spell points."
+    },
+    "Master Transmuter's Staff": {
+      "ml": 12,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Master_Transmuter%27s_Staff",
+      "revision": 691215,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+5 Enhancement Bonus",
+        "Intelligence +6",
+        "Transmutation Focus +4",
+        "Devotion +84",
+        "Potency +52",
+        "Concentration +14",
+        "Healing Lore +12%",
+        "Disintegrate — 3 Charges"
+      ],
+      "tooltips": {
+        "8": "DisintegrateDisintegrateCaster level: 11Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          8,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Master_Transmuter%27s_Staff&oldid=691215",
+      "category": "Disintegrate clicky items",
+      "caster_level": 11,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "12",
+      "ml_category": "Minimum level 12 weapons"
+    },
+    "Legendary Hellfire Crossbow": {
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Repeating Heavy Crossbows",
+      "url": "/page/Item:Legendary_Hellfire_Crossbow",
+      "revision": 668710,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flamebitten",
+        "Flaming Blast 6",
+        "Overwhelming Incineration",
+        "Feat: Precise Shot",
+        "Scorching Ray — 3 Charges"
+      ],
+      "tooltips": {
+        "5": "Scorching RayScorching RayCaster level: 30Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Hellfire_Crossbow&oldid=668710",
+      "category": "Scorching Ray clicky items",
+      "caster_level": 30,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "30",
+      "ml_category": "Minimum level 30 weapons"
+    },
+    "Blood's Bellows": {
+      "ml": 16,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "url": "/page/Item:Blood%27s_Bellows",
+      "revision": 628620,
+      "lines": [
+        "Greater Shout  — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Greater Shout Greater Shout Caster level: 14Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Blood%27s_Bellows&oldid=628620",
+      "category": "Greater Shout clicky items",
+      "caster_level": 14,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "16",
+      "ml_category": "Minimum level 16 large shields"
+    },
+    "Rod of Greater Teleport": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Greater_Teleport",
+      "revision": 659192,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Greater Teleport — 50 Charges"
+      ],
+      "tooltips": {
+        "1": "Greater TeleportGreater TeleportCaster level: 15Charges: 50 — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Greater_Teleport&oldid=659192",
+      "category": "Greater Teleport clicky items",
+      "caster_level": 15,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_daily": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "description": "A sceptre containing multiple charges of Greater Teleport. This spell can instantly transport you and your party to a variety of far flung locations. You will need to enter a private instance to use this spell.",
+      "ml_category": "No minimum level weapons"
+    },
+    "Rod of Teleport": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Teleport",
+      "revision": 714591,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Teleport — 50 Charges"
+      ],
+      "tooltips": {
+        "1": "TeleportTeleportCaster level: 9Charges: 50 (None/day) — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Teleport&oldid=714591",
+      "category": "Teleport clicky items",
+      "caster_level": 9,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_daily": "None/day",
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "description": "A sceptre containing multiple charges of Teleport. This spell can instantly transport you to a variety of locations.",
+      "ml_category": "No minimum level weapons"
+    },
+    "Rod of Heal Light Wounds": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Heal_Light_Wounds",
+      "revision": 634372,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Heal Light Wounds — 50 Charges"
+      ],
+      "tooltips": {
+        "1": "Heal Light WoundsHeal Light WoundsCaster level: 3Charges: 50 — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Light_Wounds&oldid=634372",
+      "category": "Heal Light Wounds clicky items",
+      "caster_level": 3,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level weapons",
+      "description": "A sceptre containing multiple charges of Heal Light Wounds."
+    },
+    "Rod of Heal Moderate Wounds": {
+      "ml": 3,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Heal_Moderate_Wounds",
+      "revision": 642882,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Heal Moderate Wounds — 50 Charges"
+      ],
+      "tooltips": {
+        "1": "Heal Moderate WoundsHeal Moderate WoundsCaster level: 5Charges: 50 — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Moderate_Wounds&oldid=642882",
+      "category": "Heal Moderate Wounds clicky items",
+      "caster_level": 5,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "3",
+      "ml_category": "Minimum level 3 weapons",
+      "description": "A sceptre containing multiple charges of Heal Moderate Wounds."
+    },
+    "Rod of Heal Serious Wounds": {
+      "ml": 5,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Heal_Serious_Wounds",
+      "revision": 642884,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Heal Serious Wounds — 50 Charges"
+      ],
+      "tooltips": {
+        "1": "Heal Serious WoundsHeal Serious WoundsCaster level: 7Charges: 50 — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Serious_Wounds&oldid=642884",
+      "category": "Heal Serious Wounds clicky items",
+      "caster_level": 7,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "5",
+      "ml_category": "Minimum level 5 weapons",
+      "description": "A sceptre containing multiple charges of Heal Serious Wounds."
+    },
+    "Rod of Heal Critical Wounds": {
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Heal_Critical_Wounds",
+      "revision": 642549,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Heal Critical Wounds — 50 Charges"
+      ],
+      "tooltips": {
+        "1": "Heal Critical WoundsHeal Critical WoundsCaster level: 9Charges: 50 — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Heal_Critical_Wounds&oldid=642549",
+      "category": "Heal Critical Wounds clicky items",
+      "caster_level": 9,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "8",
+      "ml_category": "Minimum level 8 weapons",
+      "description": "A sceptre containing multiple charges of Heal Critical Wounds."
+    },
+    "Rod of Superior Healing": {
+      "ml": 17,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Rod_of_Superior_Healing",
+      "revision": 642548,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Superior Healing — 50 Charges"
+      ],
+      "tooltips": {
+        "1": " Superior Healing Superior HealingCaster level: 9Charges: 50 — 50 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rod_of_Superior_Healing&oldid=642548",
+      "category": "Superior Healing clicky items",
+      "caster_level": 9,
+      "charges": 50,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "17",
+      "ml_category": "Minimum level 17 weapons",
+      "description": "A sceptre containing multiple charges of Superior Healing."
+    },
+    "Long Broom of Mystery": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Long_Broom_of_Mystery",
+      "revision": 720737,
+      "lines": [
+        "Flaming Sphere — 5 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "0": "Flaming SphereFlaming SphereCaster level: 5Charges: 5 (1/day) — 5 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Long_Broom_of_Mystery&oldid=720737",
+      "category": "Flaming Sphere clicky items",
+      "caster_level": 5,
+      "charges": 5,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1,
+      "printed_ml": "None",
+      "ml_category": "No minimum level weapons",
+      "description": "The carved handle of this broom is hot to the touch; a firey power lives deep inside it."
+    },
+    "Short Broom of Mystery": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Short_Broom_of_Mystery",
+      "revision": 720798,
+      "lines": [
+        "Purple Faerie Fire — 3 Charges (Recharged/Day:1)"
+      ],
+      "tooltips": {
+        "0": "Purple Faerie FirePurple Faerie FireCaster level: 3Charges: 3 (1/day) — 3 Charges (Recharged/Day:1)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Short_Broom_of_Mystery&oldid=720798",
+      "category": "Purple Faerie Fire clicky items",
+      "caster_level": 3,
+      "charges": 3,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": 1,
+      "printed_ml": "None",
+      "ml_category": "No minimum level weapons",
+      "description": "This short broom is home to some dark energies."
+    },
+    "Scary Festival Mask": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Scary_Festival_Mask",
+      "revision": 722275,
+      "lines": [
+        "Scare — 8 Charges"
+      ],
+      "tooltips": {
+        "0": "ScareScareCaster level: 3Charges: 8 — 8 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Scary_Festival_Mask&oldid=722275",
+      "category": "Scare clicky items",
+      "caster_level": 3,
+      "charges": 8,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This is a scary festival mask.",
+      "historical_charge_note": "An earlier version of this item had three charges, but the current version as of 2026 has eight charges."
+    },
+    "Hood of Unrest": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Hood_of_Unrest",
+      "revision": 720821,
+      "lines": [
+        "Move like the Night — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Move like the NightMove like the NightCaster level: 3Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Hood_of_Unrest&oldid=720821",
+      "category": "Move like the Night clicky items",
+      "caster_level": 3,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This black cowl drives even the laziest to action.",
+      "cooldown_note": "As of Update 65 the clicky effect on this item has a 10 minute cooldown. According to Cordovan this was to eliminate an unspecified exploit."
+    },
+    "Delighter's Docent": {
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Delighter%27s_Docent",
+      "revision": 720822,
+      "lines": [
+        "Night Horrors — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Night HorrorsNight HorrorsCaster level: 3Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Delighter%27s_Docent&oldid=720822",
+      "category": "Night Horrors clicky items",
+      "caster_level": 3,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level docents",
+      "description": "Despite being constructed from shadows and sugar, this docent radiates arcane power.",
+      "race_requirement": "Warforged",
+      "binding": "Bound to Account on Acquire, Exclusive"
+    },
+    "Reveler's Regalia": {
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Reveler%27s_Regalia",
+      "revision": 720800,
+      "lines": [
+        "Night Horrors — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Night HorrorsNight HorrorsCaster level: 3Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Reveler%27s_Regalia&oldid=720800",
+      "category": "Night Horrors clicky items",
+      "caster_level": 3,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level armor",
+      "description": "Despite being woven from shadows and sugar, this Robe radiates arcane power.",
+      "race_exclusion": "Warforged",
+      "binding": "Bound to Account on Acquire, Exclusive"
+    },
+    "Death's Smile": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Death%27s_Smile",
+      "revision": 720805,
+      "lines": [
+        "Shadow Weapons — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Shadow WeaponsShadow WeaponsCaster level: 1Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Death%27s_Smile&oldid=720805",
+      "category": "Shadow Weapons clicky items",
+      "caster_level": 1,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "A look that penetrates the soul.",
+      "binding": "Bound to Account on Acquire, Exclusive",
+      "duration_note": "The buff's duration is 5 minutes.",
+      "sentient_note": "This item cannot be fed to sentient jewels."
+    },
+    "Lomizir's To-Do List": {
+      "ml": 5,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Lomizir%27s_To-Do_List",
+      "revision": 633280,
+      "lines": [
+        "Order's Wrath — 3 Charges"
+      ],
+      "tooltips": {
+        "0": "Order's WrathOrder's WrathCaster level: 10Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Lomizir%27s_To-Do_List&oldid=633280",
+      "category": "Order's Wrath clicky items",
+      "caster_level": 10,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "5",
+      "ml_category": "Minimum level 5 items",
+      "description": "Fear its terrible wrath!",
+      "binding": "Bound to Account on Acquire",
+      "name_note": "(there was a typo in the item name and when the 14th Anniversary Party first came out, the item was originally called Lozimir's To-Do List, but was subsequently corrected in a later patch)",
+      "introduction_note": "Introduced with the celebration of the 14th Anniversary (February 2020)."
+    },
+    "Echo of Wave": {
+      "ml": 9,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Echo_of_Wave",
+      "revision": 722304,
+      "lines": [
+        "Spellcasting Implement +9",
+        "+3 Enhancement Bonus",
+        "Cerulean Wave",
+        "Frozen Storm Lore +11%",
+        "Power of the Frozen Storm +73",
+        "Underwater Action ",
+        "Orange Augment Slot",
+        "Red Augment Slot",
+        "Swirling Icy Shield — 1 Charges\nDispelled if item is unequipped.🗄 Old DDO Forums post 🗄"
+      ],
+      "tooltips": {
+        "8": "Swirling Icy ShieldSwirling Icy ShieldCaster level: N/ACharges: 1 (1/day) — 1 Charges\nDispelled if item is unequipped.🗄 Old DDO Forums post 🗄Old DDO Forums post…archival of……/showthread.php?p=6131687%23post6131687"
+      },
+      "positions": [
+        [
+          8,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Echo_of_Wave&oldid=722304",
+      "category": "Swirling Icy Shield clicky items",
+      "caster_level_printed": "N/A",
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "9",
+      "ml_category": "Minimum level 9 weapons",
+      "unequip_note": "Dispelled if item is unequipped.",
+      "mechanic": {
+        "source": "https://ddowiki.com/index.php?title=Swirling_Icy_Shield&oldid=678071",
+        "name": "Swirling Icy Shield",
+        "caster_level": "N/A",
+        "charges": "1/day or 3/day",
+        "target": "Self",
+        "duration": "1 minute",
+        "school": "Abjuration",
+        "description": "You are surrounded in a sphere of icy wind that reduces all damage (except for untyped damage) you take by 25% for one minute.",
+        "notes": "Removed early if item source is unequipped.",
+        "found_on": [
+          "Echo of Wave",
+          "Legendary Echo of Wave",
+          "Reflection of Wave"
+        ],
+        "category": "Swirling Icy Shield clicky items"
+      }
+    },
+    "Legendary Echo of Wave": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Legendary_Echo_of_Wave",
+      "revision": 722378,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Legendary Cerulean Wave",
+        "Frozen Storm Lore +21%",
+        "Power of the Frozen Storm +142",
+        "Freedom of Movement",
+        "Underwater Action ",
+        "Orange Augment Slot",
+        "Red Augment Slot",
+        "Swirling Icy Shield — 1 Charges\nDispelled if item is unequipped.🗄 Old DDO Forums post 🗄"
+      ],
+      "tooltips": {
+        "9": "Swirling Icy ShieldSwirling Icy ShieldCharges: 1 (1/day) — 1 Charges\nDispelled if item is unequipped.🗄 Old DDO Forums post 🗄Old DDO Forums post…archival of……/showthread.php?p=6131687%23post6131687"
+      },
+      "positions": [
+        [
+          9,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Echo_of_Wave&oldid=722378",
+      "category": "Swirling Icy Shield clicky items",
+      "caster_level_printed": null,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "29",
+      "ml_category": "Minimum level 29 weapons",
+      "unequip_note": "Dispelled if item is unequipped.",
+      "mechanic": {
+        "source": "https://ddowiki.com/index.php?title=Swirling_Icy_Shield&oldid=678071",
+        "name": "Swirling Icy Shield",
+        "caster_level": "N/A",
+        "charges": "1/day or 3/day",
+        "target": "Self",
+        "duration": "1 minute",
+        "school": "Abjuration",
+        "description": "You are surrounded in a sphere of icy wind that reduces all damage (except for untyped damage) you take by 25% for one minute.",
+        "notes": "Removed early if item source is unequipped.",
+        "found_on": [
+          "Echo of Wave",
+          "Legendary Echo of Wave",
+          "Reflection of Wave"
+        ],
+        "category": "Swirling Icy Shield clicky items"
+      }
+    },
+    "Reflection of Wave": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Reflection_of_Wave",
+      "revision": 654939,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Paragon Cerulean Wave",
+        "Frozen Thunderstorm Lore +21%",
+        "Power of the Frozen Thunderstorm +145",
+        "Greater Water Elemental Form",
+        "Underwater Action ",
+        "Swirling Icy Shield — 3 Charges"
+      ],
+      "tooltips": {
+        "7": "Swirling Icy ShieldSwirling Icy ShieldCharges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Reflection_of_Wave&oldid=654939",
+      "category": "Swirling Icy Shield clicky items",
+      "caster_level_printed": null,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "29",
+      "ml_category": "Minimum level 29 weapons",
+      "unequip_note": null,
+      "mechanic": {
+        "source": "https://ddowiki.com/index.php?title=Swirling_Icy_Shield&oldid=678071",
+        "name": "Swirling Icy Shield",
+        "caster_level": "N/A",
+        "charges": "1/day or 3/day",
+        "target": "Self",
+        "duration": "1 minute",
+        "school": "Abjuration",
+        "description": "You are surrounded in a sphere of icy wind that reduces all damage (except for untyped damage) you take by 25% for one minute.",
+        "notes": "Removed early if item source is unequipped.",
+        "found_on": [
+          "Echo of Wave",
+          "Legendary Echo of Wave",
+          "Reflection of Wave"
+        ],
+        "category": "Swirling Icy Shield clicky items"
+      }
+    },
+    "Dragoncrafted Breastplate": {
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "url": "/page/Item:Dragoncrafted_Breastplate",
+      "revision": 708269,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Cure Serious Wounds  — 1 Charges"
+      ],
+      "tooltips": {
+        "1": "Cure Serious Wounds Cure Serious Wounds Caster level: 7Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dragoncrafted_Breastplate&oldid=708269",
+      "category": "Cure Serious Wounds clicky items",
+      "caster_level": 7,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "10",
+      "ml_category": "Minimum level 10 armor",
+      "description": "A Breastplate imbued with the power of the ancient dragons for the few humanoids they favored.",
+      "history_notice": "This page is about an item that no longer drops in-game.",
+      "history_category": "Historical items"
+    },
+    "Epic Boneshard Flute": {
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Epic_Boneshard_Flute",
+      "revision": 708893,
+      "lines": [
+        "Spellcasting Implement +25",
+        "+8 Enhancement Bonus",
+        "Perform +19",
+        "Sonic Lore +19%",
+        "Resonance +128",
+        "Control Undead — 3 Charges"
+      ],
+      "tooltips": {
+        "5": "Control UndeadControl UndeadCaster level: 14Charges: 3 (3/day) — 3 Charges"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Boneshard_Flute&oldid=708893",
+      "category": "Control Undead clicky items",
+      "caster_level": 14,
+      "charges": 3,
+      "uses_per_day": 3,
+      "printed_recharge_per_day": null,
+      "printed_ml": "25",
+      "ml_category": "Minimum level 25 weapons",
+      "description": "A hollowed-out femur bone inscribed with draconic runes. Voices from beyond the grave whisper in your ear while you hold the flute."
+    },
+    "Planar Gird": {
+      "ml": 9,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Planar_Gird",
+      "revision": 693921,
+      "lines": [
+        "Greater Heroism — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Greater HeroismGreater HeroismCaster level: 11Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Planar_Gird&oldid=693921",
+      "category": "Greater Heroism clicky items",
+      "caster_level": 11,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null,
+      "printed_ml": "9",
+      "ml_category": "Minimum level 9 items",
+      "description": "This belt of interlocking silver disks is emblazoned with a mark of True Law. Several pieces are bent and blistered from intense heat."
+    },
+    "Lesser Pendant of Travel": {
+      "ml": 1,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Lesser_Pendant_of_Travel",
+      "revision": 682639,
+      "lines": [
+        "Warp Time — 20 Charges"
+      ],
+      "tooltips": {
+        "0": "Warp TimeWarp TimeCaster level: 10Charges: 20 — 20 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Lesser_Pendant_of_Travel&oldid=682639",
+      "category": "Warp Time clicky items",
+      "caster_level": 10,
+      "charges": 20,
+      "uses_per_day": null,
+      "printed_recharge_per_day": null,
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "description": "This intricate pendant has semi-precious stones around the border that remind you of the face of a fine clock.",
+      "scope_note": "This clicky provides a permanent +50% enhancement bonus to Run speed. Duration is unlimited, however it only useable in public areas and will be removed upon entering any quest/adventure, and annoyingly upon login - if you were logged out for more than 2 hours."
+    },
+    "Page Regalia: Unsanctioned Arcana": {
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Page_Regalia:_Unsanctioned_Arcana",
+      "revision": 689074,
+      "lines": [
+        "Turn the Page — 5 Charges (Recharged/Day:5)"
+      ],
+      "tooltips": {
+        "0": "Turn the PageTurn the PageCaster level: 12Charges: 5 (5/day) — 5 Charges (Recharged/Day:5)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Page_Regalia:_Unsanctioned_Arcana&oldid=689074",
+      "category": "Turn the Page clicky items",
+      "caster_level": 12,
+      "charges": 5,
+      "uses_per_day": 5,
+      "printed_recharge_per_day": 5,
+      "printed_ml": "32",
+      "ml_category": "Minimum level 32 items",
+      "description": "This page, filled with knowledge and power from other tomes across Eberron, gained so much power it somehow manifested into a Cloak. It now seeks purpose."
     }
   }
 }

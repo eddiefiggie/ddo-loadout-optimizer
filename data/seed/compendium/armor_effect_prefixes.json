@@ -3286,7 +3286,20 @@
         "Magnetism +111": "111 Equipment Electricity spell power.",
         "Protection +8": "8 Deflection armor class."
       },
-      "wiki_type": "Clothing"
+      "wiki_type": "Clothing",
+      "body_infobox": {
+        "armor_bonus": 6,
+        "race_absolutely_excluded": "Warforged"
+      },
+      "body_armor_cells": [
+        "Armor Bonus",
+        "+6"
+      ],
+      "race_exclusion_cells": [
+        "Race Absolutely Excluded",
+        "Warforged"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Ironweave_Robe&oldid=686723"
     },
     "Epic Robe of Dissonance": {
       "name": "Epic Robe of Dissonance",
@@ -3337,7 +3350,20 @@
         "Impulse +111": "111 Equipment Force, Untyped, Slashing, Piercing and Bludgeoning spell power.",
         "Sonic Resistance +36": "36 Enhancement Sonic resistance."
       },
-      "wiki_type": "Clothing"
+      "wiki_type": "Clothing",
+      "body_infobox": {
+        "armor_bonus": 6,
+        "race_absolutely_excluded": "Warforged"
+      },
+      "body_armor_cells": [
+        "Armor Bonus",
+        "+6"
+      ],
+      "race_exclusion_cells": [
+        "Race Absolutely Excluded",
+        "Warforged"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Robe_of_Dissonance&oldid=630342"
     },
     "Legendary Robe of Dissonance": {
       "name": "Legendary Robe of Dissonance",
@@ -21892,6 +21918,142 @@
           "Intensify": 2
         }
       }
+    },
+    "Enhanced Phiarlan Veil Shield (angular)": {
+      "name": "Enhanced Phiarlan Veil Shield (angular)",
+      "url": "/page/Item:Enhanced_Phiarlan_Veil_Shield_(angular)",
+      "ml": 4,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 675788,
+      "wiki_type": "Large Shield",
+      "infobox_shield_bonus": 6,
+      "shield_bonus_cells": [
+        "Shield Bonus",
+        "+6"
+      ],
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Acid Guard +2",
+        "Absorb Enchantment Spells - 5 Charges (Recharged/Day: 5)"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "absorb_receipt": {
+        "position": 2,
+        "printed": "Absorb Enchantment Spells - 5 Charges (Recharged/Day: 5)",
+        "tooltip": "Absorb Enchantment Spells - 5 Charges (Recharged/Day:  5)Absorb Enchantment Spells:  This effect absorbs most enchantment-based spells. Only a few such spells can be absorbed before the item ceases to function and must have time to dissipate the absorbed energy.",
+        "charges": 5,
+        "recharge_per_day": 5,
+        "category": "Absorb Enchantment Spells items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Enhanced_Phiarlan_Veil_Shield_(angular)&oldid=675788"
+    },
+    "Enhanced Phiarlan Veil Shield (round)": {
+      "name": "Enhanced Phiarlan Veil Shield (round)",
+      "url": "/page/Item:Enhanced_Phiarlan_Veil_Shield_(round)",
+      "ml": 4,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 675793,
+      "wiki_type": "Large Shield",
+      "infobox_shield_bonus": 6,
+      "shield_bonus_cells": [
+        "Shield Bonus",
+        "+6"
+      ],
+      "prefix": [
+        "+3 Enhancement Bonus",
+        "Acid Guard +2",
+        "Absorb Enchantment Spells - 5 Charges (Recharged/Day: 5)"
+      ],
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "absorb_receipt": {
+        "position": 2,
+        "printed": "Absorb Enchantment Spells - 5 Charges (Recharged/Day: 5)",
+        "tooltip": "Absorb Enchantment Spells - 5 Charges (Recharged/Day:  5)Absorb Enchantment Spells:  This effect absorbs most enchantment-based spells. Only a few such spells can be absorbed before the item ceases to function and must have time to dissipate the absorbed energy.",
+        "charges": 5,
+        "recharge_per_day": 5,
+        "category": "Absorb Enchantment Spells items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Enhanced_Phiarlan_Veil_Shield_(round)&oldid=675793"
+    },
+    "Increased Potential": {
+      "name": "Increased Potential",
+      "url": "/page/Item:Increased_Potential",
+      "ml": 14,
+      "revision": 690650,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "wiki_type": "Orb",
+      "infobox_shield_bonus": 3,
+      "shield_bonus_cells": [
+        "Shield Bonus",
+        "+3"
+      ],
+      "prefix": [],
+      "positions": [],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Increased_Potential&oldid=690650"
+    },
+    "Epic Increased Potential": {
+      "name": "Epic Increased Potential",
+      "url": "/page/Item:Epic_Increased_Potential",
+      "ml": 28,
+      "revision": 690652,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "wiki_type": "Orb",
+      "infobox_shield_bonus": 6,
+      "shield_bonus_cells": [
+        "Shield Bonus",
+        "+6"
+      ],
+      "prefix": [],
+      "positions": [],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Increased_Potential&oldid=690652"
+    },
+    "Death's Handiwork": {
+      "name": "Death's Handiwork",
+      "url": "/page/Item:Death%27s_Handiwork",
+      "ml": 15,
+      "revision": 690654,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "wiki_type": "Orb",
+      "infobox_shield_bonus": 3,
+      "shield_bonus_cells": [
+        "Shield Bonus",
+        "+3"
+      ],
+      "prefix": [],
+      "positions": [],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Death%27s_Handiwork&oldid=690654"
+    },
+    "Legendary Death's Handiwork": {
+      "name": "Legendary Death's Handiwork",
+      "url": "/page/Item:Legendary_Death%27s_Handiwork",
+      "ml": 29,
+      "revision": 690658,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "wiki_type": "Orb",
+      "infobox_shield_bonus": 6,
+      "shield_bonus_cells": [
+        "Shield Bonus",
+        "+6"
+      ],
+      "prefix": [],
+      "positions": [],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Death%27s_Handiwork&oldid=690658"
     }
   }
 }

@@ -310,20 +310,26 @@
       "url": "/page/Item:Dawn%27s_Herald-Charm",
       "revision": 629324,
       "lines": [
-        null,
-        null,
+        "Wisdom +6",
+        "Insightful Faith",
         "Sacred"
       ],
       "tooltips": {
+        "1": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4.",
         "2": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
       },
       "positions": [
+        [
+          1,
+          0
+        ],
         [
           2,
           1
         ]
       ],
-      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dawn%27s_Herald-Charm&oldid=629324"
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dawn%27s_Herald-Charm&oldid=629324",
+      "category": "Insightful Faith items"
     },
     "Legendary Dawn's Herald-Charm": {
       "ml": 29,
@@ -484,6 +490,2127 @@
         ]
       ],
       "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Dice&oldid=677116"
+    },
+    "Belashyrra's Cleansed Scepter": {
+      "ml": 16,
+      "slot": "Weapon",
+      "type": "Light Hammers",
+      "revision": 690948,
+      "url": "/page/Item:Belashyrra%27s_Cleansed_Scepter",
+      "lines": [
+        null,
+        null,
+        "Single-Mindedness"
+      ],
+      "tooltips": {
+        "2": "Single-MindednessSingle-Mindedness: This item drives your magic towards chaos, and you cannot focus as well on the nuances of subtler spells. -2 DCs on your enchantment spells."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Belashyrra%27s_Cleansed_Scepter&oldid=690948",
+      "source_notes": [
+        "You can remove the Single-Mindedness penalty with a Sustaining Symbiont."
+      ]
+    },
+    "Bloody War Bow": {
+      "ml": 12,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 628632,
+      "url": "/page/Item:Bloody_War_Bow",
+      "lines": [
+        null,
+        "Crippling",
+        null,
+        "Monstrous Humanoid Bane 3",
+        "Life Shield (Weapon)"
+      ],
+      "tooltips": {
+        "1": "CripplingCrippling: A crippling weapon is infused with binding power so that when a target is critically hit their movement is slowed by half.Note: Real slowdown is only 25%",
+        "3": "Monstrous Humanoid Bane 3Monstrous Humanoid Bane 3: This weapon is attuned specifically to hunt those who are descended from monsters dealing an additional 3d10 bane damage vs. Monstrous Humanoids.",
+        "4": "Life Shield (Weapon)Life Shield (Weapon): Every time you are hit while wielding a Life Shield weapon there is a 10% chance you gain 15 temporary hitpoints that last for up to 1 minute."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Bloody_War_Bow&oldid=628632"
+    },
+    "Shamanic Staff": {
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 679486,
+      "url": "/page/Item:Shamanic_Staff",
+      "lines": [
+        null,
+        null,
+        "True Chaos"
+      ],
+      "tooltips": {
+        "2": "True ChaosTrue Chaos: This weapon is infused with the power of True Chaos. It does an additional 1d61 to 6 damage to non-chaotic targets and can only be wielded by Chaotic-aligned characters."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shamanic_Staff&oldid=679486",
+      "source_notes": [
+        "Required Trait\tChaotic"
+      ]
+    },
+    "Dampened Shatterbow": {
+      "ml": 7,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 629307,
+      "url": "/page/Item:Dampened_Shatterbow",
+      "lines": [
+        "Dampened"
+      ],
+      "tooltips": {
+        "0": "DampenedDampened: This item has been in a wet environment for too long and its original power has been weakened. Combine it with a Token of Vulkoor at the Altar of Vulkoor in the Red Fens to restore it back to its former glory."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dampened_Shatterbow&oldid=629307",
+      "source_notes": [
+        "Upgradeable?\tDampened to Shatterbow"
+      ]
+    },
+    "The Faceless Lord's Reach": {
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 718141,
+      "url": "/page/Item:The_Faceless_Lord's_Reach",
+      "lines": [
+        null,
+        "Legendary Slime"
+      ],
+      "tooltips": {
+        "1": "Legendary SlimeAttacks and offensive spells reduce enemy PRR and MRR by 10 each. This debuff does not stack, but refreshes on each hit."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Faceless_Lord%27s_Reach&oldid=718141"
+    },
+    "The Reaper of Lives": {
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Sickles",
+      "revision": 700887,
+      "url": "/page/Item:The_Reaper_of_Lives",
+      "lines": [
+        null,
+        "Murderous Edge"
+      ],
+      "tooltips": {
+        "1": "Murderous EdgeMurderous Edge: On hit: 16d6 Slashing Damage. This item is considered Metalline, bypassing all kinds of material damage resistance."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Reaper_of_Lives&oldid=700887"
+    },
+    "Legendary Quarantine": {
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 690535,
+      "url": "/page/Item:Legendary_Quarantine",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Occasional Overcooling"
+      ],
+      "tooltips": {
+        "5": "Occasional OvercoolingOccasional Overcooling: Your shots from this Rune Arm have a 15% chance of freezing your target solid for six seconds. (Fortitude Save negates, DC is equal to your Rune Arm shots, +2 per Charge Tier the shot was fired at)."
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Quarantine&oldid=690535",
+      "source_notes": [
+        "Required Trait\tArtificer Rune Arm Use"
+      ]
+    },
+    "Quiver of Poison (level 12)": {
+      "ml": 12,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 722401,
+      "url": "/page/Item:Quiver_of_Poison_(level_12)",
+      "lines": [
+        "Venomed Ammunition - 1d2"
+      ],
+      "tooltips": {
+        "0": "Venomed Ammunition - 1d2Venomed Ammunition - 1d2: On Ranged Attack: 1d21 to 2 Poison Damage"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quiver_of_Poison_(level_12)&oldid=722401",
+      "source_notes": [
+        "Description\tAmmunition stored in this quiver is magically coated with vile toxins, causing your ranged attacks to deal debilitating effects of these magical poisons for as long as this quiver is equipped.",
+        "Bug: The Quiver of Poison's poison damage does not appear in the combat log."
+      ]
+    },
+    "Quiver of Poison (level 13)": {
+      "ml": 13,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 722403,
+      "url": "/page/Item:Quiver_of_Poison_(level_13)",
+      "lines": [
+        "Venomed Ammunition - 1d3"
+      ],
+      "tooltips": {
+        "0": "Venomed Ammunition - 1d3Venomed Ammunition - 1d3: On Ranged Attack: 1d31 to 3 Poison Damage"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quiver_of_Poison_(level_13)&oldid=722403",
+      "source_notes": [
+        "Description\tAmmunition stored in this quiver is magically coated with vile toxins, causing your ranged attacks to deal debilitating effects of these magical poisons for as long as this quiver is equipped.",
+        "Bug: The Quiver of Poison's poison damage does not appear in the combat log."
+      ]
+    },
+    "Quiver of Poison (level 14)": {
+      "ml": 14,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 722404,
+      "url": "/page/Item:Quiver_of_Poison_(level_14)",
+      "lines": [
+        "Venomed Ammunition - 1d4"
+      ],
+      "tooltips": {
+        "0": "Venomed Ammunition - 1d4Venomed Ammunition - 1d4: On Ranged Attack: 1d41 to 4 Poison Damage"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quiver_of_Poison_(level_14)&oldid=722404",
+      "source_notes": [
+        "Description\tAmmunition stored in this quiver is magically coated with vile toxins, causing your ranged attacks to deal debilitating effects of these magical poisons for as long as this quiver is equipped.",
+        "Bug: The Quiver of Poison's poison damage does not appear in the combat log."
+      ]
+    },
+    "Quiver of Poison (level 23)": {
+      "ml": 23,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 722405,
+      "url": "/page/Item:Quiver_of_Poison_(level_23)",
+      "lines": [
+        "Venomed Ammunition - 1d6"
+      ],
+      "tooltips": {
+        "0": "Venomed Ammunition - 1d6Venomed Ammunition - 1d6: On Ranged Attack: 1d61 to 6 Poison Damage"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quiver_of_Poison_(level_23)&oldid=722405",
+      "source_notes": [
+        "Description\tAmmunition stored in this quiver is magically coated with vile toxins, causing your ranged attacks to deal debilitating effects of these magical poisons for as long as this quiver is equipped.",
+        "Bug: The Quiver of Poison's poison damage does not appear in the combat log."
+      ]
+    },
+    "Quiver of Poison (level 24)": {
+      "ml": 24,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 722406,
+      "url": "/page/Item:Quiver_of_Poison_(level_24)",
+      "lines": [
+        "Venomed Ammunition - 1d8"
+      ],
+      "tooltips": {
+        "0": "Venomed Ammunition - 1d8Venomed Ammunition - 1d8: On Ranged Attack: 1d81 to 8 Poison Damage"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quiver_of_Poison_(level_24)&oldid=722406",
+      "source_notes": [
+        "Description\tAmmunition stored in this quiver is magically coated with vile toxins, causing your ranged attacks to deal debilitating effects of these magical poisons for as long as this quiver is equipped.",
+        "Bug: The Quiver of Poison's poison damage does not appear in the combat log."
+      ]
+    },
+    "Quiver of Poison (level 25)": {
+      "ml": 25,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "revision": 722407,
+      "url": "/page/Item:Quiver_of_Poison_(level_25)",
+      "lines": [
+        "Venomed Ammunition - 1d10"
+      ],
+      "tooltips": {
+        "0": "Venomed Ammunition - 1d10Venomed Ammunition - 1d10: On Ranged Attack: 1d101 to 10 Poison Damage"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quiver_of_Poison_(level_25)&oldid=722407",
+      "source_notes": [
+        "Description\tAmmunition stored in this quiver is magically coated with vile toxins, causing your ranged attacks to deal debilitating effects of these magical poisons for as long as this quiver is equipped.",
+        "Bug: The Quiver of Poison's poison damage does not appear in the combat log."
+      ]
+    },
+    "Infused Chaosrobe": {
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708654,
+      "url": "/page/Item:Infused_Chaosrobe",
+      "lines": [
+        null,
+        null,
+        null,
+        "Power Drain"
+      ],
+      "tooltips": {
+        "3": "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul)."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Infused_Chaosrobe&oldid=708654",
+      "source_notes": [
+        "You can remove the Power Drain penalty with a Sustaining Symbiont."
+      ]
+    },
+    "Legendary Grip of the Marilith": {
+      "ml": 35,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 707235,
+      "url": "/page/Item:Legendary_Grip_of_the_Marilith",
+      "lines": [
+        null,
+        null,
+        "Improved Metamagic: Heighten"
+      ],
+      "tooltips": {
+        "2": "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Grip_of_the_Marilith&oldid=707235"
+    },
+    "Legendary Ring of Spell Storing": {
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 704131,
+      "url": "/page/Item:Legendary_Ring_of_Spell_Storing",
+      "lines": [
+        "Major Mnemonic Aid (CL:15, 5/day)"
+      ],
+      "tooltips": {
+        "0": "Major  Mnemonic AidRestores 105-600 spell points.Caster level: 15 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 5 (5/day)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Ring_of_Spell_Storing&oldid=704131",
+      "source_notes": [
+        "When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell.",
+        "Binding: Bound to Account on Acquire, Exclusive"
+      ]
+    },
+    "Greatclub of the Scrag": {
+      "ml": 7,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "revision": 713466,
+      "url": "/page/Item:Greatclub_of_the_Scrag",
+      "lines": [
+        null,
+        null,
+        null,
+        "Regeneration"
+      ],
+      "tooltips": {
+        "3": " Regeneration Regeneration: Causes the wearer to regenerate 1 hit point a minute using positive energy."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Greatclub_of_the_Scrag&oldid=713466",
+      "source_notes": [
+        "Cleansed version of Dampened Greatclub of the Scrag"
+      ]
+    },
+    "Bottled Fear": {
+      "ml": 5,
+      "slot": "Weapon",
+      "type": "Darts",
+      "revision": 720460,
+      "url": "/page/Item:Bottled_Fear",
+      "lines": [
+        "AoE Phantasmal Killer"
+      ],
+      "tooltips": {
+        "0": "Phantasmal KillerPhantasmal KillerCaster level: 10"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Bottled_Fear&oldid=720460",
+      "source_notes": [
+        "A glass flask filled with writhing vapor. When it breaks on impact, nearby enemies are subjected to a Phantasmal Killer effect. (Creates a phantasmal image of the most fearsome creature imaginable by forming the fears of the enemy's subconscious mind into something that its conscious mind can visualize. Enemies must make a Will save to disbelieve the spell and then a Fortitude save or die from fear. A successful Fortitude save still results in 3d6 damage.",
+        "Bug: Shows UMD Difficulty: 20 but does not actually need UMD."
+      ]
+    },
+    "War Wizard's Amulet": {
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 690579,
+      "url": "/page/Item:War_Wizard%27s_Amulet",
+      "lines": [
+        null,
+        null,
+        "Greater Elemental Spell Power",
+        "Battle Arcanist"
+      ],
+      "tooltips": {
+        "2": "Greater Elemental Spell PowerGreater Elemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +100 bonus to your maximum spell points. This stacks with all other bonuses except Greater Elemental Spell Power.",
+        "3": "Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:War_Wizard%27s_Amulet&oldid=690579"
+    },
+    "War Wizard's Bracers": {
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 635768,
+      "url": "/page/Item:War_Wizard%27s_Bracers",
+      "lines": [
+        null,
+        null,
+        "Elemental Spell Power",
+        null,
+        "Battle Arcanist"
+      ],
+      "tooltips": {
+        "2": "Elemental Spell PowerElemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +50 bonus to your maximum spell points. This stacks with all other bonuses except  Elemental Spell Power.",
+        "4": "Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:War_Wizard%27s_Bracers&oldid=635768"
+    },
+    "Grip of the Marilith": {
+      "ml": 11,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 707249,
+      "url": "/page/Item:Grip_of_the_Marilith",
+      "lines": [
+        null,
+        null,
+        "Improved Metamagic: Heighten"
+      ],
+      "tooltips": {
+        "2": "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Grip_of_the_Marilith&oldid=707249"
+    },
+    "Ring of the Green Abishai": {
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 690558,
+      "url": "/page/Item:Ring_of_the_Green_Abishai",
+      "lines": [
+        null,
+        null,
+        null,
+        "Improved Metamagic: Heighten"
+      ],
+      "tooltips": {
+        "3": "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_the_Green_Abishai&oldid=690558"
+    },
+    "Epic Ring of the Green Abishai": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 690517,
+      "url": "/page/Item:Epic_Ring_of_the_Green_Abishai",
+      "lines": [
+        null,
+        null,
+        null,
+        "Improved Metamagic: Heighten"
+      ],
+      "tooltips": {
+        "3": "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Ring_of_the_Green_Abishai&oldid=690517"
+    },
+    "Legendary Ring of the Green Abishai": {
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 690539,
+      "url": "/page/Item:Legendary_Ring_of_the_Green_Abishai",
+      "lines": [
+        null,
+        null,
+        null,
+        "Improved Metamagic: Heighten"
+      ],
+      "tooltips": {
+        "3": "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Ring_of_the_Green_Abishai&oldid=690539"
+    },
+    "Attunement's Gaze": {
+      "ml": 29,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "revision": 691213,
+      "url": "/page/Item:Attunement%27s_Gaze",
+      "lines": [
+        null,
+        null,
+        null,
+        "Improved Metamagic: Heighten"
+      ],
+      "tooltips": {
+        "3": "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Attunement%27s_Gaze&oldid=691213"
+    },
+    "Marro, the Bone of Demons": {
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "revision": 633431,
+      "url": "/page/Item:Marro,_the_Bone_of_Demons",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Greater Elemental Spell Power"
+      ],
+      "tooltips": {
+        "5": "Greater Elemental Spell PowerGreater Elemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +100 bonus to your maximum spell points. This stacks with all other bonuses except Greater Elemental Spell Power."
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Marro,_the_Bone_of_Demons&oldid=633431"
+    },
+    "Alarphon's Staff": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "revision": 688154,
+      "url": "/page/Item:Alarphon%27s_Staff",
+      "lines": [
+        null,
+        null,
+        "Elemental Manipulation"
+      ],
+      "tooltips": {
+        "2": "Elemental ManipulationElemental Manipulation: This item provides a +90 Equipment bonus to your Acid, Cold, Electric, and Fire Spell Power."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Alarphon%27s_Staff&oldid=688154"
+    },
+    "Legendary Dagger of the Liturgist": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "revision": 687362,
+      "url": "/page/Item:Legendary_Dagger_of_the_Liturgist",
+      "lines": [
+        null,
+        null,
+        null,
+        "Blood Rage"
+      ],
+      "tooltips": {
+        "3": "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dagger_of_the_Liturgist&oldid=687362"
+    },
+    "War Wizard's Robes": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "revision": 708669,
+      "url": "/page/Item:War_Wizard%27s_Robes",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "Battle Arcanist"
+      ],
+      "tooltips": {
+        "4": "Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:War_Wizard%27s_Robes&oldid=708669"
+    },
+    "Infused Chaos Docent": {
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 687196,
+      "url": "/page/Item:Infused_Chaos_Docent",
+      "lines": [
+        null,
+        null,
+        null,
+        "Power Drain"
+      ],
+      "tooltips": {
+        "3": "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul)."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Infused_Chaos_Docent&oldid=687196"
+    },
+    "Fleshshaper's Brigandine": {
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "revision": 708282,
+      "url": "/page/Item:Fleshshaper%27s_Brigandine",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Power Drain"
+      ],
+      "tooltips": {
+        "5": "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul)."
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Fleshshaper%27s_Brigandine&oldid=708282",
+      "source_notes": [
+        "You can remove the Power Drain penalty with a Sustaining Symbiont."
+      ]
+    },
+    "Fleshshaper's Docent": {
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Docents",
+      "revision": 630955,
+      "url": "/page/Item:Fleshshaper%27s_Docent",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Power Drain"
+      ],
+      "tooltips": {
+        "5": "Power DrainPower Drain: This item reserves some of your power in order to function. You lose 30 maximum spell points (or up to 60 if you are a Sorcerer or Favored Soul)."
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Fleshshaper%27s_Docent&oldid=630955",
+      "source_notes": [
+        "You can remove the Power Drain penalty with a Sustaining Symbiont."
+      ]
+    },
+    "Blood-Stained Doctor's Gloves": {
+      "ml": 8,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "revision": 685039,
+      "url": "/page/Item:Blood-Stained_Doctor%27s_Gloves",
+      "lines": [
+        null,
+        null,
+        null,
+        "Blood Rage"
+      ],
+      "tooltips": {
+        "3": "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Blood-Stained_Doctor%27s_Gloves&oldid=685039"
+    },
+    "Scourge Choker": {
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 634531,
+      "url": "/page/Item:Scourge_Choker",
+      "lines": [
+        null,
+        "Blood Rage"
+      ],
+      "tooltips": {
+        "1": "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Scourge_Choker&oldid=634531"
+    },
+    "Cloven-jaw Longbow": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "revision": 629073,
+      "url": "/page/Item:Cloven-jaw_Longbow",
+      "lines": [
+        null,
+        "Force"
+      ],
+      "tooltips": {
+        "1": "ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cloven-jaw_Longbow&oldid=629073"
+    },
+    "Belt of the Sun Soul": {
+      "ml": 20,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 628550,
+      "url": "/page/Item:Belt_of_the_Sun_Soul",
+      "lines": [
+        null,
+        null,
+        null,
+        "Way of the Sun Soul"
+      ],
+      "tooltips": {
+        "3": "Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Belt_of_the_Sun_Soul&oldid=628550"
+    },
+    "Bracers of the Sun Soul": {
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "revision": 628741,
+      "url": "/page/Item:Bracers_of_the_Sun_Soul",
+      "lines": [
+        null,
+        null,
+        null,
+        "Way of the Sun Soul"
+      ],
+      "tooltips": {
+        "3": "Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Bracers_of_the_Sun_Soul&oldid=628741"
+    },
+    "Glittering Waistwrap": {
+      "ml": 15,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 631119,
+      "url": "/page/Item:Glittering_Waistwrap",
+      "lines": [
+        null,
+        null,
+        null,
+        "Melody: Bulwark"
+      ],
+      "tooltips": {
+        "3": "Melody: BulwarkMelody: Bulwark: Your Inspire Greatness grants you and your allies an additional +3 PRR."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Glittering_Waistwrap&oldid=631119"
+    },
+    "Legendary Glittering Waistwrap": {
+      "ml": 29,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 632337,
+      "url": "/page/Item:Legendary_Glittering_Waistwrap",
+      "lines": [
+        null,
+        null,
+        null,
+        "Melody: Bulwark"
+      ],
+      "tooltips": {
+        "3": "Melody: BulwarkMelody: Bulwark: Your Inspire Greatness grants you and your allies an additional +3 PRR."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Glittering_Waistwrap&oldid=632337"
+    },
+    "Legendary Song-Chime Locket": {
+      "ml": 32,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 632962,
+      "url": "/page/Item:Legendary_Song-Chime_Locket",
+      "lines": [
+        null,
+        null,
+        null,
+        "Melody: Bulwark"
+      ],
+      "tooltips": {
+        "3": "Melody: BulwarkMelody: Bulwark: Your Inspire Greatness grants you and your allies an additional +3 PRR."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Song-Chime_Locket&oldid=632962"
+    },
+    "Sunken Obscurity": {
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672483,
+      "url": "/page/Item:Sunken_Obscurity",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sunken_Obscurity&oldid=672483"
+    },
+    "Legendary Sunken Obscurity": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672470,
+      "url": "/page/Item:Legendary_Sunken_Obscurity",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Legendary Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Legendary Inevitable BalanceLegendary Inevitable Balance: You represent balance beneath the depths... +10 Melee Power, 10% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Sunken_Obscurity&oldid=672470"
+    },
+    "Legendary Sunken Blasphemy": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672469,
+      "url": "/page/Item:Legendary_Sunken_Blasphemy",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Legendary Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Legendary Inevitable BalanceLegendary Inevitable Balance: You represent balance beneath the depths... +10 Melee Power, 10% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Sunken_Blasphemy&oldid=672469"
+    },
+    "Sunken Blasphemy": {
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672482,
+      "url": "/page/Item:Sunken_Blasphemy",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sunken_Blasphemy&oldid=672482"
+    },
+    "Sunken Radiance": {
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672484,
+      "url": "/page/Item:Sunken_Radiance",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sunken_Radiance&oldid=672484"
+    },
+    "Sunken Virtue": {
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672485,
+      "url": "/page/Item:Sunken_Virtue",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Inevitable BalanceInevitable Balance: Your represent balance beneath the depths... +5 Melee Power, 5% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sunken_Virtue&oldid=672485"
+    },
+    "Legendary Sunken Virtue": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kamas",
+      "revision": 672472,
+      "url": "/page/Item:Legendary_Sunken_Virtue",
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Legendary Inevitable Balance"
+      ],
+      "tooltips": {
+        "6": "Legendary Inevitable BalanceLegendary Inevitable Balance: You represent balance beneath the depths... +10 Melee Power, 10% Doublestrike, Your Sneak Attacks do additional Bane damage"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Sunken_Virtue&oldid=672472"
+    },
+    "+5 Heirloom Spelltouched Dart": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Darts",
+      "revision": 668202,
+      "url": "/page/Item:%2B5_Heirloom_Spelltouched_Dart",
+      "lines": [
+        null,
+        null,
+        null,
+        "Steam",
+        "Strength Sapping"
+      ],
+      "tooltips": {
+        "3": "SteamSteam: This weapon is constantly building a magical steam within. When the weapon is used, this pressure can be violently discharged, periodically damaging enemies with an additional 2d8+810 to 24 untyped damage on a successful hit.",
+        "4": "Strength SappingStrength Sapping: Every time this weapon deals damage, the target must succeed on a Fortitude save (DC 15) or become exhausted."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:%2B5_Heirloom_Spelltouched_Dart&oldid=668202"
+    },
+    "Reflection of the Artblade": {
+      "url": "/page/Item:Reflection_of_the_Artblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "revision": 634177,
+      "lines": [
+        null,
+        null,
+        null,
+        "The Artblade's Gift"
+      ],
+      "tooltips": {
+        "3": "The Artblade's GiftThe Artblade's Gift: You gain Legendary Concordant Opposition: Being struck in melee has a small chance to return some lost Hit Points and Spell Points to you. Offensive spells have a chance to grant 100 Temporary Spell Points. This has a one minute cooldown, which is shared with effects that grant Legendary Concordant Opposition."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Reflection_of_the_Artblade&oldid=634177"
+    },
+    "Adherent's Pendant": {
+      "ml": 11,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Adherent%27s_Pendant",
+      "revision": 628161,
+      "lines": [
+        "Required Class: Paladin (UMD: 0)"
+      ],
+      "tooltips": {
+        "0": "Required Class: Paladin (UMD: 0)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Adherent%27s_Pendant&oldid=628161"
+    },
+    "Epic Adherent's Pendant": {
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Epic_Adherent%27s_Pendant",
+      "revision": 629817,
+      "lines": [
+        "Required Class: Paladin (UMD: 16)"
+      ],
+      "tooltips": {
+        "0": "Required Class: Paladin (UMD: 16)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Adherent%27s_Pendant&oldid=629817"
+    },
+    "Entropic Heartstone": {
+      "ml": 15,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Entropic_Heartstone",
+      "revision": 629812,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 0)"
+      ],
+      "tooltips": {
+        "0": "Required Trait: Chaotic (UMD: 0)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Entropic_Heartstone&oldid=629812"
+    },
+    "Legendary Entropic Heartstone": {
+      "ml": 28,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Legendary_Entropic_Heartstone",
+      "revision": 632167,
+      "lines": [
+        "Required Trait: Chaotic (UMD: 0)"
+      ],
+      "tooltips": {
+        "0": "Required Trait: Chaotic (UMD: 0)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Entropic_Heartstone&oldid=632167"
+    },
+    "Chaosgarde": {
+      "ml": 9,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Chaosgarde",
+      "revision": 628940,
+      "lines": [
+        "Required Trait: Lawful (UMD: 20)"
+      ],
+      "tooltips": {
+        "0": "Required Trait: Lawful (UMD: 20)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Chaosgarde&oldid=628940"
+    },
+    "Remlin's Step": {
+      "ml": 9,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Remlin%27s_Step",
+      "revision": 634183,
+      "lines": [
+        "Required Trait: Lawful (UMD: 20)"
+      ],
+      "tooltips": {
+        "0": "Required Trait: Lawful (UMD: 20)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Remlin%27s_Step&oldid=634183"
+    },
+    "Robe of the Magi": {
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Robe_of_the_Magi",
+      "revision": 708657,
+      "lines": [
+        "Class Required: Wizard, Sorcerer, Bard (UMD: 0)"
+      ],
+      "tooltips": {
+        "0": "Class Required: Wizard, Sorcerer, Bard (UMD: 0)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Robe_of_the_Magi&oldid=708657"
+    },
+    "+1 Starter Heavy Mace": {
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "url": "/page/Item:%2B1_Starter_Heavy_Mace",
+      "revision": 627668,
+      "lines": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Devotion +30",
+        "Starter"
+      ],
+      "tooltips": {
+        "3": "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels."
+      },
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:%2B1_Starter_Heavy_Mace&oldid=627668",
+      "category": "Starter items"
+    },
+    "Legendary The Blood of Demons": {
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_The_Blood_of_Demons",
+      "revision": 699724,
+      "lines": [
+        "Taint of Evil",
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "1": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_The_Blood_of_Demons&oldid=699724",
+      "category": "Enhanced Bloodrage items"
+    },
+    "Epic Crocodile Maw": {
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Epic_Crocodile_Maw",
+      "revision": 672344,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Animal Bane 4",
+        "Feeding 20",
+        "Lifedrinker"
+      ],
+      "tooltips": {
+        "3": "LifedrinkerLifedrinker: This weapon uses the power of water to draw out the life essence of its targets. On an attack roll of 20 which is confirmed as a critical hit, this power comes to the surface, granting 25 temporary hit points to the wielder and dealing 5d5+2025 to 45 damage to the target. Creatures with the Fire trait take double this damage instead."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Crocodile_Maw&oldid=672344",
+      "category": "Lifedrinker items"
+    },
+    "Epic Cloak of Ice": {
+      "ml": 27,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Epic_Cloak_of_Ice",
+      "revision": 684809,
+      "lines": [
+        "Fire Resistance +40",
+        "Fire Shield (Cold)",
+        "Fire Shield (Cold) Miss-Guard",
+        "Freezing Ice "
+      ],
+      "tooltips": {
+        "3": " Freezing Ice  Freezing Ice : On items: While you are wearing this item, your melee, ranged, and unarmed attacks gain the  Freezing Ice ability. (When the weapon is used, an icy power occasionally comes to the surface, attempting to freeze an enemy solid and encase them in ice.) - (duration: 9 seconds)On weapons: This Weapon stores the pitiless immovable power of the ice deep within. When this weapon is used, this power occasionally comes to the surface, attempting to freeze an enemy solid and encase them in ice."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Cloak_of_Ice&oldid=684809",
+      "category": "Freezing Ice items"
+    },
+    "Epic Linen Wraps": {
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Epic_Linen_Wraps",
+      "revision": 630207,
+      "lines": [
+        "Strength +11",
+        "Proof Against Disease +6",
+        "Immunity to Fear",
+        "Greater Disease Guard",
+        "Curse of Clumsiness"
+      ],
+      "tooltips": {
+        "4": "Curse of ClumsinessCurse of Clumsiness: Passive -1 Penalty to Dexterity. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Linen_Wraps&oldid=630207",
+      "category": "Curse of Clumsiness items"
+    },
+    "Epic Stinkpelt's Hide": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "url": "/page/Item:Epic_Stinkpelt%27s_Hide",
+      "revision": 630478,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Cloudkill — 2 Charges",
+        "Constitution +9",
+        "Proof Against Poison +8",
+        "Poison Resistance +36",
+        "Reflex Save +9",
+        "Curse of Repulsiveness"
+      ],
+      "tooltips": {
+        "6": "Curse of RepulsivenessCurse of Repulsiveness: Passive -1 Penalty to Charisma. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Stinkpelt%27s_Hide&oldid=630478",
+      "category": "Curse of Repulsiveness items"
+    },
+    "Epic Weathered Targe": {
+      "ml": 20,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "url": "/page/Item:Epic_Weathered_Targe",
+      "revision": 630590,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Electric Absorption +27%",
+        "Natural Armor +9",
+        "Insightful Magical Sheltering +11",
+        "Quality Magical Sheltering +5",
+        "Densewood"
+      ],
+      "tooltips": {
+        "5": "DensewoodDensewood: Densewood is a particularly hardy type of wood often used for shields. It is heavier than normal wood, but has much higher hardness."
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Weathered_Targe&oldid=630590",
+      "category": "Densewood items"
+    },
+    "Fernian Wraps": {
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Fernian_Wraps",
+      "revision": 672353,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Flaming Burst",
+        "Reflex Save +4",
+        "Path of the Fire Dragon"
+      ],
+      "tooltips": {
+        "3": "Path of the Fire DragonPath of the Fire Dragon: While wearing this item and in sun stance, you gain a +54 Equipment bonus to Fire Spell Power , which increases damage from spells and fire finishing moves such as Breath of the Fire Dragon."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Fernian_Wraps&oldid=672353",
+      "category": "Path of the Fire Dragon items"
+    },
+    "Epic Scraps of Enlightenment": {
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Epic_Scraps_of_Enlightenment",
+      "revision": 672348,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Holy VI",
+        "Solar VI",
+        "Impact",
+        "Greater Reinforced Fists"
+      ],
+      "tooltips": {
+        "4": "Greater Reinforced FistsReinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one die."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Scraps_of_Enlightenment&oldid=672348",
+      "category": "Greater Reinforced Fists items"
+    },
+    "Ivy Wraps (level 15)": {
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Ivy_Wraps_(level_15)",
+      "revision": 672364,
+      "lines": [
+        "Spiked",
+        "+4 Enhancement Bonus",
+        "Bleed",
+        "Lesser Vampirism",
+        "Constitution Poison, Lesser"
+      ],
+      "tooltips": {
+        "4": "Constitution Poison, LesserConstitution Poison, Lesser:  The deadly poison coating this weapon deals an extra 1d61 to 6 constitution damage when you score a critical hit on an enemy. Some creatures may be immune or resistant to ability damage."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Item:Ivy_Wraps_(level_15)&oldid=672364",
+      "category": "Constitution Poison, Lesser items"
+    },
+    "Epic Jidz-Tet'ka": {
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Epic_Jidz-Tet%27ka",
+      "revision": 696587,
+      "lines": [
+        "Armor Bonus +9",
+        "Exceptional Wisdom +1",
+        "Will Save +9",
+        "Physical Sheltering +24",
+        "Tet-zik, The Enlightened Change\nKos-zik, The Air-Change\nRiik-zik, The Fire-Change\nThok-zik, The Earth-Change\nSed-zik, The Water-Change"
+      ],
+      "tooltips": {
+        "4": "Tet-zik, The Enlightened ChangeWhile you are centered, this item grants you a bonus depending on your current monk stance.\nKos-zik, The Air-Change+10 Insight bonus to Jump.\nRiik-zik, The Fire-Change+50 Insight bonus to Healing Amplification.\nThok-zik, The Earth-ChangeReinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one half die.\nSed-zik, The Water-ChangeOn unarmed vorpal: helpless paralysis poison (DC 17 fortitude save negates), then 1d61 to 6 DEX damage."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Item:Epic_Jidz-Tet%27ka&oldid=696587",
+      "category": "Tet-zik, the Enlightened Change items"
+    },
+    "Girdle of Giants' Brawn (level 14)": {
+      "ml": 14,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_14)",
+      "revision": 649423,
+      "lines": [
+        "Strength +6",
+        "Curse of Dullness"
+      ],
+      "tooltips": {
+        "1": "Curse of DullnessCurse of Dullness: Passive -1 Penalty to Intelligence. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Girdle_of_Giants%27_Brawn_(level_14)&oldid=649423",
+      "category": "Curse of Dullness items"
+    },
+    "Gloaming Philter": {
+      "ml": 27,
+      "slot": "Weapon",
+      "type": "Darts",
+      "url": "/page/Item:Gloaming_Philter",
+      "revision": 668211,
+      "lines": [
+        "Returning",
+        "Special: Deals 10 to 60 Negative Energy Damage to nearby enemies, and possibly inflicting a negative level."
+      ],
+      "tooltips": {
+        "1": "Special: Deals 10 to 60 Negative Energy Damage to nearby enemies, and possibly inflicting a negative level."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Gloaming_Philter&oldid=668211",
+      "category": "Darts",
+      "description": "Doubly-enchanted glass containing pure water from a Shadowfell spring. Breaks on impact, dealing 10 to 60 Negative Energy Damage to nearby enemies, and possibly inflicting a negative level on them.\nCaution: Do Not Drink."
+    },
+    "Linen Wraps": {
+      "ml": 7,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Linen_Wraps",
+      "revision": 633260,
+      "lines": [
+        "Strength +5",
+        "Proof Against Disease +6",
+        "Curse of Clumsiness"
+      ],
+      "tooltips": {
+        "2": "Curse of ClumsinessCurse of Clumsiness: Passive -1 Penalty to Dexterity. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Linen_Wraps&oldid=633260",
+      "category": "Curse of Clumsiness items"
+    },
+    "Legendary Weathered Targe": {
+      "ml": 30,
+      "slot": "Offhand",
+      "type": "Small shields",
+      "url": "/page/Item:Legendary_Weathered_Targe",
+      "revision": 633177,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Electric Absorption +35%",
+        "Natural Armor +13",
+        "Insightful Magical Sheltering +16",
+        "Quality Magical Sheltering +8",
+        "Densewood"
+      ],
+      "tooltips": {
+        "5": "DensewoodDensewood: Densewood is a particularly hardy type of wood often used for shields. It is heavier than normal wood, but has much higher hardness."
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Weathered_Targe&oldid=633177",
+      "category": "Densewood items"
+    },
+    "Ivy Wraps (level 16)": {
+      "ml": 16,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Ivy_Wraps_(level_16)",
+      "revision": 672365,
+      "lines": [
+        "Spiked",
+        "+5 Enhancement Bonus",
+        "Bleed",
+        "Lesser Vampirism",
+        "Constitution Poison, Lesser"
+      ],
+      "tooltips": {
+        "4": "Constitution Poison, LesserConstitution Poison, Lesser:  The deadly poison coating this weapon deals an extra 1d61 to 6 constitution damage when you score a critical hit on an enemy. Some creatures may be immune or resistant to ability damage."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ivy_Wraps_(level_16)&oldid=672365",
+      "category": "Constitution Poison, Lesser items"
+    },
+    "Legendary Jidz-Tet'ka": {
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Legendary_Jidz-Tet%27ka",
+      "revision": 632500,
+      "lines": [
+        "Armor Bonus +13",
+        "Exceptional Wisdom +1",
+        "Will Save +12",
+        "Physical Sheltering +34",
+        "Legendary Tet-zik, The Enlightened Change\nKos-zik, The Air-Change\nRiik-zik, The Fire-Change\nThok-zik, The Earth-Change\nSed-zik, The Water-Change"
+      ],
+      "tooltips": {
+        "4": "Legendary Tet-zik, The Enlightened ChangeWhile you are centered, this item grants you a bonus depending on your current monk stance.\nKos-zik, The Air-Change+20 Insight Bonus to Jump and Tumble, +5 Insight Bonus to Sneak Attack and Damage\nRiik-zik, The Fire-ChangeGrants Superior Reinforced Fists\nThok-zik, The Earth-Change+10 PRR, +5 to critical confirmation rolls\nSed-zik, The Water-Change+10 MRR cap, +5 Luck bonus to Attacks and Saves"
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Jidz-Tet%27ka&oldid=632500",
+      "category": "Legendary Tet-zik, the Enlightened Change items"
+    },
+    "Ivy Wraps (level 17)": {
+      "ml": 17,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Ivy_Wraps_(level_17)",
+      "revision": 672366,
+      "lines": [
+        "Spiked",
+        "+5 Enhancement Bonus",
+        "Hemorrhaging",
+        "Lesser Vampirism",
+        "Constitution Poison, Greater"
+      ],
+      "tooltips": {
+        "4": "Constitution Poison, GreaterConstitution Poison, Greater:  The deadly poison coating this weapon deals one point of constitution damage every time it strikes an enemy. Some creatures may be immune or resistant to ability damage."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ivy_Wraps_(level_17)&oldid=672366",
+      "category": "Constitution Poison, Greater items"
+    },
+    "Perfected Jidz-Tet'ka": {
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Perfected_Jidz-Tet%27ka",
+      "revision": 633923,
+      "lines": [
+        "Armor Bonus +14",
+        "Wisdom +14",
+        "Insightful Resistance +5",
+        "Insightful Sheltering +19",
+        "Exceptional Wisdom +2",
+        "Legendary Tet-zik, The Enlightened Change\nKos-zik, The Air-Change\nRiik-zik, The Fire-Change\nThok-zik, The Earth-Change\nSed-zik, The Water-Change"
+      ],
+      "tooltips": {
+        "5": "Legendary Tet-zik, The Enlightened ChangeWhile you are centered, this item grants you a bonus depending on your current monk stance.\nKos-zik, The Air-Change+20 Insight Bonus to Jump and Tumble, +5 Insight Bonus to Sneak Attack and Damage\nRiik-zik, The Fire-ChangeGrants Superior Reinforced Fists\nThok-zik, The Earth-Change+10 PRR, +5 to critical confirmation rolls\nSed-zik, The Water-Change+10 MRR cap, +5 Luck bonus to Attacks and Saves"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Perfected_Jidz-Tet%27ka&oldid=633923",
+      "category": "Legendary Tet-zik, the Enlightened Change items"
+    },
+    "-1 Quarterstaff of Lesser Halfling Bane": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:-1_Quarterstaff_of_Lesser_Halfling_Bane",
+      "revision": 682638,
+      "lines": [
+        "-1 Enhancement Bonus",
+        "Lesser Halfling Bane",
+        "Curse of Weakness"
+      ],
+      "tooltips": {
+        "2": "Curse of WeaknessCurse of Weakness: Passive -1 Penalty to Strength. (The minimum level required to equip this item is lower than normal due to this curse.)"
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:-1_Quarterstaff_of_Lesser_Halfling_Bane&oldid=682638",
+      "category": "Curse of Weakness items",
+      "printed_ml": "None",
+      "ml_category": "No minimum level weapons"
+    },
+    "Drowned Priest's Torch": {
+      "ml": 24,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Drowned_Priest%27s_Torch",
+      "revision": 629663,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Combustion +114",
+        "Insightful Faith"
+      ],
+      "tooltips": {
+        "3": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Drowned_Priest%27s_Torch&oldid=629663",
+      "category": "Insightful Faith items"
+    },
+    "Legendary Chains of Yeenoghu": {
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Chains_of_Yeenoghu",
+      "revision": 700046,
+      "lines": [
+        "Quality Accuracy +5",
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "1": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Chains_of_Yeenoghu&oldid=700046",
+      "category": "Enhanced Bloodrage items"
+    },
+    "Legendary Goggles of the Berserker": {
+      "ml": 33,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Legendary_Goggles_of_the_Berserker",
+      "revision": 685337,
+      "lines": [
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "0": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Goggles_of_the_Berserker&oldid=685337",
+      "category": "Enhanced Bloodrage items"
+    },
+    "Legendary The Baron's Bandolier": {
+      "ml": 34,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Legendary_The_Baron%27s_Bandolier",
+      "revision": 685437,
+      "lines": [
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "0": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_The_Baron%27s_Bandolier&oldid=685437",
+      "category": "Enhanced Bloodrage items"
+    },
+    "Legendary Blood-Stained Doctor's Gloves": {
+      "ml": 34,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Legendary_Blood-Stained_Doctor%27s_Gloves",
+      "revision": 685273,
+      "lines": [
+        "Insightful Assassinate +8",
+        "Insightful Deception +6",
+        "Improved Deception +22",
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "3": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Blood-Stained_Doctor%27s_Gloves&oldid=685273",
+      "category": "Enhanced Bloodrage items"
+    },
+    "Legendary Raptor Teeth Necklace": {
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Raptor_Teeth_Necklace",
+      "revision": 632725,
+      "lines": [
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "0": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Raptor_Teeth_Necklace&oldid=632725",
+      "category": "Enhanced Bloodrage items"
+    },
+    "The Labrythine Edge": {
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Kukris",
+      "url": "/page/Item:The_Labrythine_Edge",
+      "revision": 722370,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Nearly Finished\n\nPurple Augment Slot\nFetters of Unreality\nCompleted Weapon",
+        "Purple Augment Slot",
+        "Fetters of Unreality",
+        "Completed Weapon",
+        "Keen",
+        "Identity Crisis",
+        "Enhanced Bloodrage"
+      ],
+      "tooltips": {
+        "7": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class."
+      },
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Labrythine_Edge&oldid=722370",
+      "category": "Enhanced Bloodrage items"
+    },
+    "Lesser Vial of Seafog": {
+      "ml": 5,
+      "slot": "Weapon",
+      "type": "Darts",
+      "url": "/page/Item:Lesser_Vial_of_Seafog",
+      "revision": 716580,
+      "lines": [
+        "Special: Casts Obscuring Mist at caster level 10."
+      ],
+      "tooltips": {
+        "0": "Special: Casts Obscuring Mist at caster level 10."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Lesser_Vial_of_Seafog&oldid=716580",
+      "description": "A glass vial filled with water and thick mist. When it breaks on impact, a bank of Obscuring Mist is created on the enemy it struck.",
+      "category": "Darts",
+      "page_heading": "Item:Lesser Vial of Seafog",
+      "item_table_heading": "Vial of Seafog",
+      "damage": "[1d4] + 0 Bludgeon"
+    },
+    "Vial of Seafog": {
+      "ml": 5,
+      "slot": "Weapon",
+      "type": "Darts",
+      "url": "/page/Item:Vial_of_Seafog",
+      "revision": 716581,
+      "lines": [
+        "Special: Casts Fog Cloud at caster level 10."
+      ],
+      "tooltips": {
+        "0": "Special: Casts Fog Cloud at caster level 10."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Vial_of_Seafog&oldid=716581",
+      "description": "A glass vial filled with water and thick mist. When it breaks on impact, a Fog Cloud is created on the enemy it struck.",
+      "category": "Darts",
+      "page_heading": "Item:Vial of Seafog",
+      "item_table_heading": "Vial of Seafog",
+      "damage": "[1d8] + 0 Bludgeon"
+    },
+    "Breeze": {
+      "ml": 14,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Breeze",
+      "revision": 691302,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Screaming",
+        "Roaring",
+        "Telekinetic",
+        "Slicing Winds"
+      ],
+      "tooltips": {
+        "4": " Slicing Winds Slicing Winds: This weapon stores the cyclonic might of a windstorm within. When this weapon is used, this power can come to the surface as a series of rushing, cutting winds that deal slashing damage to the target over several seconds."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Breeze&oldid=691302",
+      "category": "Slicing Winds items",
+      "required_trait": "Required Trait\tNone"
+    },
+    "Quarantine": {
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Quarantine",
+      "revision": 690554,
+      "lines": [
+        "Maximum Charge Tier: V",
+        "Cold Bolts",
+        "Glaciation +90",
+        "Evocation Focus +4",
+        "Natural Armor +7",
+        "Occasional Overcooling"
+      ],
+      "tooltips": {
+        "5": "Occasional OvercoolingOccasional Overcooling: Your shots from this Rune Arm have a 15% chance of freezing your target solid for six seconds. (Fortitude Save negates, DC is equal to your Rune Arm shots, +2 per Charge Tier the shot was fired at)."
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Quarantine&oldid=690554",
+      "category": "Occasional Overcooling items",
+      "required_trait": "Required Trait\tArtificer Rune Arm Use"
+    },
+    "Coronach": {
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Coronach",
+      "revision": 682849,
+      "lines": [
+        "Maximum Charge Tier: III",
+        "Light Spirals",
+        "Life Shield",
+        "Coronach"
+      ],
+      "tooltips": {
+        "3": "CoronachCoronach: While wearing this item, your melee and ranged weapons gain Critical Hit Effect: Critical hit with this weapon will fascinate an undead opponent. (Will DC: 20 Negates)"
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Coronach&oldid=682849",
+      "category": "Coronach items",
+      "required_trait": "Required Trait\tArtificer Rune Arm Use"
     }
   }
 }
