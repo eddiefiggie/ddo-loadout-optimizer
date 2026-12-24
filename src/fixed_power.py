@@ -4,7 +4,7 @@
 # The item roster retains ranks; optional upgrades and set grants have other owners.
 HOSTS = {
     "Arcane Goggles": (628287, 1, "Goggles", 1, 1),
-    "Archivist's Goggles": (628292, 1, "Goggles", 1, 1),
+    "Archivist's Goggles": (741882, 1, "Goggles", 1, 1),
     "Crystallized Widow's Eye": (629265, 9, "Trinket", 0, 10),
     "Devoted Goggles": (629456, 1, "Goggles", 1, 1),
     "Discarded Ring": (629539, 1, "Ring", 0, 1),

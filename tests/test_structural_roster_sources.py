@@ -3880,6 +3880,8 @@ def test_rune_arm_weapon_effects_and_enemy_debuff_scope():
     from src import wiki_armor_effects as effects
     records = effects.armor_effect_hosts()
     owners = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    from src.wiki_literal_grants import resolve_raw
+    owners["Toven's Hammer"] = resolve_raw(owners["Toven's Hammer"], HM.load()["records"])
     assert owners["Toven's Hammer"]["affixes"] == [dict(name="Missing Parts", type="Bool", value=1)]
     for name, label, unsupported in (
         ("Tira's Splendor", "Embodiment of Law", "Lawful wearer loses a level."),
@@ -9144,6 +9146,17 @@ def test_exact_bewildering_smoke():
         (5651, "Malchor's Undersun Goggles", 633394, [{'name': 'Undersun', 'type': 'Bool', 'value': 1}]),
         (6095, 'Omniscience', 633814, [{'name': 'Resistance +2 (Reflex)', 'type': 'Bool', 'value': 1}]),
         (7612, 'The Cleaving Claw', 678377, [{'name': 'Murderous Edge', 'type': 'Bool', 'value': 1}]),
+        (7396, 'Sun Blade', 695256, [{'name': '+2 vs Evil', 'type': 'Bool', 'value': 1}]),
+        (7538, 'Tainted Helm of Mystery', 635245, [{'name': 'A Mysterious Effect', 'type': 'Bool', 'value': 1}]),
+        (7975, 'Treason', 677097, [{'name': 'Treason', 'type': 'Bool', 'value': 1}]),
+        (7945, "Toven's Hammer", 695815, [{'name': 'Missing Parts', 'type': 'Bool', 'value': 1}]),
+        (7195, 'Spear of the Mournlands', 690183, [{'name': "If your character's deity is the Lord of Blades", 'type': 'Bool', 'value': 1}]),
+        (1676, 'Dull Dagger', 713099, [{'name': 'If equipped on a character with Follower of the Blood of Vol', 'type': 'Bool', 'value': 1}]),
+        (6515, 'Ring of Lies', 722364, [{'name': 'Increases spellcasting, melee, and ranged threat by 15%✔', 'type': 'Bool', 'value': 1}]),
+        (1131, 'Cranium Cracker', 723978, [{'name': 'Lesser Elemental Bane', 'type': 'Bool', 'value': 1}, {'name': 'Hardened Spikes', 'type': 'Bool', 'value': 1}]),
+        (1914, 'Epic Cranium Cracker', 723977, [{'name': 'Greater Elemental Bane', 'type': 'Bool', 'value': 1}, {'name': 'Hardened Spikes', 'type': 'Bool', 'value': 1}]),
+        (892, "Chieftain's Spear", 742155, [{'name': 'Bleed', 'type': 'Bool', 'value': 1}, {'name': 'Puncturing', 'type': 'Bool', 'value': 1}]),
+        (179, "Archivist's Goggles", 741882, [{'name': 'Concentration', 'type': 'Competence', 'value': '3'}, {'name': 'Power', 'type': 'Enhancement', 'value': '1'}]),
         (2481, 'Faedark Faerielights', 686467, [{'name': 'Illusory Death', 'value': '3'}, {'name': 'Wizardry', 'type': 'Quality', 'value': '67'}]),
         (5276, "Legendary Tailara's Wraps", 683276, [{'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}]),
         (5173, 'Legendary Spectre Deflector (level 32)', 722690, [{'name': 'Protection from Evil', 'type': 'Deflection', 'value': '6'}]),
@@ -9161,6 +9174,142 @@ def test_exact_bewildering_smoke():
                 bad["occurrences"][i][field] = "changed"
                 with TestCase().assertRaises(ValueError):
                     source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+def test_exact_tainted_helm_and_treason_markers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, fields in [
+        (7538, "Tainted Helm of Mystery", ("printed_choice_heading", "printed_choices")),
+        (7975, "Treason", ("printed_upgrade_choices",)),
+    ]:
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [
+            dict(name=("A Mysterious Effect" if idx == 7538 else name), type="Bool", value=1)]
+        for field in fields:
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_toven_and_spear_conditional_markers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for idx, name, label, fields in [
+        (7945, "Toven's Hammer", "Missing Parts",
+         ("printed_required_trait", "printed_upgrade", "printed_imbue", "printed_crafting")),
+        (7195, "Spear of the Mournlands", "If your character's deity is the Lord of Blades",
+         ("printed_condition", "printed_nested_grant")),
+        (1676, "Dull Dagger", "If equipped on a character with Follower of the Blood of Vol",
+         ("printed_condition", "printed_nested_grant", "printed_upgrade")),
+    ]:
+        item, meta = raw[idx], metadata[name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert item["affixes"] == []
+        assert source.restore(item, meta)["affixes"] == [dict(name=label, type="Bool", value=1)]
+        for field in fields:
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_exact_spear_and_archivist_current_revision():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, prior, fields in (
+        (892, "Chieftain's Spear", 742155, 628963, ("printed_damage", "printed_maiming", "printed_weapon_type", "current_affix_carrier")),
+        (179, "Archivist's Goggles", 741882, 628292, ("printed_ml", "printed_set", "printed_slot", "level_category_row")),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        for i in range(2):
+            for field in fields + ("prior_metadata_revision", "prior_typed_affix_receipt", "printed_location"):
+                bad = deepcopy(proof)
+                bad["occurrences"][i][field] = "changed"
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta,revid=prior))
+
+
+def test_exact_cranium_family_current_revision():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, oldrev, bane in (
+        (1131, "Cranium Cracker", 723978, 722365, "Lesser Elemental Bane"),
+        (1914, "Epic Cranium Cracker", 723977, 722371, "Greater Elemental Bane"),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev
+        assert source.restore(item, meta)["affixes"] == [dict(name=bane,type="Bool",value=1),dict(name="Hardened Spikes",type="Bool",value=1)]
+        resolved = list(HM.resolve_quest_sources(HM.resolve_structure([item])))[0]
+        assert resolved["quests"] == ["ToEE: Fire Node"] and resolved["crafting"] == ["Purple Augment Slot"]
+        for i in range(2):
+            for field in ("prior_metadata_revision", "printed_weapon_type", "printed_damage", "printed_location", "printed_destruction", "prior_category_enhancement_receipt", "prior_typed_affix_receipt", "current_affix_carrier"):
+                bad = deepcopy(proof)
+                bad["occurrences"][i][field] = "changed"
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=oldrev))
+
+
+def test_exact_chocolate_choices_current_revision():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    name = 'Enchanted Chocolates by Fabiano & Zelda'
+    item, meta = raw[1785], HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert meta["revid"] == proof["revision"] == 742413
+    assert item["affixes"] == [{'name': 'Glacial Mint Bon Bon (Cone of Cold, CL', 'value': '10'}]
+    assert source.restore(item, meta)["affixes"] == [{'name': "Dark Chocolate 'Magma' Truffle (Lasting Haste, 3 minutes)", 'type': 'Bool', 'value': 1}, {'name': 'Nut-hull Toffee Surprise (Lasting Stoneskin, CL 10, 10 minutes)', 'type': 'Bool', 'value': 1}, {'name': "Choco-Bacon-Berry Dream Bar (Lasting Bear's Endurance and Lasting Bear's Stamina, 1 hour)", 'type': 'Bool', 'value': 1}, {'name': 'Glacial Mint Bon Bon (Cone of Cold, CL', 'value': '10'}]
+    resolved = list(HM.resolve_quest_sources(HM.resolve_structure([item])))
+    assert resolved == [dict(name=name, ml=1, slot="Trinket", type="Trinket items",
+                            url="/page/Item:Enchanted_Chocolates_by_Fabiano_%26_Zelda",
+                            quests=["DDO Store"], affixes=source.restore(item, meta)["affixes"])]
+    for i in range(3):
+        for field in ("printed_charge_context", "printed_tips", "prior_metadata_revision", "printed_ml", "level_category_row", "printed_location", "position", "raw", "tooltip"):
+            bad = deepcopy(proof)
+            bad["occurrences"][i][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    with TestCase().assertRaises(ValueError):
+        source.restore(item, dict(meta, revid=629788))
+
+
+def test_exact_ring_of_lies_hidden_marker():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    name = "Ring of Lies"
+    item, meta = raw[6515], HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [dict(name="Increases spellcasting, melee, and ranged threat by 15%✔", type="Bool", value=1)]
+    for field in ("printed_verification", "printed_upgrade_choices"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = "changed"
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
 
 def test_exact_enhanced_bloodrage_chains_goggles():
     from copy import deepcopy
