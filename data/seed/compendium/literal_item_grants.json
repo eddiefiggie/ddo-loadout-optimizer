@@ -12418,6 +12418,555 @@
           "printed_recharge_per_day": null
         }
       ]
+    },
+    "Royal Guard Mask": {
+      "ml": 11,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Royal_Guard_Mask",
+      "revision": 730996,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_royal_lorikk",
+          "printed": "Teleport — 1 Charges (Recharged/Day:1)",
+          "tooltip": "TeleportTeleportCaster level: 9Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "printed_ml": "11",
+          "printed_item_type": "Clothing / Helm",
+          "printed_slot": "Head",
+          "printed_binding": "Unbound",
+          "printed_location": "Bring Me the Head of Ghola-Fan!, treasure room end chest",
+          "printed_description": "These masks were given to Ghola-Fan's most trusted guards. With a simple command word, they would be able to join him at a moment's notice in the event of trouble.",
+          "printed_tips": "Note that this teleportation item can suffer failure, similar to the spell (approximately 3%). Having some form of Feather Fall ready (item, spell, potion, something) is recommended as an emergency option, to avoid a long, hard fall.",
+          "printed_upgrade": [
+            "Catalyst Crafting to",
+            "Drow Captain's Mask",
+            "Legendary Drow Captain's Mask"
+          ],
+          "rank_categories": [
+            "Minimum level 11 items",
+            "Unbound",
+            "Cloth items",
+            "Bring Me the Head of Ghola-Fan! loot",
+            "Teleport clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Helmet Enchantment items",
+            "Head items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Royal_Guard_Mask&oldid=730996",
+          "prior_metadata_revision": 693826,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 693826
+          },
+          "category": "Teleport clicky items",
+          "caster_level": 9,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        }
+      ]
+    },
+    "Lorikk's Champion": {
+      "ml": 14,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "url": "/page/Item:Lorikk%27s_Champion",
+      "revision": 740884,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_royal_lorikk",
+          "printed": "Panacea — 2 Charges (Recharged/Day:2)",
+          "tooltip": "PanaceaPanaceaCaster level: 9Charges: 2 (2/day) — 2 Charges (Recharged/Day:2)",
+          "printed_ml": "14",
+          "printed_shield_type": "Large Shield",
+          "printed_shield_bonus": "+10",
+          "printed_armor_check_penalty": "-1",
+          "printed_arcane_spell_failure": "15%",
+          "printed_damage": "[1d8] + 5 Bludgeon, Magic",
+          "printed_critical": "20 / x2",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "Hound of Xoriat, Warded chest (All difficulties)",
+          "printed_description": "This relic of the Silver Flame was supposedly once worn by the powerful cleric Lorikk. Lorikk and his brother Levik disappeared many years ago while investigating tales of an ancient creature residing beneath Stormreach.",
+          "printed_tips": [
+            "Bug: Although this shield is made of Mithral , players do not benefit from the normal qualities of this material.",
+            "\"Mithral\" enchantment is missing.",
+            "Players still suffer -15% Arcane spell failure",
+            "-1 Armor check penalty"
+          ],
+          "rank_categories": [
+            "Minimum level 14 large shields",
+            "Binds to character",
+            "Binds on acquire",
+            "Mithral items",
+            "Hound of Xoriat loot",
+            "Panacea clicky items",
+            "Eternal Faith items",
+            "Nonstandard Spell Power items",
+            "Lorikk's Champion set items",
+            "Generic Reaper Bonus items",
+            "Reaper Shield Enchantment items",
+            "Game bugs",
+            "Named shields",
+            "Large shields"
+          ],
+          "printed_adjacent_tooltips": [
+            "+5 Enhancement Bonus+5 Enhancement Bonus: +5 enhancement bonus to Armor Class.",
+            "Eternal FaithEternal Faith: An item with this quality assists only wearers who have the ability to turn undead. Eternal Faith increase the owner's effective level for the turning check by +2, his maximum Hit Dice turned by +2, and his total Hit Dice turned by +4.",
+            "Lorikk's ChampionLorikk's Champion: With 2 items equipped - Provides a +72 Equipment bonus to healing spell power. With 3 items equipped - Provides a +78 Equipment bonus to healing spell power."
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Shield EnchantmentReaper Shield Enchantment: +25% Reaper Bonus to Fortification and +3 PRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Lorikk%27s_Champion&oldid=740884",
+          "prior_metadata_revision": 633290,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Armor)",
+                "Enhancement",
+                5
+              ]
+            ],
+            "revid": 633290
+          },
+          "category": "Panacea clicky items",
+          "caster_level": 9,
+          "charges": 2,
+          "uses_per_day": 2,
+          "printed_recharge_per_day": 2,
+          "prior_category_enhancement_receipt": {
+            "item": "Lorikk's Champion",
+            "path": "/page/Item:Lorikk%27s_Champion",
+            "category": "Large shields",
+            "category_revision": "326875",
+            "item_revision": "633290",
+            "ml": "14",
+            "line": "+5 Enhancement Bonus"
+          },
+          "prior_affix_carrier": "partial:category:0:0:9e99c65caeba0eab8465753c11df8712b4b687abff0318c80652eb3bc8cc1426",
+          "current_affix_carrier": "partial:category:0:0:8cca2ebffe9e9be135ffe8da83f6ee429b8b6740d655c393fe6107f0b684a557"
+        }
+      ]
+    },
+    "Ring of Rage": {
+      "ml": 1,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_Rage",
+      "revision": 731223,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Rage — 1 Charges (Recharged/Day:1)",
+          "tooltip": "RageRageCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_binding": "Unbound",
+          "printed_location": "Retrieve the Stolen Goods, Churnak's chest",
+          "printed_description": "Arcane sparks appear deep in the ruby gem of this ring.",
+          "printed_tips": "This item cannot be fed to sentient jewels.\nComes as a Veteran Status II starter item on a Barbarian and is Bound to Character on Acquire.",
+          "rank_categories": [
+            "No minimum level items",
+            "Unbound",
+            "Gold items",
+            "Retrieve the Stolen Goods loot",
+            "Rage clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Ring Enchantment items",
+            "Non-sentient food items",
+            "Binds to character",
+            "Binds on acquire",
+            "Finger items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Rage&oldid=731223",
+          "prior_metadata_revision": 634254,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634254
+          },
+          "category": "Rage clicky items",
+          "caster_level": 5,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        }
+      ]
+    },
+    "Protective Gloves": {
+      "ml": 1,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Protective_Gloves",
+      "revision": 741868,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Shield — 1 Charges (Recharged/Day:1)",
+          "tooltip": "ShieldShieldCaster level: 1Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Clothing / Gloves",
+          "printed_slot": "Hand",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "Necromancer's Doom, Chest behind locked door",
+          "printed_description": "These gloves will cast a protective shield when their magic is called upon.",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels.",
+            "Not to be confused with Protector's Gloves."
+          ],
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Leather items",
+            "Necromancer's Doom loot",
+            "Shield clicky items",
+            "Non-sentient food items",
+            "Hand items"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Protective_Gloves&oldid=741868",
+          "prior_metadata_revision": 634055,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634055
+          },
+          "category": "Shield clicky items",
+          "caster_level": 1,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        }
+      ]
+    },
+    "Alchemical Apprentice's Robe": {
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Alchemical_Apprentice%27s_Robe",
+      "revision": 741887,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_robe_aid",
+          "printed": "Mage Armor — 1 Charges",
+          "tooltip": "Mage ArmorMage ArmorCaster level: 1Charges: 1 (1/day) — 1 Charges",
+          "printed_ml": "None",
+          "ml_category": "No minimum level armor",
+          "printed_armor_type": "Clothing",
+          "printed_armor_bonus": "+0",
+          "printed_race_exclusion": "Warforged",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "The Grotto, Sahuagin High Priestess's chest, Non-Warforged Alchemists",
+          "printed_description": "This slightly tattered cloth robe is said to provide assistance to those learning Alchemy.",
+          "printed_notes": "All new non-Veteran, non-Warforged Alchemists get this automatically upon completing (or electing to skip) The Grotto.",
+          "printed_tips": "This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "Binds to character",
+            "Binds on acquire",
+            "Cloth items",
+            "Concentration +1 items",
+            "Mage Armor clicky items",
+            "Non-sentient food items",
+            "Starter items",
+            "The Grotto loot",
+            "No minimum level armor",
+            "Items",
+            "Cloth armor",
+            "Update 45 named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "Concentration +1Concentration +1: Passive: +1 Competence bonus to the Concentration skill.",
+            "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels."
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Alchemical_Apprentice%27s_Robe&oldid=741887",
+          "prior_metadata_revision": 708618,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Concentration",
+                "Competence",
+                1
+              ]
+            ],
+            "revid": 708618
+          },
+          "category": "Mage Armor clicky items",
+          "caster_level": 1,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": null,
+          "prior_armor_receipt": {
+            "name": "Alchemical Apprentice's Robe",
+            "url": "/page/Item:Alchemical_Apprentice%27s_Robe",
+            "ml": 1,
+            "printed_minimum_level": "None",
+            "revision": 708618,
+            "slot": "Armor",
+            "type": "Cloth armor",
+            "wiki_type": "Clothing",
+            "body_infobox": {
+              "armor_bonus": 0,
+              "race_absolutely_excluded": "Warforged"
+            },
+            "prefix": [
+              "Concentration +1",
+              "Mage Armor",
+              "Starter"
+            ],
+            "positions": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "tooltips": {
+              "Concentration +1": "+1 Competence to Concentration.",
+              "Mage Armor": "Caster level 1, one charge, one recharge per day.",
+              "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
+            }
+          },
+          "current_armor_receipt": {
+            "name": "Alchemical Apprentice's Robe",
+            "url": "/page/Item:Alchemical_Apprentice%27s_Robe",
+            "ml": 1,
+            "printed_minimum_level": "None",
+            "revision": 741887,
+            "slot": "Armor",
+            "type": "Cloth armor",
+            "wiki_type": "Clothing",
+            "body_infobox": {
+              "armor_bonus": 0,
+              "race_absolutely_excluded": "Warforged"
+            },
+            "prefix": [
+              "Concentration +1",
+              "Mage Armor",
+              "Starter"
+            ],
+            "positions": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "tooltips": {
+              "Concentration +1": "+1 Competence to Concentration.",
+              "Mage Armor": "Mage ArmorMage ArmorCaster level: 1Charges: 1 (1/day) — 1 Charges",
+              "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
+            }
+          },
+          "prior_armor_source": "05fcf5ff72fcfd70cf622f14ec02204c640748447249b5a7bdb8b71fda09fa24",
+          "current_armor_source": "f983457d7512e1a8469365b6b703d708f3c6cfb525bd51d44c9d28040531c7cc",
+          "affix_carrier_source": "partial:item:armor"
+        }
+      ]
+    },
+    "Bracers of Assistance": {
+      "ml": 1,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Bracers_of_Assistance",
+      "revision": 741877,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_robe_aid",
+          "printed": "Aid — 1 Charges",
+          "tooltip": "AidAidCaster level: 3Charges: 1 (1/day) — 1 Charges",
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Jewelry / Bracers",
+          "printed_slot": "Wrist",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "The Cannith Crystal, End reward",
+          "printed_description": "This pair of simple leather bracers glow faintly of magic.",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels.",
+            "These are Caster Level 3, so always add 11 temporary hit points. These can be used to revive an unconscious party member."
+          ],
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Leather items",
+            "The Cannith Crystal reward items",
+            "Aid clicky items",
+            "Non-sentient food items",
+            "Wrist items"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Bracers_of_Assistance&oldid=741877",
+          "prior_metadata_revision": 628715,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 628715
+          },
+          "category": "Aid clicky items",
+          "caster_level": 3,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": null
+        }
+      ]
+    },
+    "Ring of Dragon's Breath": {
+      "ml": 1,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_Dragon%27s_Breath",
+      "revision": 731221,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Burning Hands — 3 Charges (Recharged/Day:3)",
+          "tooltip": "Burning HandsBurning HandsCaster level: 1Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)",
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_race_required": "None",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "The Seal of Shan-To-Kor, End reward",
+          "printed_description": "A Kobold Slave in the Caverns of Shaagh claimed this ring was given to him by a mighty red dragon.",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels.",
+            "This item also exists as part of Veteran II Starter equipments."
+          ],
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to account",
+            "Binds on acquire",
+            "Gold items",
+            "The Seal of Shan-To-Kor reward items",
+            "Burning Hands clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Ring Enchantment items",
+            "Non-sentient food items",
+            "Finger items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Dragon%27s_Breath&oldid=731221",
+          "prior_metadata_revision": 634234,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634234
+          },
+          "category": "Burning Hands clicky items",
+          "caster_level": 1,
+          "charges": 3,
+          "uses_per_day": 3,
+          "printed_recharge_per_day": 3
+        }
+      ]
+    },
+    "Ring of Time": {
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_Time",
+      "revision": 731226,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Slow — 1 Charges (Recharged/Day:1)",
+          "tooltip": "SlowSlowCaster level: 5Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "printed_ml": "5",
+          "ml_category": "Minimum level 5 items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_race_required": "None",
+          "printed_binding": "Unbound",
+          "printed_location": "Walk the Butcher's Path, Warlock Cyressy's chest",
+          "printed_description": "A golden ring inscribed with an hourglass.",
+          "printed_tips": null,
+          "rank_categories": [
+            "Minimum level 5 items",
+            "Unbound",
+            "Gold items",
+            "Walk the Butcher's Path loot",
+            "Slow clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Ring Enchantment items",
+            "Finger items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Time&oldid=731226",
+          "prior_metadata_revision": 634269,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634269
+          },
+          "category": "Slow clicky items",
+          "caster_level": 5,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        }
+      ]
     }
   }
 }

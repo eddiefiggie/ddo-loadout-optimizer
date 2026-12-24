@@ -5082,7 +5082,7 @@
       "url": "/page/Item:Alchemical_Apprentice%27s_Robe",
       "ml": 1,
       "printed_minimum_level": "None",
-      "revision": 708618,
+      "revision": 741887,
       "slot": "Armor",
       "type": "Cloth armor",
       "wiki_type": "Clothing",
@@ -5107,7 +5107,7 @@
       ],
       "tooltips": {
         "Concentration +1": "+1 Competence to Concentration.",
-        "Mage Armor": "Caster level 1, one charge, one recharge per day.",
+        "Mage Armor": "Mage ArmorMage ArmorCaster level: 1Charges: 1 (1/day) — 1 Charges",
         "Starter": "Cannot trade, sell, craft, or feed to sentient jewels."
       }
     },

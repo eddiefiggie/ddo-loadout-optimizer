@@ -3782,7 +3782,7 @@ def test_elfcrafted_and_yeenoghu_keep_unverified_effects_in_residual():
         effects.restore(owners[name], dict(row, prefix=["Blood Rage", *row["prefix"][1:]]), HM.load()["records"][name])
 
 
-def test_starter_robe_receipts_preserve_literal_level_and_charged_spell_residual():
+def test_starter_robe_receipts_preserve_literal_level_and_charged_spell():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
     rows = effects.armor_effect_hosts()
@@ -3797,15 +3797,17 @@ def test_starter_robe_receipts_preserve_literal_level_and_charged_spell_residual
             assert owners[name]["affixes"] == []
         else:
             assert row["positions"] == [[position, position], [2, 2]]
-            assert owners[name]["affixes"] == [clicky]
+            assert owners[name]["affixes"] == []
         metadata = HM.load()["records"][name]
-        grants = effects.restore(owners[name], row, metadata)
+        from src import wiki_literal_grants as source
+        restored = source.resolve_raw(owners[name], {name: metadata})
+        grants = effects.restore(restored, row, metadata)
         assert grants[1-position] == clicky
         assert grants[position] == dict(name="Concentration", type="Competence", value="1")
         assert grants[2] == dict(name="Starter", type="Bool", value=1)
         for changed in (dict(row, printed_minimum_level="1"), dict(row, positions=[[1-position, position], [2, 2]])):
             with TestCase().assertRaises(ValueError):
-                effects.restore(owners[name], changed, metadata)
+                effects.restore(restored, changed, metadata)
 
 
 def test_weapon_menu_choices_stay_nested_and_wild_magic_stays_unverified():
@@ -8396,7 +8398,7 @@ def test_expeditious_boots_and_onyx_exact_independent_activation():
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
 
 
-def test_scepter_cone_of_cold_exact_and_mask_revision_hold():
+def test_scepter_cone_of_cold_exact_and_mask_revision_reconciled():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -8413,8 +8415,9 @@ def test_scepter_cone_of_cold_exact_and_mask_revision_hold():
         with TestCase().assertRaisesRegex(ValueError, "changed exact Scepter Cone of Cold activation"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
     mask = raw[6667]
-    assert mask["name"] == "Royal Guard Mask" and metadata[mask["name"]]["revid"] == 693826
-    assert mask["affixes"] == [dict(name="Teleport clicky", type="Bool", value=1)]
+    assert mask["name"] == "Royal Guard Mask" and metadata[mask["name"]]["revid"] == 730996
+    assert mask["affixes"] == []
+    assert source.restore(mask, metadata[mask["name"]])["affixes"] == [dict(name="Teleport clicky", type="Bool", value=1)]
 
 
 def test_jade_and_sapphire_twelve_exact_distinct_healing_activations():
@@ -8442,7 +8445,7 @@ def test_jade_and_sapphire_twelve_exact_distinct_healing_activations():
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
 
 
-def test_barbarian_spirit_exact_rage_and_ring_revision_hold():
+def test_barbarian_spirit_exact_rage_and_ring_revision_reconciled():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -8458,11 +8461,12 @@ def test_barbarian_spirit_exact_rage_and_ring_revision_hold():
         with TestCase().assertRaisesRegex(ValueError, "changed exact Barbarian's Spirit Rage activation"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
     ring = raw[6530]
-    assert ring["name"] == "Ring of Rage" and metadata[ring["name"]]["revid"] == 634254
-    assert ring["affixes"] == [dict(name="Rage clicky", type="Bool", value=1)]
+    assert ring["name"] == "Ring of Rage" and metadata[ring["name"]]["revid"] == 731223
+    assert ring["affixes"] == []
+    assert source.restore(ring, metadata[ring["name"]])["affixes"] == [dict(name="Rage clicky", type="Bool", value=1)]
 
 
-def test_mystic_belt_exact_shield_and_protective_gloves_revision_hold():
+def test_mystic_belt_exact_shield_and_protective_gloves_revision_reconciled():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -8478,8 +8482,9 @@ def test_mystic_belt_exact_shield_and_protective_gloves_revision_hold():
         with TestCase().assertRaisesRegex(ValueError, "changed exact Mystic Belt Shield activation"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
     gloves = raw[6351]
-    assert gloves["name"] == "Protective Gloves" and metadata[gloves["name"]]["revid"] == 634055
-    assert gloves["affixes"] == [dict(name="Shield clicky", type="Bool", value=1)]
+    assert gloves["name"] == "Protective Gloves" and metadata[gloves["name"]]["revid"] == 741868
+    assert gloves["affixes"] == []
+    assert source.restore(gloves, metadata[gloves["name"]])["affixes"] == [dict(name="Shield clicky", type="Bool", value=1)]
 
 
 def test_exact_searing_light_activation_variants():
@@ -9675,6 +9680,93 @@ def test_exact_battleworn_shield_and_angers_step_current_revisions():
                       "printed_adjacent_tooltips", "rank_categories", "prior_typed_affix_receipt",
                       "current_affix_carrier", "caster_level", "charges", "uses_per_day",
                       "printed_recharge_per_day", "printed_shield_bonus"):
+            if field not in proof["occurrences"][0]:
+                continue
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=prior))
+
+
+def test_royal_guard_mask_and_lorikk_current_exact_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, prior, label, pos, charges in (
+        (6667, "Royal Guard Mask", 730996, 693826, "Teleport clicky", 0, 1),
+        (5543, "Lorikk's Champion", 740884, 633290, "Panacea clicky", 1, 2),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["position"] == pos
+        assert proof["occurrences"][0]["charges"] == charges
+        assert source.restore(item, meta)["affixes"] == [dict(name=label, type="Bool", value=1)]
+        for field in ("tooltip", "position", "raw", "printed_location", "printed_tips", "printed_adjacent_tooltips",
+                      "rank_categories", "printed_conditional_reaper", "prior_typed_affix_receipt",
+                      "current_affix_carrier", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
+            if field not in proof["occurrences"][0]:
+                continue
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=prior))
+
+
+def test_ring_of_rage_and_protective_gloves_current_exact_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, prior, label, cl in (
+        (6530, "Ring of Rage", 731223, 634254, "Rage clicky", 5),
+        (6351, "Protective Gloves", 741868, 634055, "Shield clicky", 1),
+        (6510, "Ring of Dragon's Breath", 731221, 634234, "Burning Hands clicky", 1),
+        (6544, "Ring of Time", 731226, 634269, "Slow clicky", 5),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["caster_level"] == cl
+        assert proof["occurrences"][0]["printed_ml"] == ("5" if idx == 6544 else "None")
+        assert source.restore(item, meta)["affixes"] == [dict(name=label, type="Bool", value=1)]
+        for field in ("tooltip", "position", "raw", "printed_location", "printed_tips", "rank_categories",
+                      "printed_conditional_reaper", "prior_typed_affix_receipt", "caster_level", "charges",
+                      "uses_per_day", "printed_recharge_per_day", "printed_ml"):
+            if field not in proof["occurrences"][0]:
+                continue
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta, revid=prior))
+
+
+def test_alchemical_apprentice_robe_and_bracers_current_exact_activations():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, prior, label, cl, pos in (
+        (74, "Alchemical Apprentice's Robe", 741887, 708618, "Mage Armor clicky", 1, 1),
+        (585, "Bracers of Assistance", 741877, 628715, "Aid clicky", 3, 0),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        assert proof["revision"] == meta["revid"] == rev and item["affixes"] == []
+        assert proof["occurrences"][0]["caster_level"] == cl
+        assert proof["occurrences"][0]["position"] == pos
+        assert proof["occurrences"][0]["printed_recharge_per_day"] is None
+        assert source.restore(item, meta)["affixes"] == [dict(name=label, type="Bool", value=1)]
+        for field in ("tooltip", "position", "raw", "printed_location", "printed_tips", "rank_categories",
+                      "printed_adjacent_tooltips", "current_armor_source", "prior_typed_affix_receipt",
+                      "caster_level", "charges", "uses_per_day", "printed_recharge_per_day", "printed_ml"):
             if field not in proof["occurrences"][0]:
                 continue
             bad = deepcopy(proof)
