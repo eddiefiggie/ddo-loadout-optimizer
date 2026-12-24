@@ -13567,20 +13567,15 @@
         "affix_carrier_source": "numeric:056350ec00e5cd735754a1e30791f0933de3ad8d501ed54f00c2221eb27020d8"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Heighten clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Deific Diadem",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f",
         "fixed_raid_source": "02e7727f296ca017d1a18b45979fe6b22ea833043ab5cc0b24a7cc6539705c58",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:activated:3e5cef8a9e9d7c460bcb871e3104b75bd3844895a7b1b59ab4625fc41b473697"
+        "affix_carrier_source": "partial:item:activated:3e5cef8a9e9d7c460bcb871e3104b75bd3844895a7b1b59ab4625fc41b473697",
+        "literal_wiki_source": "785097c4499ae8337e5716527046e6bfb244c51ef4d14581b591782bb4aca866"
     },
     {
         "affixes": [],
@@ -19679,11 +19674,6 @@
     {
         "affixes": [
             {
-                "name": "Lesser Heighten clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deific Focus",
                 "type": "Sacred",
                 "value": "2"
@@ -19695,7 +19685,8 @@
         "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b",
         "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:item:activated:8d4975524bf8565a66329fef31c5c0019f3c368e8983c7a87537ade94f87377d"
+        "affix_carrier_source": "partial:item:activated:8d4975524bf8565a66329fef31c5c0019f3c368e8983c7a87537ade94f87377d",
+        "literal_wiki_source": "cd9a91aca90e5c8d0df997ac28a106e7cad6eb89f547bd6109d15281289dba4a"
     },
     {
         "affixes": [],
@@ -19970,19 +19961,13 @@
         "affix_carrier_source": "numeric:52cebdaa81f40d9dd3e489ac8dcd4bc15fb3f3f57bf89dadbca5cee94b676dfc"
     },
     {
-        "affixes": [
-            {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Dusk Heart",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:activated:7e1d7c3c4a5059d45cd9c6d4fd322b87fc60230bda1f01049ef64621aa8377d5",
-        "literal_wiki_source": "9f928092ad214d374c1bee1bd3e600478cdf8f8639ee4c0da827754a25ee89b3"
+        "literal_wiki_source": "74947ea57cba836778f29a46765e3b09f64b5b4551cb18b1ac3003b072e728e7"
     },
     {
         "affixes": [],
@@ -46320,18 +46305,13 @@
         "affix_carrier_source": "numeric:52f8aec3916cacaf96d8e3d2332ea435bb2e7924e5904b022b16068dd99cd662"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Spark clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ironweave Robe",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:795cf0eda9f8fa955d8c3dea310e4f7a27949237f3e7d1168bc4a2478966b235"
+        "affix_carrier_source": "partial:item:activated:795cf0eda9f8fa955d8c3dea310e4f7a27949237f3e7d1168bc4a2478966b235",
+        "literal_wiki_source": "cae0a78d58bf9dc9eebbce25b8d949855eec7731f43d8f69ff28bec11c7c4fbc"
     },
     {
         "affixes": [],
@@ -47787,20 +47767,15 @@
         "affix_carrier_source": "numeric:53bb47fbcb693ac2fc24e1f56b025ecadc32ee77c3b5bf3b0c20e442fa153b56"
     },
     {
-        "affixes": [
-            {
-                "name": "Camouflage clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Marshreed Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:42546063265bde4343ee7281211cc1f47f284244efd3aa7ee23ba6084450e0ea"
+        "affix_carrier_source": "partial:item:activated:42546063265bde4343ee7281211cc1f47f284244efd3aa7ee23ba6084450e0ea",
+        "literal_wiki_source": "4d673de2bb63b8af5e22f4e01921cbfd1d5cb70a179fecaae9435804ab617393"
     },
     {
         "affixes": [],
@@ -47811,18 +47786,13 @@
         "affix_carrier_source": "numeric:d1b3287f9a251a06731b13ef7576bbfd0e2a28502d2f7061abcbaa1a0a36b15a"
     },
     {
-        "affixes": [
-            {
-                "name": "Crushing Despair clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Mask of Tragedy",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9e0eb08a2fb4747954d8caa4e10b41ead17e659a234e1f1ba3148030f52a140a",
-        "affix_carrier_source": "partial:item:activated:84f2316fb5804ac3089d0ecb5bfd35429b31eae03be3dfaf41459f421c76a18c"
+        "affix_carrier_source": "partial:item:activated:84f2316fb5804ac3089d0ecb5bfd35429b31eae03be3dfaf41459f421c76a18c",
+        "literal_wiki_source": "db22b132e5de64eb625f025e65782a389272082ed4f465ca75c4add7095c6e38"
     },
     {
         "affixes": [],
@@ -50261,18 +50231,13 @@
         "affix_carrier_source": "numeric:e088e0d263f5cbac02a7b60189dc792b5a297b600edaad333b63e8552cb0de09"
     },
     {
-        "affixes": [
-            {
-                "name": "Meteor Swarm clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ruby Encrusted Gauntlets",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:304dfa0df2db5f83d73539bc371be629ffc88c39db6e0b5c8040a6c7c386ae92",
-        "affix_carrier_source": "partial:item:activated:63a26ac5259496fb9951c66927ec27d3edc19b4f174343a438bb8471610e76cb"
+        "affix_carrier_source": "partial:item:activated:63a26ac5259496fb9951c66927ec27d3edc19b4f174343a438bb8471610e76cb",
+        "literal_wiki_source": "6d733c15ee5fdc1a377559c28af56f6dac1395999ad32f6fe8670141f3c61fd6"
     },
     {
         "affixes": [],
@@ -57713,20 +57678,15 @@
         "armor_effect_source": "2b3301917363f18a06ed52266b8a7ee8bcb4a58c1ac8209b168f3e14fd591e5a"
     },
     {
-        "affixes": [
-            {
-                "name": "Camouflage clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Marshreed Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:e367e45b10e8b9e0b81abd000416ccaa21af40fbe46c706c9769af73add3416c"
+        "affix_carrier_source": "partial:item:activated:e367e45b10e8b9e0b81abd000416ccaa21af40fbe46c706c9769af73add3416c",
+        "literal_wiki_source": "62b852f780ffd2d4eed8a643e2eff8985a273bef7ff5d743588bf646b04f5392"
     },
     {
         "affixes": [],
@@ -57754,19 +57714,14 @@
         "affix_carrier_source": "numeric:a60a159ed0b5b2abb54c2cac47dcccaf163d9f7c930ecbbed4587cc48c75def4"
     },
     {
-        "affixes": [
-            {
-                "name": "Crushing Despair clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Mask of Tragedy",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2302445a7f6a7b592e88f8ddff674ecda8c71c7d8a232551bcd7e1af01ca1b83",
-        "affix_carrier_source": "partial:item:activated:1989f681efb1abdbe0c698ee405533278e8a8366ff209791c328260b571132b9"
+        "affix_carrier_source": "partial:item:activated:1989f681efb1abdbe0c698ee405533278e8a8366ff209791c328260b571132b9",
+        "literal_wiki_source": "90687b3930def158d8c5f812904eaa0a5b368a20605d402d61179787249cab88"
     },
     {
         "affixes": [],

@@ -49,6 +49,19 @@ _SHADOW_PHASE_PROOF = dict(category="/page/Category:Shadow_Phase_clicky_items",
                            tooltip="Shadow PhaseShadow PhaseCaster level: 30Charges: 3 (3/day)")
 
 
+# The base Deific Diadem's nested upgrade is not a second base effect.
+_HEIGHTEN_CLICKIES = {"Deific Diadem": (690596, 13, 3),
+                     "Epic Deific Diadem": (690645, 26, 5)}
+
+
+_MARSHREED_CAMOUFLAGE = {"Marshreed Cloak": (633433, 3, 10),
+                        "Legendary Marshreed Cloak": (632597, 30, 30)}
+
+
+_TRAGEDY_CLICKIES = {"Mask of Tragedy": (633437, 4, 3, 7, None),
+                    "Legendary Mask of Tragedy": (632599, 30, 5, 30, 5)}
+
+
 def digest(value):
     return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
                                      separators=(",", ":")).encode("utf-8")).hexdigest()
@@ -213,6 +226,108 @@ def restore(item, meta, receipt=None):
                     or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
                 raise ValueError(f"{name}: changed Shadow Phase activation or source identity")
             grant = dict(name="Shadow Phase clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif o["kind"] == "dusk_ironweave_clicky":
+            exact = {
+                "Epic Dusk Heart": (630010, 20, "Trinket", "Trinket items", "Death Ward, Mass",
+                                    "Death Ward, Mass — 3 Charges", 15),
+                "Legendary Ironweave Robe": (632498, 30, "Armor", "Cloth armor", "Greater Spark",
+                                            "Greater Spark — 3 Charges (Recharged/Day:3)", 1),
+            }.get(name)
+            if not exact:
+                raise ValueError(f"{name}: unknown exact clicky activation owner")
+            revision, ml, slot, kind, spell, label, caster_level = exact
+            expected = dict(category=f"{spell} clicky items",
+                            tooltip_exact_dom_text=f"{spell}{spell}Caster level: {caster_level}Charges: 3 (3/day)")
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or (r, proof["ml"], proof["slot"], proof["type"]) != (revision, ml, slot, kind)
+                    or lines[pos] != label or observed.get("activation") != label
+                    or o.get("clicky_receipt") != expected
+                    or not (item.get("affix_carrier_source") or "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed exact Dusk Heart or Ironweave activation")
+            grant = dict(name=f"{spell} clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif o["kind"] == "tragedy_crushing_despair_clicky":
+            revision, ml, charges, caster_level, recharge = _TRAGEDY_CLICKIES.get(name, (None,) * 5)
+            label = f"Crushing Despair — {charges} Charges"
+            exact_tip = f"Crushing DespairCrushing DespairCaster level: {caster_level}Charges: {charges} ({charges}/day)"
+            expected = dict(category="/page/Category:Crushing_Despair_clicky_items",
+                            charges=charges, uses_per_day=charges, caster_level=caster_level,
+                            tooltip_exact_dom_text=exact_tip)
+            if recharge is not None:
+                label += f" (Recharged/Day:{recharge})"
+                expected["printed_recharge_per_day"] = recharge
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or (r, proof["ml"], proof["slot"], proof["type"]) != (revision, ml, "Helm", "Head items")
+                    or lines[pos] != label or observed.get("activation") != label
+                    or o.get("clicky_receipt") != expected
+                    or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed Crushing Despair activation or exact qualifiers")
+            grant = dict(name="Crushing Despair clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif o["kind"] == "ruby_meteor_swarm_clicky":
+            label = "Meteor Swarm — 5 Charges (Recharged/Day:5)"
+            expected = dict(category="/page/Category:Meteor_Swarm_clicky_items",
+                            charges=5, recharge_per_day=5, caster_level=17,
+                            tooltip_exact_dom_text="Meteor SwarmMeteor SwarmCaster level: 17Charges: 5 (5/day)")
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or (name, r, proof["ml"], proof["slot"], proof["type"]) !=
+                        ("Legendary Ruby Encrusted Gauntlets", 632799, 30, "Gloves", "Hand items")
+                    or lines[pos] != label or observed.get("activation") != label
+                    or o.get("clicky_receipt") != expected
+                    or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed Meteor Swarm activation or exact qualifiers")
+            grant = dict(name="Meteor Swarm clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif o["kind"] == "marshreed_camouflage_clicky":
+            revision, ml, caster_level = _MARSHREED_CAMOUFLAGE.get(name, (None, None, None))
+            label = "Camouflage — 3 Charges (Recharged/Day:3)"
+            tip = f"CamouflageCamouflageCaster level: {caster_level}Charges: 3 (3/day)"
+            expected = dict(category="/page/Category:Camouflage_clicky_items",
+                            charges=3, recharge_per_day=3, caster_level=caster_level,
+                            tooltip_exact_dom_text=tip)
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or (r, proof["ml"], proof["slot"], proof["type"]) != (revision, ml, "Cloak", "Back items")
+                    or lines[pos] != label or observed.get("activation") != label
+                    or o.get("clicky_receipt") != expected
+                    or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed Camouflage activation or exact qualifiers")
+            grant = dict(name="Camouflage clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif o["kind"] == "lesser_heighten_clicky":
+            revision, ml, charges = _HEIGHTEN_CLICKIES.get(name, (None, None, None))
+            label = f"Lesser Heighten — {charges} Charges"
+            exact_tooltip = f"Lesser HeightenLesser HeightenCaster level: 12Charges: {charges} ({charges}/day)"
+            expected = dict(category="/page/Category:Lesser_Heighten_clicky_items",
+                            charges=charges, uses_per_day=charges, caster_level=12,
+                            tooltip_exact_dom_text=exact_tooltip)
+            if (t != "activated_prefix_rows" or (pos, raw) != (0, 0)
+                    or (r, proof["ml"], proof["slot"], proof["type"]) != (revision, ml, "Helm", "Head items")
+                    or lines[pos] != label or observed.get("activation") != label
+                    or o.get("clicky_receipt") != expected
+                    or not item.get("affix_carrier_source", "").startswith("partial:item:activated:")):
+                raise ValueError(f"{name}: changed Lesser Heighten activation or exact qualifiers")
+            grant = dict(name="Lesser Heighten clicky", type="Bool", value=1)
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")
             out.insert(raw, grant)
