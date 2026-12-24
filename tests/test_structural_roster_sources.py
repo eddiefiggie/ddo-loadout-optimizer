@@ -6023,8 +6023,22 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
              if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION, source.DIRECT_FLAGS} for o in proof["occurrences"])}
-    assert len(prior) == 127
-    assert sum(len(r["occurrences"]) for r in prior.values()) == 132
+    # These nine clickies have identity/tooltip-specific guards in their own tests;
+    # literal_grant() deliberately does not infer a generic activation mapping.
+    from collections import Counter
+    specific = Counter(o["kind"] for proof in prior.values() for o in proof["occurrences"]
+                       if o["kind"] in {"dusk_ironweave_clicky", "lesser_heighten_clicky",
+                                        "marshreed_camouflage_clicky", "ruby_meteor_swarm_clicky",
+                                        "tragedy_crushing_despair_clicky"})
+    assert specific == {"dusk_ironweave_clicky": 2, "lesser_heighten_clicky": 2,
+                        "marshreed_camouflage_clicky": 2, "ruby_meteor_swarm_clicky": 1,
+                        "tragedy_crushing_despair_clicky": 2}
+    classic = {name: [o for o in proof["occurrences"] if o["kind"] not in specific]
+               for name, proof in prior.items()}
+    classic = {name: occurrences for name, occurrences in classic.items() if occurrences}
+    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (135, 141)
+    assert len(classic) == 127
+    assert sum(len(occurrences) for occurrences in classic.values()) == 132
     for name, rev, position, raw_position, label, table in (
         ("Epic Dusk Heart", 630010, 1, 1, "Dusk", "activated_prefix_rows"),
         ("Terror", 705514, 1, 0, "Fearsome", "armor_effect_prefixes"),
@@ -6032,14 +6046,15 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     ):
         item, meta, proof = selected[name], metadata[name], prior[name]
         assert proof["revision"] == meta["revid"] == rev
-        assert proof["occurrences"] == [dict(
+        assert classic[name] == [dict(
             table=table, position=position, raw=raw_position, printed=label, kind="presence")]
         expected = dict(name=label, type="Bool", value=1)
         restored = source.restore(item, meta)
         assert restored["affixes"][raw_position] == expected
-        assert restored["affixes"][:raw_position] + restored["affixes"][raw_position+1:] == item["affixes"]
+        indexes = {o["raw"] for o in proof["occurrences"]}
+        assert [grant for i, grant in enumerate(restored["affixes"]) if i not in indexes] == item["affixes"]
         changed = deepcopy(proof)
-        changed["occurrences"][0]["printed"] = label + " changed"
+        next(o for o in changed["occurrences"] if o["raw"] == raw_position)["printed"] = label + " changed"
         with TestCase().assertRaisesRegex(ValueError, "source field"):
             source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
     types = {}
@@ -6049,7 +6064,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
         assert "literal_wiki_source" not in restored
         indices = {o["raw"] for o in proof["occurrences"]}
         assert [a for i, a in enumerate(restored["affixes"]) if i not in indices] == item["affixes"]
-        for o in proof["occurrences"]:
+        for o in classic.get(name, []):
             grant = restored["affixes"][o["raw"]]
             assert grant == source.literal_grant(o["printed"], o["kind"])
             assert restored["affixes"].count(grant) == 1
