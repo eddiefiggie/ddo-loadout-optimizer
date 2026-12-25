@@ -2135,28 +2135,63 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_cove_hat_marker":
+            # The explicit parent marker is not a claim that nested options are
+            # automatically active or that the crafted item remains ML1.
+            exact = {"Admiral's Tricorne": (718657, '4a3dbef86e3bb3da12590f17c92991210f11cc12fb2326a213ce167b06c22b9c'), "Captain's Chapeau": (718660, '79b3ec64f7643b5e90d8c2574ee76435a791073f2353b263a56734644d07dc5c'), "Corsair's Skullcap": (718654, '0bc6bdf3a542a345a857622fcbd561cb645703a40e622e03c4c5d28c2f33479b'), "Dread Admiral's Tricorne": (718656, 'c9f5b8cd3aa0976263b67c0dba2e1c3446496c294f0969126235e9da56d305d2'), "Freebooter's Bandana": (718653, '866ce7632e57e6e633d47c4a1ecb9c058b56a1cd8457d3237505f4796c237c3a'), "Swabby's Kerchief": (718652, 'da2ad565ce91eaed7fbda82738825e6e1371eafa9ecb4e2b36c3e6d69d4d320f'), 'The Admiral of Bling': (718658, '679728857f47e2e755cdd67cc8a3e5649a608d6645bccebc90bf9fd4a01ceaff')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            label = "Treasure of Crystal Cove Hat Upgrades"
+            if (expected is None or (r, o.get("source_evidence_sha")) != expected
+                    or (proof["ml"], proof["slot"], proof["type"], pos, raw) != (1, "Helm", "Head items", 0, 0)
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or o["printed"] != label or observed.get("positions") != [[0,0]]
+                    or observed.get("source_revision_url") != fields["url"] or observed.get("tooltips") != {}
+                    or fields["printed_ml"] != "None" or fields["printed_slot"] != "Head"
+                    or fields["marker"] != label or fields["link"] != ("/page/Treasure_of_Crystal_Cove_loot#Hats" if name in {"Corsair's Skullcap", "Dread Admiral's Tricorne", "Freebooter's Bandana", "Swabby's Kerchief", 'The Admiral of Bling'} else "/page/Treasure_of_Crystal_Cove_loot")
+                    or fields["old_grant"] != dict(name=label,type="Bool",value=1)
+                    or fields["identity_csv_row"] not in (SHARD / "head_identity_rows.csv").read_text().splitlines()
+                    or meta != fields["metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact Cove hat parent marker or nested options")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_upgrade_marker":
             # Only the existing literal Upgrades presence is restored; recipes,
             # set activation, costs and conditional order are not new score claims.
-            exact = {'Ancient Gemstone': (628258, 20, 'Docents', 4, 'b22220ec02c95ac874f761054e765d377a346c8f7fb1a2d4a66458fa7e9f4e90'), 'Terrorweb Chitin Breastplate': (708257, 22, 'Medium armor', 6, '2972cd86d832236c9fdce3a318155ee06e71a0db39788a9bfc73134a43837a86'), 'Embrace of the Spider Queen': (708426, 22, 'Heavy armor', 7, 'e08dcf265902736d610e13de62eac9d1299cf5f6adc0fef4e9115417c516ca41'), 'Hide of the Goristro': (708590, 22, 'Light armor', 6, '46d87ca01354f79148568665ac8a9f2a97bb2232f5ca56ed5cb12daceeea3af1')}
+            exact = {'Ancient Gemstone': (628258, 20, 'Docents', 4, 'b22220ec02c95ac874f761054e765d377a346c8f7fb1a2d4a66458fa7e9f4e90'), 'Terrorweb Chitin Breastplate': (708257, 22, 'Medium armor', 6, '2972cd86d832236c9fdce3a318155ee06e71a0db39788a9bfc73134a43837a86'), 'Embrace of the Spider Queen': (708426, 22, 'Heavy armor', 7, 'e08dcf265902736d610e13de62eac9d1299cf5f6adc0fef4e9115417c516ca41'), 'Hide of the Goristro': (708590, 22, 'Light armor', 6, '46d87ca01354f79148568665ac8a9f2a97bb2232f5ca56ed5cb12daceeea3af1'), 'Spider-spun Caparison': (708531, 22, 'Cloth armor', 7, '277a4f39da1c521a080363111878017ef12af2140f5b5ed6c45af1f0a68041f3'), 'Spidersilk Robes': (713833, 22, 'Cloth armor', 7, '7e222cf359c06881c0b1b98ccc29745bfa29d98bb184a34add6a99b6c2193f27')}
             expected = exact.get(name)
             fields = observed.get("direct_fields", {})
             if (expected is None or (r, proof["ml"], proof["type"], pos, o.get("source_evidence_sha")) != expected
-                    or proof["slot"] != "Armor" or raw != 0 or digest(fields) != expected[-1] or lines != fields["lines"]
-                    or observed.get("positions") != [[pos, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or proof["slot"] != "Armor" or raw != fields.get("raw_position", 0) or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, raw]] or observed.get("source_revision_url") != fields["url"]
                     or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
-                    or not o["printed"].startswith(("Upgrade" if name in {"Embrace of the Spider Queen", "Hide of the Goristro"} else "Upgrades")+":\n")
-                    or fields["old_grant"] != dict(name="Upgrade" if name in {"Embrace of the Spider Queen", "Hide of the Goristro"} else "Upgrades", type="Bool", value=1)
+                    or not o["printed"].startswith(("Upgrade" if name in {"Embrace of the Spider Queen", "Hide of the Goristro", "Spider-spun Caparison", "Spidersilk Robes"} else "Upgrades")+":\n")
+                    or fields["old_grant"] != dict(name="Upgrade" if name in {"Embrace of the Spider Queen", "Hide of the Goristro", "Spider-spun Caparison", "Spidersilk Robes"} else "Upgrades", type="Bool", value=1)
                     or meta != fields["metadata"]
                     or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
                     or any(_rows(SHARD / f)[name] != row for f, row in fields["adjacent_receipts"].items())
                     or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
                     or any(row not in (SHARD / f).read_text().splitlines() for f, row in fields["csv_rows"].items())):
                 raise ValueError(f"{name}: changed exact Upgrades marker, option detail or adjacent owner")
-            if name in {"Terrorweb Chitin Breastplate", "Embrace of the Spider Queen", "Hide of the Goristro"}:
+            if name in {"Terrorweb Chitin Breastplate", "Embrace of the Spider Queen", "Hide of the Goristro", "Spidersilk Robes"}:
                 rolls = json.loads((SHARD / "ordered_roll_receipts.json").read_bytes())
                 if fields["roll_host"] not in rolls["hosts"] or rolls["layouts"][name.replace(" ", "_")] != fields["roll_layout"]:
                     raise ValueError(f"{name}: changed independent ability roll options")
+            if name in {"Spider-spun Caparison", "Spidersilk Robes"}:
+                prior = fields["prior_literal_receipt"]
+                if (item["affixes"] != fields["residual"]
+                        or proof["occurrences"][:-1] != (prior["occurrences"] if prior else [])):
+                    raise ValueError(f"{name}: changed prior exact receipt or unverified Ki residual")
+                if name == "Spider-spun Caparison":
+                    abilities = json.loads((SHARD / "ability_roll_hosts.json").read_bytes())
+                    if fields["ability_roll_host"] not in abilities:
+                        raise ValueError(f"{name}: changed independent ability roll options")
             grant = fields["old_grant"]
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")

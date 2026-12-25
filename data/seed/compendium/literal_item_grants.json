@@ -14254,7 +14254,6 @@
       "type": "Cloth armor",
       "url": "/page/Item:Spidersilk_Robes",
       "revision": 713833,
-      "residual": "3adab65cadd9d9806eb29bb5154c5d88ab6e88c37d4a88c42933fee52617a511",
       "occurrences": [
         {
           "table": "item_occurrence_prefixes",
@@ -14336,8 +14335,18 @@
             ],
             "armor_bonus": 9
           }
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 7,
+          "raw": 1,
+          "kind": "direct_exact_upgrade_marker",
+          "printed": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: War Wizards adds Battle Arcanist",
+          "tooltip": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: War Wizards adds Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.",
+          "source_evidence_sha": "7e222cf359c06881c0b1b98ccc29745bfa29d98bb184a34add6a99b6c2193f27"
         }
-      ]
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Feather Cloak": {
       "ml": 1,
@@ -19545,6 +19554,151 @@
           "printed": "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's Guile",
           "tooltip": "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.",
           "source_evidence_sha": "46d87ca01354f79148568665ac8a9f2a97bb2232f5ca56ed5cb12daceeea3af1"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Spider-spun Caparison": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Spider-spun_Caparison",
+      "revision": 708531,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 7,
+          "raw": 1,
+          "kind": "direct_exact_upgrade_marker",
+          "printed": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar adds Way of the Sun Soul",
+          "tooltip": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar adds Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any.",
+          "source_evidence_sha": "277a4f39da1c521a080363111878017ef12af2140f5b5ed6c45af1f0a68041f3"
+        }
+      ],
+      "residual": "bd7bae960c1b6611feac10bcdca91302918ce0a1de1413d7990b6ab6de1d1b11"
+    },
+    "Admiral's Tricorne": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Admiral%27s_Tricorne",
+      "revision": 718657,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "4a3dbef86e3bb3da12590f17c92991210f11cc12fb2326a213ce167b06c22b9c"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Captain's Chapeau": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Captain%27s_Chapeau",
+      "revision": 718660,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "79b3ec64f7643b5e90d8c2574ee76435a791073f2353b263a56734644d07dc5c"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Corsair's Skullcap": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Corsair%27s_Skullcap",
+      "revision": 718654,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "0bc6bdf3a542a345a857622fcbd561cb645703a40e622e03c4c5d28c2f33479b"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Dread Admiral's Tricorne": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Dread_Admiral%27s_Tricorne",
+      "revision": 718656,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "c9f5b8cd3aa0976263b67c0dba2e1c3446496c294f0969126235e9da56d305d2"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Freebooter's Bandana": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Freebooter%27s_Bandana",
+      "revision": 718653,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "866ce7632e57e6e633d47c4a1ecb9c058b56a1cd8457d3237505f4796c237c3a"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Swabby's Kerchief": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Swabby%27s_Kerchief",
+      "revision": 718652,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "da2ad565ce91eaed7fbda82738825e6e1371eafa9ecb4e2b36c3e6d69d4d320f"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "The Admiral of Bling": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:The_Admiral_of_Bling",
+      "revision": 718658,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cove_hat_marker",
+          "printed": "Treasure of Crystal Cove Hat Upgrades",
+          "source_evidence_sha": "679728857f47e2e755cdd67cc8a3e5649a608d6645bccebc90bf9fd4a01ceaff"
         }
       ],
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"

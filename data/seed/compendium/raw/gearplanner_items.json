@@ -521,17 +521,12 @@
         "affix_carrier_source": "numeric:60f989f8c91a5f72c855349ef291115b2a74de83f453f4ee467b769ee28ec162"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Admiral's Tricorne",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:240e743f4c986f2cfa357409ef17883aa174cd97b1120188f97a590d2b5c8476"
+        "url_source": "wiki_receipt_path:240e743f4c986f2cfa357409ef17883aa174cd97b1120188f97a590d2b5c8476",
+        "literal_wiki_source": "99b01954a6dcabfacf717cbb7bda01eba7fa4ea11048369119b7247bd0283ca3"
     },
     {
         "affixes": [],
@@ -7775,17 +7770,12 @@
         "occurrence_source": "66aeae20a655baeec95e4bdf76f739f100955220ca248808182446dc9563c155"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Captain's Chapeau",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:78e675fec4c80c802bcdffd98c401b688df036826dc0edfd416e5914fd26191c"
+        "url_source": "wiki_receipt_path:78e675fec4c80c802bcdffd98c401b688df036826dc0edfd416e5914fd26191c",
+        "literal_wiki_source": "c19703e332dcc4a8ca1d2d1e39d9c6b74877908e5a323ab6e4366b2878c8a941"
     },
     {
         "affixes": [],
@@ -10952,17 +10942,12 @@
         "affix_carrier_source": "numeric:f3c429e86e55d3e1ab7913feace2ceb96f5619779eecf8b5b297cd6c5196a1cb"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Corsair's Skullcap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:369aaf6477788b8a37a9c8214847175f739ba86efb80806eba56c1728c5dac86"
+        "url_source": "wiki_receipt_path:369aaf6477788b8a37a9c8214847175f739ba86efb80806eba56c1728c5dac86",
+        "literal_wiki_source": "484f7cb79a8cb537b65f2a9cffea40759175ba44d9dd73bfc88502fc89719cb1"
     },
     {
         "affixes": [],
@@ -15268,17 +15253,12 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dread Admiral's Tricorne",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:913e0d1e7570e55b821ceecf4e4375e27c18b1684a4b1c3c5d839c54e7e15d90"
+        "url_source": "wiki_receipt_path:913e0d1e7570e55b821ceecf4e4375e27c18b1684a4b1c3c5d839c54e7e15d90",
+        "literal_wiki_source": "684864ceae2f91e359218bb394a710f3f46f4cad7efc2b57454c98fff0f2462f"
     },
     {
         "affixes": [],
@@ -26576,17 +26556,12 @@
         "affix_carrier_source": "numeric:b90c5bbe8fc7265c9d0ace7139828fbe7e8c3e9be0b520a08a7744c073de3871"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Freebooter's Bandana",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:044d8ce5f8f86512953aca18e91a30b0a5e21b08dab4105f2d308db47295a77e"
+        "url_source": "wiki_receipt_path:044d8ce5f8f86512953aca18e91a30b0a5e21b08dab4105f2d308db47295a77e",
+        "literal_wiki_source": "8d3aa83f1418984f26d4c245ec55d0246fb30c335f1dbd341d5b0756566ba4a3"
     },
     {
         "affixes": [],
@@ -71411,11 +71386,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Upgrade",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Spider-spun Caparison",
@@ -71425,16 +71395,11 @@
         "url_source": "wiki_item_revision",
         "ability_roll_source": "f5feff75e2781a7d2b43dc60b9f34dcaf856d2f2e00f83dbd5b65a0786d1d762",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "3ac82cc81ca2a94a6406ae824983df4ab056d2c6be73e14bd9332227ed597222"
+        "occurrence_source": "3ac82cc81ca2a94a6406ae824983df4ab056d2c6be73e14bd9332227ed597222",
+        "literal_wiki_source": "ee818d145682a1ae8d48cb183423b8d666cf61c850aeaf94f25757ac4164812e"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgrade",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spidersilk Robes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -71443,7 +71408,7 @@
         "ordered_roll_source": "794a04852b53925095ec0e2e21ef18bbec2a778ab78f2621338b1560ef3c82c9",
         "affix_carrier_source": "partial:item:occurrences",
         "occurrence_source": "dae4dfbc0edae0e3c02d75e5ec7a6bce552629d4e85f99ef9ebba8ed90cc0714",
-        "literal_wiki_source": "86aa39ec644101a6a267e6e6fd9e4954718fc1f5821b4ce4fca220d208edc852"
+        "literal_wiki_source": "c668d7156373853d136e2f66743a87d6bfa41fcfd7aeeec8cbf9481d1af480f4"
     },
     {
         "affixes": [],
@@ -72922,17 +72887,12 @@
         "url_source": "wiki_receipt_path:53f1be2e71ecacd833044dd157a9b9feace9c955aaf816a3977ec4719a795db6"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Swabby's Kerchief",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9cdca2b957fdd23866dad8e9e67dc92a493c551c1b344bac936dca0d42ca28fa"
+        "url_source": "wiki_receipt_path:9cdca2b957fdd23866dad8e9e67dc92a493c551c1b344bac936dca0d42ca28fa",
+        "literal_wiki_source": "af7101a0c120374ea1c7401c53633f39274f7a62f0e25ed64d0317edbb20ae0a"
     },
     {
         "affixes": [],
@@ -74370,17 +74330,12 @@
         "armor_effect_source": "041cae8cae2b958744002c52254e62db3434ef7f58e739008539a05280f57e45"
     },
     {
-        "affixes": [
-            {
-                "name": "Treasure of Crystal Cove Hat Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "The Admiral of Bling",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1492e3c3e5cf1fe41bd1ed8b3246efed34c0945cf45a1cc657b2c20ec2f3fcce"
+        "url_source": "wiki_receipt_path:1492e3c3e5cf1fe41bd1ed8b3246efed34c0945cf45a1cc657b2c20ec2f3fcce",
+        "literal_wiki_source": "ac40b0e0cf9fb122036a222546a7f90356dfa7768b213ed6c048c480232b2248"
     },
     {
         "affixes": [],

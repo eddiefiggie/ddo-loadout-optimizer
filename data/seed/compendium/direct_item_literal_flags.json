@@ -11078,6 +11078,1208 @@
           "armor_effect_source": "980b025e72a9108cd2689e9c0d30c1d5b693f561b0d0671660f5833d28a49a1d"
         }
       }
+    },
+    "Spider-spun Caparison": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Spider-spun_Caparison",
+      "revision": 708531,
+      "lines": [
+        "One of the following ability bonuses:\nDexterity +8\nInsightful Dexterity +3\nWisdom +8\nInsightful Wisdom +3",
+        "Armor Bonus +9",
+        "Resistance +6",
+        "Enhanced Ki +1",
+        "Reinforced Fists",
+        "Concentration +15",
+        "Vitality +20",
+        "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar adds Way of the Sun Soul",
+        "Mythic Armor Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "7": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar adds Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any."
+      },
+      "positions": [
+        [
+          7,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Spider-spun_Caparison&oldid=708531",
+      "direct_fields": {
+        "raw": 7271,
+        "name": "Spider-spun Caparison",
+        "revision": 708531,
+        "ml": 22,
+        "slot": "Armor",
+        "type": "Cloth armor",
+        "position": 7,
+        "raw_position": 1,
+        "url": "https://ddowiki.com/index.php?title=Item:Spider-spun_Caparison&oldid=708531",
+        "lines": [
+          "One of the following ability bonuses:\nDexterity +8\nInsightful Dexterity +3\nWisdom +8\nInsightful Wisdom +3",
+          "Armor Bonus +9",
+          "Resistance +6",
+          "Enhanced Ki +1",
+          "Reinforced Fists",
+          "Concentration +15",
+          "Vitality +20",
+          "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar adds Way of the Sun Soul",
+          "Mythic Armor Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar adds Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any.",
+        "upgradeable": "Catalyst Crafting to\nWebs of the Drow Penitent\nLegendary Webs of the Drow Penitent",
+        "armor_type": "Clothing",
+        "feat_requirement": "None",
+        "race_excluded": "Warforged",
+        "armor_bonus": "+9",
+        "maximum_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "binding": "Bound to Character on Equip",
+        "location": "The Deal and the Demon, Mercenary Chest",
+        "description": "The cloth of this outfit is spun entirely from the silk of some arachnid. It is strong, flexible, and nearly weightless.",
+        "note": "Can be made a part of the Way of the Sun Soul with 375 Purple Dragon Knights Favor and 15 Commendation: Villagers of Eveningstar by talking to Mikrom Sum.",
+        "binding_note": "Upgrading item does not change binding status; so an unbound version will remain trade-able.",
+        "explicit_costs": [
+          15
+        ],
+        "favor": 375,
+        "old_grant": {
+          "name": "Upgrade",
+          "type": "Bool",
+          "value": 1
+        },
+        "adjacent": [
+          "Enhanced Ki +1Enhanced Ki +1: Increases the rate at which the user gains ki with each successful attack.",
+          "Reinforced FistsReinforced Fists: This item surrounds your fists with kinetic energy. Your unarmed damage is boosted by one half die."
+        ],
+        "residual": [
+          {
+            "name": "Ki",
+            "type": "Untyped",
+            "value": "1"
+          }
+        ],
+        "prior_literal_receipt": null,
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Resistance",
+              "Resistance",
+              6
+            ],
+            [
+              "Concentration",
+              "Competence",
+              15
+            ],
+            [
+              "False Life",
+              "Vitality",
+              20
+            ]
+          ],
+          "revid": 708531
+        },
+        "metadata": {
+          "ml": 22,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "quests": [
+            "The Deal and the Demon"
+          ],
+          "revid": 708531
+        },
+        "adjacent_receipts": {
+          "item_occurrence_prefixes.json": {
+            "name": "Spider-spun Caparison",
+            "url": "/page/Item:Spider-spun_Caparison",
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Cloth armor",
+            "revision": 708531,
+            "prefix": [
+              "One of the following ability scores",
+              "Armor Bonus +9",
+              "Resistance +6",
+              "Enhanced Ki +1",
+              "Reinforced Fists",
+              "Concentration +15",
+              "Vitality +20"
+            ],
+            "positions": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                5,
+                1,
+                2
+              ],
+              [
+                6,
+                2,
+                3
+              ]
+            ],
+            "armor_bonus": 9
+          }
+        },
+        "csv_rows": {
+          "fixed_ranked_equipment.csv": "Reinforced Fists,352993,/page/Item:Spider-spun_Caparison,1,Bool,22,Armor,Cloth armor,Spider-spun Caparison,708531,2,1"
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "ability_roll_source": "f5feff75e2781a7d2b43dc60b9f34dcaf856d2f2e00f83dbd5b65a0786d1d762",
+          "affix_carrier_source": "partial:item:occurrences",
+          "occurrence_source": "3ac82cc81ca2a94a6406ae824983df4ab056d2c6be73e14bd9332227ed597222"
+        },
+        "ability_roll_host": [
+          "/page/Item:Spider-spun_Caparison",
+          22,
+          "Cloth armor",
+          "Armor",
+          708531,
+          [
+            "Dexterity",
+            "Wisdom"
+          ],
+          8,
+          3
+        ]
+      }
+    },
+    "Spidersilk Robes": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Spidersilk_Robes",
+      "revision": 713833,
+      "lines": [
+        "One of the following ability bonuses:\nIntelligence +8\nInsightful Intelligence +3\nCharisma +8\nInsightful Charisma +3",
+        "Armor Bonus +9",
+        "Potency +72",
+        "Wizardry IX",
+        "Resistance +6",
+        "Concentration +15",
+        "Vitality +20",
+        "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: War Wizards adds Battle Arcanist",
+        "Mythic Armor Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "7": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: War Wizards adds Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          7,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Spidersilk_Robes&oldid=713833",
+      "direct_fields": {
+        "raw": 7272,
+        "name": "Spidersilk Robes",
+        "revision": 713833,
+        "ml": 22,
+        "slot": "Armor",
+        "type": "Cloth armor",
+        "position": 7,
+        "raw_position": 1,
+        "url": "https://ddowiki.com/index.php?title=Item:Spidersilk_Robes&oldid=713833",
+        "lines": [
+          "One of the following ability bonuses:\nIntelligence +8\nInsightful Intelligence +3\nCharisma +8\nInsightful Charisma +3",
+          "Armor Bonus +9",
+          "Potency +72",
+          "Wizardry IX",
+          "Resistance +6",
+          "Concentration +15",
+          "Vitality +20",
+          "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: War Wizards adds Battle Arcanist",
+          "Mythic Armor Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: War Wizards adds Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.",
+        "upgradeable": "Mikrom Sum",
+        "armor_type": "Clothing",
+        "feat_requirement": "None",
+        "race_excluded": "Warforged",
+        "armor_bonus": "+9",
+        "maximum_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "binding": "Bound to Character on Equip, Unbound",
+        "location": "Trial by Fury, Shufarix chest",
+        "description": "This clothing is spun entirely from the silk of some arachnid. It is strong, flexible, and nearly weightless.",
+        "note": "Can be made a part of the Battle Arcanist set with 375 Purple Dragon Knights Favor and 15 Commendation: War Wizards.",
+        "binding_note": "Upgrading item does not change binding status; so an unbound version will remain trade-able.",
+        "explicit_costs": [
+          15
+        ],
+        "favor": 375,
+        "old_grant": {
+          "name": "Upgrade",
+          "type": "Bool",
+          "value": 1
+        },
+        "adjacent": [
+          "Potency +72Potency +72: Passive: +72 Equipment bonus to each Spell Power.",
+          " Wizardry IXWizardry IX: This item grants the wearer +225 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items.",
+          "Not to be confused with the ML 6 Spider Silk Robe.",
+          "Can also be used in Catalyst Crafting to make Drow Priestess' Mantle or Legendary Drow Priestess' Mantle."
+        ],
+        "residual": [],
+        "prior_literal_receipt": {
+          "ml": 22,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "url": "/page/Item:Spidersilk_Robes",
+          "revision": 713833,
+          "residual": "3adab65cadd9d9806eb29bb5154c5d88ab6e88c37d4a88c42933fee52617a511",
+          "occurrences": [
+            {
+              "table": "item_occurrence_prefixes",
+              "position": 3,
+              "raw": 0,
+              "kind": "exact_existing_wizardry_rank",
+              "printed": "Wizardry IX",
+              "wizardry_rule_revision": 617801,
+              "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+              "rank": 9,
+              "rule_type": "Enhancement",
+              "typed_item_receipt": {
+                "affixes": [
+                  [
+                    "Potency",
+                    "Equipment",
+                    72
+                  ],
+                  [
+                    "Wizardry",
+                    "Enhancement",
+                    9
+                  ],
+                  [
+                    "Resistance",
+                    "Resistance",
+                    6
+                  ],
+                  [
+                    "Concentration",
+                    "Competence",
+                    15
+                  ],
+                  [
+                    "False Life",
+                    "Vitality",
+                    20
+                  ]
+                ],
+                "revid": 713833
+              },
+              "source_prefix": {
+                "name": "Spidersilk Robes",
+                "url": "/page/Item:Spidersilk_Robes",
+                "ml": 22,
+                "slot": "Armor",
+                "type": "Cloth armor",
+                "revision": 713833,
+                "prefix": [
+                  "One of the following ability scores",
+                  "Armor Bonus +9",
+                  "Potency +72",
+                  "Wizardry IX",
+                  "Resistance +6",
+                  "Concentration +15",
+                  "Vitality +20"
+                ],
+                "positions": [
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    4,
+                    2,
+                    2
+                  ],
+                  [
+                    5,
+                    3,
+                    3
+                  ],
+                  [
+                    6,
+                    4,
+                    4
+                  ]
+                ],
+                "armor_bonus": 9
+              }
+            }
+          ]
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Potency",
+              "Equipment",
+              72
+            ],
+            [
+              "Wizardry",
+              "Enhancement",
+              9
+            ],
+            [
+              "Resistance",
+              "Resistance",
+              6
+            ],
+            [
+              "Concentration",
+              "Competence",
+              15
+            ],
+            [
+              "False Life",
+              "Vitality",
+              20
+            ]
+          ],
+          "revid": 713833
+        },
+        "metadata": {
+          "ml": 22,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "quests": [
+            "Trial by Fury"
+          ],
+          "revid": 713833
+        },
+        "adjacent_receipts": {
+          "item_occurrence_prefixes.json": {
+            "name": "Spidersilk Robes",
+            "url": "/page/Item:Spidersilk_Robes",
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Cloth armor",
+            "revision": 713833,
+            "prefix": [
+              "One of the following ability scores",
+              "Armor Bonus +9",
+              "Potency +72",
+              "Wizardry IX",
+              "Resistance +6",
+              "Concentration +15",
+              "Vitality +20"
+            ],
+            "positions": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                4,
+                2,
+                2
+              ],
+              [
+                5,
+                3,
+                3
+              ],
+              [
+                6,
+                4,
+                4
+              ]
+            ],
+            "armor_bonus": 9
+          }
+        },
+        "csv_rows": {},
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:3ecec33db28b48adfc3cdf72ad875566be7ea7120e0b22bc0f128591aabbf569",
+          "ordered_roll_source": "794a04852b53925095ec0e2e21ef18bbec2a778ab78f2621338b1560ef3c82c9",
+          "affix_carrier_source": "partial:item:occurrences",
+          "occurrence_source": "dae4dfbc0edae0e3c02d75e5ec7a6bce552629d4e85f99ef9ebba8ed90cc0714"
+        },
+        "roll_host": [
+          "/page/Item:Spidersilk_Robes",
+          22,
+          "Cloth armor",
+          "Armor",
+          713833,
+          [
+            "Spidersilk_Robes"
+          ]
+        ],
+        "roll_layout": {
+          "marker": "One of the following ability bonuses",
+          "options": [
+            {
+              "printed": "Intelligence +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Intelligence",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Intelligence +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Intelligence",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Charisma +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Charisma",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Charisma +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Charisma",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Admiral's Tricorne": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Admiral%27s_Tricorne",
+      "revision": 718657,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Admiral%27s_Tricorne&oldid=718657",
+      "direct_fields": {
+        "raw": 54,
+        "name": "Admiral's Tricorne",
+        "revision": 718657,
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "url": "https://ddowiki.com/index.php?title=Item:Admiral%27s_Tricorne&oldid=718657",
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "printed_ml": "None",
+        "printed_type": "Clothing / Helm",
+        "printed_slot": "Head",
+        "race_required": "None",
+        "binding": "Bound to Character on Acquire",
+        "location": "Treasure of Crystal Cove, Turn in 2500  1250  625  at Euphonia's Hat Box",
+        "description": "Anyone who said that the size of your hat doesn't matter must be wearing a bandana.",
+        "upgradeable": "Euphonia's Hat Box",
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "link": "/page/Treasure_of_Crystal_Cove_loot",
+        "nested": [
+          "Scallawag's Luck VScallawag's Luck V: While in Smuggler's Rest, you gain 30% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "tips": [
+          "This item cannot be fed to sentient jewels.",
+          "May be obtained with an invitation to the Treasure of Crystal Cove anniversary event, or purchased using barter items during the event.  Item may be dyed using the barter box in the Treasure of Crystal Cove anniversary event.",
+          "This hat comes in a random color that may not match the image. The color can be changed in game or with DDO Store hat dye during the event."
+        ],
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Cloth items",
+          "Treasure of Crystal Cove reward items",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items"
+        ],
+        "identity_csv_row": "/page/Item:Admiral%27s_Tricorne,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 718657
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718657
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:240e743f4c986f2cfa357409ef17883aa174cd97b1120188f97a590d2b5c8476"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Captain's Chapeau": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Captain%27s_Chapeau",
+      "revision": 718660,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Captain%27s_Chapeau&oldid=718660",
+      "direct_fields": {
+        "raw": 794,
+        "name": "Captain's Chapeau",
+        "revision": 718660,
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "url": "https://ddowiki.com/index.php?title=Item:Captain%27s_Chapeau&oldid=718660",
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "printed_ml": "None",
+        "printed_type": "Clothing / Helm",
+        "printed_slot": "Head",
+        "race_required": "None",
+        "binding": "Bound to Character on Acquire from Euphonia's Hat Box; Bound to Account on Acquire from DDO Store",
+        "location": "Treasure of Crystal Cove, Turn in 2000  1000  at Euphonia's Hat Box; DDO Store",
+        "description": "You've certainly earned the feather in your cap.",
+        "upgradeable": "Euphonia's Hat Box",
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "link": "/page/Treasure_of_Crystal_Cove_loot",
+        "nested": [
+          "Scallawag's Luck IVScallawag's Luck IV: While in Smuggler's Rest, you gain 25% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "tips": [
+          "This item cannot be fed to sentient jewels.",
+          "May be obtained with an invitation to the Treasure of Crystal Cove anniversary event, or purchased using barter items during the event.  Item may be dyed using the barter box in the Treasure of Crystal Cove anniversary event.",
+          "This hat comes in a random color that may not match the image. The color can be changed in game or with DDO Store hat dye during the event."
+        ],
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Binds to account",
+          "Cloth items",
+          "Treasure of Crystal Cove reward items",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items"
+        ],
+        "identity_csv_row": "/page/Item:Captain%27s_Chapeau,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 718660
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718660
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:78e675fec4c80c802bcdffd98c401b688df036826dc0edfd416e5914fd26191c"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Corsair's Skullcap": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Corsair%27s_Skullcap",
+      "revision": 718654,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Corsair%27s_Skullcap&oldid=718654",
+      "direct_fields": {
+        "binding": "Bound to Character on Acquire from Euphonia's Hat Box; Bound to Account on Acquire from DDO Store",
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Binds to account",
+          "Cloth items",
+          "Treasure of Crystal Cove reward items",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items",
+          "DDO Store items"
+        ],
+        "description": "The skull shows everyone that you're not one to be messed with. Arr!",
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "link": "/page/Treasure_of_Crystal_Cove_loot#Hats",
+        "location": "Treasure of Crystal Cove, Turn in 1500  750  at Euphonia's Hat Box; DDO Store",
+        "luck_check": "20%",
+        "name": "Corsair's Skullcap",
+        "nested": [
+          "Scallawag's Luck IIIScallawag's Luck III: While in Smuggler's Rest, you gain 20% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "printed_ml": "None",
+        "printed_slot": "Head",
+        "printed_type": "Clothing / Helm",
+        "race_required": "None",
+        "raw": 1120,
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "revision": 718654,
+        "tips": [
+          "This item cannot be fed to sentient jewels.",
+          "May be obtained with an invitation to the Treasure of Crystal Cove anniversary event, or purchased using barter items during the event.  Item may be dyed using the barter box in the Treasure of Crystal Cove anniversary event.",
+          "This hat comes in a random color that may not match the image. The color can be changed in game or with DDO Store hat dye during the event."
+        ],
+        "upgradeable": "Euphonia's Hat Box",
+        "url": "https://ddowiki.com/index.php?title=Item:Corsair%27s_Skullcap&oldid=718654",
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "identity_csv_row": "/page/Item:Corsair%27s_Skullcap,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 718654
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718654
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:369aaf6477788b8a37a9c8214847175f739ba86efb80806eba56c1728c5dac86"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Dread Admiral's Tricorne": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Dread_Admiral%27s_Tricorne",
+      "revision": 718656,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Dread_Admiral%27s_Tricorne&oldid=718656",
+      "direct_fields": {
+        "binding": "Bound to Character on Acquire from Euphonia's Hat Box; Bound to Account on Acquire from DDO Store",
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Binds to account",
+          "Cloth items",
+          "Treasure of Crystal Cove reward items",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items",
+          "DDO Store items"
+        ],
+        "description": "This hat grants over 9000 skull factor.",
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "link": "/page/Treasure_of_Crystal_Cove_loot#Hats",
+        "location": "Treasure of Crystal Cove, Turn in 3000  1500  750  at Euphonia's Hat Box; DDO Store",
+        "luck_check": "35%",
+        "name": "Dread Admiral's Tricorne",
+        "nested": [
+          "Scallawag's Luck VIScallawag's Luck VI: While in Smuggler's Rest, you gain 35% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "printed_ml": "None",
+        "printed_slot": "Head",
+        "printed_type": "Clothing / Helm",
+        "race_required": "None",
+        "raw": 1555,
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "revision": 718656,
+        "tips": [
+          "This item cannot be fed to sentient jewels.",
+          "May be obtained with an invitation to the Treasure of Crystal Cove anniversary event, or purchased using barter items during the event.  Item may be dyed using the barter box in the Treasure of Crystal Cove anniversary event.",
+          "This hat comes in a random color that may not match the image. The color can be changed in game or with DDO Store hat dye during the event."
+        ],
+        "upgradeable": "Euphonia's Hat Box",
+        "url": "https://ddowiki.com/index.php?title=Item:Dread_Admiral%27s_Tricorne&oldid=718656",
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "identity_csv_row": "/page/Item:Dread_Admiral%27s_Tricorne,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 718656
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718656
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:913e0d1e7570e55b821ceecf4e4375e27c18b1684a4b1c3c5d839c54e7e15d90"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Freebooter's Bandana": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Freebooter%27s_Bandana",
+      "revision": 718653,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Freebooter%27s_Bandana&oldid=718653",
+      "direct_fields": {
+        "binding": "Bound to Character on Acquire",
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Cloth items",
+          "Treasure of Crystal Cove reward items",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items"
+        ],
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "link": "/page/Treasure_of_Crystal_Cove_loot#Hats",
+        "printed_ml": "None",
+        "printed_slot": "Head",
+        "printed_type": "Clothing / Helm",
+        "race_required": "None",
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "tips": [
+          "This item cannot be fed to sentient jewels.",
+          "May be obtained with an invitation to the Treasure of Crystal Cove anniversary event, or purchased using barter items during the event.  Item may be dyed using the barter box in the Treasure of Crystal Cove anniversary event.",
+          "This hat comes in a random color that may not match the image. The color can be changed in game or with DDO Store hat dye during the event."
+        ],
+        "upgradeable": "Euphonia's Hat Box",
+        "description": "You're no mere swabby. Yarr!",
+        "location": "Treasure of Crystal Cove, Turn in 1000  at Euphonia's Hat Box",
+        "luck_check": "15%",
+        "name": "Freebooter's Bandana",
+        "nested": [
+          "Scallawag's Luck IIScallawag's Luck II: While in Smuggler's Rest, you gain 15% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "raw": 2731,
+        "revision": 718653,
+        "url": "https://ddowiki.com/index.php?title=Item:Freebooter%27s_Bandana&oldid=718653",
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "identity_csv_row": "/page/Item:Freebooter%27s_Bandana,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 718653
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718653
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:044d8ce5f8f86512953aca18e91a30b0a5e21b08dab4105f2d308db47295a77e"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Swabby's Kerchief": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Swabby%27s_Kerchief",
+      "revision": 718652,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Swabby%27s_Kerchief&oldid=718652",
+      "direct_fields": {
+        "binding": "Bound to Character on Acquire",
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Cloth items",
+          "Treasure of Crystal Cove reward items",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items"
+        ],
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "link": "/page/Treasure_of_Crystal_Cove_loot#Hats",
+        "printed_ml": "None",
+        "printed_slot": "Head",
+        "printed_type": "Clothing / Helm",
+        "race_required": "None",
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "tips": [
+          "This item cannot be fed to sentient jewels.",
+          "May be obtained with an invitation to the Treasure of Crystal Cove anniversary event, or purchased using barter items during the event.  Item may be dyed using the barter box in the Treasure of Crystal Cove anniversary event.",
+          "This hat comes in a random color that may not match the image. The color can be changed in game or with DDO Store hat dye during the event."
+        ],
+        "upgradeable": "Euphonia's Hat Box",
+        "description": "This plain bandana makes you want to go ARRRGH.",
+        "location": "Treasure of Crystal Cove, Turn in 500  at Euphonia's Hat Box",
+        "luck_check": "10%",
+        "name": "Swabby's Kerchief",
+        "nested": [
+          "Scallawag's Luck IScallawag's Luck I: While in Smuggler's Rest, you gain 10% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "raw": 7420,
+        "revision": 718652,
+        "url": "https://ddowiki.com/index.php?title=Item:Swabby%27s_Kerchief&oldid=718652",
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "identity_csv_row": "/page/Item:Swabby%27s_Kerchief,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 718652
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718652
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:9cdca2b957fdd23866dad8e9e67dc92a493c551c1b344bac936dca0d42ca28fa"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "The Admiral of Bling": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:The_Admiral_of_Bling",
+      "revision": 718658,
+      "lines": [
+        "Treasure of Crystal Cove Hat Upgrades",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Admiral_of_Bling&oldid=718658",
+      "direct_fields": {
+        "binding": "Bound to Character on Acquire",
+        "categories": [
+          "Categories",
+          "No minimum level items",
+          "Binds to character",
+          "Binds on acquire",
+          "Gold items",
+          "Special event items loot",
+          "Crystal Cove Hat items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Non-sentient food items",
+          "Head items",
+          "Update 8 named items"
+        ],
+        "description": "Flashy, ostentatious, AND completely over the top. This pirate hat is too powerful to accept dyes, so don't even try.",
+        "lines": [
+          "Treasure of Crystal Cove Hat Upgrades",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "link": "/page/Treasure_of_Crystal_Cove_loot#Hats",
+        "location": "Special event items, Caypenne Drop-axe",
+        "luck_check": "35%",
+        "material": "Gold",
+        "name": "The Admiral of Bling",
+        "nested": [
+          "Scallawag's Luck VIScallawag's Luck VI: While in Smuggler's Rest, you gain 35% additional doubloons when fighting pirates.",
+          "Enchantable: Crystal RushEnchantable: Crystal Rush: This hat can be enchanted to bestow one of various benefits to nearby kobolds in Crystal Cove.",
+          "Enchantable: Adventuring BonusEnchantable: Adventuring Bonus: This hat can be enchanted to bestow one of various benefits useful in general adventuring.  Adventuring effects may change the minimum level of this item.",
+          "Enchantable: Skilled SeamanEnchantable: Skilled Seaman: This hat can be enchanted to grant a bonus to one skill.  You can have one skill bonus on a hat at a time, but can replace it with a different choice.  Skill effects may change the minimum level of this item."
+        ],
+        "printed_ml": "None",
+        "printed_slot": "Head",
+        "printed_type": "Clothing / Helm",
+        "race_required": "None",
+        "raw": 7577,
+        "reaper": [
+          "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "revision": 718658,
+        "tips": [
+          "This item cannot be fed to sentient jewels.\nThis pirate hat is a version of the Dread Admiral's Tricorne with a unique metallic gold color.",
+          "Obtained only from:\nLimited in-game lottery or through turning in a 2011 PAX East swag bag voucher to Caypenne Drop-axe outside the Leaky Dinghy in the Harbor.\nBirthday Parrrrty Invitation, at Euphonia's Hat Box",
+          "As of update 10.1, this item was changed from Bound to Account to Bound to Character."
+        ],
+        "upgradeable": "Euphonia's Hat Box",
+        "url": "https://ddowiki.com/index.php?title=Item:The_Admiral_of_Bling&oldid=718658",
+        "ml": 1,
+        "slot": "Helm",
+        "type": "Head items",
+        "position": 0,
+        "marker": "Treasure of Crystal Cove Hat Upgrades",
+        "identity_csv_row": "/page/Item:The_Admiral_of_Bling,None",
+        "metadata": {
+          "ml": 1,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Special event items"
+          ],
+          "revid": 718658
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 718658
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:1492e3c3e5cf1fe41bd1ed8b3246efed34c0945cf45a1cc657b2c20ec2f3fcce"
+        },
+        "old_grant": {
+          "name": "Treasure of Crystal Cove Hat Upgrades",
+          "type": "Bool",
+          "value": 1
+        }
+      }
     }
   }
 }
