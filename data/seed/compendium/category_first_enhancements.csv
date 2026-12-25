@@ -188,7 +188,7 @@ Battleworn Shield of Cyre,/page/Item:Battleworn_Shield_of_Cyre,Large shields,326
 Boneshard Flute,/page/Item:Boneshard_Flute,Clubs,671051,628657,6,+2 Enhancement Bonus
 Bravo's Sword,/page/Item:Bravo%27s_Sword,Short Swords,706056,677091,10,+3 Enhancement Bonus
 Breeze,/page/Item:Breeze,Quarterstaffs,671052,691302,14,+5 Enhancement Bonus
-Broccoli Bashers,/page/Item:Broccoli_Bashers,Clubs,671051,628795,25,+7 Enhancement Bonus
+Broccoli Bashers,/page/Item:Broccoli_Bashers,Clubs,671051,742052,25,+7 Enhancement Bonus
 Burning Blade of Estelar,/page/Item:Burning_Blade_of_Estelar,Long Swords,671061,682900,10,+5 Enhancement Bonus
 Carved Bone Shield,/page/Item:Carved_Bone_Shield,Large shields,326875,628888,12,+5 Enhancement Bonus
 "Celestia, Brightest Star of Day","/page/Item:Celestia,_Brightest_Star_of_Day",Short Swords,706056,695375,23,+7 Enhancement Bonus
@@ -273,11 +273,11 @@ Rod of Superior Healing,/page/Item:Rod_of_Superior_Healing,Clubs,671051,642548,1
 Rod of Teleport,/page/Item:Rod_of_Teleport,Clubs,671051,714591,1,+1 Enhancement Bonus
 Runed Ogre Femur,/page/Item:Runed_Ogre_Femur,Clubs,671051,744139,12,+5 Enhancement Bonus
 Scorpion Staff,/page/Item:Scorpion_Staff,Quarterstaffs,671052,634517,2,+2 Enhancement Bonus
-Shadowblade (level 10),/page/Item:Shadowblade_(level_10),Short Swords,706056,707117,10,+4 Enhancement Bonus
-Shadowblade (level 15),/page/Item:Shadowblade_(level_15),Short Swords,706056,707118,15,+6 Enhancement Bonus
-Shadowblade (level 20),/page/Item:Shadowblade_(level_20),Short Swords,706056,707119,20,+8 Enhancement Bonus
-Shadowblade (level 25),/page/Item:Shadowblade_(level_25),Short Swords,706056,707120,25,+10 Enhancement Bonus
-Shadowblade (level 30),/page/Item:Shadowblade_(level_30),Short Swords,706056,707121,30,+15 Enhancement Bonus
+Shadowblade (level 10),/page/Item:Shadowblade_(level_10),Short Swords,706056,744183,10,+4 Enhancement Bonus
+Shadowblade (level 15),/page/Item:Shadowblade_(level_15),Short Swords,706056,744184,15,+6 Enhancement Bonus
+Shadowblade (level 20),/page/Item:Shadowblade_(level_20),Short Swords,706056,744185,20,+8 Enhancement Bonus
+Shadowblade (level 25),/page/Item:Shadowblade_(level_25),Short Swords,706056,744186,25,+10 Enhancement Bonus
+Shadowblade (level 30),/page/Item:Shadowblade_(level_30),Short Swords,706056,744187,30,+15 Enhancement Bonus
 Shield of Reflecting,/page/Item:Shield_of_Reflecting,Large shields,326875,634637,10,+5 Enhancement Bonus
 Spear of the Hunter,/page/Item:Spear_of_the_Hunter,Quarterstaffs,671052,634917,29,+15 Enhancement Bonus
 Staff of Arcane Power,/page/Item:Staff_of_Arcane_Power,Quarterstaffs,671052,689939,12,+5 Enhancement Bonus
@@ -425,7 +425,7 @@ Windlasher (level 25),/page/Item:Windlasher_(level_25),Falchions,671064,649883,2
 "Acrida, the Caustic Arbalest","/page/Item:Acrida,_the_Caustic_Arbalest",Great Crossbows,670931,666239,33,+15 Enhancement Bonus
 Ball o' Yarn,/page/Item:Ball_o%27_Yarn,Darts,671069,668179,4,+2 Enhancement Bonus
 Bloody Bite,/page/Item:Bloody_Bite,Rapiers,670919,672640,15,+3 Enhancement Bonus
-Brussel Sprout Beater,/page/Item:Brussel_Sprout_Beater,Light Hammers,670922,672542,25,+7 Enhancement Bonus
+Brussel Sprout Beater,/page/Item:Brussel_Sprout_Beater,Light Hammers,670922,742054,25,+7 Enhancement Bonus
 Chimera's Fang,/page/Item:Chimera%27s_Fang,Bastard Swords,670917,628973,5,+2 Enhancement Bonus
 Divine Artillery,/page/Item:Divine_Artillery,Great Crossbows,670931,666220,13,+5 Enhancement Bonus
 Epic Chimera's Fang,/page/Item:Epic_Chimera%27s_Fang,Bastard Swords,670917,640346,20,+6 Enhancement Bonus

@@ -1639,11 +1639,11 @@ _SERIES_WEAPON_LINES = {
     707098: ('Scimitars', 20, 'Thornblade', 'Acidic 4', 'Poison Blast 4'),
     707099: ('Scimitars', 25, 'Thornblade', 'Acidic 5', 'Poison Blast 5'),
     707100: ('Scimitars', 30, 'Thornblade', 'Acidic 6', 'Poison Blast 6'),
-    707117: ('Short Swords', 10, 'Shadowblade', 'Impactful 3', 'Force Blast 3'),
-    707118: ('Short Swords', 15, 'Shadowblade', 'Impactful 4', 'Force Blast 4'),
-    707119: ('Short Swords', 20, 'Shadowblade', 'Impactful 4', 'Force Blast 4'),
-    707120: ('Short Swords', 25, 'Shadowblade', 'Impactful 5', 'Force Blast 5'),
-    707121: ('Short Swords', 30, 'Shadowblade', 'Impactful 6', 'Force Blast 6'),
+    744183: ('Short Swords', 10, 'Shadowblade', 'Impactful 3', 'Force Blast 3'),
+    744184: ('Short Swords', 15, 'Shadowblade', 'Impactful 4', 'Force Blast 4'),
+    744185: ('Short Swords', 20, 'Shadowblade', 'Impactful 4', 'Force Blast 4'),
+    744186: ('Short Swords', 25, 'Shadowblade', 'Impactful 5', 'Force Blast 5'),
+    744187: ('Short Swords', 30, 'Shadowblade', 'Impactful 6', 'Force Blast 6'),
 }
 
 
@@ -1682,7 +1682,7 @@ _INDIVIDUAL_WEAPON_PREFIXES = {
     672505: ("Kukris", 5, "+1 Enhancement Bonus", "Deception"),
     700102: ('Repeating Heavy Crossbows', 11, '+5 Enhancement Bonus', 'Fiery 3', 'Toxic 7', 'Disintegrate 2'),
     683315: ('Throwing Axes', 10, '+5 Enhancement Bonus', 'Electrifying 3', 'Jolting 7', 'Limb Chopper', "Dragon's Edge 3", 'Returning'),
-    672542: ('Light Hammers', 25, '+7 Enhancement Bonus', 'Ooze Bane 5', 'Bludgeoning 5', 'Smashing 12'),
+    742054: ('Light Hammers', 25, '+7 Enhancement Bonus', 'Ooze Bane 5', 'Bludgeoning 5', 'Smashing 12'),
     667627: ('Throwing Hammers', 27, 'Returning', '+10 Enhancement Bonus', 'Aligned'),
     707037: ('Shurikens', 11, '+5 Enhancement Bonus', 'Unholy 3', 'Crushing 7', 'Disintegrate 2', 'Vampirism 1', 'Returning'),
     668737: ('Shurikens', 28, '+12 Enhancement Bonus', 'Returning'),
@@ -2760,7 +2760,7 @@ def passive_item_carrier(item, receipt, row):
         })
         ranked["Planar Searing"] = ["Planar Searing", "Bool", 1]
     staff_presence = {
-        628795: ("Ooze Bane 5", "Bludgeoning 5", "Smashing 12"),
+        742052: ("Ooze Bane 5", "Bludgeoning 5", "Smashing 12"),
         681353: ("Animal Bane 6", "Aberration Bane 6"), 714120: ("Disintegrate 7",),
         640376: ("Feeding 20", "Negativity 4"), 632963: ("Feeding 30", "Negativity 6"),
     }.get(row["item_revision"], ())

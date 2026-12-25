@@ -6496,19 +6496,14 @@
         "literal_wiki_source": "21f65927aa118e62324a57bda38b906be25c6886fd1a174e9dc25da70104f746"
     },
     {
-        "affixes": [
-            {
-                "name": "Everbright",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Broccoli Bashers",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:020473cbaf0ec27bc5d2a72adf33dbc38b145aad41f239eefa66b4d711e46c08"
+        "affix_carrier_source": "partial:category:item:passive:8c70883b0a8f2d57c4c0f122df6dfff58f917699506b0177d5297585e10eac0d",
+        "literal_wiki_source": "6e96b7f43e36dcb35d593de5dfe419eab3876c6334b3e97685ce512f0a1e7a37"
     },
     {
         "affixes": [
@@ -6691,19 +6686,14 @@
         "literal_wiki_source": "ed3f8fa0b7a8a41cdeafcfa96b96d4ef503b97eff53f5c9e9bca355dbfecf071"
     },
     {
-        "affixes": [
-            {
-                "name": "Everbright",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Brussel Sprout Beater",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:f6b603d74fa19dd7df6272f1ecb4c60c503adeb6a34ed7f5e942a45cb453f870"
+        "affix_carrier_source": "partial:category:item:passive:9ba7e099dd3c348d440531a6afa31f5e523a754ca93efa249afc9e74825ffb5a",
+        "literal_wiki_source": "a837a5161b9e1c9023653e978ace7c2f66363e1eb882753c1438f83d6e32fc23"
     },
     {
         "affixes": [],
@@ -22393,20 +22383,15 @@
         "affix_carrier_source": "numeric:99a3a94bbbb7eafd5311445737779cacd1e87334c561e624ba3684e1f7ac9dea"
     },
     {
-        "affixes": [
-            {
-                "name": "Epic Slice 'n Dice Set",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Slice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:52875cc42947620e766217bfb39b242b5a547920307f72eab88897e53565bce3"
+        "affix_carrier_source": "partial:item:passive:52875cc42947620e766217bfb39b242b5a547920307f72eab88897e53565bce3",
+        "literal_wiki_source": "d77498b34febdb5c891f118d5326e85a7f816e3804ffd89af8e46209a7bbcb64"
     },
     {
         "affixes": [],
@@ -67682,69 +67667,44 @@
         "url_source": "wiki_receipt_path:07d632b3eb81a73ec37858594d86c414f67aed9d62a578f0c6803ef837a7be74"
     },
     {
-        "affixes": [
-            {
-                "name": "Nightmares",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowblade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790",
-        "affix_carrier_source": "partial:category:item:passive:e0c569f59b93c3742ca7de6e80020f6455e27d789d2cb2cff6ec71bb9dc1326f"
+        "affix_carrier_source": "partial:category:item:passive:b9e168d341a4b7af84ca1cf621eec0ad8c11456f4e22f5fbf93f0a582cde9125",
+        "literal_wiki_source": "8febd00022c6b12adb06d927736fafb8f604e5d6e15acae6df7c6810cd7a2186"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Nightmares",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowblade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922",
-        "affix_carrier_source": "partial:category:item:passive:679aadabbb8510c6abe2426308839e5fc378a4c711fad18840269277a8675197"
+        "affix_carrier_source": "partial:category:item:passive:26458e4ce4db778256e74b7fa2271d1f68f30cbd664d41fc3a1bb7a68ae0f667",
+        "literal_wiki_source": "33b40d8343e8de35e9e427c4e191b6702505f7ebeb536e7cba32d47a38b3c30b"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Nightmares",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowblade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88",
-        "affix_carrier_source": "partial:category:item:passive:ff7c8860e629d66ad4f76fe1da09f5068e424ebb5afba3de3eb08694a53e8620"
+        "affix_carrier_source": "partial:category:item:passive:99e4bb00f5f1bfc24ccfc7fa93ff1e91260871bb9a94c36c65172c014ba295ad",
+        "literal_wiki_source": "c29983b6e4d03a8851d0439aa751d111ec064a671459212f931dac04bb5ba431"
     },
     {
-        "affixes": [
-            {
-                "name": "Superior Nightmares",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowblade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598",
-        "affix_carrier_source": "partial:category:item:passive:b17fdaac3a37b6f2516f4b3dd0e70dee4a00dd7b0a41b2d73605e8b9731a52b9"
+        "affix_carrier_source": "partial:category:item:passive:66bc103bebd78bc3c2b23324b63c68d580ee9f624289dbc1b9acd577e9c865ab",
+        "literal_wiki_source": "3f7d7de0c0c83fa9130ff68b4c2b04d72a7144b22159a4d9a304dbb63556d46b"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Nightmares",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shadowblade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d",
-        "affix_carrier_source": "partial:category:item:passive:3364626c707eafcb80a1bf1f7387abf2a04dc3de36262ab842b624145c43d69f"
+        "affix_carrier_source": "partial:category:item:passive:91b12efd7e932bae9a71cd31fb1dc56a69e5a996d553573c56dbfb7a70c9d992",
+        "literal_wiki_source": "b81be42a458b11f6e03839c767e4a6b96e2ce1cd99144fcc313213695f27071c"
     },
     {
         "affixes": [],

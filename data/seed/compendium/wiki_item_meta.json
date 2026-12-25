@@ -5880,7 +5880,7 @@
    "quests": [
     "Anniversary Party"
    ],
-   "revid": 628795
+   "revid": 742052
   },
   "Broken Music Box": {
    "ml": 24,
@@ -6060,7 +6060,7 @@
    "quests": [
     "Anniversary Party"
    ],
-   "revid": 672542
+   "revid": 742054
   },
   "Brutish Cuirass": {
    "ml": 12,
@@ -60340,35 +60340,35 @@
    "ml": 10,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707117,
+   "revid": 744183,
    "quests": []
   },
   "Shadowblade (level 15)": {
    "ml": 15,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707118,
+   "revid": 744184,
    "quests": []
   },
   "Shadowblade (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707119,
+   "revid": 744185,
    "quests": []
   },
   "Shadowblade (level 25)": {
    "ml": 25,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707120,
+   "revid": 744186,
    "quests": []
   },
   "Shadowblade (level 30)": {
    "ml": 30,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707121,
+   "revid": 744187,
    "quests": []
   },
   "Shadowblade (level 5)": {
@@ -72273,10 +72273,10 @@
   "Mindcleaver (level 30)": 707114,
   "Shadowblade (level 1)": 707115,
   "Shadowblade (level 5)": 707116,
-  "Shadowblade (level 10)": 707117,
-  "Shadowblade (level 15)": 707118,
-  "Shadowblade (level 20)": 707119,
-  "Shadowblade (level 25)": 707120,
-  "Shadowblade (level 30)": 707121
+  "Shadowblade (level 10)": 744183,
+  "Shadowblade (level 15)": 744184,
+  "Shadowblade (level 20)": 744185,
+  "Shadowblade (level 25)": 744186,
+  "Shadowblade (level 30)": 744187
  }
 }

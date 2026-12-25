@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12242026.13 sources eight additional fixed placements from exact revision-bound DDO Wiki fields: Everbright markers on Broccoli Bashers and Brussel Sprout Beater, all five named Nightmares markers on Shadowblade levels 10–30, and the Epic Slice 'n Dice Set membership marker on Epic Slice. The existing pair-only set correction and disputed Sneak Attack quarantine stay intact. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,065 of 26,528 (98.25%), leaving 463 fallbacks. Ordinary set definitions, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12242026.12 sources five additional fixed placements from exact revision-bound DDO Wiki fields: Epic Unkor's Cleaver, Reflection of the Crownblade, Epic Ornamented Dagger (legacy) at levels 20 and 24, and Alarphon's Staff. The staff's 25 charges replenish only under the explicitly printed in-quest conditions. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,057 of 26,528 (98.22%), leaving 471 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12242026.11 sources four additional fixed placements from exact revision-bound DDO Wiki fields: Madstone Rod, Great Axe of the Chained Soldier (historic), Madstone Boots and Legendary Warded Sewer Waders. The Waders’ printed Longstrider has zero charges and is explicitly reported not to work; no new functioning effect is inferred. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,052 of 26,528 (98.21%), leaving 476 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -256,7 +258,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12242026.12 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12242026.13 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

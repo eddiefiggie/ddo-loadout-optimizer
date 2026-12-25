@@ -16162,6 +16162,1197 @@
           "current_tier_receipt": "Upgradeable - Tier,742545,/page/Item:Epic_Ornamented_Dagger_(legacy)_(level_24),1,Untyped,24,Weapon,Daggers,Epic Ornamented Dagger (legacy) (level 24),742545,0,1,24,Daggers"
         }
       ]
+    },
+    "Broccoli Bashers": {
+      "revision": 742052,
+      "url": "/page/Item:Broccoli_Bashers",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_everbright_presence",
+          "printed": "Everbright",
+          "tooltip": "EverbrightEverbright: Flecks of marble and pearl shimmer across this shield, set within images of bursting stars and beaming suns. An everbright shield will never take damage from rust or acid and can emit a Blinding Flash 3/rest.",
+          "printed_ml": "25",
+          "printed_weapon_type": "Club / Bludgeoning weapons",
+          "printed_damage": "4[1d6] + 7 Bludgeon, Magic",
+          "printed_critical": "20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "Anniversary Party, Turn in 80 ",
+          "printed_description": "As everyone knows, Oozes hate broccoli.",
+          "printed_tips": "Introduced with the celebration of the 10th Anniversary.",
+          "rank_categories": [
+            "Sentience accepting weapons",
+            "Minimum level 25 weapons",
+            "Binds to account",
+            "Binds on acquire",
+            "Blueshine items",
+            "Anniversary Party reward items",
+            "Ooze Bane 5 items",
+            "Bludgeoning 5 items",
+            "Smashing 12 items",
+            "Everbright items",
+            "Blinding Flash clicky items",
+            "Purple augment slot items",
+            "Weapons",
+            "Clubs",
+            "Bludgeoning weapons",
+            "One-handed weapons",
+            "Simple weapons",
+            "Clubs (level 25)",
+            "Update 30 named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+7 Enhancement Bonus+7 Enhancement Bonus: +7 enhancement bonus to attack and damage rolls.",
+            "Ooze Bane 5Ooze Bane 5: This weapon is attuned specifically to disrupt Oozes, dealing an additional 5d10 bane damage vs. Oozes.",
+            "Bludgeoning 5Bludgeoning 5: The edges of this weapon are blunted, dealing an additional 5d6 bludgeon damage on each hit.",
+            "Smashing 12Smashing 12: The edges of this weapon are blunted, dealing an additional 12d6 bludgeoning damage on each critical hit.",
+            "Blinding FlashBlinding FlashCaster level: 5Charges: 3 (3/day) — 3 Charges"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Broccoli_Bashers&oldid=742052",
+          "prior_metadata_revision": 628795,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                7
+              ],
+              [
+                "Ooze Bane",
+                "Bool",
+                1
+              ],
+              [
+                "Bludgeoning",
+                "Bool",
+                1
+              ],
+              [
+                "Smashing",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 628795
+          },
+          "prior_passive_row": {
+            "name": "Broccoli Bashers",
+            "url": "/page/Item:Broccoli_Bashers",
+            "type": "Clubs",
+            "slot": "Weapon",
+            "item_revision": 628795,
+            "ml": 25,
+            "category_revision": 671051,
+            "damage_bonus": 7,
+            "lines": [
+              "+7 Enhancement Bonus",
+              "Ooze Bane 5",
+              "Bludgeoning 5",
+              "Smashing 12"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "current_passive_row": {
+            "name": "Broccoli Bashers",
+            "url": "/page/Item:Broccoli_Bashers",
+            "type": "Clubs",
+            "slot": "Weapon",
+            "item_revision": 742052,
+            "ml": 25,
+            "category_revision": 671051,
+            "damage_bonus": 7,
+            "lines": [
+              "+7 Enhancement Bonus",
+              "Ooze Bane 5",
+              "Bludgeoning 5",
+              "Smashing 12"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "prior_carrier": "partial:category:item:passive:020473cbaf0ec27bc5d2a72adf33dbc38b145aad41f239eefa66b4d711e46c08",
+          "current_carrier": "partial:category:item:passive:8c70883b0a8f2d57c4c0f122df6dfff58f917699506b0177d5297585e10eac0d"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Brussel Sprout Beater": {
+      "revision": 742054,
+      "url": "/page/Item:Brussel_Sprout_Beater",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Light Hammers",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_named_weapon_marker",
+          "printed": "Everbright",
+          "tooltip": "EverbrightEverbright: Flecks of marble and pearl shimmer across this shield, set within images of bursting stars and beaming suns. An everbright shield will never take damage from rust or acid and can emit a Blinding Flash 3/rest.",
+          "printed_ml": "25",
+          "printed_weapon_type": "Light Hammer / Bludgeoning weapons",
+          "printed_damage": "4[1d4] + 7 Bludgeon, Magic",
+          "printed_critical": "20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "Anniversary Party, Turn in 80 ",
+          "printed_description": "As everyone knows, Oozes mildly dislike brussel sprouts.",
+          "printed_tips": "Introduced with the celebration of the 14th Anniversary (February 2020).",
+          "rank_categories": [
+            "Sentience accepting weapons",
+            "Minimum level 25 weapons",
+            "Binds to account",
+            "Binds on acquire",
+            "Blueshine items",
+            "Anniversary Party reward items",
+            "Ooze Bane 5 items",
+            "Bludgeoning 5 items",
+            "Smashing 12 items",
+            "Everbright items",
+            "Blinding Flash clicky items",
+            "Purple augment slot items",
+            "Weapons",
+            "Light Hammers",
+            "Bludgeoning weapons",
+            "One-handed weapons",
+            "Martial weapons",
+            "Light weapons",
+            "Light Hammers (level 25)",
+            "Update 30 named items",
+            "Update 76 revamped named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+7 Enhancement Bonus+7 Enhancement Bonus: +7 enhancement bonus to attack and damage rolls.",
+            "Ooze Bane 5Ooze Bane 5: This weapon is attuned specifically to disrupt Oozes, dealing an additional 5d10 bane damage vs. Oozes.",
+            "Bludgeoning 5Bludgeoning 5: The edges of this weapon are blunted, dealing an additional 5d6 bludgeon damage on each hit.",
+            "Smashing 12Smashing 12: The edges of this weapon are blunted, dealing an additional 12d6 bludgeoning damage on each critical hit.",
+            "Blinding FlashBlinding FlashCaster level: 5Charges: 3 (3/day) — 3 Charges"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Brussel_Sprout_Beater&oldid=742054",
+          "prior_metadata_revision": 672542,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                7
+              ],
+              [
+                "Ooze Bane",
+                "Bool",
+                1
+              ],
+              [
+                "Bludgeoning",
+                "Bool",
+                1
+              ],
+              [
+                "Smashing",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 672542
+          },
+          "prior_passive_row": {
+            "name": "Brussel Sprout Beater",
+            "url": "/page/Item:Brussel_Sprout_Beater",
+            "type": "Light Hammers",
+            "ml": 25,
+            "slot": "Weapon",
+            "item_revision": 672542,
+            "lines": [
+              "+7 Enhancement Bonus",
+              "Ooze Bane 5",
+              "Bludgeoning 5",
+              "Smashing 12"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ],
+            "category_revision": 670922
+          },
+          "current_passive_row": {
+            "name": "Brussel Sprout Beater",
+            "url": "/page/Item:Brussel_Sprout_Beater",
+            "type": "Light Hammers",
+            "ml": 25,
+            "slot": "Weapon",
+            "item_revision": 742054,
+            "lines": [
+              "+7 Enhancement Bonus",
+              "Ooze Bane 5",
+              "Bludgeoning 5",
+              "Smashing 12"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ],
+            "category_revision": 670922
+          },
+          "prior_carrier": "partial:category:item:passive:f6b603d74fa19dd7df6272f1ecb4c60c503adeb6a34ed7f5e942a45cb453f870",
+          "current_carrier": "partial:category:item:passive:9ba7e099dd3c348d440531a6afa31f5e523a754ca93efa249afc9e74825ffb5a"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowblade (level 10)": {
+      "revision": 744183,
+      "url": "/page/Item:Shadowblade_(level_10)",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_named_weapon_marker",
+          "printed": "Nightmares",
+          "tooltip": "NightmaresNightmares: On Vorpal Hit: If your target has below 500 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell. If your target has above 500 Hit Points, they instead take significant Force damage.",
+          "printed_ml": "10",
+          "printed_weapon_type": "Shortsword / Piercing weapons",
+          "printed_damage": "1.5[1d6] + 4 Force",
+          "printed_critical": "19-20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+          "printed_location": "",
+          "printed_description": "This manifestation of Illusion Magic is made real by your touch. As you increase in level, this weapon will also increase in power. Because it is a manifestation of pure magic rather than a physical weapon, it will dissipate if unequipped.",
+          "printed_tips": "Does not uncenter monks.\n\nImmune to durability damage.",
+          "rank_categories": [
+            "Minimum level 10 weapons",
+            "Binds to character",
+            "Binds on acquire",
+            "Destroyed on Leaving Adventure",
+            "Destroyed on Death",
+            "Destroyed after Logout",
+            "Force items",
+            "Energy Weapons",
+            "Shadowblade items",
+            "Impactful +3 items",
+            "Force Blast 3 items",
+            "Nightmares items",
+            "Weapons",
+            "Short Swords",
+            "Piercing weapons",
+            "One-handed weapons",
+            "Martial weapons",
+            "Light weapons",
+            "Short Swords (level 10)",
+            "Weapons with a CHA attack modifier",
+            "Weapons with a CHA damage modifier",
+            "Named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+4 Enhancement Bonus+4 Enhancement Bonus: +4 enhancement bonus to attack and damage rolls.",
+            "ShadowbladeShadowblade: This blade is made of pure force and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+            "Impactful 3Impactful 3: This effect causes the edges of this weapon to ripple with force, dealing 3d63 to 18 force on each hit.",
+            "Force Blast 3Force Blast 3: This weapon ripples with intense force, dealing 3d63 to 18 Force damage on a successful hit, and an additional 3d63 to 18 Force damage on a critical hit."
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowblade_(level_10)&oldid=744183",
+          "prior_metadata_revision": 707117,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                4
+              ],
+              [
+                "Shadowblade",
+                "Bool",
+                1
+              ],
+              [
+                "Impactful",
+                "Bool",
+                1
+              ],
+              [
+                "Force Blast",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 707117
+          },
+          "prior_passive_row": {
+            "name": "Shadowblade (level 10)",
+            "url": "/page/Item:Shadowblade_(level_10)",
+            "ml": 10,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 707117,
+            "category_revision": 706056,
+            "lines": [
+              "+4 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 3",
+              "Force Blast 3"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "current_passive_row": {
+            "name": "Shadowblade (level 10)",
+            "url": "/page/Item:Shadowblade_(level_10)",
+            "ml": 10,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 744183,
+            "category_revision": 706056,
+            "lines": [
+              "+4 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 3",
+              "Force Blast 3"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "prior_carrier": "partial:category:item:passive:e0c569f59b93c3742ca7de6e80020f6455e27d789d2cb2cff6ec71bb9dc1326f",
+          "current_carrier": "partial:category:item:passive:b9e168d341a4b7af84ca1cf621eec0ad8c11456f4e22f5fbf93f0a582cde9125",
+          "printed_upgrade": "Spell Casting to Shadowblade (level 15)",
+          "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowblade (level 15)": {
+      "revision": 744184,
+      "url": "/page/Item:Shadowblade_(level_15)",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_named_weapon_marker",
+          "printed": "Greater Nightmares",
+          "tooltip": "Greater NightmaresGreater Nightmares: On Vorpal Hit: If your target has below 1,500 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell. If your target has above 1,500 Hit Points, they instead take significant Force damage.",
+          "printed_ml": "15",
+          "printed_weapon_type": "Shortsword / Piercing weapons",
+          "printed_damage": "2[1d6] + 6 Force",
+          "printed_critical": "19-20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+          "printed_location": "",
+          "printed_description": "This manifestation of Illusion Magic is made real by your touch. As you increase in level, this weapon will also increase in power. Because it is a manifestation of pure magic rather than a physical weapon, it will dissipate if unequipped.",
+          "printed_tips": "Does not uncenter monks.\n\nImmune to durability damage.",
+          "rank_categories": [
+            "Minimum level 15 weapons",
+            "Binds to character",
+            "Binds on acquire",
+            "Destroyed on Leaving Adventure",
+            "Destroyed on Death",
+            "Destroyed after Logout",
+            "Force items",
+            "Energy Weapons",
+            "Shadowblade items",
+            "Impactful +4 items",
+            "Force Blast 4 items",
+            "Greater Nightmares items",
+            "Weapons",
+            "Short Swords",
+            "Piercing weapons",
+            "One-handed weapons",
+            "Martial weapons",
+            "Light weapons",
+            "Short Swords (level 15)",
+            "Weapons with a CHA attack modifier",
+            "Weapons with a CHA damage modifier",
+            "Named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+6 Enhancement Bonus+6 Enhancement Bonus: +6 enhancement bonus to attack and damage rolls.",
+            "ShadowbladeShadowblade: This blade is made of pure force and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+            "Impactful 4Impactful 4: This effect causes the edges of this weapon to ripple with force, dealing 4d64 to 24 force on each hit.",
+            "Force Blast 4Force Blast 4: This weapon ripples with intense force, dealing 4d64 to 24 Force damage on a successful hit, and an additional 4d64 to 24 Force damage on a critical hit."
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowblade_(level_15)&oldid=744184",
+          "prior_metadata_revision": 707118,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                6
+              ],
+              [
+                "Shadowblade",
+                "Bool",
+                1
+              ],
+              [
+                "Impactful",
+                "Bool",
+                1
+              ],
+              [
+                "Force Blast",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 707118
+          },
+          "prior_passive_row": {
+            "name": "Shadowblade (level 15)",
+            "url": "/page/Item:Shadowblade_(level_15)",
+            "ml": 15,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 707118,
+            "category_revision": 706056,
+            "lines": [
+              "+6 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 4",
+              "Force Blast 4"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "current_passive_row": {
+            "name": "Shadowblade (level 15)",
+            "url": "/page/Item:Shadowblade_(level_15)",
+            "ml": 15,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 744184,
+            "category_revision": 706056,
+            "lines": [
+              "+6 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 4",
+              "Force Blast 4"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "prior_carrier": "partial:category:item:passive:679aadabbb8510c6abe2426308839e5fc378a4c711fad18840269277a8675197",
+          "current_carrier": "partial:category:item:passive:26458e4ce4db778256e74b7fa2271d1f68f30cbd664d41fc3a1bb7a68ae0f667",
+          "printed_upgrade": "Spell Casting to Shadowblade (level 20)",
+          "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowblade (level 20)": {
+      "revision": 744185,
+      "url": "/page/Item:Shadowblade_(level_20)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_named_weapon_marker",
+          "printed": "Improved Nightmares",
+          "tooltip": "Improved NightmaresImproved Nightmares: On Vorpal Hit: If your target has below 1,000 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell. If your target has above 1,000 Hit Points, they instead take significant Force damage.",
+          "printed_ml": "20",
+          "printed_weapon_type": "Shortsword / Piercing weapons",
+          "printed_damage": "3[1d6] + 8 Force",
+          "printed_critical": "19-20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+          "printed_location": "",
+          "printed_description": "This manifestation of Illusion Magic is made real by your touch. As you increase in level, this weapon will also increase in power. Because it is a manifestation of pure magic rather than a physical weapon, it will dissipate if unequipped.",
+          "printed_tips": "Does not uncenter monks.\n\nImmune to durability damage.",
+          "rank_categories": [
+            "Minimum level 20 weapons",
+            "Binds to character",
+            "Binds on acquire",
+            "Destroyed on Leaving Adventure",
+            "Destroyed on Death",
+            "Destroyed after Logout",
+            "Force items",
+            "Energy Weapons",
+            "Shadowblade items",
+            "Impactful +4 items",
+            "Force Blast 4 items",
+            "Improved Nightmares items",
+            "Weapons",
+            "Short Swords",
+            "Piercing weapons",
+            "One-handed weapons",
+            "Martial weapons",
+            "Light weapons",
+            "Short Swords (level 20)",
+            "Weapons with a CHA attack modifier",
+            "Weapons with a CHA damage modifier",
+            "Named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+8 Enhancement Bonus+8 Enhancement Bonus: +8 enhancement bonus to attack and damage rolls.",
+            "ShadowbladeShadowblade: This blade is made of pure force and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+            "Impactful 4Impactful 4: This effect causes the edges of this weapon to ripple with force, dealing 4d64 to 24 force on each hit.",
+            "Force Blast 4Force Blast 4: This weapon ripples with intense force, dealing 4d64 to 24 Force damage on a successful hit, and an additional 4d64 to 24 Force damage on a critical hit."
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowblade_(level_20)&oldid=744185",
+          "prior_metadata_revision": 707119,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                8
+              ],
+              [
+                "Shadowblade",
+                "Bool",
+                1
+              ],
+              [
+                "Impactful",
+                "Bool",
+                1
+              ],
+              [
+                "Force Blast",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 707119
+          },
+          "prior_passive_row": {
+            "name": "Shadowblade (level 20)",
+            "url": "/page/Item:Shadowblade_(level_20)",
+            "ml": 20,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 707119,
+            "category_revision": 706056,
+            "lines": [
+              "+8 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 4",
+              "Force Blast 4"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "current_passive_row": {
+            "name": "Shadowblade (level 20)",
+            "url": "/page/Item:Shadowblade_(level_20)",
+            "ml": 20,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 744185,
+            "category_revision": 706056,
+            "lines": [
+              "+8 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 4",
+              "Force Blast 4"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "prior_carrier": "partial:category:item:passive:ff7c8860e629d66ad4f76fe1da09f5068e424ebb5afba3de3eb08694a53e8620",
+          "current_carrier": "partial:category:item:passive:99e4bb00f5f1bfc24ccfc7fa93ff1e91260871bb9a94c36c65172c014ba295ad",
+          "printed_upgrade": "Spell Casting to Shadowblade (level 25)",
+          "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowblade (level 25)": {
+      "revision": 744186,
+      "url": "/page/Item:Shadowblade_(level_25)",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_named_weapon_marker",
+          "printed": "Superior Nightmares",
+          "tooltip": "Superior NightmaresSuperior Nightmares: On Vorpal Hit: If your target has below 2,500 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell. If your target has above 2,500 Hit Points, they instead take significant Force damage.",
+          "printed_ml": "25",
+          "printed_weapon_type": "Shortsword / Piercing weapons",
+          "printed_damage": "4[1d6] + 10 Force",
+          "printed_critical": "19-20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+          "printed_location": "",
+          "printed_description": "This manifestation of Illusion Magic is made real by your touch. As you increase in level, this weapon will also increase in power. Because it is a manifestation of pure magic rather than a physical weapon, it will dissipate if unequipped.",
+          "printed_tips": "Does not uncenter monks.\n\nImmune to durability damage.",
+          "rank_categories": [
+            "Minimum level 25 weapons",
+            "Binds to character",
+            "Binds on acquire",
+            "Destroyed on Leaving Adventure",
+            "Destroyed on Death",
+            "Destroyed after Logout",
+            "Force items",
+            "Energy Weapons",
+            "Shadowblade items",
+            "Impactful +5 items",
+            "Force Blast 5 items",
+            "Superior Nightmares items",
+            "Weapons",
+            "Short Swords",
+            "Piercing weapons",
+            "One-handed weapons",
+            "Martial weapons",
+            "Light weapons",
+            "Short Swords (level 25)",
+            "Weapons with a CHA attack modifier",
+            "Weapons with a CHA damage modifier",
+            "Named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+10 Enhancement Bonus+10 Enhancement Bonus: +10 enhancement bonus to attack and damage rolls.",
+            "ShadowbladeShadowblade: This blade is made of pure force and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+            "Impactful 5Impactful 5: This effect causes the edges of this weapon to ripple with force, dealing 5d65 to 30 force on each hit.",
+            "Force Blast 5Force Blast 5: This weapon ripples with intense force, dealing 5d65 to 30 Force damage on a successful hit, and an additional 5d65 to 30 Force damage on a critical hit."
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowblade_(level_25)&oldid=744186",
+          "prior_metadata_revision": 707120,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                10
+              ],
+              [
+                "Shadowblade",
+                "Bool",
+                1
+              ],
+              [
+                "Impactful",
+                "Bool",
+                1
+              ],
+              [
+                "Force Blast",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 707120
+          },
+          "prior_passive_row": {
+            "name": "Shadowblade (level 25)",
+            "url": "/page/Item:Shadowblade_(level_25)",
+            "ml": 25,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 707120,
+            "category_revision": 706056,
+            "lines": [
+              "+10 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 5",
+              "Force Blast 5"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "current_passive_row": {
+            "name": "Shadowblade (level 25)",
+            "url": "/page/Item:Shadowblade_(level_25)",
+            "ml": 25,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 744186,
+            "category_revision": 706056,
+            "lines": [
+              "+10 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 5",
+              "Force Blast 5"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "prior_carrier": "partial:category:item:passive:b17fdaac3a37b6f2516f4b3dd0e70dee4a00dd7b0a41b2d73605e8b9731a52b9",
+          "current_carrier": "partial:category:item:passive:66bc103bebd78bc3c2b23324b63c68d580ee9f624289dbc1b9acd577e9c865ab",
+          "printed_upgrade": "Spell Casting to Shadowblade (level 30)",
+          "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Shadowblade (level 30)": {
+      "revision": 744187,
+      "url": "/page/Item:Shadowblade_(level_30)",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Short Swords",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_named_weapon_marker",
+          "printed": "Sovereign Nightmares",
+          "tooltip": "Sovereign NightmaresSovereign Nightmares: On Vorpal Hit: If your target has below 5,000 Hit Points, a burst of pure terror emanates from this weapon, snuffing out its life as if it were the subject of a Phantasmal Killer spell. If your target has above 5,000 Hit Points, they instead take significant Force damage.",
+          "printed_ml": "30",
+          "printed_weapon_type": "Shortsword / Piercing weapons",
+          "printed_damage": "5[1d6+2] + 15 Force",
+          "printed_critical": "19-20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+          "printed_location": "",
+          "printed_description": "This manifestation of Illusion Magic is made real by your touch. As you increase in level, this weapon will also increase in power. Because it is a manifestation of pure magic rather than a physical weapon, it will dissipate if unequipped.",
+          "printed_tips": "Does not uncenter monks.\n\nImmune to durability damage.",
+          "rank_categories": [
+            "Minimum level 30 weapons",
+            "Binds to character",
+            "Binds on acquire",
+            "Destroyed on Leaving Adventure",
+            "Destroyed on Death",
+            "Destroyed after Logout",
+            "Force items",
+            "Energy Weapons",
+            "Shadowblade items",
+            "Impactful +6 items",
+            "Force Blast 6 items",
+            "Sovereign Nightmares items",
+            "Weapons",
+            "Short Swords",
+            "Piercing weapons",
+            "One-handed weapons",
+            "Martial weapons",
+            "Light weapons",
+            "Short Swords (level 30)",
+            "Weapons with a CHA attack modifier",
+            "Weapons with a CHA damage modifier",
+            "Named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "+15 Enhancement Bonus+15 Enhancement Bonus: +15 enhancement bonus to attack and damage rolls.",
+            "ShadowbladeShadowblade: This blade is made of pure force and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+            "Impactful 6Impactful 6: This effect causes the edges of this weapon to ripple with force, dealing 6d66 to 36 force on each hit.",
+            "Force Blast 6Force Blast 6: This weapon ripples with intense force, dealing 6d66 to 36 Force damage on a successful hit, and an additional 6d66 to 36 Force damage on a critical hit."
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shadowblade_(level_30)&oldid=744187",
+          "prior_metadata_revision": 707121,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                15
+              ],
+              [
+                "Shadowblade",
+                "Bool",
+                1
+              ],
+              [
+                "Impactful",
+                "Bool",
+                1
+              ],
+              [
+                "Force Blast",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 707121
+          },
+          "prior_passive_row": {
+            "name": "Shadowblade (level 30)",
+            "url": "/page/Item:Shadowblade_(level_30)",
+            "ml": 30,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 707121,
+            "category_revision": 706056,
+            "lines": [
+              "+15 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 6",
+              "Force Blast 6"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "current_passive_row": {
+            "name": "Shadowblade (level 30)",
+            "url": "/page/Item:Shadowblade_(level_30)",
+            "ml": 30,
+            "type": "Short Swords",
+            "slot": "Weapon",
+            "item_revision": 744187,
+            "category_revision": 706056,
+            "lines": [
+              "+15 Enhancement Bonus",
+              "Shadowblade",
+              "Impactful 6",
+              "Force Blast 6"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          "prior_carrier": "partial:category:item:passive:3364626c707eafcb80a1bf1f7387abf2a04dc3de36262ab842b624145c43d69f",
+          "current_carrier": "partial:category:item:passive:91b12efd7e932bae9a71cd31fb1dc56a69e5a996d553573c56dbfb7a70c9d992",
+          "printed_upgrade": "",
+          "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Epic Slice": {
+      "revision": 671208,
+      "url": "/page/Item:Epic_Slice",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 5,
+          "raw": 0,
+          "kind": "direct_exact_epic_slice_membership",
+          "printed": "Epic Slice 'n Dice Set",
+          "tooltip": "Epic Slice 'n Dice SetEpic Slice 'n Dice Set: While wearing both items from the Epic Slice 'n Dice Set, you gain:+2 Quality bonus to Seeker+2 Quality bonus to Sneak AttackThey make julienne fries.",
+          "printed_ml": "28",
+          "printed_weapon_type": "Dagger / Piercing weapons",
+          "printed_damage": "4.60[1d4] + 12 Pierce, Magic",
+          "printed_critical": "19-20 / x2",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "Multitude of Menace, End chest",
+          "printed_description": "It slices.",
+          "printed_tips": "",
+          "rank_categories": [
+            "Sentience accepting weapons",
+            "Minimum level 28 weapons",
+            "Binds to account",
+            "Binds on acquire",
+            "Steel items",
+            "Multitude of Menace loot",
+            "Greater Bleeding items",
+            "Heartseeker VI items",
+            "Insightful Seeker +6 items",
+            "Improved Destruction items",
+            "Epic Slice 'n Dice Set set items",
+            "Epic The Devil's Handiwork set items",
+            "Purple augment slot items",
+            "Mythic Weapon Boost items",
+            "Generic Reaper Bonus items",
+            "Weapons",
+            "Daggers",
+            "Piercing weapons",
+            "One-handed weapons",
+            "Simple weapons",
+            "Light weapons",
+            "Daggers (level 28)",
+            "Update 28 named items",
+            "Update 76 revamped named items"
+          ],
+          "printed_adjacent_tooltips": [
+            "Greater BleedingGreater Bleeding: This weapon is precisely sharp and will do an additional 5d85 to 40 damage to targets that are vulnerable to bleeding.",
+            "Heartseeker VIHeartseeker VI: On Critical Hit: 13d613 to 78 Piercing damage from weapons with a x2 Critical Multiplier, 13d813 to 104 Piercing damage from weapons with a x3 Critical Multiplier, and 13d1013 to 130 Piercing damage from weapons with a x4 or greater Critical Multiplier.",
+            "Insightful Seeker +6Insightful Seeker +6: Provides a +6 Insight bonus to confirm critical hits, and a +6 Insight bonus to critical hit damage (before multipliers are applied).",
+            "Improved DestructionImproved Destruction: On Hit: Your target gains a stack of Armor Destruction. (-1 penalty to Armor Class, -1% of its Fortification. 20 Second Duration. Stacks up to 15 times.) This effect may trigger once every second.",
+            "+12 Enhancement Bonus+12 Enhancement Bonus: +12 enhancement bonus to attack and damage rolls.",
+            "Epic The Devil's HandiworkEpic The Devil's Handiwork: While wearing any five items from the Epic The Devil's Handiwork, you gain: +3 Quality bonus to all Ability stats",
+            "Purple Augment Slot",
+            "Mythic Weapon Boost +2 or +4Mythic Weapon Boost +2 or +4: +2 or +4 Mythic bonus to Melee, Ranged, and Universal Spell Power.(This is a rare enchantment that does not show up on all drops of this item.)",
+            "Possible Reaper bonuses (at most one of the following):"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Slice&oldid=671208",
+          "affix_carrier_source": "partial:item:passive:52875cc42947620e766217bfb39b242b5a547920307f72eab88897e53565bce3",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Heartseeker",
+                "Bool",
+                1
+              ],
+              [
+                "Seeker",
+                "Insight",
+                6
+              ],
+              [
+                "Enhancement Bonus (Weapon)",
+                "Enhancement",
+                12
+              ]
+            ],
+            "revid": 671208
+          },
+          "passive_row": {
+            "name": "Epic Slice",
+            "url": "/page/Item:Epic_Slice",
+            "type": "Daggers",
+            "slot": "Weapon",
+            "item_revision": 671208,
+            "ml": 28,
+            "lines": [
+              "Greater Bleeding",
+              "Heartseeker VI",
+              "Insightful Seeker +6",
+              "Improved Destruction",
+              "+12 Enhancement Bonus"
+            ],
+            "coordinates": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                1
+              ],
+              [
+                4,
+                2,
+                2
+              ]
+            ]
+          }
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     }
   }
 }

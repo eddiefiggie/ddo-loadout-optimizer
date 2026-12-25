@@ -9937,7 +9937,7 @@
       "url": "/page/Item:Broccoli_Bashers",
       "type": "Clubs",
       "slot": "Weapon",
-      "item_revision": 628795,
+      "item_revision": 742052,
       "ml": 25,
       "category_revision": 671051,
       "damage_bonus": 7,
@@ -11826,7 +11826,7 @@
       "ml": 10,
       "type": "Short Swords",
       "slot": "Weapon",
-      "item_revision": 707117,
+      "item_revision": 744183,
       "category_revision": 706056,
       "lines": [
         "+4 Enhancement Bonus",
@@ -11858,7 +11858,7 @@
       "ml": 15,
       "type": "Short Swords",
       "slot": "Weapon",
-      "item_revision": 707118,
+      "item_revision": 744184,
       "category_revision": 706056,
       "lines": [
         "+6 Enhancement Bonus",
@@ -11890,7 +11890,7 @@
       "ml": 20,
       "type": "Short Swords",
       "slot": "Weapon",
-      "item_revision": 707119,
+      "item_revision": 744185,
       "category_revision": 706056,
       "lines": [
         "+8 Enhancement Bonus",
@@ -11922,7 +11922,7 @@
       "ml": 25,
       "type": "Short Swords",
       "slot": "Weapon",
-      "item_revision": 707120,
+      "item_revision": 744186,
       "category_revision": 706056,
       "lines": [
         "+10 Enhancement Bonus",
@@ -11954,7 +11954,7 @@
       "ml": 30,
       "type": "Short Swords",
       "slot": "Weapon",
-      "item_revision": 707121,
+      "item_revision": 744187,
       "category_revision": 706056,
       "lines": [
         "+15 Enhancement Bonus",
@@ -13523,7 +13523,7 @@
       "type": "Light Hammers",
       "ml": 25,
       "slot": "Weapon",
-      "item_revision": 672542,
+      "item_revision": 742054,
       "lines": [
         "+7 Enhancement Bonus",
         "Ooze Bane 5",
