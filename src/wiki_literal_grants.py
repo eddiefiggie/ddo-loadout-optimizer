@@ -330,6 +330,27 @@ def restore(item, meta, receipt=None):
             tooltip = f"Damage Reduction {amount}/{qualifier}: {body}"
             if observed["tooltips"].get(str(pos)) != tooltip or o.get("tooltip") != tooltip:
                 raise ValueError(f"{name}: exact damage reduction tooltip or qualifier changed")
+        elif t == DIRECT_PASSIVE and o["kind"] == "direct_exact_devoted_goggles":
+            # Preserve the printed Roman Power rank, exact Heal amount and class qualifier.
+            # New acquisition location is retained as evidence, not a source-only behavior change.
+            fields = {'printed_ml': 'None', 'ml_category': 'No minimum level items', 'printed_item_type': 'Jewelry / Goggles', 'printed_slot': 'Eye', 'printed_binding': 'Bound to Character\xa0on Acquire', 'printed_location': 'Sacrifices, End reward; The Maleficent Cabal chain reward', 'printed_description': "This pair of goggles will augment a cleric's ability to cast spells.", 'printed_tips': ['This item cannot be fed to sentient jewels.'], 'rank_categories': ['No minimum level items', 'Binds to character', 'Binds on acquire', 'Leather items', 'Sacrifices reward items', 'The Maleficent Cabal reward items', 'Heal +3 items', 'Power I items', 'Nonstandard Spell Power items', 'Devoted Heart set items', 'Non-sentient food items', 'Eye items'], 'printed_adjacent_tooltips': ['Devoted HeartDevoted Heart: +36 Equipment bonus to Healing Spell Power'], 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Devoted_Goggles&oldid=741883', 'prior_metadata_revision': 629456, 'prior_typed_affix_receipt': {'affixes': [['Heal', 'Competence', 3]], 'revid': 629456}, 'level_category_row': '9954\tDevoted Goggles\titems\tcatalog\t.27 catalog identity'}
+            exact_lines, exact_tips = ['Heal +3', 'Power I', 'Devoted Heart'], ['Heal +3Heal +3: Passive: +3 Competence bonus to the Heal skill.', 'Power IPower I: Passive: +10 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)', 'Devoted HeartDevoted Heart: +36 Equipment bonus to Healing Spell Power']
+            grants = [{'name': 'Heal', 'type': 'Competence', 'value': '3'}, {'name': 'Power', 'type': 'Enhancement', 'value': '1'}]
+            if ((name, r, proof["ml"], proof["slot"], proof["type"]) != ("Devoted Goggles", 741883, 1, "Goggles", "Eye items")
+                    or (pos, raw) not in ((0, 0), (1, 1))
+                    or lines != exact_lines or observed.get("positions") != [[0, 0], [1, 1]]
+                    or observed["tooltips"] != {str(i): tip for i, tip in enumerate(exact_tips)}
+                    or o.get("tooltip") != exact_tips[pos]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != {'affixes': [['Heal', 'Competence', 3]], 'revid': 741883}
+                    or meta.get("quests") != ["Sacrifices"] or item.get("url_source") != "wiki"
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Devoted Goggles source")
+            grant = grants[pos]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_PASSIVE and o["kind"] == "direct_exact_calitomes_wizardry":
             # The fixed suffix is distinct from the Greater Spark activation;
             # retain the printed Roman rank, not an inferred numeric magnitude.
@@ -1468,6 +1489,25 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_holy_starter_good":
+            # Presence only; exact printed qualifier, without inferring score or damage.
+            fields = {'printed_ml': '10', 'printed_weapon_type': 'Club / Bludgeoning weapons', 'printed_damage': '[1d6] - 1 Bludgeon, Good', 'printed_critical': '20 / x2', 'printed_required_trait': 'Good', 'printed_umd': '26', 'printed_binding': 'Bound to Character\xa0on Acquire', 'printed_location': 'Stone of Experience', 'printed_description': 'This club glows faintly and is inscribed with religious markings.', 'printed_tips': 'Equipment granted from use of Stone of Experience.\nThis weapon does not make monks uncentered.', 'rank_categories': ['Minimum level 10 weapons', 'Binds to character', 'Binds on acquire', 'Wood items', 'Non-sentient food items', 'Starter items', 'Greater Good items', 'Potency 44 items', 'Weapons', 'Clubs', 'Bludgeoning weapons', 'One-handed weapons', 'Simple weapons', 'Clubs (level 10)'], 'printed_adjacent_tooltips': ['-1 Enhancement Bonus-1 Enhancement Bonus: This weapon is less well-made than normal, giving a -1 penalty to attack and damage rolls.', 'StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.', 'Potency +44Potency +44: Passive: +44 Equipment bonus to each Spell Power.'], 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Club_of_the_Holy_Flame_(starter)&oldid=742180', 'prior_metadata_revision': 640746, 'prior_typed_affix_receipt': {'affixes': [['Enhancement Bonus (Weapon)', 'Penalty', -1], ['Potency', 'Equipment', 44]], 'revid': 640746}, 'prior_passive_row': {'name': 'Club of the Holy Flame (starter)', 'url': '/page/Item:Club_of_the_Holy_Flame_(starter)', 'ml': 10, 'slot': 'Weapon', 'type': 'Clubs', 'item_revision': 640746, 'lines': ['-1 Enhancement Bonus', 'Starter', 'Greater Good', 'Potency +44'], 'coordinates': [[0, 0, 0], [3, 1, 3]]}, 'current_passive_row': {'name': 'Club of the Holy Flame (starter)', 'url': '/page/Item:Club_of_the_Holy_Flame_(starter)', 'ml': 10, 'slot': 'Weapon', 'type': 'Clubs', 'item_revision': 742180, 'lines': ['-1 Enhancement Bonus', 'Starter', 'Greater Good', 'Potency +44'], 'coordinates': [[0, 0, 0], [3, 1, 3]]}, 'prior_carrier': 'partial:item:passive:0ac724c1202106007ddebd5280ba78e0f62aec422925822e3d0b598c97655c7b', 'current_carrier': 'partial:item:passive:75cde44bd5965be39f24b0092455f8fe0739886155dae950daf83a000c2e2d07'}
+            tip = 'Greater GoodGreater Good: This weapon is infused with the ultimate power of Good. It does an additional 2d62 to 12 damage to non-good targets and can only be wielded by Good-aligned characters.'
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw)
+                    != ("Club of the Holy Flame (starter)", 742180, 10, "Weapon", "Clubs", 2, 1)
+                    or lines != ['-1 Enhancement Bonus', 'Starter', 'Greater Good', 'Potency +44'] or observed.get("positions") != [[2, 1]]
+                    or observed["tooltips"].get("2") != tip or o.get("tooltip") != tip
+                    or item.get("affix_carrier_source") != fields["current_carrier"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["current_passive_row"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != dict(fields["prior_typed_affix_receipt"], revid=r)
+                    or any(k not in observed or k not in o or observed[k] != v or o[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Greater Good field or carrier")
+            grant = dict(name="Greater Good", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_FLAGS:
             tip = observed["tooltips"].get(str(pos))
             if (o["kind"] not in {"presence", "direct_ranked_bane_presence"} or [pos, raw] not in observed["positions"]
@@ -2032,6 +2072,41 @@ def restore(item, meta, receipt=None):
                     or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
                 raise ValueError(f"{name}: changed exact Penny Whistle activation")
             grant = dict(name="Summon Monster III clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_murlynd_spoon":
+            # One explicit daily use; the page does not print a separate recharge count.
+            fields = {'printed_ml': '5', 'ml_category': 'Minimum level 5 items', 'printed_item_type': 'Jewelry / Trinket', 'printed_slot': 'Trinket', 'printed_binding': 'Unbound', 'printed_location': 'Random, Level ~4 chests/rewards', 'printed_description': 'A simple metal spoon.', 'printed_tips': "Once per day this item will create several servings of a tasteless, sticky mush that is nevertheless quite filling. See Murlynd's Mush. ", 'rank_categories': ['Minimum level 5 items', 'Unbound', 'Gold items', 'Random loot', "Murlynd's Spoon clicky items", 'Trinket items'], 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Murlynd%27s_Spoon&oldid=743926', 'prior_metadata_revision': 647642, 'prior_typed_affix_receipt': {'affixes': [], 'revid': 647642}, 'category': "Murlynd's Spoon clicky items", 'caster_level': 1, 'charges': 1, 'uses_per_day': 1, 'printed_recharge_per_day': None}
+            label, tooltip = "Murlynd's Spoon — 1 Charges", "Murlynd's SpoonMurlynd's SpoonCaster level: 1Charges: 1 (1/day) — 1 Charges"
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw)
+                    != ("Murlynd's Spoon", 743926, 5, "Trinket", "Trinket items", 0, 0)
+                    or lines != [label] or observed.get("positions") != [[0, 0]]
+                    or observed["tooltips"].get("0") != tooltip or o.get("tooltip") != tooltip
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != {'affixes': [], 'revid': 743926}
+                    or item.get("url_source") != 'wiki_receipt_path:be15b52f3d48312a817b8bae9b1386751ce81fa4acf081629f417adf6c117030' or meta.get("quests") != ["Random"]
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Murlynd spoon source")
+            grant = dict(name="Murlynd's Spoon clicky", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_ACTIVATION and o["kind"] == "direct_exact_archivist_mnemonic":
+            # The mnemonic aid and separate set membership are printed separately.
+            fields = {'printed_ml': 'None', 'ml_category': 'No minimum level items', 'printed_item_type': 'Jewelry / Necklace', 'printed_slot': 'Neck', 'printed_binding': 'Bound to Character\xa0on Acquire, Exclusive', 'printed_location': 'The Salvation of Korthos, End reward', 'printed_description': 'This necklace is infused with the spirit of a mighty sorcerer.', 'printed_tips': ['This item cannot be fed to sentient jewels.', 'This is the only equippable item that has Minor Mnemonic Aid enhancement.', 'Also available as part of several Veteran I and Veteran II starter equipment sets.'], 'rank_categories': ['No minimum level items', 'Binds to character', 'Binds on acquire', 'Exclusive', 'Steel items', 'The Salvation of Korthos reward items', 'Mnemonic Aid items', 'Archivist set items', 'Non-sentient food items', 'Neck items'], 'printed_adjacent_tooltips': ['ArchivistArchivist: Spell Points +20 (Non-stacking)'], 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Archivist%27s_Necklace&oldid=741864', 'prior_metadata_revision': 628293, 'prior_typed_affix_receipt': {'affixes': [], 'revid': 628293}, 'category': 'Mnemonic Aid items', 'caster_level': 1, 'charges': 2, 'uses_per_day': 2, 'printed_recharge_per_day': 2, 'printed_restoration': '10-35 spell points'}
+            label, tooltip = 'Minor Mnemonic Aid - 2 Charges (Recharged/Day: 2)', 'Minor  Mnemonic AidRestores 10-35 spell points.Caster level: 1 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 2 (2/day) - 2 Charges (Recharged/Day: 2)'
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw)
+                    != ("Archivist's Necklace", 741864, 1, "Necklace", "Neck items", 0, 0)
+                    or lines != [label, "Archivist"] or observed.get("positions") != [[0, 0]]
+                    or observed["tooltips"].get("0") != tooltip or o.get("tooltip") != tooltip
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != {'affixes': [], 'revid': 741864}
+                    or any(k not in o or k not in observed or o[k] != v or observed[k] != v for k, v in fields.items())):
+                raise ValueError(f"{name}: changed exact Archivist mnemonic aid source")
+            grant = dict(name="Minor Mnemonic Aid clicky", type="Bool", value=1)
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")
             out.insert(raw, grant)

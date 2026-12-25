@@ -5032,6 +5032,73 @@
         ],
         "revid": 628848
       }
+    },
+    "Devoted Goggles": {
+      "ml": 1,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "url": "/page/Item:Devoted_Goggles",
+      "revision": 741883,
+      "lines": [
+        "Heal +3",
+        "Power I",
+        "Devoted Heart"
+      ],
+      "tooltips": {
+        "0": "Heal +3Heal +3: Passive: +3 Competence bonus to the Heal skill.",
+        "1": "Power IPower I: Passive: +10 Enhancement Bonus to Spell Points. (If you have Sorcerer or Favored Soul levels, you gain additional spell points proportionate to the ratio of those levels to other classes)",
+        "2": "Devoted HeartDevoted Heart: +36 Equipment bonus to Healing Spell Power"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "printed_item_type": "Jewelry / Goggles",
+      "printed_slot": "Eye",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_location": "Sacrifices, End reward; The Maleficent Cabal chain reward",
+      "printed_description": "This pair of goggles will augment a cleric's ability to cast spells.",
+      "printed_tips": [
+        "This item cannot be fed to sentient jewels."
+      ],
+      "rank_categories": [
+        "No minimum level items",
+        "Binds to character",
+        "Binds on acquire",
+        "Leather items",
+        "Sacrifices reward items",
+        "The Maleficent Cabal reward items",
+        "Heal +3 items",
+        "Power I items",
+        "Nonstandard Spell Power items",
+        "Devoted Heart set items",
+        "Non-sentient food items",
+        "Eye items"
+      ],
+      "printed_adjacent_tooltips": [
+        "Devoted HeartDevoted Heart: +36 Equipment bonus to Healing Spell Power"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Devoted_Goggles&oldid=741883",
+      "prior_metadata_revision": 629456,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Heal",
+            "Competence",
+            3
+          ]
+        ],
+        "revid": 629456
+      },
+      "level_category_row": "9954\tDevoted Goggles\titems\tcatalog\t.27 catalog identity"
     }
   }
 }

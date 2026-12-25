@@ -6,7 +6,7 @@ HOSTS = {
     "Arcane Goggles": (628287, 1, "Goggles", 1, 1),
     "Archivist's Goggles": (741882, 1, "Goggles", 1, 1),
     "Crystallized Widow's Eye": (629265, 9, "Trinket", 0, 10),
-    "Devoted Goggles": (629456, 1, "Goggles", 1, 1),
+    "Devoted Goggles": (741883, 1, "Goggles", 1, 1),
     "Discarded Ring": (629539, 1, "Ring", 0, 1),
     "Flicker": (699596, 3, "Off Hand", 4, 2),
     "Necromantic Robe": (708622, 2, "Armor", 3, 2),
