@@ -7541,19 +7541,13 @@
         "affix_carrier_source": "numeric:c71cbb9a46923de35f0626b66f19f2b96dc73493d1454d2a03bdf7da0f0f8d8a"
     },
     {
-        "affixes": [
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Calitomes' Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "literal_wiki_source": "f9805bc67bea4d2f4859cafe50c3d29bda29f5c7ec007f8ae2d95329dcdfb2bc"
+        "literal_wiki_source": "15ab9a38f26e08802cdb3b4b0b847a4c6daa073dff6e14ebe1224aab95c42e33"
     },
     {
         "affixes": [],
@@ -8558,17 +8552,12 @@
         "affix_carrier_source": "numeric:0bd31696ad7028dd41dfb843671d57687aef37234308dc8f615445612b31b724"
     },
     {
-        "affixes": [
-            {
-                "name": "Charm Person clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Charming Festival Mask",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e3fbeaf0de4f348260c65241b99427ba3613407a7c32524589f87b37e056cf24"
+        "url_source": "wiki_receipt_path:e3fbeaf0de4f348260c65241b99427ba3613407a7c32524589f87b37e056cf24",
+        "literal_wiki_source": "547ba89dcc9058b41c667df90a087f514054f4cec7c2ba8b8a0b38f8fc9dcd9c"
     },
     {
         "affixes": [],
@@ -17590,20 +17579,14 @@
         "literal_wiki_source": "3287209cb2e8638ea7bf4bc8c98ba2a608cadf4041d3259d070e862ac773dc5a"
     },
     {
-        "affixes": [
-            {
-                "name": "Symbol of Fear clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Emerald Claw Talisman",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:878026fbc5a20cc85d7f54bc1f6b30e97c4b6adf1f2e89f47c4ea08e7e92b0e3",
         "pack_source": "wiki_quests_export:The Necropolis, Part 3",
         "affix_carrier_source": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e",
-        "literal_wiki_source": "ba1f89920b941a8e1b686f94a031d2d0e0ef72b6fc2551798bad74e4f47e54a0"
+        "literal_wiki_source": "59c6a276974c3cd3b117daadf9dad11c9893e2c394f1a4b9989d9c60a584dd16"
     },
     {
         "affixes": [],
@@ -21803,18 +21786,13 @@
         "affix_carrier_source": "lore:8490c0156bb804a112fd6e37e579aa8a3f332487eb779cb33bdfefa2dd9884ea"
     },
     {
-        "affixes": [
-            {
-                "name": "Meteor Swarm clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ruby Encrusted Gauntlets",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b034df31e2060d8d1ea67d665e3e87d3224f08503d59b557ddd8efc0fe497700",
-        "affix_carrier_source": "partial:item:activated:365c5e423552d1c18970a923e98d0947c4781d3f414f958a941a3d05f242e745"
+        "affix_carrier_source": "partial:item:activated:3d2f46c537e4434cc44e63f0cfc4b47a4949390a3d702b65bcffce10ccca59f2",
+        "literal_wiki_source": "c47ba380b1b362021194e4ca337b32b2f5afac0f95532cb1e0946e68f91ecb8e"
     },
     {
         "affixes": [
@@ -24454,17 +24432,12 @@
         "occurrence_source": "09ad90eb94d96efe8f3261dc726315c7abb72ef5cffe7c84da18a1a2bc337a95"
     },
     {
-        "affixes": [
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Feather Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6dbcb4d03db3cf53594adf55d7d7574637f592311c4fc0995b235128d7a399f9"
+        "url_source": "wiki_receipt_path:6dbcb4d03db3cf53594adf55d7d7574637f592311c4fc0995b235128d7a399f9",
+        "literal_wiki_source": "d6aaea7a56e7e9f3167460ea3de7321944c183cba7c4933aa02ccb41403b3140"
     },
     {
         "affixes": [],
@@ -57428,20 +57401,14 @@
         "affix_carrier_source": "numeric:35b2160a79fe6affe68ff0b06f19d4d88e866e6517b64e834dbc5cb088677194"
     },
     {
-        "affixes": [
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Molb's Fist",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0bdf1ecbc084a4526cd54e810fbee5a6e4772843b1ae645f7e4ea7816e771851",
         "pack_source": "wiki_quests_export:Ruins of Threnal",
         "armor_effect_source": "569fe20581b0954968829904976b885606f6680b5817ee05523ff6d00f1855a1",
-        "literal_wiki_source": "673d4c7871df5fec0c6bf01e6d7d60b5f8fffb5249603a01a5e2fc029872db68"
+        "literal_wiki_source": "c76358cf847edeb7e4123a0cafaf2b34aff15ede2279275bbd370a5924947758"
     },
     {
         "affixes": [],
@@ -58598,19 +58565,14 @@
         "armor_effect_source": "38a8b6cd80a47b0162fc8ae7e1b6457b3d3bd657c49658508384a0a12b863527"
     },
     {
-        "affixes": [
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Mysterious Bauble",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:392bc0e1dd07436fae32e58fb541312bf9c9a0c8580d69172dcec83c79ef0d29",
-        "armor_effect_source": "bc5bd67dd8373c2cf66f1c0c9a5033d09507cd7328c109740a8349486bf7f49b"
+        "armor_effect_source": "bc5bd67dd8373c2cf66f1c0c9a5033d09507cd7328c109740a8349486bf7f49b",
+        "literal_wiki_source": "acde9ac3e96f987812442ac5f1f8fb47a28f31c64ff518ee33e6400a1721dd47"
     },
     {
         "affixes": [],
@@ -64725,17 +64687,12 @@
         "affix_carrier_source": "numeric:15011969748965ca38ba68cbd47e03e4647c13984f4f2b4d6d0d0afd254a0504"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Store clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Spell Storing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "97989d3515bdc13916d4474b3542613c74666c0d20ca01a4d6321f0573e1c4f9"
     },
     {
         "affixes": [],
@@ -67911,13 +67868,7 @@
         "affix_carrier_source": "numeric:eca5b60490d6184823bf79c4b350cbfe4bdf0358917dd84794a22197af400dab"
     },
     {
-        "affixes": [
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Shadowmail (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -67926,7 +67877,7 @@
         "url_source": "wiki_receipt_path:e1420fbb05070fdf90758f89900588ae278674a1400017e3ee5b34935a894192",
         "affix_carrier_source": "partial:category:0:0:9e9c16873957cb27952deca099979c1f44b91d57af4787b948fe6588b48fc345",
         "occurrence_source": "a0a56fe8cc0bcf97ea0952cafb44c79d8487079b951d664b943f3572fb3170cf",
-        "literal_wiki_source": "522b2f9c46fec2d76f74501328aa9bf63a16ac61274ec9dc0634db75abee3acc"
+        "literal_wiki_source": "4437ea2af3eba64e8d2465863ece81d1456190247a42a9a80fd806fa6555664b"
     },
     {
         "affixes": [],
@@ -67953,13 +67904,7 @@
         "literal_wiki_source": "4cf4019db0176d494eeb0e9c04f5ef72014afb9ab385433b78265ba3c1dac8f9"
     },
     {
-        "affixes": [
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Shadowmail (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -67968,16 +67913,10 @@
         "url_source": "wiki_receipt_path:bfad5d5f5cc6672c1b8d8b8c95efb4ecb22756be1adf5dbe5b0c0c4458ddbee1",
         "affix_carrier_source": "partial:category:0:0:c62d6c61bc2fa7e13ed770220340db1cb43cd937291dcb46ca35fbd14bccd3e7",
         "occurrence_source": "f3126aa991a43c38fa673061a645134cbd6646654a50eea37ae092237ad90236",
-        "literal_wiki_source": "8a4a95a9251ed595dd0c7911cef655d219e4c1e13301059bbf052527afb17977"
+        "literal_wiki_source": "a928a0570419affca238bd94349261463544d12c5754594d4131e5e3a58dc89b"
     },
     {
-        "affixes": [
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Shadowmail (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -67986,7 +67925,7 @@
         "url_source": "wiki_receipt_path:50b352a2a2818abd0a72681e00a892a875fe366cbfcea5cfc7412e8dd571cd26",
         "affix_carrier_source": "partial:category:0:0:7705faed227a60c7f2acbcdd0fb3e06022c71c192570ca31e75a1cd907b5b922",
         "occurrence_source": "c393d16981952902985486a696dde775a90eddbad49e68ad5aeb5f9ec8d65e2f",
-        "literal_wiki_source": "16343abf7697b29e81a1188266c3ad26fbac647140bf56a205be256a643166cf"
+        "literal_wiki_source": "82688eddca4b62f27044bc7369799429092c7a0be7b881115be44759ff1b7a9d"
     },
     {
         "affixes": [],
@@ -71843,11 +71782,6 @@
     {
         "affixes": [
             {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Upgrade",
                 "type": "Bool",
                 "value": 1
@@ -71860,7 +71794,8 @@
         "url_source": "wiki_receipt_path:3ecec33db28b48adfc3cdf72ad875566be7ea7120e0b22bc0f128591aabbf569",
         "ordered_roll_source": "794a04852b53925095ec0e2e21ef18bbec2a778ab78f2621338b1560ef3c82c9",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "dae4dfbc0edae0e3c02d75e5ec7a6bce552629d4e85f99ef9ebba8ed90cc0714"
+        "occurrence_source": "dae4dfbc0edae0e3c02d75e5ec7a6bce552629d4e85f99ef9ebba8ed90cc0714",
+        "literal_wiki_source": "86aa39ec644101a6a267e6e6fd9e4954718fc1f5821b4ce4fca220d208edc852"
     },
     {
         "affixes": [],

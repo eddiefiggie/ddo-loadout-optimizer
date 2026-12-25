@@ -19479,7 +19479,7 @@
    "ml": 20,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 630349,
+   "revid": 739970,
    "quests": []
   },
   "Epic Sacred Band": {
@@ -21866,7 +21866,7 @@
    "quests": [
     "Redemption (quest)"
    ],
-   "revid": 630745
+   "revid": 741872
   },
   "Feline-Faced Buckle": {
    "ml": 15,
@@ -57506,7 +57506,7 @@
    "quests": [
     "Sands of Menechtarun"
    ],
-   "revid": 634263
+   "revid": 731229
   },
   "Ring of Spellcasting": {
    "ml": 1,

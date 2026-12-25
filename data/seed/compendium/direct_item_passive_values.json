@@ -4964,6 +4964,74 @@
       "printed_adjacent_tooltips": [
         "MasterworkMasterwork: This armor is more finely crafted than normal, reducing the Armom Check Penalty by 1."
       ]
+    },
+    "Calitomes' Sash": {
+      "ml": 18,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Calitomes%27_Sash",
+      "revision": 628848,
+      "lines": [
+        "Greater Spark - 3 Charges (Recharged/Day: 3)",
+        "Wizardry VI",
+        "Air Savant",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": " Wizardry VIWizardry VI: This item grants the wearer +150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items."
+      },
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "printed_ml": "18",
+      "printed_item_type": "Clothing / Belt",
+      "printed_slot": "Waist",
+      "printed_binding": "Bound to Character on Acquire, Exclusive",
+      "printed_location": "Sins of Attrition, Any End Chest; Tower of Despair, Nythirios chest",
+      "printed_description": "This finely embroidered azure sash was worn by the Air Savant, Calitomes, when she journeyed to Shavarath to assist the Angelic Host.",
+      "rank_categories": [
+        "Minimum level 18 items",
+        "Binds to character",
+        "Binds on acquire",
+        "Exclusive",
+        "Leather items",
+        "Sins of Attrition loot",
+        "Greater Spark items",
+        "Wizardry VI items",
+        "Air Savant set items",
+        "Generic Reaper Bonus items",
+        "Reaper Belt Enchantment items",
+        "Waist items",
+        "Tower of Despair loot"
+      ],
+      "printed_adjacent_tooltips": [
+        "Greater SparkGreater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes. - 3 Charges (Recharged/Day: 3)",
+        "Air SavantAir Savant: This item is one of the two pieces of the Air Savant set. When both items are equipped, you gain a +2% Artifact bonus to your Electric Spell Critical Chance."
+      ],
+      "printed_conditional_reaper": [
+        "Reaper Belt EnchantmentReaper Belt Enchantment: +10 Reaper Bonus to hit points, and +3 PRR",
+        "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+        "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+        "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Calitomes%27_Sash&oldid=628848",
+      "wizardry_rule_revision": 617801,
+      "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+      "rank": 6,
+      "rule_type": "Enhancement",
+      "typed_item_receipt": {
+        "affixes": [
+          [
+            "Wizardry",
+            "Enhancement",
+            6
+          ]
+        ],
+        "revid": 628848
+      }
     }
   }
 }
