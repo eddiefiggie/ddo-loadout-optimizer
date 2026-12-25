@@ -19952,6 +19952,104 @@
           "adjacent_hp_tooltip": "Hit Points +50Hit Points +50: Passive: +50 Enhancement Bonus to Hit Points"
         }
       ]
+    },
+    "Cormyrian Chainmail Shirt": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Cormyrian_Chainmail_Shirt",
+      "revision": 744769,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_cormyrian_challenge_marker",
+          "printed": "See: Eveningstar Challenge Pack",
+          "source_evidence_sha": "514271b961a905fc14fde463c94fe264ebed34c77ceac98f3aaa731eb9c15242"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Packrat's Rat Pack": {
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Packrat%27s_Rat_Pack",
+      "revision": 685489,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Carrying Capacity +5",
+          "tooltip": "Carrying Capacity +5Carrying Capacity +5: You gain a +5 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +5 Strength.",
+          "rank_category": "Carrying Capacity +5 items",
+          "source_evidence_sha": "244c697653920dc53294cbedc74dbaeb87745364e548ef5e9d8b5a089de67cbc"
+        }
+      ]
+    },
+    "Legendary Packrat's Rat Pack": {
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Packrat%27s_Rat_Pack",
+      "revision": 685411,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Carrying Capacity +15",
+          "tooltip": "Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength.",
+          "rank_category": "Carrying Capacity +15 items",
+          "source_evidence_sha": "6bcca488d14e4dd630f454a035f932f8dbb0b9e83f8d147c87ae5bf9077fb316"
+        }
+      ]
+    },
+    "Legendary Official Kobold Union Buckle": {
+      "ml": 33,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Legendary_Official_Kobold_Union_Buckle",
+      "revision": 685405,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Carrying Capacity +15",
+          "tooltip": "Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength.",
+          "rank_category": "Carrying Capacity +15 items",
+          "source_evidence_sha": "874cbc71ec994aeac4c2efff5dd47ddd14c87e4ac01e7d6dbde0fe4a84df3c0c"
+        }
+      ]
+    },
+    "Seal of House Avithoul": {
+      "ml": 21,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Seal_of_House_Avithoul",
+      "revision": 677131,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Improved Deception",
+          "tooltip": "Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.",
+          "rank_category": "Improved Deception items",
+          "source_evidence_sha": "4a301457bc923d195bf07dfea301366ab5f30476572fe261814ef338c6772428"
+        }
+      ]
     }
   }
 }

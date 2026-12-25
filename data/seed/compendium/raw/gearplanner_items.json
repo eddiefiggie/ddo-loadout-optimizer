@@ -10534,17 +10534,12 @@
         "literal_wiki_source": "d411c523523045b5c7f1a707a0fd7792f1f05c822be3c504ec2c809bedb72634"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Chainmail Shirt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7feb5dab2a451c4ae982d4ab066ace4f0aaf09159450edc8de0df2e5cf0792cf"
+        "url_source": "wiki_receipt_path:7feb5dab2a451c4ae982d4ab066ace4f0aaf09159450edc8de0df2e5cf0792cf",
+        "literal_wiki_source": "97c4767d078102e102f87ee39bd16c98779c337448fc07ca5b0cc4b0a245d190"
     },
     {
         "affixes": [],
@@ -47105,19 +47100,14 @@
         "affix_carrier_source": "numeric:ce6be78f92616b4e362c6e734088ddc312fa1cdc54d386fecdd46770a375d4e4"
     },
     {
-        "affixes": [
-            {
-                "name": "Carrying Capacity",
-                "type": "Enhancement",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Official Kobold Union Buckle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:393ba498f223e174149f1fa78df185a8cf703e124697851eaf8e54429b7296a5",
-        "affix_carrier_source": "partial:lines:3ef68e1353e26702451c68c4cccace43626b69e942707d8b821abf1b7f181924"
+        "affix_carrier_source": "partial:lines:3ef68e1353e26702451c68c4cccace43626b69e942707d8b821abf1b7f181924",
+        "literal_wiki_source": "28615d6372208411793c59ff934d96e3d1bfc4c341f473c5858dd5ebd4e5530b"
     },
     {
         "affixes": [],
@@ -47251,19 +47241,14 @@
         "affix_carrier_source": "numeric:49d9a42c2415e9bf7727515cb878cfd164150cae9e76b1dd5e09b0fe795f39b6"
     },
     {
-        "affixes": [
-            {
-                "name": "Carrying Capacity",
-                "type": "Enhancement",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Packrat's Rat Pack",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:01eed5d776a6fbc2d864746816db0b86f862ee6d34df444e34f2c5efd08d4035",
-        "affix_carrier_source": "partial:item:passive:95dbf24b87c0a5eb617bee6c883a0ee27574344590661e316d1fae924b06f25d"
+        "affix_carrier_source": "partial:item:passive:95dbf24b87c0a5eb617bee6c883a0ee27574344590661e316d1fae924b06f25d",
+        "literal_wiki_source": "0f3922a3a54b320768d90025a1da4e85b5af2f6940a47fd24592f9874550b7b2"
     },
     {
         "affixes": [],
@@ -60315,19 +60300,14 @@
         "affix_carrier_source": "numeric:bb4b030f4805c3dacfd63aaf9854c8e1abd9cd92ad67178b1af0c2557e209b8c"
     },
     {
-        "affixes": [
-            {
-                "name": "Carrying Capacity",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Packrat's Rat Pack",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e03ad2c917ced2b907d110a18917ea93cf685dd9cba0a076f296fbbe0edd8f56",
-        "affix_carrier_source": "partial:item:passive:97a0f8116902b5431df5991658df58b88065958baab2a53fe2ba214e4e78e4d5"
+        "affix_carrier_source": "partial:item:passive:97a0f8116902b5431df5991658df58b88065958baab2a53fe2ba214e4e78e4d5",
+        "literal_wiki_source": "81fd498e8289ee4fedcd071406c7fd618e82cf374796ec589eb37c65a51a4c1f"
     },
     {
         "affixes": [],
@@ -66853,20 +66833,15 @@
         "affix_carrier_source": "numeric:61854ea796f67b31d4e5662a702bcdddda70a07b5eb79abee75e57cff96a7458"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Seal of House Avithoul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2ae4a91816e55b747a29ab76fe99212e03f781a91fc6a028b67f9c54685b19a6",
         "ordered_roll_source": "8aec8ab94ab3b237e7371b7dbe712faafb8bf231001d5dabf2eec39b2603eb4c",
-        "armor_effect_source": "31f98b1f6e4680a523c0d8a8087431a3bf31f45ff910b6a8d7912b83fdec05e7"
+        "armor_effect_source": "31f98b1f6e4680a523c0d8a8087431a3bf31f45ff910b6a8d7912b83fdec05e7",
+        "literal_wiki_source": "a2a7886293f75241164bed1984abecaac6a711084bc4ac5d46785af234ac8f6b"
     },
     {
         "affixes": [],

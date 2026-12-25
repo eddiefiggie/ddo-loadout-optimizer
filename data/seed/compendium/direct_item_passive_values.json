@@ -5471,6 +5471,439 @@
       "rank_categories": [
         "Lightning Guard VII items"
       ]
+    },
+    "Packrat's Rat Pack": {
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Packrat%27s_Rat_Pack",
+      "revision": 685489,
+      "lines": [
+        "Dodge +3%",
+        "Insightful Dodge +1%",
+        "Dusk",
+        "Natural Armor +3",
+        "Carrying Capacity +5",
+        "Blue Augment Slot",
+        "Sun Augment Slot",
+        "Mythic Cloak Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Dodge +3% Dodge +3%: +3% Enhancement bonus to Dodge.",
+        "1": "Insightful Dodge +1%Insightful Dodge +1%: +1% Insight bonus to Dodge.",
+        "2": "DuskDusk: Equipping this item engulfs you in twilight shadows. Attacks from enemies have a 10% chance to miss you due to concealment.",
+        "3": "Natural Armor +3Natural Armor +3: Passive: +3 Natural Armor Bonus to Armor Class.",
+        "4": "Carrying Capacity +5Carrying Capacity +5: You gain a +5 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +5 Strength."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "categories": {
+        "4": "Carrying Capacity +5 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Packrat%27s_Rat_Pack&oldid=685489",
+      "direct_fields": {
+        "raw": 6136,
+        "name": "Packrat's Rat Pack",
+        "revision": 685489,
+        "url": "https://ddowiki.com/page/Item:Packrat%27s_Rat_Pack",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Packrat%27s_Rat_Pack&oldid=685489",
+        "ml": 4,
+        "slot": "Back",
+        "item_type": "Clothing / Cloak",
+        "category": "Back items",
+        "binding": "Bound to Account on Acquire",
+        "location": "The Knife's Edge, end chest",
+        "lines": [
+          "Dodge +3%",
+          "Insightful Dodge +1%",
+          "Dusk",
+          "Natural Armor +3",
+          "Carrying Capacity +5",
+          "Blue Augment Slot",
+          "Sun Augment Slot",
+          "Mythic Cloak Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Dodge +3% Dodge +3%: +3% Enhancement bonus to Dodge.",
+          "Insightful Dodge +1%Insightful Dodge +1%: +1% Insight bonus to Dodge.",
+          "DuskDusk: Equipping this item engulfs you in twilight shadows. Attacks from enemies have a 10% chance to miss you due to concealment.",
+          "Natural Armor +3Natural Armor +3: Passive: +3 Natural Armor Bonus to Armor Class.",
+          "Carrying Capacity +5Carrying Capacity +5: You gain a +5 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +5 Strength."
+        ],
+        "rank_category": "Carrying Capacity +5 items",
+        "position": 4,
+        "legacy": {
+          "name": "Carrying Capacity",
+          "type": "Enhancement",
+          "value": "5"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Dodge",
+              "Enhancement",
+              3
+            ],
+            [
+              "Dodge",
+              "Insight",
+              1
+            ],
+            [
+              "Dusk",
+              "Bool",
+              1
+            ],
+            [
+              "Armor Class",
+              "Natural",
+              3
+            ]
+          ],
+          "revid": 685489
+        }
+      }
+    },
+    "Legendary Packrat's Rat Pack": {
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Packrat%27s_Rat_Pack",
+      "revision": 685411,
+      "lines": [
+        "Dodge +14%",
+        "Insightful Dodge +6%",
+        "Lesser Displacement",
+        "Natural Armor +14",
+        "Carrying Capacity +15",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Sun Augment Slot",
+        "Mythic Cloak Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Dodge +14% Dodge +14%: +14% Enhancement bonus to Dodge.",
+        "1": "Insightful Dodge +6%Insightful Dodge +6%: +6% Insight bonus to Dodge.",
+        "2": "Lesser DisplacementLesser Displacement: Equipping this item causes light to distort around you. Attacks from enemies have a 25% chance to miss you due to concealment.",
+        "3": "Natural Armor +14Natural Armor +14: Passive: +14 Natural Armor Bonus to Armor Class.",
+        "4": "Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "categories": {
+        "4": "Carrying Capacity +15 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Packrat%27s_Rat_Pack&oldid=685411",
+      "direct_fields": {
+        "raw": 4808,
+        "name": "Legendary Packrat's Rat Pack",
+        "revision": 685411,
+        "url": "https://ddowiki.com/page/Item:Legendary_Packrat%27s_Rat_Pack",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Packrat%27s_Rat_Pack&oldid=685411",
+        "ml": 33,
+        "slot": "Back",
+        "item_type": "Clothing / Cloak",
+        "category": "Back items",
+        "binding": "Bound to Account on Acquire",
+        "location": "The Knife's Edge, end chest",
+        "lines": [
+          "Dodge +14%",
+          "Insightful Dodge +6%",
+          "Lesser Displacement",
+          "Natural Armor +14",
+          "Carrying Capacity +15",
+          "Green Augment Slot",
+          "Colorless Augment Slot",
+          "Sun Augment Slot",
+          "Mythic Cloak Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Dodge +14% Dodge +14%: +14% Enhancement bonus to Dodge.",
+          "Insightful Dodge +6%Insightful Dodge +6%: +6% Insight bonus to Dodge.",
+          "Lesser DisplacementLesser Displacement: Equipping this item causes light to distort around you. Attacks from enemies have a 25% chance to miss you due to concealment.",
+          "Natural Armor +14Natural Armor +14: Passive: +14 Natural Armor Bonus to Armor Class.",
+          "Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength."
+        ],
+        "rank_category": "Carrying Capacity +15 items",
+        "position": 4,
+        "legacy": {
+          "name": "Carrying Capacity",
+          "type": "Enhancement",
+          "value": "15"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Dodge",
+              "Enhancement",
+              14
+            ],
+            [
+              "Dodge",
+              "Insight",
+              6
+            ],
+            [
+              "Lesser Displacement",
+              "Bool",
+              1
+            ],
+            [
+              "Armor Class",
+              "Natural",
+              14
+            ]
+          ],
+          "revid": 685411
+        }
+      }
+    },
+    "Legendary Official Kobold Union Buckle": {
+      "ml": 33,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Legendary_Official_Kobold_Union_Buckle",
+      "revision": 685405,
+      "lines": [
+        "Speed +30%",
+        "Haggle +21",
+        "Tumble +21",
+        "Carrying Capacity +15",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Moon Augment Slot",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Speed +30% Speed +30%: +30% enhancement bonus to movement speed, 15% bonus to attack speed.",
+        "1": "Haggle +21Haggle +21: Passive: +21 Competence bonus to the Haggle skill.",
+        "2": "Tumble +21Tumble +21: Passive: +21 Competence bonus to the Tumble skill.",
+        "3": "Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "categories": {
+        "3": "Carrying Capacity +15 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Official_Kobold_Union_Buckle&oldid=685405",
+      "direct_fields": {
+        "raw": 4794,
+        "name": "Legendary Official Kobold Union Buckle",
+        "revision": 685405,
+        "url": "https://ddowiki.com/page/Item:Legendary_Official_Kobold_Union_Buckle",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Official_Kobold_Union_Buckle&oldid=685405",
+        "ml": 33,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Account on Acquire",
+        "location": "Sleeping with the Fishes, end chest",
+        "lines": [
+          "Speed +30%",
+          "Haggle +21",
+          "Tumble +21",
+          "Carrying Capacity +15",
+          "Green Augment Slot",
+          "Colorless Augment Slot",
+          "Moon Augment Slot",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Speed +30% Speed +30%: +30% enhancement bonus to movement speed, 15% bonus to attack speed.",
+          "Haggle +21Haggle +21: Passive: +21 Competence bonus to the Haggle skill.",
+          "Tumble +21Tumble +21: Passive: +21 Competence bonus to the Tumble skill.",
+          "Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength."
+        ],
+        "rank_category": "Carrying Capacity +15 items",
+        "position": 3,
+        "legacy": {
+          "name": "Carrying Capacity",
+          "type": "Enhancement",
+          "value": "15"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Speed",
+              "Enhancement",
+              30
+            ],
+            [
+              "Haggle",
+              "Competence",
+              21
+            ],
+            [
+              "Tumble",
+              "Competence",
+              21
+            ]
+          ],
+          "revid": 685405
+        },
+        "adjacent_table": "ordered_numeric_category_rows",
+        "adjacent_receipt": {
+          "name": "Legendary Official Kobold Union Buckle",
+          "url": "/page/Item:Legendary_Official_Kobold_Union_Buckle",
+          "ml": 33,
+          "printed_ml": "33",
+          "type": "Waist items",
+          "slot": "Belt",
+          "category_revision": 206367,
+          "item_revision": 685405,
+          "lines": [
+            "Speed +30%",
+            "Haggle +21",
+            "Tumble +21",
+            "Carrying Capacity +15"
+          ],
+          "positions": [
+            0,
+            1,
+            2
+          ]
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:393ba498f223e174149f1fa78df185a8cf703e124697851eaf8e54429b7296a5",
+          "affix_carrier_source": "partial:lines:3ef68e1353e26702451c68c4cccace43626b69e942707d8b821abf1b7f181924"
+        }
+      }
+    },
+    "Seal of House Avithoul": {
+      "ml": 21,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Seal_of_House_Avithoul",
+      "revision": 677131,
+      "lines": [
+        "One of the following:\nDexterity +7\nInsightful Dexterity +2\nWisdom +7\nInsightful Wisdom +2",
+        "Sneak Attack Bonus +5",
+        "Insightful Sneak Attack Bonus +3",
+        "Improved Deception",
+        "Mythic Ring Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": "One of the following:\n Dexterity +7 Dexterity +7: This item makes the wearer more nimble and dexterous, granting a +7 Enhancement bonus to Dexterity.\nInsightful Dexterity +2Insightful Dexterity +2: This item makes the wearer more nimble and dexterous, granting a +2 Insight bonus to Dexterity.\n Wisdom +7 Wisdom +7: This item makes the wearer more in tune with her surroundings, granting a +7 Enhancement bonus to Wisdom.\nInsightful Wisdom +2Insightful Wisdom +2: This item makes the wearer more in tune with her surroundings, granting a +2 Insight bonus to Wisdom.",
+        "1": "  Sneak Attack Bonus +5  Sneak Attack Bonus +5 : Provides a +5 Enhancement modifier to your attack bonus and a +8 Enhancement bonus to damage for any attack that would qualify as a Sneak Attack, even if the wielder is not a Rogue.",
+        "2": " Insightful Sneak Attack Bonus +3 Insightful Sneak Attack Bonus +3 : Provides a +3 Insightful modifier to your attack bonus and a +5 Insightful bonus to damage for any attack that would qualify as a Sneak Attack, even if the wielder is not a Rogue.",
+        "3": "Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "categories": {
+        "3": "Improved Deception items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Seal_of_House_Avithoul&oldid=677131",
+      "direct_fields": {
+        "raw": 6810,
+        "name": "Seal of House Avithoul",
+        "revision": 677131,
+        "url": "https://ddowiki.com/page/Item:Seal_of_House_Avithoul",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Seal_of_House_Avithoul&oldid=677131",
+        "ml": 21,
+        "slot": "Finger",
+        "item_type": "Jewelry / Ring",
+        "category": "Finger items",
+        "binding": "Bound to Character on Equip",
+        "location": "The House of Broken Chains, Magroph Avithoul chest",
+        "lines": [
+          "One of the following:\nDexterity +7\nInsightful Dexterity +2\nWisdom +7\nInsightful Wisdom +2",
+          "Sneak Attack Bonus +5",
+          "Insightful Sneak Attack Bonus +3",
+          "Improved Deception",
+          "Mythic Ring Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          "One of the following:\n Dexterity +7 Dexterity +7: This item makes the wearer more nimble and dexterous, granting a +7 Enhancement bonus to Dexterity.\nInsightful Dexterity +2Insightful Dexterity +2: This item makes the wearer more nimble and dexterous, granting a +2 Insight bonus to Dexterity.\n Wisdom +7 Wisdom +7: This item makes the wearer more in tune with her surroundings, granting a +7 Enhancement bonus to Wisdom.\nInsightful Wisdom +2Insightful Wisdom +2: This item makes the wearer more in tune with her surroundings, granting a +2 Insight bonus to Wisdom.",
+          "  Sneak Attack Bonus +5  Sneak Attack Bonus +5 : Provides a +5 Enhancement modifier to your attack bonus and a +8 Enhancement bonus to damage for any attack that would qualify as a Sneak Attack, even if the wielder is not a Rogue.",
+          " Insightful Sneak Attack Bonus +3 Insightful Sneak Attack Bonus +3 : Provides a +3 Insightful modifier to your attack bonus and a +5 Insightful bonus to damage for any attack that would qualify as a Sneak Attack, even if the wielder is not a Rogue.",
+          "Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time."
+        ],
+        "rank_category": "Improved Deception items",
+        "position": 3,
+        "legacy": {
+          "name": "Improved Deception",
+          "type": "Enhancement",
+          "value": "5"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Improved Deception",
+              "Enhancement",
+              5
+            ]
+          ],
+          "revid": 677131
+        },
+        "adjacent_table": "armor_effect_prefixes",
+        "adjacent_receipt": {
+          "slot": "Ring",
+          "type": "Finger items",
+          "ml": 21,
+          "name": "Seal of House Avithoul",
+          "url": "/page/Item:Seal_of_House_Avithoul",
+          "revision": 677131,
+          "wiki_type": "Jewelry/Ring",
+          "race_required": "None",
+          "prefix": [
+            "One of the following",
+            "Sneak Attack Bonus +5",
+            "Insightful Sneak Attack Bonus +3"
+          ],
+          "positions": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "tooltips": {
+            "One of the following": "One selectable Dexterity or Wisdom bonus: +7 Enhancement or +2 Insight.",
+            "Sneak Attack Bonus +5": "+5 Enhancement attack and +8 Enhancement damage on qualifying sneak attacks, even for non-Rogues.",
+            "Insightful Sneak Attack Bonus +3": "+3 Insight attack and +5 Insight damage on qualifying sneak attacks, even for non-Rogues."
+          },
+          "projection_scope": "Hit components only. #1311 separately restores both qualifying damage components."
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:2ae4a91816e55b747a29ab76fe99212e03f781a91fc6a028b67f9c54685b19a6",
+          "ordered_roll_source": "8aec8ab94ab3b237e7371b7dbe712faafb8bf231001d5dabf2eec39b2603eb4c",
+          "armor_effect_source": "31f98b1f6e4680a523c0d8a8087431a3bf31f45ff910b6a8d7912b83fdec05e7"
+        }
+      }
     }
   }
 }

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12252026.8 sources five more fixed placements from exact revision-bound DDO Wiki fields: the Cormyrian Chainmail Shirt cross-reference, three explicit Carrying Capacity enhancements, and Improved Deception on the Seal of House Avithoul. The carrying-capacity bonus does not imply general Strength, the named deception grant preserves its explicit scope, and independent nearby grants and random-roll choices remain unchanged. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,141 of 26,528 (98.54%), leaving 387 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12252026.7 sources six more fixed placements from exact revision-bound DDO Wiki fields covering the independently captured summon marker, Enhanced Bloodrage, two Lesser Divine Augmentation spell ceilings, Improved Cold Augmentation and Lightning Guard. Explicit effect qualifiers and prior adjacent grants are preserved; conflicting Arcane Augmentation and Improved Deception remain held. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,136 of 26,528 (98.52%), leaving 392 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12252026.6 sources eight more fixed placements from exact revision-bound DDO Wiki fields on Cormyrian armor and clothing. Only the explicitly printed Eveningstar Challenge Pack cross-reference is sourced; random enchantments and alternate minimum levels are not inferred. The Chainmail Shirt alias discrepancy remains held. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,130 of 26,528 (98.50%), leaving 398 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -272,7 +274,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12252026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12252026.8 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

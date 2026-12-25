@@ -74,6 +74,12 @@ def _rows(path):
 
 # Each exact retained source licenses only this printed passive.
 _DIRECT_PASSIVE_FIELDS = {
+    # Independently sourced fixed carriers; preserve the already-sourced nearby effects.
+    'Legendary Official Kobold Union Buckle': (685405, 3, 'Carrying Capacity +15', 'Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength.', {'name': 'Carrying Capacity', 'type': 'Enhancement', 'value': '15'}),
+    'Seal of House Avithoul': (677131, 3, 'Improved Deception', 'Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.', {'name': 'Improved Deception', 'type': 'Enhancement', 'value': '5'}),
+    # Each variant explicitly limits this Enhancement bonus to carrying capacity.
+    "Packrat's Rat Pack": (685489, 4, 'Carrying Capacity +5', 'Carrying Capacity +5Carrying Capacity +5: You gain a +5 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +5 Strength.', {'name': 'Carrying Capacity', 'type': 'Enhancement', 'value': '5'}),
+    "Legendary Packrat's Rat Pack": (685411, 4, 'Carrying Capacity +15', 'Carrying Capacity +15Carrying Capacity +15: You gain a +15 Enhancement Bonus to Carrying Capacity, increasing your Carrying Capacity as if you had an additional +15 Strength.', {'name': 'Carrying Capacity', 'type': 'Enhancement', 'value': '15'}),
     'Black Pearl Ring': (628574, 1, 'Frozen Depths Lore +22%', 'Frozen Depths Lore +22: Passive: Your Negative, Poison and Cold spells gain a +22% Equipment bonus to their chance to critical hit.', {'name': 'Frozen Depths Lore', 'type': 'Equipment', 'value': '22'}),
     'Slice': (671155, 4, '+5 Enhancement Bonus',
         '+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls.', {'name': 'Enhancement Bonus (Weapon)', 'type': 'Enhancement', 'value': '+5'}),
@@ -449,6 +455,40 @@ def restore(item, meta, receipt=None):
                     or (r, pos, lines[pos], o.get("tooltip")) != expected[:4]
                     or observed["tooltips"].get(str(pos)) != expected[3]):
                 raise ValueError(f"{name}: direct passive source or tooltip changed")
+            if name in ("Legendary Official Kobold Union Buckle", "Seal of House Avithoul"):
+                variants = {
+                    'Legendary Official Kobold Union Buckle': (33, 'Belt', 'Waist items', 3, 'Carrying Capacity +15 items', 'https://ddowiki.com/index.php?title=Item:Legendary_Official_Kobold_Union_Buckle&oldid=685405', '874cbc71ec994aeac4c2efff5dd47ddd14c87e4ac01e7d6dbde0fe4a84df3c0c'),
+                    'Seal of House Avithoul': (21, 'Ring', 'Finger items', 3, 'Improved Deception items', 'https://ddowiki.com/index.php?title=Item:Seal_of_House_Avithoul&oldid=677131', '4a301457bc923d195bf07dfea301366ab5f30476572fe261814ef338c6772428'),
+                }
+                ml, slot, typ, position, category, permalink, evidence_sha = variants[name]
+                direct_fields = observed.get("direct_fields")
+                if ((proof["ml"], proof["slot"], proof["type"], pos, raw) != (ml, slot, typ, position, 0)
+                        or observed.get("positions") != [[position, 0]]
+                        or observed.get("categories") != {str(position): category} or o.get("rank_category") != category
+                        or observed.get("source_revision_url") != permalink
+                        or digest(direct_fields) != evidence_sha or o.get("source_evidence_sha") != evidence_sha
+                        or lines != direct_fields["lines"]
+                        or observed.get("tooltips") != {str(j): text for j, text in enumerate(direct_fields["tooltips"])}
+                        or _rows(SHARD / "wiki_item_affixes.json")[name] != direct_fields["typed_receipt"]
+                        or _rows(SHARD / (direct_fields["adjacent_table"] + ".json"))[name] != direct_fields["adjacent_receipt"]
+                        or any(item.get(k) != v for k, v in direct_fields["owner_tokens"].items())):
+                    raise ValueError(f"{name}: changed exact fixed source or neighboring owner")
+            if name in ("Packrat's Rat Pack", "Legendary Packrat's Rat Pack"):
+                variants = {
+                    "Packrat's Rat Pack": (4, 'Carrying Capacity +5 items', 'https://ddowiki.com/index.php?title=Item:Packrat%27s_Rat_Pack&oldid=685489', '244c697653920dc53294cbedc74dbaeb87745364e548ef5e9d8b5a089de67cbc'),
+                    "Legendary Packrat's Rat Pack": (33, 'Carrying Capacity +15 items', 'https://ddowiki.com/index.php?title=Item:Legendary_Packrat%27s_Rat_Pack&oldid=685411', '6bcca488d14e4dd630f454a035f932f8dbb0b9e83f8d147c87ae5bf9077fb316'),
+                }
+                ml, category, permalink, evidence_sha = variants[name]
+                direct_fields = observed.get("direct_fields")
+                if ((proof["ml"], proof["slot"], proof["type"], pos, raw) != (ml, "Cloak", "Back items", 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("categories") != {"4": category} or o.get("rank_category") != category
+                        or observed.get("source_revision_url") != permalink
+                        or digest(direct_fields) != evidence_sha or o.get("source_evidence_sha") != evidence_sha
+                        or lines != direct_fields["lines"]
+                        or observed.get("tooltips") != {str(j): text for j, text in enumerate(direct_fields["tooltips"])}
+                        or _rows(SHARD / "wiki_item_affixes.json")[name] != direct_fields["typed_receipt"]):
+                    raise ValueError(f"{name}: changed exact carrying capacity receipt")
             if name in ("The Legendary Willbreaker", "Goristro-Hide Bracers", "Legendary Goristro-Hide Bracers", "Legendary Scales of Demogorgon", "Scales of Demogorgon", "Legendary Spectre Deflector (level 32)", 'Legendary Spectre Deflector (level 36)', 'Legendary Purple Chiton Pouch', "Baron Aubrecker's Family Amulet", "Legendary Baron Aubrecker's Family Amulet", 'Official Kobold Union Buckle', 'Mantle of the Deep', 'Burning Blade of Estelar', 'Legendary Burning Blade of Estelar', "Drysvayla's Razor", "Legendary Drysvayla's Razor", "Tailara's Wraps", "Legendary Tailara's Wraps", "Legendary The Dragon Dagger"):
                 # Preserve exact per-position Wisdom damage, concealment and defense modifiers.
                 hosts = {
@@ -2194,7 +2234,7 @@ def restore(item, meta, receipt=None):
         elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_cormyrian_challenge_marker":
             # This is only the explicit acquisition/enchantment cross-reference.
             # Random item enchantments and other available MLs are not fixed grants.
-            exact = {'Cormyrian Breastplate': (744767, 'Medium armor', '3119e1b860759864f6e04874cad9f4dbad59779798e03804d31d2202f0283b1c'), 'Cormyrian Breeches': (744768, 'Cloth armor', 'b2b002a5199b41dd386b531358a9d96a0c775a7a91f6b39ed25399387496d6ed'), 'Cormyrian Docent': (744770, 'Docents', '7fff838610a076715b1c661e932fafbdbae8402b8d333261d9891937268c29fa'), 'Cormyrian Full Plate': (744771, 'Heavy armor', '1221b9def04d442238485324cffdaf151c1271c089aa6b021efb6a731da7b8f8'), 'Cormyrian Leather Armor': (744777, 'Light armor', '764e0b9d02f11811e6c73094609d32f890ba6dafdd1db0db558661a45e2d7f05'), 'Cormyrian Light Plate': (744778, 'Heavy armor', '481a13c29fa2a920f76b44f018ce4c3f0dd1c27532471220103fc563c2187385'), 'Cormyrian Robes': (744784, 'Cloth armor', 'b776c727d87e6ab5046616ac2be96079352d3dabc7f49ce67eac71abd813e6c4'), 'Cormyrian Scalemail': (744785, 'Medium armor', 'eec695e5d40ec93c86460d7db7f0dce1a0dca7b83c951e3d44e9f61c5442b82c')}
+            exact = {'Cormyrian Breastplate': (744767, 'Medium armor', '3119e1b860759864f6e04874cad9f4dbad59779798e03804d31d2202f0283b1c'), 'Cormyrian Breeches': (744768, 'Cloth armor', 'b2b002a5199b41dd386b531358a9d96a0c775a7a91f6b39ed25399387496d6ed'), 'Cormyrian Chainmail Shirt': (744769, 'Light armor', '514271b961a905fc14fde463c94fe264ebed34c77ceac98f3aaa731eb9c15242'), 'Cormyrian Docent': (744770, 'Docents', '7fff838610a076715b1c661e932fafbdbae8402b8d333261d9891937268c29fa'), 'Cormyrian Full Plate': (744771, 'Heavy armor', '1221b9def04d442238485324cffdaf151c1271c089aa6b021efb6a731da7b8f8'), 'Cormyrian Leather Armor': (744777, 'Light armor', '764e0b9d02f11811e6c73094609d32f890ba6dafdd1db0db558661a45e2d7f05'), 'Cormyrian Light Plate': (744778, 'Heavy armor', '481a13c29fa2a920f76b44f018ce4c3f0dd1c27532471220103fc563c2187385'), 'Cormyrian Robes': (744784, 'Cloth armor', 'b776c727d87e6ab5046616ac2be96079352d3dabc7f49ce67eac71abd813e6c4'), 'Cormyrian Scalemail': (744785, 'Medium armor', 'eec695e5d40ec93c86460d7db7f0dce1a0dca7b83c951e3d44e9f61c5442b82c')}
             expected = exact.get(name)
             fields = observed.get("direct_fields", {})
             label = "See: Eveningstar Challenge Pack"
