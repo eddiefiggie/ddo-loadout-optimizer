@@ -723,19 +723,14 @@
         "literal_wiki_source": "17721c9b95afc4c66d9b9452266b4fe25a844d137b9c8934a28b5880a9d65f81"
     },
     {
-        "affixes": [
-            {
-                "name": "Mage Armor clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Alchemical Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "05fcf5ff72fcfd70cf622f14ec02204c640748447249b5a7bdb8b71fda09fa24"
+        "armor_effect_source": "f983457d7512e1a8469365b6b703d708f3c6cfb525bd51d44c9d28040531c7cc",
+        "literal_wiki_source": "15211ef3d87147fbf156c20d60b7558f93a852188d6cf22e96f56af62fb70389"
     },
     {
         "affixes": [],
@@ -5776,17 +5771,12 @@
         "affix_carrier_source": "numeric:bfb8c98d5aee6ac688a9ab21a611403aeed73401ea8fcaa23f85318a0a5e2ee1"
     },
     {
-        "affixes": [
-            {
-                "name": "Aid clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bracers of Assistance",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c266512e87d740c58848951f1b4c5dc0211a2f5af789b480c3f07d21c75cc39d"
+        "url_source": "wiki_receipt_path:c266512e87d740c58848951f1b4c5dc0211a2f5af789b480c3f07d21c75cc39d",
+        "literal_wiki_source": "ed17410e49a6bcf91e302375e14ce9eb4817dc2702eed3b7131c5fa44b71245d"
     },
     {
         "affixes": [],
@@ -54908,19 +54898,14 @@
         "affix_carrier_source": "numeric:7e0a46e4907513881cf2a71dfb9adc9eff133df6c44d0cb3c05aaaca0d066f2c"
     },
     {
-        "affixes": [
-            {
-                "name": "Panacea clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Lorikk's Champion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:9e99c65caeba0eab8465753c11df8712b4b687abff0318c80652eb3bc8cc1426"
+        "affix_carrier_source": "partial:category:0:0:8cca2ebffe9e9be135ffe8da83f6ee429b8b6740d655c393fe6107f0b684a557",
+        "literal_wiki_source": "db32d13038a5c926aa7a69c7c1927ce15a33254816ba20751a651623aac66a74"
     },
     {
         "affixes": [],
@@ -62916,17 +62901,12 @@
         "affix_carrier_source": "numeric:d27e93d8754a77e23627c30c9f5ccfe91e6ffdb63fc757ac02715da72f091d1d"
     },
     {
-        "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Protective Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:75e4dc0608482fb97616030eda15c51d029f014f5f5ad8e43ab8ebce4a95a3fe"
+        "url_source": "wiki_receipt_path:75e4dc0608482fb97616030eda15c51d029f014f5f5ad8e43ab8ebce4a95a3fe",
+        "literal_wiki_source": "e923b4dadc971b7777f58c531c478dfea963f3b22889128c157a3100337ed089"
     },
     {
         "affixes": [],
@@ -64488,18 +64468,13 @@
         "affix_carrier_source": "numeric:8daeabfee6a8e3c5b119fe26dcca2cee579ee38198b1cd8fa434b07d67124e3b"
     },
     {
-        "affixes": [
-            {
-                "name": "Burning Hands clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Dragon's Breath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:99538bbdeef316535182b8d44c80077e5eacee3d2d6898a498133a7332036673"
+        "url_source": "wiki_receipt_path:99538bbdeef316535182b8d44c80077e5eacee3d2d6898a498133a7332036673",
+        "literal_wiki_source": "7573a0ddb5ec965ea861cfccb3032c0e8ff41650ec6431e5197afbb44f072808"
     },
     {
         "affixes": [],
@@ -64677,17 +64652,12 @@
         "armor_effect_source": "c59f74a58b3715a95640be5ef4a0d85f551a5aeedd33973424e6bd9986f36a01"
     },
     {
-        "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Rage",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f9b77791af62234537095a43fdebdd1a8da9e375a50ab6a0ab18b1eea33f756b"
+        "url_source": "wiki_receipt_path:f9b77791af62234537095a43fdebdd1a8da9e375a50ab6a0ab18b1eea33f756b",
+        "literal_wiki_source": "f0dd43781286ddbb4b356826d0b305a2414cfc6e9bb0ae674eb51989ef27162e"
     },
     {
         "affixes": [],
@@ -64815,17 +64785,12 @@
         "affix_carrier_source": "partial:item:passive:c117cccd6fb062b284cc6ec0fa04c67acf88bf7dafcb1b30ce83747266e6018d"
     },
     {
-        "affixes": [
-            {
-                "name": "Slow clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Time",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aaf5238e756848bf8708cde7cdba07cc06703b5066d678e3bb6588ab2e817bbb"
+        "url_source": "wiki_receipt_path:aaf5238e756848bf8708cde7cdba07cc06703b5066d678e3bb6588ab2e817bbb",
+        "literal_wiki_source": "5ca4acd18a9816cc2a3aa9375b0d33ec066bcd1f444f344e87ee2c6cb3e4b77e"
     },
     {
         "affixes": [],
@@ -65975,18 +65940,13 @@
         "affix_carrier_source": "numeric:9959afa9c82e7af4dacbf2d165258f5b4f431352fb8cbd19b2c925c0fe703a37"
     },
     {
-        "affixes": [
-            {
-                "name": "Teleport clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Royal Guard Mask",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dda9c07f877755b192ef13a9e28fc300f847b584d3fb08e662a36427d66e27df"
+        "url_source": "wiki_receipt_path:dda9c07f877755b192ef13a9e28fc300f847b584d3fb08e662a36427d66e27df",
+        "literal_wiki_source": "8817e7c9f123706011621263903cc7dcd3d54098fefb21f68347d6ece6164c87"
     },
     {
         "affixes": [],
