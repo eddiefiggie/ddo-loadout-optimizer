@@ -128,6 +128,9 @@ _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
     ('Rose Colored Goggles', 0): (722359, 0, 'Echoes of 2006: Take a trip into the past!', 'Echoes of 2006: Take a trip into the past!', {'name': 'Echoes of 2006: Take a trip into the past!', 'type': 'Bool', 'value': 1}),
     ("Arlyn's Staff", 2): (628309, 2, 'Force', 'ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit.', {'name': 'Force', 'type': 'Bool', 'value': 1}),
     ('Maul of Might', 1): (633452, 1, 'Force', 'ForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit.', {'name': 'Force', 'type': 'Bool', 'value': 1}),
+    ("Min's Handwraps", 0): (741905, 0, 'Minor Flaming', 'Minor FlamingMinor Flaming: This weapon is sheathed in fire. A flaming weapon deals an extra 1d41 to 4 fire damage on a successful hit.', {'name': 'Minor Flaming', 'type': 'Bool', 'value': 1}),
+    ('Cloak of the Crownblade', 1): (685088, 1, 'Distant Incite +23', ' Distant Incite +23 Distant Incite +23: +23% bonus to increased threat generation from ranged damage', {'name': 'Distant Incite', 'value': '23'}),
+    ('Legendary Cloak of the Crownblade', 1): (685292, 1, 'Distant Incite +44', ' Distant Incite +44 Distant Incite +44: +44% bonus to increased threat generation from ranged damage', {'name': 'Distant Incite', 'value': '44'}),
     ('Epic Shard of Vollun', 4): (742569, 4, 'Hidden effect: Radiance Guard', 'Hidden effect: Radiance GuardRadiance Guard: This item is imbued with a brilliant, radiant power. When the wearer of this item is successfully attacked in melee, the attacker has a chance of being hit by 4d6 points of light damage and has a chance of being blinded.', {'name': 'Radiance Guard', 'type': 'Bool', 'value': 1}),
     ('Flametouched Fiddle', 0): (742800, 0, 'Inspiration of the Inferno', 'Inspiration of the InfernoInspiration of the Inferno: While this Fiddle is equipped, you will use it to perform your Bardic Music.', {'name': 'Inspiration of the Inferno', 'type': 'Bool', 'value': 1}),
     ('Legendary Shard of Vollun', 4): (632846, 4, 'Hidden effect: Radiance Guard', 'Hidden effect: Radiance GuardRadiance Guard: This item is imbued with a brilliant, radiant power. When the wearer of this item is successfully attacked in melee, the attacker has a chance of being hit by 4d6 points of light damage and has a chance of being blinded.', {'name': 'Radiance Guard', 'type': 'Bool', 'value': 1}),
@@ -723,6 +726,35 @@ def restore(item, meta, receipt=None):
                         or observed.get("rank_categories") != ['Force items'] or o.get("rank_categories") != ['Force items']
                         or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Maul_of_Might&oldid=633452'):
                     raise ValueError(f"{name}: changed exact Force effect")
+            if name == "Min's Handwraps":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (741905, 1, 'Weapon', 'Handwraps', 0, 0)
+                        or lines != ['Minor Flaming'] or observed.get("positions") != [[0, 0]]
+                        or observed.get("rank_categories") != ['Minor Flaming items'] or o.get("rank_categories") != ['Minor Flaming items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Min%27s_Handwraps&oldid=741905'
+                        or item.get("url_source") != 'wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38'
+                        or _rows(SHARD / "wiki_item_affixes.json")[name] != {"affixes":[],"revid":741905}
+                        or any(k not in observed or k not in o or observed[k] != v or o[k] != v for k,v in {'printed_ml': 'None', 'ml_category': 'No minimum level weapons', 'printed_weapon_type': 'Handwrap / Bludgeoning weapons', 'printed_damage': '[1d6] + 0 Bludgeon', 'printed_critical': '20 / x2', 'printed_binding': 'Bound to Character\xa0on Acquire', 'printed_location': 'The Collaborator, End reward', 'printed_race': 'None', 'printed_required_trait': 'None', 'printed_umd': 'No UMD needed', 'printed_description': 'This strip of cloth, once worn by the promising disciple Min, has been enhanced to do additional fire damage to your opponents.', 'printed_tips': ['This item cannot be fed to sentient jewels.'], 'explicit_trigger': 'on a successful hit', 'prior_metadata_revision': 672397, 'retained_url_source': 'wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38'}.items())):
+                    raise ValueError(f"{name}: changed exact weapon marker or ranged threat field")
+            if name == 'Cloak of the Crownblade':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (685088, 13, 'Cloak', 'Back items', 1, 0)
+                        or lines != ['Incite +69', 'Distant Incite +23', 'Mystic Incite +23', 'Natural Armor +7', 'Legendary Conditioning +15%'] or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Distant Incite +23 items'] or o.get("rank_categories") != ['Distant Incite +23 items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Cloak_of_the_Crownblade&oldid=685088'
+                        or item.get("affix_carrier_source") != 'partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062' or item.get("occurrence_source") != '38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9'
+                        or _rows(SHARD / "wiki_item_affixes.json")[name] != {'affixes': [['Incite', 'Enhancement', 69], ['Distant Incite', 'Enhancement', 23], ['Mystic Incite', 'Enhancement', 23], ['Armor Class', 'Natural', 7]], 'revid': 685088}
+                        or _rows(SHARD / "ordered_numeric_category_rows.json")[name]["positions"] != [0, 2, 3]
+                        or any(k not in observed or k not in o or observed[k] != v or o[k] != v for k,v in {'printed_ml': '13', 'printed_item_type': 'Clothing / Cloak', 'printed_slot': 'Back', 'printed_binding': 'Bound to Account\xa0on Acquire', 'printed_location': "Ruins of Myth Drannor, Goranathanil's chest\xa0(rare)", 'printed_description': 'When the Echo broke off from the Crownblade, the force of its defiance manifested this cloak, and shares its clarity of purpose.', 'explicit_value_percent': 23, 'explicit_scope': 'increased threat generation from ranged damage', 'stated_bonus_type': None, 'printed_adjacent_tooltips': ['  Incite +69  Incite +69: +69% Enhancement bonus to increased threat generation from melee damage', ' Mystic Incite +23 Mystic Incite +23: +23% bonus to increased threat generation from spell damage', 'Natural Armor +7Natural Armor +7: Passive: +7 Natural Armor Bonus to Armor Class.', 'Legendary Conditioning +15%Legendary Conditioning +15%: You have a +15% Legendary bonus to Maximum Hit Points.'], 'retained_numeric_owner': 'partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062', 'retained_occurrence_owner': '38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9', 'retained_url_source': 'wiki_receipt_path:9008694bd8af315851bd1024085202900a3ad1547a154760b9fa9b21185b23b3', 'typed_receipt_not_owned_at_position_1': {'affixes': [['Incite', 'Enhancement', 69], ['Distant Incite', 'Enhancement', 23], ['Mystic Incite', 'Enhancement', 23], ['Armor Class', 'Natural', 7]], 'revid': 685088}}.items())):
+                    raise ValueError(f"{name}: changed exact weapon marker or ranged threat field")
+            if name == 'Legendary Cloak of the Crownblade':
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (685292, 33, 'Cloak', 'Back items', 1, 0)
+                        or lines != ['Incite +133', 'Distant Incite +44', 'Mystic Incite +44', 'Natural Armor +14', 'Legendary Conditioning +15%'] or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Distant Incite +44 items'] or o.get("rank_categories") != ['Distant Incite +44 items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_the_Crownblade&oldid=685292'
+                        or item.get("affix_carrier_source") != 'partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569' or item.get("occurrence_source") != 'fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69'
+                        or _rows(SHARD / "wiki_item_affixes.json")[name] != {'affixes': [['Incite', 'Enhancement', 133], ['Distant Incite', 'Enhancement', 44], ['Mystic Incite', 'Enhancement', 44], ['Armor Class', 'Natural', 14]], 'revid': 685292}
+                        or _rows(SHARD / "ordered_numeric_category_rows.json")[name]["positions"] != [0, 2, 3]
+                        or any(k not in observed or k not in o or observed[k] != v or o[k] != v for k,v in {'printed_ml': '33', 'printed_item_type': 'Clothing / Cloak', 'printed_slot': 'Back', 'printed_binding': 'Bound to Account\xa0on Acquire', 'printed_location': "Ruins of Myth Drannor, Goranathanil's chest\xa0(rare)", 'printed_description': 'When the Echo broke off from the Crownblade, the force of its defiance manifested this cloak, and shares its clarity of purpose.', 'explicit_value_percent': 44, 'explicit_scope': 'increased threat generation from ranged damage', 'stated_bonus_type': None, 'printed_adjacent_tooltips': ['  Incite +133  Incite +133: +133% Enhancement bonus to increased threat generation from melee damage', ' Mystic Incite +44 Mystic Incite +44: +44% bonus to increased threat generation from spell damage', 'Natural Armor +14Natural Armor +14: Passive: +14 Natural Armor Bonus to Armor Class.', 'Legendary Conditioning +15%Legendary Conditioning +15%: You have a +15% Legendary bonus to Maximum Hit Points.'], 'retained_numeric_owner': 'partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569', 'retained_occurrence_owner': 'fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69', 'retained_url_source': 'wiki_receipt_path:40d2e3313a8caed8eb6fbd5ec6a391ba0ddc352a3bcbba95a6ac03dfcf8393d2', 'typed_receipt_not_owned_at_position_1': {'affixes': [['Incite', 'Enhancement', 133], ['Distant Incite', 'Enhancement', 44], ['Mystic Incite', 'Enhancement', 44], ['Armor Class', 'Natural', 14]], 'revid': 685292}}.items())):
+                    raise ValueError(f"{name}: changed exact legendary ranged threat field")
             if name == 'Epic Shard of Vollun':
                 if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (742569, 20, 'Trinket', 'Trinket items', 4, 0)
                         or observed.get("positions") != [[4, 0]]
@@ -1746,6 +1778,160 @@ def restore(item, meta, receipt=None):
                     or any(k not in observed or k not in o or observed[k] != v or o[k] != v for k,v in fields.items())):
                 raise ValueError(f"{name}: changed exact True Neutral Stability field")
             grant = dict(name="Stability", type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_disrupting_or_sovereign":
+            # These item pages explicitly identify conditional weapon effects. Preserve
+            # only the previous presence grant, not a new damage or activation model.
+            exact = {'Hand of the Tombs': (741627, 9, 'Offhand', 'Rune Arms', 2, 'Disrupting Weapons', '0ffc48089ed8e11805b87a8fbe1369fbd046ea707f73130446c1e28c5c363a97'), 'Repeating Light Crossbow of the Undying Age': (744112, 33, 'Weapon', 'Repeating Light Crossbows', 3, 'Sovereign Vorpal', '3ec55061355ac33f62ac5a1e2708c3661a42ae07097abc18f03986798652d8c2')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], proof["slot"], proof["type"], pos, o["printed"],
+                    o.get("source_evidence_sha")) != expected or raw != 0
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, 0]]
+                    or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["current_typed_receipt"]
+                    or item.get("url_source") != fields["current_url_token"]):
+                raise ValueError(f"{name}: changed exact weapon effect or item identity")
+            if name == "Hand of the Tombs":
+                if (fields["current_independent_csv"] not in (SHARD / "fixed_rune_arm_grants.csv").read_text().splitlines()
+                        or item.get("rune_arm_essence_source") != fields["rune_arm_craftability_token"]):
+                    raise ValueError(f"{name}: changed independent Rune Arm source")
+            else:
+                if (fields["current_independent_csv"] not in (SHARD / "weapon_proc_rosters.csv").read_text().splitlines()
+                        or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["current_passive_receipt"]
+                        or item.get("affix_carrier_source") != fields["current_affix_carrier"]
+                        or item.get("seal_source") != fields["seal_source"] or item.get("socket_source") != fields["socket_source"]):
+                    raise ValueError(f"{name}: changed independent crossbow sources")
+            grant = dict(name=o["printed"], type="Bool", value=1)
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_wild_magic_or_invisibility":
+            # Preserve exact printed presence and scope only. Nova's literal tooltip
+            # describes a Tarokka deck, not weapon attack mechanics. The cloak's
+            # truncated legacy grant key is retained for unchanged catalog bytes;
+            # the actual source field explicitly states +2 Deflection to AC.
+            exact = {'Nova, the Wild Star': (668754, 33, 'Weapon', 'Shurikens', [[2, 0]], '70a880eed23dc014e98bda27c403f96d53a0119112ebd5b45ad7aa2319cdfb84'), 'Cloak of Invisibility': (731572, 9, 'Cloak', 'Back items', [[1, 0], [2, 1]], 'a60546bcf454a789bbf22db49b735027e255d33a5ed499f5f0e50f4188207a49')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], proof["slot"], proof["type"]) != expected[:4]
+                    or observed.get("positions") != expected[4] or [pos, raw] not in expected[4]
+                    or o.get("source_evidence_sha") != expected[-1] or digest(fields) != expected[-1]
+                    or lines != fields["lines"] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != o.get("tooltip")
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact direct source or existing owners")
+            if name == "Nova, the Wild Star":
+                if (o["tooltip"] != fields["tooltip"]
+                        or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                        or _rows(SHARD / "armor_effect_prefixes.json")[name] != fields["armor_receipt"]):
+                    raise ValueError(f"{name}: changed literal marker or nested weapon sources")
+            else:
+                if (o["tooltip"] != fields["tooltips"][str(pos)]
+                        or fields["independent_clicky_csv"] not in (SHARD / "fixed_activated_effects.csv").read_text().splitlines()):
+                    raise ValueError(f"{name}: changed separate exact protection, Ghostly or clicky")
+            grant = fields["old_grants"][raw]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_thorn_guard_rank":
+            # The item page prints a conditional damage dice rank, not a stacking type.
+            # Keep the original type-absent grant and retain every stated qualifier.
+            exact = {'Knife Toed Boots': (741850, 13, 4, '0fcba094c7fa38fc8946fc07d672923b829631715d7259f2750b6595f5ed42a2'), 'Legendary Knife Toed Boots': (741842, 28, 6, '7f6f6f0e7c4a48287642e1cad8559243c9012e0c05a12589dbcfafe91a76e77d')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], fields.get("explicit_rank"), o.get("source_evidence_sha")) != expected
+                    or proof["slot"] != "Boots" or proof["type"] != "Feet items" or (pos, raw) != (0, 0)
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[0, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get("0") != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or fields["old_grant"] != dict(name="Thorn Guard", value=str(expected[2]))
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or fields["current_fixed_combat_csv"] not in (SHARD / "fixed_enhancement_combat.csv").read_text().splitlines()
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed Thorn Guard source, rank or adjacent owner")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_hidden_threat_or_enchanting_death":
+            # Direct page: all generated threat, or caster level for the two named
+            # spell schools. Preserve the type-absent existing raw representation.
+            exact = {"Rahl's Might": (744072, 18, 'Weapon', 'Quarterstaffs', 5, '678f41e3047186fea69ec6b206651f7ccf45f7e98efb74de6f750d6d5bea3d5d'), 'Pendant of Bottled Moonlight': (744751, 29, 'Necklace', 'Neck items', 1, 'cedccff604637d5033dad50860515d0028d88e8b60692ed9f482cd8a4f835431')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], proof["slot"], proof["type"], pos, o.get("source_evidence_sha")) != expected
+                    or raw != 0 or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or fields["stated_bonus_type"] is not None or "type" in fields["old_grant"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or any(pair[1] not in (SHARD / f).read_text().splitlines() for f, pair in fields["csv_rows"].items())
+                    or (name == "Rahl's Might" and _rows(SHARD / "armor_effect_prefixes.json")[name] != fields["armor_receipt"])):
+                raise ValueError(f"{name}: changed exact source scope, type or adjacent occurrence")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_improved_bashing_rank_x":
+            # X is the printed rank, not the 20% automatic-bash chance or +5d4
+            # shield bash damage; preserve the old rank only and the full tooltip.
+            exact = {'Purple Dragon Shield': (634074, 3, 'b86d6fe099349126e7bab53a09aa58398a6eb3d65bf68e97eb5e6afaacca9860'), 'Ultimatum': (713836, 2, 'a3210a39124a55529eb54d471d07909a3d73a25e333e1ddae918ed7eb74371be')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, pos, o.get("source_evidence_sha")) != expected
+                    or proof["ml"] != 26 or proof["slot"] != "Offhand" or proof["type"] != "Tower shields" or raw != 0
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != "Improved Bashing X" or fields["old_grant"] != dict(name="Improved Bashing", value="10")
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or any(any(line not in (SHARD / f).read_text().splitlines() for line in rows) for f, rows in fields["csv_rows"].items())):
+                raise ValueError(f"{name}: changed exact Bashing rank, scope or adjacent source")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_artifact_bones_compound_absorption":
+            # Exact compound named grant, explicitly Enhancement and two channels.
+            # Preserve the legacy carrier without introducing separate scored effects.
+            exact = {'The Heart of Suulomades': (678557, "Devil's Bones", '4dd73597327b8b68b4da323236ded7055b4ddcf9a31f0b1278f3ec6675035a42'), 'The Fang of Xyzzy': (635341, "Hound's Bones", 'f7a2e38aa395fe09c58f0c322473f879294a6833f522d5127857f19c17b1f37c')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, fields.get("old_grant", {}).get("name"), o.get("source_evidence_sha")) != expected
+                    or proof["ml"] != 29 or proof["slot"] != "Trinket" or proof["type"] != "Trinket items" or (pos, raw) != (3, 0)
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[3, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get("3") != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != expected[1] + " +23%" or fields["old_grant"] != dict(name=expected[1], type="Enhancement", value="23")
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "ordered_numeric_category_rows.json")[name] != fields["ordered_receipt"]
+                    or fields["named_blood_csv"] not in (SHARD / "fixed_named_effect_families.csv").read_text().splitlines()
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact compound absorption or adjacent source")
+            grant = fields["old_grant"]
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")
             out.insert(raw, grant)

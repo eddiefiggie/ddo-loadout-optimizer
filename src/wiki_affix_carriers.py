@@ -1287,7 +1287,7 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
-_TYPED_ACCESSORY_REVISIONS = {685090, 685294, 691213, 629680, 632142, 707238, 707240, 631504, 677087, 677088, 677089, 685489, 685411, 634406, 632804, 635065, 632983, 681172, 635466, 715900, 707244, 635728, 633536, 701975, 701999, 689074, 628877, 631910, 635851, 628619, 633078, 633891,
+_TYPED_ACCESSORY_REVISIONS = {685090, 685294, 691213, 629680, 632142, 707238, 707240, 631504, 677087, 677088, 677089, 685489, 685411, 634406, 632804, 635065, 632983, 681172, 635466, 715900, 707244, 635728, 633536, 701975, 701999, 689074, 628877, 631910, 635851, 628619, 633078, 633891, 744751,
                              707241, 707248, 690556, 690557, 690558, 690559, 690560,
                              690516, 690518, 690517, 690519, 690520,
                              690537, 690538, 690539, 690540, 690541}
@@ -1358,6 +1358,7 @@ _ITEM_PREFIXES = {
     ("Legendary Helm of Eternal Day", 685365): {"Undying +270": ("Undying", "Enhancement", "270")},
     ("Legendary Thorn Boots", 633078): {"Rough Hide +5": ("Armor Class", "Primal Natural", "5")},
     ("Pendant of Bottled Moonlight", 633891): {"Enchanting Death 3": ("Enchanting Death", None, "3")},
+    ("Pendant of Bottled Moonlight", 744751): {"Enchanting Death 3": ("Enchanting Death", None, "3")},
     ("Stone Shoes", 635065): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ("Legendary Stone Shoes", 632983): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ('Piledriver', 633964): {'Curse of Clumsiness': ('Curse of Clumsiness', 'Bool', 1)},
@@ -1381,6 +1382,7 @@ _ITEM_PREFIXES = {
     ('Legendary Tower Shield of the Fallen Age', 633098): {'Rough Hide +14': ('Armor Class', 'Primal Natural', '14')},
     ('Mythic Bone Crusher', 633655): {'Exceptional Stunning +2': ('Stunning', 'Exceptional', '2')},
     ("Rahl's Might", 678008): {'Improved Destruction': ('Improved Destruction', 'Bool', 1)},
+    ("Rahl's Might", 744072): {'Improved Destruction': ('Improved Destruction', 'Bool', 1)},
     ('Legendary Souleater', 632963): {'Legendary Trap the Soul': ('Legendary Trap the Soul', 'Bool', 1)},
     ("The Slime Father's Staff", 714120): {'Legendary Slime': ('Legendary Slime', 'Bool', 1), 'Revel in Blood (Bludgeoning)': ('Revel in Blood (Bludgeoning)', 'Bool', 1)},
     ("Templar's Bastion", 708411): {'DR 5/Evil': ('DR', 'Evil', '5')},
@@ -1451,7 +1453,9 @@ _ITEM_PREFIXES = {
     ("Bugkickers", 685052): {"Enhanced Ki +1": ("Ki", "Untyped", "1"), "Crippling": ("Crippling", "Bool", 1)},
     ("Legendary Bugkickers", 703079): {"Enhanced Ki +5": ("Ki", "Untyped", "5"), "Crippling": ("Crippling", "Bool", 1)},
     ("Knife Toed Boots", 631667): {"Thorn Guard +4": ("Thorn Guard", None, "4")},
+    ("Knife Toed Boots", 741850): {"Thorn Guard +4": ("Thorn Guard", None, "4")},
     ("Legendary Knife Toed Boots", 632514): {"Thorn Guard +6": ("Thorn Guard", None, "6")},
+    ("Legendary Knife Toed Boots", 741842): {"Thorn Guard +6": ("Thorn Guard", None, "6")},
     ("Epic Headman's Hood", 630153): {"Blood Rage": ("Blood Rage", "Bool", 1)},
     ("Helm of the Artblade", 685230): {"Power of Creeping Dust +87": ("Power of Creeping Dust", "Equipment", "87")},
     ("Legendary Helm of the Artblade", 685368): {"Power of Creeping Dust +156": ("Power of Creeping Dust", "Equipment", "156")},
@@ -1673,6 +1677,7 @@ _INDIVIDUAL_WEAPON_PREFIXES = {
     666426: ('Repeating Heavy Crossbows', 33, '+15 Enhancement Bonus'),
     668705: ('Repeating Light Crossbows', 4, '+2 Enhancement Bonus', 'Flaming Blast 2'),
     666478: ('Repeating Light Crossbows', 33, '+15 Enhancement Bonus', 'Dripping with Magma'),
+    744112: ('Repeating Light Crossbows', 33, '+15 Enhancement Bonus', 'Dripping with Magma'),
     672981: ('Sickles', 33, '+15 Enhancement Bonus'),
     672657: ('Throwing Axes', 6, '+3 Enhancement Bonus'),
     629766: ("Heavy Maces", 1, "Masterwork", "Fire Touch"),
@@ -2994,7 +2999,7 @@ def passive_item_carrier(item, receipt, row):
             fixed = ("fixed_wards_lore", 495960, "Universal Spell Lore", "5", "Exceptional")
         if (name, row["item_revision"]) in (("Legendary Thorn Boots", 633078), ("Thorn Boots", 635466)) and line == "Bloody Thorns":
             fixed = ("fixed_named_effect_families", 206368, line, line, "Bool")
-        if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 633891, "Overwhelming Despair"):
+        if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 744751, "Overwhelming Despair"):
             fixed = ("fixed_named_effect_families", 206376, line, line, "Bool")
         if name == f"Cloak of the Mimic (level {row['ml']})":
             individual_revision = {4: 648994, 8: 648981}.get(row["ml"])

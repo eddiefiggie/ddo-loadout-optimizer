@@ -18793,6 +18793,409 @@
           "ml_category": "No minimum level armor"
         }
       ]
+    },
+    "Min's Handwraps": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Min%27s_Handwraps",
+      "revision": 741905,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Minor Flaming",
+          "tooltip": "Minor FlamingMinor Flaming: This weapon is sheathed in fire. A flaming weapon deals an extra 1d41 to 4 fire damage on a successful hit.",
+          "rank_categories": [
+            "Minor Flaming items"
+          ],
+          "printed_ml": "None",
+          "ml_category": "No minimum level weapons",
+          "printed_weapon_type": "Handwrap / Bludgeoning weapons",
+          "printed_damage": "[1d6] + 0 Bludgeon",
+          "printed_critical": "20 / x2",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "The Collaborator, End reward",
+          "printed_race": "None",
+          "printed_required_trait": "None",
+          "printed_umd": "No UMD needed",
+          "printed_description": "This strip of cloth, once worn by the promising disciple Min, has been enhanced to do additional fire damage to your opponents.",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels."
+          ],
+          "explicit_trigger": "on a successful hit",
+          "prior_metadata_revision": 672397,
+          "retained_url_source": "wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38"
+        }
+      ]
+    },
+    "Cloak of the Crownblade": {
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Cloak_of_the_Crownblade",
+      "revision": 685088,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Distant Incite +23",
+          "tooltip": " Distant Incite +23 Distant Incite +23: +23% bonus to increased threat generation from ranged damage",
+          "rank_categories": [
+            "Distant Incite +23 items"
+          ],
+          "printed_ml": "13",
+          "printed_item_type": "Clothing / Cloak",
+          "printed_slot": "Back",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "Ruins of Myth Drannor, Goranathanil's chest (rare)",
+          "printed_description": "When the Echo broke off from the Crownblade, the force of its defiance manifested this cloak, and shares its clarity of purpose.",
+          "explicit_value_percent": 23,
+          "explicit_scope": "increased threat generation from ranged damage",
+          "stated_bonus_type": null,
+          "printed_adjacent_tooltips": [
+            "  Incite +69  Incite +69: +69% Enhancement bonus to increased threat generation from melee damage",
+            " Mystic Incite +23 Mystic Incite +23: +23% bonus to increased threat generation from spell damage",
+            "Natural Armor +7Natural Armor +7: Passive: +7 Natural Armor Bonus to Armor Class.",
+            "Legendary Conditioning +15%Legendary Conditioning +15%: You have a +15% Legendary bonus to Maximum Hit Points."
+          ],
+          "retained_numeric_owner": "partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062",
+          "retained_occurrence_owner": "38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9",
+          "retained_url_source": "wiki_receipt_path:9008694bd8af315851bd1024085202900a3ad1547a154760b9fa9b21185b23b3",
+          "typed_receipt_not_owned_at_position_1": {
+            "affixes": [
+              [
+                "Incite",
+                "Enhancement",
+                69
+              ],
+              [
+                "Distant Incite",
+                "Enhancement",
+                23
+              ],
+              [
+                "Mystic Incite",
+                "Enhancement",
+                23
+              ],
+              [
+                "Armor Class",
+                "Natural",
+                7
+              ]
+            ],
+            "revid": 685088
+          }
+        }
+      ]
+    },
+    "Legendary Cloak of the Crownblade": {
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Cloak_of_the_Crownblade",
+      "revision": 685292,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Distant Incite +44",
+          "tooltip": " Distant Incite +44 Distant Incite +44: +44% bonus to increased threat generation from ranged damage",
+          "rank_categories": [
+            "Distant Incite +44 items"
+          ],
+          "printed_ml": "33",
+          "printed_item_type": "Clothing / Cloak",
+          "printed_slot": "Back",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "Ruins of Myth Drannor, Goranathanil's chest (rare)",
+          "printed_description": "When the Echo broke off from the Crownblade, the force of its defiance manifested this cloak, and shares its clarity of purpose.",
+          "explicit_value_percent": 44,
+          "explicit_scope": "increased threat generation from ranged damage",
+          "stated_bonus_type": null,
+          "printed_adjacent_tooltips": [
+            "  Incite +133  Incite +133: +133% Enhancement bonus to increased threat generation from melee damage",
+            " Mystic Incite +44 Mystic Incite +44: +44% bonus to increased threat generation from spell damage",
+            "Natural Armor +14Natural Armor +14: Passive: +14 Natural Armor Bonus to Armor Class.",
+            "Legendary Conditioning +15%Legendary Conditioning +15%: You have a +15% Legendary bonus to Maximum Hit Points."
+          ],
+          "retained_numeric_owner": "partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569",
+          "retained_occurrence_owner": "fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69",
+          "retained_url_source": "wiki_receipt_path:40d2e3313a8caed8eb6fbd5ec6a391ba0ddc352a3bcbba95a6ac03dfcf8393d2",
+          "typed_receipt_not_owned_at_position_1": {
+            "affixes": [
+              [
+                "Incite",
+                "Enhancement",
+                133
+              ],
+              [
+                "Distant Incite",
+                "Enhancement",
+                44
+              ],
+              [
+                "Mystic Incite",
+                "Enhancement",
+                44
+              ],
+              [
+                "Armor Class",
+                "Natural",
+                14
+              ]
+            ],
+            "revid": 685292
+          }
+        }
+      ]
+    },
+    "Hand of the Tombs": {
+      "ml": 9,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Hand_of_the_Tombs",
+      "revision": 741627,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 0,
+          "kind": "direct_exact_disrupting_or_sovereign",
+          "printed": "Disrupting Weapons",
+          "tooltip": "Disrupting WeaponsDisrupting Weapons: While wearing this item, your melee and ranged weapons gain Vorpal Effect: On an attack roll of 20 which is confirmed as a critical hit this weapon will completely destroy an undead. Powerful undead may resist the vorpal effect until sufficiently damaged.",
+          "source_evidence_sha": "0ffc48089ed8e11805b87a8fbe1369fbd046ea707f73130446c1e28c5c363a97"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Repeating Light Crossbow of the Undying Age": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age",
+      "revision": 744112,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_disrupting_or_sovereign",
+          "printed": "Sovereign Vorpal",
+          "tooltip": " Sovereign Vorpal Sovereign Vorpal: Passive: +0.5[W] damage dice.On Vorpal Hit: If your target has fewer than 3000 Hit Points, they are instantly slain. If your target has above 3000 Hit Points, they take 300 damage.",
+          "source_evidence_sha": "3ec55061355ac33f62ac5a1e2708c3661a42ae07097abc18f03986798652d8c2"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Nova, the Wild Star": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "url": "/page/Item:Nova,_the_Wild_Star",
+      "revision": 668754,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 0,
+          "kind": "direct_exact_wild_magic_or_invisibility",
+          "printed": "Touched by Wild Magic",
+          "tooltip": "Touched by Wild MagicTouched by Wild Magic: See beyond your fate and destiny. This deck of Tarokka Cards is beyond your comprehension.",
+          "source_evidence_sha": "70a880eed23dc014e98bda27c403f96d53a0119112ebd5b45ad7aa2319cdfb84"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Cloak of Invisibility": {
+      "ml": 9,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Cloak_of_Invisibility",
+      "revision": 731572,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_wild_magic_or_invisibility",
+          "printed": "Invisibility (Protection +2)",
+          "tooltip": "Invisibility (Protection +2Protection +2: Passive: +2 Deflection bonus to Armor Class.)",
+          "source_evidence_sha": "a60546bcf454a789bbf22db49b735027e255d33a5ed499f5f0e50f4188207a49"
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 1,
+          "kind": "direct_exact_wild_magic_or_invisibility",
+          "printed": "Ghostly",
+          "tooltip": " Ghostly Ghostly: Equipping this item causes you to become partially incorporeal. Your melee attacks do not roll a miss chance for Incorporeal targets. Enemy attacks have a 10% chance to miss you due to incorporeality. You receive a +5 enhancement bonus to your Hide and Move Silently skills.",
+          "source_evidence_sha": "a60546bcf454a789bbf22db49b735027e255d33a5ed499f5f0e50f4188207a49"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Knife Toed Boots": {
+      "ml": 13,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Knife_Toed_Boots",
+      "revision": 741850,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_thorn_guard_rank",
+          "printed": "Thorn Guard +4",
+          "tooltip": "Thorn Guard +4Thorn Guard +4: When you are hit or missed in combat, this item has a chance to deal 4d8 Piercing damage on hit.",
+          "source_evidence_sha": "0fcba094c7fa38fc8946fc07d672923b829631715d7259f2750b6595f5ed42a2"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Knife Toed Boots": {
+      "ml": 28,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Legendary_Knife_Toed_Boots",
+      "revision": 741842,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_thorn_guard_rank",
+          "printed": "Thorn Guard +6",
+          "tooltip": "Thorn Guard +6Thorn Guard +6: When you are hit or missed in combat, this item has a chance to deal 6d8 Piercing damage on hit.",
+          "source_evidence_sha": "7f6f6f0e7c4a48287642e1cad8559243c9012e0c05a12589dbcfafe91a76e77d"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Rahl's Might": {
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Rahl%27s_Might",
+      "revision": 744072,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 5,
+          "raw": 0,
+          "kind": "direct_exact_hidden_threat_or_enchanting_death",
+          "printed": "Hidden Effect: Increases all threat generated by 15%",
+          "tooltip": "Hidden Effect: Increases all threat generated by 15%",
+          "source_evidence_sha": "678f41e3047186fea69ec6b206651f7ccf45f7e98efb74de6f750d6d5bea3d5d"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Pendant of Bottled Moonlight": {
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Pendant_of_Bottled_Moonlight",
+      "revision": 744751,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_hidden_threat_or_enchanting_death",
+          "printed": "Enchanting Death 3",
+          "tooltip": "Enchanting Death 3Enchanting Death 3: Increases your caster level when casting enchantment and necromancy spells by 3.",
+          "source_evidence_sha": "cedccff604637d5033dad50860515d0028d88e8b60692ed9f482cd8a4f835431"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Purple Dragon Shield": {
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "url": "/page/Item:Purple_Dragon_Shield",
+      "revision": 634074,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_improved_bashing_rank_x",
+          "printed": "Improved Bashing X",
+          "tooltip": "Improved Bashing XImproved Bashing X: On Shield Bash: +5d45 to 20 Bludgeoning damage.On Melee Hit: +20% Chance to automatically hit your enemy with a Shield Bash attack.",
+          "source_evidence_sha": "b86d6fe099349126e7bab53a09aa58398a6eb3d65bf68e97eb5e6afaacca9860"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ultimatum": {
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "url": "/page/Item:Ultimatum",
+      "revision": 713836,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 0,
+          "kind": "direct_exact_improved_bashing_rank_x",
+          "printed": "Improved Bashing X",
+          "tooltip": "Improved Bashing XImproved Bashing X: On Shield Bash: +5d45 to 20 Bludgeoning damage.On Melee Hit: +20% Chance to automatically hit your enemy with a Shield Bash attack.",
+          "source_evidence_sha": "a3210a39124a55529eb54d471d07909a3d73a25e333e1ddae918ed7eb74371be"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "The Heart of Suulomades": {
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:The_Heart_of_Suulomades",
+      "revision": 678557,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_artifact_bones_compound_absorption",
+          "printed": "Devil's Bones +23%",
+          "tooltip": "Devil's Bones +23%Devil's Bones +23%: You are strengthened by the bones of a powerful Devil. +23% Enhancement bonus to Fire and Evil Absorption.",
+          "source_evidence_sha": "4dd73597327b8b68b4da323236ded7055b4ddcf9a31f0b1278f3ec6675035a42"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "The Fang of Xyzzy": {
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:The_Fang_of_Xyzzy",
+      "revision": 635341,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_artifact_bones_compound_absorption",
+          "printed": "Hound's Bones +23%",
+          "tooltip": "Hound's Bones +23%Hound's Bones +23%: You are strengthened by the bones of a powerful Thaarak Hound. +23% Enhancement bonus to Acid and Evil Absorption.",
+          "source_evidence_sha": "f7a2e38aa395fe09c58f0c322473f879294a6833f522d5127857f19c17b1f37c"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     }
   }
 }

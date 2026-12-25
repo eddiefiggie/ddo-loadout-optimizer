@@ -5439,6 +5439,2044 @@
         "Resistance",
         2
       ]
+    },
+    "Hand of the Tombs": {
+      "ml": 9,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "url": "/page/Item:Hand_of_the_Tombs",
+      "revision": 741627,
+      "lines": [
+        "Maximum Charge Tier: III",
+        "Exploding Fire Shot",
+        "Disrupting Weapons",
+        "Inherent Fire Resistance - 5",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):",
+        "Rune Arm Imbue: Fire II",
+        "Craftable Rune Arm"
+      ],
+      "tooltips": {
+        "2": "Disrupting WeaponsDisrupting Weapons: While wearing this item, your melee and ranged weapons gain Vorpal Effect: On an attack roll of 20 which is confirmed as a critical hit this weapon will completely destroy an undead. Powerful undead may resist the vorpal effect until sufficiently damaged."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Hand_of_the_Tombs&oldid=741627",
+      "direct_fields": {
+        "raw": 3141,
+        "name": "Hand of the Tombs",
+        "revision": 741627,
+        "prior": 682842,
+        "url": "https://ddowiki.com/index.php?title=Item:Hand_of_the_Tombs&oldid=741627",
+        "ml": "9",
+        "trait": "Artificer Rune Arm Use",
+        "umd": "",
+        "binding": "Bound to Character on Equip",
+        "location": "The Chamber of Raiyum, Treasure Chamber",
+        "description": "Some call this rune arm 'the Mummy's Bane'.",
+        "upgrade": "Essence Crafting",
+        "sentience": "Non-sentient food items",
+        "lines": [
+          "Maximum Charge Tier: III",
+          "Exploding Fire Shot",
+          "Disrupting Weapons",
+          "Inherent Fire Resistance - 5",
+          "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):",
+          "Rune Arm Imbue: Fire II",
+          "Craftable Rune Arm"
+        ],
+        "tooltip": "Disrupting WeaponsDisrupting Weapons: While wearing this item, your melee and ranged weapons gain Vorpal Effect: On an attack roll of 20 which is confirmed as a critical hit this weapon will completely destroy an undead. Powerful undead may resist the vorpal effect until sufficiently damaged.",
+        "adjacent": [
+          "Maximum Charge Tier: III",
+          "Exploding Fire Shot",
+          "Inherent Fire Resistance - 5Inherent Fire Resistance - 5: This item provides a +5 Insight bonus to your Fire resistance.",
+          "Mythic Weapon Boost +2 or +4Mythic Weapon Boost +2 or +4: +2 or +4 Mythic bonus to Melee, Ranged, and Universal Spell Power.(This is a rare enchantment that does not show up on all drops of this item.) and/or Mythic Shield Boost +2 or +4Mythic Shield Boost +2 or +4: +2 or +4 Mythic bonus to Physical and Magical Resistance Ratings.(This is a rare enchantment that does not show up on all drops of this item.)",
+          "Possible Reaper bonuses (at most one of the following):",
+          "Rune Arm Imbue: Fire IIRune Arm Imbue: Fire II: Wearing this Rune Arm will imbue any weapon you wield, dealing 2d4 points of fire damage per hit.",
+          "Craftable Rune ArmThis Rune Arm is craftable and can be customized using recipes at standard crafting devices after disjuncting."
+        ],
+        "conditional": [
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "categories": [
+          "Non-sentient food items",
+          "Minimum level 9 weapons",
+          "Exploding Fire Shot items",
+          "Binds to character",
+          "Binds on equip",
+          "Gem items",
+          "The Chamber of Raiyum loot",
+          "Disrupting Weapons items",
+          "Inherent Fire Resistance - 5 items",
+          "Mythic Weapon Boost items",
+          "Mythic Shield Boost items",
+          "Generic Reaper Bonus items",
+          "Craftable rune arms",
+          "Rune Arms"
+        ],
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Fire Resistance",
+              "Insight",
+              5
+            ]
+          ],
+          "revid": 682842
+        },
+        "current_typed_receipt": {
+          "affixes": [
+            [
+              "Fire Resistance",
+              "Insight",
+              5
+            ]
+          ],
+          "revid": 741627
+        },
+        "prior_independent_csv": "/page/Item:Hand_of_the_Tombs,9,Fire II,Exploding Fire Shot,Hand of the Tombs,Offhand,682842,0,1",
+        "current_independent_csv": "/page/Item:Hand_of_the_Tombs,9,Fire II,Exploding Fire Shot,Hand of the Tombs,Offhand,741627,0,1",
+        "prior_url_token": "wiki_receipt_path:ad70bea9b39a8ad5debf93660565dff5d21e0ede977d600add6675b68479c932",
+        "current_url_token": "wiki_receipt_path:31b41ff4d9be484e11b8df639ea61cd22e72d63b4cfad4f8a431d8803807bc3e",
+        "rune_arm_craftability_token": "5b92c2914a91d1357adaa6d33d43e1c55e18907bfef3e67052510f1a6cd84cd0"
+      }
+    },
+    "Repeating Light Crossbow of the Undying Age": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Repeating Light Crossbows",
+      "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age",
+      "revision": 744112,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "3rd Degree Burns",
+        "Sovereign Vorpal",
+        "Sealed in Fire",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "tooltips": {
+        "3": " Sovereign Vorpal Sovereign Vorpal: Passive: +0.5[W] damage dice.On Vorpal Hit: If your target has fewer than 3000 Hit Points, they are instantly slain. If your target has above 3000 Hit Points, they take 300 damage."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Repeating_Light_Crossbow_of_the_Undying_Age&oldid=744112",
+      "direct_fields": {
+        "raw": 6467,
+        "name": "Repeating Light Crossbow of the Undying Age",
+        "revision": 744112,
+        "prior": 666478,
+        "url": "https://ddowiki.com/index.php?title=Item:Repeating_Light_Crossbow_of_the_Undying_Age&oldid=744112",
+        "ml": "33",
+        "weapon_type": "Repeating Light Crossbow / Ranged weapons",
+        "damage": "6.10[1d8+3] + 15 Pierce, Magic",
+        "critical": "19-20 / x2",
+        "race": "None",
+        "trait": "None",
+        "umd": "No UMD needed",
+        "binding": "Bound to Character on Acquire",
+        "location": "Ritual Table, Turn in\n\nLegendary Repeating Light Crossbow of the Golden Age\n120 Barrier Fragments",
+        "description": "The ritual's power has imbued this weapon with an immortal fire and unholy purpose.",
+        "upgrade": "Ritual Table",
+        "lines": [
+          "+15 Enhancement Bonus",
+          "Dripping with Magma",
+          "3rd Degree Burns",
+          "Sovereign Vorpal",
+          "Sealed in Fire",
+          "Orange Augment Slot",
+          "Purple Augment Slot"
+        ],
+        "tooltip": " Sovereign Vorpal Sovereign Vorpal: Passive: +0.5[W] damage dice.On Vorpal Hit: If your target has fewer than 3000 Hit Points, they are instantly slain. If your target has above 3000 Hit Points, they take 300 damage.",
+        "adjacent": [
+          "+15 Enhancement Bonus+15 Enhancement Bonus: +15 enhancement bonus to attack and damage rolls.",
+          "Dripping with MagmaDripping with Magma: This Obsidian weapon drips with magma on every swing. Your attacks  have a high chance to deal very strong fire damage over time.",
+          "3rd Degree Burns3rd Degree Burns: On Vorpal: 85 to 195 Fire Damage every 2 seconds for 10 seconds, and adds 1-5 stacks of Vulnerability.",
+          "Sealed in FireSealed in Fire: This weapon burns with a sealed power. It can have its power unsealed at the Ritual Table, adding one effect. Attempting to add another will remove the original.Effect options: Legendary AffirmationLegendary Affirmation: Your attacks and offensive spells have a chance to grant you 1,000 Temporary HP. • Legendary AshLegendary Ash: Your attacks and offensive spells have a chance to reduce enemy Magical Resistance Rating and Universal Spell Power. • Legendary DustLegendary Dust: Your attacks and offensive spells have a chance to reduce enemy Physical Resistance Rating and Positive Healing Amplification. • Legendary OozeLegendary Ooze: Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating and summon oozes to your aid.(Note: Exactly which sort of ooze is summoned depends on what item this enchantment is found on.) • Legendary SaltLegendary Salt: Your attacks and offensive spells have a chance to significantly slow your enemies. • Legendary VacuumLegendary Vacuum: Your Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable.",
+          "Orange Augment SlotOrange, Red, Yellow, and/or Colorless",
+          "Purple Augment SlotBlue, Purple, Red, and/or Colorless"
+        ],
+        "categories": [
+          "Sentience accepting weapons",
+          "Minimum level 33 weapons",
+          "Binds to character",
+          "Binds on acquire",
+          "Steel items",
+          "Ritual Table reward items",
+          "Dripping with Magma items",
+          "3rd Degree Burns items",
+          "Sovereign Vorpal items",
+          "Legendary Affirmation items",
+          "Legendary Ash items",
+          "Legendary Dust items",
+          "Legendary Ooze items",
+          "Legendary Salt items",
+          "Legendary Vacuum items",
+          "Sealed in Fire items",
+          "Orange augment slot items",
+          "Purple augment slot items",
+          "Weapons",
+          "Repeating Light Crossbows",
+          "Ranged weapons",
+          "Exotic weapons",
+          "Repeating Light Crossbows (level 33)",
+          "Update 69 named items",
+          "Update 76 revamped named items"
+        ],
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              15
+            ],
+            [
+              "Dripping with Magma",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 666478
+        },
+        "current_typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              15
+            ],
+            [
+              "Dripping with Magma",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 744112
+        },
+        "prior_independent_csv": "Repeating_Light_Crossbows,/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age,33,3rd Degree Burns,Repeating Light Crossbow of the Undying Age,2,1,666478,625618,",
+        "current_independent_csv": "Repeating_Light_Crossbows,/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age,33,3rd Degree Burns,Repeating Light Crossbow of the Undying Age,2,1,744112,625618,",
+        "prior_url_token": "wiki_receipt_path:34e1072875891fa130c379f3bf989ff56249465698f5dc8051b33a333ffe6d6e",
+        "current_url_token": "wiki_receipt_path:37a18b1c66a21379633e45823fbab42801bb40f70b5aabfbd7efd19ceef59c46",
+        "prior_passive_receipt": {
+          "name": "Repeating Light Crossbow of the Undying Age",
+          "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age",
+          "ml": 33,
+          "type": "Repeating Light Crossbows",
+          "slot": "Weapon",
+          "item_revision": 666478,
+          "lines": [
+            "+15 Enhancement Bonus",
+            "Dripping with Magma"
+          ],
+          "coordinates": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "current_passive_receipt": {
+          "name": "Repeating Light Crossbow of the Undying Age",
+          "url": "/page/Item:Repeating_Light_Crossbow_of_the_Undying_Age",
+          "ml": 33,
+          "type": "Repeating Light Crossbows",
+          "slot": "Weapon",
+          "item_revision": 744112,
+          "lines": [
+            "+15 Enhancement Bonus",
+            "Dripping with Magma"
+          ],
+          "coordinates": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "prior_affix_carrier": "partial:item:passive:e4d0f61a9baa1b1bbee8ee059a8f3c959b848b023854e18f57dac4a6e3d28db3",
+        "current_affix_carrier": "partial:item:passive:89f5637bad43da9a621b1a198c071b6f9a2cecd580d6b34ac644eb344431a0bd",
+        "seal_source": 601290,
+        "socket_source": "wiki_tail"
+      }
+    },
+    "Nova, the Wild Star": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Shurikens",
+      "url": "/page/Item:Nova,_the_Wild_Star",
+      "revision": 668754,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "Touched by Wild Magic",
+        "Legendary Steam",
+        "Sealed in Fire",
+        "Returning",
+        "Orange Augment Slot",
+        "Purple Augment Slot",
+        "Mythic Weapon Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "2": "Touched by Wild MagicTouched by Wild Magic: See beyond your fate and destiny. This deck of Tarokka Cards is beyond your comprehension."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Nova,_the_Wild_Star&oldid=668754",
+      "direct_fields": {
+        "raw": 6070,
+        "name": "Nova, the Wild Star",
+        "revision": 668754,
+        "url": "https://ddowiki.com/index.php?title=Item:Nova,_the_Wild_Star&oldid=668754",
+        "ml": "33",
+        "weapon_type": "Shuriken / Thrown weapons",
+        "damage": "5.60[1d2+3] + 15 Slash, Magic",
+        "critical": "20 / x2",
+        "race": "None",
+        "trait": "None",
+        "umd": "No UMD needed",
+        "binding": "Bound to Character on Acquire",
+        "location": "Threats Old and New, Raid Warded chest",
+        "description": "Unpredictable wild magics chase this star on its flight.",
+        "upgrade": "Ritual Table",
+        "lines": [
+          "+15 Enhancement Bonus",
+          "Dripping with Magma",
+          "Touched by Wild Magic",
+          "Legendary Steam",
+          "Sealed in Fire",
+          "Returning",
+          "Orange Augment Slot",
+          "Purple Augment Slot",
+          "Mythic Weapon Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Touched by Wild MagicTouched by Wild Magic: See beyond your fate and destiny. This deck of Tarokka Cards is beyond your comprehension.",
+        "adjacent": [
+          "+15 Enhancement Bonus+15 Enhancement Bonus: +15 enhancement bonus to attack and damage rolls.",
+          "Dripping with MagmaDripping with Magma: This Obsidian weapon drips with magma on every swing. Your attacks  have a high chance to deal very strong fire damage over time.",
+          "Legendary SteamLegendary Steam: Your attacks and offensive spells have a chance to deal Untyped damage.",
+          "Sealed in FireSealed in Fire: This weapon burns with a sealed power. It can have its power unsealed at the Ritual Table, adding one effect. Attempting to add another will remove the original.Effect options: Legendary AffirmationLegendary Affirmation: Your attacks and offensive spells have a chance to grant you 1,000 Temporary HP. • Legendary AshLegendary Ash: Your attacks and offensive spells have a chance to reduce enemy Magical Resistance Rating and Universal Spell Power. • Legendary DustLegendary Dust: Your attacks and offensive spells have a chance to reduce enemy Physical Resistance Rating and Positive Healing Amplification. • Legendary OozeLegendary Ooze: Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating and summon oozes to your aid.(Note: Exactly which sort of ooze is summoned depends on what item this enchantment is found on.) • Legendary SaltLegendary Salt: Your attacks and offensive spells have a chance to significantly slow your enemies. • Legendary VacuumLegendary Vacuum: Your Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable.",
+          "ReturningReturning: This missile will return to you.",
+          "Orange Augment SlotOrange, Red, Yellow, and/or Colorless",
+          "Purple Augment SlotBlue, Purple, Red, and/or Colorless",
+          "Mythic Weapon Boost +2 or +4Mythic Weapon Boost +2 or +4: +2 or +4 Mythic bonus to Melee, Ranged, and Universal Spell Power.(This is a rare enchantment that does not show up on all drops of this item.)",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "categories": [
+          "Sentience accepting weapons",
+          "Minimum level 33 weapons",
+          "Binds to character",
+          "Binds on acquire",
+          "Steel items",
+          "Threats Old and New loot",
+          "Dripping with Magma items",
+          "Touched by Wild Magic items",
+          "Legendary Steam items",
+          "Legendary Affirmation items",
+          "Legendary Ash items",
+          "Legendary Dust items",
+          "Legendary Ooze items",
+          "Legendary Salt items",
+          "Legendary Vacuum items",
+          "Sealed in Fire items",
+          "Returning items",
+          "Orange augment slot items",
+          "Purple augment slot items",
+          "Mythic Weapon Boost items",
+          "Generic Reaper Bonus items",
+          "Weapons",
+          "Shurikens",
+          "Thrown weapons",
+          "Exotic weapons",
+          "Shurikens (level 33)",
+          "Update 69 named items",
+          "Update 76 revamped named items"
+        ],
+        "conditional": [
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              15
+            ],
+            [
+              "Dripping with Magma",
+              "Bool",
+              1
+            ],
+            [
+              "Returning",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 668754
+        },
+        "passive_receipt": {
+          "name": "Nova, the Wild Star",
+          "url": "/page/Item:Nova,_the_Wild_Star",
+          "type": "Shurikens",
+          "ml": 33,
+          "slot": "Weapon",
+          "item_revision": 668754,
+          "lines": [
+            "+15 Enhancement Bonus",
+            "Dripping with Magma"
+          ],
+          "coordinates": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "armor_receipt": {
+          "name": "Nova, the Wild Star",
+          "url": "/page/Item:Nova,_the_Wild_Star",
+          "ml": 33,
+          "revision": 668754,
+          "slot": "Weapon",
+          "type": "Shurikens",
+          "wiki_type": "Shuriken/Thrown",
+          "race": "None",
+          "required_trait": "None",
+          "prefix": [
+            "+15 Enhancement Bonus",
+            "Dripping with Magma",
+            "Touched by Wild Magic",
+            "Legendary Steam",
+            "Sealed in Fire",
+            "Returning",
+            "Orange Augment Slot",
+            "Purple Augment Slot"
+          ],
+          "positions": [
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "tooltips": {
+            "Legendary Steam": "Attacks and offensive spells have a chance to deal Untyped damage. Amount and rate unspecified.",
+            "Returning": "Missile returns."
+          },
+          "nested": {
+            "Sealed in Fire": {
+              "station": "Ritual Table",
+              "choose_one": [
+                "Affirmation",
+                "Ash",
+                "Dust",
+                "Ooze",
+                "Salt",
+                "Vacuum"
+              ]
+            }
+          }
+        },
+        "owner_tokens": {
+          "url_source": "wiki_receipt_path:3701019485324269c1e8631463a4b6779ce9a15c4252bdba31152a8f5a54aaa0",
+          "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8",
+          "armor_effect_source": "459a78365921750cafbba81c8c9348b909f919359d3d01c28c54471a4d27541f",
+          "seal_source": 601290,
+          "socket_source": "wiki_tail"
+        },
+        "presence_only": true,
+        "tooltip_describes_deck_not_weapon": true,
+        "old_grants": [
+          {
+            "name": "Touched by Wild Magic",
+            "type": "Bool",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "Cloak of Invisibility": {
+      "ml": 9,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Cloak_of_Invisibility",
+      "revision": 731572,
+      "lines": [
+        "Invisibility — 1 Charges (Recharged/Day:1)",
+        "Invisibility (Protection +2)",
+        "Ghostly",
+        "Green Augment Slot",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Invisibility (Protection +2Protection +2: Passive: +2 Deflection bonus to Armor Class.)",
+        "2": " Ghostly Ghostly: Equipping this item causes you to become partially incorporeal. Your melee attacks do not roll a miss chance for Incorporeal targets. Enemy attacks have a 10% chance to miss you due to incorporeality. You receive a +5 enhancement bonus to your Hide and Move Silently skills."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cloak_of_Invisibility&oldid=731572",
+      "direct_fields": {
+        "raw": 946,
+        "name": "Cloak of Invisibility",
+        "revision": 731572,
+        "prior": 629019,
+        "url": "https://ddowiki.com/index.php?title=Item:Cloak_of_Invisibility&oldid=731572",
+        "ml": "9",
+        "item_type": "Clothing / Cloak",
+        "slot": "Back",
+        "race": "None",
+        "binding": "Bound to Character on Acquire",
+        "location": "Tempest's Spine, A'tchkar's chest",
+        "description": "This cloak bends light around the wearer, allowing him once a day to cast invisibility as per the spell.",
+        "lines": [
+          "Invisibility — 1 Charges (Recharged/Day:1)",
+          "Invisibility (Protection +2)",
+          "Ghostly",
+          "Green Augment Slot",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": {
+          "0": "InvisibilityInvisibilityCaster level: 3Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "1": "Invisibility (Protection +2Protection +2: Passive: +2 Deflection bonus to Armor Class.)",
+          "2": " Ghostly Ghostly: Equipping this item causes you to become partially incorporeal. Your melee attacks do not roll a miss chance for Incorporeal targets. Enemy attacks have a 10% chance to miss you due to incorporeality. You receive a +5 enhancement bonus to your Hide and Move Silently skills.",
+          "3": "Green Augment SlotBlue, Green, Yellow, and/or Colorless",
+          "4": "Possible Reaper bonuses (at most one of the following):"
+        },
+        "categories": [
+          "Minimum level 9 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Leather items",
+          "Tempest's Spine loot",
+          "Invisibility clicky items",
+          "Protection +2 items",
+          "Ghostly items",
+          "Green augment slot items",
+          "Generic Reaper Bonus items",
+          "Reaper Cloak Enchantment items",
+          "Back items"
+        ],
+        "conditional": [
+          "Reaper Cloak EnchantmentReaper Cloak Enchantment: +1 Reaper Bonus to Dodge and Dodge Cap",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Ghostly",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 629019
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Ghostly",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 731572
+        },
+        "owner_tokens": {
+          "url_source": "wiki_socket_path:180c69430fd08196a6d39982ad89e4912aae03cc92ba3df45b67f54a9aba9bf1",
+          "socket_source": "wiki"
+        },
+        "independent_clicky_csv": "Invisibility clicky,Invisibility,Bool,9,Cloak,Back items,Cloak of Invisibility,/page/Item:Cloak_of_Invisibility,731572,1,0,1,,",
+        "legacy_name_storage_only": "Invisibility (Protection",
+        "explicit_ac_bonus_type": "Deflection",
+        "explicit_ac_bonus_value": 2,
+        "explicit_ac_bonus_scope": "Armor Class",
+        "explicit_ghostly_melee_only": true,
+        "old_grants": [
+          {
+            "name": "Invisibility (Protection",
+            "type": "Deflection",
+            "value": "2"
+          },
+          {
+            "name": "Ghostly",
+            "type": "Bool",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "Knife Toed Boots": {
+      "ml": 13,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Knife_Toed_Boots",
+      "revision": 741850,
+      "lines": [
+        "Thorn Guard +4",
+        "Armor-Piercing 12%",
+        "Quality Seeker +1",
+        "Quality Strength +1",
+        "Green Augment Slot",
+        "Mythic Boot Boost +1 or +3"
+      ],
+      "tooltips": {
+        "0": "Thorn Guard +4Thorn Guard +4: When you are hit or missed in combat, this item has a chance to deal 4d8 Piercing damage on hit."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Knife_Toed_Boots&oldid=741850",
+      "direct_fields": {
+        "raw": 3432,
+        "name": "Knife Toed Boots",
+        "prior": 631667,
+        "revision": 741850,
+        "url": "https://ddowiki.com/index.php?title=Item:Knife_Toed_Boots&oldid=741850",
+        "ml": "13",
+        "item_type": "Clothing / Boots",
+        "slot": "Feet",
+        "race": "None",
+        "binding": "Bound to Account on Acquire",
+        "location": "The Mask of Deception, left end chest",
+        "description": "A pair of sturdy boots with a knife protruding from the front if you kick the heel just right.",
+        "tips": "This item formerly dropped in Memoirs of an Illusory Larcener before that quest was closed.",
+        "lines": [
+          "Thorn Guard +4",
+          "Armor-Piercing 12%",
+          "Quality Seeker +1",
+          "Quality Strength +1",
+          "Green Augment Slot",
+          "Mythic Boot Boost +1 or +3"
+        ],
+        "tooltip": "Thorn Guard +4Thorn Guard +4: When you are hit or missed in combat, this item has a chance to deal 4d8 Piercing damage on hit.",
+        "adjacent": [
+          " Armor-Piercing 12% Armor-Piercing 12%: Passive: +12% Enhancement bonus to Fortification Bypass. (Fortification Bypass makes your attacks ignore a percentage of enemy Fortification.)",
+          "Quality Seeker +1Quality Seeker +1: Provides a +1 Quality bonus to confirm critical hits, and a +1 Quality bonus to critical hit damage (before multipliers are applied).",
+          "Quality Strength +1Quality Strength +1: This item gives the wearer the power of Ogre Strength, granting a +1 Quality bonus to Strength.",
+          "Green Augment SlotBlue, Green, Yellow, and/or Colorless",
+          "Mythic Boot Boost +1 or +3Mythic Boot Boost +1 or +3: +1 or +3 Mythic bonus to Physical and Magical Resistance Ratings.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 13 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Steel items",
+          "The Mask of Deception loot",
+          "Thorn Guard +4 items",
+          "Armor-Piercing - 12% items",
+          "Quality Seeker +1 items",
+          "Quality Strength +1 items",
+          "Green augment slot items",
+          "Mythic Boot Boost items",
+          "Feet items",
+          "Update 31 named items"
+        ],
+        "stated_bonus_type": null,
+        "explicit_rank": 4,
+        "explicit_damage_dice": "4d8",
+        "explicit_damage_type": "Piercing",
+        "explicit_trigger": "When you are hit or missed in combat",
+        "chance_unspecified": true,
+        "old_grant": {
+          "name": "Thorn Guard",
+          "value": "4"
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Seeker",
+              "Quality",
+              1
+            ],
+            [
+              "Strength",
+              "Quality",
+              1
+            ]
+          ],
+          "revid": 631667
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Seeker",
+              "Quality",
+              1
+            ],
+            [
+              "Strength",
+              "Quality",
+              1
+            ]
+          ],
+          "revid": 741850
+        },
+        "prior_passive_receipt": {
+          "name": "Knife Toed Boots",
+          "url": "/page/Item:Knife_Toed_Boots",
+          "ml": 13,
+          "slot": "Boots",
+          "type": "Feet items",
+          "item_revision": 631667,
+          "lines": [
+            "Thorn Guard +4",
+            "Armor-Piercing 12%",
+            "Quality Seeker +1",
+            "Quality Strength +1"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "passive_receipt": {
+          "name": "Knife Toed Boots",
+          "url": "/page/Item:Knife_Toed_Boots",
+          "ml": 13,
+          "slot": "Boots",
+          "type": "Feet items",
+          "item_revision": 741850,
+          "lines": [
+            "Thorn Guard +4",
+            "Armor-Piercing 12%",
+            "Quality Seeker +1",
+            "Quality Strength +1"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "prior_carrier": "partial:item:passive:07350e148427f5f26302de39949ca840afab21e30a1c8073d38800dcb3661a62",
+        "owner_tokens": {
+          "url_source": "wiki_item_revision",
+          "socket_source": "wiki",
+          "affix_carrier_source": "partial:item:passive:f487ca04234faf9b0287de7b6db712127387e293ee563b30afe58da8b59e92a0"
+        },
+        "prior_fixed_combat_csv": "Armor-Piercing,399204,/page/Item:Knife_Toed_Boots,12,Enhancement,13,Boots,Feet items,Knife Toed Boots,631667,1,1",
+        "current_fixed_combat_csv": "Armor-Piercing,399204,/page/Item:Knife_Toed_Boots,12,Enhancement,13,Boots,Feet items,Knife Toed Boots,741850,1,1"
+      }
+    },
+    "Legendary Knife Toed Boots": {
+      "ml": 28,
+      "slot": "Boots",
+      "type": "Feet items",
+      "url": "/page/Item:Legendary_Knife_Toed_Boots",
+      "revision": 741842,
+      "lines": [
+        "Thorn Guard +6",
+        "Armor-Piercing 20%",
+        "Quality Strength +3",
+        "Quality Seeker +3",
+        "Green Augment Slot",
+        "Mythic Boot Boost +1 or +3"
+      ],
+      "tooltips": {
+        "0": "Thorn Guard +6Thorn Guard +6: When you are hit or missed in combat, this item has a chance to deal 6d8 Piercing damage on hit."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Knife_Toed_Boots&oldid=741842",
+      "direct_fields": {
+        "raw": 4612,
+        "name": "Legendary Knife Toed Boots",
+        "prior": 632514,
+        "revision": 741842,
+        "url": "https://ddowiki.com/index.php?title=Item:Legendary_Knife_Toed_Boots&oldid=741842",
+        "ml": "28",
+        "item_type": "Clothing / Boots",
+        "slot": "Feet",
+        "race": "None",
+        "binding": "Bound to Account on Acquire",
+        "location": "The Mask of Deception, left end chest",
+        "description": "A pair of sturdy boots with a knife protruding from the front if you kick the heel just right.",
+        "tips": "This item formerly dropped in Memoirs of an Illusory Larcener before that quest was closed.",
+        "lines": [
+          "Thorn Guard +6",
+          "Armor-Piercing 20%",
+          "Quality Strength +3",
+          "Quality Seeker +3",
+          "Green Augment Slot",
+          "Mythic Boot Boost +1 or +3"
+        ],
+        "tooltip": "Thorn Guard +6Thorn Guard +6: When you are hit or missed in combat, this item has a chance to deal 6d8 Piercing damage on hit.",
+        "adjacent": [
+          " Armor-Piercing 20% Armor-Piercing 20%: Passive: +20% Enhancement bonus to Fortification Bypass. (Fortification Bypass makes your attacks ignore a percentage of enemy Fortification.)",
+          "Quality Strength +3Quality Strength +3: This item gives the wearer the power of Ogre Strength, granting a +3 Quality bonus to Strength.",
+          "Quality Seeker +3Quality Seeker +3: Provides a +3 Quality bonus to confirm critical hits, and a +3 Quality bonus to critical hit damage (before multipliers are applied).",
+          "Green Augment SlotBlue, Green, Yellow, and/or Colorless",
+          "Mythic Boot Boost +1 or +3Mythic Boot Boost +1 or +3: +1 or +3 Mythic bonus to Physical and Magical Resistance Ratings.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 28 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Steel items",
+          "The Mask of Deception loot",
+          "Thorn Guard +6 items",
+          "Armor-Piercing - 20% items",
+          "Quality Strength +3 items",
+          "Quality Seeker +3 items",
+          "Green augment slot items",
+          "Mythic Boot Boost items",
+          "Feet items",
+          "Update 31 named items"
+        ],
+        "stated_bonus_type": null,
+        "explicit_rank": 6,
+        "explicit_damage_dice": "6d8",
+        "explicit_damage_type": "Piercing",
+        "explicit_trigger": "When you are hit or missed in combat",
+        "chance_unspecified": true,
+        "old_grant": {
+          "name": "Thorn Guard",
+          "value": "6"
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Strength",
+              "Quality",
+              3
+            ],
+            [
+              "Seeker",
+              "Quality",
+              3
+            ]
+          ],
+          "revid": 632514
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Strength",
+              "Quality",
+              3
+            ],
+            [
+              "Seeker",
+              "Quality",
+              3
+            ]
+          ],
+          "revid": 741842
+        },
+        "prior_passive_receipt": {
+          "name": "Legendary Knife Toed Boots",
+          "url": "/page/Item:Legendary_Knife_Toed_Boots",
+          "ml": 28,
+          "slot": "Boots",
+          "type": "Feet items",
+          "item_revision": 632514,
+          "lines": [
+            "Thorn Guard +6",
+            "Armor-Piercing 20%",
+            "Quality Strength +3",
+            "Quality Seeker +3"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "passive_receipt": {
+          "name": "Legendary Knife Toed Boots",
+          "url": "/page/Item:Legendary_Knife_Toed_Boots",
+          "ml": 28,
+          "slot": "Boots",
+          "type": "Feet items",
+          "item_revision": 741842,
+          "lines": [
+            "Thorn Guard +6",
+            "Armor-Piercing 20%",
+            "Quality Strength +3",
+            "Quality Seeker +3"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "prior_carrier": "partial:item:passive:3c32fdc544a22d9ceb9d509086bb84c00792aa5474372b671cf0dd32baff35b3",
+        "owner_tokens": {
+          "url_source": "wiki_item_revision",
+          "socket_source": "wiki",
+          "affix_carrier_source": "partial:item:passive:d815eab896a60ea431f4e4209ebdeae17d9ecffeb67e5e24819de743b5df649e"
+        },
+        "prior_fixed_combat_csv": "Armor-Piercing,399208,/page/Item:Legendary_Knife_Toed_Boots,20,Enhancement,28,Boots,Feet items,Legendary Knife Toed Boots,632514,1,1",
+        "current_fixed_combat_csv": "Armor-Piercing,399208,/page/Item:Legendary_Knife_Toed_Boots,20,Enhancement,28,Boots,Feet items,Legendary Knife Toed Boots,741842,1,1"
+      }
+    },
+    "Rahl's Might": {
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "url": "/page/Item:Rahl%27s_Might",
+      "revision": 744072,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Strength +6",
+        "Improved Destruction",
+        "Deception",
+        "One of the following:\nAxiomatic\nBleed\nForce\nImpact\nShock",
+        "Hidden Effect: Increases all threat generated by 15%",
+        "Suppressed Power\nAxiomatic → Axiomatic Burst\nBleed → Puncturing\nForce → Force Burst\nImpact → Maiming\nShock → Shocking Burst\nBecomes Bound to Character on Acquire",
+        "Mythic Weapon Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "5": "Hidden Effect: Increases all threat generated by 15%"
+      },
+      "positions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Rahl%27s_Might&oldid=744072",
+      "direct_fields": {
+        "raw": 6406,
+        "name": "Rahl's Might",
+        "prior": 678008,
+        "revision": 744072,
+        "url": "https://ddowiki.com/index.php?title=Item:Rahl%27s_Might&oldid=744072",
+        "ml": "18",
+        "weapon_type": "Quarterstaff / Bludgeoning weapons",
+        "damage": "2.60[1d11] + 5 Slash, Pierce, Bludgeon, Magic",
+        "critical": "20 / x3",
+        "race": "None",
+        "trait": "None",
+        "umd": "No UMD needed",
+        "binding": "Bound to Account on Acquire",
+        "location": "The Mindsunder, Disc locked optional end chest ;\nChance on every 3rd completion of The Mindsunder",
+        "description": "This versatile Monk weapon was the favored implement of a hill giant follower of the Path of Inevitable Dominion. Rahl's students created many of these bladed staves, altering their enchantments to suit their desires.",
+        "upgrade": "Suppressed Power",
+        "lines": [
+          "+5 Enhancement Bonus",
+          "Strength +6",
+          "Improved Destruction",
+          "Deception",
+          "One of the following:\nAxiomatic\nBleed\nForce\nImpact\nShock",
+          "Hidden Effect: Increases all threat generated by 15%",
+          "Suppressed Power\nAxiomatic → Axiomatic Burst\nBleed → Puncturing\nForce → Force Burst\nImpact → Maiming\nShock → Shocking Burst\nBecomes Bound to Character on Acquire",
+          "Mythic Weapon Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Hidden Effect: Increases all threat generated by 15%",
+        "adjacent": [
+          "+5 Enhancement Bonus+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls.",
+          " Strength +6 Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength.",
+          "Improved DestructionImproved Destruction: On Hit: Your target gains a stack of Armor Destruction. (-1 penalty to Armor Class, -1% of its Fortification. 20 Second Duration. Stacks up to 15 times.) This effect may trigger once every second.",
+          "DeceptionDeception: This weapon is hard to focus upon and thus provides a +3 enhancement bonus to Bluff checks. In addition, Deception weapons have a small chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.",
+          "One of the following:\nAxiomaticAxiomatic: An axiomatic weapon is lawfully aligned and infused with the power of law. It makes the weapon law-aligned and thus bypasses the corresponding damage reduction. It deals an extra 2 to 12 damage against all of chaotic alignment.\nBleedBleed: This weapon is cruelly sharp and will do an additional 1d81 to 8 damage to targets that are vulnerable to bleeding.\nForceForce: This weapon is humming with magical force. It deals an additional 1d61 to 6 force damage on a successful hit.\nImpactImpact:  Passive: The base critical threat range of this weapon is doubled. This does not stack with Improved Critical feat. Vorpal Strikes by this weapon also bypass all Fortification.\nShockShock: This weapon is sheathed in crackling electricity. A shock weapon deals an extra 1d61 to 6 electric damage on a successful hit."
+        ],
+        "categories": [
+          "Minimum level 18 weapons",
+          "Binds to account",
+          "Binds on acquire",
+          "Wood items",
+          "The Mindsunder loot",
+          "Strength +6 items",
+          "Improved Destruction items",
+          "Deception items",
+          "Axiomatic items",
+          "Bleed items",
+          "Force items",
+          "Impact items",
+          "Shock items",
+          "Axiomatic Burst items",
+          "Puncturing items",
+          "Force Burst items",
+          "Maiming items",
+          "Shocking Burst items",
+          "Binds to character",
+          "Suppressed Power items",
+          "Mythic Weapon Boost items",
+          "Generic Reaper Bonus items",
+          "Weapons",
+          "Quarterstaffs",
+          "Bludgeoning weapons",
+          "Two-handed weapons",
+          "Simple weapons",
+          "Quarterstaffs (level 18)",
+          "Weapons with non-standard crit profiles"
+        ],
+        "old_grant": {
+          "name": "Increases all threat generated by",
+          "value": "15"
+        },
+        "stated_bonus_type": null,
+        "explicit_scope": "all threat generated",
+        "explicit_rank": 15,
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              5
+            ],
+            [
+              "Strength",
+              "Enhancement",
+              6
+            ],
+            [
+              "Deception",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 678008
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              5
+            ],
+            [
+              "Strength",
+              "Enhancement",
+              6
+            ],
+            [
+              "Deception",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 744072
+        },
+        "prior_passive_receipt": {
+          "name": "Rahl's Might",
+          "url": "/page/Item:Rahl%27s_Might",
+          "ml": 18,
+          "type": "Quarterstaffs",
+          "slot": "Weapon",
+          "item_revision": 678008,
+          "category_revision": 671052,
+          "lines": [
+            "+5 Enhancement Bonus",
+            "Strength +6",
+            "Improved Destruction",
+            "Deception"
+          ],
+          "coordinates": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ],
+          "damage_bonus": 5
+        },
+        "passive_receipt": {
+          "name": "Rahl's Might",
+          "url": "/page/Item:Rahl%27s_Might",
+          "ml": 18,
+          "type": "Quarterstaffs",
+          "slot": "Weapon",
+          "item_revision": 744072,
+          "category_revision": 671052,
+          "lines": [
+            "+5 Enhancement Bonus",
+            "Strength +6",
+            "Improved Destruction",
+            "Deception"
+          ],
+          "coordinates": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ],
+          "damage_bonus": 5
+        },
+        "prior_carrier": "partial:category:item:passive:de4b23c979609c61f7c640a05a6bf6629c348b5d0161a80c003465844837f4d4",
+        "csv_rows": {
+          "fixed_upgrade_properties.csv": [
+            "Suppressed Power,671052,/page/Item:Rahl%27s_Might,Suppressed Power,Bool,18,Weapon,Quarterstaffs,Rahl's Might,678008,5,1",
+            "Suppressed Power,671052,/page/Item:Rahl%27s_Might,Suppressed Power,Bool,18,Weapon,Quarterstaffs,Rahl's Might,744072,5,1"
+          ],
+          "category_first_enhancements.csv": [
+            "Rahl's Might,/page/Item:Rahl%27s_Might,Quarterstaffs,671052,678008,18,+5 Enhancement Bonus",
+            "Rahl's Might,/page/Item:Rahl%27s_Might,Quarterstaffs,671052,744072,18,+5 Enhancement Bonus"
+          ]
+        },
+        "prior_armor_receipt": {
+          "name": "Rahl's Might",
+          "url": "/page/Item:Rahl%27s_Might",
+          "ml": 18,
+          "slot": "Weapon",
+          "type": "Quarterstaffs",
+          "revision": 678008,
+          "prefix": [
+            "+5 Enhancement Bonus",
+            "Strength +6",
+            "Improved Destruction",
+            "Deception",
+            "One of the following",
+            "Hidden threat increase"
+          ],
+          "positions": [
+            [
+              2,
+              0
+            ]
+          ],
+          "tooltips": {
+            "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+            "Strength +6": "+6 Enhancement Strength.",
+            "Improved Destruction": "On hit, apply one stack to the target. Each stack reduces Armor Class by 1 and Fortification by 1% for 20 seconds. Maximum 15 stacks, at most one application per second.",
+            "Deception": "+3 Enhancement Bluff and a small chance of brief darkness on the target.",
+            "One of the following": "One of Axiomatic, Bleed, Force, Impact or Shock.",
+            "Hidden threat increase": "+15% all generated threat. No stacking type printed."
+          },
+          "upgrade_scope": "Separate upgrade block."
+        },
+        "armor_receipt": {
+          "name": "Rahl's Might",
+          "url": "/page/Item:Rahl%27s_Might",
+          "ml": 18,
+          "slot": "Weapon",
+          "type": "Quarterstaffs",
+          "revision": 744072,
+          "prefix": [
+            "+5 Enhancement Bonus",
+            "Strength +6",
+            "Improved Destruction",
+            "Deception",
+            "One of the following",
+            "Hidden threat increase"
+          ],
+          "positions": [
+            [
+              2,
+              0
+            ]
+          ],
+          "tooltips": {
+            "+5 Enhancement Bonus": "+5 Enhancement to weapon attack and damage.",
+            "Strength +6": "+6 Enhancement Strength.",
+            "Improved Destruction": "On hit, apply one stack to the target. Each stack reduces Armor Class by 1 and Fortification by 1% for 20 seconds. Maximum 15 stacks, at most one application per second.",
+            "Deception": "+3 Enhancement Bluff and a small chance of brief darkness on the target.",
+            "One of the following": "One of Axiomatic, Bleed, Force, Impact or Shock.",
+            "Hidden threat increase": "+15% all generated threat. No stacking type printed."
+          },
+          "upgrade_scope": "Separate upgrade block."
+        },
+        "prior_armor_token": "5c171ed0335f2746cbd3ef0ee7d1cfe72389c1ee923c514eb0246bd28a039d0d",
+        "category_coordinate_note": "Existing category upgrade coordinate is distinct from current item-page ordering; retain independent category position.",
+        "owner_tokens": {
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:category:item:passive:9984823516be55051eb907630e1e6b90a0450564d25e8e04a4e117c4cfaf63a5",
+          "armor_effect_source": "e79a0b90781ceb03ee1bc2065bf63016af300c0c71a92192e14d5671e0cc3c62"
+        }
+      }
+    },
+    "Pendant of Bottled Moonlight": {
+      "ml": 29,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Pendant_of_Bottled_Moonlight",
+      "revision": 744751,
+      "lines": [
+        "Overwhelming Despair",
+        "Enchanting Death 3",
+        "Spell Penetration +8",
+        "Insightful Spell Penetration +4",
+        "Green Augment Slot",
+        "Eminence of Summer",
+        "Mythic Neck Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Enchanting Death 3Enchanting Death 3: Increases your caster level when casting enchantment and necromancy spells by 3."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Pendant_of_Bottled_Moonlight&oldid=744751",
+      "direct_fields": {
+        "raw": 6174,
+        "name": "Pendant of Bottled Moonlight",
+        "prior": 633891,
+        "revision": 744751,
+        "url": "https://ddowiki.com/index.php?title=Item:Pendant_of_Bottled_Moonlight&oldid=744751",
+        "ml": "29",
+        "item_type": "Jewelry / Necklace",
+        "slot": "Neck",
+        "race": "None",
+        "binding": "Bound to Account on Acquire",
+        "location": "Fables of the Feywild, Feytwisted chests",
+        "description": "FEYTWISTED form of Necklace of Bottled Sunlight\n\nThis tiny glass bottle contains a drop of moonlight within.",
+        "lines": [
+          "Overwhelming Despair",
+          "Enchanting Death 3",
+          "Spell Penetration +8",
+          "Insightful Spell Penetration +4",
+          "Green Augment Slot",
+          "Eminence of Summer",
+          "Mythic Neck Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Enchanting Death 3Enchanting Death 3: Increases your caster level when casting enchantment and necromancy spells by 3.",
+        "adjacent": [
+          "Overwhelming DespairOverwhelming Despair: The moon empowers your Necromancy spells - causing them to bring Terror to your enemies. Your offensive Necromancy spells automatically apply Crushing Despair with no save.",
+          " Spell Penetration +8 Spell Penetration +8: Passive: +8 Equipment bonus to Spell Penetration checks.",
+          "Insightful Spell Penetration +4Insightful Spell Penetration +4: Passive: +4 Insight bonus to Spell Penetration checks.",
+          "Green Augment SlotBlue, Green, Yellow, and/or Colorless",
+          "Eminence of SummerEminence of Summer: 2 Pieces Equipped: +30 Artifact bonus to Magical Resistance Rating3 Pieces Equipped: +30% Artifact bonus do Fortification Bypass4 Pieces Equipped: +5 Artifact bonus to your Tactical Abilities5 Pieces Equipped: +15% Artifact bonus to damage versus the Helpless6 Pieces Equipped: +15% Artifact bonus to Doublestrike and Doubleshot7 Pieces Equipped: +15 Artifact bonus to Melee and Ranged Power",
+          "Mythic Neck Boost +1 or +3Mythic Neck Boost +1 or +3: +1 or +3 Mythic bonus to Physical and Magical Resistance Ratings.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Glass items",
+          "Fables of the Feywild loot",
+          "Overwhelming Despair items",
+          "Enchanting Death 3 items",
+          "Spell Penetration +8 items",
+          "Insightful Spell Penetration +4 items",
+          "Green augment slot items",
+          "Eminence of Summer set items",
+          "Mythic Neck Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Necklace Enchantment items",
+          "Feytwisted items",
+          "Neck items"
+        ],
+        "old_grant": {
+          "name": "Enchanting Death",
+          "value": "3"
+        },
+        "stated_bonus_type": null,
+        "explicit_scope": "caster level when casting enchantment and necromancy spells",
+        "explicit_rank": 3,
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Spell Penetration",
+              "Equipment",
+              8
+            ],
+            [
+              "Spell Penetration",
+              "Insight",
+              4
+            ]
+          ],
+          "revid": 633891
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Spell Penetration",
+              "Equipment",
+              8
+            ],
+            [
+              "Spell Penetration",
+              "Insight",
+              4
+            ]
+          ],
+          "revid": 744751
+        },
+        "prior_passive_receipt": {
+          "name": "Pendant of Bottled Moonlight",
+          "url": "/page/Item:Pendant_of_Bottled_Moonlight",
+          "ml": 29,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "item_revision": 633891,
+          "lines": [
+            "Overwhelming Despair",
+            "Enchanting Death 3",
+            "Spell Penetration +8",
+            "Insightful Spell Penetration +4"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "passive_receipt": {
+          "name": "Pendant of Bottled Moonlight",
+          "url": "/page/Item:Pendant_of_Bottled_Moonlight",
+          "ml": 29,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "item_revision": 744751,
+          "lines": [
+            "Overwhelming Despair",
+            "Enchanting Death 3",
+            "Spell Penetration +8",
+            "Insightful Spell Penetration +4"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "prior_carrier": "partial:item:passive:4b4c07aaf59bb75206eb4d85dd0711101f589716954b0917928ab9fc6e390239",
+        "csv_rows": {
+          "fixed_named_effect_families.csv": [
+            "Overwhelming Despair,206376,/page/Item:Pendant_of_Bottled_Moonlight,Overwhelming Despair,Bool,29,Necklace,Neck items,Pendant of Bottled Moonlight,633891,0,https://ddowiki.com/page/Category:Neck_items,1",
+            "Overwhelming Despair,206376,/page/Item:Pendant_of_Bottled_Moonlight,Overwhelming Despair,Bool,29,Necklace,Neck items,Pendant of Bottled Moonlight,744751,0,https://ddowiki.com/page/Category:Neck_items,1"
+          ]
+        },
+        "owner_tokens": {
+          "url_source": "wiki",
+          "affix_carrier_source": "partial:item:passive:d14c84e9be46db5599bf599d5e9516543b0c38d98d481dd90b1c01120e9b76f8",
+          "socket_source": "wiki"
+        }
+      }
+    },
+    "Purple Dragon Shield": {
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "url": "/page/Item:Purple_Dragon_Shield",
+      "revision": 634074,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Constitution +10",
+        "Charisma +10",
+        "Improved Bashing X",
+        "Sovereign Vorpal",
+        "Block Elements",
+        "Zhentarim Attuned\nAdds +8 Orb Bonus\nAdds Purple Augment Slot",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Improved Bashing XImproved Bashing X: On Shield Bash: +5d45 to 20 Bludgeoning damage.On Melee Hit: +20% Chance to automatically hit your enemy with a Shield Bash attack."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Purple_Dragon_Shield&oldid=634074",
+      "direct_fields": {
+        "raw": 6370,
+        "name": "Purple Dragon Shield",
+        "revision": 634074,
+        "url": "https://ddowiki.com/index.php?title=Item:Purple_Dragon_Shield&oldid=634074",
+        "ml": "26",
+        "shield_type": "Tower Shield",
+        "shield_bonus": "+20",
+        "dr": "16",
+        "damage": "5.70[2d6] + 8 Bludgeon, Magic",
+        "critical": "19-20 / x2",
+        "race": "None",
+        "trait": "None",
+        "binding": "Bound to Character on Equip",
+        "location": "The Haunted Halls of Eveningstar, Skeleton or Dragon chest",
+        "description": "With his group of eleven other Purple Dragon knights, the former owner of this shield raided the Haunted Halls and was never seen again. Hopefully the same fate shall not befall you.",
+        "upgrade": "Black Stone",
+        "lines": [
+          "+8 Enhancement Bonus",
+          "Constitution +10",
+          "Charisma +10",
+          "Improved Bashing X",
+          "Sovereign Vorpal",
+          "Block Elements",
+          "Zhentarim Attuned\nAdds +8 Orb Bonus\nAdds Purple Augment Slot",
+          "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Improved Bashing XImproved Bashing X: On Shield Bash: +5d45 to 20 Bludgeoning damage.On Melee Hit: +20% Chance to automatically hit your enemy with a Shield Bash attack.",
+        "adjacent": [
+          "+8 Enhancement Bonus+8 Enhancement Bonus: +8 enhancement bonus to Armor Class, attack and damage rolls.",
+          " Constitution +10 Constitution +10: This item gives the wearer improved health, granting a +10 Enhancement bonus to Constitution.",
+          " Charisma +10 Charisma +10: This item makes the wearer have more flair, granting a +10 Enhancement bonus to Charisma.",
+          " Sovereign Vorpal Sovereign Vorpal: Passive: +0.5[W] damage dice.On Vorpal Hit: If your target has fewer than 3000 Hit Points, they are instantly slain. If your target has above 3000 Hit Points, they take 300 damage.",
+          "Block ElementsBlock Elements: On Shield Block: Gain 15% damage absorption versus acid, cold, electric, fire, and sonic damage.",
+          "Zhentarim AttunedZhentarim Attuned: This item has been attuned by the the Zhentarim mage, Whisper. It can be upgraded with Zhentarim Black Stones.\nAdds +8 Orb Bonus+8 Orb Bonus: While this orb is equipped and you are actively blocking, you gain a +8 Orb bonus to all saving throws, as well as Acid, Cold, Electric, Fire, and Sonic resistances.",
+          "Purple Augment SlotBlue, Purple, Red, and/or Colorless"
+        ],
+        "tips": "Upgraded version: with 150 Black Stones.\n\nIt should be noted that the Upgraded version of this shield receives an Orb bonus which provides a +8 bonus to Saves and Elemental Resistances while actively blocking, which is not new to Orb users. However, Shield Bashes (both manually activated AND auto-procced from Bashing items, Improved Shield Bash feat, or the Bashing X included upon the shield itself) also will provide the character with the +8 Orb bonus to saves and elemental resistances for the duration of the bash, approximately 1 second.",
+        "categories": [
+          "Minimum level 26 tower shields",
+          "Binds to character",
+          "Binds on equip",
+          "Planeforged Steel items",
+          "The Haunted Halls of Eveningstar loot",
+          "Constitution +10 items",
+          "Charisma +10 items",
+          "Improved Bashing X items",
+          "Sovereign Vorpal items",
+          "Block Elements items",
+          "Purple augment slot items",
+          "Zhentarim Attuned items",
+          "Mythic Weapon Boost items",
+          "Mythic Shield Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Shield Enchantment items",
+          "Named shields",
+          "Tower shields",
+          "Update 21 named items"
+        ],
+        "old_grant": {
+          "name": "Improved Bashing",
+          "value": "10"
+        },
+        "stated_bonus_type": null,
+        "printed_rank": "X",
+        "explicit_on_shield_bash_damage": "5d4 Bludgeoning",
+        "explicit_on_melee_hit_chance_percent": 20,
+        "rank_is_not_chance_percent": true,
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              8
+            ],
+            [
+              "Constitution",
+              "Enhancement",
+              10
+            ],
+            [
+              "Charisma",
+              "Enhancement",
+              10
+            ]
+          ],
+          "revid": 634074
+        },
+        "passive_receipt": {
+          "name": "Purple Dragon Shield",
+          "url": "/page/Item:Purple_Dragon_Shield",
+          "ml": 26,
+          "type": "Tower shields",
+          "slot": "Offhand",
+          "item_revision": 634074,
+          "category_revision": 326878,
+          "lines": [
+            "+8 Enhancement Bonus",
+            "Constitution +10",
+            "Charisma +10"
+          ],
+          "coordinates": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "shield_bonus": 20
+        },
+        "owner_tokens": {
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:category:item:passive:3ef75b2bd77dec46635852e2dcd6d38330397b96f76bf8b0f7f5faa56dac54f4"
+        },
+        "csv_rows": {
+          "category_first_enhancements.csv": [
+            "Purple Dragon Shield,/page/Item:Purple_Dragon_Shield,Tower shields,326878,634074,26,+8 Enhancement Bonus"
+          ],
+          "shield_bonuses.csv": [
+            "/page/Item:Purple_Dragon_Shield,Tower shields,26,20,match"
+          ],
+          "fixed_armor_shield_labels.csv": [
+            "Block Elements,326878,/page/Item:Purple_Dragon_Shield,Block Elements,Bool,26,Offhand,Tower shields,Purple Dragon Shield,634074,4,1,https://ddowiki.com/page/Category:Tower_shields",
+            "Zhentarim Attuned,326878,/page/Item:Purple_Dragon_Shield,Zhentarim Attuned,Bool,26,Offhand,Tower shields,Purple Dragon Shield,634074,5,1,https://ddowiki.com/page/Category:Tower_shields"
+          ],
+          "fixed_vorpal_insight.csv": [
+            "Sovereign Vorpal,670026,/page/Item:Purple_Dragon_Shield,1,Bool,26,Offhand,Tower shields,Purple Dragon Shield,634074,4,1"
+          ]
+        }
+      }
+    },
+    "Ultimatum": {
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "url": "/page/Item:Ultimatum",
+      "revision": 713836,
+      "lines": [
+        "+13 Enhancement Bonus",
+        "Physical Sheltering +33",
+        "Improved Bashing X",
+        "Holy 6",
+        "Metalline",
+        "Petrification Immunity",
+        "Purple Augment Slot",
+        "Blue Augment Slot",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "2": "Improved Bashing XImproved Bashing X: On Shield Bash: +5d45 to 20 Bludgeoning damage.On Melee Hit: +20% Chance to automatically hit your enemy with a Shield Bash attack."
+      },
+      "positions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ultimatum&oldid=713836",
+      "direct_fields": {
+        "raw": 8004,
+        "name": "Ultimatum",
+        "revision": 713836,
+        "url": "https://ddowiki.com/index.php?title=Item:Ultimatum&oldid=713836",
+        "ml": "26",
+        "shield_type": "Tower Shield",
+        "shield_bonus": "25",
+        "dr": "21",
+        "damage": "4.20[1d12+10] + 13 Bludgeon, Good, Silver, Adamantine, Mithral, Cold Iron, Magic, Byeshk",
+        "critical": "20 / x2",
+        "race": "None",
+        "trait": "None",
+        "binding": "Bound to Character on Acquire",
+        "location": "Defiler of the Just, Warded chest",
+        "description": "There is no question - evil hands will never prevail.",
+        "upgrade": "Soulforge to Essence of Ultimatum",
+        "tips": "Can also be used in Catalyst Crafting to make Fiendish Requisition or Legendary Fiendish Requisition.",
+        "lines": [
+          "+13 Enhancement Bonus",
+          "Physical Sheltering +33",
+          "Improved Bashing X",
+          "Holy 6",
+          "Metalline",
+          "Petrification Immunity",
+          "Purple Augment Slot",
+          "Blue Augment Slot",
+          "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Improved Bashing XImproved Bashing X: On Shield Bash: +5d45 to 20 Bludgeoning damage.On Melee Hit: +20% Chance to automatically hit your enemy with a Shield Bash attack.",
+        "adjacent": [
+          "+13 Enhancement Bonus+13 Enhancement Bonus: +13 enhancement bonus to Armor Class, attack and damage rolls.",
+          " Physical Sheltering +33 Physical Sheltering +33: +33 Enhancement bonus to Physical Resistance Rating",
+          "Holy 6Holy 6: This weapon is wielded by the pure to smite the wicked, dealing an additional 6d6 good damage on each hit. This effect makes the weapon good aligned. Evil characters wielding this weapon will suffer one negative level.",
+          "MetallineMetalline: Metalline bypasses any metal based damage reduction. (Adamantine, \"Alchemical, Silver\", Byeshk, Cold Iron, Mithral)",
+          "Petrification ImmunityPetrification Immunity: This items gives immunity to Petrification.",
+          "Purple Augment SlotBlue, Purple, Red, and/or Colorless",
+          "Blue Augment SlotBlue and/or Colorless"
+        ],
+        "categories": [
+          "Minimum level 26 tower shields",
+          "Binds to character",
+          "Binds on acquire",
+          "Planeforged Steel items",
+          "Defiler of the Just loot",
+          "Physical Sheltering +33 items",
+          "Improved Bashing X items",
+          "Holy 6 items",
+          "Adamantine items",
+          "Byeshk items",
+          "Cold Iron items",
+          "Mithral items",
+          "Silver items",
+          "Metalline items",
+          "Petrification Immunity items",
+          "Purple augment slot items",
+          "Blue augment slot items",
+          "Mythic Weapon Boost items",
+          "Mythic Shield Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Shield Enchantment items",
+          "Named shields",
+          "Tower shields",
+          "Update 27 named items",
+          "Essence augment material items"
+        ],
+        "old_grant": {
+          "name": "Improved Bashing",
+          "value": "10"
+        },
+        "stated_bonus_type": null,
+        "printed_rank": "X",
+        "explicit_on_shield_bash_damage": "5d4 Bludgeoning",
+        "explicit_on_melee_hit_chance_percent": 20,
+        "rank_is_not_chance_percent": true,
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              13
+            ],
+            [
+              "Physical Sheltering",
+              "Enhancement",
+              33
+            ],
+            [
+              "Holy",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 713836
+        },
+        "passive_receipt": {
+          "name": "Ultimatum",
+          "url": "/page/Item:Ultimatum",
+          "ml": 26,
+          "slot": "Offhand",
+          "type": "Tower shields",
+          "item_revision": 713836,
+          "category_revision": 326878,
+          "shield_bonus": 25,
+          "lines": [
+            "+13 Enhancement Bonus",
+            "Physical Sheltering +33",
+            "Improved Bashing X",
+            "Holy 6"
+          ],
+          "coordinates": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ]
+        },
+        "owner_tokens": {
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:category:item:passive:21652fc097db0ed1b83d72a9fcf917bd695dec7da0b2b87d83817d79ccaf5a4d",
+          "socket_source": "wiki"
+        },
+        "csv_rows": {
+          "category_first_enhancements.csv": [
+            "Ultimatum,/page/Item:Ultimatum,Tower shields,326878,713836,26,+13 Enhancement Bonus"
+          ],
+          "shield_bonuses.csv": [
+            "/page/Item:Ultimatum,Tower shields,26,25,match"
+          ],
+          "fear_metalline.csv": [
+            "Metalline,535847,/page/Item:Ultimatum,26,26,Offhand,Tower shields,Ultimatum,713836,4,1"
+          ],
+          "fixed_guard_immunities.csv": [
+            "Petrification Immunity,713836,/page/Item:Ultimatum,Petrification Immunity,Bool,26,Offhand,Tower shields,Ultimatum,713836,4,1"
+          ],
+          "fixed_host_sockets.csv": [
+            "/page/Item:Ultimatum,26,Tower shields,Offhand,Purple|Blue,category,326878,owned"
+          ]
+        }
+      }
+    },
+    "The Heart of Suulomades": {
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:The_Heart_of_Suulomades",
+      "revision": 678557,
+      "lines": [
+        "Quality Constitution +3",
+        "Resistance +11",
+        "Devil's Blood",
+        "Devil's Bones +23%",
+        "Blue Augment Slot",
+        "Green Augment Slot",
+        "Yellow Augment Slot",
+        "Mantle of Suulomades",
+        "Mythic Trinket Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Devil's Bones +23%Devil's Bones +23%: You are strengthened by the bones of a powerful Devil. +23% Enhancement bonus to Fire and Evil Absorption."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Heart_of_Suulomades&oldid=678557",
+      "direct_fields": {
+        "raw": 7675,
+        "name": "The Heart of Suulomades",
+        "revision": 678557,
+        "url": "https://ddowiki.com/index.php?title=Item:The_Heart_of_Suulomades&oldid=678557",
+        "ml": "29",
+        "item_type": "Jewelry / Trinket",
+        "slot": "Trinket",
+        "race": "None",
+        "binding": "Bound to Character on Acquire",
+        "location": "Legendary Vision of Destruction, end chest",
+        "description": "The ultimate prize from besting the Devil General himself.",
+        "tips": "This Minor Artifact has a maximum of 3 filigree slots.",
+        "lines": [
+          "Quality Constitution +3",
+          "Resistance +11",
+          "Devil's Blood",
+          "Devil's Bones +23%",
+          "Blue Augment Slot",
+          "Green Augment Slot",
+          "Yellow Augment Slot",
+          "Mantle of Suulomades",
+          "Mythic Trinket Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Devil's Bones +23%Devil's Bones +23%: You are strengthened by the bones of a powerful Devil. +23% Enhancement bonus to Fire and Evil Absorption.",
+        "adjacent": [
+          "Quality Constitution +3Quality Constitution +3: This item gives the wearer improved health, granting a +3 Quality bonus to Constitution.",
+          " Resistance +11 Resistance +11: Passive: +11 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.",
+          "Devil's BloodDevil's Blood: This artifact, while equipped, grants you some of the innate protections of a Horned Devil. You are warded against Curses, Poison, and Fear.",
+          "Blue Augment SlotBlue and/or Colorless",
+          "Green Augment SlotBlue, Green, Yellow, and/or Colorless",
+          "Yellow Augment SlotYellow and/or Colorless",
+          "Mantle of SuulomadesMantle of Suulomades: While wearing two pieces from the Mantle of Suulomades set, you gain:+30 Artifact bonus to Physical and Magical Resistance Rating+15% Artifact bonus to Doublestrike and Doubleshot",
+          "Mythic Trinket Boost +1 or +3Mythic Trinket Boost +1 or +3: +1 or +3 Mythic bonus to Melee, Ranged, and Universal Spell Power.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Steel items",
+          "Legendary Vision of Destruction loot",
+          "Quality Constitution +3 items",
+          "Resistance +11 items",
+          "Devil's Blood items",
+          "Fire Absorption +23% items",
+          "Evil Absorption +23% items",
+          "Devil's Bones items",
+          "Blue augment slot items",
+          "Green augment slot items",
+          "Yellow augment slot items",
+          "Mantle of Suulomades set items",
+          "Mythic Trinket Boost items",
+          "Generic Reaper Bonus items",
+          "3 Slot Minor Artifacts",
+          "Trinket items",
+          "Update 47 named items",
+          "Immunity to Fear items"
+        ],
+        "old_grant": {
+          "name": "Devil's Bones",
+          "type": "Enhancement",
+          "value": "23"
+        },
+        "stated_bonus_type": "Enhancement",
+        "explicit_absorption_percent": 23,
+        "explicit_absorption_types": [
+          "Fire",
+          "Evil"
+        ],
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Constitution",
+              "Quality",
+              3
+            ],
+            [
+              "Resistance",
+              "Resistance",
+              11
+            ]
+          ],
+          "revid": 678557
+        },
+        "ordered_receipt": {
+          "name": "The Heart of Suulomades",
+          "url": "/page/Item:The_Heart_of_Suulomades",
+          "ml": 29,
+          "printed_ml": "29",
+          "type": "Trinket items",
+          "slot": "Trinket",
+          "category_revision": 353097,
+          "item_revision": 678557,
+          "lines": [
+            "Quality Constitution +3",
+            "Resistance +11",
+            "Devil's Blood",
+            "Devil's Bones +23%"
+          ],
+          "positions": [
+            0,
+            1
+          ]
+        },
+        "owner_tokens": {
+          "url_source": "wiki",
+          "affix_carrier_source": "partial:lines:456dca24154653c0c67d35e52e5a727c6e38f2139d722f2e936e80ddc4e42de0",
+          "socket_source": "wiki",
+          "artifact_source": "wiki"
+        },
+        "named_blood_csv": "Devil's Blood,353097,/page/Item:The_Heart_of_Suulomades,Devil's Blood,Bool,29,Trinket,Trinket items,The Heart of Suulomades,678557,2,https://ddowiki.com/page/Category:Trinket_items,1"
+      }
+    },
+    "The Fang of Xyzzy": {
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:The_Fang_of_Xyzzy",
+      "revision": 635341,
+      "lines": [
+        "Quality Constitution +3",
+        "Natural Armor +14",
+        "Hound's Blood",
+        "Hound's Bones +23%",
+        "Blue Augment Slot",
+        "Green Augment Slot",
+        "Yellow Augment Slot",
+        "One with the Swarm",
+        "Mythic Trinket Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Hound's Bones +23%Hound's Bones +23%: You are strengthened by the bones of a powerful Thaarak Hound. +23% Enhancement bonus to Acid and Evil Absorption."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:The_Fang_of_Xyzzy&oldid=635341",
+      "direct_fields": {
+        "raw": 7660,
+        "name": "The Fang of Xyzzy",
+        "revision": 635341,
+        "url": "https://ddowiki.com/index.php?title=Item:The_Fang_of_Xyzzy&oldid=635341",
+        "ml": "29",
+        "item_type": "Jewelry / Trinket",
+        "slot": "Trinket",
+        "race": "None",
+        "binding": "Bound to Character on Acquire",
+        "location": "Legendary Vision of Destruction, end chest",
+        "description": "This fang is larger than your forearm. You shudder to think of what its poison would do to you.",
+        "tips": "This Minor Artifact has a maximum of 3 filigree slots.",
+        "lines": [
+          "Quality Constitution +3",
+          "Natural Armor +14",
+          "Hound's Blood",
+          "Hound's Bones +23%",
+          "Blue Augment Slot",
+          "Green Augment Slot",
+          "Yellow Augment Slot",
+          "One with the Swarm",
+          "Mythic Trinket Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Hound's Bones +23%Hound's Bones +23%: You are strengthened by the bones of a powerful Thaarak Hound. +23% Enhancement bonus to Acid and Evil Absorption.",
+        "adjacent": [
+          "Quality Constitution +3Quality Constitution +3: This item gives the wearer improved health, granting a +3 Quality bonus to Constitution.",
+          "Natural Armor +14Natural Armor +14: Passive: +14 Natural Armor Bonus to Armor Class.",
+          "Hound's BloodHound's Blood: This artifact, while equipped, grants you some of the innate protections of a Thaarak Hound. You are warded against Charms, Poison, and Petrification.",
+          "Blue Augment SlotBlue and/or Colorless",
+          "Green Augment SlotBlue, Green, Yellow, and/or Colorless",
+          "Yellow Augment SlotYellow and/or Colorless",
+          "One with the SwarmOne with the Swarm: While wearing two pieces from the One with the Swarm set, you gain: You are protected by a swarm of hostile bees that lash out when you are struck in melee range. On vorpal melee strikes, they will also swarm your enemies, dealing Piercing damage over time.",
+          "Mythic Trinket Boost +1 or +3Mythic Trinket Boost +1 or +3: +1 or +3 Mythic bonus to Melee, Ranged, and Universal Spell Power.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Steel items",
+          "Legendary Vision of Destruction loot",
+          "Quality Constitution +3 items",
+          "Natural Armor +14 items",
+          "Hound's Blood items",
+          "Acid Absorption +23% items",
+          "Evil Absorption +23% items",
+          "Hound's Bones items",
+          "Blue augment slot items",
+          "Green augment slot items",
+          "Yellow augment slot items",
+          "One with the Swarm set items",
+          "Mythic Trinket Boost items",
+          "Generic Reaper Bonus items",
+          "3 Slot Minor Artifacts",
+          "Trinket items",
+          "Update 47 named items"
+        ],
+        "old_grant": {
+          "name": "Hound's Bones",
+          "type": "Enhancement",
+          "value": "23"
+        },
+        "stated_bonus_type": "Enhancement",
+        "explicit_absorption_percent": 23,
+        "explicit_absorption_types": [
+          "Acid",
+          "Evil"
+        ],
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Constitution",
+              "Quality",
+              3
+            ],
+            [
+              "Armor Class",
+              "Natural",
+              14
+            ]
+          ],
+          "revid": 635341
+        },
+        "ordered_receipt": {
+          "name": "The Fang of Xyzzy",
+          "url": "/page/Item:The_Fang_of_Xyzzy",
+          "ml": 29,
+          "printed_ml": "29",
+          "type": "Trinket items",
+          "slot": "Trinket",
+          "category_revision": 353097,
+          "item_revision": 635341,
+          "lines": [
+            "Quality Constitution +3",
+            "Natural Armor +14",
+            "Hound's Blood",
+            "Hound's Bones +23%"
+          ],
+          "positions": [
+            0,
+            1
+          ]
+        },
+        "owner_tokens": {
+          "url_source": "wiki",
+          "affix_carrier_source": "partial:lines:fd74207913a438c721b1548a45859a7356f889fda26f2505e0abaa65fa52b76d",
+          "socket_source": "wiki",
+          "artifact_source": "wiki"
+        },
+        "named_blood_csv": "Hound's Blood,353097,/page/Item:The_Fang_of_Xyzzy,Hound's Blood,Bool,29,Trinket,Trinket items,The Fang of Xyzzy,635341,2,https://ddowiki.com/page/Category:Trinket_items,1"
+      }
     }
   }
 }

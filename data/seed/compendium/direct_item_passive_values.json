@@ -5172,6 +5172,186 @@
       "printed_adjacent_tooltips": [],
       "printed_note": "This fiddle is Bound to Account and has no race requirement (this has been confirmed by equipping the quiver on a heroic-level dwarf bard). On a non-scoundrel, it affects the way bard songs are played, however it does not play on every spell cast as it does on a Tiefling Scoundrel.\nThis animation is slightly faster than the standard lute.",
       "ml_category": "No minimum level armor"
+    },
+    "Min's Handwraps": {
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Handwraps",
+      "url": "/page/Item:Min%27s_Handwraps",
+      "revision": 741905,
+      "lines": [
+        "Minor Flaming"
+      ],
+      "tooltips": {
+        "0": "Minor FlamingMinor Flaming: This weapon is sheathed in fire. A flaming weapon deals an extra 1d41 to 4 fire damage on a successful hit."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Min%27s_Handwraps&oldid=741905",
+      "rank_categories": [
+        "Minor Flaming items"
+      ],
+      "printed_ml": "None",
+      "ml_category": "No minimum level weapons",
+      "printed_weapon_type": "Handwrap / Bludgeoning weapons",
+      "printed_damage": "[1d6] + 0 Bludgeon",
+      "printed_critical": "20 / x2",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_location": "The Collaborator, End reward",
+      "printed_race": "None",
+      "printed_required_trait": "None",
+      "printed_umd": "No UMD needed",
+      "printed_description": "This strip of cloth, once worn by the promising disciple Min, has been enhanced to do additional fire damage to your opponents.",
+      "printed_tips": [
+        "This item cannot be fed to sentient jewels."
+      ],
+      "explicit_trigger": "on a successful hit",
+      "prior_metadata_revision": 672397,
+      "retained_url_source": "wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38"
+    },
+    "Cloak of the Crownblade": {
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Cloak_of_the_Crownblade",
+      "revision": 685088,
+      "lines": [
+        "Incite +69",
+        "Distant Incite +23",
+        "Mystic Incite +23",
+        "Natural Armor +7",
+        "Legendary Conditioning +15%"
+      ],
+      "tooltips": {
+        "1": " Distant Incite +23 Distant Incite +23: +23% bonus to increased threat generation from ranged damage"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cloak_of_the_Crownblade&oldid=685088",
+      "rank_categories": [
+        "Distant Incite +23 items"
+      ],
+      "printed_ml": "13",
+      "printed_item_type": "Clothing / Cloak",
+      "printed_slot": "Back",
+      "printed_binding": "Bound to Account on Acquire",
+      "printed_location": "Ruins of Myth Drannor, Goranathanil's chest (rare)",
+      "printed_description": "When the Echo broke off from the Crownblade, the force of its defiance manifested this cloak, and shares its clarity of purpose.",
+      "explicit_value_percent": 23,
+      "explicit_scope": "increased threat generation from ranged damage",
+      "stated_bonus_type": null,
+      "printed_adjacent_tooltips": [
+        "  Incite +69  Incite +69: +69% Enhancement bonus to increased threat generation from melee damage",
+        " Mystic Incite +23 Mystic Incite +23: +23% bonus to increased threat generation from spell damage",
+        "Natural Armor +7Natural Armor +7: Passive: +7 Natural Armor Bonus to Armor Class.",
+        "Legendary Conditioning +15%Legendary Conditioning +15%: You have a +15% Legendary bonus to Maximum Hit Points."
+      ],
+      "retained_numeric_owner": "partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062",
+      "retained_occurrence_owner": "38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9",
+      "retained_url_source": "wiki_receipt_path:9008694bd8af315851bd1024085202900a3ad1547a154760b9fa9b21185b23b3",
+      "typed_receipt_not_owned_at_position_1": {
+        "affixes": [
+          [
+            "Incite",
+            "Enhancement",
+            69
+          ],
+          [
+            "Distant Incite",
+            "Enhancement",
+            23
+          ],
+          [
+            "Mystic Incite",
+            "Enhancement",
+            23
+          ],
+          [
+            "Armor Class",
+            "Natural",
+            7
+          ]
+        ],
+        "revid": 685088
+      }
+    },
+    "Legendary Cloak of the Crownblade": {
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Cloak_of_the_Crownblade",
+      "revision": 685292,
+      "lines": [
+        "Incite +133",
+        "Distant Incite +44",
+        "Mystic Incite +44",
+        "Natural Armor +14",
+        "Legendary Conditioning +15%"
+      ],
+      "tooltips": {
+        "1": " Distant Incite +44 Distant Incite +44: +44% bonus to increased threat generation from ranged damage"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_the_Crownblade&oldid=685292",
+      "rank_categories": [
+        "Distant Incite +44 items"
+      ],
+      "printed_ml": "33",
+      "printed_item_type": "Clothing / Cloak",
+      "printed_slot": "Back",
+      "printed_binding": "Bound to Account on Acquire",
+      "printed_location": "Ruins of Myth Drannor, Goranathanil's chest (rare)",
+      "printed_description": "When the Echo broke off from the Crownblade, the force of its defiance manifested this cloak, and shares its clarity of purpose.",
+      "explicit_value_percent": 44,
+      "explicit_scope": "increased threat generation from ranged damage",
+      "stated_bonus_type": null,
+      "printed_adjacent_tooltips": [
+        "  Incite +133  Incite +133: +133% Enhancement bonus to increased threat generation from melee damage",
+        " Mystic Incite +44 Mystic Incite +44: +44% bonus to increased threat generation from spell damage",
+        "Natural Armor +14Natural Armor +14: Passive: +14 Natural Armor Bonus to Armor Class.",
+        "Legendary Conditioning +15%Legendary Conditioning +15%: You have a +15% Legendary bonus to Maximum Hit Points."
+      ],
+      "retained_numeric_owner": "partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569",
+      "retained_occurrence_owner": "fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69",
+      "retained_url_source": "wiki_receipt_path:40d2e3313a8caed8eb6fbd5ec6a391ba0ddc352a3bcbba95a6ac03dfcf8393d2",
+      "typed_receipt_not_owned_at_position_1": {
+        "affixes": [
+          [
+            "Incite",
+            "Enhancement",
+            133
+          ],
+          [
+            "Distant Incite",
+            "Enhancement",
+            44
+          ],
+          [
+            "Mystic Incite",
+            "Enhancement",
+            44
+          ],
+          [
+            "Armor Class",
+            "Natural",
+            14
+          ]
+        ],
+        "revid": 685292
+      }
     }
   }
 }

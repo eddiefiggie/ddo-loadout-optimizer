@@ -1611,7 +1611,7 @@
       "ml": 13,
       "slot": "Boots",
       "type": "Feet items",
-      "item_revision": 631667,
+      "item_revision": 741850,
       "lines": [
         "Thorn Guard +4",
         "Armor-Piercing 12%",
@@ -1637,7 +1637,7 @@
       "ml": 28,
       "slot": "Boots",
       "type": "Feet items",
-      "item_revision": 632514,
+      "item_revision": 741842,
       "lines": [
         "Thorn Guard +6",
         "Armor-Piercing 20%",
@@ -5738,7 +5738,7 @@
       "ml": 18,
       "type": "Quarterstaffs",
       "slot": "Weapon",
-      "item_revision": 678008,
+      "item_revision": 744072,
       "category_revision": 671052,
       "lines": [
         "+5 Enhancement Bonus",
@@ -7332,7 +7332,7 @@
       "ml": 29,
       "slot": "Necklace",
       "type": "Neck items",
-      "item_revision": 633891,
+      "item_revision": 744751,
       "lines": [
         "Overwhelming Despair",
         "Enchanting Death 3",
@@ -16244,7 +16244,7 @@
       "ml": 33,
       "type": "Repeating Light Crossbows",
       "slot": "Weapon",
-      "item_revision": 666478,
+      "item_revision": 744112,
       "lines": [
         "+15 Enhancement Bonus",
         "Dripping with Magma"
