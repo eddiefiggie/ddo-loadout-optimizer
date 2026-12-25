@@ -8091,7 +8091,7 @@ def test_epic_weathered_targe_and_fernian_wraps_exact_material_stance_presence()
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
 
 
-def test_epic_scraps_exact_reinforced_fists_keeps_historical_kukri_held():
+def test_epic_scraps_exact_reinforced_fists_keeps_historical_kukri_separate():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -8102,8 +8102,11 @@ def test_epic_scraps_exact_reinforced_fists_keeps_historical_kukri_held():
     proof = source._rows(source.RECEIPTS)[item["name"]]
     assert proof["revision"] == meta["revid"] == 672348 and item["affixes"] == []
     assert source.restore(item, meta)["affixes"] == [dict(name="Greater Reinforced Fists", type="Bool", value=1)]
-    assert raw[2562]["affixes"] == [dict(name="Unraveling Enchantments", type="Bool", value=1)]
-    assert "literal_wiki_source" not in raw[2562]
+    kukri = raw[2562]
+    kukri_proof = source._rows(source.RECEIPTS)[kukri["name"]]
+    assert kukri["affixes"] == [] and kukri_proof["revision"] == metadata[kukri["name"]]["revid"] == 672505
+    assert source.restore(kukri, metadata[kukri["name"]])["affixes"] == [dict(name="Unraveling Enchantments", type="Bool", value=1)]
+    assert kukri_proof["occurrences"][0]["historical_notice"] == "This page is about an item that no longer drops in-game."
     for key in ("tooltip", "category"):
         bad = deepcopy(proof)
         bad["occurrences"][0][key] += " changed"
