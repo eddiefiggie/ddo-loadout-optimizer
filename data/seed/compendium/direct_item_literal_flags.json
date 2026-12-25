@@ -1,5 +1,168 @@
 {
   "records": {
+    "Legendary Wolf Whistle": {
+      "ml": 30,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Wolf_Whistle",
+      "revision": 633192,
+      "lines": [
+        "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+        "Heightened Awareness 6",
+        "Listen +20",
+        "Reflex Save +12",
+        "Proof Against Disease +11",
+        "Summon Legendary Werewolf",
+        "Colorless Augment Slot",
+        "Yellow Augment Slot",
+        "Legendary Windlasher's Ferocity",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "5": "Summon Legendary WerewolfSummon Legendary Werewolf: This item can call to a Werewolf to fight for you for a brief time.(On its own, this enchantment has no effect.)"
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Wolf_Whistle&oldid=633192",
+      "direct_fields": {
+        "raw": 5433,
+        "name": "Legendary Wolf Whistle",
+        "prior": 633192,
+        "revision": 633192,
+        "canonical": "/page/Item:Legendary_Wolf_Whistle",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Wolf_Whistle&oldid=633192",
+        "ml": 30,
+        "slot": "Neck",
+        "item_type": "Jewelry / Necklace",
+        "race_required": "None",
+        "binding": "Bound to Account on Acquire",
+        "material": "Gold",
+        "durability": 310,
+        "hardness": 35,
+        "weight": "0.10 lbs.",
+        "location": "Legendary version of Epic Wolf Whistle",
+        "lines": [
+          "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+          "Heightened Awareness 6",
+          "Listen +20",
+          "Reflex Save +12",
+          "Proof Against Disease +11",
+          "Summon Legendary Werewolf",
+          "Colorless Augment Slot",
+          "Yellow Augment Slot",
+          "Legendary Windlasher's Ferocity",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "position": 5,
+        "tooltip": "Summon Legendary WerewolfSummon Legendary Werewolf: This item can call to a Werewolf to fight for you for a brief time.(On its own, this enchantment has no effect.)",
+        "clicky_tooltip": "Summon Legendary WerewolfSummon Legendary WerewolfCaster level: 30Charges: 1 (1/day)",
+        "clicky_position": 0,
+        "link": "/page/Summon_Legendary_Werewolf",
+        "category": "Summon Legendary Werewolf items",
+        "clicky_category": "Summon Legendary Werewolf clicky items",
+        "last_modified": "20:56, April 21, 2025 (Update 73.1)",
+        "adjacent_tooltips": [
+          "Heightened Awareness 6Heightened Awareness 6: This item helps you to quickly read situations with sharpness and clarity, allowing you to predict actions before they occur. You gain a +6 Insight bonus to AC.",
+          "Listen +20Listen +20: Passive: +20 Competence bonus to the Listen skill.",
+          "Reflex Save +12 Reflex Save +12: This item gives a +12 Resistance bonus to your Reflex saves.",
+          "Proof Against Disease +11 Proof Against Disease +11: This item grants its wearer immunity to natural diseases. This item also grants a +11 Enhancement bonus to saving throws against magical diseases, and the wearer does not fail saving throws against them on a roll of a natural 1 (this renders the wearer immune to magical diseases with a DC of less than 12 + their Fortitude save).",
+          "Legendary Windlasher's FerocityLegendary Windlasher's Ferocity: 2 Pieces Equipped:+15% Artifact bonus to Doublestrike and Doubleshot+15 Artifact bonus to Melee and Ranged Power"
+        ],
+        "conditional_reaper": [
+          "Reaper Necklace EnchantmentReaper Necklace Enchantment: +2 Reaper Bonus to melee, ranged and spell power and +2 PRR/MRR",
+          "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+          "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+          "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+        ],
+        "prior_literal_receipt": {
+          "ml": 30,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "url": "/page/Item:Legendary_Wolf_Whistle",
+          "revision": 633192,
+          "residual": "bfc122073457761d4226c8fc69a5b063907db5d62a406b69084a18a72fd0bcf6",
+          "occurrences": [
+            {
+              "table": "activated_prefix_rows",
+              "position": 0,
+              "raw": 0,
+              "kind": "direct_exact_activation_clicky",
+              "printed": "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+              "clicky_receipt": {
+                "category": "Summon Legendary Werewolf clicky items",
+                "tooltip_exact_dom_text": "Summon Legendary WerewolfSummon Legendary WerewolfCaster level: 30Charges: 1 (1/day)"
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "ml": 30,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "revid": 633192,
+          "quests": []
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Listen",
+              "Competence",
+              20
+            ],
+            [
+              "Reflex Save",
+              "Resistance",
+              12
+            ]
+          ],
+          "revid": 633192
+        },
+        "activation_receipt": {
+          "name": "Legendary Wolf Whistle",
+          "url": "/page/Item:Legendary_Wolf_Whistle",
+          "ml": 30,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "item_revision": 633192,
+          "source_kind": "individual item",
+          "activation": "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+          "lines": [
+            "Summon Legendary Werewolf — 1 Charges (Recharged/Day:1)",
+            "Heightened Awareness 6",
+            "Listen +20",
+            "Reflex Save +12"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "owner_tokens": {
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki",
+          "affix_carrier_source": "partial:item:activated:804d5a7fb78ec2f2bbd3099eee68c36dc0a48686e2e51085ac3e58e456b9faf6"
+        },
+        "old_grant": {
+          "name": "Summon Legendary Werewolf",
+          "type": "Bool",
+          "value": 1
+        },
+        "raw_position": 1
+      }
+    },
     "Arkat's Cord (level 12)": {
       "ml": 12,
       "type": "Waist items",
@@ -1305,19 +1468,25 @@
       "lines": [
         null,
         null,
-        null,
+        "Enhanced Bloodrage",
         "Blood Rage"
       ],
       "tooltips": {
+        "2": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class.",
         "3": "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated."
       },
       "positions": [
+        [
+          2,
+          0
+        ],
         [
           3,
           1
         ]
       ],
-      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dagger_of_the_Liturgist&oldid=687362"
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dagger_of_the_Liturgist&oldid=687362",
+      "category": "Enhanced Bloodrage items"
     },
     "War Wizard's Robes": {
       "ml": 20,

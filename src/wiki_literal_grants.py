@@ -105,6 +105,10 @@ _DIRECT_PASSIVE_FIELDS = {
 
 
 _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
+    ("Guardian's Girdle (level 26)", 1): (649947, 1, 'Lightning Guard VII', 'Lightning Guard VIILightning Guard VII: When Hit in Melee: Deals 7 to 28 Electric damage to your attacker.', {'name': 'Lightning Guard', 'value': '7'}),
+    ('Conduit of the Soul', 0): (629110, 0, 'Lesser Divine Augmentation IX', 'Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one.', {'name': 'Lesser Divine Augmentation', 'value': '9'}),
+    ("Ik'thanor's Signet Ring", 1): (664079, 1, 'Lesser Divine Augmentation IX', 'Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one.', {'name': 'Lesser Divine Augmentation', 'value': '9'}),
+    ('Legendary The Cold of Night', 4): (633070, 4, 'Improved Cold Augmentation IX', 'Improved Cold Augmentation IX Cold Augmentation IX: This item increases your caster level when casting  ninth level or lower spells that produce cold effects by three.', {'name': 'Improved Cold Augmentation', 'value': '9'}),
     ('Legendary The Dragon Dagger', 4): (718182, 4, "Dragon's Edge 7", "Dragon's Edge 7Dragon's Edge 7: +23% Enhancement bonus to bypass enemy Fortification. On Crit: 7d8 Bleeding Damage to those that are vulnerable to it.", {'name': "Dragon's Edge", 'type': 'Enhancement', 'value': '7'}),
     ('Hallowsphere', 3): (631350, 3, 'Illusory Death 1', 'Illusory Death 1Illusory Death 1: Increases your caster level when casting illusion and necromancy spells by 1.', {'name': 'Illusory Death', 'value': '1'}),
     ('Legendary Hallowsphere', 3): (632425, 3, 'Illusory Death 3', 'Illusory Death 3Illusory Death 3: Increases your caster level when casting illusion and necromancy spells by 3.', {'name': 'Illusory Death', 'value': '3'}),
@@ -660,6 +664,33 @@ def restore(item, meta, receipt=None):
                         or observed.get("rank_categories") != ['Elemental Resonance items'] or o.get("rank_categories") != ['Elemental Resonance items']
                         or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_Slave_Master%27s_Staff&oldid=690661'):
                     raise ValueError(f"{name}: changed exact Elemental Resonance")
+            if name in ("Conduit of the Soul", "Ik'thanor's Signet Ring"):
+                # IX is the explicit spell level ceiling; caster level increases by one.
+                # The ring's adjacent Arcane rank and explicit suppression bug remain a hold.
+                hosts = {'Conduit of the Soul': (629110, 15, 'Necklace', 'Neck items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Conduit_of_the_Soul&oldid=629110', ['Lesser Divine Augmentation IX', 'Wizardry +154', 'Healing Lore +14%', 'Quality Devotion +23', 'Yellow\xa0Augment\xa0Slot', 'Mythic Neck Boost +1 or +3', 'Possible Reaper bonuses (at most one of the following):']), "Ik'thanor's Signet Ring": (664079, 12, 'Ring', 'Finger items', 1, 1, 'https://ddowiki.com/index.php?title=Item:Ik%27thanor%27s_Signet_Ring&oldid=664079', ['Lesser Arcane Augmentation IX', 'Lesser Divine Augmentation IX', 'Alchemical Conservation', 'Use Magic Device +2', 'Yellow\xa0Augment\xa0Slot', 'Mythic Ring Boost +1 or +3', 'Possible Reaper bonuses (at most one of the following):'])}
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw, observed.get("source_revision_url"), lines) != hosts[name]
+                        or observed.get("positions") != [[pos, raw]]
+                        or observed.get("rank_categories") != ['Lesser Divine Augmentation IX items'] or o.get("rank_categories") != ['Lesser Divine Augmentation IX items']
+                        or (name == "Ik'thanor's Signet Ring" and (
+                            item["affixes"] != [{'name': 'Lesser Arcane Augmentation', 'type': 'Untyped', 'value': '9'}]
+                            or any(observed.get(k) != v or o.get(k) != v for k, v in {'printed_tips': "Bug: Due to how Spell Augmentation works, the application of Divine Augmentation will disable this item's Arcane Augmentation. Effectively, this item's Arcane Augmentation does nothing.", 'arcane_tooltip': 'Lesser Arcane Augmentation IX Arcane Augmentation IX: This item increases your caster level when casting first through ninth level sorcerer or wizard spells by one.', 'arcane_category': 'Lesser Arcane Augmentation IX items'}.items())))):
+                    raise ValueError(f"{name}: changed exact Divine spell ceiling or adjacent Arcane suppression")
+            if name == "Guardian's Girdle (level 26)":
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (649947, 26, "Belt", "Waist items", 1, 0)
+                        or lines != ['Hit Points +50', 'Lightning Guard VII', 'Possible Reaper bonuses (at most one of the following):']
+                        or observed.get("positions") != [[1, 0]]
+                        or observed.get("rank_categories") != ['Lightning Guard VII items'] or o.get("rank_categories") != ['Lightning Guard VII items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Guardian%27s_Girdle_(level_26)&oldid=649947'
+                        or observed["tooltips"].get("0") != 'Hit Points +50Hit Points +50: Passive: +50 Enhancement Bonus to Hit Points' or o.get("adjacent_hp_tooltip") != 'Hit Points +50Hit Points +50: Passive: +50 Enhancement Bonus to Hit Points'
+                        or item.get("affix_carrier_source") != 'partial:item:passive:a983974c079c717f12156c14993e137575168b712b2ac42738af9d18a00a5803'):
+                    raise ValueError(f"{name}: changed exact Lightning Guard rank, trigger, or adjacent HP receipt")
+            if name == 'Legendary The Cold of Night':
+                # Rank IX encodes the printed spell-level ceiling, not a +9 caster-level bonus.
+                if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (633070, 33, 'Offhand', 'Orbs', 4, 0)
+                        or observed.get("positions") != [[4, 0]]
+                        or observed.get("rank_categories") != ['Improved Cold Augmentation IX items'] or o.get("rank_categories") != ['Improved Cold Augmentation IX items']
+                        or observed.get("source_revision_url") != 'https://ddowiki.com/index.php?title=Item:Legendary_The_Cold_of_Night&oldid=633070'):
+                    raise ValueError(f"{name}: changed exact Improved Cold Augmentation rank")
             if name == 'Infused Chaos Docent':
                 if ((r, proof["ml"], proof["slot"], proof["type"], pos, raw) != (687196, 14, 'Armor', 'Docents', 1, 0)
                         or observed.get("positions") != [[1, 0]]
@@ -1481,12 +1512,15 @@ def restore(item, meta, receipt=None):
             # Existing Enhanced Bloodrage -> Bloodrage presence mapping. No
             # magnitudes, chance or uptime are inferred from this tooltip.
             tip = 'Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class.'
-            hosts = {'Legendary The Blood of Demons': (699724, 35, 'Necklace', 'Neck items', 1, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Blood_of_Demons&oldid=699724'), 'Legendary Chains of Yeenoghu': (700046, 35, 'Necklace', 'Neck items', 1, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Chains_of_Yeenoghu&oldid=700046'), 'Legendary Goggles of the Berserker': (685337, 33, 'Goggles', 'Eye items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Goggles_of_the_Berserker&oldid=685337'), "Legendary The Baron's Bandolier": (685437, 34, 'Belt', 'Waist items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Baron%27s_Bandolier&oldid=685437'), "Legendary Blood-Stained Doctor's Gloves": (685273, 34, 'Gloves', 'Hand items', 3, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Blood-Stained_Doctor%27s_Gloves&oldid=685273'), 'Legendary Raptor Teeth Necklace': (632725, 29, 'Necklace', 'Neck items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Raptor_Teeth_Necklace&oldid=632725'), 'The Labrythine Edge': (722370, 29, 'Weapon', 'Kukris', 7, 0, 'https://ddowiki.com/index.php?title=Item:The_Labrythine_Edge&oldid=722370')}
+            hosts = {'Legendary The Blood of Demons': (699724, 35, 'Necklace', 'Neck items', 1, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Blood_of_Demons&oldid=699724'), 'Legendary Chains of Yeenoghu': (700046, 35, 'Necklace', 'Neck items', 1, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Chains_of_Yeenoghu&oldid=700046'), 'Legendary Goggles of the Berserker': (685337, 33, 'Goggles', 'Eye items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Goggles_of_the_Berserker&oldid=685337'), "Legendary The Baron's Bandolier": (685437, 34, 'Belt', 'Waist items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_The_Baron%27s_Bandolier&oldid=685437'), "Legendary Blood-Stained Doctor's Gloves": (685273, 34, 'Gloves', 'Hand items', 3, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Blood-Stained_Doctor%27s_Gloves&oldid=685273'), 'Legendary Raptor Teeth Necklace': (632725, 29, 'Necklace', 'Neck items', 0, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Raptor_Teeth_Necklace&oldid=632725'), 'The Labrythine Edge': (722370, 29, 'Weapon', 'Kukris', 7, 0, 'https://ddowiki.com/index.php?title=Item:The_Labrythine_Edge&oldid=722370'), 'Legendary Dagger of the Liturgist': (687362, 29, 'Weapon', 'Daggers', 2, 0, 'https://ddowiki.com/index.php?title=Item:Legendary_Dagger_of_the_Liturgist&oldid=687362')}
             exact = hosts.get(name)
             if (exact != (r, proof["ml"], proof["slot"], proof["type"], pos, raw, observed.get("source_revision_url"))
                     or lines[pos] != "Enhanced Bloodrage" or o.get("tooltip") != tip
                     or observed["tooltips"].get(str(pos)) != tip
-                    or observed.get("positions") != [[pos, raw]]
+                    or observed.get("positions") != ([[2, 0], [3, 1]] if name == "Legendary Dagger of the Liturgist" else [[pos, raw]])
+                    or (name == "Legendary Dagger of the Liturgist" and (
+                        lines[2:4] != ["Enhanced Bloodrage", "Blood Rage"]
+                        or proof["occurrences"][1:] != [dict(table=DIRECT_FLAGS, position=3, raw=1, kind="presence", printed="Blood Rage", tooltip="Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated.")]))
                     or o.get("category") != "Enhanced Bloodrage items"
                     or observed.get("category") != "Enhanced Bloodrage items"):
                 raise ValueError(f"{name}: changed exact enhanced bloodrage source")
@@ -2129,6 +2163,28 @@ def restore(item, meta, receipt=None):
                     or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
                     or (raw == 1 and proof["occurrences"][:1] != fields["prior_literal_receipt"]["occurrences"])):
                 raise ValueError(f"{name}: changed exact Deific Focus casting scope, stack cap, duration or adjacent owner")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_summon_no_effect_marker":
+            # Preserve the separately printed no-effect marker, not a second activation.
+            fields = observed.get("direct_fields", {})
+            tip = 'Summon Legendary WerewolfSummon Legendary Werewolf: This item can call to a Werewolf to fight for you for a brief time.(On its own, this enchantment has no effect.)'
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw)
+                    != ("Legendary Wolf Whistle", 633192, 30, "Necklace", "Neck items", 5, 1)
+                    or digest(fields) != '0b0cc66be2a983803848df555fe204e06b56baf85b2128fe6f11fea6e0ca9cc3' or o.get("source_evidence_sha") != '0b0cc66be2a983803848df555fe204e06b56baf85b2128fe6f11fea6e0ca9cc3'
+                    or lines != fields["lines"] or observed.get("positions") != [[5,1]]
+                    or observed.get("source_revision_url") != fields["revision_url"]
+                    or observed.get("tooltips") != {"5":tip} or o.get("tooltip") != tip
+                    or fields["old_grant"] != dict(name="Summon Legendary Werewolf",type="Bool",value=1)
+                    or proof["occurrences"][:1] != fields["prior_literal_receipt"]["occurrences"]
+                    or _rows(SHARD / "activated_prefix_rows.json")[name] != fields["activation_receipt"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or meta != fields["metadata"] or any(item.get(k) != v for k,v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed separate summon marker or activation")
             grant = fields["old_grant"]
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")

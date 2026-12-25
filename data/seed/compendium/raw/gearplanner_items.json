@@ -10261,19 +10261,15 @@
         "affix_carrier_source": "partial:item:passive:f6a058c15acbdaaaca4b110b347c91e82d5c51585946ca6e7e1ce35f864ccc29"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Divine Augmentation",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Conduit of the Soul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2025b45c636902cda9b8dbe3268f5e9ecdde48bf5788770fe7f22b849aaf518c",
-        "affix_carrier_source": "partial:item:passive:08e5e9895cc45c3b1119ed7ae16e19e9cc96de2f597951fbab30a52176f5c737"
+        "affix_carrier_source": "partial:item:passive:08e5e9895cc45c3b1119ed7ae16e19e9cc96de2f597951fbab30a52176f5c737",
+        "literal_wiki_source": "2ce4fc2f8e4439e0f483b9614cef7bc025f6db857bbb11aaa0244e281b62a048"
     },
     {
         "affixes": [],
@@ -30149,18 +30145,14 @@
         "affix_carrier_source": "numeric:4af4b84e4940301bddd6948a3a4351cdb617eb52df03c87b0bfbc9ba5918089a"
     },
     {
-        "affixes": [
-            {
-                "name": "Lightning Guard",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Guardian's Girdle (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5845a409505ccad2dbdb555fcd11eee73ac7e137de60fefb92448b069a0dfbfa",
-        "affix_carrier_source": "partial:item:passive:a983974c079c717f12156c14993e137575168b712b2ac42738af9d18a00a5803"
+        "affix_carrier_source": "partial:item:passive:a983974c079c717f12156c14993e137575168b712b2ac42738af9d18a00a5803",
+        "literal_wiki_source": "01b9abd24f9a865e68d69ce38a9dbdb0d042c68e1cfcd5d70da7fa8fc86553d1"
     },
     {
         "affixes": [],
@@ -31928,10 +31920,6 @@
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Lesser Divine Augmentation",
-                "value": "9"
             }
         ],
         "name": "Ik'thanor's Signet Ring",
@@ -31939,7 +31927,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:61e192d5a60632dcb0ebc3ec1d2b8dacabe2465b2116c1f68fced4aba06b89c6"
+        "affix_carrier_source": "partial:item:passive:61e192d5a60632dcb0ebc3ec1d2b8dacabe2465b2116c1f68fced4aba06b89c6",
+        "literal_wiki_source": "0af95d026f56adcb2e72d79f7731ec46a3e13d3752f73275a5fb485783833a49"
     },
     {
         "affixes": [],
@@ -38659,20 +38648,14 @@
         "affix_carrier_source": "numeric:688d64ecd740296441d321dd51ddb1f2ab5396a7ead8cba02e2a12c84512fcc5"
     },
     {
-        "affixes": [
-            {
-                "name": "Bloodrage",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Dagger of the Liturgist",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:604f2cc86450b2e762b4b015d4d2269885659a7675acf9c846bfdb989b82b872",
-        "literal_wiki_source": "b883c7d5a4a7aeda49f3cdd47871b26199a516f79ee1bbde320daffedf0eeeb3"
+        "literal_wiki_source": "d3aecbb83e3e090fc5a73df2eb811a9b20f6fcb806004ad989c65a0088d7649e"
     },
     {
         "affixes": [],
@@ -52061,18 +52044,14 @@
         "affix_carrier_source": "numeric:647712e831348950d9df1afc7458d6418db651da0846af4b8689f79c5045d79e"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Cold Augmentation",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary The Cold of Night",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:6647e59a808fbf1d35889440dc26e89c13ff818a0f1a267c4677ff754656b768"
+        "affix_carrier_source": "partial:lines:6647e59a808fbf1d35889440dc26e89c13ff818a0f1a267c4677ff754656b768",
+        "literal_wiki_source": "574d697a05a37b169d577fc3c97791f317d5f9011bd6f29541d9166490a3ba93"
     },
     {
         "affixes": [
@@ -53473,19 +53452,13 @@
         "affix_carrier_source": "numeric:31b302a3ec13cd2607ce71c2ff9f1f88c79dcc8a4bb5e67b96d6619ee4363293"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Legendary Werewolf",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Wolf Whistle",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:activated:804d5a7fb78ec2f2bbd3099eee68c36dc0a48686e2e51085ac3e58e456b9faf6",
-        "literal_wiki_source": "e3b42151d8f17851f06ee9ef9c3331c5f056fdb05a057f1608b29f38074e0d35"
+        "literal_wiki_source": "629ec262874eff5c766c7cb33735349572c3bf96be34bc17dd8b3d657af95c69"
     },
     {
         "affixes": [],

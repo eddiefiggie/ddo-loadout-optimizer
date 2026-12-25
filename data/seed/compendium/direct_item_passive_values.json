@@ -5352,6 +5352,125 @@
         ],
         "revid": 685292
       }
+    },
+    "Legendary The Cold of Night": {
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "revision": 633070,
+      "url": "/page/Item:Legendary_The_Cold_of_Night",
+      "lines": [
+        "Spellcasting Implement +33",
+        "+15 Orb Bonus",
+        "Glaciation +156",
+        "Ice Lore +23%",
+        "Improved Cold Augmentation IX",
+        "Deathblock",
+        "Purple Augment Slot",
+        "Orange Augment Slot",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "4": "Improved Cold Augmentation IX Cold Augmentation IX: This item increases your caster level when casting  ninth level or lower spells that produce cold effects by three."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_The_Cold_of_Night&oldid=633070",
+      "rank_categories": [
+        "Improved Cold Augmentation IX items"
+      ]
+    },
+    "Conduit of the Soul": {
+      "ml": 15,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 629110,
+      "url": "/page/Item:Conduit_of_the_Soul",
+      "lines": [
+        "Lesser Divine Augmentation IX",
+        "Wizardry +154",
+        "Healing Lore +14%",
+        "Quality Devotion +23",
+        "Yellow Augment Slot",
+        "Mythic Neck Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": "Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Conduit_of_the_Soul&oldid=629110",
+      "rank_categories": [
+        "Lesser Divine Augmentation IX items"
+      ]
+    },
+    "Ik'thanor's Signet Ring": {
+      "ml": 12,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 664079,
+      "url": "/page/Item:Ik%27thanor%27s_Signet_Ring",
+      "lines": [
+        "Lesser Arcane Augmentation IX",
+        "Lesser Divine Augmentation IX",
+        "Alchemical Conservation",
+        "Use Magic Device +2",
+        "Yellow Augment Slot",
+        "Mythic Ring Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one."
+      },
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ik%27thanor%27s_Signet_Ring&oldid=664079",
+      "rank_categories": [
+        "Lesser Divine Augmentation IX items"
+      ],
+      "printed_tips": "Bug: Due to how Spell Augmentation works, the application of Divine Augmentation will disable this item's Arcane Augmentation. Effectively, this item's Arcane Augmentation does nothing.",
+      "arcane_tooltip": "Lesser Arcane Augmentation IX Arcane Augmentation IX: This item increases your caster level when casting first through ninth level sorcerer or wizard spells by one.",
+      "arcane_category": "Lesser Arcane Augmentation IX items"
+    },
+    "Guardian's Girdle (level 26)": {
+      "ml": 26,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 649947,
+      "url": "/page/Item:Guardian%27s_Girdle_(level_26)",
+      "lines": [
+        "Hit Points +50",
+        "Lightning Guard VII",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": "Hit Points +50Hit Points +50: Passive: +50 Enhancement Bonus to Hit Points",
+        "1": "Lightning Guard VIILightning Guard VII: When Hit in Melee: Deals 7 to 28 Electric damage to your attacker."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Guardian%27s_Girdle_(level_26)&oldid=649947",
+      "rank_categories": [
+        "Lightning Guard VII items"
+      ]
     }
   }
 }
