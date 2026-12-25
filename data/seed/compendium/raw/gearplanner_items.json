@@ -29200,19 +29200,14 @@
         "affix_carrier_source": "numeric:7434004fb2bc947028766aded3137aa0beaba2f4926f422dcbbb90c3b76f3668"
     },
     {
-        "affixes": [
-            {
-                "name": "Break Enchantment clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Great Axe of the Chained Soldier (historic)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:8320ddfdda7afaafbce6f23815f9876434e97800622e6c307a4e29cb1bae53ee"
+        "affix_carrier_source": "partial:item:first:3c6f1e9c710db9eb0fb2ee5189086fedf2a19bff66f9cdb78900e7f77770f4d6",
+        "literal_wiki_source": "1012a96f0c2569bffe67a6bdd53a7f34a51392de3d3d01a1103fcb741b8247ca"
     },
     {
         "affixes": [],
@@ -53437,20 +53432,15 @@
         "affix_carrier_source": "numeric:ce4dfd3d5386fc080b487cc350cefea7cadd6ed003f3beb522917c6e94a4fa94"
     },
     {
-        "affixes": [
-            {
-                "name": "Longstrider clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Warded Sewer Waders",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "ba3f6507fb8c2eb7eb1bc6fc7f0777524f0212e1e46f7aa794c8dfc96ea1c1b5"
+        "occurrence_source": "ba3f6507fb8c2eb7eb1bc6fc7f0777524f0212e1e46f7aa794c8dfc96ea1c1b5",
+        "literal_wiki_source": "f6442c41020c08ff6b422b3a76170aac439171864291b8aad10160e1ce5d24e1"
     },
     {
         "affixes": [],
@@ -55561,35 +55551,25 @@
         "affix_carrier_source": "numeric:e22dd4905b3280b5d3bc555d7e1bb3adb97445f1aa8b0bcc598909e2b1e31c61"
     },
     {
-        "affixes": [
-            {
-                "name": "Madstone Rage clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Madstone Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "fixed_raid_source": "6d1f982685879d7038295b9cde08cdf6b2914e6baa03d30310cc64ea906d3e06",
-        "affix_carrier_source": "partial:lines:fe90edbd8f4622293b2a3e2860da87e6608464622ed98ecfbb6676a1939ee52a"
+        "affix_carrier_source": "partial:lines:fe90edbd8f4622293b2a3e2860da87e6608464622ed98ecfbb6676a1939ee52a",
+        "literal_wiki_source": "6d13c50efb196261e1ec3338f71f97c7545add4bdee502d1612be883f55416b1"
     },
     {
-        "affixes": [
-            {
-                "name": "Dispel Madstone Effects clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Madstone Rod",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:631b0da4e7fdb743967a40d111592fdbdf10b37917d25a08a0c3366baad2f107",
-        "affix_carrier_source": "partial:category:0:0:c65f8e4d89268a785cb2ac936758792fd456e9cc315aac3e6e844d1838d8f47c"
+        "affix_carrier_source": "partial:category:0:0:37c9fadf9b3609aac69573903396f91e4489ccffcee247a37854a380158361ee",
+        "literal_wiki_source": "fd7a8887c0a3acfae58b9f1db001e22a3df15102fbe336e760b8019c11e1a575"
     },
     {
         "affixes": [],

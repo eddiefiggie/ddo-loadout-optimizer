@@ -148,7 +148,7 @@ ITEM_FIRST_GRANTS = {
     "Drysvayla's Axe": ("Drysvayla%27s_Axe", 10, "Great Axes", 683312, "+5 Enhancement Bonus", 5),
     "Epic Riftmaker": ("Epic_Riftmaker", 28, "Great Axes", 630321, "+12 Enhancement Bonus", 12),
     "Great Axe of the Chained Soldier (historic)": ("Great_Axe_of_the_Chained_Soldier_(historic)", 12,
-                                                    "Great Axes", 631219, "+5 Enhancement Bonus", 5),
+                                                    "Great Axes", 742886, "+5 Enhancement Bonus", 5),
     "Legendary Drysvayla's Axe": ("Legendary_Drysvayla%27s_Axe", 34, "Great Axes", 683313, "+15 Enhancement Bonus", 15),
     "Divinity, the Morninglord's Goal": ("Divinity,_the_Morninglord%27s_Goal", 28, "Bastard Swords",
                                          654106, "+15 Enhancement Bonus", 15),

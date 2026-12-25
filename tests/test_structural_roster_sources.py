@@ -10037,3 +10037,61 @@ def test_direct_exact_titan_roc_activations_remain_separate():
             bad["occurrences"][0][key] = wrong
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_madstone_rod_and_historic_axe_activation():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    rows = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))
+    proofs = source._rows(source.RECEIPTS)
+    for index, name, revision, marker, charges, daily in (
+        (5616, "Madstone Rod", 743835, "Dispel Madstone Effects", 50, None),
+        (2977, "Great Axe of the Chained Soldier (historic)", 742886, "Break Enchantment", 1, 1),
+    ):
+        item, meta, proof, observed = raw[index], HM.load()["records"][name], proofs[name], rows[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == observed["revision"] == revision
+        occurrence, = proof["occurrences"]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (1, 0, f"{marker} — {charges} Charges")
+        assert occurrence["uses_per_day"] == daily
+        assert occurrence["tooltip"] == observed["tooltips"]["1"]
+        assert source.restore(item, meta)["affixes"] == [dict(name=marker + " clicky", type="Bool", value=1)]
+        for key, wrong in (("charges", charges + 1), ("uses_per_day", 2), ("tooltip", occurrence["tooltip"] + " "), ("printed_adjacent_tooltips", []), ("printed_description", ""), ("printed_tips", "corrupted")):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_boots_activations_preserve_disabled_and_reactive_context():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    rows = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))
+    proofs = source._rows(source.RECEIPTS)
+    for index, name, revision, pos, marker, charges, daily in (
+        (5615, "Madstone Boots", 633358, 3, "Madstone Rage", 1, 1),
+        (5406, "Legendary Warded Sewer Waders", 633170, 0, "Longstrider", 0, None),
+    ):
+        item, meta, proof, observed = raw[index], HM.load()["records"][name], proofs[name], rows[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == observed["revision"] == revision
+        occurrence, = proof["occurrences"]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (pos, 0, f"{marker} — {charges} Charges")
+        assert occurrence["uses_per_day"] == daily
+        assert occurrence["tooltip"] == observed["tooltips"][str(pos)]
+        assert source.restore(item, meta)["affixes"] == [dict(name=marker + " clicky", type="Bool", value=1)]
+        if index == 5406:
+            assert occurrence["printed_tips"] == "Bug: Longstrider clicky is missing charges so it does not work."
+        else:
+            assert "This effect stacks with the Madstone Rage clicky." in occurrence["printed_adjacent_tooltips"][3]
+        for key, wrong in (("charges", charges + 1), ("uses_per_day", 2), ("tooltip", occurrence["tooltip"] + " "), ("printed_adjacent_tooltips", []), ("printed_tips", "incorrect"), ("printed_conditional_reaper", [])):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
