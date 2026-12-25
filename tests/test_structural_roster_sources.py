@@ -4956,12 +4956,15 @@ def test_blade_receipts_reject_changed_scope_and_identity():
 
 def test_sacred_turning_occurrences_reject_equal_hallowed_and_wrong_scope():
     from unittest import TestCase
-    from src import wiki_armor_effects as effects
+    from src import wiki_armor_effects as effects, wiki_literal_grants as source
 
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
     meta = HM.load()["records"]
     for name, (revision, printed, rank) in effects.SACRED_TURNING_OCCURRENCES.items():
         item, row = raw[name], effects.armor_effect_hosts()[name]
+        if "literal_wiki_source" in item:
+            # Exact Faith is restored before the independent Sacred armor owner.
+            item = source.resolve_raw(item, meta)
         label = f"Sacred +{rank}"
         assert row["revision"] == revision and row["prefix"][printed] == label
         result = effects.restore(item, row, meta[name])
@@ -6074,9 +6077,11 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     classic = {name: [o for o in proof["occurrences"] if o["kind"] not in specific]
                for name, proof in prior.items()}
     classic = {name: occurrences for name, occurrences in classic.items() if occurrences}
-    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (158, 166)
-    assert len(classic) == 125
-    assert sum(len(occurrences) for occurrences in classic.values()) == 130
+    # Heroic Resplendant Fury now has an exact direct Coalesced Flame receipt
+    # alongside its earlier numeric Radiance occurrence; the mixed owner has its own test.
+    assert (len(prior), sum(len(r["occurrences"]) for r in prior.values())) == (157, 165)
+    assert len(classic) == 124
+    assert sum(len(occurrences) for occurrences in classic.values()) == 129
     for name, rev, position, raw_position, label, table in (
         ("Epic Dusk Heart", 630010, 1, 1, "Dusk", "activated_prefix_rows"),
         ("Terror", 705514, 1, 0, "Fearsome", "armor_effect_prefixes"),
@@ -6107,7 +6112,7 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
             assert grant == source.literal_grant(o["printed"], o["kind"])
             assert restored["affixes"].count(grant) == 1
             types[grant["type"]] = types.get(grant["type"], 0) + 1
-    assert types == {"Bool": 94, "Insight": 5, "Quality": 8, "Exceptional": 1,
+    assert types == {"Bool": 94, "Insight": 4, "Quality": 8, "Exceptional": 1,
                      "-": 2, "Piercing": 6, "Chaotic": 1, "Evil": 5,
                      "Adamantine": 1, "Bludgeoning": 1, "Lawful": 6}
 
