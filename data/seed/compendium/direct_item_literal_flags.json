@@ -2639,6 +2639,130 @@
         "Mnemonic Aid items",
         "Finger items"
       ]
+    },
+    "Club of the Holy Flame (starter)": {
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "url": "/page/Item:Club_of_the_Holy_Flame_(starter)",
+      "revision": 742180,
+      "lines": [
+        "-1 Enhancement Bonus",
+        "Starter",
+        "Greater Good",
+        "Potency +44"
+      ],
+      "tooltips": {
+        "2": "Greater GoodGreater Good: This weapon is infused with the ultimate power of Good. It does an additional 2d62 to 12 damage to non-good targets and can only be wielded by Good-aligned characters."
+      },
+      "positions": [
+        [
+          2,
+          1
+        ]
+      ],
+      "printed_ml": "10",
+      "printed_weapon_type": "Club / Bludgeoning weapons",
+      "printed_damage": "[1d6] - 1 Bludgeon, Good",
+      "printed_critical": "20 / x2",
+      "printed_required_trait": "Good",
+      "printed_umd": "26",
+      "printed_binding": "Bound to Character on Acquire",
+      "printed_location": "Stone of Experience",
+      "printed_description": "This club glows faintly and is inscribed with religious markings.",
+      "printed_tips": "Equipment granted from use of Stone of Experience.\nThis weapon does not make monks uncentered.",
+      "rank_categories": [
+        "Minimum level 10 weapons",
+        "Binds to character",
+        "Binds on acquire",
+        "Wood items",
+        "Non-sentient food items",
+        "Starter items",
+        "Greater Good items",
+        "Potency 44 items",
+        "Weapons",
+        "Clubs",
+        "Bludgeoning weapons",
+        "One-handed weapons",
+        "Simple weapons",
+        "Clubs (level 10)"
+      ],
+      "printed_adjacent_tooltips": [
+        "-1 Enhancement Bonus-1 Enhancement Bonus: This weapon is less well-made than normal, giving a -1 penalty to attack and damage rolls.",
+        "StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.",
+        "Potency +44Potency +44: Passive: +44 Equipment bonus to each Spell Power."
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Club_of_the_Holy_Flame_(starter)&oldid=742180",
+      "prior_metadata_revision": 640746,
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Penalty",
+            -1
+          ],
+          [
+            "Potency",
+            "Equipment",
+            44
+          ]
+        ],
+        "revid": 640746
+      },
+      "prior_passive_row": {
+        "name": "Club of the Holy Flame (starter)",
+        "url": "/page/Item:Club_of_the_Holy_Flame_(starter)",
+        "ml": 10,
+        "slot": "Weapon",
+        "type": "Clubs",
+        "item_revision": 640746,
+        "lines": [
+          "-1 Enhancement Bonus",
+          "Starter",
+          "Greater Good",
+          "Potency +44"
+        ],
+        "coordinates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            3
+          ]
+        ]
+      },
+      "current_passive_row": {
+        "name": "Club of the Holy Flame (starter)",
+        "url": "/page/Item:Club_of_the_Holy_Flame_(starter)",
+        "ml": 10,
+        "slot": "Weapon",
+        "type": "Clubs",
+        "item_revision": 742180,
+        "lines": [
+          "-1 Enhancement Bonus",
+          "Starter",
+          "Greater Good",
+          "Potency +44"
+        ],
+        "coordinates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            3
+          ]
+        ]
+      },
+      "prior_carrier": "partial:item:passive:0ac724c1202106007ddebd5280ba78e0f62aec422925822e3d0b598c97655c7b",
+      "current_carrier": "partial:item:passive:75cde44bd5965be39f24b0092455f8fe0739886155dae950daf83a000c2e2d07"
     }
   }
 }

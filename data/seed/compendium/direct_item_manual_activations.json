@@ -3320,6 +3320,111 @@
       "charges": 3,
       "uses_per_day": 3,
       "printed_recharge_per_day": 3
+    },
+    "Archivist's Necklace": {
+      "ml": 1,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Archivist%27s_Necklace",
+      "revision": 741864,
+      "lines": [
+        "Minor Mnemonic Aid - 2 Charges (Recharged/Day: 2)",
+        "Archivist"
+      ],
+      "tooltips": {
+        "0": "Minor  Mnemonic AidRestores 10-35 spell points.Caster level: 1 ~ - ~ ~ - ~ ~ - ~ ~ - ~  Charges: 2 (2/day) - 2 Charges (Recharged/Day: 2)"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "printed_ml": "None",
+      "ml_category": "No minimum level items",
+      "printed_item_type": "Jewelry / Necklace",
+      "printed_slot": "Neck",
+      "printed_binding": "Bound to Character on Acquire, Exclusive",
+      "printed_location": "The Salvation of Korthos, End reward",
+      "printed_description": "This necklace is infused with the spirit of a mighty sorcerer.",
+      "printed_tips": [
+        "This item cannot be fed to sentient jewels.",
+        "This is the only equippable item that has Minor Mnemonic Aid enhancement.",
+        "Also available as part of several Veteran I and Veteran II starter equipment sets."
+      ],
+      "rank_categories": [
+        "No minimum level items",
+        "Binds to character",
+        "Binds on acquire",
+        "Exclusive",
+        "Steel items",
+        "The Salvation of Korthos reward items",
+        "Mnemonic Aid items",
+        "Archivist set items",
+        "Non-sentient food items",
+        "Neck items"
+      ],
+      "printed_adjacent_tooltips": [
+        "ArchivistArchivist: Spell Points +20 (Non-stacking)"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Archivist%27s_Necklace&oldid=741864",
+      "prior_metadata_revision": 628293,
+      "prior_typed_affix_receipt": {
+        "affixes": [],
+        "revid": 628293
+      },
+      "category": "Mnemonic Aid items",
+      "caster_level": 1,
+      "charges": 2,
+      "uses_per_day": 2,
+      "printed_recharge_per_day": 2,
+      "printed_restoration": "10-35 spell points"
+    },
+    "Murlynd's Spoon": {
+      "ml": 5,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Murlynd%27s_Spoon",
+      "revision": 743926,
+      "lines": [
+        "Murlynd's Spoon — 1 Charges"
+      ],
+      "tooltips": {
+        "0": "Murlynd's SpoonMurlynd's SpoonCaster level: 1Charges: 1 (1/day) — 1 Charges"
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "printed_ml": "5",
+      "ml_category": "Minimum level 5 items",
+      "printed_item_type": "Jewelry / Trinket",
+      "printed_slot": "Trinket",
+      "printed_binding": "Unbound",
+      "printed_location": "Random, Level ~4 chests/rewards",
+      "printed_description": "A simple metal spoon.",
+      "printed_tips": "Once per day this item will create several servings of a tasteless, sticky mush that is nevertheless quite filling. See Murlynd's Mush. ",
+      "rank_categories": [
+        "Minimum level 5 items",
+        "Unbound",
+        "Gold items",
+        "Random loot",
+        "Murlynd's Spoon clicky items",
+        "Trinket items"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Murlynd%27s_Spoon&oldid=743926",
+      "prior_metadata_revision": 647642,
+      "prior_typed_affix_receipt": {
+        "affixes": [],
+        "revid": 647642
+      },
+      "category": "Murlynd's Spoon clicky items",
+      "caster_level": 1,
+      "charges": 1,
+      "uses_per_day": 1,
+      "printed_recharge_per_day": null
     }
   }
 }

@@ -1724,17 +1724,12 @@
         "literal_wiki_source": "5a6a4bd57f146266c6c3ddd77a7b6ad45a77a035912825478f79efebec6035d4"
     },
     {
-        "affixes": [
-            {
-                "name": "Minor Mnemonic Aid clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Archivist's Necklace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "a98d92e9d614d456c023a8b13f3d74a5e7c973737394c2c854441a4985fb08e3"
     },
     {
         "affixes": [],
@@ -9947,19 +9942,13 @@
         "url_source": "wiki_receipt_path:287b205f78e474e04ed93de23cc330cf18c86b7f23db793234374404bc819308"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Good",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Club of the Holy Flame (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:705531c90a9576cefd665daac1266e79fe19c90a230a4481189994f6db972ad6",
-        "affix_carrier_source": "partial:item:passive:0ac724c1202106007ddebd5280ba78e0f62aec422925822e3d0b598c97655c7b",
-        "literal_wiki_source": "6971a1950020112b7e9aaadde38a4fbaad818bca0117af6fd1c4f5f2c19ae9c2"
+        "affix_carrier_source": "partial:item:passive:75cde44bd5965be39f24b0092455f8fe0739886155dae950daf83a000c2e2d07",
+        "literal_wiki_source": "c71ac59a86c9a1569c2ff2b085b37eb6c928858182fadf3d88ab0d3b9ae5b64a"
     },
     {
         "affixes": [],
@@ -13536,22 +13525,12 @@
         "affix_carrier_source": "numeric:dcccd661127729fcba06084fdf1a7d6404cd99e16ca9dde2f00d59e4ee1f716f"
     },
     {
-        "affixes": [
-            {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Devoted Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "literal_wiki_source": "8561bdcde77f7af73d903f1204c8540fa7e73ab1d6089b80036301785b3091a9"
     },
     {
         "affixes": [],
@@ -58498,17 +58477,12 @@
         "armor_effect_source": "e400d38c76ee4f3e42534b17a1be7ed8dbe68e8de51e9e0b87f199dc56449305"
     },
     {
-        "affixes": [
-            {
-                "name": "Murlynd's Spoon clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Murlynd's Spoon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:be15b52f3d48312a817b8bae9b1386751ce81fa4acf081629f417adf6c117030"
+        "url_source": "wiki_receipt_path:be15b52f3d48312a817b8bae9b1386751ce81fa4acf081629f417adf6c117030",
+        "literal_wiki_source": "65e9e1b62178b8a8888ad95af119d076c69fe3c0ed1c86c2a2c44ee300d6d2b8"
     },
     {
         "affixes": [

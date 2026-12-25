@@ -1302,7 +1302,7 @@ _ITEM_PREFIXES = {
         "Purifying Flame Lore +21%": ("Purifying Flame Lore", "Equipment", "21")},
     ("Mantle of the Deep", 690655): {"Efficient Metamagic - Maximize II": ("Efficient Metamagic - Maximize", "Enhancement", "2")},
     ("Guardian's Cloak (level 27)", 649933): {f"{effect} VI": (effect, "Untyped", "6") for effect in ("Axeblock", "Spearblock")},
-    ("Club of the Holy Flame (starter)", 640746): {
+    ("Club of the Holy Flame (starter)", 742180): {
         "Starter": ("Starter", "Bool", 1), "Greater Good": ("Greater Good", "Bool", 1),
     },
     ("The Unbreakable Divinity", 715900): {"Extra Smites 3": ("Smite Evil Charges", "Untyped", "3"), "Temperance of Spirit": ("Temperance of Spirit", "Bool", 1)},
@@ -2656,7 +2656,7 @@ def passive_item_carrier(item, receipt, row):
         ranked["Illusion Focus II"] = ["Illusion Focus", "Equipment", 2]
     if (name, row["item_revision"]) == ("Guardian's Cloak (level 27)", 649933):
         ranked["Accuracy VI"] = ["Accuracy", "Competence", 6]
-    holy_starter = (name, row["item_revision"]) == ("Club of the Holy Flame (starter)", 640746)
+    holy_starter = (name, row["item_revision"]) == ("Club of the Holy Flame (starter)", 742180)
     if holy_starter:
         ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
     negative_staff = (name, row["item_revision"]) == ("-1 Quarterstaff of Lesser Halfling Bane", 682638)

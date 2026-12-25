@@ -6049,9 +6049,10 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     selected = {item["name"]: item for item in raw if "literal_wiki_source" in item}
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
-             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION, source.DIRECT_FLAGS} for o in proof["occurrences"])}
+             if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION, source.DIRECT_FLAGS}
+                    or o["kind"] == "direct_exact_holy_starter_good" for o in proof["occurrences"])}
     # Exact retained Wizardry suffixes have their own rank/typed-receipt test.
-    prior = {name: dict(proof, occurrences=[o for o in proof["occurrences"] if o["kind"] != "exact_existing_wizardry_rank"])
+    prior = {name: dict(proof, occurrences=[o for o in proof["occurrences"] if o["kind"] not in {"exact_existing_wizardry_rank", "direct_exact_holy_starter_good"}])
              for name, proof in prior.items()}
     prior = {name: proof for name, proof in prior.items() if proof["occurrences"]}
     # These nine clickies have identity/tooltip-specific guards in their own tests;
@@ -9858,3 +9859,91 @@ def test_calitomes_explicit_wizardry_rank_stays_separate_from_spark_and_set():
         changed["occurrences"][1][field] = "changed"
         with TestCase().assertRaises(ValueError):
             source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+
+def test_starter_holy_club_greater_good_preserves_exact_target_and_requirement():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[1011]
+    meta = HM.load()["records"][item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert meta["revid"] == proof["revision"] == 742180 and item["affixes"] == []
+    assert source.restore(item, meta)["affixes"] == [
+        dict(name="Starter", type="Bool", value=1), dict(name="Greater Good", type="Bool", value=1)]
+    occurrence = proof["occurrences"][1]
+    assert occurrence["position"] == 2 and occurrence["printed_required_trait"] == "Good"
+    assert "non-good targets" in occurrence["tooltip"]
+    for field in ("tooltip", "printed_required_trait", "printed_umd", "current_passive_row", "current_carrier"):
+        bad = deepcopy(proof)
+        bad["occurrences"][1][field] = "changed"
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_archivist_mnemonic_item_charge_and_identity():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    name = "Archivist's Necklace"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[180]
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    observed = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))[name]
+    assert item["name"] == name
+    assert meta["revid"] == proof["revision"] == observed["revision"] == 741864
+    occurrence, = proof["occurrences"]
+    assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (0, 0, "Minor Mnemonic Aid - 2 Charges (Recharged/Day: 2)")
+    assert occurrence["tooltip"] == observed["tooltips"]["0"]
+    assert occurrence["printed_adjacent_tooltips"] == ["ArchivistArchivist: Spell Points +20 (Non-stacking)"]
+    assert source.restore(item, meta)["affixes"] == [dict(name="Minor Mnemonic Aid clicky", type="Bool", value=1)]
+    for key, wrong in (("charges", 3), ("printed_restoration", "10-36 spell points"), ("caster_level", 2), ("uses_per_day", 1), ("tooltip", occurrence["tooltip"] + " "), ("printed_adjacent_tooltips", [])):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = wrong
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_devoted_goggles_heal_and_power_rank():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    name = "Devoted Goggles"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[1379]
+    meta = HM.load()["records"][name]
+    receipt = source._rows(source.RECEIPTS)[name]
+    observed = source._rows(source.SHARD / (source.DIRECT_PASSIVE + ".json"))[name]
+    assert item["name"] == name
+    assert meta["revid"] == receipt["revision"] == observed["revision"] == 741883
+    assert [(o["position"], o["raw"], o["printed"]) for o in receipt["occurrences"]] == [(0, 0, "Heal +3"), (1, 1, "Power I")]
+    assert meta["quests"] == ["Sacrifices"]
+    assert source.restore(item, meta)["affixes"] == [dict(name="Heal", type="Competence", value="3"), dict(name="Power", type="Enhancement", value="1")]
+    for idx, key, wrong in ((0, "tooltip", observed["tooltips"]["0"] + " "), (1, "tooltip", observed["tooltips"]["1"].replace("Sorcerer", "Wizard")), (1, "printed", "Power II"), (0, "printed_location", "Sacrifices"), (0, "printed_adjacent_tooltips", [])):
+        bad = deepcopy(receipt)
+        bad["occurrences"][idx][key] = wrong
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_murlynd_spoon_manual_daily_use():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    name = "Murlynd's Spoon"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[5918]
+    meta = HM.load()["records"][name]
+    receipt = source._rows(source.RECEIPTS)[name]
+    observed = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))[name]
+    assert item["name"] == name
+    assert meta["revid"] == receipt["revision"] == observed["revision"] == 743926
+    occurrence, = receipt["occurrences"]
+    assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (0, 0, "Murlynd's Spoon — 1 Charges")
+    assert occurrence["tooltip"] == observed["tooltips"]["0"]
+    assert source.restore(item, meta)["affixes"] == [dict(name="Murlynd's Spoon clicky", type="Bool", value=1)]
+    for key, wrong in (("charges", 2), ("caster_level", 2), ("uses_per_day", 2), ("printed_recharge_per_day", 1), ("tooltip", occurrence["tooltip"] + " "), ("printed_tips", "")):
+        bad = deepcopy(receipt)
+        bad["occurrences"][0][key] = wrong
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
