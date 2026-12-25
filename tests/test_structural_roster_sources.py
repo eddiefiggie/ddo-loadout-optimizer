@@ -5697,8 +5697,9 @@ def test_legacy_cove_daggers_pin_passive_maximize_and_separate_clicky():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
     receipts = json.loads(c.SHARD.read_text())["records"]
-    for i, ml, rev in ((2151, 20, 671181), (2152, 24, 671196)):
-        item = raw[i]
+    for i, ml, rev in ((2151, 20, 742544), (2152, 24, 742545)):
+        from src.wiki_literal_grants import resolve_raw
+        item = resolve_raw(raw[i])
         n = f"Epic Ornamented Dagger (legacy) (level {ml})"
         assert item["name"] == n and rows[n]["item_revision"] == rev
         row = rows[n]
@@ -6050,9 +6051,9 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
     assert selected.keys() == records.keys()
     prior = {name: proof for name, proof in records.items()
              if all(o["table"] not in {source.DIRECT_DR, source.DIRECT_PASSIVE, source.DIRECT_ACTIVATION, source.DIRECT_FLAGS}
-                    or o["kind"] == "direct_exact_holy_starter_good" for o in proof["occurrences"])}
+                    or o["kind"] in {"direct_exact_holy_starter_good","direct_exact_crown_dagger_activation"} for o in proof["occurrences"])}
     # Exact retained Wizardry suffixes have their own rank/typed-receipt test.
-    prior = {name: dict(proof, occurrences=[o for o in proof["occurrences"] if o["kind"] not in {"exact_existing_wizardry_rank", "direct_exact_holy_starter_good"}])
+    prior = {name: dict(proof, occurrences=[o for o in proof["occurrences"] if o["kind"] not in {"exact_existing_wizardry_rank", "direct_exact_holy_starter_good", "direct_exact_crown_dagger_activation"}])
              for name, proof in prior.items()}
     prior = {name: proof for name, proof in prior.items() if proof["occurrences"]}
     # These nine clickies have identity/tooltip-specific guards in their own tests;
@@ -6199,8 +6200,13 @@ def test_jerky_manual_clickies_bind_exact_item_tooltips_and_keep_other_hosts():
             bad["occurrences"][0]["clicky_receipt"][key] = value
             with TestCase().assertRaisesRegex(ValueError, "changed manual Jerky"):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), mp, bad)
-    for i in (2385,):
-        assert grant in raw[i]["affixes"] and raw[i]["name"] not in proof_rows
+    # Epic Cleaver has its own current revision-bound direct proof; its
+    # Jerky grant remains separate from the two pouch activations.
+    epic = raw[2385]
+    name = "Epic Unkor's Cleaver"
+    assert epic["name"] == name and grant not in epic["affixes"]
+    assert metadata[name]["revid"] == proof_rows[name]["revision"] == 741929
+    assert source.restore(epic, metadata[name], proof_rows[name])["affixes"].count(grant) == 1
 
 
 def test_legendary_jerky_tooltips_keep_tier_recharges_and_retention_distinct():
@@ -6276,9 +6282,10 @@ def test_both_legendary_ornamented_daggers_keep_three_use_lesser_maximize():
             changed["occurrences"][0]["clicky_receipt"][field] = wrong
             with TestCase().assertRaisesRegex(ValueError, "changed Lesser Maximize activation"):
                 source.restore(dict(item, literal_wiki_source=source.digest(changed)), meta, changed)
+    # Both legacy variants now have distinct exact item-page captures.
     for ordinal in (2151, 2152):
-        assert dict(name="Lesser Maximize clicky", type="Bool", value=1) in items[ordinal]["affixes"]
-        assert items[ordinal]["name"] not in receipts
+        assert items[ordinal]["name"] in receipts and not items[ordinal]["affixes"]
+        assert source.restore(items[ordinal], metadata[items[ordinal]["name"]])["affixes"] == [dict(name="Lesser Maximize clicky", type="Bool", value=1)]
 
 def test_exact_direct_passives_keep_neighbor_and_context_effects():
     from copy import deepcopy
@@ -7134,7 +7141,7 @@ def test_gaze_marro_staff_dagger_exact_flags_preserve_residual_order():
          "Improved Metamagic: Heighten", "Improved Metamagic: HeightenImproved Metamagic: Heighten: Your Heighten Metamagic costs 1 less Spell Point to use per spellcast."),
         (5695, "Marro, the Bone of Demons", 633431, 5, 0,
          "Greater Elemental Spell Power", "Greater Elemental Spell PowerGreater Elemental Spell Power: Harnessing a small amount of the power and potential of the raw elements, this item gives you a +100 bonus to your maximum spell points. This stacks with all other bonuses except Greater Elemental Spell Power."),
-        (73, "Alarphon's Staff", 688154, 2, 0,
+        (73, "Alarphon's Staff", 741975, 2, 0,
          "Elemental Manipulation", "Elemental ManipulationElemental Manipulation: This item provides a +90 Equipment bonus to your Acid, Cold, Electric, and Fire Spell Power."),
         (3944, "Legendary Dagger of the Liturgist", 687362, 3, 1,
          "Blood Rage", "Blood RageBlood Rage: Anytime you are hit there is a chance that you will fall into a Blood Rage. Blood Rage gives up to a +8 bonus to Strength and Constitution but will also cause short periods of lethargy when your lust for blood becomes sated."),
@@ -7144,15 +7151,17 @@ def test_gaze_marro_staff_dagger_exact_flags_preserve_residual_order():
         proof = source._rows(source.RECEIPTS)[name]
         assert item["name"] == name
         assert meta["revid"] == proof["revision"] == direct[name]["revision"] == revision
-        (o,) = proof["occurrences"]
+        o = next(o for o in proof["occurrences"] if o["table"] == source.DIRECT_FLAGS and o["position"] == position)
         assert (o["position"], o["raw"], o["printed"], o["tooltip"]) == (position, raw_position, printed, tooltip)
         assert direct[name]["lines"][position] == printed and direct[name]["tooltips"][str(position)] == tooltip
         restored = source.restore(item, meta)["affixes"]
         assert restored[raw_position] == dict(name=printed, type="Bool", value=1)
-        assert restored[:raw_position] + restored[raw_position+1:] == item["affixes"]
+        owned = {o["raw"] for o in proof["occurrences"]}
+        assert [a for i,a in enumerate(restored) if i not in owned] == item["affixes"]
         for key in ("printed", "tooltip"):
             bad = deepcopy(proof)
-            bad["occurrences"][0][key] += " "
+            target = next(o for o in bad["occurrences"] if o["table"] == source.DIRECT_FLAGS and o["position"] == position)
+            target[key] += " "
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
 
@@ -7999,7 +8008,7 @@ def test_emerald_claw_amulet_and_headmans_hood_exact_separate_fear_clickies():
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
 
 
-def test_hooves_of_orcus_exact_shadow_walk_keeps_epic_unkor_held():
+def test_hooves_of_orcus_exact_shadow_walk_remains_separate():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -8011,8 +8020,6 @@ def test_hooves_of_orcus_exact_shadow_walk_keeps_epic_unkor_held():
     assert proof["revision"] == meta["revid"] == 699691
     assert item["affixes"] == [] and item["rare"] is True
     assert source.restore(item, meta)["affixes"] == [dict(name="Shadow Walk clicky", type="Bool", value=1)]
-    assert metadata["Epic Unkor's Cleaver"]["revid"] == 645951
-    assert raw[2385]["affixes"] == [dict(name="Jerky clicky", type="Bool", value=1)]
     for key in ("tooltip", "category", "caster_level", "charges", "uses_per_day", "printed_recharge_per_day"):
         bad = deepcopy(proof)
         bad["occurrences"][0][key] = "changed"
@@ -10095,3 +10102,93 @@ def test_direct_exact_boots_activations_preserve_disabled_and_reactive_context()
             bad["occurrences"][0][key] = wrong
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_epic_unkor_jerky_preserves_separate_weapon_owners():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    item = raw[2385]
+    name = "Epic Unkor's Cleaver"
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    observed = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))[name]
+    assert item["name"] == name and meta["revid"] == proof["revision"] == observed["revision"] == 741929
+    o, = proof["occurrences"]
+    assert (o["position"], o["raw"], o["charges"], o["uses_per_day"], o["caster_level"]) == (6, 0, 1, 1, 10)
+    assert o["printed"] == "Jerky — 1 Charges"
+    assert o["tooltip"] == observed["tooltips"]["6"]
+    assert source.restore(item, meta)["affixes"] == [dict(name="Jerky clicky", type="Bool", value=1)]
+    for key, wrong in (("charges", 3), ("uses_per_day", 3), ("tooltip", o["tooltip"]+" "), ("printed_adjacent_tooltips", []), ("independent_fixed_rosters", {}), ("current_occurrence_receipt", {})):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = wrong
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_crownblade_and_legacy_dagger_charge_fields():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]
+    for i, name, rev, raw, label, charges, day, cl in (
+        (6451, "Reflection of the Crownblade", 744104, 1, "The Crownblade's Blessing", 1, 1, 30),
+        (2151, "Epic Ornamented Dagger (legacy) (level 20)", 742544, 0, "Lesser Maximize", 3, 3, 12),
+    ):
+        item=items[i]
+        proof=source._rows(source.RECEIPTS)[name]
+        obs=source._rows(source.SHARD/(source.DIRECT_ACTIVATION+".json"))[name]
+        o=proof["occurrences"][-1]
+        assert meta[name]["revid"]==proof["revision"]==obs["revision"]==rev
+        assert (o["position"], o["raw"], o["charges"],o["uses_per_day"],o["caster_level"])==(6,raw,charges,day,cl)
+        assert o["tooltip"]==obs["tooltips"]["6"]
+        out=source.restore(item,meta[name])["affixes"]
+        assert out[-1]==dict(name=label+" clicky",type="Bool",value=1)
+        if i==6451:
+            assert out[0]==dict(name="Legendary Radiance",type="Bool",value=1)
+        else:
+            assert "Expression error:" in o["printed_adjacent_tooltips"][4]
+            assert o["printed_upgrade_lines"][0]=="Upgradeable - Tier 2"
+        for key, wrong in (("charges",charges+1),("uses_per_day",day+1),("tooltip",o["tooltip"]+" "),("printed_adjacent_tooltips",[]),("current_passive_receipt",{})):
+            bad=deepcopy(proof)
+            bad["occurrences"][-1][key]=wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta[name],bad)
+
+
+def test_direct_exact_dagger24_and_alarphon_spell_selection():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    items=json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta=HM.load()["records"]
+    for i,name,rev,pos,raw,label,charges,day,cl in (
+        (2152,"Epic Ornamented Dagger (legacy) (level 24)",742545,7,0,"Lesser Maximize",3,3,12),
+        (73,"Alarphon's Staff",741975,4,1,"Alarphon's Staff: Spell Selection",25,0,20),
+    ):
+        item=items[i]
+        proof=source._rows(source.RECEIPTS)[name]
+        obs=source._rows(source.SHARD/(source.DIRECT_ACTIVATION+".json"))[name]
+        o=proof["occurrences"][-1]
+        assert meta[name]["revid"]==proof["revision"]==obs["revision"]==rev
+        assert (o["position"],o["raw"],o["charges"],o["uses_per_day"],o["caster_level"])==(pos,raw,charges,day,cl)
+        assert o["tooltip"]==obs["tooltips"][str(pos)]
+        out=source.restore(item,meta[name])["affixes"]
+        assert out[-1]==dict(name=label+" clicky",type="Bool",value=1)
+        if i==73:
+            assert out[0]==dict(name="Elemental Manipulation",type="Bool",value=1)
+            assert "one charge every thirty seconds exactly, whilst not in use." in o["printed_recharge_context"][2]
+            assert o["printed_trait"]=="Class Required: Wizard, Sorcerer, Bard"
+        else:
+            assert "Expression error:" in o["printed_adjacent_tooltips"][4]
+            assert "Spell Lore VII → Spell Lore VIII" in o["printed_upgrade_lines"]
+        for key,wrong in (("charges",charges+1),("uses_per_day",day+1),("tooltip",o["tooltip"]+" "),("printed_adjacent_tooltips",[]),("current_passive_receipt",{})):
+            bad=deepcopy(proof)
+            bad["occurrences"][-1][key]=wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta[name],bad)
