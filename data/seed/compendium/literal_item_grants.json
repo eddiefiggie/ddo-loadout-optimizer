@@ -4611,7 +4611,7 @@
       "type": "Neck items",
       "url": "/page/Item:Legendary_Wolf_Whistle",
       "revision": 633192,
-      "residual": "bfc122073457761d4226c8fc69a5b063907db5d62a406b69084a18a72fd0bcf6",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
         {
           "table": "activated_prefix_rows",
@@ -4623,6 +4623,15 @@
             "category": "Summon Legendary Werewolf clicky items",
             "tooltip_exact_dom_text": "Summon Legendary WerewolfSummon Legendary WerewolfCaster level: 30Charges: 1 (1/day)"
           }
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 5,
+          "raw": 1,
+          "kind": "direct_exact_summon_no_effect_marker",
+          "printed": "Summon Legendary Werewolf",
+          "source_evidence_sha": "0b0cc66be2a983803848df555fe204e06b56baf85b2128fe6f11fea6e0ca9cc3",
+          "tooltip": "Summon Legendary WerewolfSummon Legendary Werewolf: This item can call to a Werewolf to fight for you for a brief time.(On its own, this enchantment has no effect.)"
         }
       ]
     },
@@ -5462,8 +5471,17 @@
       "type": "Daggers",
       "revision": 687362,
       "url": "/page/Item:Legendary_Dagger_of_the_Liturgist",
-      "residual": "50539bb50100932e407c650b15ffdcfce4c31f9a2b03d6b8586790dab7240f30",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 2,
+          "raw": 0,
+          "kind": "direct_enhanced_bloodrage",
+          "printed": "Enhanced Bloodrage",
+          "tooltip": "Enhanced BloodrageEnhanced Bloodrage: This weapon is enhanced by blood - your blood! Each time you take damage or kill an enemy, there is a small chance that you will fall into an unholy bloodrage, greatly increasing your Melee Power, Constitution, and Damage. However, this rage will leave you more vulnerable to Physical attacks, slightly reducing your Armor Class.",
+          "category": "Enhanced Bloodrage items"
+        },
         {
           "table": "direct_item_literal_flags",
           "position": 3,
@@ -19846,6 +19864,94 @@
         }
       ],
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary The Cold of Night": {
+      "ml": 33,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "revision": 633070,
+      "url": "/page/Item:Legendary_The_Cold_of_Night",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Improved Cold Augmentation IX",
+          "tooltip": "Improved Cold Augmentation IX Cold Augmentation IX: This item increases your caster level when casting  ninth level or lower spells that produce cold effects by three.",
+          "rank_categories": [
+            "Improved Cold Augmentation IX items"
+          ]
+        }
+      ]
+    },
+    "Conduit of the Soul": {
+      "ml": 15,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "revision": 629110,
+      "url": "/page/Item:Conduit_of_the_Soul",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Lesser Divine Augmentation IX",
+          "tooltip": "Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one.",
+          "rank_categories": [
+            "Lesser Divine Augmentation IX items"
+          ]
+        }
+      ]
+    },
+    "Ik'thanor's Signet Ring": {
+      "ml": 12,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 664079,
+      "url": "/page/Item:Ik%27thanor%27s_Signet_Ring",
+      "residual": "bf21beaf1b6c08d9b96bad2073f9e5752438b0a5bc577dc1eeab5d0a758c8dbb",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Lesser Divine Augmentation IX",
+          "tooltip": "Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one.",
+          "rank_categories": [
+            "Lesser Divine Augmentation IX items"
+          ],
+          "printed_tips": "Bug: Due to how Spell Augmentation works, the application of Divine Augmentation will disable this item's Arcane Augmentation. Effectively, this item's Arcane Augmentation does nothing.",
+          "arcane_tooltip": "Lesser Arcane Augmentation IX Arcane Augmentation IX: This item increases your caster level when casting first through ninth level sorcerer or wizard spells by one.",
+          "arcane_category": "Lesser Arcane Augmentation IX items"
+        }
+      ]
+    },
+    "Guardian's Girdle (level 26)": {
+      "ml": 26,
+      "slot": "Belt",
+      "type": "Waist items",
+      "revision": 649947,
+      "url": "/page/Item:Guardian%27s_Girdle_(level_26)",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Lightning Guard VII",
+          "tooltip": "Lightning Guard VIILightning Guard VII: When Hit in Melee: Deals 7 to 28 Electric damage to your attacker.",
+          "rank_categories": [
+            "Lightning Guard VII items"
+          ],
+          "adjacent_hp_tooltip": "Hit Points +50Hit Points +50: Passive: +50 Enhancement Bonus to Hit Points"
+        }
+      ]
     }
   }
 }
