@@ -707,20 +707,14 @@
         "armor_effect_source": "f446daed321c5c597debbe94e08fc07ce8cffacc46b10fa307805f6e0516ad45"
     },
     {
-        "affixes": [
-            {
-                "name": "Alarphon's Staff: Spell Selection clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Alarphon's Staff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:21c392dcd4cb4f0d252c9caff3a1b250aaf7c6ee6f5ed8053ce3234134d97d54",
-        "reward_pack_source": "3d84d268674107ddd6bacda11511c531e0675e61695820793862eb769a61da08",
-        "affix_carrier_source": "partial:item:passive:388c591d883e4c75b852646eba9ca99e05110cdc56ac0a99a8956d22240b1930",
-        "literal_wiki_source": "17721c9b95afc4c66d9b9452266b4fe25a844d137b9c8934a28b5880a9d65f81"
+        "reward_pack_source": "7518fe712754477c18a3a5e305b5c562b3f0dc8822aa615d97b5e793ee564a4a",
+        "affix_carrier_source": "partial:item:passive:a26c1f6e1cc6450d2a8ac7b768c16cbaaa09b9091c66b0f49f15306f22d189af",
+        "literal_wiki_source": "982a948dba5f193ee6c0065defe4b56236d25333b69b16f08150cfcd050f9e54"
     },
     {
         "affixes": [],
@@ -21097,32 +21091,22 @@
         "affix_carrier_source": "numeric:b8082be927220e6832ac769f345bb07e67bcd67b3b996042f3de51c87092a6bb"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ornamented Dagger (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:2389b123315f2e924f507590fba309c109886df5ef3b0a329dc9f3e1ee44f977"
+        "affix_carrier_source": "partial:item:passive:a4bb0b671d1635fa959a32ad13ab513534c10ec83e575eda8ce4f55677380570",
+        "literal_wiki_source": "b740e884746da2514d862b2dc0c4b1d7e01332e71190e574f6de5f620f72befb"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Maximize clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ornamented Dagger (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:29d9f6f56d60e998992bf1b4e5a58d9970da28a205340cfdc6417682bdc514f0"
+        "affix_carrier_source": "partial:item:passive:313c4c931088fb1e033be1dec6a3c4e0413c87613060ed2f419bed746bd97273",
+        "literal_wiki_source": "45a87d80b8cbbd8c14a6c7515b8c9ea321cf5392dd2d120ef2dc0087d462dc36"
     },
     {
         "affixes": [],
@@ -23311,20 +23295,15 @@
         "affix_carrier_source": "numeric:452a8b96a0b6bfa1dfa0c472b9fc2496bae4b198bb0ecc0464be6f93f658d97c"
     },
     {
-        "affixes": [
-            {
-                "name": "Jerky clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Unkor's Cleaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:da450934af86e3e1bc423dcefb969b12ac1bd4045bc828d657f2852f585335b7",
-        "occurrence_source": "8aafb7653da87f9a7bbdf86a166c862f322ed0545dd6fecfe108d6bdbedf909c"
+        "affix_carrier_source": "partial:item:passive:68648667e184cb50d25445e05f7b7e6ce079c2cd1e70d4eeb7fef05f8c061748",
+        "occurrence_source": "cf9413d72213816e7b2c7c4de3dec639660d1eb1ed2001bc4a92060876e43bf3",
+        "literal_wiki_source": "93b3af3cd09ba90e4c39676e47b34528024a74ab51e59f117ae54037494d741f"
     },
     {
         "affixes": [],
@@ -63779,21 +63758,15 @@
         "literal_wiki_source": "b023a91e8182cd47815bbf821c4275ae68aeded9af792e33cf7995f137ee49fb"
     },
     {
-        "affixes": [
-            {
-                "name": "The Crownblade's Blessing clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Reflection of the Crownblade",
         "quest_source": "wiki",
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:74bee7185dad8a3dc9fa30cf51a7604be49d1e64ecb7da0e0527dda623ab9f60",
-        "affix_carrier_source": "partial:item:passive:8b761000f02c1bb8f2abe03f1d26fdd39fab65b742be691f7a2f117afd28a423",
-        "literal_wiki_source": "3d10475dddbcbcc2b96a64855be9482c4f4e232c9de3f1f46d3f378951ab84b5"
+        "affix_carrier_source": "partial:item:passive:998d7ae6409c14df96f07cd1ed8f022801fb47214c6604245c096125ad459d28",
+        "literal_wiki_source": "0be5565dd446a1a66e3fda9bda6da82e0ced7a444a0d37f5f2318092fabc5909"
     },
     {
         "affixes": [

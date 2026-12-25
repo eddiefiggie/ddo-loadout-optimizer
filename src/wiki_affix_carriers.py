@@ -531,7 +531,7 @@ def _verify_inserted_effect_coordinates(row, grants):
 # Item revisions whose printed first two weapon lines were independently read
 # alongside the complete Quarterstaffs category at revision 671052.
 _STAFF_PREFIX_GRANTS = {
-    627676: (3, 1), 688154: (18, 6), 628289: (15, 5), 688274: (29, 15),
+    627676: (3, 1), 741975: (18, 6), 628289: (15, 5), 688274: (29, 15),
     689887: (15, 5), 688276: (29, 15), 689891: (15, 5), 688278: (29, 15),
     722304: (9, 3), 722378: (29, 15), 654939: (29, 15), 633965: (2, 2),
     630275: (23, 6), 631529: (18, 6), 691215: (12, 5), 690660: (8, 3),
@@ -1294,7 +1294,7 @@ _TYPED_ACCESSORY_REVISIONS = {685090, 685294, 691213, 629680, 632142, 707238, 70
 
 
 _ITEM_PREFIXES = {
-    ("Alarphon's Staff", 688154): {"Elemental Manipulation +90": ("Elemental Manipulation", "Bool", 1)},
+    ("Alarphon's Staff", 741975): {"Elemental Manipulation": ("Elemental Manipulation", "Bool", 1)},
     ("Echo of Wave", 722304): {"Cerulean Wave": ("Cerulean Wave", "Bool", 1),
         "Frozen Storm Lore +11%": ("Frozen Storm Lore", "Equipment", "11")},
     ("Shamanic Staff", 679486): {"True Chaos": ("True Chaos", "Bool", 1)},
@@ -1484,7 +1484,7 @@ _FIRST_IMPLEMENT = {
     649948: ("War Hammers", 15), 649254: ("War Hammers", 21),
     629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
     714344: ("Clubs", 35), 627668: ("Heavy Maces", 3), 627676: ("Quarterstaffs", 3),
-    699661: ("Great Clubs", 11), 700286: ("Great Clubs", 35), 634178: ("Long Swords", 33),
+    699661: ("Great Clubs", 11), 700286: ("Great Clubs", 35), 744104: ("Long Swords", 33),
     693680: ("Great Clubs", 15), 666294: ("Heavy Crossbows", 30),
     631308: ("Heavy Picks", 29), 672535: ("Kukris", 29),
     722368: ("Light Maces", 28), 633536: ("Light Maces", 29),
@@ -1734,7 +1734,7 @@ _INDIVIDUAL_WEAPON_PREFIXES = {
     683312: ("Great Axes", 10, "+5 Enhancement Bonus", "Poisonous 3", "Toxic 7", "Limb Chopper"),
     683313: ("Great Axes", 34, "+15 Enhancement Bonus", "Poisonous 7", "Toxic 16", "Limb Chopper"),
     629765: ("Great Axes", 1, "Masterwork", "Fire Touch"),
-    645951: ("Battle Axes", 20, "+6 Enhancement Bonus", "Keen"),
+    741929: ("Battle Axes", 20, "+6 Enhancement Bonus", "Keen"),
     645952: ("Battle Axes", 30, "Jerky — 3 Charges", "+15 Enhancement Bonus", "Keen"),
     635677: ("Battle Axes", 29, "+15 Enhancement Bonus"),
 }
@@ -2385,15 +2385,15 @@ def passive_item_carrier(item, receipt, row):
         ):
             retained.pop(label)
             ranked[label] = grant
-    cove_base = {708551: 2, 708561: 3, 708573: 4, 708579: 6, 708597: 6, 671181: 5, 671196: 6}.get(revision)
+    cove_base = {708551: 2, 708561: 3, 708573: 4, 708579: 6, 708597: 6, 742544: 5, 742545: 6}.get(revision)
     if cove_base:
         domain = "Weapon" if row["type"] == "Daggers" else "Armor"
         ranked[f"+{cove_base} Enhancement Bonus"] = [f"Enhancement Bonus ({domain})", "Enhancement", cove_base]
         if domain == "Weapon":
-            implement = 15 if revision == 671181 else 18
+            implement = 15 if revision == 742544 else 18
             ranked[f"Spellcasting Implement +{implement}"] = ["Universal Spell Power", "Implement", implement]
             label = "Efficient Metamagic - Maximize II"
-            ml, concentration, potency = (20, 15, 48) if revision == 671181 else (24, 17, 72)
+            ml, concentration, potency = (20, 15, 48) if revision == 742544 else (24, 17, 72)
             host = f"Epic Ornamented Dagger (legacy) (level {ml})"
             lore = ["Spell Lore VII"] if ml == 24 else []
             expected_lines = ["Upgradeable - Tier 1", f"Spellcasting Implement +{implement}",
@@ -2495,7 +2495,7 @@ def passive_item_carrier(item, receipt, row):
             678636: ("Coruscating 7", "Electrifying 7", "Blazing 16"),
             678603: ("Slashing 4", "Gashing 8", "Fiery 4"), 678637: ("Slashing 7", "Gashing 16"),
             629768: ("Masterwork", "Fire Touch"), 678601: ("Eversight",), 678635: ("Eversight",),
-            634178: ("Felling the Oak",),
+            744104: ("Felling the Oak",),
         }
         fish_piercing = {635150: 14, 719229: 14, 719230: 14, 633013: 22, 719228: 22, 719227: 22}.get(revision)
         if fish_piercing:
@@ -2504,10 +2504,10 @@ def passive_item_carrier(item, receipt, row):
             stat = re.sub(r" [0-9]+$", "", label)
             sword_presence_labels[stat] = label
             ranked[label] = [stat, "Bool", 1]
-        if revision in (678601, 678635, 634178):
+        if revision in (678601, 678635, 744104):
             amount = 5 if revision == 678601 else 15
             ranked[f"+{amount} Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", amount]
-            if revision == 634178:
+            if revision == 744104:
                 retained["Legendary Radiance"] = ("Legendary Radiance", "Bool", 1)
             else:
                 retained["Greater Arcane Casting Dexterity"] = ("Arcane Casting Dexterity", "Untyped", "15")
@@ -2746,7 +2746,7 @@ def passive_item_carrier(item, receipt, row):
         if row.get("effect_revision") != 682735 or row["lines"][:2] != ["Hallowed +10", "Sacred +10"]:
             raise ValueError(f"{name}: changed Sacred occurrence")
         retained["Sacred +10"] = ("Turn Undead", "Enhancement", "10")
-    if (name, row["item_revision"]) == ("Alarphon's Staff", 688154):
+    if (name, row["item_revision"]) == ("Alarphon's Staff", 741975):
         ranked["Spell Lore VI"] = ["Spell Lore", "Equipment", 6]
     if (name, row["item_revision"]) == ("Legendary Echo of Wave", 722378):
         ranked["Freedom of Movement"] = ["Freedom of Movement", "Bool", 1]

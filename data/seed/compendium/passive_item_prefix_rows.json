@@ -8096,7 +8096,7 @@
       "ml": 33,
       "slot": "Weapon",
       "type": "Long Swords",
-      "item_revision": 634178,
+      "item_revision": 744104,
       "lines": [
         "Spellcasting Implement +33",
         "+15 Enhancement Bonus",
@@ -9787,11 +9787,11 @@
       "ml": 20,
       "type": "Quarterstaffs",
       "slot": "Weapon",
-      "item_revision": 688154,
+      "item_revision": 741975,
       "lines": [
         "Spellcasting Implement +18",
         "+6 Enhancement Bonus",
-        "Elemental Manipulation +90",
+        "Elemental Manipulation",
         "Spell Lore VI"
       ],
       "damage_bonus": 6,
@@ -11295,7 +11295,7 @@
       "ml": 20,
       "slot": "Weapon",
       "type": "Daggers",
-      "item_revision": 671181,
+      "item_revision": 742544,
       "lines": [
         "Upgradeable - Tier 1",
         "Spellcasting Implement +15",
@@ -11346,7 +11346,7 @@
       "ml": 24,
       "slot": "Weapon",
       "type": "Daggers",
-      "item_revision": 671196,
+      "item_revision": 742545,
       "lines": [
         "Upgradeable - Tier 1",
         "Spellcasting Implement +18",
@@ -13238,7 +13238,7 @@
       "ml": 20,
       "type": "Battle Axes",
       "slot": "Weapon",
-      "item_revision": 645951,
+      "item_revision": 741929,
       "lines": [
         "+6 Enhancement Bonus",
         "Keen"
