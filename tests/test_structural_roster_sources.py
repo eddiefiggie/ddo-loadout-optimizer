@@ -11232,3 +11232,76 @@ def test_exact_upgrade_markers_keep_choices_and_requirements_separate():
             bad=deepcopy(proof);bad["occurrences"][0][key]="changed"
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta,bad)
+
+
+def test_cloth_upgrade_markers_preserve_prior_wizardry_and_unsourced_ki():
+    from copy import deepcopy
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_literal_grants as source, wiki_affix_carriers as carriers
+    roster = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for i, name, rev, prefix, residual in (
+        (7271, "Spider-spun Caparison", 708531, dict(name="Ki",type="Untyped",value="1"), True),
+        (7272, "Spidersilk Robes", 713833, dict(name="Wizardry",type="Enhancement",value="9"), False),
+    ):
+        item, meta = roster[i], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        observed = source._rows(source.SHARD/(source.DIRECT_FLAGS+".json"))[name]
+        fields = observed["direct_fields"]
+        o = proof["occurrences"][-1]
+        assert meta["revid"] == rev == proof["revision"]
+        assert item["affixes"] == ([prefix] if residual else [])
+        assert (o["position"],o["raw"]) == (7,1) and o["printed"].startswith("Upgrade:\n")
+        assert fields["explicit_costs"] == [15] and fields["favor"] == 375
+        grant = dict(name="Upgrade",type="Bool",value=1)
+        restored = source.restore(item,meta)
+        assert restored["affixes"] == [prefix,grant]
+        assert carriers.carrier_affixes(restored)[1].count(grant) == 1
+        old_rows=source._rows
+        for key in ("tooltip","explicit_costs","upgradeable","owner_tokens","adjacent_receipts","csv_rows","prior_literal_receipt","residual"):
+            changed=deepcopy(observed);changed["direct_fields"][key]="changed"
+            def rows(path):
+                records=old_rows(path)
+                if path==source.SHARD/(source.DIRECT_FLAGS+".json"):
+                    return dict(records,**{name:changed})
+                return records
+            with patch.object(source,"_rows",side_effect=rows),TestCase().assertRaises(ValueError):
+                source.restore(item,meta)
+        for key in ("printed","tooltip","source_evidence_sha","raw"):
+            bad=deepcopy(proof);bad["occurrences"][-1][key]="changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta,bad)
+
+
+def test_cove_hat_parent_marker_does_not_claim_nested_upgrades():
+    from copy import deepcopy
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_literal_grants as source
+    roster=json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    label="Treasure of Crystal Cove Hat Upgrades"
+    for i,name,rev,luck in ((54,"Admiral's Tricorne",718657,"30%"),(794,"Captain's Chapeau",718660,"25%"),(1120, "Corsair's Skullcap", 718654, '20%'),(1555, "Dread Admiral's Tricorne", 718656, '35%'),(2731, "Freebooter's Bandana", 718653, '15%'),(7420, "Swabby's Kerchief", 718652, '10%'),(7577, 'The Admiral of Bling', 718658, '35%')):
+        item,meta=roster[i],HM.load()["records"][name]
+        proof=source._rows(source.RECEIPTS)[name]
+        observed=source._rows(source.SHARD/(source.DIRECT_FLAGS+".json"))[name]
+        fields=observed["direct_fields"]
+        assert item["affixes"]==[] and meta["revid"]==rev==proof["revision"]
+        assert fields["printed_ml"]=="None" and luck in fields["nested"][0]
+        assert len(fields["nested"])==4 and len(fields["reaper"])==4
+        grant=dict(name=label,type="Bool",value=1)
+        restored=source.restore(item,meta)
+        assert restored["affixes"]==[grant] and restored["affixes"].count(grant)==1
+        old_rows=source._rows
+        for key in ("nested","reaper","printed_ml","binding","identity_csv_row","link","upgradeable","owner_tokens"):
+            changed=deepcopy(observed);changed["direct_fields"][key]="changed"
+            def rows(path):
+                records=old_rows(path)
+                if path==source.SHARD/(source.DIRECT_FLAGS+".json"):
+                    return dict(records,**{name:changed})
+                return records
+            with patch.object(source,"_rows",side_effect=rows),TestCase().assertRaises(ValueError):
+                source.restore(item,meta)
+        for key in ("printed","source_evidence_sha","raw"):
+            bad=deepcopy(proof);bad["occurrences"][0][key]="changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta,bad)

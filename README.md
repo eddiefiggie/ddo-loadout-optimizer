@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12252026.5 sources nine more fixed placements from exact revision-bound DDO Wiki fields: Spider-spun Caparison, Spidersilk Robes, and seven Crystal Cove hat upgrade markers. The selected Ki fallback and prior Wizardry receipt are preserved independently; nested upgrade options are not treated as active scoring effects. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,122 of 26,528 (98.47%), leaving 406 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12252026.4 replaces nine fixed placements across nine item records with exact revision-bound DDO Wiki fields, preserving stated conditions, ranks, types, and separate upgrade requirements without new scoring. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,113 of 26,528 (98.44%), leaving 415 fallbacks. Ordinary set definitions and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12252026.3 replaces eleven fixed placements across eleven item records with exact revision-bound DDO Wiki fields, preserving explicitly printed qualifiers, ranks, scope and bonus types without new scoring. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,104 of 26,528 (98.40%), leaving 424 fallbacks. Ordinary set definitions and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -266,7 +268,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12252026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12252026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
