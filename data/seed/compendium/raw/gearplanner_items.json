@@ -15862,18 +15862,13 @@
         "affix_carrier_source": "numeric:a14d1207624c1b2f5653b2c671afc9ecd06e85ac4c16bd73118d09adc3b854d6"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Duelist's Leathers (legacy) (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:62b1fa9424d84465d9b7910006a2e3d584a630660d9bebd0d7f7145195b9235e"
+        "affix_carrier_source": "partial:item:passive:75f58f79efe88684dfedfae43848af034baa0157b8cda2fdcf0305e4410f891c",
+        "literal_wiki_source": "20f70667925cdd3b2a581467b8b008e164799355a711b37b4add96b54b9cd9c9"
     },
     {
         "affixes": [],
@@ -24912,18 +24907,13 @@
         "affix_carrier_source": "numeric:cb5e170d3d7dbee11251e5525ae4c0a9ce3a52fda9115d7511281cecf5ec9987"
     },
     {
-        "affixes": [
-            {
-                "name": "Good Luck - Reflex",
-                "type": "Luck",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Festival Luck Charms",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1e0a144a89f49382ec5235f4c46ae179893b5b1907185fce3a2034c76172b0bf",
-        "affix_carrier_source": "partial:item:passive:c9897e2d893a876a254d3ca69655222fa878ce6b027c366245c075bb05ef38e1"
+        "affix_carrier_source": "partial:item:passive:0f60831c6d91413acfdce1044a44cdb9e083c6d56f8fada9dbcb03b7a4c74bb1",
+        "literal_wiki_source": "ff7ee61064968c403806d71abc9e8a91358a2d1fd15fec4513e1a4548d142db5"
     },
     {
         "affixes": [],
@@ -28684,34 +28674,24 @@
         "affix_carrier_source": "numeric:411c8a38dfa07ff1e0bf250f9a03e28d354b737bd6205870abfbab9f0fbb3358"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            }
-        ],
+        "affixes": [],
         "name": "Golden Orb of Death (level 26)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5",
-        "affix_carrier_source": "partial:item:passive:61b1c3b3c7ea1f816ab7c7b1b25f7610879951d54cbb9400d71bbf2377225694"
+        "affix_carrier_source": "partial:item:passive:61b1c3b3c7ea1f816ab7c7b1b25f7610879951d54cbb9400d71bbf2377225694",
+        "literal_wiki_source": "87bee97eb7a1434b096682e0c65344eb2ab0a793f42920ef466739321f83b013"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Absorption",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Golden Orb of Death (level 7)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb",
-        "affix_carrier_source": "partial:item:passive:131d206663ff7b6258d53b1b56deb8d792da9d91319d25d738ef3c1c954cd21a"
+        "affix_carrier_source": "partial:item:passive:131d206663ff7b6258d53b1b56deb8d792da9d91319d25d738ef3c1c954cd21a",
+        "literal_wiki_source": "2ac81f9135a8b2ecd6751edc25ca586517d7613b98c06050bb4cb6bfe59fbe08"
     },
     {
         "affixes": [],
@@ -32008,20 +31988,15 @@
         "affix_carrier_source": "numeric:84e01f6d4d4e984367e1bcff340019d6e370a5ffb34f6d9bfac1ee66bb2bb99e"
     },
     {
-        "affixes": [
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Idol of Fortune",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:15e0822046c39d9ffdfe392065d9a76757df0b4b4f3b7cb1c2f2acdb016b708e",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "a321a9d9e59f2904a1f7b5f129edfc10936b7a11731d3a676a1f8880e9b468ff"
+        "occurrence_source": "a321a9d9e59f2904a1f7b5f129edfc10936b7a11731d3a676a1f8880e9b468ff",
+        "literal_wiki_source": "d9f54d13e2b006584a808456f405e2c8e2959ea294c7e395149cb8059daedc1d"
     },
     {
         "affixes": [],
@@ -38896,13 +38871,7 @@
         "affix_carrier_source": "numeric:8824cc551dc80704352d7c0814f9aecd9ed33c9961b1654499bd65ad7756972f"
     },
     {
-        "affixes": [
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Dawn's Herald-Charm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -38910,7 +38879,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:passive:65317530e90d0ffba43775b4a2e46ea5c46c9e73ef8586327e8b40350b4a702e",
-        "literal_wiki_source": "d53df6c0c7cb6c6fbbd7f79c117d86c1ca2ac5cfd132400fc8f0122f1d4dc1f3"
+        "literal_wiki_source": "fdecc326af0f2767b856098dc2689a6c7307af5cba9dbc6b06382f083fcd6ba2"
     },
     {
         "affixes": [
@@ -51371,20 +51340,15 @@
         "affix_carrier_source": "numeric:082f341aab6c3451b54cffa568ee0ddf01e2fb3e5e3c4ce4a0ac93bc85d09555"
     },
     {
-        "affixes": [
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Storna's Pendant",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f50f185d77817938d37bca2eca814a00aa80e5e00e73a0332e4a20bbd55204c4",
         "affix_carrier_source": "partial:item:passive:88d43492f810d08d0f350fdb0e5325e8b255ffcc3a186d5d73507060dd0bdec9",
-        "armor_effect_source": "0bb7a5ef361864264e908a882d6015931d3f1c24e3176ed54a9b02041f121b95"
+        "armor_effect_source": "0bb7a5ef361864264e908a882d6015931d3f1c24e3176ed54a9b02041f121b95",
+        "literal_wiki_source": "47c93dfac930abd586c5d34c4eca75373270a183080ab21070ed2b83c3484004"
     },
     {
         "affixes": [],
@@ -56158,19 +56122,14 @@
         "affix_carrier_source": "partial:item:passive:776a3f7ac943603e336dc9a7a1c7b75282b5512cdf7d3d58f72d1d4154b8968a"
     },
     {
-        "affixes": [
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Manual of Stealthy Pilfering",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:9d3b49564bebbb27d5c5c1b27279ec5c0787b5146e4421d23ceec4e7f929e09a"
+        "affix_carrier_source": "partial:item:passive:9d3b49564bebbb27d5c5c1b27279ec5c0787b5146e4421d23ceec4e7f929e09a",
+        "literal_wiki_source": "34c664fe84320f216fc9a2db4f6991cd86f1c78a7a3928f53544e31cc36fdb52"
     },
     {
         "affixes": [],
@@ -63653,21 +63612,16 @@
         "literal_wiki_source": "0be5565dd446a1a66e3fda9bda6da82e0ced7a444a0d37f5f2318092fabc5909"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Mineral",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Reflection of the Warblade",
         "quest_source": "wiki",
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:b15795f1f3d98385c883481cc9e30bc7e8b00612ecbaa25b37d142320e28a13d",
-        "armor_effect_source": "31f0ff8eebc22297af237a22a2bb356c6d0715b340f027cc009e49084ac47d50"
+        "affix_carrier_source": "partial:category:0:0:5cf489d320ce3b011190779c137ce043c035f107df952361a348dadf94b754bc",
+        "armor_effect_source": "7e9212c2372277bc822633af3bcbedc89735c8ad8cb1b24fdf750c486d497937",
+        "literal_wiki_source": "8f50059ce5133eafff4b164301efc2a60d92e0c206198fa0125f4be2a68f3f20"
     },
     {
         "affixes": [],
@@ -63857,13 +63811,7 @@
         "affix_carrier_source": "numeric:26b145523620ee9ec10e03af6d069ba97a0d43c1f8722d5fe67d69b130569266"
     },
     {
-        "affixes": [
-            {
-                "name": "Coalesced Flame",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "finish_source": 634196,
         "name": "Resplendant Fury",
         "pack_source": "wiki_quests",
@@ -63872,7 +63820,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:lines:a9f568cd512ea6ed0edc2162cee10e1e3392a00640019222ab7653ac03270ead",
-        "literal_wiki_source": "3469a2c28cfe72bde729cd89d81bde16a84569504e36f38c05ca336b5c53e128"
+        "literal_wiki_source": "24272ec2474b46f8bfc76ba906401d1df140145098ddf8140cf6b0f2c6849c79"
     },
     {
         "affixes": [],
@@ -69535,13 +69483,7 @@
         "affix_carrier_source": "numeric:9d2ffbfb527a659e9c58f1151097276caaff08e89bc71eeeb53acb8a19bbed1a"
     },
     {
-        "affixes": [
-            {
-                "name": "Shining Silver Scales",
-                "type": "Enhancement",
-                "value": "35"
-            }
-        ],
+        "affixes": [],
         "finish_source": 634771,
         "name": "Silver Dragonscale Capelet",
         "pack_source": "wiki_quests",
@@ -69549,7 +69491,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5e6db248664fb49d7646b001238bfffb4be13cc0af5eeb9478679e56f50f0b43",
-        "affix_carrier_source": "partial:item:passive:3433d1459cf48da4757f24f973c938cb9f721665d329ceb2339208e63b0a1c91"
+        "affix_carrier_source": "partial:item:passive:3433d1459cf48da4757f24f973c938cb9f721665d329ceb2339208e63b0a1c91",
+        "literal_wiki_source": "05752d92e9c6a8a4bd4d699e94b3601aaa98e184de0124fcae7c851fa5cb4c1b"
     },
     {
         "affixes": [],

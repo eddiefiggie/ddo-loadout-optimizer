@@ -2100,7 +2100,7 @@ def passive_item_carrier(item, receipt, row):
         ranked["Unholy 3" if revision == 699485 else "Unholy 7"] = ["Unholy", "Bool", 1]
     if revision == 629776:
         retained["Cause Fear — 3 Charges"] = ("Cause Fear clicky", "Bool", 1)
-    if revision == 665219:
+    if revision in (665219, 742728):
         retained["Good Luck - Reflex +1"] = ("Good Luck - Reflex", "Luck", "1")
     if revision == 628698:
         retained["Insightful Power of the Frozen Storm +74"] = ("Power of the Frozen Storm", "Insight", "74")
@@ -2390,7 +2390,7 @@ def passive_item_carrier(item, receipt, row):
         ):
             retained.pop(label)
             ranked[label] = grant
-    cove_base = {708551: 2, 708561: 3, 708573: 4, 708579: 6, 708597: 6, 742544: 5, 742545: 6}.get(revision)
+    cove_base = {708551: 2, 744872: 2, 708561: 3, 708573: 4, 708579: 6, 708597: 6, 742544: 5, 742545: 6}.get(revision)
     if cove_base:
         domain = "Weapon" if row["type"] == "Daggers" else "Armor"
         ranked[f"+{cove_base} Enhancement Bonus"] = [f"Enhancement Bonus ({domain})", "Enhancement", cove_base]

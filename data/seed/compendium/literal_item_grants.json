@@ -382,9 +382,18 @@
           "position": 3,
           "printed": "Insightful Radiance +47",
           "kind": "numeric"
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 5,
+          "raw": 1,
+          "kind": "direct_exact_named_marker_1159",
+          "printed": "Coalesced Flame",
+          "tooltip": "Coalesced FlameCoalesced Flame: Whenever you cast a Fire or Light spell, you gain +50 Temporary Spell Points that last for 30 seconds. This can only trigger once every 45 seconds.",
+          "source_evidence_sha": "d8f809e4b8eb7d9302304cc9ac808459b81f2a1f1db09f717e664dc274b538e0"
         }
       ],
-      "residual": "87a4db5d28ca49e1516af1e7400aaba12b98444925c39eaf814463dbcc0ab33e"
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Ring of Alertness": {
       "revision": 634225,
@@ -3815,8 +3824,17 @@
       "type": "Neck items",
       "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
       "revision": 632037,
-      "residual": "4a26f265ed414a029f02930dd689c1ab0088700710ba03bf4d38ebb6460fcf59",
       "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_insightful_faith",
+          "printed": "Insightful Faith",
+          "tooltip": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4.",
+          "category": "Insightful Faith items",
+          "source_evidence_sha": "c32384d83aec7a26fa0038a52fa1d3d5e6465737f7e0005f8b5367942418e499"
+        },
         {
           "table": "direct_item_literal_flags",
           "position": 2,
@@ -3825,7 +3843,8 @@
           "printed": "Sacred",
           "tooltip": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
         }
-      ]
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Echo of Heartcleaver": {
       "ml": 35,
@@ -19193,6 +19212,178 @@
           "printed": "Hound's Bones +23%",
           "tooltip": "Hound's Bones +23%Hound's Bones +23%: You are strengthened by the bones of a powerful Thaarak Hound. +23% Enhancement bonus to Acid and Evil Absorption.",
           "source_evidence_sha": "f7a2e38aa395fe09c58f0c322473f879294a6833f522d5127857f19c17b1f37c"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Idol of Fortune": {
+      "ml": 25,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Idol_of_Fortune",
+      "revision": 631520,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_good_luck_base_rank",
+          "printed": "Good Luck +2",
+          "tooltip": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks.",
+          "source_evidence_sha": "c76b9177ee62fa6e2e2336334865df7a4885c15627c9178203508402e4c53747"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Manual of Stealthy Pilfering": {
+      "ml": 26,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Manual_of_Stealthy_Pilfering",
+      "revision": 633424,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_good_luck_base_rank",
+          "printed": "Good Luck +2",
+          "tooltip": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks.",
+          "source_evidence_sha": "6fbdc65680378d6d49894464859b110b42889c232c37073039323701e264ed62"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Golden Orb of Death (level 26)": {
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_26)",
+      "revision": 700642,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_orb_elemental_absorption",
+          "printed": "Elemental Absorption +20%",
+          "tooltip": "Elemental Absorption +20%Elemental Absorption +20%: Passive: 20% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption. (Absorption reduces damage from an element by a percentage, after resistance have been taken into account.)",
+          "source_evidence_sha": "5eec119e55df44d66d75cbd49a1c1fe7c0a53d1d6c99d6a1763dd621f7c24e69"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Golden Orb of Death (level 7)": {
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_7)",
+      "revision": 700643,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_orb_elemental_absorption",
+          "printed": "Elemental Absorption +10%",
+          "tooltip": "Elemental Absorption +10%Elemental Absorption +10%: Passive: 10% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption. (Absorption reduces damage from an element by a percentage, after resistance have been taken into account.)",
+          "source_evidence_sha": "893b1e060a398d4413a921ab5ba1cba8856429b866f4f65d1b9fd5320b5f451d"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Reflection of the Warblade": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "url": "/page/Item:Reflection_of_the_Warblade",
+      "revision": 744106,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_named_marker_1159",
+          "printed": "Legendary Mineral",
+          "tooltip": "Legendary MineralLegendary Mineral: This weapon bypasses Adamantine, Byeshk, Cold Iron, Mithral, and Adamantine DR. This weapon is considerably strengthened, gaining +150 Maximum Durability.",
+          "source_evidence_sha": "36ae64358512b95b8843e8e7627c3583042df270372636d5a60a5f00dcbccf7a"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Silver Dragonscale Capelet": {
+      "ml": 29,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Silver_Dragonscale_Capelet",
+      "revision": 634771,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "exact_shining_silver_scales",
+          "printed": "Shining Silver Scales +35%",
+          "tooltip": "Shining Silver Scales +35%Shining Silver Scales +35%: This cloak is fashioned from shining silver Dragonscale, and is warded against the cold. +35% Enhancement bonus to Cold absorption.",
+          "source_evidence_sha": "2508a0f9a9eda46dbf0b8104d9894c4155abe9667d0217649c57ef5da8e75749"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Storna's Pendant": {
+      "ml": 33,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Storna%27s_Pendant",
+      "revision": 685433,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_insightful_faith",
+          "printed": "Insightful Faith",
+          "tooltip": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4.",
+          "category": "Insightful Faith items",
+          "source_evidence_sha": "56c0955412ac84e126d0406b95781e374ba2e1504a5089aa89ef2f202a1337da"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Festival Luck Charms": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Festival_Luck_Charms",
+      "revision": 742728,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_luck_nimble_variant",
+          "printed": "Good Luck - Reflex +1",
+          "tooltip": "Good Luck - Reflex +1Good Luck - Reflex +1: This item gives a +1 Luck bonus to Reflex saves.",
+          "source_evidence_sha": "202793c66c249966528fd8ea5edae19eefabc0dc96721f5e3c6cf9fa7b8a9bfa"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Duelist's Leathers (legacy) (level 8)": {
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_8)",
+      "revision": 744872,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_luck_nimble_variant",
+          "printed": "Greater Nimbleness\nUpgradeable - Tier 2\n+2 Enhancement Bonus → +3 Enhancement Bonus\nUpgradeable - Tier 3\nGreater Nimbleness → Superior Nimbleness",
+          "tooltip": "Greater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4.\nUpgradeable - Tier 2\n+2 Enhancement Bonus+2 Enhancement Bonus: +2 enhancement bonus to Armor Class. → +3 Enhancement Bonus+3 Enhancement Bonus: +3 enhancement bonus to Armor Class.\nUpgradeable - Tier 3\nGreater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4. → Superior NimblenessSuperior Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 4 higher than normal, and its armor check penalty is reduced by 4.",
+          "source_evidence_sha": "663d6d21aa81d42bf6117dcef14a54688da8fc2a73ee6fdbd53ae4f0a863e9ac"
         }
       ],
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"

@@ -11203,7 +11203,7 @@
       "ml": 8,
       "slot": "Armor",
       "type": "Light armor",
-      "item_revision": 708551,
+      "item_revision": 744872,
       "lines": [
         "Upgradeable - Tier 1",
         "+2 Enhancement Bonus",
@@ -18746,7 +18746,7 @@
       "ml": 1,
       "type": "Trinket items",
       "slot": "Trinket",
-      "item_revision": 665219,
+      "item_revision": 742728,
       "lines": [
         "Good Luck - Reflex +1",
         "Swim +10"
