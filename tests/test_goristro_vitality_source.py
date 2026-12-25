@@ -2,7 +2,7 @@
 from copy import deepcopy
 from unittest import TestCase
 
-from src import harvest_meta, planner_items, wiki_armor_effects as armor
+from src import harvest_meta, planner_items, wiki_armor_effects as armor, wiki_literal_grants
 
 
 class GoristroVitalitySource(TestCase):
@@ -13,6 +13,11 @@ class GoristroVitalitySource(TestCase):
             "gearplanner_items.json").read_text()) if i["name"] == name]
         row = armor.armor_effect_hosts()[name]
         metadata = harvest_meta.load()["records"][name]
+        # Upgrade is now independently sourced from the pinned Wiki item page.
+        # Resolve that receipt before exercising the unchanged armor owner.
+        self.assertEqual(host["affixes"], [])
+        self.assertIn("literal_wiki_source", host)
+        host = wiki_literal_grants.restore(host, metadata)
         self.assertEqual(host["affixes"], [{"name": "Upgrade", "type": "Bool", "value": 1}])
         full = armor.restore(host, row, metadata)
         self.assertEqual([(g["name"], g["type"], str(g["value"])) for g in full], [
