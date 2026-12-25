@@ -12280,6 +12280,790 @@
           "value": 1
         }
       }
+    },
+    "Cormyrian Breastplate": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "url": "/page/Item:Cormyrian_Breastplate",
+      "revision": 744767,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Breastplate&oldid=744767",
+      "direct_fields": {
+        "raw": 1078,
+        "name": "Cormyrian Breastplate",
+        "prior": 692202,
+        "revision": 744767,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Breastplate&oldid=744767",
+        "canonical": "/page/Item:Cormyrian_Breastplate",
+        "printed_type": "Medium Armor",
+        "type": "Medium armor",
+        "feat": "Medium Armor Proficiency",
+        "material": "Dwarven Iron",
+        "weight": "35 lbs.",
+        "description": "This exquisite breastplate is one that any knight would be proud to own. The smithies of Cormyr are renowned for the quality of their work, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrian_Breastplate_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:25, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Medium armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692202
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692202
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Medium armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744767
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744767
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:6ced0ae2e7c84a32a743345def2687cdcb7199f98ae45226ccc569538c86398b"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "armor_ac.csv",
+        "identity_row": "Medium armor,/page/Item:Cormyrian_Breastplate,16,0,no"
+      }
+    },
+    "Cormyrian Breeches": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Cormyrian_Breeches",
+      "revision": 744768,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Breeches&oldid=744768",
+      "direct_fields": {
+        "raw": 1079,
+        "name": "Cormyrian Breeches",
+        "prior": 708527,
+        "revision": 744768,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Breeches&oldid=744768",
+        "canonical": "/page/Item:Cormyrian_Breeches",
+        "printed_type": "Clothing",
+        "type": "Cloth armor",
+        "feat": "None",
+        "material": "Cloth",
+        "weight": "None",
+        "description": "This outfit, dyed in the purple of Cormyr's knights, is reinforced with metal plates.",
+        "example": "/page/File:Cormyrean_Breeches_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:25, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 708527
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 708527
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744768
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744768
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:58f81050f67218dbd897294f90faf211253fd496719912b6adbd46bcd0e6a5ce"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "cloth_identity_rows.csv",
+        "identity_row": "/page/Item:Cormyrian_Breeches,16"
+      }
+    },
+    "Cormyrian Full Plate": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "url": "/page/Item:Cormyrian_Full_Plate",
+      "revision": 744771,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Full_Plate&oldid=744771",
+      "direct_fields": {
+        "raw": 1082,
+        "name": "Cormyrian Full Plate",
+        "prior": 692197,
+        "revision": 744771,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Full_Plate&oldid=744771",
+        "canonical": "/page/Item:Cormyrian_Full_Plate",
+        "printed_type": "Heavy Armor",
+        "type": "Heavy armor",
+        "feat": "Heavy Armor Proficiency",
+        "material": "Dwarven Iron",
+        "weight": "50 lbs.",
+        "description": "This exquisite platemail armor is a suit that any knight would be proud to own. The smithies of Cormyr are renowned for the quality of their work, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrian_Full_Plate_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:27, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Heavy armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692197
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692197
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Heavy armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744771
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744771
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:35b582e2db390df770535d88b6e29a8b18413e6b34f107056d322cd656466820"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "armor_ac.csv",
+        "identity_row": "Heavy armor,/page/Item:Cormyrian_Full_Plate,16,0,no"
+      }
+    },
+    "Cormyrian Leather Armor": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Cormyrian_Leather_Armor",
+      "revision": 744777,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Leather_Armor&oldid=744777",
+      "direct_fields": {
+        "raw": 1088,
+        "name": "Cormyrian Leather Armor",
+        "prior": 692206,
+        "revision": 744777,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Leather_Armor&oldid=744777",
+        "canonical": "/page/Item:Cormyrian_Leather_Armor",
+        "printed_type": "Light Armor",
+        "type": "Light armor",
+        "feat": "Light Armor Proficiency",
+        "material": "Spiritcraft Leather",
+        "weight": "15 lbs.",
+        "description": "This exquisite suit of leathers is a prime example of quality Cormyrian craftsmanship, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrean_Leathers_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:28, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692206
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692206
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744777
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744777
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:fc67415a34561ae8f4da89398b65db653cc0e8de8e8f8ca1884dfdf0a80bbbbf"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "armor_ac.csv",
+        "identity_row": "Light armor,/page/Item:Cormyrian_Leather_Armor,16,0,no"
+      }
+    },
+    "Cormyrian Light Plate": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "url": "/page/Item:Cormyrian_Light_Plate",
+      "revision": 744778,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Light_Plate&oldid=744778",
+      "direct_fields": {
+        "raw": 1089,
+        "name": "Cormyrian Light Plate",
+        "prior": 692198,
+        "revision": 744778,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Light_Plate&oldid=744778",
+        "canonical": "/page/Item:Cormyrian_Light_Plate",
+        "printed_type": "Heavy Armor",
+        "type": "Heavy armor",
+        "feat": "Heavy Armor Proficiency",
+        "material": "Dwarven Iron",
+        "weight": "40 lbs.",
+        "description": "This exquisite light plate is a suit that any knight would be proud to own. The smithies of Cormyr are renowned for the quality of their work, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrian_Light_Plate_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:28, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Heavy armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692198
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692198
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Heavy armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744778
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744778
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:b38c868152ea903ada8ee23d75b8a3d0847e025a9fd031685966171dbc3fcae6"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "armor_ac.csv",
+        "identity_row": "Heavy armor,/page/Item:Cormyrian_Light_Plate,16,0,no"
+      }
+    },
+    "Cormyrian Robes": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Cormyrian_Robes",
+      "revision": 744784,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Robes&oldid=744784",
+      "direct_fields": {
+        "raw": 1095,
+        "name": "Cormyrian Robes",
+        "prior": 692190,
+        "revision": 744784,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Robes&oldid=744784",
+        "canonical": "/page/Item:Cormyrian_Robes",
+        "printed_type": "Clothing",
+        "type": "Cloth armor",
+        "feat": "None",
+        "material": "Cloth",
+        "weight": "None",
+        "description": "This robe, dyed in the purple of Cormyr's knights, is reinforced with metal plates. It has been enchanted by the War Wizards with magics to aid in spellcasting.",
+        "example": "/page/File:Cormyrean_Robes_(example).png",
+        "identity_table": "cloth_armor_ac.csv",
+        "identity_row": "/page/Item:Cormyrian_Robes,16,0,,,absent",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:29, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692190
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692190
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Cloth armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744784
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744784
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:b7a11097602afe00e2eb2eb66aa1cd93b8bf98d4880249e50d122a68525a813e"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Cormyrian Scalemail": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "url": "/page/Item:Cormyrian_Scalemail",
+      "revision": 744785,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Scalemail&oldid=744785",
+      "direct_fields": {
+        "raw": 1096,
+        "name": "Cormyrian Scalemail",
+        "prior": 692201,
+        "revision": 744785,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Scalemail&oldid=744785",
+        "canonical": "/page/Item:Cormyrian_Scalemail",
+        "printed_type": "Medium Armor",
+        "type": "Medium armor",
+        "feat": "Medium Armor Proficiency",
+        "material": "Spiritforged Iron",
+        "weight": "30 lbs.",
+        "description": "This exquisite set of scalemail armor is a prime example of quality Cormyrian craftmanship, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrian_Scalemail_(example).png",
+        "identity_table": "armor_ac.csv",
+        "identity_row": "Medium armor,/page/Item:Cormyrian_Scalemail,16,0,no",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:29, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Medium armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692201
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692201
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Medium armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744785
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744785
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:31d5434f7cbde6af9a5e4fb686dda689e9350444e93540095f3a8a76e3cc2edd"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        }
+      }
+    },
+    "Cormyrian Docent": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Cormyrian_Docent",
+      "revision": 744770,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Docent&oldid=744770",
+      "direct_fields": {
+        "raw": 1081,
+        "name": "Cormyrian Docent",
+        "prior": 692194,
+        "revision": 744770,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Docent&oldid=744770",
+        "canonical": "/page/Item:Cormyrian_Docent",
+        "printed_type": "Docent",
+        "type": "Docents",
+        "feat": "None",
+        "material": "Dwarven Iron",
+        "weight": "None",
+        "description": "This exquisite light plate is a suit that any knight would be proud to own. The smithies of Cormyr are renowned for the quality of their work, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrian_Docent_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_required": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:27, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Docents",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692194
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692194
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Docents",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744770
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744770
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:0d8c0a1bcd2f0030659af5db2609264afa4a067fcc2ceebaa59a98ab0da6b4d1"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "docent_identity_rows.csv",
+        "identity_row": "/page/Item:Cormyrian_Docent,16"
+      }
     }
   }
 }

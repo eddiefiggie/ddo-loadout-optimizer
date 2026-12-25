@@ -10522,30 +10522,20 @@
         "affix_carrier_source": "numeric:8c6c97925b2c59ea8675f2867b925ccb43cb4b0f59f01522d98845b8c0c98a3e"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Breastplate",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6ced0ae2e7c84a32a743345def2687cdcb7199f98ae45226ccc569538c86398b"
+        "url_source": "wiki_receipt_path:6ced0ae2e7c84a32a743345def2687cdcb7199f98ae45226ccc569538c86398b",
+        "literal_wiki_source": "90ff388c2c9948856408d9627a3921d00123e30da863d585d7aed33b7ce1d1ed"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Breeches",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:58f81050f67218dbd897294f90faf211253fd496719912b6adbd46bcd0e6a5ce"
+        "url_source": "wiki_receipt_path:58f81050f67218dbd897294f90faf211253fd496719912b6adbd46bcd0e6a5ce",
+        "literal_wiki_source": "d411c523523045b5c7f1a707a0fd7792f1f05c822be3c504ec2c809bedb72634"
     },
     {
         "affixes": [
@@ -10561,30 +10551,20 @@
         "url_source": "wiki_receipt_path:7feb5dab2a451c4ae982d4ab066ace4f0aaf09159450edc8de0df2e5cf0792cf"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0d8c0a1bcd2f0030659af5db2609264afa4a067fcc2ceebaa59a98ab0da6b4d1"
+        "url_source": "wiki_receipt_path:0d8c0a1bcd2f0030659af5db2609264afa4a067fcc2ceebaa59a98ab0da6b4d1",
+        "literal_wiki_source": "dc9c7281130e528562a95b82d8fc3f0c5f994b4203245537f9ef74ea6b2fda96"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Full Plate",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:35b582e2db390df770535d88b6e29a8b18413e6b34f107056d322cd656466820"
+        "url_source": "wiki_receipt_path:35b582e2db390df770535d88b6e29a8b18413e6b34f107056d322cd656466820",
+        "literal_wiki_source": "9737b5c0d3aa7a2996e1fbc86730d0a3d2fc1529b8a915041e46620b7fbf279c"
     },
     {
         "affixes": [],
@@ -10627,30 +10607,20 @@
         "affix_carrier_source": "numeric:7ab895a5d81281556ff253ae696a7e8cc2666140692bd3d235bbd1bf91e282bc"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Leather Armor",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fc67415a34561ae8f4da89398b65db653cc0e8de8e8f8ca1884dfdf0a80bbbbf"
+        "url_source": "wiki_receipt_path:fc67415a34561ae8f4da89398b65db653cc0e8de8e8f8ca1884dfdf0a80bbbbf",
+        "literal_wiki_source": "3f5158046c01355b39c0493f4d591ffecfcbf1d812a11b1114d62c08f7867733"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Light Plate",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b38c868152ea903ada8ee23d75b8a3d0847e025a9fd031685966171dbc3fcae6"
+        "url_source": "wiki_receipt_path:b38c868152ea903ada8ee23d75b8a3d0847e025a9fd031685966171dbc3fcae6",
+        "literal_wiki_source": "76d6b5cda9a76a2ccb1b03b354bd583afb6dbe7b45063af4818d8ca6da654403"
     },
     {
         "affixes": [],
@@ -10693,30 +10663,20 @@
         "affix_carrier_source": "numeric:3f851a01e60a4337100cd1a850ce33be73f43f2659e75be8be9d7a00c4b5c987"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Robes",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b7a11097602afe00e2eb2eb66aa1cd93b8bf98d4880249e50d122a68525a813e"
+        "url_source": "wiki_receipt_path:b7a11097602afe00e2eb2eb66aa1cd93b8bf98d4880249e50d122a68525a813e",
+        "literal_wiki_source": "a67cf825302ce42a4ddac80df143a72cd049889be6dd27202f7f7f8e9b7b065b"
     },
     {
-        "affixes": [
-            {
-                "name": "See: Eveningstar Challenge Pack",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cormyrian Scalemail",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:31d5434f7cbde6af9a5e4fb686dda689e9350444e93540095f3a8a76e3cc2edd"
+        "url_source": "wiki_receipt_path:31d5434f7cbde6af9a5e4fb686dda689e9350444e93540095f3a8a76e3cc2edd",
+        "literal_wiki_source": "d01c45432ad271d4c3251474a2aaf9deeabd92b233274430a044575e83831e19"
     },
     {
         "affixes": [],

@@ -2135,6 +2135,32 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_cormyrian_challenge_marker":
+            # This is only the explicit acquisition/enchantment cross-reference.
+            # Random item enchantments and other available MLs are not fixed grants.
+            exact = {'Cormyrian Breastplate': (744767, 'Medium armor', '3119e1b860759864f6e04874cad9f4dbad59779798e03804d31d2202f0283b1c'), 'Cormyrian Breeches': (744768, 'Cloth armor', 'b2b002a5199b41dd386b531358a9d96a0c775a7a91f6b39ed25399387496d6ed'), 'Cormyrian Docent': (744770, 'Docents', '7fff838610a076715b1c661e932fafbdbae8402b8d333261d9891937268c29fa'), 'Cormyrian Full Plate': (744771, 'Heavy armor', '1221b9def04d442238485324cffdaf151c1271c089aa6b021efb6a731da7b8f8'), 'Cormyrian Leather Armor': (744777, 'Light armor', '764e0b9d02f11811e6c73094609d32f890ba6dafdd1db0db558661a45e2d7f05'), 'Cormyrian Light Plate': (744778, 'Heavy armor', '481a13c29fa2a920f76b44f018ce4c3f0dd1c27532471220103fc563c2187385'), 'Cormyrian Robes': (744784, 'Cloth armor', 'b776c727d87e6ab5046616ac2be96079352d3dabc7f49ce67eac71abd813e6c4'), 'Cormyrian Scalemail': (744785, 'Medium armor', 'eec695e5d40ec93c86460d7db7f0dce1a0dca7b83c951e3d44e9f61c5442b82c')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            label = "See: Eveningstar Challenge Pack"
+            if (expected is None or (r, proof["type"], o.get("source_evidence_sha")) != expected
+                    or (proof["ml"], proof["slot"], pos, raw) != (16, "Armor", 0, 0)
+                    or digest(fields) != expected[-1] or lines != [label] or fields["lines"] != lines
+                    or o["printed"] != label or observed.get("positions") != [[0,0]]
+                    or observed.get("source_revision_url") != fields["url"] or observed.get("tooltips") != {}
+                    or fields["printed_ml"] != "16" or fields["marker_link"] != "/page/Eveningstar_Challenge_Pack"
+                    or fields["notes"] != ["Minimum Levels available are 16, 20 and 24.", "Cormyrian / Cormyrean items spawn with random prefix in their name.", "The item description image shows one of many possible enchantment combinations."]
+                    or fields["old_grant"] != dict(name=label,type="Bool",value=1)
+                    or fields["identity_row"] not in (SHARD / fields["identity_table"]).read_text().splitlines()
+                    or meta != fields["metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact Cormyrian parent marker or random-item qualifiers")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_cove_hat_marker":
             # The explicit parent marker is not a claim that nested options are
             # automatically active or that the crafted item remains ML1.
