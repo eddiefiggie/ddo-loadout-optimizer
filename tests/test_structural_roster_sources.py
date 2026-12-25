@@ -10192,3 +10192,139 @@ def test_direct_exact_dagger24_and_alarphon_spell_selection():
             bad["occurrences"][-1][key]=wrong
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta[name],bad)
+
+
+def test_broccoli_bashers_exact_everbright_presence_and_not_second_activation():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[662]
+    meta = HM.load()["records"][item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    assert item["name"] == "Broccoli Bashers" and item["affixes"] == []
+    assert meta["revid"] == proof["revision"] == 742052
+    occurrence, = proof["occurrences"]
+    assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (4, 0, "Everbright")
+    assert "An everbright shield" in occurrence["tooltip"]
+    assert occurrence["printed_adjacent_tooltips"][-1] == "Blinding FlashBlinding FlashCaster level: 5Charges: 3 (3/day) — 3 Charges"
+    assert source.restore(item, meta)["affixes"] == [dict(name="Everbright", type="Bool", value=1)]
+    for key in ("tooltip", "printed_weapon_type", "printed_adjacent_tooltips", "current_passive_row", "current_carrier"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = "changed"
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_brussel_and_shadowblade_10_exact_named_markers_keep_qualifiers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, effect, qualifier in (
+        (682, "Brussel Sprout Beater", 742054, "Everbright", "An everbright shield"),
+        (6862, "Shadowblade (level 10)", 744183, "Nightmares", "below 500 Hit Points"),
+    ):
+        item, meta = raw[idx], HM.load()["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        occurrence, = proof["occurrences"]
+        assert item["name"] == name and item["affixes"] == []
+        assert meta["revid"] == proof["revision"] == rev
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (4, 0, effect)
+        assert qualifier in occurrence["tooltip"]
+        if idx == 6862:
+            assert "above 500 Hit Points" in occurrence["tooltip"]
+            assert "Expires in: 30 minutes" in occurrence["printed_binding"]
+        else:
+            assert occurrence["printed_adjacent_tooltips"][-1] == "Blinding FlashBlinding FlashCaster level: 5Charges: 3 (3/day) — 3 Charges"
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for key in ("tooltip", "printed_weapon_type", "printed_binding", "printed_adjacent_tooltips", "current_carrier"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_shadowblade_15_20_keep_exact_nonmonotonic_nightmare_thresholds():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, effect, limit in (
+        (6863, "Shadowblade (level 15)", 744184, "Greater Nightmares", "1,500"),
+        (6864, "Shadowblade (level 20)", 744185, "Improved Nightmares", "1,000"),
+    ):
+        item = raw[idx]
+        shard = HM.load()
+        meta = shard["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        occurrence, = proof["occurrences"]
+        assert item["name"] == name and item["affixes"] == []
+        assert meta["revid"] == proof["revision"] == shard["reviewed_empty_blade_locations"][name] == rev
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (4, 0, effect)
+        assert f"below {limit} Hit Points" in occurrence["tooltip"]
+        assert f"above {limit} Hit Points" in occurrence["tooltip"]
+        assert "significant Force damage" in occurrence["tooltip"]
+        assert occurrence["printed_location"] == "" and "Expires in: 30 minutes" in occurrence["printed_binding"]
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for key in ("tooltip", "printed_binding", "printed_upgrade", "printed_location", "current_carrier"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_shadowblade_25_30_keep_literal_nightmare_thresholds_and_terminal_variant():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for idx, name, rev, effect, limit, upgrade in (
+        (6865, "Shadowblade (level 25)", 744186, "Superior Nightmares", "2,500", "Spell Casting to Shadowblade (level 30)"),
+        (6866, "Shadowblade (level 30)", 744187, "Sovereign Nightmares", "5,000", ""),
+    ):
+        item = raw[idx]
+        shard = HM.load()
+        meta = shard["records"][name]
+        proof = source._rows(source.RECEIPTS)[name]
+        occurrence, = proof["occurrences"]
+        assert item["name"] == name and item["affixes"] == []
+        assert meta["revid"] == proof["revision"] == shard["reviewed_empty_blade_locations"][name] == rev
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (4, 0, effect)
+        assert f"below {limit} Hit Points" in occurrence["tooltip"]
+        assert f"above {limit} Hit Points" in occurrence["tooltip"]
+        assert "significant Force damage" in occurrence["tooltip"]
+        assert occurrence["printed_upgrade"] == upgrade and occurrence["printed_location"] == ""
+        assert source.restore(item, meta)["affixes"] == [dict(name=effect, type="Bool", value=1)]
+        for key in ("tooltip", "printed_upgrade", "printed_binding", "current_carrier"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = "changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_epic_slice_current_literal_membership_before_existing_pair_guard():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source, set_catalog as SC
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[2286]
+    meta = HM.load()["records"][item["name"]]
+    proof = source._rows(source.RECEIPTS)[item["name"]]
+    o, = proof["occurrences"]
+    marker = "Epic Slice 'n Dice Set"
+    assert item["name"] == "Epic Slice" and item["affixes"] == []
+    assert meta["revid"] == proof["revision"] == 671208
+    assert (o["position"], o["raw"], o["printed"]) == (5, 0, marker)
+    assert "both items" in o["tooltip"] and "+2 Quality bonus to Sneak Attack" in o["tooltip"]
+    assert "Epic The Devil's Handiwork" in o["printed_adjacent_tooltips"][5]
+    assert source.restore(item, meta)["affixes"] == [dict(name=marker, type="Bool", value=1)]
+    resolved, _ = HM.apply([item], HM.load(), HM.load_rulings())
+    resolved = resolved[0]
+    assert "Epic The Devil's Handiwork" in resolved["sets"]
+    corrected = SC.correct_slice_dice_membership(resolved)
+    assert corrected["sets"] == resolved["sets"] + [marker]
+    assert all(a["name"] != marker for a in corrected["affixes"])
+    for key in ("tooltip", "printed_adjacent_tooltips", "printed_conditional_reaper", "affix_carrier_source"):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = "changed"
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
