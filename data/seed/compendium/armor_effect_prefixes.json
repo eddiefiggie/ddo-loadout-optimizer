@@ -6720,7 +6720,7 @@
       "name": "Epic Midnight Greetings",
       "url": "/page/Item:Epic_Midnight_Greetings",
       "ml": 20,
-      "revision": 672501,
+      "revision": 742535,
       "slot": "Weapon",
       "type": "Kukris",
       "wiki_type": "Kukri",
@@ -6780,7 +6780,7 @@
       "name": "Legendary Midnight Greetings",
       "url": "/page/Item:Legendary_Midnight_Greetings",
       "ml": 30,
-      "revision": 672523,
+      "revision": 743659,
       "slot": "Weapon",
       "type": "Kukris",
       "wiki_type": "Kukri",
@@ -14050,7 +14050,7 @@
       "type": "Finger items",
       "wiki_type": "Jewelry/Ring",
       "revision": 731230,
-      "identity_revision": 634226,
+      "identity_revision": 731230,
       "prefix": [
         "Dismissal",
         "Balance +13",
@@ -15045,7 +15045,7 @@
         "Maiming": "Confirmed weapon critical deals extra untyped damage: ×2 1–6, ×3 2–12, ×4 3–18.",
         "Better Offhanded": "Only while in the off hand, this weapon gains +2[W]."
       },
-      "identity_revision": 671282
+      "identity_revision": 724198
     },
     "Sir Squilliam V, Esq.": {
       "name": "Sir Squilliam V, Esq.",

@@ -135,6 +135,8 @@ def reviewed_presence_choices():
         for ml, revision, label in choices:
             yield pool, f"{family} (level {ml})", ml, kind, slot, revision, label
     yield GENERAL, "Rahl's Might", 18, "Quarterstaffs", "Weapon", 678008, "Impact"
+    # Retain only the existing named presence; no weapon dice or proc is scored.
+    yield RANDOM, "Dream Edge", 18, "Kamas", "Weapon", 722354, "Vorpal"
 
 
 def apply_reviewed_presence_choices(catalog, items):

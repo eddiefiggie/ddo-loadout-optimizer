@@ -856,18 +856,6 @@
             "threshold": 2
         }
     ],
-    "Risk and Reward": [
-        {
-            "affixes": [
-                {
-                    "name": "While both items from this set are equipped, your melee attacks deal an additional +0.5[W] damage dice. Your attacks also gain a 5% Chance on Hit to Bluff your target for four seconds. (Bluffed enemies can be affected by Sneak Attacks even while targeting you.)",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Shintao Monk": [
         {
             "affixes": [

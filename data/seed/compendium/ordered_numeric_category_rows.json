@@ -2372,7 +2372,7 @@
       "type": "Rune Arms",
       "slot": "Offhand",
       "category_revision": 622595,
-      "item_revision": 716589,
+      "item_revision": 742853,
       "lines": [
         [
           "Maximum Charge Tier",
@@ -4531,7 +4531,7 @@
       "type": "Trinket items",
       "slot": "Trinket",
       "category_revision": 353097,
-      "item_revision": 630403,
+      "item_revision": 742569,
       "lines": [
         "Insightful Radiance +55",
         "Insightful Combustion +55",

@@ -1001,15 +1001,6 @@
                         "value": 1
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
             }
         ]
     },

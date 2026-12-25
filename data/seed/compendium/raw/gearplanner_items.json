@@ -9908,17 +9908,12 @@
         "affix_carrier_source": "numeric:9f87d511effeff4ef9719c56f5668c9fef44866828eb9bbb5ef5034746018141"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Penalty",
-                "value": "-1"
-            }
-        ],
+        "affixes": [],
         "name": "Club of the Holy Flame",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:287b205f78e474e04ed93de23cc330cf18c86b7f23db793234374404bc819308"
+        "url_source": "wiki_receipt_path:287b205f78e474e04ed93de23cc330cf18c86b7f23db793234374404bc819308",
+        "literal_wiki_source": "d8377097fd7c2e6970d949533fc4f9adc241971f8f1879b8be95974d38d14006"
     },
     {
         "affixes": [],
@@ -16737,19 +16732,14 @@
         "affix_carrier_source": "numeric:452ad9d25b568b41901242c6f0b5abba12acec020cd7249fc48232eb4e77db3d"
     },
     {
-        "affixes": [
-            {
-                "name": "Rock Shattering",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Earthshatter Warhammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:first:e503b0df5b5356a4333ce87b59b825ff9558f8288fe298ec74064de9baddf7e0"
+        "affix_carrier_source": "partial:item:first:5cac78d186c1830709d0f08b34a5467a816184428377915994954650b2adbb4a",
+        "literal_wiki_source": "ab3e133d2ac26b123c650bd091c986655d1c06344c4b22041699609bd159c164"
     },
     {
         "affixes": [],
@@ -20894,19 +20884,15 @@
         "upgrade_host_source": "fc6a7c39a20b4edfac5bf30e8f5e95bcf8826b757d42c25718935303d72f1fab"
     },
     {
-        "affixes": [
-            {
-                "name": "Finesse",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Midnight Greetings",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c41ac47762e60076a70627fd7e1b5b45c0c64eaa74b17b0494fb9f10cfbe1f3f",
-        "armor_effect_source": "ed80ef33cb93e0a4feeab2d9df3d96df23822db20cdb1381b08d7e30be6c31ee"
+        "affix_carrier_source": "partial:item:passive:be6e2913db130817426f8b9b79518ca95908cc0d04376857d2981f42cb027ed2",
+        "armor_effect_source": "41a4209c643b252b1e24e633885cf827678d1041646959d74cd3cec3777ec1be",
+        "literal_wiki_source": "3af1ae8e50d17954658494eaf289bcc127fedae0fcbe4ff95125c3634826ba4b"
     },
     {
         "affixes": [],
@@ -22084,18 +22070,13 @@
         "occurrence_source": "fb5b693457996b0e15d627a7e9f9bfc9bdbd77a56cf6dd368be74232ede178aa"
     },
     {
-        "affixes": [
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Shard of Vollun",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:8b52f4706e519e8198bab7ae15f1cd354dc970155310e72d35e4ed10ee32a9e9"
+        "affix_carrier_source": "partial:lines:b77cdb72fba9f4ec17d71edda668dd9f8cc9da1fac49be7a18bc9bee9d6ea2fd",
+        "literal_wiki_source": "03cb2ae03d3b1d5e1b7fd4f7a310dc5bdbf50009f3b0ae4840f704aa02c6dde5"
     },
     {
         "affixes": [],
@@ -25010,19 +24991,14 @@
         "occurrence_source": "67f0af8dd94ff95d62694e2eb7e50b26f6c1d08c37044c9a41bb13f2de4cfbaa"
     },
     {
-        "affixes": [
-            {
-                "name": "Unraveling Enchantments",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Filthy Kukri",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9328782c6b4a57ebd41709cf4beb4ed46ac8318ef511fb02aed0fff5646d1408",
-        "affix_carrier_source": "partial:item:passive:1437894aae527be56503c38a004ef7ef8f51688c00f1453d02c2efb68d01ecdd"
+        "affix_carrier_source": "partial:item:passive:1437894aae527be56503c38a004ef7ef8f51688c00f1453d02c2efb68d01ecdd",
+        "literal_wiki_source": "c36b48573b3d20f407fa6cd15674554df21fee8238f000ebaa93764bf457d890"
     },
     {
         "affixes": [],
@@ -25990,17 +25966,12 @@
         "affix_carrier_source": "numeric:246a99acdd760a2ded75bc2828354351bac4cd06070a4405f18731630dacc5c5"
     },
     {
-        "affixes": [
-            {
-                "name": "Inspiration of the Inferno",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flametouched Fiddle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f064722d0f931795c2fd9725ca2a93ff88205b0bee9132bdb49288710b40b3e0"
+        "url_source": "wiki_receipt_path:f064722d0f931795c2fd9725ca2a93ff88205b0bee9132bdb49288710b40b3e0",
+        "literal_wiki_source": "89e4c034f2e9511e07af55661da5d8f352dabb7fab9c5aa714f4678f2dd060c4"
     },
     {
         "affixes": [],
@@ -27884,19 +27855,14 @@
         "affix_carrier_source": "numeric:6bc464cb88879a8bd0ee2a78980fc45ae78ea6da3c3c5180083d4e4821e71f79"
     },
     {
-        "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Penalty",
-                "value": "-25"
-            }
-        ],
+        "affixes": [],
         "name": "Glass Cannon",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:69a59574b6ae3d4d7c19f0999315684b418d7a41a69d1e186bca0217c1b16b8e",
-        "affix_carrier_source": "partial:lines:ffc6070708ce73c50bf893bd5f960398b280d80503095941f7fbc4ecd725a806"
+        "affix_carrier_source": "partial:lines:23a68c0968c6a56de1463a538d54c5bac08004f50d34b9829ca4ae4efdee78df",
+        "literal_wiki_source": "ac6de6845b5a4b3c83b6e6d7e5be7df2db1e782e72e0c9085ee9dc68ba2d3f8a"
     },
     {
         "affixes": [],
@@ -28438,19 +28404,14 @@
         "affix_carrier_source": "numeric:c6c6262bf7b763d65e53ce43930ec2baaad92a59551065bd2c77960bbc5e906e"
     },
     {
-        "affixes": [
-            {
-                "name": "Stench",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gnashtooth Sickle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2645174987105b32135521d95732d3a502d1385176e95d870b21c4a29ca4f84a",
-        "affix_carrier_source": "partial:item:first:180d03afcf8d8e995e1330e7299ceb3e981382f21962308b4966c3843d53128f"
+        "affix_carrier_source": "partial:item:first:8c166539fabbd78072435406c7076ab7458b4cd387ccee35e4518f77de54656f",
+        "literal_wiki_source": "760a4ded4db7ed13fc186cfdd62f26a45b897dac5cecb870c9e384508fd4e0b8"
     },
     {
         "affixes": [],
@@ -33140,20 +33101,15 @@
         "literal_wiki_source": "87d0c3d6044c13fac42729475812b24ca8c791c152826621e5afc623bb7b85e7"
     },
     {
-        "affixes": [
-            {
-                "name": "Will Save",
-                "type": "Penalty",
-                "value": "-3"
-            }
-        ],
+        "affixes": [],
         "name": "Jinx's Vexation",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:The Necropolis, Part 3",
-        "affix_carrier_source": "partial:category:item:passive:86fe1a6a539834141b2cdce2dde8bcc4471ae43476a5a787d8e0c2b0f6f47cab"
+        "affix_carrier_source": "partial:category:item:passive:1b86e3e4df2ec12224a8b32700e28b313f566e087c7d81d83bf988fa885934f6",
+        "literal_wiki_source": "5c3f5044de54913b2fbc4793636c6c03e140d65fc6836bdaf97433842cee967b"
     },
     {
         "affixes": [],
@@ -46899,19 +46855,15 @@
         "affix_carrier_source": "numeric:9376ca2f043b7ec67b2ee8b222c92a4b50ac45f46e66c01eecf1ae9a15c4fd74"
     },
     {
-        "affixes": [
-            {
-                "name": "Finesse",
-                "value": "13"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Midnight Greetings",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:f5c04186ca00e10e6e842d0585cacdc91a8cc55f5f6fe7982467c6bb9c001ece",
-        "armor_effect_source": "7128fd7fb5b95139dd5a4b418eece6db6025837935784743fd46105aae81bf9b"
+        "affix_carrier_source": "partial:item:passive:ce08f0207efe666b598aaf450aba47f674d3333c29668da38446c8dd21462201",
+        "armor_effect_source": "c3800269bd4d5195d192cf27735e2f7f3efd2fbb56955770d5567f210f07a355",
+        "literal_wiki_source": "83a1a0df314f416c82fdc58a46447de4a97952eb1c93c5d1181b9f76fe27ffae"
     },
     {
         "affixes": [],
@@ -64232,19 +64184,14 @@
         "literal_wiki_source": "45daaa79d0bb19f1edb839192fa440ae672745f2819f0a95dfd87188f2eb80f6"
     },
     {
-        "affixes": [
-            {
-                "name": "Stability",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ring of Balance",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d1f6e2b10b760013eb2f65e6fb2f5116b9b50866e3a0e47cc79d46ce803a0872",
-        "armor_effect_source": "843fde925c1e4a5ab4e13b4a940a1d7be64fa8fb5bf3697f3ba22c3b64716325"
+        "armor_effect_source": "563b987e10bcc5517dfcf1636ec014d71f356ad9831a5fe11fdd5d4dd5442039",
+        "literal_wiki_source": "cbc952fcaf42e6f143bc1107f98f3cdd7b9cbe83249ef6b3e34f344cc3cbb51a"
     },
     {
         "affixes": [],
@@ -69898,20 +69845,15 @@
         "armor_effect_source": "fdc694ca54459e3be9c3b703d32d56246327bd9edaafb559c7e5861f50cd3b75"
     },
     {
-        "affixes": [
-            {
-                "name": "Better Offhanded",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Sinister Handaxe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0fc0b560a4fbb82eddbbcf343e91f33c761f898f844ebdf75c6b04405a7bdba9",
-        "armor_effect_source": "ac20687563c8dd01dac71967adcaa799cd6ec8f3e68f4467d9512a3dca510cf0"
+        "armor_effect_source": "0de89ad14a42b10b3f8cd5e8f3060a817ae9daaba319a27d1b8c185da7bca01b",
+        "literal_wiki_source": "90f1688a31144b0adbf09c1983b3a3b7f96552952d6209a45388cb19ce43ea96"
     },
     {
         "affixes": [],

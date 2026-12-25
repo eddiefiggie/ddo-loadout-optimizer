@@ -51,3 +51,11 @@ Nineteen single-draw choices retain their existing Boolean representation. Each 
 | Rahl's Might 678008 | Fourth of five, Impact | Doubled base threat range, nonstacking with Improved Critical, and fortification bypass on vorpal. The Suppressed Power upgrade separately replaces Impact with Maiming. |
 
 The three Fell Shiv menus retain five raw alternatives each. Dazing, Stumbling and Sundering VI combine a timed stacking target debuff with an untyped-in-text passive DC bonus. Deception VI combines +6 qualifying attack, +12 qualifying damage and a 5% Bluff proc. Draining VI supplies 12 temporary SP on vorpal. Their stored numerical rows do not establish those complete outcomes.
+
+## Dream Edge Vorpal
+
+[Dream Edge revision 722354](https://ddowiki.com/index.php?title=Item:Dream_Edge&oldid=722354) identifies the ML18 kama from The Mindsunder's disc-locked optional end chest and lists Vorpal inside Random effect, separate from the fixed properties and Suppressed Power. The tooltip describes a passive weapon-die effect and a conditional effect on a Vorpal Hit. Only the existing named presence at the same menu position is migrated; no damage or HP threshold is scored. The page describes some difficulty-dependent alternatives but does not establish a difficulty for Vorpal.
+
+On the same item revision, Absolute Law and True Law restrict the wielder to Lawful alignment, and Greater Good and Pure Good restrict the wielder to Good alignment. Their respective target qualifiers and 2d6/1d6 values belong to the tooltips; the raw roll entries only represent presence. Keep all four on fallback rather than certify a missing eligibility rule.
+
+Finesse is held because its tooltip also grants +2 Enhancement Dexterity, which the current presence-only choice does not represent. Deception and Ghostly print separate grants. Everbright's tooltip describes a shield, not a kama. Enhanced Ki's tooltip does not state a stacking type. These source gaps leave the corresponding fallback choices unchanged.

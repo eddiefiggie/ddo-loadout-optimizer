@@ -191,7 +191,7 @@ def generate_registries(items=None, crafting=None, sets=None):
             types.update(flag["affix"]["type"] for flag in entry["flagged"])
         names.update(flag["affix"]["name"] for flag in wiki_catalog["Vulkoor's Cunning"]["flagged"])
         # The conditional Mountainskin flag is part of the legacy name inventory.
-        for set_name in ("Mountainskin", "Henshin Mystic"):
+        for set_name in ("Mountainskin", "Henshin Mystic", "Risk and Reward"):
             names.update(effect["text"] for effect in definitions[set_name]["non_scoring_effects"])
         tier = definitions["Renegade Champion (Legendary)"]["piece_bonuses"]["3 Pieces"]
         for clause in tier.split("; "):

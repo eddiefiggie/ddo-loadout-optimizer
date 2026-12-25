@@ -5099,6 +5099,79 @@
         "revid": 629456
       },
       "level_category_row": "9954\tDevoted Goggles\titems\tcatalog\t.27 catalog identity"
+    },
+    "Epic Shard of Vollun": {
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Epic_Shard_of_Vollun",
+      "revision": 742569,
+      "lines": [
+        "Insightful Radiance +55",
+        "Insightful Combustion +55",
+        "Insightful Devotion +55",
+        "Wizardry +195",
+        "Hidden effect: Radiance Guard"
+      ],
+      "tooltips": {
+        "4": "Hidden effect: Radiance GuardRadiance Guard: This item is imbued with a brilliant, radiant power. When the wearer of this item is successfully attacked in melee, the attacker has a chance of being hit by 4d6 points of light damage and has a chance of being blinded."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Shard_of_Vollun&oldid=742569",
+      "rank_categories": [
+        "Radiance Guard items"
+      ],
+      "printed_ml": "20",
+      "printed_item_type": "Jewelry / Trinket",
+      "printed_location": "Epic version of Shard of Vollun",
+      "printed_binding": "Bound to Account on Acquire",
+      "printed_adjacent_tooltips": [
+        "Insightful Radiance +55Insightful Radiance +55: Passive: +55 Insight bonus to Light and Alignment Spell Power.",
+        "Insightful Combustion +55Insightful Combustion +55: Passive: +55 Insight bonus to Fire Spell Power.",
+        "Insightful Devotion +55Insightful Devotion +55: Passive: +55 Insight bonus to Positive (Healing) Spell Power.",
+        " Wizardry +195 Wizardry +195: +195 Enhancement bonus to spell points."
+      ],
+      "printed_slot": "Trinket",
+      "printed_sockets": [
+        "Yellow Augment Slot",
+        "Green Augment Slot"
+      ],
+      "printed_set": "The Epic Desert's Burning Sun"
+    },
+    "Flametouched Fiddle": {
+      "ml": 1,
+      "slot": "Quiver",
+      "type": "Quiver items",
+      "url": "/page/Item:Flametouched_Fiddle",
+      "revision": 742800,
+      "lines": [
+        "Inspiration of the Inferno"
+      ],
+      "tooltips": {
+        "0": "Inspiration of the InfernoInspiration of the Inferno: While this Fiddle is equipped, you will use it to perform your Bardic Music."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flametouched_Fiddle&oldid=742800",
+      "rank_categories": [
+        "Inspiration of the Inferno items"
+      ],
+      "printed_ml": "None",
+      "printed_item_type": "Quiver / Quiver",
+      "printed_location": "Advance to level 15",
+      "printed_binding": "Bound to Account on Acquire",
+      "printed_adjacent_tooltips": [],
+      "printed_note": "This fiddle is Bound to Account and has no race requirement (this has been confirmed by equipping the quiver on a heroic-level dwarf bard). On a non-scoundrel, it affects the way bard songs are played, however it does not play on every spell cast as it does on a Tiefling Scoundrel.\nThis animation is slightly faster than the standard lute.",
+      "ml_category": "No minimum level armor"
     }
   }
 }

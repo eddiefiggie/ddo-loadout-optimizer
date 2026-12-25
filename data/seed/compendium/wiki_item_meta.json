@@ -8882,7 +8882,7 @@
    "quests": [
     "None"
    ],
-   "revid": 640745
+   "revid": 742179
   },
   "Club of the Holy Flame (starter)": {
    "ml": 10,
@@ -15009,7 +15009,7 @@
    "quests": [
     "The Lord of Stone"
    ],
-   "revid": 629699
+   "revid": 742379
   },
   "Echo of Blackrazor": {
    "ml": 9,
@@ -18708,7 +18708,7 @@
    "quests": [
     "Epic Crafting"
    ],
-   "revid": 672501
+   "revid": 742535
   },
   "Epic Minos Legens": {
    "ml": 27,
@@ -19775,7 +19775,7 @@
    "ml": 20,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 630403,
+   "revid": 742569,
    "quests": []
   },
   "Epic Shatterbow": {
@@ -23287,7 +23287,7 @@
    "quests": [
     "Advance to level 15"
    ],
-   "revid": 678355
+   "revid": 742800
   },
   "Flameward": {
    "ml": 16,
@@ -24961,7 +24961,7 @@
    "quests": [
     "Treasure of Crystal Cove"
    ],
-   "revid": 716589
+   "revid": 742853
   },
   "Glass Cannon (legacy) (tier 1)": {
    "ml": 24,
@@ -25465,7 +25465,7 @@
    "quests": [
     "The Lost Seekers"
    ],
-   "revid": 672926
+   "revid": 742879
   },
   "Gnawed Ring": {
    "ml": 18,
@@ -29713,7 +29713,7 @@
    "quests": [
     "The Cursed Crypt"
    ],
-   "revid": 708385
+   "revid": 745047
   },
   "Jolly Roger Bomb": {
    "ml": 5,
@@ -41733,7 +41733,7 @@
    "quests": [
     "Legendary Crafting"
    ],
-   "revid": 672523
+   "revid": 743659
   },
   "Legendary Mighty Stormreach Guardian's Helm": {
    "ml": 29,
@@ -57182,7 +57182,7 @@
    "quests": [
     "Invasion Tokens"
    ],
-   "revid": 634226
+   "revid": 731230
   },
   "Ring of Baphomet": {
    "ml": 11,
@@ -62284,7 +62284,7 @@
    "quests": [
     "Ravens' Bane"
    ],
-   "revid": 671282
+   "revid": 724198
   },
   "Sinsoul": {
    "ml": 17,
