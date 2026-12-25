@@ -9256,23 +9256,13 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Invisibility (Protection",
-                "type": "Deflection",
-                "value": "2"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of Invisibility",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:180c69430fd08196a6d39982ad89e4912aae03cc92ba3df45b67f54a9aba9bf1"
+        "url_source": "wiki_socket_path:180c69430fd08196a6d39982ad89e4912aae03cc92ba3df45b67f54a9aba9bf1",
+        "literal_wiki_source": "f5cefdaaa463cfc31fd085e49d562bd2321a4783877c349ae0e52bd0b95a656a"
     },
     {
         "affixes": [],
@@ -9634,12 +9624,7 @@
         "affix_carrier_source": "numeric:5bc27635d0671283a2952a553ab40fc026f3de6d218bfc7fc29f1ce727fb00ca"
     },
     {
-        "affixes": [
-            {
-                "name": "Distant Incite",
-                "value": "23"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -9648,7 +9633,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9008694bd8af315851bd1024085202900a3ad1547a154760b9fa9b21185b23b3",
         "affix_carrier_source": "partial:lines:2b973de6b807ddd9c66bfbe146b7e189fd0600c619b7ee59c043a3fb8b6ac062",
-        "occurrence_source": "38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9"
+        "occurrence_source": "38cfd2b39e7f656c50ac80282d5daa609df8897c7684b1059cf59e265fd1edc9",
+        "literal_wiki_source": "0495cdd5fe0e5b4e99f2f067d07bbed67b51f4cab20732126b9322fa7684d804"
     },
     {
         "affixes": [],
@@ -30647,13 +30633,7 @@
         "affix_carrier_source": "numeric:14536afcb0230344390b2719b637cfaf2b3a98480bdf24e1d0fc9dae14ed25eb"
     },
     {
-        "affixes": [
-            {
-                "name": "Disrupting Weapons",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra"
         ],
@@ -30661,8 +30641,9 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ad70bea9b39a8ad5debf93660565dff5d21e0ede977d600add6675b68479c932",
-        "rune_arm_essence_source": "5b92c2914a91d1357adaa6d33d43e1c55e18907bfef3e67052510f1a6cd84cd0"
+        "url_source": "wiki_receipt_path:31b41ff4d9be484e11b8df639ea61cd22e72d63b4cfad4f8a431d8803807bc3e",
+        "rune_arm_essence_source": "5b92c2914a91d1357adaa6d33d43e1c55e18907bfef3e67052510f1a6cd84cd0",
+        "literal_wiki_source": "02ea4c56e440725d78b60f150b740be3b1fe40b60359e55e990fba8ccb594344"
     },
     {
         "affixes": [],
@@ -33554,18 +33535,14 @@
         "affix_carrier_source": "numeric:a9ad3f5f63cc2427ed1748edc39f30ecde5138c4c3dfef08b6683b260cb53fb8"
     },
     {
-        "affixes": [
-            {
-                "name": "Thorn Guard",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Knife Toed Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:07350e148427f5f26302de39949ca840afab21e30a1c8073d38800dcb3661a62"
+        "affix_carrier_source": "partial:item:passive:f487ca04234faf9b0287de7b6db712127387e293ee563b30afe58da8b59e92a0",
+        "literal_wiki_source": "87d0e7c06bf6ecad7ef12ac00a62f9d257703487372f06ea73723955109962d5"
     },
     {
         "affixes": [],
@@ -37980,12 +37957,7 @@
         "affix_carrier_source": "partial:item:passive:b5678dbcbb01f77eb0fac68480ee0fdde67168d88eebfb98075de87b0da6c016"
     },
     {
-        "affixes": [
-            {
-                "name": "Distant Incite",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cloak of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37994,7 +37966,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:40d2e3313a8caed8eb6fbd5ec6a391ba0ddc352a3bcbba95a6ac03dfcf8393d2",
         "affix_carrier_source": "partial:lines:77946d7d5014176d0ab91c2e6585ec8b2fafaf1fbaee3695bc2c0c3de34c2569",
-        "occurrence_source": "fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69"
+        "occurrence_source": "fcd4c39a1060c128846c740605d9a37cdafae1ad06922560a966417c5b3fef69",
+        "literal_wiki_source": "7d049286555f7244e4fb32497411e269c8719c0e521d5a62d89120ed0e6d1821"
     },
     {
         "affixes": [
@@ -45424,18 +45397,14 @@
         "affix_carrier_source": "numeric:08af8a51b868866d59f64f0104aea085b16989d1fc31a661564f9af89d22b4c1"
     },
     {
-        "affixes": [
-            {
-                "name": "Thorn Guard",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Knife Toed Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:3c32fdc544a22d9ceb9d509086bb84c00792aa5474372b671cf0dd32baff35b3"
+        "affix_carrier_source": "partial:item:passive:d815eab896a60ea431f4e4209ebdeae17d9ecffeb67e5e24819de743b5df649e",
+        "literal_wiki_source": "c46962bd49443e0e0410319a570ae54e8a5e7ee64df4c32edc05edd87ca97708"
     },
     {
         "affixes": [],
@@ -56876,17 +56845,12 @@
         "affix_carrier_source": "numeric:4da81a35c86b68f9ab0577ccaf08ade78225b87ef781af1b28a62eb6d6db6ac7"
     },
     {
-        "affixes": [
-            {
-                "name": "Minor Flaming",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Min's Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38"
+        "url_source": "wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38",
+        "literal_wiki_source": "625ed2e44ca1c0b37d3182ace8d6b02b673e65d77e3eabfb42cca9a877b1e68c"
     },
     {
         "affixes": [],
@@ -59874,13 +59838,7 @@
         "affix_carrier_source": "numeric:42275e6fd0fe125c210d4dc682a4f920047e6d4b5cd0c40e2f28916acc6ef7ad"
     },
     {
-        "affixes": [
-            {
-                "name": "Touched by Wild Magic",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Nova, the Wild Star",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -59889,7 +59847,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3701019485324269c1e8631463a4b6779ce9a15c4252bdba31152a8f5a54aaa0",
         "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8",
-        "armor_effect_source": "459a78365921750cafbba81c8c9348b909f919359d3d01c28c54471a4d27541f"
+        "armor_effect_source": "459a78365921750cafbba81c8c9348b909f919359d3d01c28c54471a4d27541f",
+        "literal_wiki_source": "125aa65980935c9febc0824d0758e5e720a8bd07e4e748c18b5fe9060e733dad"
     },
     {
         "affixes": [],
@@ -60895,19 +60854,15 @@
         "affix_carrier_source": "numeric:2b39e93a59013cc149989af162bbfec9a2e80475bc2cc9f24f5b7fc671e27313"
     },
     {
-        "affixes": [
-            {
-                "name": "Enchanting Death",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Pendant of Bottled Moonlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4b4c07aaf59bb75206eb4d85dd0711101f589716954b0917928ab9fc6e390239"
+        "affix_carrier_source": "partial:item:passive:d14c84e9be46db5599bf599d5e9516543b0c38d98d481dd90b1c01120e9b76f8",
+        "literal_wiki_source": "5aa58cb59cc87e99dec8072e00e45358b087e373623116b4d52fdfdeca37b535"
     },
     {
         "affixes": [],
@@ -62900,18 +62855,14 @@
         "armor_effect_source": "a6b49c26d4488cef17c451b605edeb788c5a692a179dd4d9c5e99cdc8014dde4"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Bashing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Purple Dragon Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:3ef75b2bd77dec46635852e2dcd6d38330397b96f76bf8b0f7f5faa56dac54f4"
+        "affix_carrier_source": "partial:category:item:passive:3ef75b2bd77dec46635852e2dcd6d38330397b96f76bf8b0f7f5faa56dac54f4",
+        "literal_wiki_source": "bcbce5078de76f924cf36f40da74e9fe7022fe1b1c1d9913a8d210cdde44d92e"
     },
     {
         "affixes": [],
@@ -63250,12 +63201,7 @@
         "armor_effect_source": "695b4661c2d417e1b2a039f61f1cb635672591a77b355ac08ae029f4f212ba73"
     },
     {
-        "affixes": [
-            {
-                "name": "Increases all threat generated by",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "One of the following"
         ],
@@ -63264,8 +63210,9 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:de4b23c979609c61f7c640a05a6bf6629c348b5d0161a80c003465844837f4d4",
-        "armor_effect_source": "5c171ed0335f2746cbd3ef0ee7d1cfe72389c1ee923c514eb0246bd28a039d0d"
+        "affix_carrier_source": "partial:category:item:passive:9984823516be55051eb907630e1e6b90a0450564d25e8e04a4e117c4cfaf63a5",
+        "armor_effect_source": "e79a0b90781ceb03ee1bc2065bf63016af300c0c71a92192e14d5671e0cc3c62",
+        "literal_wiki_source": "2d3cc0690aaa15b0ff3a665cc140216aa3675a20803bb7e099c1df3bbcc29f36"
     },
     {
         "affixes": [],
@@ -63861,20 +63808,15 @@
         "affix_carrier_source": "numeric:13b3fb903ff1602ba54465c321797cbfcc0b0e06dcdfbb921c4296894bce45af"
     },
     {
-        "affixes": [
-            {
-                "name": "Sovereign Vorpal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Repeating Light Crossbow of the Undying Age",
         "quest_source": "wiki",
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:34e1072875891fa130c379f3bf989ff56249465698f5dc8051b33a333ffe6d6e",
-        "affix_carrier_source": "partial:item:passive:e4d0f61a9baa1b1bbee8ee059a8f3c959b848b023854e18f57dac4a6e3d28db3"
+        "url_source": "wiki_receipt_path:37a18b1c66a21379633e45823fbab42801bb40f70b5aabfbd7efd19ceef59c46",
+        "affix_carrier_source": "partial:item:passive:89f5637bad43da9a621b1a198c071b6f9a2cecd580d6b34ac644eb344431a0bd",
+        "literal_wiki_source": "577f93301892b5aaa601cb6e5e3720328794cd06457807289a5538c644e3f372"
     },
     {
         "affixes": [],
@@ -75391,20 +75333,15 @@
         "affix_carrier_source": "numeric:de251e854f0d529d7817d3b30ec2c7e26602e008c29d6483e40c5d017f01a9d7"
     },
     {
-        "affixes": [
-            {
-                "name": "Hound's Bones",
-                "type": "Enhancement",
-                "value": "23"
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "The Fang of Xyzzy",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:fd74207913a438c721b1548a45859a7356f889fda26f2505e0abaa65fa52b76d"
+        "affix_carrier_source": "partial:lines:fd74207913a438c721b1548a45859a7356f889fda26f2505e0abaa65fa52b76d",
+        "literal_wiki_source": "7db3066fca94f77b44a60a177fd3293f46d1705ab0e9c5af3a0f740e480e2d44"
     },
     {
         "affixes": [],
@@ -75554,20 +75491,15 @@
         "affix_carrier_source": "numeric:345f9160a28d2756311a84515b8a168a9fc382bf8de1a29e731ebf5ea8ca9859"
     },
     {
-        "affixes": [
-            {
-                "name": "Devil's Bones",
-                "type": "Enhancement",
-                "value": "23"
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "The Heart of Suulomades",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:456dca24154653c0c67d35e52e5a727c6e38f2139d722f2e936e80ddc4e42de0"
+        "affix_carrier_source": "partial:lines:456dca24154653c0c67d35e52e5a727c6e38f2139d722f2e936e80ddc4e42de0",
+        "literal_wiki_source": "ddc10e7b8f49d0128b1bc273e6ff944cd3e3f3ade4a3be773900edb06fe1ba2b"
     },
     {
         "affixes": [],
@@ -78809,19 +78741,15 @@
         "armor_effect_source": "ae3c866049e89765b24fe3e292849ac93bf717562a948a5923755e9d3c9fc73d"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Bashing",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Ultimatum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:21652fc097db0ed1b83d72a9fcf917bd695dec7da0b2b87d83817d79ccaf5a4d"
+        "affix_carrier_source": "partial:category:item:passive:21652fc097db0ed1b83d72a9fcf917bd695dec7da0b2b87d83817d79ccaf5a4d",
+        "literal_wiki_source": "a55e43c5d514bb6be1bcebb500e960021d77aea9d3c6bffea41a1165ed08429d"
     },
     {
         "affixes": [],

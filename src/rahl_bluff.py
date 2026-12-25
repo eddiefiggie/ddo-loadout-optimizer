@@ -14,7 +14,7 @@ def restore(records, receipt):
     keys = ("name", "url", "ml", "slot", "type")
     if (tuple(host.get(k) for k in keys) != identity
             or tuple(receipt.get(k) for k in keys) != identity
-            or receipt.get("revision") != 678008
+            or receipt.get("revision") != 744072
             or receipt["prefix"][2:5] != ["Improved Destruction", "Deception", "One of the following"]
             or receipt["tooltips"].get("Deception") != "+3 Enhancement Bluff and a small chance of brief darkness on the target."):
         raise ValueError("Review Rahl's Might identity, position or Deception tooltip")
