@@ -9260,6 +9260,1824 @@
         "nested_upgrade_maximum_dexterity_bonus_increase": 4,
         "nested_tier2_enhancement": 3
       }
+    },
+    "Madness of the Demon Lords": {
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "url": "/page/Item:Madness_of_the_Demon_Lords",
+      "revision": 743834,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Wild Frenzy +50",
+        "Bleeding 3",
+        "Unbalancing",
+        "Unwieldy",
+        "Red Augment Slot"
+      ],
+      "tooltips": {
+        "1": "Wild Frenzy +50Wild Frenzy +50: This weapon has a tendency to drive those it strikes insane. On an attack roll of 20 which is confirmed as a critical hit the target will go wild and attack its own allies for 15 seconds if it fails a DC 50 Will save. Enemies driven wild in this way, however, have a chance of coming to their senses if damaged."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Madness_of_the_Demon_Lords&oldid=743834",
+      "direct_fields": {
+        "name": "Madness of the Demon Lords",
+        "raw": 5612,
+        "rev": 743834,
+        "prior_rev": 699487,
+        "ml": 11,
+        "url": "https://ddowiki.com/index.php?title=Item:Madness_of_the_Demon_Lords&oldid=743834",
+        "lines": [
+          "+5 Enhancement Bonus",
+          "Wild Frenzy +50",
+          "Bleeding 3",
+          "Unbalancing",
+          "Unwieldy",
+          "Red Augment Slot"
+        ],
+        "tooltip": "Wild Frenzy +50Wild Frenzy +50: This weapon has a tendency to drive those it strikes insane. On an attack roll of 20 which is confirmed as a critical hit the target will go wild and attack its own allies for 15 seconds if it fails a DC 50 Will save. Enemies driven wild in this way, however, have a chance of coming to their senses if damaged.",
+        "adjacent": [
+          "+5 Enhancement Bonus+5 Enhancement Bonus: +5 enhancement bonus to attack and damage rolls.",
+          "Bleeding 3Bleeding 3: This weapon is wickedly curved, with spines and hooks meant to cause damage to those with flesh. This weapon does 3d83 to 24 bleeding damage to those that are vulnerable to it.",
+          "UnbalancingUnbalancing: Anything that melee attacks a character with an Unbalancing item has a chance to be pulled off balance giving them a -2 penalty to their AC.",
+          "UnwieldyUnwieldy: This weapon is very large and makes you clumsier as you wield it, causing a -2 Dexterity penalty."
+        ],
+        "categories": [
+          "Minimum level 11 weapons",
+          "Binds to account",
+          "Binds on acquire",
+          "Steel items",
+          "Catalyst Crafting reward items",
+          "Wild Frenzy 50 items",
+          "Bleeding 3 items",
+          "Unbalancing items",
+          "Unwieldy items",
+          "Red augment slot items",
+          "Weapons",
+          "Great Swords",
+          "Slashing weapons",
+          "Two-handed weapons",
+          "Martial weapons",
+          "Great Swords (level 11)",
+          "Update 81 named items"
+        ],
+        "location": "Catalyst Crafting, Turn in Insanity, its Abyssal Catalyst and 50 Abyssal Gems at the Strange Catalyst Forge",
+        "damage": "1.80[1d10] + 5 Slash, Magic",
+        "critical": "19-20 / x2",
+        "weapon_type": "Great Sword / Slashing weapons",
+        "binding": "Bound to Account on Acquire",
+        "description": "This mighty blade has become an embodiment of the madness of the Demon Lords. Some of that madness seeps into you.",
+        "bonus_type": null,
+        "dc": 50,
+        "save": "Will",
+        "duration_seconds": 15,
+        "trigger": "attack roll of 20 which is confirmed as a critical hit",
+        "prior_metadata": {
+          "ml": 11,
+          "slot": "Weapon",
+          "type": "Great Swords",
+          "quests": [
+            "Catalyst Crafting"
+          ],
+          "revid": 699487
+        },
+        "current_metadata": {
+          "ml": 11,
+          "slot": "Weapon",
+          "type": "Great Swords",
+          "quests": [
+            "Catalyst Crafting"
+          ],
+          "revid": 743834
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              5
+            ],
+            [
+              "Unbalancing",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 699487
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              5
+            ],
+            [
+              "Unbalancing",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 743834
+        },
+        "prior_passive_receipt": {
+          "name": "Madness of the Demon Lords",
+          "url": "/page/Item:Madness_of_the_Demon_Lords",
+          "ml": 11,
+          "type": "Great Swords",
+          "slot": "Weapon",
+          "item_revision": 699487,
+          "category_revision": 671062,
+          "lines": [
+            "+5 Enhancement Bonus",
+            "Wild Frenzy 50",
+            "Bleeding 3",
+            "Unbalancing"
+          ],
+          "coordinates": [
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "passive_receipt": {
+          "name": "Madness of the Demon Lords",
+          "url": "/page/Item:Madness_of_the_Demon_Lords",
+          "ml": 11,
+          "type": "Great Swords",
+          "slot": "Weapon",
+          "item_revision": 743834,
+          "category_revision": 671062,
+          "lines": [
+            "+5 Enhancement Bonus",
+            "Wild Frenzy +50",
+            "Bleeding 3",
+            "Unbalancing"
+          ],
+          "coordinates": [
+            [
+              3,
+              1,
+              2
+            ]
+          ]
+        },
+        "csv_rows": {
+          "fixed_weapon_effect_labels.csv": {
+            "prior": "Unwieldy,671062,/page/Item:Madness_of_the_Demon_Lords,Unwieldy,Bool,11,Weapon,Great Swords,Madness of the Demon Lords,699487,3,1",
+            "current": "Unwieldy,671062,/page/Item:Madness_of_the_Demon_Lords,Unwieldy,Bool,11,Weapon,Great Swords,Madness of the Demon Lords,743834,3,1"
+          },
+          "category_first_enhancements.csv": {
+            "prior": "Madness of the Demon Lords,/page/Item:Madness_of_the_Demon_Lords,Great Swords,671062,699487,11,+5 Enhancement Bonus",
+            "current": "Madness of the Demon Lords,/page/Item:Madness_of_the_Demon_Lords,Great Swords,671062,743834,11,+5 Enhancement Bonus"
+          },
+          "ranked_bleeding.csv": {
+            "prior": "Bleeding,723746,/page/Item:Madness_of_the_Demon_Lords,3,11,Weapon,Great Swords,Madness of the Demon Lords,699487,2,1",
+            "current": "Bleeding,723746,/page/Item:Madness_of_the_Demon_Lords,3,11,Weapon,Great Swords,Madness of the Demon Lords,743834,2,1"
+          }
+        },
+        "old_grant": {
+          "name": "Wild Frenzy",
+          "value": "50"
+        },
+        "prior_carrier": "partial:category:item:passive:7f6663ad52542764fba308073c5f9622a2e7dd003abd95a9fc5501ff97976168",
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:category:item:passive:bd2bae3110b9d17daaa08c71aa0148562957a08810bf5f00f5b6c2fe0c3998dd"
+        }
+      }
+    },
+    "Legendary Book of Spirits": {
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Legendary_Book_of_Spirits",
+      "revision": 730987,
+      "lines": [
+        "Ghostly",
+        "Diversion +20%",
+        "True Seeing",
+        "Protection from Evil +6",
+        "Green Augment Slot",
+        "Mythic Trinket Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Protection from Evil +6Protection from Evil +6: You have a +6 Deflection bonus to AC, and a +6 Resistance bonus to Saves vs Evil Monsters."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Book_of_Spirits&oldid=730987",
+      "direct_fields": {
+        "raw": 3654,
+        "name": "Legendary Book of Spirits",
+        "revision": 730987,
+        "prior_revision": 631852,
+        "ml": 29,
+        "slot": "Trinket",
+        "type": "Trinket items",
+        "item_type": "Jewelry / Trinket",
+        "printed_slot": "Trinket",
+        "url": "https://ddowiki.com/index.php?title=Item:Legendary_Book_of_Spirits&oldid=730987",
+        "lines": [
+          "Ghostly",
+          "Diversion +20%",
+          "True Seeing",
+          "Protection from Evil +6",
+          "Green Augment Slot",
+          "Mythic Trinket Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Protection from Evil +6Protection from Evil +6: You have a +6 Deflection bonus to AC, and a +6 Resistance bonus to Saves vs Evil Monsters.",
+        "adjacent": [
+          " Ghostly Ghostly: Equipping this item causes you to become partially incorporeal. Your melee attacks do not roll a miss chance for Incorporeal targets. Enemy attacks have a 10% chance to miss you due to incorporeality. You receive a +5 enhancement bonus to your Hide and Move Silently skills.",
+          "  Diversion +20%  Diversion +20%: +20% Enhancement bonus to decreased threat generated from melee damage.",
+          "True SeeingTrue Seeing: Passive: You gain the benefit of the spell True Seeing.",
+          "Mythic Trinket Boost +1 or +3Mythic Trinket Boost +1 or +3: +1 or +3 Mythic bonus to Melee, Ranged, and Universal Spell Power.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Paper items",
+          "Housekeeping loot",
+          "Ghostly items",
+          "Diversion +20 items",
+          "True Seeing items",
+          "Protection from Evil +6 items",
+          "Green augment slot items",
+          "Mythic Trinket Boost items",
+          "Generic Reaper Bonus items",
+          "Trinket items",
+          "Update 46 named items"
+        ],
+        "location": "Housekeeping, End chest and bonus chest for freeing all initiates",
+        "binding": "Bound to Account on Acquire",
+        "description": "This worn tome is entitled \"The After,\" and the author's name has been worn off.",
+        "explicit_deflection_ac": 6,
+        "explicit_resistance_saves": 6,
+        "scope_text": "Saves vs Evil Monsters",
+        "old_grant": {
+          "name": "Protection from Evil",
+          "type": "Deflection",
+          "value": "6"
+        },
+        "prior_metadata": {
+          "ml": 29,
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "quests": [
+            "Housekeeping"
+          ],
+          "revid": 631852
+        },
+        "current_metadata": {
+          "ml": 29,
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "quests": [
+            "Housekeeping"
+          ],
+          "revid": 730987
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Ghostly",
+              "Bool",
+              1
+            ],
+            [
+              "Diversion",
+              "Enhancement",
+              20
+            ]
+          ],
+          "revid": 631852
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Ghostly",
+              "Bool",
+              1
+            ],
+            [
+              "Diversion",
+              "Enhancement",
+              20
+            ]
+          ],
+          "revid": 730987
+        },
+        "receipt_file": "armor_effect_prefixes.json",
+        "prior_adjacent_receipt": {
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "ml": 29,
+          "name": "Legendary Book of Spirits",
+          "url": "/page/Item:Legendary_Book_of_Spirits",
+          "revision": 730987,
+          "wiki_type": "Jewelry/Trinket",
+          "race_required": "None",
+          "prefix": [
+            "Ghostly",
+            "Diversion +20%",
+            "True Seeing",
+            "Protection from Evil +6"
+          ],
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "tooltips": {
+            "Ghostly": "While equipped, melee attacks bypass the incorporeal miss roll, enemy attacks have a 10% incorporeal miss chance, and Hide and Move Silently gain +5 Enhancement.",
+            "Diversion +20%": "20% Enhancement reduction to threat generated by melee damage.",
+            "True Seeing": "Passive benefit of the True Seeing spell.",
+            "Protection from Evil +6": "Against Evil Monsters, +6 Deflection AC and +6 Resistance saves."
+          },
+          "identity_revision": 631852
+        },
+        "adjacent_receipt": {
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "ml": 29,
+          "name": "Legendary Book of Spirits",
+          "url": "/page/Item:Legendary_Book_of_Spirits",
+          "revision": 730987,
+          "wiki_type": "Jewelry/Trinket",
+          "race_required": "None",
+          "prefix": [
+            "Ghostly",
+            "Diversion +20%",
+            "True Seeing",
+            "Protection from Evil +6"
+          ],
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "tooltips": {
+            "Ghostly": "While equipped, melee attacks bypass the incorporeal miss roll, enemy attacks have a 10% incorporeal miss chance, and Hide and Move Silently gain +5 Enhancement.",
+            "Diversion +20%": "20% Enhancement reduction to threat generated by melee damage.",
+            "True Seeing": "Passive benefit of the True Seeing spell.",
+            "Protection from Evil +6": "Against Evil Monsters, +6 Deflection AC and +6 Resistance saves."
+          },
+          "identity_revision": 730987
+        },
+        "prior_armor_source": "431c4fc6bc51b5924fcd20713d86804b2ed57f51efb4cdbc00498e78932ad26c",
+        "csv_rows": {
+          "fixed_sensory_defense.csv": {
+            "prior": "True Seeing,353099,/page/Item:Legendary_Book_of_Spirits,1,Bool,29,Trinket,Trinket items,Legendary Book of Spirits,631852,2,1",
+            "current": "True Seeing,353099,/page/Item:Legendary_Book_of_Spirits,1,Bool,29,Trinket,Trinket items,Legendary Book of Spirits,730987,2,1"
+          }
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "armor_effect_source": "23671306a04a7f22fc2006c385db23b1ffa6aef1eed9bda4c9bbb38e23d0629b"
+        }
+      }
+    },
+    "Sworn Silver Helm": {
+      "ml": 21,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Sworn_Silver_Helm",
+      "revision": 635172,
+      "lines": [
+        "Insightful Accuracy +7",
+        "Insightful Deadly +3",
+        "Sheltering +25",
+        "Protection from Evil +4",
+        "Yellow Augment Slot",
+        "Mythic Head Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Protection from Evil +4Protection from Evil +4: You have a +4 Deflection bonus to AC, and a +4 Resistance bonus to Saves vs Evil Monsters."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Sworn_Silver_Helm&oldid=635172",
+      "direct_fields": {
+        "raw": 7461,
+        "name": "Sworn Silver Helm",
+        "revision": 635172,
+        "prior_revision": 635172,
+        "ml": 21,
+        "slot": "Helm",
+        "type": "Head items",
+        "item_type": "Clothing / Helm",
+        "printed_slot": "Head",
+        "url": "https://ddowiki.com/index.php?title=Item:Sworn_Silver_Helm&oldid=635172",
+        "lines": [
+          "Insightful Accuracy +7",
+          "Insightful Deadly +3",
+          "Sheltering +25",
+          "Protection from Evil +4",
+          "Yellow Augment Slot",
+          "Mythic Head Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Protection from Evil +4Protection from Evil +4: You have a +4 Deflection bonus to AC, and a +4 Resistance bonus to Saves vs Evil Monsters.",
+        "adjacent": [
+          "Insightful Accuracy +7Insightful Accuracy +7: Passive: +7 Insight bonus to attack rolls",
+          "Insightful Deadly +3Insightful Deadly +3: +3 Insight bonus to weapon damage.",
+          " Sheltering +25 Sheltering +25: +25 Enhancement bonus to Physical and Magical Resistance Ratings",
+          "Mythic Head Boost +1 or +3Mythic Head Boost +1 or +3: +1 or +3 Mythic bonus to Physical and Magical Resistance Ratings.(This is a rare enchantment that does not show up on all drops of this item.)"
+        ],
+        "categories": [
+          "Minimum level 21 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Silver items",
+          "Obstructing the Orcs loot",
+          "Insightful Accuracy +7 items",
+          "Insightful Deadly +3 items",
+          "Sheltering +25 items",
+          "Protection from Evil +4 items",
+          "Yellow augment slot items",
+          "Mythic Head Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Head items",
+          "Update 44 named items"
+        ],
+        "location": "Obstructing the Orcs, end chest",
+        "binding": "Bound to Account on Acquire",
+        "description": "Exquisite and enchanted, this holy helm will help those with Paladin levels channel their energies into their foes.",
+        "explicit_deflection_ac": 4,
+        "explicit_resistance_saves": 4,
+        "scope_text": "Saves vs Evil Monsters",
+        "old_grant": {
+          "name": "Protection from Evil",
+          "type": "Deflection",
+          "value": "4"
+        },
+        "prior_metadata": {
+          "ml": 21,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Obstructing the Orcs"
+          ],
+          "revid": 635172
+        },
+        "current_metadata": {
+          "ml": 21,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Obstructing the Orcs"
+          ],
+          "revid": 635172
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Accuracy",
+              "Insight",
+              7
+            ],
+            [
+              "Deadly",
+              "Insight",
+              3
+            ],
+            [
+              "Sheltering",
+              "Enhancement",
+              25
+            ]
+          ],
+          "revid": 635172
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Accuracy",
+              "Insight",
+              7
+            ],
+            [
+              "Deadly",
+              "Insight",
+              3
+            ],
+            [
+              "Sheltering",
+              "Enhancement",
+              25
+            ]
+          ],
+          "revid": 635172
+        },
+        "receipt_file": "ordered_numeric_category_rows.json",
+        "adjacent_receipt": {
+          "name": "Sworn Silver Helm",
+          "url": "/page/Item:Sworn_Silver_Helm",
+          "ml": 21,
+          "printed_ml": "21",
+          "type": "Head items",
+          "slot": "Helm",
+          "category_revision": 206374,
+          "item_revision": 635172,
+          "lines": [
+            "Insightful Accuracy +7",
+            "Insightful Deadly +3",
+            "Sheltering +25",
+            "Protection from Evil +4"
+          ],
+          "positions": [
+            0,
+            1,
+            2
+          ]
+        },
+        "csv_rows": {},
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_socket_path:8f9496081795e166b70455d0bf304da82321d1dae0ca09883f06e3534824d6c9",
+          "affix_carrier_source": "partial:lines:e1343d864836f96fec315e52945b3ec3c4d7ae786eaeb1cc8b77f0e416978901"
+        }
+      }
+    },
+    "Morion of the Undying": {
+      "ml": 29,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Morion_of_the_Undying",
+      "revision": 691048,
+      "lines": [
+        "Wisdom +14",
+        "Exceptional Healing Amplification +15",
+        "Quality Devotion +38",
+        "Deific Focus III",
+        "Yellow Augment Slot",
+        "Green Augment Slot",
+        "Blue Augment Slot",
+        "Mythic Head Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Deific Focus IIIDeific Focus III: On Spell Cast: +1 Sacred bonus to DC of that school for five seconds. Stacks up to III times. Casting a spell from another school clears all stacks of this effect."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Morion_of_the_Undying&oldid=691048",
+      "direct_fields": {
+        "raw": 5820,
+        "name": "Morion of the Undying",
+        "revision": 691048,
+        "ml": 29,
+        "slot": "Helm",
+        "type": "Head items",
+        "url": "https://ddowiki.com/index.php?title=Item:Morion_of_the_Undying&oldid=691048",
+        "position": 3,
+        "raw_position": 0,
+        "rank": 3,
+        "lines": [
+          "Wisdom +14",
+          "Exceptional Healing Amplification +15",
+          "Quality Devotion +38",
+          "Deific Focus III",
+          "Yellow Augment Slot",
+          "Green Augment Slot",
+          "Blue Augment Slot",
+          "Mythic Head Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Deific Focus IIIDeific Focus III: On Spell Cast: +1 Sacred bonus to DC of that school for five seconds. Stacks up to III times. Casting a spell from another school clears all stacks of this effect.",
+        "adjacent": [
+          " Wisdom +14 Wisdom +14: This item makes the wearer more in tune with her surroundings, granting a +14 Enhancement bonus to Wisdom.",
+          "Exceptional Healing Amplification +15Healing Amplification: This effect amplifies all incoming positive energy healing by +15 (Exceptional bonus). Includes spells, potions, and other effects.",
+          "Quality Devotion +38Quality Devotion +38: Passive: +38 Quality bonus to Positive (Healing) Spell Power."
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Gold items",
+          "Peril of the Planar Eyes loot",
+          "Wisdom +14 items",
+          "Exceptional Healing Amplification +15 items",
+          "Quality Devotion 38 items",
+          "Deific Focus +3 items",
+          "Yellow augment slot items",
+          "Green augment slot items",
+          "Blue augment slot items",
+          "Mythic Head Boost items",
+          "Generic Reaper Bonus items",
+          "3 Slot Minor Artifacts",
+          "Head items",
+          "Update 49 named items"
+        ],
+        "binding": "Bound to Character on Acquire",
+        "location": "Peril of the Planar Eyes, any end chest",
+        "printed_slot": "Head",
+        "item_type": "Clothing / Helmet",
+        "description": "This golden helmet brings hope and peace to those you protect.",
+        "tips": "This Minor Artifact has a maximum of 3 filigree slots.",
+        "stated_bonus_type": "Sacred",
+        "dc_per_stack": 1,
+        "duration_seconds": 5,
+        "school_scope": "DC of that school",
+        "trigger": "On Spell Cast",
+        "clears": "Casting a spell from another school clears all stacks of this effect.",
+        "old_grant": {
+          "name": "Deific Focus",
+          "type": "Sacred",
+          "value": "3"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Wisdom",
+              "Enhancement",
+              14
+            ],
+            [
+              "Healing Amplification",
+              "Exceptional",
+              15
+            ],
+            [
+              "Positive Spell Power",
+              "Quality",
+              38
+            ]
+          ],
+          "revid": 691048
+        },
+        "metadata": {
+          "ml": 29,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "Peril of the Planar Eyes"
+          ],
+          "revid": 691048
+        },
+        "receipt_file": "ordered_numeric_category_rows.json",
+        "adjacent_receipt": {
+          "name": "Morion of the Undying",
+          "url": "/page/Item:Morion_of_the_Undying",
+          "ml": 29,
+          "printed_ml": "29",
+          "type": "Head items",
+          "slot": "Helm",
+          "category_revision": 206374,
+          "item_revision": 691048,
+          "lines": [
+            "Wisdom +14",
+            "Exceptional Healing Amplification +15",
+            "Quality Devotion +38",
+            "Deific Focus III"
+          ],
+          "positions": [
+            0,
+            1,
+            2
+          ]
+        },
+        "prior_literal_receipt": null,
+        "owner_tokens": {
+          "artifact_source": "wiki",
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:2a1285b7e31bee7e78d06944e08a8bf15453c1e29edfc1a846b9da4674c53ec4",
+          "affix_carrier_source": "partial:lines:6d64ec838110cd32842a01515c1b39681214ecfc46ec23155fd54c1b162293ef"
+        }
+      }
+    },
+    "Epic Deific Diadem": {
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Epic_Deific_Diadem",
+      "revision": 690645,
+      "lines": [
+        "Lesser Heighten — 5 Charges",
+        "Deific Focus II",
+        "Intelligence +13",
+        "Wisdom +13",
+        "Charisma +13",
+        "Upgradeable - Primary Augment (Yellow Augment Slot or Blue Augment Slot)",
+        "Upgradeable - Secondary Augment (Green Augment Slot)",
+        "Mythic Head Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Deific Focus IIDeific Focus II: On Spell Cast: +1 Sacred bonus to DC of that school for five seconds. Stacks up to II times. Casting a spell from another school clears all stacks of this effect."
+      },
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Deific_Diadem&oldid=690645",
+      "direct_fields": {
+        "raw": 1940,
+        "name": "Epic Deific Diadem",
+        "revision": 690645,
+        "ml": 26,
+        "slot": "Helm",
+        "type": "Head items",
+        "url": "https://ddowiki.com/index.php?title=Item:Epic_Deific_Diadem&oldid=690645",
+        "position": 1,
+        "raw_position": 1,
+        "rank": 2,
+        "lines": [
+          "Lesser Heighten — 5 Charges",
+          "Deific Focus II",
+          "Intelligence +13",
+          "Wisdom +13",
+          "Charisma +13",
+          "Upgradeable - Primary Augment (Yellow Augment Slot or Blue Augment Slot)",
+          "Upgradeable - Secondary Augment (Green Augment Slot)",
+          "Mythic Head Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Deific Focus IIDeific Focus II: On Spell Cast: +1 Sacred bonus to DC of that school for five seconds. Stacks up to II times. Casting a spell from another school clears all stacks of this effect.",
+        "adjacent": [
+          "Lesser HeightenLesser HeightenCaster level: 12Charges: 5 (5/day) — 5 Charges",
+          " Intelligence +13 Intelligence +13: This item focuses the power of the wearer's mind, granting a +13 Enhancement bonus to Intelligence.",
+          " Wisdom +13 Wisdom +13: This item makes the wearer more in tune with her surroundings, granting a +13 Enhancement bonus to Wisdom.",
+          " Charisma +13 Charisma +13: This item makes the wearer have more flair, granting a +13 Enhancement bonus to Charisma."
+        ],
+        "categories": [
+          "Minimum level 26 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Exclusive",
+          "Steel items",
+          "The Mark of Death loot",
+          "Lesser Heighten clicky items",
+          "Deific Focus +2 items",
+          "Intelligence +13 items",
+          "Wisdom +13 items",
+          "Charisma +13 items",
+          "Yellow augment slot items",
+          "Blue augment slot items",
+          "Upgradeable augment items",
+          "Green augment slot items",
+          "Mythic Head Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Helmet Enchantment items",
+          "Head items",
+          "Update 23 named items"
+        ],
+        "binding": "Bound to Character on Acquire, Exclusive",
+        "location": "The Mark of Death, warded chest",
+        "printed_slot": "Head",
+        "item_type": "Clothing / Helm",
+        "description": "The crown the abbot had made to signify his ascension and godhood, now a reminder of his ultimate failure.",
+        "stated_bonus_type": "Sacred",
+        "dc_per_stack": 1,
+        "duration_seconds": 5,
+        "school_scope": "DC of that school",
+        "trigger": "On Spell Cast",
+        "clears": "Casting a spell from another school clears all stacks of this effect.",
+        "old_grant": {
+          "name": "Deific Focus",
+          "type": "Sacred",
+          "value": "2"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Intelligence",
+              "Enhancement",
+              13
+            ],
+            [
+              "Wisdom",
+              "Enhancement",
+              13
+            ],
+            [
+              "Charisma",
+              "Enhancement",
+              13
+            ]
+          ],
+          "revid": 690645
+        },
+        "metadata": {
+          "ml": 26,
+          "slot": "Helm",
+          "type": "Head items",
+          "quests": [
+            "The Mark of Death"
+          ],
+          "revid": 690645
+        },
+        "receipt_file": "activated_prefix_rows.json",
+        "adjacent_receipt": {
+          "name": "Epic Deific Diadem",
+          "url": "/page/Item:Epic_Deific_Diadem",
+          "ml": 26,
+          "slot": "Helm",
+          "type": "Head items",
+          "item_revision": 690645,
+          "category_revision": 206374,
+          "activation": "Lesser Heighten — 5 Charges",
+          "lines": [
+            "Lesser Heighten — 5 Charges",
+            "Deific Focus II",
+            "Intelligence +13",
+            "Wisdom +13",
+            "Charisma +13"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              2
+            ],
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              4,
+              2,
+              4
+            ]
+          ]
+        },
+        "prior_literal_receipt": {
+          "ml": 26,
+          "slot": "Helm",
+          "type": "Head items",
+          "url": "/page/Item:Epic_Deific_Diadem",
+          "revision": 690645,
+          "residual": "442f400dec52ad6d141abc483820c329e1198a4b44c05f6e29b842f4963247ca",
+          "occurrences": [
+            {
+              "table": "activated_prefix_rows",
+              "position": 0,
+              "raw": 0,
+              "kind": "lesser_heighten_clicky",
+              "printed": "Lesser Heighten — 5 Charges",
+              "clicky_receipt": {
+                "category": "/page/Category:Lesser_Heighten_clicky_items",
+                "charges": 5,
+                "uses_per_day": 5,
+                "caster_level": 12,
+                "tooltip_exact_dom_text": "Lesser HeightenLesser HeightenCaster level: 12Charges: 5 (5/day)"
+              }
+            }
+          ]
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b",
+          "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799",
+          "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+          "affix_carrier_source": "partial:item:activated:8d4975524bf8565a66329fef31c5c0019f3c368e8983c7a87537ade94f87377d"
+        }
+      }
+    },
+    "Ancient Gemstone": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Ancient_Gemstone",
+      "revision": 628258,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Resistance +6",
+        "Constitution +7",
+        "Good Luck +2",
+        "Upgrades:\n5 Commendation: Clerics of Amaunator adds Amaunator's Blessing\n5 Commendation: Druids of the King's Forest adds Woodsman's Guile\n5 Commendation: Purple Dragon Knights adds Knight's Loyalty\n5 Commendation: Villagers of Eveningstar adds Way of the Sun Soul\n5 Commendation: War Wizards adds Battle Arcanist",
+        "Mythic Armor Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "4": "Upgrades:\n5 Commendation: Clerics of Amaunator adds Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.\n5 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.\n5 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.\n5 Commendation: Villagers of Eveningstar adds Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any.\n5 Commendation: War Wizards adds Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ancient_Gemstone&oldid=628258",
+      "direct_fields": {
+        "raw": 149,
+        "name": "Ancient Gemstone",
+        "revision": 628258,
+        "ml": 20,
+        "slot": "Armor",
+        "type": "Docents",
+        "position": 4,
+        "url": "https://ddowiki.com/index.php?title=Item:Ancient_Gemstone&oldid=628258",
+        "lines": [
+          "+6 Enhancement Bonus",
+          "Resistance +6",
+          "Constitution +7",
+          "Good Luck +2",
+          "Upgrades:\n5 Commendation: Clerics of Amaunator adds Amaunator's Blessing\n5 Commendation: Druids of the King's Forest adds Woodsman's Guile\n5 Commendation: Purple Dragon Knights adds Knight's Loyalty\n5 Commendation: Villagers of Eveningstar adds Way of the Sun Soul\n5 Commendation: War Wizards adds Battle Arcanist",
+          "Mythic Armor Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Upgrades:\n5 Commendation: Clerics of Amaunator adds Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.\n5 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.\n5 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.\n5 Commendation: Villagers of Eveningstar adds Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any.\n5 Commendation: War Wizards adds Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.",
+        "adjacent": [
+          "+6 Enhancement Bonus+6 Enhancement Bonus: +6 enhancement bonus to Armor Class.",
+          " Resistance +6 Resistance +6: Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.",
+          " Constitution +7 Constitution +7: This item gives the wearer improved health, granting a +7 Enhancement bonus to Constitution.",
+          "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks."
+        ],
+        "upgradeable": "Eveningstar Commendations Traders",
+        "armor_type": "Docent",
+        "race_required": "Warforged",
+        "armor_bonus": "Adamantine Body:\t+20\nMithral Body:\t+9\nComposite Plating:\t+3",
+        "binding": "Bound to Character on Equip or Bound to Character on Acquire",
+        "location": "The Lost Thread, end chest ; Menace of the Underdark: The Darkening, quest chain end reward",
+        "description": "This metal and gem-studded sphere was found in the ruined Temple of Mystra. It may have been used as a power source for some sort of magical device or construct.",
+        "note": "This item, like the others from this chain, can be acquired as an end reward for the chain as Bound to Character on Acquire.",
+        "explicit_costs": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "old_grant": {
+          "name": "Upgrades",
+          "type": "Bool",
+          "value": 1
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              6
+            ],
+            [
+              "Resistance",
+              "Resistance",
+              6
+            ],
+            [
+              "Constitution",
+              "Enhancement",
+              7
+            ]
+          ],
+          "revid": 628258
+        },
+        "metadata": {
+          "ml": 20,
+          "slot": "Armor",
+          "type": "Docents",
+          "quests": [
+            "The Lost Thread"
+          ],
+          "revid": 628258
+        },
+        "adjacent_receipts": {
+          "passive_item_prefix_rows.json": {
+            "name": "Ancient Gemstone",
+            "url": "/page/Item:Ancient_Gemstone",
+            "ml": 20,
+            "type": "Docents",
+            "slot": "Armor",
+            "item_revision": 628258,
+            "category_revision": 412496,
+            "lines": [
+              "+6 Enhancement Bonus",
+              "Resistance +6",
+              "Constitution +7"
+            ],
+            "coordinates": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ]
+            ],
+            "docent_body_ac": [
+              20,
+              9,
+              3
+            ]
+          }
+        },
+        "csv_rows": {
+          "defensive_effects.csv": "Good Luck,592302,/page/Item:Ancient_Gemstone,2,20,Armor,Docents,Ancient Gemstone,628258,3,1",
+          "category_first_enhancements.csv": "Ancient Gemstone,/page/Item:Ancient_Gemstone,Docents,412496,628258,20,+6 Enhancement Bonus"
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:category:item:passive:7e45b283e6344cbbaa8035c18fb445e4060ce0e46e027e3a0b360461672a9b12"
+        }
+      }
+    },
+    "Terrorweb Chitin Breastplate": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "url": "/page/Item:Terrorweb_Chitin_Breastplate",
+      "revision": 708257,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "One of the following ability bonuses:\nStrength +8\nInsightful Strength +3\nConstitution +8\nInsightful Constitution +3\nWisdom +8\nInsightful Wisdom +3",
+        "Vitality +20",
+        "Superior Nimbleness",
+        "Resistance +6",
+        "Competence Elemental Resistance - 5",
+        "Upgrades:\n375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator adds Amaunator's Blessing\n375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights adds Knight's Loyalty",
+        "Mythic Armor Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "6": "Upgrades:\n375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator adds Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.\n375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor."
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Terrorweb_Chitin_Breastplate&oldid=708257",
+      "direct_fields": {
+        "raw": 7565,
+        "name": "Terrorweb Chitin Breastplate",
+        "revision": 708257,
+        "ml": 22,
+        "slot": "Armor",
+        "type": "Medium armor",
+        "position": 6,
+        "url": "https://ddowiki.com/index.php?title=Item:Terrorweb_Chitin_Breastplate&oldid=708257",
+        "lines": [
+          "+6 Enhancement Bonus",
+          "One of the following ability bonuses:\nStrength +8\nInsightful Strength +3\nConstitution +8\nInsightful Constitution +3\nWisdom +8\nInsightful Wisdom +3",
+          "Vitality +20",
+          "Superior Nimbleness",
+          "Resistance +6",
+          "Competence Elemental Resistance - 5",
+          "Upgrades:\n375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator adds Amaunator's Blessing\n375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights adds Knight's Loyalty",
+          "Mythic Armor Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Upgrades:\n375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator adds Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.\n375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.",
+        "adjacent": [
+          "+6 Enhancement Bonus+6 Enhancement Bonus: +6 enhancement bonus to Armor Class.",
+          "One of the following ability bonuses:\n Strength +8 Strength +8: This item gives the wearer the power of Ogre Strength, granting a +8 Enhancement bonus to Strength.\nInsightful Strength +3Insightful Strength +3: This item gives the wearer the power of Ogre Strength, granting a +3 Insight bonus to Strength.\n Constitution +8 Constitution +8: This item gives the wearer improved health, granting a +8 Enhancement bonus to Constitution.\nInsightful Constitution +3Insightful Constitution +3: This item gives the wearer improved health, granting a +3 Insight bonus to Constitution.\n Wisdom +8 Wisdom +8: This item makes the wearer more in tune with her surroundings, granting a +8 Enhancement bonus to Wisdom.\nInsightful Wisdom +3Insightful Wisdom +3: This item makes the wearer more in tune with her surroundings, granting a +3 Insight bonus to Wisdom.",
+          "Vitality +20Vitality +20: Passive: +20 Vitality bonus to Hit Points.",
+          "Superior NimblenessSuperior Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 4 higher than normal, and its armor check penalty is reduced by 4.",
+          " Resistance +6 Resistance +6: Passive: +6 Resistance bonus to Fortitude, Reflex, and Will Saving Throws.",
+          "Competence Elemental Resistance - 5Competence Elemental Resistance - 5: This item provides a +5 Competence bonus to your Acid, Cold, Fire, and Electrical resistances."
+        ],
+        "upgradeable": "Mikrom Sum",
+        "armor_type": "Medium Armor",
+        "feat_requirement": "Medium Armor Proficiency",
+        "armor_bonus": "+21",
+        "maximum_dexterity": "10",
+        "arcane_spell_failure": "25%",
+        "binding": "Bound to Character on Equip",
+        "location": "The Deal and the Demon, Yugoloth Mercenaries chest",
+        "description": "This breastplate has been fashioned from the hide and chitin of the vicious Terrorweb spiders.",
+        "note": "Can be made a part of the Knight's Loyalty with 375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights or Amaunator's Blessing with 375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator",
+        "ordered_note": "Can be made part of both sets if Knight's Loyalty is added first and Amaunator's Blessing is added second.",
+        "binding_note": "Upgrading item does not change binding status; so an unbound version will remain trade-able.",
+        "explicit_costs": [
+          15,
+          15
+        ],
+        "favor": 375,
+        "old_grant": {
+          "name": "Upgrades",
+          "type": "Bool",
+          "value": 1
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              6
+            ],
+            [
+              "False Life",
+              "Vitality",
+              20
+            ],
+            [
+              "Resistance",
+              "Resistance",
+              6
+            ],
+            [
+              "Elemental Resistance",
+              "Competence",
+              5
+            ]
+          ],
+          "revid": 708257
+        },
+        "metadata": {
+          "ml": 22,
+          "slot": "Armor",
+          "type": "Medium armor",
+          "quests": [
+            "The Deal and the Demon"
+          ],
+          "revid": 708257
+        },
+        "adjacent_receipts": {
+          "armor_effect_prefixes.json": {
+            "name": "Terrorweb Chitin Breastplate",
+            "url": "/page/Item:Terrorweb_Chitin_Breastplate",
+            "revision": 708257,
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Medium armor",
+            "prefix": [
+              "+6 Enhancement Bonus",
+              "One of the following ability scores",
+              "Vitality +20",
+              "Superior Nimbleness"
+            ],
+            "positions": [
+              [
+                3,
+                0
+              ]
+            ],
+            "tooltips": {
+              "Superior Nimbleness": "This armor has a maximum Dexterity bonus four higher than normal and its armor check penalty is reduced by 4."
+            },
+            "proficiency": "Medium Armor Proficiency",
+            "race_excluded": "Warforged",
+            "binding": "Bound to Character on Equip",
+            "listed_maximum_dexterity_bonus": 10,
+            "listed_armor_class": 21,
+            "listed_arcane_spell_failure_percent": 25,
+            "listed_armor_check_penalty": null
+          },
+          "item_occurrence_prefixes.json": {
+            "name": "Terrorweb Chitin Breastplate",
+            "url": "/page/Item:Terrorweb_Chitin_Breastplate",
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Medium armor",
+            "revision": 708257,
+            "prefix": [
+              "+6 Enhancement Bonus",
+              "One of the following ability scores",
+              "Vitality +20",
+              "Superior Nimbleness",
+              "Resistance +6",
+              "Competence Elemental Resistance +5"
+            ],
+            "positions": [
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                4,
+                2,
+                2
+              ],
+              [
+                5,
+                3,
+                3
+              ]
+            ],
+            "armor_bonus": 21
+          }
+        },
+        "csv_rows": {
+          "category_first_enhancements.csv": "Terrorweb Chitin Breastplate,/page/Item:Terrorweb_Chitin_Breastplate,Medium armor,412492,708257,22,+6 Enhancement Bonus"
+        },
+        "roll_host": [
+          "/page/Item:Terrorweb_Chitin_Breastplate",
+          22,
+          "Medium armor",
+          "Armor",
+          708257,
+          [
+            "Terrorweb_Chitin_Breastplate"
+          ]
+        ],
+        "roll_layout": {
+          "marker": "One of the following ability bonuses",
+          "options": [
+            {
+              "printed": "Strength +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Strength",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Strength +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Strength",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Constitution +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Constitution",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Constitution +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Constitution",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Wisdom +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Wisdom",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Wisdom +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Wisdom",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:869810f6364a5b6a47a6e90f2965df16cf25b5a5922f5ee38bcbe6d3f228dbbc",
+          "ordered_roll_source": "d9cd029215f953f976a56f7e949780cf10e1c6de2c87830aa7420c35ddb9f18a",
+          "affix_carrier_source": "partial:category:0:0:8db6ac7d0aac91db57780544b01b59b5f2abf94149d857806e18f01524634365",
+          "occurrence_source": "9db29c746d83db7122333a6dc513c78822cbee7dd6f722c5da66c9307b232038",
+          "armor_effect_source": "918812b77f62ac4fc24486af4564ac7f3b8d7b5d6a34424ea1d22c9575550642"
+        }
+      }
+    },
+    "Embrace of the Spider Queen": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "url": "/page/Item:Embrace_of_the_Spider_Queen",
+      "revision": 708426,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "One of the following ability bonuses:\nStrength +8\nInsightful Strength +3\nConstitution +8\nInsightful Constitution +3",
+        "Vitality +20",
+        "Proof Against Poison +6",
+        "Fortification +100%",
+        "Exceptional Fortification (+10%)",
+        "DR 5/-",
+        "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights adds Knight's Loyalty",
+        "Mythic Armor Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "7": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor."
+      },
+      "positions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Embrace_of_the_Spider_Queen&oldid=708426",
+      "direct_fields": {
+        "raw": 1775,
+        "name": "Embrace of the Spider Queen",
+        "revision": 708426,
+        "ml": 22,
+        "slot": "Armor",
+        "type": "Heavy armor",
+        "position": 7,
+        "url": "https://ddowiki.com/index.php?title=Item:Embrace_of_the_Spider_Queen&oldid=708426",
+        "lines": [
+          "+6 Enhancement Bonus",
+          "One of the following ability bonuses:\nStrength +8\nInsightful Strength +3\nConstitution +8\nInsightful Constitution +3",
+          "Vitality +20",
+          "Proof Against Poison +6",
+          "Fortification +100%",
+          "Exceptional Fortification (+10%)",
+          "DR 5/-",
+          "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights adds Knight's Loyalty",
+          "Mythic Armor Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.",
+        "upgradeable": "Mikrom Sum",
+        "armor_type": "Heavy Armor",
+        "feat_requirement": "Heavy Armor Proficiency",
+        "race_excluded": "Warforged",
+        "armor_bonus": "+27",
+        "maximum_dexterity": "1",
+        "armor_check_penalty": "-5",
+        "arcane_spell_failure": "35%",
+        "binding": "Bound to Character on Equip",
+        "location": "Reclaiming the Rift, End chest",
+        "description": "This disturbing armor, crafted from black metal, is engraved with the images of spiders.",
+        "note": "Can be made a part of the Knight's Loyalty set with 375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights.",
+        "binding_note": "Upgrading item does not change binding status; so an unbound version will remain trade-able.",
+        "explicit_costs": [
+          15
+        ],
+        "favor": 375,
+        "old_grant": {
+          "name": "Upgrade",
+          "type": "Bool",
+          "value": 1
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              6
+            ],
+            [
+              "False Life",
+              "Vitality",
+              20
+            ],
+            [
+              "Fortification",
+              "Enhancement",
+              100
+            ],
+            [
+              "Fortification",
+              "Insight",
+              10
+            ]
+          ],
+          "revid": 708426
+        },
+        "metadata": {
+          "ml": 22,
+          "slot": "Armor",
+          "type": "Heavy armor",
+          "quests": [
+            "Reclaiming the Rift"
+          ],
+          "revid": 708426
+        },
+        "adjacent_receipts": {
+          "armor_effect_prefixes.json": {
+            "name": "Embrace of the Spider Queen",
+            "url": "/page/Item:Embrace_of_the_Spider_Queen",
+            "revision": 708426,
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Heavy armor",
+            "prefix": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              "Exceptional Fortification +10%",
+              "DR 5/-"
+            ],
+            "positions": [
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            "tooltips": {
+              "Exceptional Fortification +10%": "+10% Insight Fortification against critical hits and sneak attacks.",
+              "DR 5/-": "Reduces all physical damage by 5; no physical bypass."
+            }
+          },
+          "item_occurrence_prefixes.json": {
+            "name": "Embrace of the Spider Queen",
+            "url": "/page/Item:Embrace_of_the_Spider_Queen",
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Heavy armor",
+            "revision": 708426,
+            "prefix": [
+              "+6 Enhancement Bonus",
+              "One of the following ability scores",
+              "Vitality +20",
+              "Proof Against Poison +6",
+              "Fortification +100%",
+              "Exceptional Fortification (+10%)"
+            ],
+            "positions": [
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                4,
+                2,
+                1
+              ]
+            ],
+            "armor_bonus": 27
+          }
+        },
+        "csv_rows": {
+          "category_first_enhancements.csv": "Embrace of the Spider Queen,/page/Item:Embrace_of_the_Spider_Queen,Heavy armor,535846,708426,22,+6 Enhancement Bonus"
+        },
+        "roll_host": [
+          "/page/Item:Embrace_of_the_Spider_Queen",
+          22,
+          "Heavy armor",
+          "Armor",
+          708426,
+          [
+            "Embrace_of_the_Spider_Queen"
+          ]
+        ],
+        "roll_layout": {
+          "marker": "One of the following ability bonuses",
+          "options": [
+            {
+              "printed": "Strength +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Strength",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Strength +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Strength",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Constitution +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Constitution",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Constitution +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Constitution",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "ordered_roll_source": "9fdc7c17f63448887795a34d00a634d3e11e0b6c531f4cd70a1eb00835f900b7",
+          "affix_carrier_source": "partial:category:0:0:31ef38f7c6f6c3b87eb6b1c402d9776b3e1c6b67fce61825c8094949a17ca677",
+          "occurrence_source": "29a6084a7a343c889c2e6a98b7b2df912fa52a1dba5cdc1a64e33e2a27ce76be",
+          "armor_effect_source": "395414795d3d0ee2f3bb5dcfc4563d785b6d413472b91875d814c6c80f5a50b6"
+        }
+      }
+    },
+    "Hide of the Goristro": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Hide_of_the_Goristro",
+      "revision": 708590,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "One of the following ability bonuses:\nStrength +8\nInsightful Strength +3\nDexterity +8\nInsightful Dexterity +3\nConstitution +8\nInsightful Constitution +3",
+        "Vitality +20",
+        "Rough Hide +3",
+        "Melee Alacrity 10%",
+        "One of the following tactics bonuses:\nShatter +10\nStunning +10\nVertigo +10\nTendon Slice +10",
+        "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's Guile",
+        "Mythic Armor Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "6": "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack."
+      },
+      "positions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Hide_of_the_Goristro&oldid=708590",
+      "direct_fields": {
+        "raw": 3231,
+        "name": "Hide of the Goristro",
+        "revision": 708590,
+        "ml": 22,
+        "slot": "Armor",
+        "type": "Light armor",
+        "position": 6,
+        "url": "https://ddowiki.com/index.php?title=Item:Hide_of_the_Goristro&oldid=708590",
+        "lines": [
+          "+6 Enhancement Bonus",
+          "One of the following ability bonuses:\nStrength +8\nInsightful Strength +3\nDexterity +8\nInsightful Dexterity +3\nConstitution +8\nInsightful Constitution +3",
+          "Vitality +20",
+          "Rough Hide +3",
+          "Melee Alacrity 10%",
+          "One of the following tactics bonuses:\nShatter +10\nStunning +10\nVertigo +10\nTendon Slice +10",
+          "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's Guile",
+          "Mythic Armor Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.",
+        "upgradeable": "Catalyst Crafting to\nBaphomet's Brutality\nLegendary Baphomet's Brutality",
+        "armor_type": "Light Armor",
+        "feat_requirement": "Light Armor Proficiency",
+        "race_excluded": "Warforged",
+        "armor_bonus": "+14",
+        "maximum_dexterity": "14",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "10%",
+        "binding": "Bound to Character on Equip",
+        "location": "Trial by Fury, Grulemith's and hidden chest",
+        "description": "This thick demon hide armor offers both powerful protection and a repulsive stench.",
+        "note": "Can be made part of the Woodsman's Guile set with 375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest by talking to Mikrom Sum.",
+        "binding_note": "Upgrading item does not change binding status; so an unbound version will remain trade-able.",
+        "explicit_costs": [
+          15
+        ],
+        "favor": 375,
+        "old_grant": {
+          "name": "Upgrade",
+          "type": "Bool",
+          "value": 1
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              6
+            ],
+            [
+              "False Life",
+              "Vitality",
+              20
+            ]
+          ],
+          "revid": 708590
+        },
+        "metadata": {
+          "ml": 22,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Trial by Fury"
+          ],
+          "revid": 708590
+        },
+        "adjacent_receipts": {
+          "armor_effect_prefixes.json": {
+            "name": "Hide of the Goristro",
+            "url": "/page/Item:Hide_of_the_Goristro",
+            "type": "Light armor",
+            "slot": "Armor",
+            "ml": 22,
+            "revision": 708590,
+            "armor_bonus": 14,
+            "prefix": [
+              "+6 Enhancement Bonus",
+              "One of STR/DEX/CON +8 or Insightful +3",
+              "Vitality +20",
+              "Rough Hide +3"
+            ],
+            "positions": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "tooltips": {
+              "Vitality +20": "Passive: +20 Vitality bonus to Hit Points."
+            }
+          }
+        },
+        "csv_rows": {
+          "category_first_enhancements.csv": "Hide of the Goristro,/page/Item:Hide_of_the_Goristro,Light armor,412487,708590,22,+6 Enhancement Bonus"
+        },
+        "roll_host": [
+          "/page/Item:Hide_of_the_Goristro",
+          22,
+          "Light armor",
+          "Armor",
+          708590,
+          [
+            "Hide_of_the_Goristro",
+            "hide"
+          ]
+        ],
+        "roll_layout": {
+          "marker": "One of the following ability bonuses",
+          "options": [
+            {
+              "printed": "Strength +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Strength",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Strength +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Strength",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Dexterity +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Dexterity",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Dexterity +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Dexterity",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Constitution +8",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Constitution",
+                    "type": "Enhancement",
+                    "value": "8"
+                  }
+                ]
+              }
+            },
+            {
+              "printed": "Insightful Constitution +3",
+              "typed": {
+                "affixes": [
+                  {
+                    "name": "Constitution",
+                    "type": "Insight",
+                    "value": "3"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "ordered_roll_source": "f2f9e7197e0eca6bc675d9e8087dd983fb4cbae17407db0e1a56064914914fb5",
+          "affix_carrier_source": "partial:category:0:0:022b8fd100c48a09e66d34b6e50b119602eb0623d330fb80fd074512516e0b65",
+          "armor_effect_source": "980b025e72a9108cd2689e9c0d30c1d5b693f561b0d0671660f5833d28a49a1d"
+        }
+      }
     }
   }
 }

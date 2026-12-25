@@ -1407,19 +1407,14 @@
         "affix_carrier_source": "numeric:f3d108a8c29f2ec1dc9260465cf8839ebb21d62cb2049121682b5efebf3b5c9b"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Ancient Gemstone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7e45b283e6344cbbaa8035c18fb445e4060ce0e46e027e3a0b360461672a9b12"
+        "affix_carrier_source": "partial:category:item:passive:7e45b283e6344cbbaa8035c18fb445e4060ce0e46e027e3a0b360461672a9b12",
+        "literal_wiki_source": "89de0335f0c00cd4be99d9e451fa867d6b11eaf78c1e001b0da1fd2c0efb77fa"
     },
     {
         "affixes": [],
@@ -17470,13 +17465,7 @@
         "affix_carrier_source": "numeric:0160351e580513b8866990986521831dae8ffe35a354e55c772148cfe8e99dc7"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgrade",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Embrace of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -17485,7 +17474,8 @@
         "ordered_roll_source": "9fdc7c17f63448887795a34d00a634d3e11e0b6c531f4cd70a1eb00835f900b7",
         "affix_carrier_source": "partial:category:0:0:31ef38f7c6f6c3b87eb6b1c402d9776b3e1c6b67fce61825c8094949a17ca677",
         "occurrence_source": "29a6084a7a343c889c2e6a98b7b2df912fa52a1dba5cdc1a64e33e2a27ce76be",
-        "armor_effect_source": "395414795d3d0ee2f3bb5dcfc4563d785b6d413472b91875d814c6c80f5a50b6"
+        "armor_effect_source": "395414795d3d0ee2f3bb5dcfc4563d785b6d413472b91875d814c6c80f5a50b6",
+        "literal_wiki_source": "07c970875ac8a9d560d478974417b592d1fc6b46b28206b67cb73f8c444e10fe"
     },
     {
         "affixes": [],
@@ -19049,13 +19039,7 @@
         "occurrence_source": "fba0523a5629a2d82a6eea34c2610790e79c08c8d2f338be299b328ade214295"
     },
     {
-        "affixes": [
-            {
-                "name": "Deific Focus",
-                "type": "Sacred",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Deific Diadem",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -19063,7 +19047,7 @@
         "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
         "affix_carrier_source": "partial:item:activated:8d4975524bf8565a66329fef31c5c0019f3c368e8983c7a87537ade94f87377d",
-        "literal_wiki_source": "cd9a91aca90e5c8d0df997ac28a106e7cad6eb89f547bd6109d15281289dba4a"
+        "literal_wiki_source": "92e1b87fe6a009bcf7dd30c05bfa1817d769fcb34e4a270d92d1a86dd6d9e9b9"
     },
     {
         "affixes": [],
@@ -31500,13 +31484,7 @@
         "affix_carrier_source": "numeric:661f464ec0b7e3cadb0d2c6c16f7bb4f8d2af0dfda2dcfec6c859b98573533de"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgrade",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Hide of the Goristro",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -31514,7 +31492,8 @@
         "url_source": "wiki_item_revision",
         "ordered_roll_source": "f2f9e7197e0eca6bc675d9e8087dd983fb4cbae17407db0e1a56064914914fb5",
         "affix_carrier_source": "partial:category:0:0:022b8fd100c48a09e66d34b6e50b119602eb0623d330fb80fd074512516e0b65",
-        "armor_effect_source": "980b025e72a9108cd2689e9c0d30c1d5b693f561b0d0671660f5833d28a49a1d"
+        "armor_effect_source": "980b025e72a9108cd2689e9c0d30c1d5b693f561b0d0671660f5833d28a49a1d",
+        "literal_wiki_source": "cc5e0029832ddd9cab5352c3ac6f725b5a27cff862dfcc1d8c0de0418725037a"
     },
     {
         "affixes": [],
@@ -35722,19 +35701,14 @@
         "affix_carrier_source": "numeric:e1388272de8b188966f05926924d22ce968cbaeb012c43e053c52e72740ca4a2"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Evil",
-                "type": "Deflection",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Book of Spirits",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "431c4fc6bc51b5924fcd20713d86804b2ed57f51efb4cdbc00498e78932ad26c"
+        "armor_effect_source": "23671306a04a7f22fc2006c385db23b1ffa6aef1eed9bda4c9bbb38e23d0629b",
+        "literal_wiki_source": "2f94bc01181cd8bec4c18dd7bbb3c0b4dacd0588c50a8c7af3fb1bcc764ce576"
     },
     {
         "affixes": [],
@@ -55367,19 +55341,15 @@
         "affix_carrier_source": "partial:item:passive:e203d91d91192e9d212f7e709dc5fb3e520335b45b6c58f3fff00cf8c6d09ca4"
     },
     {
-        "affixes": [
-            {
-                "name": "Wild Frenzy",
-                "value": "50"
-            }
-        ],
+        "affixes": [],
         "name": "Madness of the Demon Lords",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7f6663ad52542764fba308073c5f9622a2e7dd003abd95a9fc5501ff97976168"
+        "affix_carrier_source": "partial:category:item:passive:bd2bae3110b9d17daaa08c71aa0148562957a08810bf5f00f5b6c2fe0c3998dd",
+        "literal_wiki_source": "b09ee5d12df0e66c0ca5bc7a57a1715e03c040d841ea696e963564be116507f9"
     },
     {
         "affixes": [],
@@ -57401,20 +57371,15 @@
         "armor_effect_source": "ed7f4211ee8bf4f38d2d1d78be69dec90aa473633b60e1d64459ecee65f37f89"
     },
     {
-        "affixes": [
-            {
-                "name": "Deific Focus",
-                "type": "Sacred",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "Morion of the Undying",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2a1285b7e31bee7e78d06944e08a8bf15453c1e29edfc1a846b9da4674c53ec4",
-        "affix_carrier_source": "partial:lines:6d64ec838110cd32842a01515c1b39681214ecfc46ec23155fd54c1b162293ef"
+        "affix_carrier_source": "partial:lines:6d64ec838110cd32842a01515c1b39681214ecfc46ec23155fd54c1b162293ef",
+        "literal_wiki_source": "65db0d570a045066fdd868ea7f22e2bc89068890e55888fca92fd034a022e918"
     },
     {
         "affixes": [],
@@ -73325,19 +73290,14 @@
         "affix_carrier_source": "numeric:949c006677b111aa008c103ec2bf705cefc1ccb3cd0652108f64abe2b0a59d86"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Evil",
-                "type": "Deflection",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Sworn Silver Helm",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8f9496081795e166b70455d0bf304da82321d1dae0ca09883f06e3534824d6c9",
-        "affix_carrier_source": "partial:lines:e1343d864836f96fec315e52945b3ec3c4d7ae786eaeb1cc8b77f0e416978901"
+        "affix_carrier_source": "partial:lines:e1343d864836f96fec315e52945b3ec3c4d7ae786eaeb1cc8b77f0e416978901",
+        "literal_wiki_source": "2496005ae0844fc93225947a4a487b50afac1611ae4353c1b6e32f20998636d4"
     },
     {
         "affixes": [],
@@ -74288,13 +74248,7 @@
         "literal_wiki_source": "df78b887a14e03452316f423b13f0db71a421650a3d59eb714fff84ab6690f33"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgrades",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Terrorweb Chitin Breastplate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74303,7 +74257,8 @@
         "ordered_roll_source": "d9cd029215f953f976a56f7e949780cf10e1c6de2c87830aa7420c35ddb9f18a",
         "affix_carrier_source": "partial:category:0:0:8db6ac7d0aac91db57780544b01b59b5f2abf94149d857806e18f01524634365",
         "occurrence_source": "9db29c746d83db7122333a6dc513c78822cbee7dd6f722c5da66c9307b232038",
-        "armor_effect_source": "918812b77f62ac4fc24486af4564ac7f3b8d7b5d6a34424ea1d22c9575550642"
+        "armor_effect_source": "918812b77f62ac4fc24486af4564ac7f3b8d7b5d6a34424ea1d22c9575550642",
+        "literal_wiki_source": "4d7d600d8ed6a578666814772c09fb58c9b03d8c4cad9003aaec59571911c740"
     },
     {
         "affixes": [],
