@@ -338,20 +338,164 @@
       "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
       "revision": 632037,
       "lines": [
-        null,
-        null,
-        "Sacred"
+        "Wisdom +13",
+        "Insightful Faith",
+        "Sacred",
+        "Hallowed +2",
+        "Yellow Augment Slot",
+        "Adherent of the Mists Set (Legendary)",
+        "Mythic Neck Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
       ],
       "tooltips": {
+        "1": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4.",
         "2": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
       },
       "positions": [
+        [
+          1,
+          0
+        ],
         [
           2,
           1
         ]
       ],
-      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dawn%27s_Herald-Charm&oldid=632037"
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dawn%27s_Herald-Charm&oldid=632037",
+      "category": "Insightful Faith items",
+      "direct_fields": {
+        "raw": 3956,
+        "name": "Legendary Dawn's Herald-Charm",
+        "revision": 632037,
+        "url": "https://ddowiki.com/index.php?title=Item:Legendary_Dawn%27s_Herald-Charm&oldid=632037",
+        "ml": "29",
+        "item_type": "Jewelry / Necklace",
+        "printed_slot": "Neck",
+        "binding": "Bound to Account on Acquire",
+        "location": "Death House, end chest",
+        "description": "With this around your neck, you can finally rest in peace.",
+        "lines": [
+          "Wisdom +13",
+          "Insightful Faith",
+          "Sacred",
+          "Hallowed +2",
+          "Yellow Augment Slot",
+          "Adherent of the Mists Set (Legendary)",
+          "Mythic Neck Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4.",
+        "adjacent": [
+          " Wisdom +13 Wisdom +13: This item makes the wearer more in tune with her surroundings, granting a +13 Enhancement bonus to Wisdom.",
+          "SacredSacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead.",
+          " Hallowed +2Hallowed: An item with this quality assists only wearers who have the ability to turn undead. Hallowed items provide an +2 Enhancement bonus to the maximum Hit Dice of undead turned."
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Steel items",
+          "Death House loot",
+          "Wisdom +13 items",
+          "Insightful Faith items",
+          "Sacred items",
+          "Hallowed items",
+          "Yellow augment slot items",
+          "Adherent of the Mists Set (Legendary) set items",
+          "Mythic Neck Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Necklace Enchantment items",
+          "Neck items",
+          "Update 37 named items"
+        ],
+        "old_grant": {
+          "name": "Faith",
+          "type": "Bool",
+          "value": 1
+        },
+        "stated_bonus_type": "Insight",
+        "eligible_wearer": "only wearers who have the ability to turn undead",
+        "effective_turning_level": 2,
+        "maximum_hit_dice": 2,
+        "total_hit_dice": 4,
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Wisdom",
+              "Enhancement",
+              13
+            ]
+          ],
+          "revid": 632037
+        },
+        "passive_receipt": {
+          "name": "Legendary Dawn's Herald-Charm",
+          "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+          "ml": 29,
+          "type": "Neck items",
+          "slot": "Necklace",
+          "item_revision": 632037,
+          "lines": [
+            "Wisdom +13"
+          ],
+          "coordinates": [
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "armor_receipt": null,
+        "prior_literal_receipt": {
+          "ml": 29,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+          "revision": 632037,
+          "residual": "4a26f265ed414a029f02930dd689c1ab0088700710ba03bf4d38ebb6460fcf59",
+          "occurrences": [
+            {
+              "table": "direct_item_literal_flags",
+              "position": 2,
+              "raw": 1,
+              "kind": "presence",
+              "printed": "Sacred",
+              "tooltip": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
+            }
+          ]
+        },
+        "prior_direct_flag": {
+          "ml": 29,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm",
+          "revision": 632037,
+          "lines": [
+            null,
+            null,
+            "Sacred"
+          ],
+          "tooltips": {
+            "2": "Sacred: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +2 Enhancement bonus to your effective level for Turning Undead."
+          },
+          "positions": [
+            [
+              2,
+              1
+            ]
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Dawn%27s_Herald-Charm&oldid=632037"
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki",
+          "affix_carrier_source": "partial:item:passive:65317530e90d0ffba43775b4a2e46ea5c46c9e73ef8586327e8b40350b4a702e"
+        }
+      }
     },
     "Echo of Heartcleaver": {
       "ml": 35,
@@ -7476,6 +7620,1645 @@
           "artifact_source": "wiki"
         },
         "named_blood_csv": "Hound's Blood,353097,/page/Item:The_Fang_of_Xyzzy,Hound's Blood,Bool,29,Trinket,Trinket items,The Fang of Xyzzy,635341,2,https://ddowiki.com/page/Category:Trinket_items,1"
+      }
+    },
+    "Idol of Fortune": {
+      "ml": 25,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Idol_of_Fortune",
+      "revision": 631520,
+      "lines": [
+        "Attuned to Heroism\nAttuned by Heroism: Tier 1\nAdds Yellow Augment Slot\nAttuned by Heroism: Tier 2\nGood Luck +2 → Good Luck +3",
+        "Good Luck +2",
+        "Dodge +8%",
+        "Fortification +100%",
+        "Mythic Trinket Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Idol_of_Fortune&oldid=631520",
+      "direct_fields": {
+        "raw": 3281,
+        "name": "Idol of Fortune",
+        "revision": 631520,
+        "url": "https://ddowiki.com/index.php?title=Item:Idol_of_Fortune&oldid=631520",
+        "ml": "25",
+        "item_type": "Jewelry / Trinket",
+        "slot": "Trinket",
+        "binding": "Bound to Character on Acquire",
+        "location": "The Fall of Truth, warded chest (Epic Normal)",
+        "lines": [
+          "Attuned to Heroism\nAttuned by Heroism: Tier 1\nAdds Yellow Augment Slot\nAttuned by Heroism: Tier 2\nGood Luck +2 → Good Luck +3",
+          "Good Luck +2",
+          "Dodge +8%",
+          "Fortification +100%",
+          "Mythic Trinket Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks.",
+        "adjacent": [
+          " Dodge +8% Dodge +8%: +8% Enhancement bonus to Dodge.",
+          "Fortification  +100%Fortification  +100%: +100% Enhancement bonus to reduced chance of taking critical damage on a critical hit."
+        ],
+        "categories": [
+          "Minimum level 25 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Stone items",
+          "The Fall of Truth loot",
+          "Yellow augment slot items",
+          "Good Luck +2 items",
+          "Good Luck +3 items",
+          "Attuned to Heroism items",
+          "Dodge +8% items",
+          "Fortification +100% items",
+          "Mythic Trinket Boost items",
+          "Generic Reaper Bonus items",
+          "Commendation of Heroism reward items",
+          "Trinket items",
+          "Update 17 named items"
+        ],
+        "old_grant": {
+          "name": "Good Luck",
+          "type": "Luck",
+          "value": "2"
+        },
+        "stated_bonus_type": "Luck",
+        "explicit_value": 2,
+        "explicit_scope": "all saves and skill checks",
+        "nested_upgrade_tooltip": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks. → Good Luck  +3Good Luck  +3: This item gives a +3 Luck bonus to all saves and skill checks.",
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Attuned to Heroism",
+              "Bool",
+              1
+            ],
+            [
+              "Dodge",
+              "Enhancement",
+              8
+            ],
+            [
+              "Fortification",
+              "Enhancement",
+              100
+            ]
+          ],
+          "revid": 631520
+        },
+        "receipt_file": "item_occurrence_prefixes.json",
+        "adjacent_receipt": {
+          "name": "Idol of Fortune",
+          "url": "/page/Item:Idol_of_Fortune",
+          "ml": 25,
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "revision": 631520,
+          "prefix": [
+            "Attuned to Heroism",
+            "Good Luck +2",
+            "Dodge +8%",
+            "Fortification +100%"
+          ],
+          "positions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ]
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:15e0822046c39d9ffdfe392065d9a76757df0b4b4f3b7cb1c2f2acdb016b708e",
+          "affix_carrier_source": "partial:item:occurrences",
+          "occurrence_source": "a321a9d9e59f2904a1f7b5f129edfc10936b7a11731d3a676a1f8880e9b468ff"
+        }
+      }
+    },
+    "Manual of Stealthy Pilfering": {
+      "ml": 26,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Manual_of_Stealthy_Pilfering",
+      "revision": 633424,
+      "lines": [
+        "Good Luck +2",
+        "Dexterity Skills - Exceptional Bonus +4",
+        "Intelligence Skills - Exceptional Bonus +4",
+        "Open Lock +20",
+        "Disable Device +20",
+        "Spot +20",
+        "Use Magic Device +3",
+        "Zhentarim Attuned\nGood Luck +2 → Good Luck +3\nDexterity Skills - Exceptional Bonus +4 → Dexterity Skills - Exceptional Bonus +6\nIntelligence Skills - Exceptional Bonus +4 → Intelligence Skills - Exceptional Bonus +6\nUse Magic Device +3 → Use Magic Device +5\nAdds Green Augment Slot",
+        "Mythic Trinket Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Manual_of_Stealthy_Pilfering&oldid=633424",
+      "direct_fields": {
+        "raw": 5688,
+        "name": "Manual of Stealthy Pilfering",
+        "revision": 633424,
+        "url": "https://ddowiki.com/index.php?title=Item:Manual_of_Stealthy_Pilfering&oldid=633424",
+        "ml": "26",
+        "item_type": "Jewelry / Trinket",
+        "slot": "Trinket",
+        "binding": "Bound to Character on Equip",
+        "location": "The Haunted Halls of Eveningstar, Ancient Mummy's, Dragon's or Whisper's chest",
+        "lines": [
+          "Good Luck +2",
+          "Dexterity Skills - Exceptional Bonus +4",
+          "Intelligence Skills - Exceptional Bonus +4",
+          "Open Lock +20",
+          "Disable Device +20",
+          "Spot +20",
+          "Use Magic Device +3",
+          "Zhentarim Attuned\nGood Luck +2 → Good Luck +3\nDexterity Skills - Exceptional Bonus +4 → Dexterity Skills - Exceptional Bonus +6\nIntelligence Skills - Exceptional Bonus +4 → Intelligence Skills - Exceptional Bonus +6\nUse Magic Device +3 → Use Magic Device +5\nAdds Green Augment Slot",
+          "Mythic Trinket Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks.",
+        "adjacent": [
+          "Dexterity Skills - Exceptional Bonus +4Dexterity Skills - Exceptional Bonus +4: Passive +4 Exceptional bonus to the Dexterity based skills of: Balance, Hide, Move Silently, Open Lock, and Tumble",
+          "Intelligence Skills - Exceptional Bonus +4Intelligence Skills - Exceptional Bonus +4: Passive +4 Exceptional bonus to the Intelligence based skills of: Disable Device, Repair, Search, and Spellcraft",
+          "Open Lock +20Open Lock +20: Passive: +20 Competence bonus to the Open Lock skill.",
+          "Disable Device +20Disable Device +20: Passive: +20 Competence bonus to the Disable Device skill.",
+          "Spot +20Spot +20: Passive: +20 Competence bonus to the Spot skill.",
+          "Use Magic Device +3Use Magic Device +3: Passive: +3 Competence bonus to the Use Magic Device skill."
+        ],
+        "categories": [
+          "Minimum level 26 items",
+          "Binds to character",
+          "Binds on equip",
+          "Steel items",
+          "The Haunted Halls of Eveningstar loot",
+          "Good Luck +2 items",
+          "Dexterity Skills - Exceptional Bonus +4 items",
+          "Intelligence Skills - Exceptional Bonus +4 items",
+          "Open Lock +20 items",
+          "Disable Device +20 items",
+          "Spot +20 items",
+          "Use Magic Device +3 items",
+          "Good Luck +3 items",
+          "Dexterity Skills - Exceptional Bonus +6 items",
+          "Intelligence Skills - Exceptional Bonus +6 items",
+          "Use Magic Device +5 items",
+          "Green augment slot items",
+          "Zhentarim Attuned items",
+          "Mythic Trinket Boost items",
+          "Generic Reaper Bonus items",
+          "Trinket items",
+          "Update 21 named items"
+        ],
+        "old_grant": {
+          "name": "Good Luck",
+          "type": "Luck",
+          "value": "2"
+        },
+        "stated_bonus_type": "Luck",
+        "explicit_value": 2,
+        "explicit_scope": "all saves and skill checks",
+        "nested_upgrade_tooltip": "Good Luck  +2Good Luck  +2: This item gives a +2 Luck bonus to all saves and skill checks. → Good Luck  +3Good Luck  +3: This item gives a +3 Luck bonus to all saves and skill checks.",
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Dexterity Skills",
+              "Exceptional",
+              4
+            ],
+            [
+              "Intelligence Skills",
+              "Exceptional",
+              4
+            ],
+            [
+              "Open Lock",
+              "Competence",
+              20
+            ],
+            [
+              "Disable Device",
+              "Competence",
+              20
+            ],
+            [
+              "Spot",
+              "Competence",
+              20
+            ],
+            [
+              "Use Magic Device",
+              "Competence",
+              3
+            ]
+          ],
+          "revid": 633424
+        },
+        "receipt_file": "passive_item_prefix_rows.json",
+        "adjacent_receipt": {
+          "name": "Manual of Stealthy Pilfering",
+          "url": "/page/Item:Manual_of_Stealthy_Pilfering",
+          "ml": 26,
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "item_revision": 633424,
+          "lines": [
+            "Good Luck +2",
+            "Dexterity Skills - Exceptional Bonus +4",
+            "Intelligence Skills - Exceptional Bonus +4",
+            "Open Lock +20",
+            "Disable Device +20",
+            "Spot +20",
+            "Use Magic Device +3"
+          ],
+          "coordinates": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              3,
+              2,
+              3
+            ],
+            [
+              4,
+              3,
+              4
+            ],
+            [
+              5,
+              4,
+              5
+            ],
+            [
+              6,
+              5,
+              6
+            ]
+          ]
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:item:passive:9d3b49564bebbb27d5c5c1b27279ec5c0787b5146e4421d23ceec4e7f929e09a"
+        }
+      }
+    },
+    "Golden Orb of Death (level 26)": {
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_26)",
+      "revision": 700642,
+      "lines": [
+        "+10 Orb Bonus",
+        "Elemental Absorption +20%",
+        "Insightful Spell Lore V",
+        "Energy Siphon XII",
+        "Purple Augment Slot",
+        "Orange Augment Slot",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Elemental Absorption +20%Elemental Absorption +20%: Passive: 20% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption. (Absorption reduces damage from an element by a percentage, after resistance have been taken into account.)"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Golden_Orb_of_Death_(level_26)&oldid=700642",
+      "direct_fields": {
+        "raw": 2936,
+        "name": "Golden Orb of Death (level 26)",
+        "revision": 700642,
+        "url": "https://ddowiki.com/index.php?title=Item:Golden_Orb_of_Death_(level_26)&oldid=700642",
+        "ml": "26",
+        "shield_type": "Orb",
+        "proficiency": "Magical Training",
+        "required_trait": "None",
+        "attack_mod": "INT, CHA",
+        "damage_mod": "INT, CHA",
+        "binding": "Unbound",
+        "shield_bonus": "+0",
+        "location": "ToEE: Earth Node, Hyrelgas' chest",
+        "description": "A convincing forgery.",
+        "lines": [
+          "+10 Orb Bonus",
+          "Elemental Absorption +20%",
+          "Insightful Spell Lore V",
+          "Energy Siphon XII",
+          "Purple Augment Slot",
+          "Orange Augment Slot",
+          "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Elemental Absorption +20%Elemental Absorption +20%: Passive: 20% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption. (Absorption reduces damage from an element by a percentage, after resistance have been taken into account.)",
+        "adjacent": [
+          "+10 Orb Bonus+10 Orb Bonus: While this orb is equipped and you are actively blocking, you gain a +10 Orb bonus to all saving throws, as well as Acid, Cold, Electric, Fire, and Sonic resistances.",
+          "Insightful Spell Lore VInsightful Spell Lore V: Passive: All of your spells gain a 5% Insight bonus to their chance to critical hit.",
+          "Energy Siphon XIIEnergy Siphon XII: On Hit: Gain 60 Temporary Spellpoints which last for up to 1 minute. This effect can trigger at most once per minute."
+        ],
+        "categories": [
+          "Minimum level 26 orbs",
+          "Unbound",
+          "Gold items",
+          "ToEE: Earth Node loot",
+          "Elemental Absorption +20% items",
+          "Insightful Spell Lore V items",
+          "Energy Siphon XII items",
+          "Purple augment slot items",
+          "Orange augment slot items",
+          "Mythic Weapon Boost items",
+          "Mythic Shield Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Shield Enchantment items",
+          "Orbs",
+          "Update 25 named items"
+        ],
+        "old_grant": {
+          "name": "Elemental Absorption",
+          "type": "Enhancement",
+          "value": "20"
+        },
+        "stated_bonus_type": "Enhancement",
+        "explicit_absorption_percent": 20,
+        "explicit_absorption_types": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Electrical",
+          "Sonic"
+        ],
+        "activation": "Passive",
+        "resistance_qualifier": "after resistance have been taken into account.",
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Orb Bonus",
+              "Orb",
+              10
+            ],
+            [
+              "Spell Lore",
+              "Insight",
+              5
+            ],
+            [
+              "Energy Siphon",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 700642
+        },
+        "passive_receipt": {
+          "name": "Golden Orb of Death (level 26)",
+          "url": "/page/Item:Golden_Orb_of_Death_(level_26)",
+          "ml": 26,
+          "slot": "Offhand",
+          "type": "Orbs",
+          "item_revision": 700642,
+          "lines": [
+            "+10 Orb Bonus",
+            "Elemental Absorption +20%",
+            "Insightful Spell Lore V",
+            "Energy Siphon XII"
+          ],
+          "coordinates": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ],
+          "shield_bonus": "+0"
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5",
+          "affix_carrier_source": "partial:item:passive:61b1c3b3c7ea1f816ab7c7b1b25f7610879951d54cbb9400d71bbf2377225694"
+        }
+      }
+    },
+    "Golden Orb of Death (level 7)": {
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_7)",
+      "revision": 700643,
+      "lines": [
+        "+3 Orb Bonus",
+        "Elemental Absorption +10%",
+        "Insightful Spell Lore II",
+        "Energy Siphon IV",
+        "Purple Augment Slot",
+        "Orange Augment Slot",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Elemental Absorption +10%Elemental Absorption +10%: Passive: 10% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption. (Absorption reduces damage from an element by a percentage, after resistance have been taken into account.)"
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Golden_Orb_of_Death_(level_7)&oldid=700643",
+      "direct_fields": {
+        "raw": 2937,
+        "name": "Golden Orb of Death (level 7)",
+        "revision": 700643,
+        "url": "https://ddowiki.com/index.php?title=Item:Golden_Orb_of_Death_(level_7)&oldid=700643",
+        "ml": "7",
+        "shield_type": "Orb",
+        "proficiency": "Magical Training",
+        "required_trait": "None",
+        "attack_mod": "INT, CHA",
+        "damage_mod": "INT, CHA",
+        "binding": "Unbound",
+        "shield_bonus": "+0",
+        "location": "ToEE: Earth Node, Hyrelgas' chest",
+        "description": "A convincing forgery.",
+        "lines": [
+          "+3 Orb Bonus",
+          "Elemental Absorption +10%",
+          "Insightful Spell Lore II",
+          "Energy Siphon IV",
+          "Purple Augment Slot",
+          "Orange Augment Slot",
+          "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Elemental Absorption +10%Elemental Absorption +10%: Passive: 10% Enhancement Bonus to Acid, Cold, Fire, Electrical, and Sonic Absorption. (Absorption reduces damage from an element by a percentage, after resistance have been taken into account.)",
+        "adjacent": [
+          "+3 Orb Bonus+3 Orb Bonus: While this orb is equipped and you are actively blocking, you gain a +3 Orb bonus to all saving throws, as well as Acid, Cold, Electric, Fire, and Sonic resistances.",
+          "Insightful Spell Lore IIInsightful Spell Lore II: Passive: All of your spells gain a 2% Insight bonus to their chance to critical hit.",
+          "Energy Siphon IVEnergy Siphon IV: On Hit: Gain 20 Temporary Spellpoints which last for up to 1 minute. This effect can trigger at most once per minute."
+        ],
+        "categories": [
+          "Minimum level 7 orbs",
+          "Unbound",
+          "Gold items",
+          "ToEE: Earth Node loot",
+          "Elemental Absorption +10% items",
+          "Insightful Spell Lore II items",
+          "Energy Siphon IV items",
+          "Purple augment slot items",
+          "Orange augment slot items",
+          "Mythic Weapon Boost items",
+          "Mythic Shield Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Shield Enchantment items",
+          "Orbs",
+          "Update 25 named items"
+        ],
+        "old_grant": {
+          "name": "Elemental Absorption",
+          "type": "Enhancement",
+          "value": "10"
+        },
+        "stated_bonus_type": "Enhancement",
+        "explicit_absorption_percent": 10,
+        "explicit_absorption_types": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Electrical",
+          "Sonic"
+        ],
+        "activation": "Passive",
+        "resistance_qualifier": "after resistance have been taken into account.",
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Orb Bonus",
+              "Orb",
+              3
+            ],
+            [
+              "Spell Lore",
+              "Insight",
+              2
+            ],
+            [
+              "Energy Siphon",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 700643
+        },
+        "passive_receipt": {
+          "name": "Golden Orb of Death (level 7)",
+          "url": "/page/Item:Golden_Orb_of_Death_(level_7)",
+          "ml": 7,
+          "slot": "Offhand",
+          "type": "Orbs",
+          "item_revision": 700643,
+          "lines": [
+            "+3 Orb Bonus",
+            "Elemental Absorption +10%",
+            "Insightful Spell Lore II",
+            "Energy Siphon IV"
+          ],
+          "coordinates": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ],
+          "shield_bonus": "+0"
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb",
+          "affix_carrier_source": "partial:item:passive:131d206663ff7b6258d53b1b56deb8d792da9d91319d25d738ef3c1c954cd21a"
+        }
+      }
+    },
+    "Resplendant Fury": {
+      "ml": 15,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "url": "/page/Item:Resplendant_Fury",
+      "revision": 634196,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Orb Bonus",
+        "Nearly Finished\n\nOne of the following:\nInsightful Charisma +3\nInsightful Intelligence +3\nInsightful Wisdom +3",
+        "Insightful Radiance +47",
+        "Insightful Radiance Lore +9%",
+        "Coalesced Flame",
+        "Purple Augment Slot",
+        "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "5": "Coalesced FlameCoalesced Flame: Whenever you cast a Fire or Light spell, you gain +50 Temporary Spell Points that last for 30 seconds. This can only trigger once every 45 seconds."
+      },
+      "positions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Resplendant_Fury&oldid=634196",
+      "direct_fields": {
+        "raw": 6472,
+        "name": "Resplendant Fury",
+        "revision": 634196,
+        "url": "https://ddowiki.com/index.php?title=Item:Resplendant_Fury&oldid=634196",
+        "ml": "15",
+        "shield_type": "Orb",
+        "required_trait": "None",
+        "binding": "Bound to Account on Acquire",
+        "shield_bonus": "+0",
+        "location": "Best Laid Plans, End Chest",
+        "upgrade": "Nearly Finished",
+        "description": "The concord of Syrania flickers within your hands.",
+        "lines": [
+          "Spellcasting Implement +15",
+          "+5 Orb Bonus",
+          "Nearly Finished\n\nOne of the following:\nInsightful Charisma +3\nInsightful Intelligence +3\nInsightful Wisdom +3",
+          "Insightful Radiance +47",
+          "Insightful Radiance Lore +9%",
+          "Coalesced Flame",
+          "Purple Augment Slot",
+          "Mythic Weapon Boost +2 or +4 and/or Mythic Shield Boost +2 or +4",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Coalesced FlameCoalesced Flame: Whenever you cast a Fire or Light spell, you gain +50 Temporary Spell Points that last for 30 seconds. This can only trigger once every 45 seconds.",
+        "adjacent": [
+          "Spellcasting Implement +15Spellcasting Implement +15: Passive: +15 Implement bonus to Universal Spell Power.",
+          "+5 Orb Bonus+5 Orb Bonus: While this orb is equipped and you are actively blocking, you gain a +5 Orb bonus to all saving throws, as well as Acid, Cold, Electric, Fire, and Sonic resistances.",
+          "Nearly FinishedNearly Finished: This item isn't quite finished, but it's only a step away from completion. Bring it to a Cannith Reforging Station and combine it with melted materials to restore this item to its full potential.One of the following:Insightful Charisma +3Insightful Charisma +3: This item makes the wearer have more flair, granting a +3 Insight bonus to Charisma.Insightful Intelligence +3Insightful Intelligence +3: This item focuses the power of the wearer's mind, granting a +3 Insight bonus to Intelligence.Insightful Wisdom +3Insightful Wisdom +3: This item makes the wearer more in tune with her surroundings, granting a +3 Insight bonus to Wisdom.",
+          "Insightful Radiance +47Insightful Radiance +47: Passive: +47 Insight bonus to Light and Alignment Spell Power.",
+          "Insightful Radiance Lore +9%Insightful Radiance Lore +9: Passive: Your Light and Aligned spells gain a 9% Insight bonus to their chance to critical hit."
+        ],
+        "categories": [
+          "Minimum level 15 orbs",
+          "Binds to account",
+          "Binds on acquire",
+          "Gem items",
+          "Best Laid Plans loot",
+          "Insightful Charisma +3 items",
+          "Insightful Intelligence +3 items",
+          "Insightful Wisdom +3 items",
+          "Nearly Finished items",
+          "Insightful Radiance 47 items",
+          "Insightful Radiance Lore +9 items",
+          "Coalesced Flame items",
+          "Purple augment slot items",
+          "Mythic Weapon Boost items",
+          "Mythic Shield Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Shield Enchantment items",
+          "Orbs",
+          "Update 42 named items"
+        ],
+        "old_grant": {
+          "name": "Coalesced Flame",
+          "type": "Bool",
+          "value": 1
+        },
+        "stated_bonus_type": null,
+        "trigger": "Whenever you cast a Fire or Light spell",
+        "temporary_spell_points": 50,
+        "duration_seconds": 30,
+        "minimum_trigger_interval_seconds": 45,
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Universal Spell Power",
+              "Implement",
+              15
+            ],
+            [
+              "Orb Bonus",
+              "Orb",
+              5
+            ],
+            [
+              "Radiance",
+              "Insight",
+              47
+            ]
+          ],
+          "revid": 634196
+        },
+        "ordered_receipt": {
+          "name": "Resplendant Fury",
+          "url": "/page/Item:Resplendant_Fury",
+          "ml": 15,
+          "printed_ml": "15",
+          "type": "Orbs",
+          "slot": "Offhand",
+          "category_revision": 383631,
+          "item_revision": 634196,
+          "lines": [
+            "Spellcasting Implement +15",
+            "+5 Orb Bonus",
+            "Nearly Finished",
+            "Insightful Radiance +47",
+            "Insightful Radiance Lore +9%"
+          ],
+          "positions": [
+            0,
+            1
+          ]
+        },
+        "prior_literal_receipt": {
+          "revision": 634196,
+          "url": "/page/Item:Resplendant_Fury",
+          "ml": 15,
+          "slot": "Offhand",
+          "type": "Orbs",
+          "occurrences": [
+            {
+              "raw": 0,
+              "table": "ordered_numeric_category_rows",
+              "position": 3,
+              "printed": "Insightful Radiance +47",
+              "kind": "numeric"
+            }
+          ],
+          "residual": "87a4db5d28ca49e1516af1e7400aaba12b98444925c39eaf814463dbcc0ab33e"
+        },
+        "lore_csv": "Radiance Lore,660734,/page/Item:Resplendant_Fury,9,Insight,15,Offhand,Orbs,Resplendant Fury,634196,3,1",
+        "owner_tokens": {
+          "finish_source": 634196,
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki_tail",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:lines:a9f568cd512ea6ed0edc2162cee10e1e3392a00640019222ab7653ac03270ead"
+        }
+      }
+    },
+    "Reflection of the Warblade": {
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "url": "/page/Item:Reflection_of_the_Warblade",
+      "revision": 744106,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Mineral",
+        "The Warblade's Wrath",
+        "Legendary Electric Storm",
+        "Dripping with Magma",
+        "Sealed in Fire",
+        "Orange Augment Slot",
+        "Purple Augment Slot"
+      ],
+      "tooltips": {
+        "1": "Legendary MineralLegendary Mineral: This weapon bypasses Adamantine, Byeshk, Cold Iron, Mithral, and Adamantine DR. This weapon is considerably strengthened, gaining +150 Maximum Durability."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Reflection_of_the_Warblade&oldid=744106",
+      "direct_fields": {
+        "raw": 6452,
+        "name": "Reflection of the Warblade",
+        "revision": 744106,
+        "url": "https://ddowiki.com/index.php?title=Item:Reflection_of_the_Warblade&oldid=744106",
+        "ml": "33",
+        "weapon_type": "Long Sword / Slashing weapons",
+        "damage": "5.60[1d8+3] + 15 Slash, Silver, Adamantine, Mithral, Cold Iron, Magic, Byeshk",
+        "critical": "19-20 / x2",
+        "required_trait": "None",
+        "umd": "No UMD needed",
+        "binding": "Bound to Character on Acquire",
+        "location": "Ritual Table, Turn in\nLegendary Echo of the Warblade\n120 Barrier Fragments\nSigil of the Warblade",
+        "upgrade": "Ritual Table",
+        "description": "This reflection of the legendary Warblade has been imbued with the Ritual's power, but refutes its corruption, turning it to its own purposes.",
+        "lines": [
+          "+15 Enhancement Bonus",
+          "Legendary Mineral",
+          "The Warblade's Wrath",
+          "Legendary Electric Storm",
+          "Dripping with Magma",
+          "Sealed in Fire",
+          "Orange Augment Slot",
+          "Purple Augment Slot"
+        ],
+        "tooltip": "Legendary MineralLegendary Mineral: This weapon bypasses Adamantine, Byeshk, Cold Iron, Mithral, and Adamantine DR. This weapon is considerably strengthened, gaining +150 Maximum Durability.",
+        "adjacent": [
+          "+15 Enhancement Bonus+15 Enhancement Bonus: +15 enhancement bonus to attack and damage rolls.",
+          "The Warblade's WrathThe Warblade's Wrath: On an attack roll of 20 which is confirmed as a critical hit this power will be released, dealing damage to the target and all enemies near it for 30d6+90120 to 270 slashing damage. A successful Reflex save (DC 130) reduces this by half.",
+          "Legendary Electric StormLegendary Electric Storm:  On an attack roll of 20 which is confirmed as a critical hit this power will be released, dealing damage to the target and all enemies near it for 30d6+90120 to 270 electric damage.",
+          "Dripping with MagmaDripping with Magma: This Obsidian weapon drips with magma on every swing. Your attacks and offensive spells have a high chance to deal very strong fire damage over time.",
+          "Sealed in FireSealed in Fire: This weapon burns with a sealed power. It can have its power unsealed at the Ritual Table, adding one effect. Attempting to add another will remove the original.Effect options: Legendary AffirmationLegendary Affirmation: Your attacks and offensive spells have a chance to grant you 1,000 Temporary HP. • Legendary AshLegendary Ash: Your attacks and offensive spells have a chance to reduce enemy Magical Resistance Rating and Universal Spell Power. • Legendary DustLegendary Dust: Your attacks and offensive spells have a chance to reduce enemy Physical Resistance Rating and Positive Healing Amplification. • Legendary OozeLegendary Ooze: Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating and summon oozes to your aid.(Note: Exactly which sort of ooze is summoned depends on what item this enchantment is found on.) • Legendary SaltLegendary Salt: Your attacks and offensive spells have a chance to significantly slow your enemies. • Legendary VacuumLegendary Vacuum: Your Attacks and offensive spells have a chance to inflict multiple stacks of Vulnerable."
+        ],
+        "categories": [
+          "Sentience accepting weapons",
+          "Minimum level 33 weapons",
+          "Binds to character",
+          "Binds on acquire",
+          "Steel items",
+          "Ritual Table reward items",
+          "Legendary Mineral items",
+          "The Warblade's Wrath items",
+          "Legendary Electric Storm items",
+          "Dripping with Magma items",
+          "Legendary Affirmation items",
+          "Legendary Ash items",
+          "Legendary Dust items",
+          "Legendary Ooze items",
+          "Legendary Salt items",
+          "Legendary Vacuum items",
+          "Sealed in Fire items",
+          "Orange augment slot items",
+          "Purple augment slot items",
+          "Weapons",
+          "Long Swords",
+          "Slashing weapons",
+          "One-handed weapons",
+          "Martial weapons",
+          "Long Swords (level 33)",
+          "Update 69 named items",
+          "Reflections of the Blades items"
+        ],
+        "old_grant": {
+          "name": "Legendary Mineral",
+          "type": "Bool",
+          "value": 1
+        },
+        "stated_bonus_type": null,
+        "explicit_dr_text": "Adamantine, Byeshk, Cold Iron, Mithral, and Adamantine DR",
+        "maximum_durability": 150,
+        "prior_metadata": {
+          "ml": 33,
+          "slot": "Weapon",
+          "type": "Long Swords",
+          "quests": [
+            "Ritual Table"
+          ],
+          "revid": 634179
+        },
+        "current_metadata": {
+          "ml": 33,
+          "slot": "Weapon",
+          "type": "Long Swords",
+          "quests": [
+            "Ritual Table"
+          ],
+          "revid": 744106
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              15
+            ],
+            [
+              "Dripping with Magma",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 634179
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Weapon)",
+              "Enhancement",
+              15
+            ],
+            [
+              "Dripping with Magma",
+              "Bool",
+              1
+            ]
+          ],
+          "revid": 744106
+        },
+        "prior_armor_receipt": {
+          "name": "Reflection of the Warblade",
+          "url": "/page/Item:Reflection_of_the_Warblade",
+          "revision": 634179,
+          "ml": 33,
+          "slot": "Weapon",
+          "type": "Long Swords",
+          "prefix": [
+            null,
+            null,
+            "The Warblade's Wrath",
+            null,
+            "Dripping with Magma"
+          ],
+          "positions": [
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "tooltips": {
+            "The Warblade's Wrath": "Confirmed critical on natural 20 deals 30d6+90 Slashing nearby including the target, Reflex DC130 for half.",
+            "Dripping with Magma": "Attacks and offensive spells have a high chance to inflict strong Fire damage over time."
+          }
+        },
+        "armor_receipt": {
+          "name": "Reflection of the Warblade",
+          "url": "/page/Item:Reflection_of_the_Warblade",
+          "revision": 744106,
+          "ml": 33,
+          "slot": "Weapon",
+          "type": "Long Swords",
+          "prefix": [
+            null,
+            null,
+            "The Warblade's Wrath",
+            null,
+            "Dripping with Magma"
+          ],
+          "positions": [
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "tooltips": {
+            "The Warblade's Wrath": "Confirmed critical on natural 20 deals 30d6+90 Slashing nearby including the target, Reflex DC130 for half.",
+            "Dripping with Magma": "Attacks and offensive spells have a high chance to inflict strong Fire damage over time."
+          }
+        },
+        "prior_carrier_token": "partial:category:0:0:b15795f1f3d98385c883481cc9e30bc7e8b00612ecbaa25b37d142320e28a13d",
+        "prior_armor_token": "31f0ff8eebc22297af237a22a2bb356c6d0715b340f027cc009e49084ac47d50",
+        "csv_rows": {
+          "category_first_enhancements.csv": {
+            "prior": "Reflection of the Warblade,/page/Item:Reflection_of_the_Warblade,Long Swords,671061,634179,33,+15 Enhancement Bonus",
+            "current": "Reflection of the Warblade,/page/Item:Reflection_of_the_Warblade,Long Swords,671061,744106,33,+15 Enhancement Bonus"
+          },
+          "fixed_weapon_effect_labels.csv": {
+            "prior": "Legendary Electric Storm,671061,/page/Item:Reflection_of_the_Warblade,Legendary Electric Storm,Bool,33,Weapon,Long Swords,Reflection of the Warblade,634179,3,1",
+            "current": "Legendary Electric Storm,671061,/page/Item:Reflection_of_the_Warblade,Legendary Electric Storm,Bool,33,Weapon,Long Swords,Reflection of the Warblade,744106,3,1"
+          }
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "seal_source": 601290,
+          "socket_source": "wiki_tail",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:category:0:0:5cf489d320ce3b011190779c137ce043c035f107df952361a348dadf94b754bc",
+          "armor_effect_source": "7e9212c2372277bc822633af3bcbedc89735c8ad8cb1b24fdf750c486d497937"
+        }
+      }
+    },
+    "Silver Dragonscale Capelet": {
+      "ml": 29,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Silver_Dragonscale_Capelet",
+      "revision": 634771,
+      "lines": [
+        "Nearly Finished\n\nOne of the following:\nInsightful Strength +6\nInsightful Dexterity +6\nInsightful Intelligence +6",
+        "Dodge +13%",
+        "Insightful Sheltering +18",
+        "Shining Silver Scales +35%",
+        "Green Augment Slot",
+        "Yellow Augment Slot",
+        "Mythic Cloak Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "3": "Shining Silver Scales +35%Shining Silver Scales +35%: This cloak is fashioned from shining silver Dragonscale, and is warded against the cold. +35% Enhancement bonus to Cold absorption."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Silver_Dragonscale_Capelet&oldid=634771",
+      "direct_fields": {
+        "raw": 7062,
+        "name": "Silver Dragonscale Capelet",
+        "revision": 634771,
+        "url": "https://ddowiki.com/index.php?title=Item:Silver_Dragonscale_Capelet&oldid=634771",
+        "ml": "29",
+        "item_type": "Clothing / Cloak",
+        "printed_slot": "Back",
+        "binding": "Bound to Character on Acquire",
+        "location": "Too Hot to Handle, End Chest",
+        "description": "Shines with brilliant silver scales.",
+        "lines": [
+          "Nearly Finished\n\nOne of the following:\nInsightful Strength +6\nInsightful Dexterity +6\nInsightful Intelligence +6",
+          "Dodge +13%",
+          "Insightful Sheltering +18",
+          "Shining Silver Scales +35%",
+          "Green Augment Slot",
+          "Yellow Augment Slot",
+          "Mythic Cloak Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Shining Silver Scales +35%Shining Silver Scales +35%: This cloak is fashioned from shining silver Dragonscale, and is warded against the cold. +35% Enhancement bonus to Cold absorption.",
+        "adjacent": [
+          "Nearly FinishedNearly Finished: This item isn't quite finished, but it's only a step away from completion. Bring it to a Cannith Reforging Station and combine it with melted materials to restore this item to its full potential.One of the following:Insightful Strength +6Insightful Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Insight bonus to Strength.Insightful Dexterity +6Insightful Dexterity +6: This item makes the wearer more nimble and dexterous, granting a +6 Insight bonus to Dexterity.Insightful Intelligence +6Insightful Intelligence +6: This item focuses the power of the wearer's mind, granting a +6 Insight bonus to Intelligence.",
+          " Dodge +13% Dodge +13%: +13% Enhancement bonus to Dodge.",
+          "Insightful Sheltering +18Insightful Sheltering +18: +18 Insight bonus to Physical and Magical Resistance Ratings"
+        ],
+        "categories": [
+          "Minimum level 29 items",
+          "Binds to character",
+          "Binds on acquire",
+          "Blue Dragonscale items",
+          "Too Hot to Handle loot",
+          "Insightful Strength +6 items",
+          "Insightful Dexterity +6 items",
+          "Insightful Intelligence +6 items",
+          "Nearly Finished items",
+          "Dodge +13% items",
+          "Insightful Sheltering +18 items",
+          "Cold Absorption +35% items",
+          "Shining Silver Scales items",
+          "Green augment slot items",
+          "Yellow augment slot items",
+          "Mythic Cloak Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Cloak Enchantment items",
+          "Back items",
+          "Update 42 named items",
+          "Update 50 revamped named items"
+        ],
+        "old_grant": {
+          "name": "Shining Silver Scales",
+          "type": "Enhancement",
+          "value": "35"
+        },
+        "stated_bonus_type": "Enhancement",
+        "explicit_absorption_percent": 35,
+        "explicit_absorption_type": "Cold",
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Dodge",
+              "Enhancement",
+              13
+            ],
+            [
+              "Sheltering",
+              "Insight",
+              18
+            ]
+          ],
+          "revid": 634771
+        },
+        "passive_receipt": {
+          "name": "Silver Dragonscale Capelet",
+          "url": "/page/Item:Silver_Dragonscale_Capelet",
+          "ml": 29,
+          "slot": "Cloak",
+          "type": "Back items",
+          "item_revision": 634771,
+          "lines": [
+            "Nearly Finished",
+            "Dodge +13%",
+            "Insightful Sheltering +18"
+          ],
+          "coordinates": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        },
+        "owner_tokens": {
+          "finish_source": 634771,
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki_tail",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:5e6db248664fb49d7646b001238bfffb4be13cc0af5eeb9478679e56f50f0b43",
+          "affix_carrier_source": "partial:item:passive:3433d1459cf48da4757f24f973c938cb9f721665d329ceb2339208e63b0a1c91"
+        }
+      }
+    },
+    "Legendary Storna's Pendant": {
+      "ml": 33,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "url": "/page/Item:Legendary_Storna%27s_Pendant",
+      "revision": 685433,
+      "lines": [
+        "Sacred +14",
+        "Insightful Faith",
+        "Physical Sheltering +37",
+        "Profane Well Rounded +3",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Moon Augment Slot",
+        "Mythic Neck Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "1": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4."
+      },
+      "positions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Storna%27s_Pendant&oldid=685433",
+      "category": "Insightful Faith items",
+      "direct_fields": {
+        "raw": 5208,
+        "name": "Legendary Storna's Pendant",
+        "revision": 685433,
+        "url": "https://ddowiki.com/index.php?title=Item:Legendary_Storna%27s_Pendant&oldid=685433",
+        "ml": "33",
+        "item_type": "Jewelry / Necklace",
+        "printed_slot": "Neck",
+        "binding": "Bound to Account on Acquire",
+        "location": "The Darkness and the Light, end chest",
+        "description": "The pendant of Storna, Leader of the Night Brigade. Her connection to Shar is amplified out through this pendant, though those of other faiths may be able to use it to similar effect.",
+        "lines": [
+          "Sacred +14",
+          "Insightful Faith",
+          "Physical Sheltering +37",
+          "Profane Well Rounded +3",
+          "Green Augment Slot",
+          "Colorless Augment Slot",
+          "Moon Augment Slot",
+          "Mythic Neck Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltip": "Insightful FaithInsightful Faith: An item with this quality assists only wearers who have the ability to turn undead. Insightful Faith items provide Insight Bonuses to the owner's effective level for the turning check by +2, their maximum Hit Dice turned by +2, and their total Hit Dice turned by +4.",
+        "adjacent": [
+          "Sacred +14Sacred +14: An item with this quality assists only wearers who have the ability to turn undead. Sacred items provide an +14 Enhancement bonus to your effective level for Turning Undead.",
+          " Physical Sheltering +37 Physical Sheltering +37: +37 Enhancement bonus to Physical Resistance Rating",
+          "Profane Well Rounded +3Profane Well Rounded +3: +3 Profane bonus to all abilities."
+        ],
+        "categories": [
+          "Minimum level 33 items",
+          "Binds to account",
+          "Binds on acquire",
+          "Gem items",
+          "The Darkness and the Light loot",
+          "Sacred +14 items",
+          "Insightful Faith items",
+          "Physical Sheltering +37 items",
+          "Profane Well Rounded +3 items",
+          "Green augment slot items",
+          "Colorless augment slot items",
+          "Moon augment slot items",
+          "Mythic Neck Boost items",
+          "Generic Reaper Bonus items",
+          "Reaper Necklace Enchantment items",
+          "Neck items",
+          "Update 71 named items"
+        ],
+        "old_grant": {
+          "name": "Faith",
+          "type": "Bool",
+          "value": 1
+        },
+        "stated_bonus_type": "Insight",
+        "eligible_wearer": "only wearers who have the ability to turn undead",
+        "effective_turning_level": 2,
+        "maximum_hit_dice": 2,
+        "total_hit_dice": 4,
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Physical Sheltering",
+              "Enhancement",
+              37
+            ],
+            [
+              "Well Rounded",
+              "Profane",
+              3
+            ]
+          ],
+          "revid": 685433
+        },
+        "passive_receipt": {
+          "name": "Legendary Storna's Pendant",
+          "url": "/page/Item:Legendary_Storna%27s_Pendant",
+          "ml": 33,
+          "slot": "Necklace",
+          "type": "Neck items",
+          "item_revision": 685433,
+          "lines": [
+            "Sacred +14",
+            "Insightful Faith",
+            "Physical Sheltering +37",
+            "Profane Well Rounded +3"
+          ],
+          "coordinates": [
+            [
+              2,
+              0,
+              2
+            ],
+            [
+              3,
+              1,
+              3
+            ]
+          ],
+          "effect_revision": 682735
+        },
+        "armor_receipt": {
+          "name": "Legendary Storna's Pendant",
+          "url": "/page/Item:Legendary_Storna%27s_Pendant",
+          "revision": 685433,
+          "ml": 33,
+          "type": "Neck items",
+          "slot": "Necklace",
+          "positions": [
+            [
+              0,
+              0
+            ]
+          ],
+          "tooltips": {
+            "Sacred +14": "Wearers able to turn undead: +14 Enhancement to effective turning level."
+          },
+          "prefix": [
+            "Sacred +14"
+          ]
+        },
+        "prior_literal_receipt": null,
+        "prior_direct_flag": null,
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:f50f185d77817938d37bca2eca814a00aa80e5e00e73a0332e4a20bbd55204c4",
+          "affix_carrier_source": "partial:item:passive:88d43492f810d08d0f350fdb0e5325e8b255ffcc3a186d5d73507060dd0bdec9",
+          "armor_effect_source": "0bb7a5ef361864264e908a882d6015931d3f1c24e3176ed54a9b02041f121b95"
+        }
+      }
+    },
+    "Festival Luck Charms": {
+      "ml": 1,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Festival_Luck_Charms",
+      "revision": 742728,
+      "lines": [
+        "Good Luck - Reflex +1",
+        "Swim +10"
+      ],
+      "tooltips": {
+        "0": "Good Luck - Reflex +1Good Luck - Reflex +1: This item gives a +1 Luck bonus to Reflex saves."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Festival_Luck_Charms&oldid=742728",
+      "direct_fields": {
+        "raw": 2556,
+        "name": "Festival Luck Charms",
+        "revision": 742728,
+        "url": "https://ddowiki.com/index.php?title=Item:Festival_Luck_Charms&oldid=742728",
+        "lines": [
+          "Good Luck - Reflex +1",
+          "Swim +10"
+        ],
+        "tooltip": "Good Luck - Reflex +1Good Luck - Reflex +1: This item gives a +1 Luck bonus to Reflex saves.",
+        "adjacent": [
+          "Swim +10Swim +10: Passive: +10 Competence bonus to the Swim skill."
+        ],
+        "old_grant": {
+          "name": "Good Luck - Reflex",
+          "type": "Luck",
+          "value": "1"
+        },
+        "prior_metadata": {
+          "ml": 1,
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "quests": [
+            "DDO Store"
+          ],
+          "revid": 665219
+        },
+        "current_metadata": {
+          "ml": 1,
+          "slot": "Trinket",
+          "type": "Trinket items",
+          "quests": [
+            "DDO Store"
+          ],
+          "revid": 742728
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Swim",
+              "Competence",
+              10
+            ]
+          ],
+          "revid": 665219
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Swim",
+              "Competence",
+              10
+            ]
+          ],
+          "revid": 742728
+        },
+        "prior_passive_receipt": {
+          "name": "Festival Luck Charms",
+          "url": "/page/Item:Festival_Luck_Charms",
+          "ml": 1,
+          "type": "Trinket items",
+          "slot": "Trinket",
+          "item_revision": 665219,
+          "lines": [
+            "Good Luck - Reflex +1",
+            "Swim +10"
+          ],
+          "coordinates": [
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        "passive_receipt": {
+          "name": "Festival Luck Charms",
+          "url": "/page/Item:Festival_Luck_Charms",
+          "ml": 1,
+          "type": "Trinket items",
+          "slot": "Trinket",
+          "item_revision": 742728,
+          "lines": [
+            "Good Luck - Reflex +1",
+            "Swim +10"
+          ],
+          "coordinates": [
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        "prior_carrier_token": "partial:item:passive:c9897e2d893a876a254d3ca69655222fa878ce6b027c366245c075bb05ef38e1",
+        "csv_rows": {},
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:1e0a144a89f49382ec5235f4c46ae179893b5b1907185fce3a2034c76172b0bf",
+          "affix_carrier_source": "partial:item:passive:0f60831c6d91413acfdce1044a44cdb9e083c6d56f8fada9dbcb03b7a4c74bb1"
+        },
+        "printed_ml": "None",
+        "item_type": "Jewelry / Trinket",
+        "printed_slot": "Trinket",
+        "binding": "Bound to Account on Acquire",
+        "location": "DDO Store",
+        "description": "A short chain with three small, but lucky, adornments.",
+        "tips": "This item cannot be fed to sentient jewels.",
+        "categories": [
+          "No minimum level items",
+          "Binds to account",
+          "Binds on acquire",
+          "Gold items",
+          "Good Luck - Reflex +1 items",
+          "Swim +10 items",
+          "Non-sentient food items",
+          "Trinket items"
+        ],
+        "stated_bonus_type": "Luck",
+        "explicit_value": 1,
+        "explicit_scope": "Reflex saves"
+      }
+    },
+    "Duelist's Leathers (legacy) (level 8)": {
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_8)",
+      "revision": 744872,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+2 Enhancement Bonus",
+        "Feat: Mobility",
+        "Balance +7",
+        "Greater Nimbleness\nUpgradeable - Tier 2\n+2 Enhancement Bonus → +3 Enhancement Bonus\nUpgradeable - Tier 3\nGreater Nimbleness → Superior Nimbleness"
+      ],
+      "tooltips": {
+        "4": "Greater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4.\nUpgradeable - Tier 2\n+2 Enhancement Bonus+2 Enhancement Bonus: +2 enhancement bonus to Armor Class. → +3 Enhancement Bonus+3 Enhancement Bonus: +3 enhancement bonus to Armor Class.\nUpgradeable - Tier 3\nGreater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4. → Superior NimblenessSuperior Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 4 higher than normal, and its armor check penalty is reduced by 4."
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Duelist%27s_Leathers_(legacy)_(level_8)&oldid=744872",
+      "direct_fields": {
+        "raw": 1613,
+        "name": "Duelist's Leathers (legacy) (level 8)",
+        "revision": 744872,
+        "url": "https://ddowiki.com/index.php?title=Item:Duelist%27s_Leathers_(legacy)_(level_8)&oldid=744872",
+        "lines": [
+          "Upgradeable - Tier 1",
+          "+2 Enhancement Bonus",
+          "Feat: Mobility",
+          "Balance +7",
+          "Greater Nimbleness\nUpgradeable - Tier 2\n+2 Enhancement Bonus → +3 Enhancement Bonus\nUpgradeable - Tier 3\nGreater Nimbleness → Superior Nimbleness"
+        ],
+        "tooltip": "Greater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4.\nUpgradeable - Tier 2\n+2 Enhancement Bonus+2 Enhancement Bonus: +2 enhancement bonus to Armor Class. → +3 Enhancement Bonus+3 Enhancement Bonus: +3 enhancement bonus to Armor Class.\nUpgradeable - Tier 3\nGreater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4. → Superior NimblenessSuperior Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 4 higher than normal, and its armor check penalty is reduced by 4.",
+        "adjacent": [
+          "Upgradeable - Tier 1",
+          "+2 Enhancement Bonus+2 Enhancement Bonus: +2 enhancement bonus to Armor Class.",
+          "Feat: MobilityFeat: Mobility: While equipped this armor grants the wielder the Mobility feat: increases the maximum dexterity bonus permitted by armor and tower shields by 2, adds a +4 bonus to Armor Class while tumbling, and gain a 2% dodge bonus.",
+          "Balance +7Balance +7: Passive: +7 Competence bonus to the Balance skill."
+        ],
+        "old_grant": {
+          "name": "Greater Nimbleness",
+          "type": "Bool",
+          "value": 1
+        },
+        "prior_metadata": {
+          "ml": 8,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 708551
+        },
+        "current_metadata": {
+          "ml": 8,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Treasure of Crystal Cove"
+          ],
+          "revid": 744872
+        },
+        "prior_typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              2
+            ],
+            [
+              "Balance",
+              "Competence",
+              7
+            ]
+          ],
+          "revid": 708551
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Enhancement Bonus (Armor)",
+              "Enhancement",
+              2
+            ],
+            [
+              "Balance",
+              "Competence",
+              7
+            ]
+          ],
+          "revid": 744872
+        },
+        "prior_passive_receipt": {
+          "name": "Duelist's Leathers (legacy) (level 8)",
+          "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_8)",
+          "ml": 8,
+          "slot": "Armor",
+          "type": "Light armor",
+          "item_revision": 708551,
+          "lines": [
+            "Upgradeable - Tier 1",
+            "+2 Enhancement Bonus",
+            "Feat: Mobility",
+            "Balance +7"
+          ],
+          "coordinates": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ]
+        },
+        "passive_receipt": {
+          "name": "Duelist's Leathers (legacy) (level 8)",
+          "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_8)",
+          "ml": 8,
+          "slot": "Armor",
+          "type": "Light armor",
+          "item_revision": 744872,
+          "lines": [
+            "Upgradeable - Tier 1",
+            "+2 Enhancement Bonus",
+            "Feat: Mobility",
+            "Balance +7"
+          ],
+          "coordinates": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ]
+        },
+        "prior_carrier_token": "partial:item:passive:62b1fa9424d84465d9b7910006a2e3d584a630660d9bebd0d7f7145195b9235e",
+        "csv_rows": {
+          "fixed_ranked_equipment.csv": {
+            "prior": "Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(legacy)_(level_8),1,Bool,8,Armor,Light armor,Duelist's Leathers (legacy) (level 8),708551,2,1",
+            "current": "Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(legacy)_(level_8),1,Bool,8,Armor,Light armor,Duelist's Leathers (legacy) (level 8),744872,2,1"
+          },
+          "cove_tier_labels.csv": {
+            "prior": "Upgradeable - Tier,708551,/page/Item:Duelist%27s_Leathers_(legacy)_(level_8),1,Untyped,8,Armor,Light armor,Duelist's Leathers (legacy) (level 8),708551,0,1,8,Light armor",
+            "current": "Upgradeable - Tier,744872,/page/Item:Duelist%27s_Leathers_(legacy)_(level_8),1,Untyped,8,Armor,Light armor,Duelist's Leathers (legacy) (level 8),744872,0,1,8,Light armor"
+          }
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_item_revision",
+          "affix_carrier_source": "partial:item:passive:75f58f79efe88684dfedfae43848af034baa0157b8cda2fdcf0305e4410f891c"
+        },
+        "printed_ml": "8",
+        "armor_type": "Light Armor",
+        "armor_bonus": "+6",
+        "binding": "Bound to Account on Acquire",
+        "location": "Treasure of Crystal Cove, Turn in 650  375  20  at Dusty Old Treasure of Crystal Cove",
+        "description": "When pirates who prefer light blades in battle need armor, this is the kind of item they will put their money on- a lightweight vest of leather or hide that allows plenty of stylish movement in combat.",
+        "upgrade": "Treasure of Crystal Cove",
+        "categories": [
+          "Binds to account",
+          "Binds on acquire",
+          "Leather items",
+          "Mobility items",
+          "Balance +7 items",
+          "Greater Nimbleness items",
+          "Superior Nimbleness items",
+          "Treasure of Crystal Cove reward items",
+          "Minimum level 8 armor",
+          "Items",
+          "Light armor",
+          "Treasure of Crystal Cove legacy reward items"
+        ],
+        "stated_bonus_type": null,
+        "maximum_dexterity_bonus_increase": 2,
+        "armor_check_penalty_reduction": 4,
+        "nested_upgrade_maximum_dexterity_bonus_increase": 4,
+        "nested_tier2_enhancement": 3
       }
     }
   }

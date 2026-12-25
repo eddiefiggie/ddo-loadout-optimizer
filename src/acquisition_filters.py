@@ -78,7 +78,7 @@ WARBLADE_SIGIL_RECIPES = {
     "Medium Armor of the Warblade's Reflection": 685466,
     "Outfit of the Warblade's Reflection": 685488,
     "Robe of the Warblade's Reflection": 685527,
-    "Reflection of the Warblade": 634179,
+    "Reflection of the Warblade": 744106,
 }
 
 

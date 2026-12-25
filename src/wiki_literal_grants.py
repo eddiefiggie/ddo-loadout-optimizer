@@ -1336,6 +1336,19 @@ def restore(item, meta, receipt=None):
                 "Dawn's Herald-Charm": (629324, 10, "Necklace", "Neck items", 1, "https://ddowiki.com/index.php?title=Item:Dawn%27s_Herald-Charm&oldid=629324", [[1, 0], [2, 1]]),
                 "Drowned Priest's Torch": (629663, 24, "Weapon", "Clubs", 3, "https://ddowiki.com/index.php?title=Item:Drowned_Priest%27s_Torch&oldid=629663", [[3, 0]]),
             }.get(name)
+            later = {"Legendary Dawn's Herald-Charm": (632037, 29, 'Necklace', 'Neck items', 1, 'https://ddowiki.com/index.php?title=Item:Legendary_Dawn%27s_Herald-Charm&oldid=632037', [[1, 0], [2, 1]], 'c32384d83aec7a26fa0038a52fa1d3d5e6465737f7e0005f8b5367942418e499'), "Legendary Storna's Pendant": (685433, 33, 'Necklace', 'Neck items', 1, 'https://ddowiki.com/index.php?title=Item:Legendary_Storna%27s_Pendant&oldid=685433', [[1, 0]], '56c0955412ac84e126d0406b95781e374ba2e1504a5089aa89ef2f202a1337da')}.get(name)
+            if later is not None:
+                exact = later[:-1]
+                fields = observed.get("direct_fields", {})
+                if (digest(fields) != later[-1] or o.get("source_evidence_sha") != later[-1]
+                        or lines != fields["lines"] or fields["old_grant"] != dict(name="Faith", type="Bool", value=1)
+                        or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                        or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                        or _rows(SHARD / "armor_effect_prefixes.json").get(name) != fields["armor_receipt"]
+                        or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                    raise ValueError(f"{name}: changed exact Insightful Faith source")
+                if fields["prior_literal_receipt"] is not None and proof["occurrences"][1:] != fields["prior_literal_receipt"]["occurrences"]:
+                    raise ValueError(f"{name}: changed separate Sacred source field or qualifier")
             if exact is None:
                 raise ValueError(f"{name}: unsupported exact Insightful Faith")
             rev, ml, slot, typ, position, permalink, positions = exact
@@ -1931,6 +1944,123 @@ def restore(item, meta, receipt=None):
                     or fields["named_blood_csv"] not in (SHARD / "fixed_named_effect_families.csv").read_text().splitlines()
                     or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
                 raise ValueError(f"{name}: changed exact compound absorption or adjacent source")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_good_luck_base_rank":
+            # Top-level +2 Luck to all saves and skill checks; nested +3 is an upgrade.
+            exact = {'Idol of Fortune': (631520, 25, 1, 'c76b9177ee62fa6e2e2336334865df7a4885c15627c9178203508402e4c53747'), 'Manual of Stealthy Pilfering': (633424, 26, 0, '6fbdc65680378d6d49894464859b110b42889c232c37073039323701e264ed62')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], pos, o.get("source_evidence_sha")) != expected
+                    or proof["slot"] != "Trinket" or proof["type"] != "Trinket items" or raw != 0
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != "Good Luck +2" or fields["old_grant"] != dict(name="Good Luck", type="Luck", value="2")
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / fields["receipt_file"])[name] != fields["adjacent_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact Good Luck rank, scope or adjacent owner")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_orb_elemental_absorption":
+            # Preserve the existing compound carrier. These variants explicitly grant passive
+            # Enhancement absorption in five channels after resistance; do not add new scores.
+            exact = {'Golden Orb of Death (level 26)': (700642, 26, 20, '5eec119e55df44d66d75cbd49a1c1fe7c0a53d1d6c99d6a1763dd621f7c24e69'), 'Golden Orb of Death (level 7)': (700643, 7, 10, '893b1e060a398d4413a921ab5ba1cba8856429b866f4f65d1b9fd5320b5f451d')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], fields.get("explicit_absorption_percent"), o.get("source_evidence_sha")) != expected
+                    or proof["slot"] != "Offhand" or proof["type"] != "Orbs" or (pos, raw) != (1, 0)
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[1, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get("1") != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != f"Elemental Absorption +{expected[2]}%" or fields["old_grant"] != dict(name="Elemental Absorption", type="Enhancement", value=str(expected[2]))
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact elemental absorption, scope or adjacent owner")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_named_marker_1159":
+            # Exact distinct named occurrences, not new scores; preserve prior source owners.
+            exact = {'Resplendant Fury': (634196, 15, 5, 1, 'Coalesced Flame', 'd8f809e4b8eb7d9302304cc9ac808459b81f2a1f1db09f717e664dc274b538e0'), 'Reflection of the Warblade': (744106, 33, 1, 0, 'Legendary Mineral', '36ae64358512b95b8843e8e7627c3583042df270372636d5a60a5f00dcbccf7a')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], pos, raw, o["printed"], o.get("source_evidence_sha")) != expected
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, raw]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or fields["old_grant"] != dict(name=expected[4], type="Bool", value=1)
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact named effect, scope or adjacent owner")
+            if name == "Resplendant Fury":
+                if (proof["slot"] != "Offhand" or proof["type"] != "Orbs"
+                        or proof["occurrences"][:1] != fields["prior_literal_receipt"]["occurrences"]
+                        or _rows(SHARD / "ordered_numeric_category_rows.json")[name] != fields["ordered_receipt"]
+                        or fields["lore_csv"] not in (SHARD / "fixed_wards_lore.csv").read_text().splitlines()):
+                    raise ValueError(f"{name}: changed separate Radiance ownership")
+            elif name == "Reflection of the Warblade":
+                from src import acquisition_filters as AC
+                if (proof["slot"] != "Weapon" or proof["type"] != "Long Swords"
+                        or meta != fields["current_metadata"]
+                        or _rows(SHARD / "armor_effect_prefixes.json")[name] != fields["armor_receipt"]
+                        or AC.WARBLADE_SIGIL_RECIPES[name] != r
+                        or any(v["current"] not in (SHARD / f).read_text().splitlines() for f, v in fields["csv_rows"].items())):
+                    raise ValueError(f"{name}: changed independently verified Warblade revision or recipe")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "exact_shining_silver_scales":
+            # Explicit +35% Enhancement Cold absorption, existing named carrier only.
+            fields = observed.get("direct_fields", {})
+            exact = "2508a0f9a9eda46dbf0b8104d9894c4155abe9667d0217649c57ef5da8e75749"
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Silver Dragonscale Capelet", 634771, 29, "Cloak", "Back items", 3, 0)
+                    or digest(fields) != exact or o.get("source_evidence_sha") != exact or lines != fields["lines"]
+                    or observed.get("positions") != [[3, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get("3") != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != "Shining Silver Scales +35%" or fields["old_grant"] != dict(name="Shining Silver Scales", type="Enhancement", value="35")
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())):
+                raise ValueError(f"{name}: changed exact Cold absorption or adjacent owner")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_luck_nimble_variant":
+            # Explicit Reflex-only Luck and the legacy tier-one Greater Nimbleness,
+            # separate from the nested tier-three Superior Nimbleness upgrade.
+            exact = {'Festival Luck Charms': (742728, 1, 'Trinket', 'Trinket items', 0, '202793c66c249966528fd8ea5edae19eefabc0dc96721f5e3c6cf9fa7b8a9bfa'), "Duelist's Leathers (legacy) (level 8)": (744872, 8, 'Armor', 'Light armor', 4, '663d6d21aa81d42bf6117dcef14a54688da8fc2a73ee6fdbd53ae4f0a863e9ac')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], proof["slot"], proof["type"], pos, o.get("source_evidence_sha")) != expected
+                    or raw != 0 or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or meta != fields["current_metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or any(v["current"] not in (SHARD / f).read_text().splitlines() for f, v in fields["csv_rows"].items())):
+                raise ValueError(f"{name}: changed exact Luck or Nimbleness variant/qualifier")
             grant = fields["old_grant"]
             if grant in out:
                 raise ValueError(f"{name}: duplicate literal source effect")
