@@ -6308,8 +6308,10 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         positions = {entry["raw"] for entry in proof["occurrences"]}
         assert [affix for i, affix in enumerate(result) if i not in positions] == item["affixes"]
         wrong = deepcopy(proof)
-        wrong["occurrences"][0]["tooltip"] += " Sonic"
-        with TestCase().assertRaisesRegex(ValueError, "direct passive"):
+        target = next(entry for entry in wrong["occurrences"]
+                      if entry["table"] == source.DIRECT_PASSIVE and entry["raw"] == idx)
+        target["tooltip"] += " Sonic"
+        with TestCase().assertRaisesRegex(ValueError, "direct passive|separate fixed Strength receipt"):
             source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta, wrong)
 
 
@@ -9947,3 +9949,91 @@ def test_direct_exact_murlynd_spoon_manual_daily_use():
         bad["occurrences"][0][key] = wrong
         with TestCase().assertRaises(ValueError):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_pendant_and_bracelet_activation_qualifiers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    rows = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))
+    proofs = source._rows(source.RECEIPTS)
+    for index, name, revision, marker, charges, daily in (
+        (6250, "Phiarlan's Pendant of Time", 744022, "Warp Time", 1, 1),
+        (581, "Bracelet of Friends", 742038, "Summon Party Member", 10, None),
+    ):
+        item, meta, proof, observed = raw[index], HM.load()["records"][name], proofs[name], rows[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == observed["revision"] == revision
+        occurrence, = proof["occurrences"]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (0, 0, f"{marker} — {charges} Charges")
+        assert occurrence["uses_per_day"] == daily
+        assert occurrence["tooltip"] == observed["tooltips"]["0"]
+        assert source.restore(item, meta)["affixes"] == [dict(name=marker + " clicky", type="Bool", value=1)]
+        for key, wrong in (("charges", charges + 1), ("uses_per_day", 2), ("printed_recharge_per_day", 1), ("tooltip", occurrence["tooltip"] + " "), ("printed_tips", [])):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_greater_bracelet_and_ointment_qualifiers():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    rows = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))
+    proofs = source._rows(source.RECEIPTS)
+    for index, name, revision, marker, charges in (
+        (3011, "Greater Bracelet of Friends", 742901, "Summon Adventuring Party", 10),
+        (3412, "Keoghtom's Ointment", 743166, "Keoghtom's Ointment", 5),
+    ):
+        item, meta, proof, observed = raw[index], HM.load()["records"][name], proofs[name], rows[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == observed["revision"] == revision
+        occurrence, = proof["occurrences"]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (0, 0, f"{marker} — {charges} Charges")
+        assert occurrence["uses_per_day"] is None
+        assert occurrence["tooltip"] == observed["tooltips"]["0"]
+        assert source.restore(item, meta)["affixes"] == [dict(name=marker + " clicky", type="Bool", value=1)]
+        mutations = [("charges", charges + 1), ("uses_per_day", 1), ("printed_recharge_per_day", 1), ("tooltip", occurrence["tooltip"] + " "), ("printed_tips", [])]
+        if name == "Keoghtom's Ointment":
+            mutations.append(("printed_consumption", ""))
+        for key, wrong in mutations:
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+
+
+def test_direct_exact_titan_roc_activations_remain_separate():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    rows = source._rows(source.SHARD / (source.DIRECT_ACTIVATION + ".json"))
+    proofs = source._rows(source.RECEIPTS)
+    for index, name, revision, marker, charges, daily in (
+        (2887, "Gloves of Titan's Grip", 631143, "Titan's Grip", 3, 1),
+        (3765, "Legendary Cape of the Roc", 631910, "Roc's Strength", 5, 5),
+    ):
+        item, meta, proof, observed = raw[index], HM.load()["records"][name], proofs[name], rows[name]
+        assert item["name"] == name
+        assert meta["revid"] == proof["revision"] == observed["revision"] == revision
+        occurrence = proof["occurrences"][0]
+        assert (occurrence["position"], occurrence["raw"], occurrence["printed"]) == (0, 0, f"{marker} — {charges} Charges (Recharged/Day:{daily})")
+        assert occurrence["charges"] == charges and occurrence["uses_per_day"] == daily
+        result = source.restore(item, meta)["affixes"]
+        assert result[0] == dict(name=marker + " clicky", type="Bool", value=1)
+        if index == 2887:
+            assert result[1:] == [dict(name="Strength", type="Enhancement", value="6")]
+        else:
+            assert len(result) == 1
+        for key, wrong in (("charges", charges + 1), ("printed_recharge_per_day", daily + 1), ("tooltip", occurrence["tooltip"] + " "), ("printed_adjacent_tooltips", []), ("printed_conditional_reaper", [])):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = wrong
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)

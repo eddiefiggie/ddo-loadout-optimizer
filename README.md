@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12242026.10 sources six additional fixed placements from exact revision-bound DDO Wiki fields: Phiarlan's Pendant of Time, both Bracelets of Friends, Keoghtom's Ointment, Gloves of Titan's Grip, and Legendary Cape of the Roc. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,048 of 26,528 (98.19%), leaving 480 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12242026.9 sources five additional fixed placements from exact revision-bound DDO Wiki fields: the Club of the Holy Flame (starter) Greater Good marker, Archivist's Necklace Minor Mnemonic Aid, both Devoted Goggles Heal and Power I, and Murlynd's Spoon. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,042 of 26,528 (98.17%), leaving 486 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12242026.8 sources twelve additional fixed item placements from exact revision-bound DDO Wiki fields: five explicitly charged item activations and seven printed Wizardry suffixes. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,037 of 26,528 (98.15%), leaving 491 fallbacks. Ordinary sets, crafting and scoring are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -250,7 +252,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12242026.9 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12242026.10 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
