@@ -5725,17 +5725,12 @@
         "affix_carrier_source": "numeric:86aa03e0b707d6b407a4486ec0b633970e79e5e3c7724b752b2718209047a221"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Party Member clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Bracelet of Friends",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:14981208d353e7ee4b74bd1e8b3437ad0618521fc48c976af75e4f7c73027b3b"
+        "url_source": "wiki_receipt_path:14981208d353e7ee4b74bd1e8b3437ad0618521fc48c976af75e4f7c73027b3b",
+        "literal_wiki_source": "320f6df9985abcba9298a6f20319d606b4b71a7d08dc97bd6beead5e4a2bd988"
     },
     {
         "affixes": [],
@@ -28286,19 +28281,13 @@
         "pack_source": "wiki_quests_export:The Necropolis, Part 4"
     },
     {
-        "affixes": [
-            {
-                "name": "Titan's Grip clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Gloves of Titan's Grip",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "literal_wiki_source": "722f92f213f57ca97b26cf02564d945e24dc9c7493b177439d240514d8a851be"
+        "literal_wiki_source": "4658278ffcbd62e6f8e1f0b1d07465dc7af773115c6156593c9ab759352b5cce"
     },
     {
         "affixes": [],
@@ -29550,17 +29539,12 @@
         "literal_wiki_source": "ae26c0aaf14c830ae5c76297c636780667c6080331f988d8b135a3d2fbaaf1f7"
     },
     {
-        "affixes": [
-            {
-                "name": "Summon Adventuring Party clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Greater Bracelet of Friends",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0f1497671332818b325a9c751c708b3e4f39a3a715343a9281ac0da2bf5adcdd"
+        "url_source": "wiki_receipt_path:0f1497671332818b325a9c751c708b3e4f39a3a715343a9281ac0da2bf5adcdd",
+        "literal_wiki_source": "f6eeba545351e99459c1b30e2b46777ad0f1110fd130587aece71ee0d0d9afa2"
     },
     {
         "affixes": [],
@@ -33457,17 +33441,12 @@
         "armor_effect_source": "a6c57dc665547635ae1d9c80e8dc11beb3f4c5705eaf168ea67ab6555f0dfd20"
     },
     {
-        "affixes": [
-            {
-                "name": "Keoghtom's Ointment clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Keoghtom's Ointment",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5aa7fbad2f1a97656dac33bd69aa6a3d8d8395a93255c35023695031e3ce98a0"
+        "url_source": "wiki_receipt_path:5aa7fbad2f1a97656dac33bd69aa6a3d8d8395a93255c35023695031e3ce98a0",
+        "literal_wiki_source": "27a1cfde564a34c7bfafc7651b5ef2f34d88680c8d0af30ebb989d5cdd6edd50"
     },
     {
         "affixes": [],
@@ -37037,18 +37016,13 @@
         "pack_source": "wiki_access:8659f3e30394d662c6a74ff3146e324ba058b2b36e96d8380605051fb86ed93b"
     },
     {
-        "affixes": [
-            {
-                "name": "Roc's Strength clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cape of the Roc",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:de688176a19eadb037e4041249e6557a3fcb12086e39b3653bff4a6b509bc32b"
+        "affix_carrier_source": "partial:item:passive:de688176a19eadb037e4041249e6557a3fcb12086e39b3653bff4a6b509bc32b",
+        "literal_wiki_source": "f3a902d491b85743cf69c25f9dbbccea6255d7f7450dd61295571ab14f53ac72"
     },
     {
         "affixes": [],
@@ -61779,17 +61753,12 @@
         "affix_carrier_source": "numeric:973eaffcfc9fe6c2e0e67d59206c461496db603d5231020d0460262b83a31248"
     },
     {
-        "affixes": [
-            {
-                "name": "Warp Time clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Phiarlan's Pendant of Time",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dc74d887dd4838f4ab29e799f5cffe02430d91081d0249db20c301a8cdd4e856"
+        "url_source": "wiki_receipt_path:dc74d887dd4838f4ab29e799f5cffe02430d91081d0249db20c301a8cdd4e856",
+        "literal_wiki_source": "209e926be96f1750f025a56cc0ccf543aca10fe99dc44a3235d277992cd0b4b6"
     },
     {
         "affixes": [],
