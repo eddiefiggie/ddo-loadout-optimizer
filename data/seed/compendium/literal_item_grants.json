@@ -345,11 +345,12 @@
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Shadowmail (level 16)": {
-      "revision": 708483,
-      "url": "/page/Item:Shadowmail_(level_16)",
       "ml": 16,
       "slot": "Armor",
       "type": "Medium armor",
+      "url": "/page/Item:Shadowmail_(level_16)",
+      "revision": 708483,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
         {
           "raw": 0,
@@ -357,9 +358,62 @@
           "position": 1,
           "printed": "Twilight",
           "kind": "presence"
+        },
+        {
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "raw": 1,
+          "kind": "exact_existing_wizardry_rank",
+          "printed": "Wizardry VII",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 7,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Armor)",
+                "Enhancement",
+                4
+              ],
+              [
+                "Wizardry",
+                "Enhancement",
+                7
+              ],
+              [
+                "Spell Lore",
+                "Equipment",
+                3
+              ]
+            ],
+            "revid": 708483
+          },
+          "source_prefix": {
+            "name": "Shadowmail (level 16)",
+            "url": "/page/Item:Shadowmail_(level_16)",
+            "ml": 16,
+            "slot": "Armor",
+            "type": "Medium armor",
+            "revision": 708483,
+            "prefix": [
+              "+4 Enhancement Bonus",
+              "Twilight",
+              "One of the following spell powers",
+              "Wizardry VII",
+              "Spell Lore III"
+            ],
+            "positions": [
+              [
+                4,
+                2,
+                2
+              ]
+            ],
+            "armor_bonus": 12
+          }
         }
-      ],
-      "residual": "15160712ac2ba4e5d3fbf482709a1242c2cc0dff5a0a25ebab481ec12cd806cc"
+      ]
     },
     "Shadowmail (level 17)": {
       "revision": 708485,
@@ -396,11 +450,12 @@
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Shadowmail (level 23)": {
-      "revision": 708492,
-      "url": "/page/Item:Shadowmail_(level_23)",
       "ml": 23,
       "slot": "Armor",
       "type": "Medium armor",
+      "url": "/page/Item:Shadowmail_(level_23)",
+      "revision": 708492,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
         {
           "raw": 0,
@@ -408,16 +463,70 @@
           "position": 1,
           "printed": "Greater Twilight",
           "kind": "presence"
+        },
+        {
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "raw": 1,
+          "kind": "exact_existing_wizardry_rank",
+          "printed": "Wizardry IX",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 9,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Armor)",
+                "Enhancement",
+                6
+              ],
+              [
+                "Wizardry",
+                "Enhancement",
+                9
+              ],
+              [
+                "Spell Lore",
+                "Equipment",
+                3
+              ]
+            ],
+            "revid": 708492
+          },
+          "source_prefix": {
+            "name": "Shadowmail (level 23)",
+            "url": "/page/Item:Shadowmail_(level_23)",
+            "ml": 23,
+            "slot": "Armor",
+            "type": "Medium armor",
+            "revision": 708492,
+            "prefix": [
+              "+6 Enhancement Bonus",
+              "Greater Twilight",
+              "One of the following spell powers",
+              "Wizardry IX",
+              "Spell Lore III"
+            ],
+            "positions": [
+              [
+                4,
+                2,
+                2
+              ]
+            ],
+            "armor_bonus": 17
+          }
         }
-      ],
-      "residual": "56b5e31bd538c78d8d21f8812f8ee59ce99baa7e34f200ef06ddad13ae0904ac"
+      ]
     },
     "Shadowmail (level 24)": {
-      "revision": 708494,
-      "url": "/page/Item:Shadowmail_(level_24)",
       "ml": 24,
       "slot": "Armor",
       "type": "Medium armor",
+      "url": "/page/Item:Shadowmail_(level_24)",
+      "revision": 708494,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
         {
           "raw": 0,
@@ -425,9 +534,62 @@
           "position": 1,
           "printed": "Greater Twilight",
           "kind": "presence"
+        },
+        {
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "raw": 1,
+          "kind": "exact_existing_wizardry_rank",
+          "printed": "Wizardry IX",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 9,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Enhancement Bonus (Armor)",
+                "Enhancement",
+                7
+              ],
+              [
+                "Wizardry",
+                "Enhancement",
+                9
+              ],
+              [
+                "Spell Lore",
+                "Equipment",
+                6
+              ]
+            ],
+            "revid": 708494
+          },
+          "source_prefix": {
+            "name": "Shadowmail (level 24)",
+            "url": "/page/Item:Shadowmail_(level_24)",
+            "ml": 24,
+            "slot": "Armor",
+            "type": "Medium armor",
+            "revision": 708494,
+            "prefix": [
+              "+7 Enhancement Bonus",
+              "Greater Twilight",
+              "One of the following spell powers",
+              "Wizardry IX",
+              "Spell Lore VI"
+            ],
+            "positions": [
+              [
+                4,
+                2,
+                2
+              ]
+            ],
+            "armor_bonus": 18
+          }
         }
-      ],
-      "residual": "56b5e31bd538c78d8d21f8812f8ee59ce99baa7e34f200ef06ddad13ae0904ac"
+      ]
     },
     "Shadowmail (level 25)": {
       "revision": 708495,
@@ -2589,7 +2751,7 @@
       "type": "Waist items",
       "url": "/page/Item:Calitomes%27_Sash",
       "revision": 628848,
-      "residual": "afa03fc7544a72c0a041514a00ac4b8bfbdb4488e857be40ab4a2fd5a6ae850d",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
         {
           "table": "direct_item_manual_activations",
@@ -2598,6 +2760,60 @@
           "printed": "Greater Spark - 3 Charges (Recharged/Day: 3)",
           "kind": "direct_manual_activation",
           "tooltip": "Greater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes."
+        },
+        {
+          "table": "direct_item_passive_values",
+          "position": 1,
+          "raw": 1,
+          "kind": "direct_exact_calitomes_wizardry",
+          "printed": "Wizardry VI",
+          "tooltip": " Wizardry VIWizardry VI: This item grants the wearer +150 maximum spell points. Sorcerers and Favored Souls gain up to double spell points from items.",
+          "printed_ml": "18",
+          "printed_item_type": "Clothing / Belt",
+          "printed_slot": "Waist",
+          "printed_binding": "Bound to Character on Acquire, Exclusive",
+          "printed_location": "Sins of Attrition, Any End Chest; Tower of Despair, Nythirios chest",
+          "printed_description": "This finely embroidered azure sash was worn by the Air Savant, Calitomes, when she journeyed to Shavarath to assist the Angelic Host.",
+          "rank_categories": [
+            "Minimum level 18 items",
+            "Binds to character",
+            "Binds on acquire",
+            "Exclusive",
+            "Leather items",
+            "Sins of Attrition loot",
+            "Greater Spark items",
+            "Wizardry VI items",
+            "Air Savant set items",
+            "Generic Reaper Bonus items",
+            "Reaper Belt Enchantment items",
+            "Waist items",
+            "Tower of Despair loot"
+          ],
+          "printed_adjacent_tooltips": [
+            "Greater SparkGreater Spark: When Activated, this effect provides a +20 Alchemical bonus to your Electric Spell Power for three minutes. - 3 Charges (Recharged/Day: 3)",
+            "Air SavantAir Savant: This item is one of the two pieces of the Air Savant set. When both items are equipped, you gain a +2% Artifact bonus to your Electric Spell Critical Chance."
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Belt EnchantmentReaper Belt Enchantment: +10 Reaper Bonus to hit points, and +3 PRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Calitomes%27_Sash&oldid=628848",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 6,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Wizardry",
+                "Enhancement",
+                6
+              ]
+            ],
+            "revid": 628848
+          }
         }
       ]
     },
@@ -2848,10 +3064,135 @@
       "ml": 11,
       "slot": "Necklace",
       "type": "Neck items",
-      "revision": 629778,
       "url": "/page/Item:Emerald_Claw_Talisman",
-      "residual": "ec7dc6190b7cb3d339f0e14b2ced79e3aaebaa67447ed5f750f6d497467cc46c",
+      "revision": 629778,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_talisman_epic_ruby",
+          "printed": "Symbol of Fear  — 3 Charges",
+          "tooltip": "Symbol of Fear Symbol of Fear Caster level: 11Charges: 3 (3/day) — 3 Charges",
+          "printed_ml": "11",
+          "ml_category": "Minimum level 11 items",
+          "printed_item_type": "Jewelry / Necklace",
+          "printed_slot": "Neck",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "The Cursed Crypt, Altar; upgraded from Emerald Claw Pendant",
+          "printed_upgrade": "Accursed Ascension",
+          "printed_description": "This Talisman of the Emerald Claw has been transformed by the altars of blood, darkness and damnation.",
+          "printed_tips": "This is the third and final upgrade to the Emerald Claw Nugget which you can get from Pok Tranh in the Necropolis.\nIf you have any upgraded version of the Emerald Claw Nugget (amulet, pendant or talisman), talking and accepting the Silver Flame Nugget from Jakob Izakanos will delete the Emerald Claw nugget and replace it with an un-upgraded Silver Flame nugget.",
+          "rank_categories": [
+            "Minimum level 11 items",
+            "Binds to character",
+            "Binds on acquire",
+            "Gold items",
+            "The Cursed Crypt loot",
+            "Symbol of Fear clicky items",
+            "Diplomacy +11 items",
+            "Intimidate +11 items",
+            "Fearsome items",
+            "Generic Reaper Bonus items",
+            "Reaper Necklace Enchantment items",
+            "Neck items"
+          ],
+          "printed_adjacent_tooltips": [
+            "Diplomacy +11Diplomacy +11: Passive: +11 Competence bonus to the Diplomacy skill.",
+            "Intimidate +11Intimidate +11: Passive: +11 Competence bonus to the Intimidate skill.",
+            "FearsomeFearsome: This item causes those who strike the user to be overcome with terror, as from the Fear spell."
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Necklace EnchantmentReaper Necklace Enchantment: +2 Reaper Bonus to melee, ranged and spell power and +2 PRR/MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Emerald_Claw_Talisman&oldid=629778",
+          "prior_metadata_revision": 629778,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Diplomacy",
+                "Competence",
+                11
+              ],
+              [
+                "Intimidate",
+                "Competence",
+                11
+              ],
+              [
+                "Fearsome",
+                "Bool",
+                1
+              ]
+            ],
+            "revid": 629778
+          },
+          "category": "Symbol of Fear clicky items",
+          "caster_level": 11,
+          "charges": 3,
+          "uses_per_day": 3,
+          "printed_recharge_per_day": null,
+          "prior_activated_row": {
+            "name": "Emerald Claw Talisman",
+            "url": "/page/Item:Emerald_Claw_Talisman",
+            "ml": 11,
+            "slot": "Necklace",
+            "type": "Neck items",
+            "item_revision": 629778,
+            "source_kind": "individual item",
+            "activation": "Symbol of Fear — 3 Charges",
+            "lines": [
+              "Symbol of Fear — 3 Charges",
+              "Diplomacy +11",
+              "Intimidate +11"
+            ],
+            "coordinates": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                1,
+                2
+              ]
+            ]
+          },
+          "current_activated_row": {
+            "name": "Emerald Claw Talisman",
+            "url": "/page/Item:Emerald_Claw_Talisman",
+            "ml": 11,
+            "slot": "Necklace",
+            "type": "Neck items",
+            "item_revision": 629778,
+            "source_kind": "individual item",
+            "activation": "Symbol of Fear — 3 Charges",
+            "lines": [
+              "Symbol of Fear — 3 Charges",
+              "Diplomacy +11",
+              "Intimidate +11"
+            ],
+            "coordinates": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                1,
+                2
+              ]
+            ]
+          },
+          "prior_carrier": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e",
+          "current_carrier": "partial:item:activated:b843a56324f670e40e7c4aa16a4b2220eea60c687473704745e2a6d4422f3e2e"
+        },
         {
           "table": "direct_item_literal_flags",
           "raw": 1,
@@ -5162,13 +5503,66 @@
       ]
     },
     "Molb's Fist": {
-      "url": "/page/Item:Molb%27s_Fist",
       "ml": 7,
       "slot": "Gloves",
       "type": "Hand items",
+      "url": "/page/Item:Molb%27s_Fist",
       "revision": 633513,
-      "residual": "382243c3cd510d4e516063c686ddb54242d9b539774330bd7b4bb0b8bc2a9d67",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
+        {
+          "table": "armor_effect_prefixes",
+          "position": 0,
+          "raw": 0,
+          "kind": "exact_existing_wizardry_rank",
+          "printed": "Wizardry II",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 2,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Wizardry",
+                "Enhancement",
+                2
+              ],
+              [
+                "Cold Lore",
+                "Equipment",
+                13
+              ]
+            ],
+            "revid": 633513
+          },
+          "source_prefix": {
+            "name": "Molb's Fist",
+            "url": "/page/Item:Molb%27s_Fist",
+            "type": "Hand items",
+            "slot": "Gloves",
+            "ml": 7,
+            "revision": 633513,
+            "prefix": [
+              "Wizardry II",
+              "Efficient Metamagic - Enlarge I",
+              "Ice Lore III"
+            ],
+            "positions": [
+              [
+                1,
+                1
+              ]
+            ],
+            "metamagic_rule": {
+              "url": "https://ddowiki.com/page/Efficient_Metamagic",
+              "revision": 741329,
+              "stated_bonus_type": null,
+              "discount_sp": {
+                "Enlarge": 1
+              }
+            }
+          }
+        },
         {
           "table": "direct_item_passive_values",
           "position": 2,
@@ -12965,6 +13359,491 @@
           "charges": 1,
           "uses_per_day": 1,
           "printed_recharge_per_day": 1
+        }
+      ]
+    },
+    "Epic Ruby Encrusted Gauntlets": {
+      "ml": 20,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Epic_Ruby_Encrusted_Gauntlets",
+      "revision": 739970,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_talisman_epic_ruby",
+          "printed": "Meteor Swarm — 5 Charges (Recharged/Day:5)",
+          "tooltip": "Meteor SwarmMeteor SwarmCaster level: 17Charges: 5 (5/day) — 5 Charges (Recharged/Day:5)",
+          "printed_ml": "20",
+          "ml_category": "Minimum level 20 items",
+          "printed_item_type": "Clothing / Gloves",
+          "printed_slot": "Hand",
+          "printed_binding": "Bound to Character on Acquire, Exclusive",
+          "printed_location": "Epic version of Ruby Encrusted Gauntlets",
+          "printed_upgrade": "Legendary Crafting to Legendary Ruby Encrusted Gauntlets",
+          "printed_description": "These ruby-encrusted gauntlets shine with a feverish glow.",
+          "printed_tips": null,
+          "rank_categories": [
+            "Minimum level 20 items",
+            "Epic items",
+            "Binds to character",
+            "Binds on acquire",
+            "Exclusive",
+            "Leather items",
+            "Meteor Swarm clicky items",
+            "Fire Lore +16 items",
+            "Radiance Lore +16 items",
+            "Combustion 111 items",
+            "Radiance 111 items",
+            "Green augment slot items",
+            "Colorless augment slot items",
+            "Generic Reaper Bonus items",
+            "Reaper Gloves Enchantment items",
+            "Hand items",
+            "Update 50 revamped named items",
+            "The Vault of Night epic items"
+          ],
+          "printed_adjacent_tooltips": [
+            "Fire Lore +16%Fire Lore +16: Passive: Your Fire spells gain a +16% Equipment bonus to their chance to critical hit.",
+            "Radiance Lore +16%Radiance Lore +16: Passive: Your Light and Aligned spells gain a +16% Equipment bonus to their chance to critical hit.",
+            "Combustion +111Combustion +111: Passive: +111 Equipment bonus to Fire Spell Power.",
+            "Radiance +111Radiance +111: Passive: +111 Equipment bonus to Light and Alignment Spell Power."
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Gloves EnchantmentReaper Gloves Enchantment: +1 Reaper Bonus to all skills and +3 PRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Ruby_Encrusted_Gauntlets&oldid=739970",
+          "prior_metadata_revision": 630349,
+          "prior_typed_affix_receipt": {
+            "affixes": [
+              [
+                "Fire Lore",
+                "Equipment",
+                16
+              ],
+              [
+                "Radiance Lore",
+                "Equipment",
+                16
+              ],
+              [
+                "Fire Spell Power",
+                "Equipment",
+                111
+              ],
+              [
+                "Radiance",
+                "Equipment",
+                111
+              ]
+            ],
+            "revid": 630349
+          },
+          "category": "Meteor Swarm clicky items",
+          "caster_level": 17,
+          "charges": 5,
+          "uses_per_day": 5,
+          "printed_recharge_per_day": 5,
+          "prior_activated_row": {
+            "name": "Epic Ruby Encrusted Gauntlets",
+            "url": "/page/Item:Epic_Ruby_Encrusted_Gauntlets",
+            "ml": 20,
+            "slot": "Gloves",
+            "type": "Hand items",
+            "item_revision": 630349,
+            "source_kind": "individual item",
+            "activation": "Meteor Swarm — 5 Charges",
+            "lines": [
+              "Meteor Swarm — 5 Charges",
+              "Fire Lore +16%",
+              "Radiance Lore +16%",
+              "Combustion +111",
+              "Radiance +111"
+            ],
+            "coordinates": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                1,
+                2
+              ],
+              [
+                3,
+                2,
+                3
+              ],
+              [
+                4,
+                3,
+                4
+              ]
+            ]
+          },
+          "current_activated_row": {
+            "name": "Epic Ruby Encrusted Gauntlets",
+            "url": "/page/Item:Epic_Ruby_Encrusted_Gauntlets",
+            "ml": 20,
+            "slot": "Gloves",
+            "type": "Hand items",
+            "item_revision": 739970,
+            "source_kind": "individual item",
+            "activation": "Meteor Swarm — 5 Charges (Recharged/Day:5)",
+            "lines": [
+              "Meteor Swarm — 5 Charges (Recharged/Day:5)",
+              "Fire Lore +16%",
+              "Radiance Lore +16%",
+              "Combustion +111",
+              "Radiance +111"
+            ],
+            "coordinates": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                1,
+                2
+              ],
+              [
+                3,
+                2,
+                3
+              ],
+              [
+                4,
+                3,
+                4
+              ]
+            ]
+          },
+          "prior_carrier": "partial:item:activated:365c5e423552d1c18970a923e98d0947c4781d3f414f958a941a3d05f242e745",
+          "current_carrier": "partial:item:activated:3d2f46c537e4434cc44e63f0cfc4b47a4949390a3d702b65bcffce10ccca59f2"
+        }
+      ]
+    },
+    "Mysterious Bauble": {
+      "ml": 18,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Mysterious_Bauble",
+      "revision": 633640,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "armor_effect_prefixes",
+          "position": 1,
+          "raw": 0,
+          "kind": "exact_existing_wizardry_rank",
+          "printed": "Wizardry VI",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 6,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Wizardry",
+                "Enhancement",
+                6
+              ]
+            ],
+            "revid": 633640
+          },
+          "source_prefix": {
+            "slot": "Trinket",
+            "type": "Trinket items",
+            "ml": 18,
+            "name": "Mysterious Bauble",
+            "url": "/page/Item:Mysterious_Bauble",
+            "revision": 633640,
+            "wiki_type": "Jewelry/Trinket",
+            "race_required": "None",
+            "prefix": [
+              "Major Mnemonic Aid",
+              "Wizardry VI"
+            ],
+            "positions": [
+              [
+                0,
+                0
+              ]
+            ],
+            "tooltips": {
+              "Major Mnemonic Aid": "Restores 105–600 Spell Points. Caster level 15, one charge, one recharged per day.",
+              "Wizardry VI": "+150 maximum Spell Points. Sorcerers and Favored Souls gain up to double Spell Points from items."
+            }
+          }
+        }
+      ]
+    },
+    "Spidersilk Robes": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Spidersilk_Robes",
+      "revision": 713833,
+      "residual": "3adab65cadd9d9806eb29bb5154c5d88ab6e88c37d4a88c42933fee52617a511",
+      "occurrences": [
+        {
+          "table": "item_occurrence_prefixes",
+          "position": 3,
+          "raw": 0,
+          "kind": "exact_existing_wizardry_rank",
+          "printed": "Wizardry IX",
+          "wizardry_rule_revision": 617801,
+          "wizardry_rule_url": "https://ddowiki.com/page/Wizardry",
+          "rank": 9,
+          "rule_type": "Enhancement",
+          "typed_item_receipt": {
+            "affixes": [
+              [
+                "Potency",
+                "Equipment",
+                72
+              ],
+              [
+                "Wizardry",
+                "Enhancement",
+                9
+              ],
+              [
+                "Resistance",
+                "Resistance",
+                6
+              ],
+              [
+                "Concentration",
+                "Competence",
+                15
+              ],
+              [
+                "False Life",
+                "Vitality",
+                20
+              ]
+            ],
+            "revid": 713833
+          },
+          "source_prefix": {
+            "name": "Spidersilk Robes",
+            "url": "/page/Item:Spidersilk_Robes",
+            "ml": 22,
+            "slot": "Armor",
+            "type": "Cloth armor",
+            "revision": 713833,
+            "prefix": [
+              "One of the following ability scores",
+              "Armor Bonus +9",
+              "Potency +72",
+              "Wizardry IX",
+              "Resistance +6",
+              "Concentration +15",
+              "Vitality +20"
+            ],
+            "positions": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                4,
+                2,
+                2
+              ],
+              [
+                5,
+                3,
+                3
+              ],
+              [
+                6,
+                4,
+                4
+              ]
+            ],
+            "armor_bonus": 9
+          }
+        }
+      ]
+    },
+    "Feather Cloak": {
+      "ml": 1,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Feather_Cloak",
+      "revision": 741872,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Feather Fall — 1 Charges (Recharged/Day:1)",
+          "tooltip": "Feather FallFeather FallCaster level: 1Charges: 1 (1/day) — 1 Charges (Recharged/Day:1)",
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Clothing / Cloak",
+          "printed_slot": "Back",
+          "printed_binding": "Bound to Character on Acquire",
+          "printed_location": "Redemption (quest), End reward",
+          "printed_description": "This curious cloak is said to protect the wearer from a great fall.",
+          "printed_tips": "This item cannot be fed to sentient jewels.",
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Leather items",
+            "Redemption (quest) reward items",
+            "Feather Fall clicky items",
+            "Non-sentient food items",
+            "Back items"
+          ],
+          "printed_conditional_reaper": [],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Feather_Cloak&oldid=741872",
+          "prior_metadata_revision": 630745,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 630745
+          },
+          "category": "Feather Fall clicky items",
+          "caster_level": 1,
+          "charges": 1,
+          "uses_per_day": 1,
+          "printed_recharge_per_day": 1
+        }
+      ]
+    },
+    "Charming Festival Mask": {
+      "ml": 1,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Charming_Festival_Mask",
+      "revision": 628945,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Charm Person — 8 Charges",
+          "tooltip": "Charm PersonCharm PersonCaster level: 8Charges: 8 — 8 Charges",
+          "printed_ml": "None",
+          "ml_category": "No minimum level items",
+          "printed_item_type": "Clothing / Helm",
+          "printed_slot": "Head",
+          "printed_binding": "Bound to Account on Acquire",
+          "printed_location": "DDO Store",
+          "printed_description": "Wear this to charm both your friends and enemies! Thismask has a whimsical look that partially covers your face and gives you 8 charges of the Charm Person spell to cast on enemies. These charges do not re charge after resting.",
+          "printed_tips": [
+            "This item cannot be fed to sentient jewels.",
+            "Listed in the DDO Store as \"Charming Mask\"."
+          ],
+          "rank_categories": [
+            "No minimum level items",
+            "Binds to account",
+            "Binds on acquire",
+            "Leather items",
+            "Charm Person clicky items",
+            "Generic Reaper Bonus items",
+            "Reaper Helmet Enchantment items",
+            "Non-sentient food items",
+            "Head items",
+            "Named items",
+            "DDO Store items"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Helmet EnchantmentReaper Helmet Enchantment: +2 Reaper Bonus to all Ability Scores",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Charming_Festival_Mask&oldid=628945",
+          "prior_metadata_revision": 628945,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 628945
+          },
+          "category": "Charm Person clicky items",
+          "caster_level": 8,
+          "charges": 8,
+          "uses_per_day": null,
+          "printed_recharge_per_day": null,
+          "printed_rest_recharge": false
+        }
+      ]
+    },
+    "Ring of Spell Storing": {
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_Spell_Storing",
+      "revision": 731229,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_manual_activations",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_exact_rage_shield",
+          "printed": "Spell Store  — 3 Charges (Recharged/Day:3)",
+          "tooltip": "Spell Store Spell Store Caster level: 4Charges: 3 (3/day) — 3 Charges (Recharged/Day:3)",
+          "printed_ml": "11",
+          "ml_category": "Minimum level 11 items",
+          "printed_item_type": "Jewelry / Ring",
+          "printed_slot": "Finger",
+          "printed_binding": "Bound to Account on Acquire, Exclusive",
+          "printed_location": "Sands of Menechtarun, Undead Area: General Tanankh's chest (Rare Encounter) ;\nMasei Mkembe sells for 625 Antique Bronze Tokens",
+          "printed_upgrade": "Epic Crafting to Epic Ring of Spell Storing",
+          "printed_description": "This ring is capable of storing the magical energy necessary to cast spells. When the ring is activated the wearer's store of power is replenished enough to cast a Level 4 Spell.",
+          "printed_tips": "Spell Store restores 5sp + 5sp per caster level of item.\nFor most classes this means you can get back 25 spell points per click.\nArtificers receive an additional +5 for each stack of Artificer Knowledge - Wondrous items.\nArcanotechnicians with capstone use the item at caster level 20, recovering 105 spell points per click.\nPre-U17 versions remain ML11. Newly looted ones are ML9. Back to ML11 as of U50.",
+          "rank_categories": [
+            "Minimum level 11 items",
+            "Binds to account",
+            "Binds on acquire",
+            "Exclusive",
+            "Gold items",
+            "Sands of Menechtarun loot",
+            "Spell Store clicky items",
+            "The Desert's Biting Sands set items",
+            "Generic Reaper Bonus items",
+            "Reaper Ring Enchantment items",
+            "Finger items"
+          ],
+          "printed_adjacent_tooltips": [
+            "The Desert's Biting SandsThe Desert's Biting Sands: 2 Pieces Equipped:+2% Artifact bonus to Force Spellcrit Chance+10 Artifact bonus to Force Spellpower+10 Artifact bonus to Magical Resistance Rating Cap"
+          ],
+          "printed_conditional_reaper": [
+            "Reaper Ring BoostReaper Ring Boost: One of the following:+1 Reaper Bonus to Spell, Tactical, and Assassinate DCs+10 Reaper Bonus to Universal Spell Power+5 Reaper Bonus to Melee / Ranged Power+3% Reaper Bonus to Spell Cost Reduction, +3 MRR",
+            "Reaper Enchantment: PowerReaper Enchantment: Power: +3 Reaper Bonus to Melee, Ranged and Spell Power",
+            "Reaper Enchantment: Physical Resistance RatingReaper Enchantment: Physical Resistance Rating: +3 Reaper Bonus to Physical Resistance Rating",
+            "Reaper Enchantment: Magical Resistance RatingReaper Enchantment: Magical Resistance Rating: +3 Reaper Bonus to Magical Resistance Rating"
+          ],
+          "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_Spell_Storing&oldid=731229",
+          "prior_metadata_revision": 634263,
+          "prior_typed_affix_receipt": {
+            "affixes": [],
+            "revid": 634263
+          },
+          "category": "Spell Store clicky items",
+          "caster_level": 4,
+          "charges": 3,
+          "uses_per_day": 3,
+          "printed_recharge_per_day": 3
         }
       ]
     }
