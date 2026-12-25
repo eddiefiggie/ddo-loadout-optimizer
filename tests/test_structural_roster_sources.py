@@ -11305,3 +11305,36 @@ def test_cove_hat_parent_marker_does_not_claim_nested_upgrades():
             bad=deepcopy(proof);bad["occurrences"][0][key]="changed"
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta,bad)
+
+
+def test_cormyrian_challenge_marker_does_not_infer_random_enchantments():
+    from copy import deepcopy
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_literal_grants as source
+    roster=json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    label="See: Eveningstar Challenge Pack"
+    for i,name,rev in ((1078,"Cormyrian Breastplate",744767),(1079,"Cormyrian Breeches",744768),(1081,"Cormyrian Docent",744770),(1082,"Cormyrian Full Plate",744771),(1088,"Cormyrian Leather Armor",744777),(1089,"Cormyrian Light Plate",744778),(1095,"Cormyrian Robes",744784),(1096,"Cormyrian Scalemail",744785)):
+        item,meta=roster[i],HM.load()["records"][name]
+        proof=source._rows(source.RECEIPTS)[name]
+        observed=source._rows(source.SHARD/(source.DIRECT_FLAGS+".json"))[name]
+        fields=observed["direct_fields"]
+        assert item["affixes"]==[] and meta["revid"]==rev==proof["revision"]
+        assert fields["printed_ml"]=="16" and fields["notes"][0]=="Minimum Levels available are 16, 20 and 24."
+        assert fields["typed_receipt"]==dict(affixes=[],revid=rev)
+        grant=dict(name=label,type="Bool",value=1)
+        assert source.restore(item,meta)["affixes"]==[grant]
+        old_rows=source._rows
+        for key in ("notes","marker_link","printed_ml","binding","identity_row","typed_receipt","owner_tokens"):
+            changed=deepcopy(observed);changed["direct_fields"][key]="changed"
+            def rows(path):
+                records=old_rows(path)
+                if path==source.SHARD/(source.DIRECT_FLAGS+".json"):
+                    return dict(records,**{name:changed})
+                return records
+            with patch.object(source,"_rows",side_effect=rows),TestCase().assertRaises(ValueError):
+                source.restore(item,meta)
+        for key in ("printed","source_evidence_sha","raw"):
+            bad=deepcopy(proof);bad["occurrences"][0][key]="changed"
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),meta,bad)
