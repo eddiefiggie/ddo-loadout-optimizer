@@ -2067,6 +2067,102 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_wild_frenzy_dc":
+            # The number is the explicit Will save DC, not a typed bonus.
+            fields = observed.get("direct_fields", {})
+            exact = 'c001ac96fab3da2022196fd6f3309842ac983a20c23484282393217ed2daabd4'
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) != ("Madness of the Demon Lords", 743834, 11, "Weapon", "Great Swords", 1, 0)
+                    or digest(fields) != exact or o.get("source_evidence_sha") != exact or lines != fields["lines"]
+                    or observed.get("positions") != [[1, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get("1") != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != "Wild Frenzy +50" or fields["old_grant"] != dict(name="Wild Frenzy", value="50")
+                    or meta != fields["current_metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / "passive_item_prefix_rows.json")[name] != fields["passive_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or any(v["current"] not in (SHARD / f).read_text().splitlines() for f, v in fields["csv_rows"].items())):
+                raise ValueError(f"{name}: changed exact Wild Frenzy save DC, trigger, duration or adjacent source")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_protection_evil_accessory":
+            # Preserve the existing compound carrier without making additional scores.
+            # The tooltip states Deflection AC and Resistance saves vs Evil Monsters.
+            exact = {'Legendary Book of Spirits': (730987, 29, 'Trinket', 'Trinket items', 6, 'f285c32ed9af39423f0c6849e98813c5230cf357eba418fc0b093378e47a5d14'), 'Sworn Silver Helm': (635172, 21, 'Helm', 'Head items', 4, '4e30e5eed8d0c82105b487fc1c8beff24f6edf14e56915aeba295fc5ac0e0ce4')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], proof["slot"], proof["type"], fields.get("explicit_deflection_ac"), o.get("source_evidence_sha")) != expected
+                    or (pos, raw) != (3, 0) or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[3, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get("3") != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or o["printed"] != f"Protection from Evil +{expected[4]}" or fields["old_grant"] != dict(name="Protection from Evil", type="Deflection", value=str(expected[4]))
+                    or meta != fields["current_metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / fields["receipt_file"])[name] != fields["adjacent_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or any(v["current"] not in (SHARD / f).read_text().splitlines() for f, v in fields["csv_rows"].items())):
+                raise ValueError(f"{name}: changed exact Protection from Evil rank, scope or adjacent source")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_deific_focus":
+            # Exact per-school on-cast Sacred stack cap; another school clears stacks.
+            # Keep the established rank carrier and never score the cap as unconditional.
+            exact = {'Morion of the Undying': (691048, 29, 3, 0, 3, 'b7df890fd80ddbad9914b10207efffe54901c4ee1a40598c1b9eba3a6d009789'), 'Epic Deific Diadem': (690645, 26, 1, 1, 2, '8e86a7192a5a5effbd9b8a6050e3b05a0288b1ce383fbd9190bb156c62a57dad')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], pos, raw, fields.get("rank"), o.get("source_evidence_sha")) != expected
+                    or proof["slot"] != "Helm" or proof["type"] != "Head items"
+                    or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, raw]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or fields["old_grant"] != dict(name="Deific Focus", type="Sacred", value=str(expected[4]))
+                    or meta != fields["metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or _rows(SHARD / fields["receipt_file"])[name] != fields["adjacent_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or (raw == 1 and proof["occurrences"][:1] != fields["prior_literal_receipt"]["occurrences"])):
+                raise ValueError(f"{name}: changed exact Deific Focus casting scope, stack cap, duration or adjacent owner")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_upgrade_marker":
+            # Only the existing literal Upgrades presence is restored; recipes,
+            # set activation, costs and conditional order are not new score claims.
+            exact = {'Ancient Gemstone': (628258, 20, 'Docents', 4, 'b22220ec02c95ac874f761054e765d377a346c8f7fb1a2d4a66458fa7e9f4e90'), 'Terrorweb Chitin Breastplate': (708257, 22, 'Medium armor', 6, '2972cd86d832236c9fdce3a318155ee06e71a0db39788a9bfc73134a43837a86'), 'Embrace of the Spider Queen': (708426, 22, 'Heavy armor', 7, 'e08dcf265902736d610e13de62eac9d1299cf5f6adc0fef4e9115417c516ca41'), 'Hide of the Goristro': (708590, 22, 'Light armor', 6, '46d87ca01354f79148568665ac8a9f2a97bb2232f5ca56ed5cb12daceeea3af1')}
+            expected = exact.get(name)
+            fields = observed.get("direct_fields", {})
+            if (expected is None or (r, proof["ml"], proof["type"], pos, o.get("source_evidence_sha")) != expected
+                    or proof["slot"] != "Armor" or raw != 0 or digest(fields) != expected[-1] or lines != fields["lines"]
+                    or observed.get("positions") != [[pos, 0]] or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or not o["printed"].startswith(("Upgrade" if name in {"Embrace of the Spider Queen", "Hide of the Goristro"} else "Upgrades")+":\n")
+                    or fields["old_grant"] != dict(name="Upgrade" if name in {"Embrace of the Spider Queen", "Hide of the Goristro"} else "Upgrades", type="Bool", value=1)
+                    or meta != fields["metadata"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or any(_rows(SHARD / f)[name] != row for f, row in fields["adjacent_receipts"].items())
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or any(row not in (SHARD / f).read_text().splitlines() for f, row in fields["csv_rows"].items())):
+                raise ValueError(f"{name}: changed exact Upgrades marker, option detail or adjacent owner")
+            if name in {"Terrorweb Chitin Breastplate", "Embrace of the Spider Queen", "Hide of the Goristro"}:
+                rolls = json.loads((SHARD / "ordered_roll_receipts.json").read_bytes())
+                if fields["roll_host"] not in rolls["hosts"] or rolls["layouts"][name.replace(" ", "_")] != fields["roll_layout"]:
+                    raise ValueError(f"{name}: changed independent ability roll options")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_FLAGS:
             tip = observed["tooltips"].get(str(pos))
             if (o["kind"] not in {"presence", "direct_ranked_bane_presence"} or [pos, raw] not in observed["positions"]

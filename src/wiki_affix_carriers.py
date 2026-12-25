@@ -1556,7 +1556,7 @@ _SERIES_WEAPON_LINES = {
     700638: ("Scimitars", 26, "Greater Evil Outsider Bane"),
     713487: ("Short Swords", 3, "Shattermantle", "Bewildering 1"),
     672851: ("Short Swords", 33, "Flamescale"),
-    699487: ("Great Swords", 11, "Wild Frenzy 50", "Bleeding 3", "Unbalancing"),
+    743834: ("Great Swords", 11, "Wild Frenzy +50", "Bleeding 3", "Unbalancing"),
     629814: ("Short Swords", 16, "Poison Blast 4"),
     640352: ("Short Swords", 20, "Poison Blast 4"),
     633584: ("Morningstars", 2, "Bodyfeeder"),
@@ -2089,8 +2089,8 @@ def passive_item_carrier(item, receipt, row):
     if revision == 700046:
         retained["Enhanced Bloodrage"] = ("Bloodrage", "Bool", 1)
         ranked["Incite +140%"] = ["Incite", "Enhancement", 140]
-    if revision == 699487:
-        retained["Wild Frenzy 50"] = ("Wild Frenzy", None, "50")
+    if revision == 743834:
+        retained["Wild Frenzy +50"] = ("Wild Frenzy", None, "50")
     if revision in (628650, 631232):
         retained["Damage Bonus +1"] = ("Deadly", "Competence", "1")
     if revision == 628819:
@@ -2978,7 +2978,7 @@ def passive_item_carrier(item, receipt, row):
             fixed = ("fixed_named_effect_families", 671069, line, line, "Bool")
         if revision == 640436 and line == "Anarchic Burst 4":
             fixed = ("fixed_category_procs", 670925, "Anarchic Burst", "Anarchic Burst 4", "Bool")
-        if printed == {668219: 1, 632580: 1, 635690: 1, 699485: 1, 699487: 2}.get(revision):
+        if printed == {668219: 1, 632580: 1, 635690: 1, 699485: 1, 743834: 2}.get(revision):
             with SHARD.with_name("ranked_bleeding.csv").open(newline="") as stream:
                 owners = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
             if (len(owners) != 1 or owners[0]["item_revision"] != str(revision)

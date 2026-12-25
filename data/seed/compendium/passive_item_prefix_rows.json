@@ -19117,11 +19117,11 @@
       "ml": 11,
       "type": "Great Swords",
       "slot": "Weapon",
-      "item_revision": 699487,
+      "item_revision": 743834,
       "category_revision": 671062,
       "lines": [
         "+5 Enhancement Bonus",
-        "Wild Frenzy 50",
+        "Wild Frenzy +50",
         "Bleeding 3",
         "Unbalancing"
       ],

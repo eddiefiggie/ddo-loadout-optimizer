@@ -1420,7 +1420,7 @@ UPDATED_EFFECT_REVISIONS = {
     "Legendary Sinister Handaxe": (671299, 724199),
     "Legendary Drow Captain's Mask": (710276, 730994),
     "Legendary Bracers of the Spider Queen": (707260, 723038),
-    "Legendary Book of Spirits": (631852, 730987),
+    "Legendary Book of Spirits": (730987, 730987),
     "Keeper of the Crimson Covenant": (722376, 730464),
     "Docent of Shadow (level 12)": (722710, 730310),
     "Crystallized Eternity (level 36)": (722723, 729856),

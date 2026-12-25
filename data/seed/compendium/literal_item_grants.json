@@ -4016,7 +4016,6 @@
       "type": "Head items",
       "url": "/page/Item:Epic_Deific_Diadem",
       "revision": 690645,
-      "residual": "442f400dec52ad6d141abc483820c329e1198a4b44c05f6e29b842f4963247ca",
       "occurrences": [
         {
           "table": "activated_prefix_rows",
@@ -4031,8 +4030,18 @@
             "caster_level": 12,
             "tooltip_exact_dom_text": "Lesser HeightenLesser HeightenCaster level: 12Charges: 5 (5/day)"
           }
+        },
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 1,
+          "kind": "direct_exact_deific_focus",
+          "printed": "Deific Focus II",
+          "tooltip": "Deific Focus IIDeific Focus II: On Spell Cast: +1 Sacred bonus to DC of that school for five seconds. Stacks up to II times. Casting a spell from another school clears all stacks of this effect.",
+          "source_evidence_sha": "8e86a7192a5a5effbd9b8a6050e3b05a0288b1ce383fbd9190bb156c62a57dad"
         }
-      ]
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "Marshreed Cloak": {
       "ml": 3,
@@ -19384,6 +19393,158 @@
           "printed": "Greater Nimbleness\nUpgradeable - Tier 2\n+2 Enhancement Bonus → +3 Enhancement Bonus\nUpgradeable - Tier 3\nGreater Nimbleness → Superior Nimbleness",
           "tooltip": "Greater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4.\nUpgradeable - Tier 2\n+2 Enhancement Bonus+2 Enhancement Bonus: +2 enhancement bonus to Armor Class. → +3 Enhancement Bonus+3 Enhancement Bonus: +3 enhancement bonus to Armor Class.\nUpgradeable - Tier 3\nGreater NimblenessGreater Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 2 higher than normal, and its armor check penalty is reduced by 4. → Superior NimblenessSuperior Nimbleness: This suit of armor looks much less restrictive than others of its type. A suit of armor that has this property has a maximum Dexterity bonus 4 higher than normal, and its armor check penalty is reduced by 4.",
           "source_evidence_sha": "663d6d21aa81d42bf6117dcef14a54688da8fc2a73ee6fdbd53ae4f0a863e9ac"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Madness of the Demon Lords": {
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Great Swords",
+      "url": "/page/Item:Madness_of_the_Demon_Lords",
+      "revision": 743834,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 1,
+          "raw": 0,
+          "kind": "direct_exact_wild_frenzy_dc",
+          "printed": "Wild Frenzy +50",
+          "tooltip": "Wild Frenzy +50Wild Frenzy +50: This weapon has a tendency to drive those it strikes insane. On an attack roll of 20 which is confirmed as a critical hit the target will go wild and attack its own allies for 15 seconds if it fails a DC 50 Will save. Enemies driven wild in this way, however, have a chance of coming to their senses if damaged.",
+          "source_evidence_sha": "c001ac96fab3da2022196fd6f3309842ac983a20c23484282393217ed2daabd4"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Legendary Book of Spirits": {
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "url": "/page/Item:Legendary_Book_of_Spirits",
+      "revision": 730987,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_protection_evil_accessory",
+          "printed": "Protection from Evil +6",
+          "tooltip": "Protection from Evil +6Protection from Evil +6: You have a +6 Deflection bonus to AC, and a +6 Resistance bonus to Saves vs Evil Monsters.",
+          "source_evidence_sha": "f285c32ed9af39423f0c6849e98813c5230cf357eba418fc0b093378e47a5d14"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Sworn Silver Helm": {
+      "ml": 21,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Sworn_Silver_Helm",
+      "revision": 635172,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_protection_evil_accessory",
+          "printed": "Protection from Evil +4",
+          "tooltip": "Protection from Evil +4Protection from Evil +4: You have a +4 Deflection bonus to AC, and a +4 Resistance bonus to Saves vs Evil Monsters.",
+          "source_evidence_sha": "4e30e5eed8d0c82105b487fc1c8beff24f6edf14e56915aeba295fc5ac0e0ce4"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Morion of the Undying": {
+      "ml": 29,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Morion_of_the_Undying",
+      "revision": 691048,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_exact_deific_focus",
+          "printed": "Deific Focus III",
+          "tooltip": "Deific Focus IIIDeific Focus III: On Spell Cast: +1 Sacred bonus to DC of that school for five seconds. Stacks up to III times. Casting a spell from another school clears all stacks of this effect.",
+          "source_evidence_sha": "b7df890fd80ddbad9914b10207efffe54901c4ee1a40598c1b9eba3a6d009789"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Ancient Gemstone": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Ancient_Gemstone",
+      "revision": 628258,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_exact_upgrade_marker",
+          "printed": "Upgrades:\n5 Commendation: Clerics of Amaunator adds Amaunator's Blessing\n5 Commendation: Druids of the King's Forest adds Woodsman's Guile\n5 Commendation: Purple Dragon Knights adds Knight's Loyalty\n5 Commendation: Villagers of Eveningstar adds Way of the Sun Soul\n5 Commendation: War Wizards adds Battle Arcanist",
+          "tooltip": "Upgrades:\n5 Commendation: Clerics of Amaunator adds Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.\n5 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.\n5 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.\n5 Commendation: Villagers of Eveningstar adds Way of the Sun SoulWay of the Sun Soul: When all three item from the set are equipped and you are in a centered state, you will gain +2 artifact bonus to To-Hit and Damage rolls. In addition, when you roll a natural 20 on an attack roll that is confirmed as a critical hit, you will gain temporary benefit based on the elemental stance you are in, if any.\n5 Commendation: War Wizards adds Battle ArcanistBattle Arcanist: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.",
+          "source_evidence_sha": "b22220ec02c95ac874f761054e765d377a346c8f7fb1a2d4a66458fa7e9f4e90"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Terrorweb Chitin Breastplate": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "url": "/page/Item:Terrorweb_Chitin_Breastplate",
+      "revision": 708257,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 6,
+          "raw": 0,
+          "kind": "direct_exact_upgrade_marker",
+          "printed": "Upgrades:\n375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator adds Amaunator's Blessing\n375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights adds Knight's Loyalty",
+          "tooltip": "Upgrades:\n375 Purple Dragon Knight Favor and 15 Commendation: Clerics of Amaunator adds Amaunator's BlessingAmaunator's Blessing: When all three items from the set are equipped, you will gain a 10% Enhancement discount to the Spell Point cost of all your spells.\n375 Purple Dragon Knight Favor and 15 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.",
+          "source_evidence_sha": "2972cd86d832236c9fdce3a318155ee06e71a0db39788a9bfc73134a43837a86"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Embrace of the Spider Queen": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "url": "/page/Item:Embrace_of_the_Spider_Queen",
+      "revision": 708426,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 7,
+          "raw": 0,
+          "kind": "direct_exact_upgrade_marker",
+          "printed": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights adds Knight's Loyalty",
+          "tooltip": "Upgrade:\n375 Purple Dragon Knights Favor and 15 Commendation: Purple Dragon Knights adds Knight's LoyaltyKnight's Loyalty: When all three items from the set are equipped, you will gain a +3 artifact bonus to your To-Hit and Damage rolls, and a +3 Insight bonus to Natural Armor.",
+          "source_evidence_sha": "e08dcf265902736d610e13de62eac9d1299cf5f6adc0fef4e9115417c516ca41"
+        }
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Hide of the Goristro": {
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Hide_of_the_Goristro",
+      "revision": 708590,
+      "occurrences": [
+        {
+          "table": "direct_item_literal_flags",
+          "position": 6,
+          "raw": 0,
+          "kind": "direct_exact_upgrade_marker",
+          "printed": "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's Guile",
+          "tooltip": "Upgrade:\n375 Purple Dragon Knights favor and 15 Commendation: Druids of the King's Forest adds Woodsman's GuileWoodsman's Guile: When all three items from the set are equipped, you will gain a +4 bonus to your To-Hit and +6 bonus to your Damage on any attack that would be considered a Sneak Attack.",
+          "source_evidence_sha": "46d87ca01354f79148568665ac8a9f2a97bb2232f5ca56ed5cb12daceeea3af1"
         }
       ],
       "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
