@@ -226,7 +226,7 @@ def test_item_receipted_presence_choices_preserve_one_draw_and_reject_drift():
     from src import harvest_meta, named_item_rolls as rolls
     receipts = harvest_meta.load()["records"]
     choices = list(rolls.reviewed_presence_choices())
-    assert len(choices) == 19
+    assert len(choices) == 20
     catalog = CC.load_catalog()
     for pool, host, _, _, _, _, label in choices:
         assert catalog[pool][host].count(rolls.presences([label])[0]) == 1
@@ -240,3 +240,35 @@ def test_item_receipted_presence_choices_preserve_one_draw_and_reject_drift():
         candidate[pool].update(entry)
         with TestCase().assertRaises(ValueError):
             rolls.apply_reviewed_presence_choices(candidate, receipts)
+
+def test_dream_edge_vorpal_is_one_reviewed_random_effect_without_extra_grants():
+    import json
+    from pathlib import Path
+    from unittest import TestCase
+    from src import harvest_meta, named_item_rolls as rolls, roll_groups
+
+    host, pool = "Dream Edge", rolls.RANDOM
+    receipts = harvest_meta.load()["records"]
+    receipt = receipts[host]
+    assert (pool, host, 18, "Kamas", "Weapon", 722354, "Vorpal") in rolls.reviewed_presence_choices()
+    raw = json.loads(Path(CC.CRAFTING_PATH).read_text())[pool][host]
+    assert len(raw) == 9 and rolls.presences(["Vorpal"])[0] not in raw
+    for held in ("Absolute Law", "True Law", "Greater Good", "Pure Good"):
+        assert raw.count(rolls.presences([held])[0]) == 1
+    catalog = CC.load_catalog()
+    host_options = catalog[pool][host]
+    assert len(host_options) == 42 and host_options[41] == rolls.presences(["Vorpal"])[0]
+    assert host_options[13] == rolls.presences(["Finesse"])[0]
+    [group] = roll_groups.build(catalog)["by_host"][host]
+    assert group["raw"] == pool and group["source"] == "roll" and len(group["options"]) == 42
+    assert group["options"][41] == dict(stat="Vorpal", bonus_type="Bool", value=1, unit="flat", raw=pool)
+    def empty():
+        return {label: {} for label, *_ in rolls.reviewed_presence_choices()}
+
+    for changed in ({"ml": 17}, {"revid": 722355}, {"slot": "Offhand"}, {"type": "Long Swords"}):
+        with TestCase().assertRaisesRegex(ValueError, "Dream Edge: changed item receipt"):
+            rolls.apply_reviewed_presence_choices(empty(), receipts | {host: receipt | changed})
+    duplicate = empty()
+    duplicate[pool][host] = rolls.presences(["Vorpal"])
+    with TestCase().assertRaisesRegex(ValueError, "Dream Edge: duplicate Vorpal choice"):
+        rolls.apply_reviewed_presence_choices(duplicate, receipts)

@@ -1481,6 +1481,16 @@
       "2 Pieces": "+36 Equipment bonus to Devotion"
     }
   },
+  "Risk and Reward": {
+    "source": "DDO Wiki: Item:Reward tooltip revision 671158; Item:Risk revision 671157; Named item sets revision 740739 (members and threshold)",
+    "wiki_url": "https://ddowiki.com/index.php?title=Item:Reward&oldid=671158",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "While both items from this set are equipped, your melee attacks deal an additional +0.5[W] damage dice. Your attacks also gain a 5% Chance on Hit to Bluff your target for four seconds. (Bluffed enemies can be affected by Sneak Attacks even while targeting you.)"
+      }
+    ]
+  },
   "Mountainskin": {
     "source": "DDO Wiki: Bracers of the Mountain 628739 and Cloak of the Mountain 689051",
     "wiki_url": "https://ddowiki.com/index.php?oldid=628739",

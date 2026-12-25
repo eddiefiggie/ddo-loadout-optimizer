@@ -276,3 +276,21 @@ def test_red_fens_conditional_tiers_use_verified_member_receipts_without_planner
         assert list(entry["set_bonus"]["piece_bonuses"]) == ["2 Pieces"]
         assert [flag["threshold"] for flag in entry["flagged"]] == [2]
         assert SC.catalog_from_raw({name: [{"threshold": 1, "affixes": []}]})[name] == entry
+
+
+def test_risk_and_reward_wiki_tooltip_retains_two_piece_non_scoring_effect():
+    name = "Risk and Reward"
+    definition = SC.load_wiki_definitions()[name]
+    entry = SC.catalog_from_raw({})[name]
+    assert name not in SC.load_raw()
+    assert definition["wiki_url"].endswith("oldid=671158")
+    assert "671157" in definition["source"] and "740739" in definition["source"]
+    text = ("While both items from this set are equipped, your melee attacks deal an "
+            "additional +0.5[W] damage dice. Your attacks also gain a 5% Chance on Hit "
+            "to Bluff your target for four seconds. (Bluffed enemies can be affected "
+            "by Sneak Attacks even while targeting you.)")
+    assert definition["non_scoring_effects"] == [{"pieces": 2, "text": text}]
+    assert entry["set_bonus"] is None
+    assert [(f["threshold"], f["affix"]) for f in entry["flagged"]] == [
+        (2, {"name": text, "type": "Bool", "value": 1})
+    ]
