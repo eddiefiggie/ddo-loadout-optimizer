@@ -2635,6 +2635,35 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
                 carriers.restore_item_occurrences(changed, receipt, row)
 
 
+def test_quiver_qualifying_attack_uses_exact_receipt_before_damage_correction():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    item = json.loads(Path(planner_items.RAW_PATH).read_text())[2173]
+    name = "Epic Quiver of Alacrity"
+    assert item["name"] == name and item["affixes"] == []
+    row = effects.armor_effect_hosts()[name]
+    meta = HM.load()["records"][name]
+    assert row["revision"] == meta["revid"] == 717902
+    assert row["positions"] == [[0, 0], [2, 1], [3, 2]]
+    assert effects.restore(item, row, meta) == [
+        dict(name="Concentration", type="Penalty", value="-50"),
+        dict(name="Stealth Strike", type="Bool", value=1),
+        dict(name="Deception", type="Insight", value="4"),
+    ]
+    label = "Insightful Sneak Attack Bonus +4"
+    tooltip = row["tooltips"][label]
+    for changed, tail in [
+        (dict(row, positions=[[0, 0], [2, 1], [4, 2]]), []),
+        (dict(row, revision=742552), []),
+        (row, [dict(name="Deception", type="Insight", value="4")]),
+        *((dict(row, tooltips={**row["tooltips"], label: tooltip.replace(old, new)}), [])
+          for old, new in (("+4", "+5"), ("+6", "+4"), ("qualifying sneak attack", "attack"))),
+    ]:
+        signed = dict(item, affixes=tail, armor_effect_source=effects.signature(changed, tail, None))
+        with TestCase().assertRaises(ValueError):
+            effects.restore(signed, changed, dict(meta, revid=changed["revision"]))
+
+
 def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     from unittest import TestCase
     from src import wiki_armor_effects as effects
@@ -2843,8 +2872,8 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    # Two more fixed Dusk presences, one per heroic cloak.
-    assert count == 1265
+    # One more qualifying attack placement. #1300 separately supplies damage.
+    assert count == 1266
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),

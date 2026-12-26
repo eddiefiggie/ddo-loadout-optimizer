@@ -866,6 +866,8 @@ SCOPED_ITEM_GRANTS = {
     "Epic Quiver of Alacrity": {
         "Concentration -50": ("Concentration", "Penalty", "-50"),
         "Stealth Strike": ("Stealth Strike", "Bool", 1),
+        # Qualifying attack only. #1300 restores the separate +6 damage once.
+        "Insightful Sneak Attack Bonus +4": ("Deception", "Insight", "4"),
     },
     "Epic Locus of Vol": {
         "Fearsome": ("Fearsome", "Bool", 1),
@@ -1552,6 +1554,16 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] == "Epic Quiver of Alacrity":
+        label = "Insightful Sneak Attack Bonus +4"
+        if (tail or item.get("affix_carrier_source") is not None
+                or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
+                (717902, "/page/Item:Epic_Quiver_of_Alacrity", 20, "Quiver", "Quiver items")
+                or row["prefix"] != ["Concentration -50", "Speed XV", "Stealth Strike", label, "Doubleshot +8%"]
+                or row["positions"] != [[0, 0], [2, 1], [3, 2]]
+                or row["tooltips"].get(label) !=
+                "+4 Insight attack and +6 Insight damage on any qualifying sneak attack, including non-Rogues."):
+            raise ValueError("Epic Quiver of Alacrity: changed qualifying bonus receipt or ownership")
     # The retained individual-page harvest gives a typed presence, not a
     # printed ordinal. Keep the residual Guard and the separate ML12 Deathblock.
     dusk = {"Cloak of Night (level 8)": (8, 722704),

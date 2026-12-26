@@ -21128,19 +21128,13 @@
         "literal_wiki_source": "5a4f405ea50f86b619b398ae93294b638cbd5e7f7fc6b9616b9e491053c3f7bd"
     },
     {
-        "affixes": [
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Quiver of Alacrity",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "armor_effect_source": "bb20abbb5881546c8239981203a1b6f3c95af6ac0c1345a8fec9aa9301cd7ae9"
+        "armor_effect_source": "a1f3df492e87ac1d744e81928dfab51d383843713f1c481d4a55dda359492f6c"
     },
     {
         "affixes": [],
