@@ -19,6 +19,21 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     def digest(records):
         return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
 
+    # .10 retires three stale intermediate projections while preserving
+    # already-correct public values. Pin the entire current ordered array,
+    # then reverse only the three verified changes for the historical checks.
+    assert digest(restored) == "696cf7a92c3d44c53fffb77f301297664cf67d2601ba2576d88fd55c9e3de417"
+    for index, name in ((4700, "Legendary Madness of the Demon Lords"), (4791, "Legendary Null Blade")):
+        item = restored[index]
+        assert item["name"] == name
+        assert item["affixes"][0] == {"name": "Enhancement Bonus (Weapon)", "type": "Enhancement", "value": "+16"}
+        item["affixes"][0]["value"] = "+5"
+    palisade = restored[6153]
+    assert palisade["name"] == "Palisade, the Ward of Karliath"
+    assert palisade["affixes"][2] == {"name": "Curse Absorption", "type": "Bool", "value": 1}
+    palisade["affixes"][2]["name"] = "Curse Absorption clicky"
+    # All other raw restorations must still match the previous complete
+    # ordered roster; preserve every historical hash below.
     # #1261 changes only the independently sourced Fiddle artifact flag.
     assert digest(restored) == "9ab4e3a9bf03a684be8f86a0ef4015842b19fbcab0f0c04d8e04c92e1f564cfb"
     fiddle = restored[3265]
@@ -3011,9 +3026,16 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
             ]
             item = dict(item, affixes=affixes)
         else:
-            seeker_raw, diversion_raw = item["affixes"]
-            assert diversion_raw == {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1}
-            armor_revision, affixes = c.armor_effect_affixes(item)
+            # .10 removed only the legacy Diversion occurrence. Preserve
+            # the independently held Exceptional Seeker before restoring the
+            # exact literal receipt, then exercise the prior armor owner.
+            from src.wiki_literal_grants import resolve_raw
+            seeker_raw, = item["affixes"]
+            assert "literal_wiki_source" in item
+            literal = resolve_raw(item)
+            diversion_raw = {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1}
+            assert literal["affixes"] == [seeker_raw, diversion_raw]
+            armor_revision, affixes = c.armor_effect_affixes(literal)
             assert armor_revision == revision
             assert affixes == [seeker_raw, {"name": "Accuracy", "type": "Competence", "value": "2"}, diversion_raw]
             item = dict(item, affixes=affixes)
