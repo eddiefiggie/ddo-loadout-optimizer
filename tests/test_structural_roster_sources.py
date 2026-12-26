@@ -2642,7 +2642,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 746 and owners.keys() == records.keys()
+    assert len(records) == 750 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2843,8 +2843,8 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    # Four additional reviewed occurrences, including direct Null and Palisade.
-    assert count == 1257
+    # Six additional placements across three shields, two cloaks and one necklace.
+    assert count == 1263
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -3659,7 +3659,9 @@ def test_phiarlan_shield_charges_and_chaos_trigger_keep_their_scope():
         row = effects.armor_effect_hosts()[name]
         item = owners[name]
         assert row["revision"] == revision
-        assert item["affixes"] == [dict(name="Absorb Enchantment Spells clicky", type="Bool", value=1)]
+        assert item["affixes"] == []
+        assert effects.restore(item, row, HM.load()["records"][name])[4] == dict(
+            name="Absorb Enchantment Spells clicky", type="Bool", value=1)
         for changed in (dict(row, infobox_shield_bonus=3), dict(row, positions=[*row["positions"], [3, 4]])):
             resigned = dict(item, armor_effect_source=effects.signature(changed, item["affixes"], item["affix_carrier_source"]))
             with TestCase().assertRaises(ValueError):
@@ -11720,3 +11722,62 @@ def test_exact_null_offhand_metamagic_and_palisade_absorption():
     resolved["slot"] = "Off Hand"
     effects.correct_palisade_absorption([resolved], effects.armor_effect_hosts())
     assert resolved["affixes"][-1] == dict(name="Curse Absorption", type="Bool", value=1)
+
+
+def test_direct_shield_absorption_and_legendary_cloak_and_bead_receipts():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    records = effects.armor_effect_hosts()
+    meta = HM.load()["records"]
+
+    def rejects(item, row, **changes):
+        changed = dict(row, **changes)
+        signed = effects.signature(changed, item["affixes"], item.get("affix_carrier_source"))
+        with TestCase().assertRaises(ValueError):
+            effects.restore(dict(item, armor_effect_source=signed), changed, meta[item["name"]])
+
+    for index, name, revision, label in (
+        (380, "Battered Phiarlan Shield (angular)", 677539, "Absorb Enchantment Spells"),
+        (381, "Battered Phiarlan Shield (round)", 677528, "Absorb Enchantment Spells"),
+        (6923, "Shield of Reflecting", 634637, "Absorb Petrification"),
+    ):
+        item, row = raw[index], records[name]
+        assert item["name"] == name and item["affixes"] == []
+        assert row["revision"] == revision
+        receipt = row["absorb_receipt"]
+        assert receipt["position"] == 3 and receipt["activation"] is None
+        assert receipt["charges"] == receipt["recharge_per_day"] == 5
+        restored, = HM.resolve_structure([item])
+        # These compatibility labels are normalized before the catalog is written.
+        assert restored["affixes"][-1] == dict(name=label + " clicky", type="Bool", value=1)
+        for key, value in (("activation", "clicky"), ("charges", 6), ("recharge_per_day", 4), ("position", 2)):
+            rejects(item, row, absorb_receipt=dict(receipt, **{key: value}))
+        rejects(item, row, url="/page/Item:Legendary_Shield_of_Reflecting")
+        rejects(item, row, source_revision_url="wrong revision")
+        rejects(item, row, positions=[])
+        rejects(dict(item, affixes=restored["affixes"][-1:]), row)
+
+    for index, level, revision, amount in ((3852, 32, 738692, 14), (3853, 36, 738693, 15)):
+        item = raw[index]
+        name = f"Legendary Cloak of Night (level {level})"
+        row = records[name]
+        assert item["name"] == name and row["revision"] == revision
+        assert item["affixes"] == [dict(name="DR", type="Good", value="15")]
+        assert effects.restore(item, row, meta[name]) == [
+            dict(name="Dodge", type="Enhancement", value=str(amount)), *item["affixes"]]
+        rejects(item, row, positions=[[3, 0]])
+        rejects(item, row, grant=dict(row["grant"], percent=amount + 1))
+        rejects(item, row, grant=dict(row["grant"], bonus_type="Insight"))
+        rejects(dict(item, affixes=[]), row)
+
+    item, row = raw[3296], records["Incandescent Band"]
+    assert item["name"] == "Incandescent Band" and row["revision"] == 729286
+    assert item["affixes"] == [dict(name="Deathblock", type="Bool", value=1)]
+    assert effects.restore(item, row, meta[item["name"]]) == [
+        *item["affixes"], dict(name="Wisdom", type="Enhancement", value="6")]
+    rejects(item, row, redirect_url=row["source_revision_url"])
+    rejects(item, row, source_item="Incandescent Band")
+    rejects(item, row, grant=dict(row["grant"], raw_position=0))
+    rejects(item, row, grant=dict(row["grant"], value=7))
+    rejects(dict(item, affixes=[]), row)

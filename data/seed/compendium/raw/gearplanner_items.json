@@ -3752,34 +3752,22 @@
         "affix_carrier_source": "numeric:079e657d68bf6041c7a8984f264e2bac0d2d095dad01c4bcab79ad58dc095a13"
     },
     {
-        "affixes": [
-            {
-                "name": "Absorb Enchantment Spells clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Battered Phiarlan Shield (angular)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e46046b09e5bf958d51471100248ecfe1271b31aef2bc799fb6d94761ed68129",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "d816ff14ca04d4390df237f8c677f4f005a26068cdd5c0833625a36063d5cb2e"
+        "armor_effect_source": "f8018a9d90899af040dbbe16328bfde2c54bd91245c3a9ae24827b224317380e"
     },
     {
-        "affixes": [
-            {
-                "name": "Absorb Enchantment Spells clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Battered Phiarlan Shield (round)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:943278f2babc1eb9693d9452807c277111f0d55b5c65c6240e5e004fc4d5e131",
         "affix_carrier_source": "partial:item:armor",
-        "armor_effect_source": "c209378a1113089351aa6688d3cc1f8e88c4812eab107491c07c32821af2fdb4"
+        "armor_effect_source": "f50cc1878905ab2d3e8bc46427da364e9623964155d3efcecdf7d9e3a8fa58b9"
     },
     {
         "affixes": [],
@@ -32010,17 +31998,13 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "name": "Incandescent Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:88c955c3d84c9042553049f30de890ce98d0ad9fbfd9bd5f89c29f9776a1d94f"
+        "url_source": "wiki_receipt_path:88c955c3d84c9042553049f30de890ce98d0ad9fbfd9bd5f89c29f9776a1d94f",
+        "armor_effect_source": "9c33336636ec401b32a8111a1d6bcc3953bd4d02de2a26b668f7492b91700136"
     },
     {
         "affixes": [],
@@ -37671,11 +37655,6 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
@@ -37684,15 +37663,11 @@
         "name": "Legendary Cloak of Night (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "d51aba5136172fc5f4754ebbfd895fea8fef398e01b5f83577a56b4b3ae1f072"
     },
     {
         "affixes": [
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "15"
-            },
             {
                 "name": "DR",
                 "type": "Good",
@@ -37702,7 +37677,8 @@
         "name": "Legendary Cloak of Night (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "armor_effect_source": "379334cd159d1e49905f63b9ea152802514b7213509364faa7bf44ef80c17aa8"
     },
     {
         "affixes": [],
@@ -67900,18 +67876,13 @@
         "literal_wiki_source": "2bffdffdce5561da34e4ce6aad92b18d59097515125edc65c71b20feca255efa"
     },
     {
-        "affixes": [
-            {
-                "name": "Absorb Petrification clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shield of Reflecting",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:8c63b7aa51190568ef24394c273f90c9ac1f92e51c1840c287a613b744b874f2"
+        "affix_carrier_source": "partial:category:item:passive:8c63b7aa51190568ef24394c273f90c9ac1f92e51c1840c287a613b744b874f2",
+        "armor_effect_source": "ac1953a6cbaede2deeb76f08b29f01437d47c80bbf2c3dc645a3173dd30f0e17"
     },
     {
         "affixes": [],

@@ -3931,6 +3931,10 @@
         [
           2,
           3
+        ],
+        [
+          3,
+          4
         ]
       ],
       "tooltips": {
@@ -3939,7 +3943,14 @@
         "Acid Absorption +15%": "Passive 15% Enhancement acid absorption after resistance.",
         "Absorb Enchantment Spells": "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
       },
-      "infobox_shield_bonus": 6
+      "infobox_shield_bonus": 6,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Battered_Phiarlan_Shield_(angular)&oldid=677539",
+      "absorb_receipt": {
+        "position": 3,
+        "charges": 5,
+        "recharge_per_day": 5,
+        "activation": null
+      }
     },
     "Battered Phiarlan Shield (round)": {
       "name": "Battered Phiarlan Shield (round)",
@@ -3968,6 +3979,10 @@
         [
           2,
           3
+        ],
+        [
+          3,
+          4
         ]
       ],
       "tooltips": {
@@ -3976,7 +3991,14 @@
         "Acid Absorption +15%": "Passive 15% Enhancement acid absorption after resistance.",
         "Absorb Enchantment Spells": "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
       },
-      "infobox_shield_bonus": 6
+      "infobox_shield_bonus": 6,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Battered_Phiarlan_Shield_(round)&oldid=677528",
+      "absorb_receipt": {
+        "position": 3,
+        "charges": 5,
+        "recharge_per_day": 5,
+        "activation": null
+      }
     },
     "Chaos in a Bottle": {
       "name": "Chaos in a Bottle",
@@ -22158,6 +22180,95 @@
       "prefix": [],
       "positions": [],
       "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Death%27s_Handiwork&oldid=690658"
+    },
+    "Shield of Reflecting": {
+      "name": "Shield of Reflecting",
+      "url": "/page/Item:Shield_of_Reflecting",
+      "ml": 10,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 634637,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Shield_of_Reflecting&oldid=634637",
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "absorb_receipt": {
+        "position": 3,
+        "printed": "Absorb Petrification - 5 Charges (Recharged/Day:  5)",
+        "scope": "Absorbs most petrification spells targeting the wielder.",
+        "charges": 5,
+        "recharge_per_day": 5,
+        "activation": null
+      },
+      "prefix": []
+    },
+    "Legendary Cloak of Night (level 32)": {
+      "name": "Legendary Cloak of Night (level 32)",
+      "url": "/page/Item:Legendary_Cloak_of_Night_(level_32)",
+      "ml": 32,
+      "slot": "Cloak",
+      "type": "Back items",
+      "identity_revision": 722700,
+      "revision": 738692,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_32)&oldid=738692",
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "grant": {
+        "stat": "Dodge",
+        "bonus_type": "Enhancement",
+        "percent": 14
+      },
+      "prefix": []
+    },
+    "Legendary Cloak of Night (level 36)": {
+      "name": "Legendary Cloak of Night (level 36)",
+      "url": "/page/Item:Legendary_Cloak_of_Night_(level_36)",
+      "ml": 36,
+      "slot": "Cloak",
+      "type": "Back items",
+      "identity_revision": 722707,
+      "revision": 738693,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_36)&oldid=738693",
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "grant": {
+        "stat": "Dodge",
+        "bonus_type": "Enhancement",
+        "percent": 15
+      },
+      "prefix": []
+    },
+    "Incandescent Band": {
+      "name": "Incandescent Band",
+      "url": "/page/Item:Incandescent_Band",
+      "ml": 15,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "identity_revision": 631535,
+      "revision": 729286,
+      "redirect_url": "https://ddowiki.com/index.php?title=Item:Incandescent_Band&oldid=729287",
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Incandescent_Bead&oldid=729286",
+      "source_item": "Incandescent Bead",
+      "grant": {
+        "raw_position": 1,
+        "stat": "Wisdom",
+        "bonus_type": "Enhancement",
+        "value": 6,
+        "recipient": "wearer"
+      },
+      "prefix": [],
+      "positions": []
     }
   }
 }

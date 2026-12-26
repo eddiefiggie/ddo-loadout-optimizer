@@ -149,6 +149,8 @@ PHIARLAN_PRINTED_GRANTS = {
     "+3 Enhancement Bonus": ("Enhancement Bonus (Armor)", "Enhancement", "+3"),
     "Acid Guard +2": ("Acid Guard", "Bool", 1),
     "Acid Absorption +15%": ("Acid Absorption", "Enhancement", "15"),
+    # Compatibility label only. The Phiarlan owner normalizes it to a presence.
+    "Absorb Enchantment Spells": ("Absorb Enchantment Spells clicky", "Bool", 1),
 }
 CHAOS_BOTTLE_GRANTS = {
     "Spell Turmoil": ("Spell Turmoil", "Bool", 1),
@@ -1396,6 +1398,9 @@ SACRED_TURNING_OCCURRENCES = {
 
 # Separate the retained structural identity from the newly observed effect revision.
 UPDATED_EFFECT_REVISIONS = {
+    "Legendary Cloak of Night (level 32)": (722700, 738692),
+    "Legendary Cloak of Night (level 36)": (722707, 738693),
+    "Incandescent Band": (631535, 729286),
     "Curative Cloak": (629269, 738706),
     "Cloak of Faith": (629013, 738705),
     "Brass Beaver": (628752, 731227),
@@ -1547,6 +1552,41 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] == "Shield of Reflecting":
+        expected = dict(position=3, printed="Absorb Petrification - 5 Charges (Recharged/Day:  5)",
+                        scope="Absorbs most petrification spells targeting the wielder.",
+                        charges=5, recharge_per_day=5, activation=None)
+        if (tail or row.get("prefix") != [] or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
+                (634637, "/page/Item:Shield_of_Reflecting", 10, "Offhand", "Large shields")
+                or row.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Shield_of_Reflecting&oldid=634637"
+                or row.get("positions") != [[3, 0]] or row.get("absorb_receipt") != expected
+                or item.get("affix_carrier_source") != "partial:category:item:passive:8c63b7aa51190568ef24394c273f90c9ac1f92e51c1840c287a613b744b874f2"):
+            raise ValueError("Shield of Reflecting: changed absorption receipt or owner")
+        # Preserve the intermediate label expected by correct_reflecting_absorption.
+        return [dict(name="Absorb Petrification clicky", type="Bool", value=1)]
+    cloak = {"Legendary Cloak of Night (level 32)": (32, 14),
+             "Legendary Cloak of Night (level 36)": (36, 15)}.get(row["name"])
+    if cloak:
+        ml, percent = cloak
+        title = row["name"].replace(" ", "_")
+        if (row.get("prefix") != [] or (row["url"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:" + title, ml, "Cloak", "Back items")
+                or row.get("source_revision_url") != f"https://ddowiki.com/index.php?title=Item:{title}&oldid={effect_revision}"
+                or row.get("positions") != [[4, 0]]
+                or row.get("grant") != dict(stat="Dodge", bonus_type="Enhancement", percent=percent)
+                or tail != [dict(name="DR", type="Good", value="15")]):
+            raise ValueError("Legendary Cloak of Night: changed Dodge receipt or residual")
+        return [dict(name="Dodge", type="Enhancement", value=str(percent)), *tail]
+    if row["name"] == "Incandescent Band":
+        if (row.get("prefix") != [] or row.get("positions") != [] or (row["url"], row["ml"], row["slot"], row["type"]) !=
+                ("/page/Item:Incandescent_Band", 15, "Necklace", "Neck items")
+                or row.get("redirect_url") != "https://ddowiki.com/index.php?title=Item:Incandescent_Band&oldid=729287"
+                or row.get("source_item") != "Incandescent Bead"
+                or row.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Incandescent_Bead&oldid=729286"
+                or row.get("grant") != dict(raw_position=1, stat="Wisdom", bonus_type="Enhancement", value=6, recipient="wearer")
+                or tail != [dict(name="Deathblock", type="Bool", value=1)]):
+            raise ValueError("Incandescent Band: changed redirect, Wisdom receipt or residual")
+        return [*tail, dict(name="Wisdom", type="Enhancement", value="6")]
     if row["name"] == "Legendary Madness of the Demon Lords":
         # The retired raw +5 differed from both the retained and the current
         # source. Source the already-correct public +16 directly, before the
@@ -2060,9 +2100,18 @@ def restore(item, row, metadata):
         tail.insert(0, dict(name="Armor Class", type="Shield", value="23"))
     phiarlan = row["name"] in PHIARLAN_SHIELD_REVISIONS
     if phiarlan:
-        if (row["revision"] != PHIARLAN_SHIELD_REVISIONS[row["name"]]
-                or row.get("infobox_shield_bonus") != 6 or row["type"] != "Large shields"
-                or row["positions"] != [[0, 1], [1, 2], [2, 3]]):
+        title = row["name"].replace(" ", "_")
+        revision = PHIARLAN_SHIELD_REVISIONS[row["name"]]
+        if (tail or item.get("affix_carrier_source") != "partial:item:armor"
+                or (row["revision"], row["url"], row["ml"], row["slot"], row["type"], row["wiki_type"]) !=
+                    (revision, "/page/Item:" + title, 4, "Offhand", "Large shields", "Large Shield")
+                or row.get("source_revision_url") != f"https://ddowiki.com/index.php?title=Item:{title}&oldid={revision}"
+                or row.get("infobox_shield_bonus") != 6
+                or row["prefix"] != list(PHIARLAN_PRINTED_GRANTS)
+                or row["tooltips"].get("Absorb Enchantment Spells") !=
+                    "Absorbs most enchantment-based spells until absorbed energy dissipates. Five charges, five recharge daily. Activation unspecified."
+                or row.get("absorb_receipt") != dict(position=3, charges=5, recharge_per_day=5, activation=None)
+                or row["positions"] != [[0, 1], [1, 2], [2, 3], [3, 4]]):
             raise ValueError("Changed Battered Phiarlan shield receipt or coordinates")
         tail.insert(0, dict(name="Armor Class", type="Shield", value="6"))
     hammer = LEADEN_CLOUDS_VARIANTS.get(row["name"])
