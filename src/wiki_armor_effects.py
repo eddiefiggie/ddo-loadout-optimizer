@@ -256,6 +256,7 @@ SCOPED_ITEM_GRANTS = {
         "Attack Bonus +1": ("Accuracy", "Competence", "1"),
     },
     "Legendary Madness of the Demon Lords": {
+        "+16 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+16"),
         "Wild Frenzy +122": ('Wild Frenzy', None, '122'),
         "Unbalancing": ('Unbalancing', 'Bool', 1),
     },
@@ -683,6 +684,7 @@ SCOPED_ITEM_GRANTS = {
     },
     "Palisade, the Ward of Karliath": {
         "Legendary Conditioning +15%": ("False Life (%)", "Legendary", "15"),
+        "Curse Absorption": ("Curse Absorption", "Bool", 1),
     },
     "Official Kobold Union Buckle": {
         "Carrying Capacity +5": ("Carrying Capacity", "Enhancement", "5"),
@@ -695,6 +697,9 @@ SCOPED_ITEM_GRANTS = {
         "Devotion +145": ("Positive Spell Power", "Equipment", "145"),
         "Insightful Devotion +72": ("Positive Spell Power", "Insight", "72"),
         "Healing Lore 21%": ("Healing Lore", "Equipment", "21"),
+        # This legacy rank carrier is consumed by null_sickle.bind_hands;
+        # no stacking type is stated or scored.
+        "Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2"),
         "Spellcasting Implement +28": ("Universal Spell Power", "Implement", "28"),
         "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
     },
@@ -962,6 +967,7 @@ SCOPED_ITEM_GRANTS = {
         "Insightful Faith": ("Faith", "Bool", 1),
     },
     "Legendary Null Blade": {
+        "+16 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+16"),
         "Unholy 7": ("Unholy", "Bool", 1),
         "Murderous Edge": ("Murderous Edge", "Bool", 1),
         "Lawful Outsider Bane 7": ("Lawful Outsider Bane", "Bool", 1),
@@ -1541,6 +1547,52 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] == "Legendary Madness of the Demon Lords":
+        # The retired raw +5 differed from both the retained and the current
+        # source. Source the already-correct public +16 directly, before the
+        # unchanged adjacent owners. Do not reconstruct the stale raw value.
+        expected = {'revision': 743644, 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Legendary_Madness_of_the_Demon_Lords&oldid=743644', 'printed_ml': '35', 'printed_type': 'Great Sword / Slashing weapons', 'printed_damage': '6.40[1d10+6] + 16 Slash, Magic', 'position': 0, 'printed': '+16 Enhancement Bonus', 'tooltip': '+16 Enhancement Bonus+16 Enhancement Bonus: +16 enhancement bonus to attack and damage rolls.', 'lines': ['+16 Enhancement Bonus', 'Wild Frenzy +122', 'Revel in Blood (Slashing)', 'Unbalancing', 'Unwieldy', 'Orange\xa0Augment\xa0Slot', 'Purple\xa0Augment\xa0Slot']}
+        if (tail or row["positions"] != [[0, 0], [1, 1], [3, 2]]
+                or row["prefix"] != expected["lines"][:4]
+                or row["tooltips"].get("+16 Enhancement Bonus") != "+16 Enhancement weapon attack and damage."
+                or row.get("enhancement_source") != expected
+                or (row["identity_revision"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                   (700230, 730992, 35, "Weapon", "Great Swords")):
+            raise ValueError("Legendary Madness: changed direct enhancement source or ownership")
+    if row["name"] == "Legendary Null Blade":
+        # The item's own current r743666 enchantment and damage row confirm
+        # the public +16; retain all separately reviewed adjacent owners.
+        expected = {'revision': 743666, 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Legendary_Null_Blade&oldid=743666', 'printed_ml': '35', 'printed_type': 'Short Sword / Slashing weapons', 'printed_damage': '6[1d10+3] + 16 Evil, Silver, Adamantine, Mithral, Cold Iron, Magic, Byeshk', 'position': 0, 'printed': '+16 Enhancement Bonus', 'tooltip': '+16 Enhancement Bonus+16 Enhancement Bonus: +16 enhancement bonus to attack and damage rolls.', 'lines': ['+16 Enhancement Bonus', 'Unholy 7', 'Revel in Blood (Slashing)', 'Murderous Edge', 'Lawful Outsider Bane 7', 'Taint of Evil', 'Orange\xa0Augment\xa0Slot', 'Purple\xa0Augment\xa0Slot']}
+        if (tail or row["positions"] != [[0, 0], [1, 1], [3, 2], [4, 3], [5, 4]]
+                or row["prefix"] != [line.replace("\xa0", " ") for line in expected["lines"]]
+                or row["tooltips"].get("+16 Enhancement Bonus") != "+16 Enhancement to weapon attack and damage."
+                or row.get("enhancement_source") != expected
+                or (row["identity_revision"], row["revision"], row["ml"], row["slot"], row["type"]) !=
+                   (719379, 739958, 35, "Weapon", "Short Swords")):
+            raise ValueError("Legendary Null Blade: changed direct enhancement source or ownership")
+    if row["name"] == "Null, the Darkness Without":
+        expected = {'revision': 690666, 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Null,_the_Darkness_Without&oldid=690666', 'printed_ml': '28', 'printed_type': 'Sickle / Slashing weapons', 'position': 7, 'hand': 'Off hand:', 'printed': 'Efficient Metamagic - Empower Healing II', 'tooltip': 'Efficient Metamagic - Empower Healing IIEfficient Metamagic - Empower Healing II: The additional spell point cost for using the Empower Healing Metamagic feat is reduced by 2 SP.', 'discount_sp': 2, 'stated_bonus_type': None, 'main': ['Nullification +145', 'Insightful Nullification +72', 'Void Lore +21%', 'Insightful Necromancy Focus +3'], 'off': ['Devotion +145', 'Insightful Devotion +72', 'Healing Lore +21%', 'Efficient Metamagic - Empower Healing II'], 'either': ['Spellcasting Implement +28', '+15 Enhancement Bonus'], 'sentience_note': 'This weapon changes versions depending on which hand it is equipped in. (Remember that slotting a Sentient Jewel into the item will lock it into the main hand version unless removed.)'}
+        if (tail or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
+                (690666, "/page/Item:Null,_the_Darkness_Without", 28, "Weapon", "Sickles")
+                or row["positions"] != [[i, i] for i in range(10)]
+                or row["prefix"] != ["Nullification +145", "Insightful Nullification +72", "Void Lore 21%",
+                                     "Insightful Necromancy Focus +3", "Devotion +145", "Insightful Devotion +72",
+                                     "Healing Lore 21%", "Efficient Metamagic - Empower Healing II",
+                                     "Spellcasting Implement +28", "+15 Enhancement Bonus"]
+                or row.get("metamagic_source") != expected
+                or row["tooltips"].get(expected["printed"]) != "Off hand: additional Empower Healing cost reduced by 2 SP."):
+            raise ValueError("Null: changed exact hand-specific metamagic source or ownership")
+    if row["name"] == "Palisade, the Ward of Karliath":
+        expected = {'revision': 633870, 'source_revision_url': 'https://ddowiki.com/index.php?title=Item:Palisade,_the_Ward_of_Karliath&oldid=633870', 'printed_ml': '33', 'printed_type': 'Large Shield', 'position': 3, 'printed': 'Curse Absorption - 10 Charges (Recharged/Day: 10)', 'tooltip': 'Curse Absorption - 10 Charges (Recharged/Day: 10)Curse Absorption: This effect absorbs curses targeted at the wearer.', 'charges': 10, 'recharge_per_day': 10, 'activation': None, 'category': 'Curse Absorption items', 'lines': ['+15 Enhancement Bonus', 'Legendary Conditioning +15%', 'Feat: Mobility', 'Curse Absorption - 10 Charges (Recharged/Day: 10)', 'Sealed in Fire']}
+        if (tail or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
+                (633870, "/page/Item:Palisade,_the_Ward_of_Karliath", 33, "Offhand", "Large shields")
+                or row["positions"] != [[1, 0], [3, 1]]
+                or row["prefix"] != ["+15 Enhancement Bonus", "Legendary Conditioning +15%",
+                                     "Mobility", "Curse Absorption", "Sealed in Fire"]
+                or row.get("absorption_source") != expected
+                or row["tooltips"].get("Curse Absorption") != "Absorbs curses targeting the wearer. Ten charges, ten recharged per day."
+                or item.get("affix_carrier_source") != "partial:category:0:0:2b81575a1aa5953b2732dbbdfb58932ec36a5139083b4cbe355aae1621941bf4"):
+            raise ValueError("Palisade: changed exact curse absorption source or ownership")
     # Exact orb-host infobox fields; not the separate Orb Bonus enchantment.
     exact_orb_infobox = {
         'Increased Potential': (690650, '/page/Item:Increased_Potential', 14, '3', 'partial:item:passive:f2cb37ccfed7d9ffde0f64a7f05f078b6367c2950b485777b5d9be7654c667d0', 'wiki_socket_path:7d69fac391ae1f068f6247e3836938b0aae3756c9c0241262de47e04b2f42c61'),
@@ -2240,7 +2292,7 @@ def restore(item, row, metadata):
 
 
 def correct_palisade_absorption(records, receipts):
-    """Correct the classification of the held raw occurrence, issue #1322."""
+    """Verify the now-direct Curse Absorption occurrence, issue #1322."""
     name = "Palisade, the Ward of Karliath"
     host, = [item for item in records if item["name"] == name]
     receipt = receipts[name]
@@ -2254,9 +2306,8 @@ def correct_palisade_absorption(records, receipts):
             "Absorbs curses targeting the wearer. Ten charges, ten recharged per day."):
         raise ValueError("Palisade absorption receipt changed")
     affix, = [a for a in host["affixes"] if a["name"] in ("Curse Absorption clicky", "Curse Absorption")]
-    if (affix["name"], affix["type"], str(affix["value"])) != ("Curse Absorption clicky", "Bool", "1"):
+    if (affix["name"], affix["type"], str(affix["value"])) != ("Curse Absorption", "Bool", "1"):
         raise ValueError("Palisade absorption projection changed")
-    affix["name"] = "Curse Absorption"
 
 
 def correct_reflecting_absorption(records, metadata):

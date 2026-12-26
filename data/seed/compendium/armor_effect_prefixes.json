@@ -10742,6 +10742,10 @@
       ],
       "positions": [
         [
+          0,
+          0
+        ],
+        [
           1,
           1
         ],
@@ -10768,7 +10772,27 @@
       "trait_required": "None",
       "proficiency": "Martial",
       "base_damage_type": "Evil",
-      "identity_revision": 719379
+      "identity_revision": 719379,
+      "enhancement_source": {
+        "revision": 743666,
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Null_Blade&oldid=743666",
+        "printed_ml": "35",
+        "printed_type": "Short Sword / Slashing weapons",
+        "printed_damage": "6[1d10+3] + 16 Evil, Silver, Adamantine, Mithral, Cold Iron, Magic, Byeshk",
+        "position": 0,
+        "printed": "+16 Enhancement Bonus",
+        "tooltip": "+16 Enhancement Bonus+16 Enhancement Bonus: +16 enhancement bonus to attack and damage rolls.",
+        "lines": [
+          "+16 Enhancement Bonus",
+          "Unholy 7",
+          "Revel in Blood (Slashing)",
+          "Murderous Edge",
+          "Lawful Outsider Bane 7",
+          "Taint of Evil",
+          "Orange\u00a0Augment\u00a0Slot",
+          "Purple\u00a0Augment\u00a0Slot"
+        ]
+      }
     },
     "Epic Seraphim": {
       "slot": "Helm",
@@ -13186,6 +13210,10 @@
           6
         ],
         [
+          7,
+          7
+        ],
+        [
           8,
           8
         ],
@@ -13206,7 +13234,36 @@
         "Spellcasting Implement +28": "Either hand: +28 Implement Universal Spell Power.",
         "+15 Enhancement Bonus": "Either hand: +15 Enhancement to weapon attack and damage."
       },
-      "required_trait": "None"
+      "required_trait": "None",
+      "metamagic_source": {
+        "revision": 690666,
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Null,_the_Darkness_Without&oldid=690666",
+        "printed_ml": "28",
+        "printed_type": "Sickle / Slashing weapons",
+        "position": 7,
+        "hand": "Off hand:",
+        "printed": "Efficient Metamagic - Empower Healing II",
+        "tooltip": "Efficient Metamagic - Empower Healing IIEfficient Metamagic - Empower Healing II: The additional spell point cost for using the Empower Healing Metamagic feat is reduced by 2 SP.",
+        "discount_sp": 2,
+        "stated_bonus_type": null,
+        "main": [
+          "Nullification +145",
+          "Insightful Nullification +72",
+          "Void Lore +21%",
+          "Insightful Necromancy Focus +3"
+        ],
+        "off": [
+          "Devotion +145",
+          "Insightful Devotion +72",
+          "Healing Lore +21%",
+          "Efficient Metamagic - Empower Healing II"
+        ],
+        "either": [
+          "Spellcasting Implement +28",
+          "+15 Enhancement Bonus"
+        ],
+        "sentience_note": "This weapon changes versions depending on which hand it is equipped in. (Remember that slotting a Sentient Jewel into the item will lock it into the main hand version unless removed.)"
+      }
     },
     "Official Kobold Union Buckle": {
       "slot": "Belt",
@@ -13256,6 +13313,10 @@
         [
           1,
           0
+        ],
+        [
+          3,
+          1
         ]
       ],
       "tooltips": {
@@ -13265,7 +13326,27 @@
         "Curse Absorption": "Absorbs curses targeting the wearer. Ten charges, ten recharged per day.",
         "Sealed in Fire": "Selectable crafting alternatives."
       },
-      "required_trait": "None"
+      "required_trait": "None",
+      "absorption_source": {
+        "revision": 633870,
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Palisade,_the_Ward_of_Karliath&oldid=633870",
+        "printed_ml": "33",
+        "printed_type": "Large Shield",
+        "position": 3,
+        "printed": "Curse Absorption - 10 Charges (Recharged/Day: 10)",
+        "tooltip": "Curse Absorption - 10 Charges (Recharged/Day: 10)Curse Absorption: This effect absorbs curses targeted at the wearer.",
+        "charges": 10,
+        "recharge_per_day": 10,
+        "activation": null,
+        "category": "Curse Absorption items",
+        "lines": [
+          "+15 Enhancement Bonus",
+          "Legendary Conditioning +15%",
+          "Feat: Mobility",
+          "Curse Absorption - 10 Charges (Recharged/Day: 10)",
+          "Sealed in Fire"
+        ]
+      }
     },
     "Perfected Helm of the Red Dragon": {
       "slot": "Helm",
@@ -18962,6 +19043,10 @@
       ],
       "positions": [
         [
+          0,
+          0
+        ],
+        [
           1,
           1
         ],
@@ -18975,6 +19060,25 @@
         "Wild Frenzy +122": "On a roll of 20 confirmed critical, DC122 Will or the target attacks allies for 15 seconds. Damage may end it.",
         "Revel in Blood (Slashing)": "Separate weapon effect.",
         "Unbalancing": "When the wearer is melee-attacked, chance for the attacker to take a -2 Armor Class penalty."
+      },
+      "enhancement_source": {
+        "revision": 743644,
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Madness_of_the_Demon_Lords&oldid=743644",
+        "printed_ml": "35",
+        "printed_type": "Great Sword / Slashing weapons",
+        "printed_damage": "6.40[1d10+6] + 16 Slash, Magic",
+        "position": 0,
+        "printed": "+16 Enhancement Bonus",
+        "tooltip": "+16 Enhancement Bonus+16 Enhancement Bonus: +16 enhancement bonus to attack and damage rolls.",
+        "lines": [
+          "+16 Enhancement Bonus",
+          "Wild Frenzy +122",
+          "Revel in Blood (Slashing)",
+          "Unbalancing",
+          "Unwieldy",
+          "Orange Augment Slot",
+          "Purple Augment Slot"
+        ]
       }
     },
     "Battle Coin": {

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12252026.10 sources five fixed placements from individually captured, revision-bound DDO Wiki item fields: Iron Cloak of the Wolf's melee-only Diversion, Legendary Madness of the Demon Lords and Legendary Null Blade's explicit +16 weapon Enhancement, Null's off-hand Empower Healing II discount, and Palisade's curse absorption. The existing scope, adjacent source owners, and historical corrected public values remain intact; unknown stacking or activation details are not inferred. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,152 of 26,528 (98.58%), leaving 376 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
+
 Build 12252026.9 sources six fixed Armor Mastery placements on the six individually captured Daggertooth's Belt variants. The source explicitly limits this Enhancement bonus to the maximum Dexterity bonus of equipped light, medium or heavy armor and excludes tower shields. Conditional socket ownership and the separate Constitution receipt remain unchanged. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,147 of 26,528 (98.56%), leaving 381 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
 
 Build 12252026.8 sources five more fixed placements from exact revision-bound DDO Wiki fields: the Cormyrian Chainmail Shirt cross-reference, three explicit Carrying Capacity enhancements, and Improved Deception on the Seal of House Avithoul. The carrying-capacity bonus does not imply general Strength, the named deception grant preserves its explicit scope, and independent nearby grants and random-roll choices remain unchanged. The generated 9,232-item catalog is byte-for-byte unchanged. Fixed-effect Wiki coverage reaches 26,141 of 26,528 (98.54%), leaving 387 fallbacks. Ordinary sets and crafting are unchanged. [Migration #911](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911)
@@ -276,7 +278,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12252026.9 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12252026.10 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

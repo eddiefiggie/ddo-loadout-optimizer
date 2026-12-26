@@ -139,7 +139,10 @@ def correct_legendary_madness(records):
         raise ValueError(f"{name}: changed item identity")
     stat = "Enhancement Bonus (Weapon)"
     readings = [a for a in host["affixes"] if a["name"] == stat]
-    if len(readings) != 1 or readings[0]["type"] != "Enhancement" or str(readings[0]["value"]) not in ("5", "+5"):
+    # The armor receipt now restores this exact Wiki value directly. Retain
+    # the historical correction evidence as an independent verification gate;
+    # no legacy +5 input is required; only strip a printed plus sign.
+    if len(readings) != 1 or readings[0]["type"] != "Enhancement" or str(readings[0]["value"]) not in (str(magnitude), "+" + str(magnitude)):
         raise ValueError(f"{name}: recheck enhancement against the individual item and damage row")
     readings[0]["value"] = str(magnitude)
 
@@ -161,8 +164,8 @@ def correct_legendary_null_blade(records):
     affixes = host["affixes"]
     matches = [a for a in affixes if a["name"] == "Enhancement Bonus (Weapon)"]
     if (len(matches) != 1 or matches[0] is not affixes[0]
-            or matches[0]["type"] != "Enhancement" or str(matches[0]["value"]) not in ("5", "+5")):
-        raise ValueError(f"{name}: recheck first enchantment against item revision 739958")
+            or matches[0]["type"] != "Enhancement" or str(matches[0]["value"]) not in ("16", "+16")):
+        raise ValueError(f"{name}: recheck first enchantment against item revision 743666")
     matches[0]["value"] = "16"
 
 

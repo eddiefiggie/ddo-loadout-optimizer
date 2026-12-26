@@ -250,7 +250,9 @@ def load_affix_vocabulary(path=None) -> tuple:
     # would make that baseline reject data it must accept. Filtering on the way out
     # keeps the frozen file intact as the integrity baseline while keeping the
     # noise out of the picker's free-typed `known` set.
-    registry = [n for n in registry if not is_noise_affix_name(n) and n not in (hunting_horn.MARKER, skybreaker.MARKER)]
+    # Keep the new Palisade source label out of the emitted registry for catalog parity.
+    registry = [n for n in registry if not is_noise_affix_name(n)
+                and n not in (hunting_horn.MARKER, skybreaker.MARKER, "Curse Absorption")]
     alias_map, _distinct = vocabulary_mod.load_affix_aliases()
     return registry, alias_map
 

@@ -2006,6 +2006,29 @@ def restore(item, meta, receipt=None):
             out.insert(raw, grant)
             before = raw
             continue
+        elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_iron_wolf_diversion":
+            # Exact printed Insight diversion is limited to threat from melee damage.
+            # Preserve the existing Boolean only; do not resolve the adjacent Seeker conflict.
+            fields = observed.get("direct_fields", {})
+            expected_sha = 'c86100f33ecec883c70e550eedc44b55d5d8daea9b935385d6b8e737ed84d4c8'
+            if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) !=
+                    ("Iron Cloak of the Wolf", 631587, 16, "Cloak", "Back items", 3, 1)
+                    or o.get("source_evidence_sha") != expected_sha or digest(fields) != expected_sha
+                    or lines != fields["lines"] or observed.get("positions") != [[3, 1]]
+                    or observed.get("source_revision_url") != fields["url"]
+                    or observed["tooltips"].get(str(pos)) != fields["tooltip"] or o.get("tooltip") != fields["tooltip"]
+                    or _rows(SHARD / "item_occurrence_prefixes.json")[name] != fields["adjacent_occurrence"]
+                    or _rows(SHARD / "armor_effect_prefixes.json")[name] != fields["adjacent_armor"]
+                    or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                    or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                    or out != [fields["held_seeker"]]):
+                raise ValueError(f"{name}: changed exact Iron Wolf Diversion or adjacent occurrence")
+            grant = fields["old_grant"]
+            if grant in out:
+                raise ValueError(f"{name}: duplicate literal source effect")
+            out.insert(raw, grant)
+            before = raw
+            continue
         elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_improved_bashing_rank_x":
             # X is the printed rank, not the 20% automatic-bash chance or +5d4
             # shield bash damage; preserve the old rank only and the full tooltip.

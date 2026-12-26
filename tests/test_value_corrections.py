@@ -495,18 +495,20 @@ def test_legendary_null_blade_exported_weapon_bonus():
 def test_null_blade_correction_rejects_stale_identity_position_type_and_value():
     from unittest import TestCase
     check = TestCase()
-    affix = {"name": "Enhancement Bonus (Weapon)", "type": "Enhancement", "value": "+5"}
+    affix = {"name": "Enhancement Bonus (Weapon)", "type": "Enhancement", "value": "+16"}
     host = {"name": "Legendary Null Blade", "url": "/page/Item:Legendary_Null_Blade",
             "ml": 35, "type": "Short Swords", "slot": "Weapon", "affixes": [affix]}
     for changes in ({"ml": 34}, {"affixes": [affix, affix]},
                     {"affixes": [{"name": "Other"}, affix]},
                     {"affixes": [{**affix, "type": "Insight"}]},
-                    {"affixes": [{**affix, "value": "16"}]}):
+                    {"affixes": [{**affix, "value": "5"}]}):
         with check.assertRaises(ValueError):
             value_corrections.correct_legendary_null_blade([{**host, **changes}])
     with check.assertRaises(ValueError):
         value_corrections.correct_legendary_null_blade([host, host])
-    assert affix["value"] == "+5"
+    assert affix["value"] == "+16"
+    value_corrections.correct_legendary_null_blade([host])
+    assert affix["value"] == "16"
 
 
 def test_quiver_sneak_damage_requires_exact_host_revision_and_existing_attack():
