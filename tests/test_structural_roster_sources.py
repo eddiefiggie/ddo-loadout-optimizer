@@ -3155,6 +3155,26 @@ def test_guile_restores_qualified_field_before_the_existing_bluff_correction():
     assert row["revision"] == meta["revid"] == 630146
     label = "Improved Deception +17"
     assert row["prefix"][3] == label
+    direct = dict(
+        source_revision_url="https://ddowiki.com/index.php?title=Item:Epic_Golden_Guile&oldid=630146",
+        printed_index=3, printed=label,
+        tooltip=("Improved Deception: This item makes your weapons hard to focus upon and thus provides "
+                 "a +17 enhancement bonus to Bluff checks. In addition, while using this item your weapons "
+                 "have a chance to envelop the target in darkness, making them vulnerable to sneak attacks "
+                 "for a short time."),
+        adjacent_bug=" (Bug: Provides +5 to bluff, not +17)",
+    )
+    assert row.get("improved_deception_receipt") == direct
+    for key, bad in (("source_revision_url", direct["source_revision_url"] + "0"),
+                     ("printed_index", 2), ("printed", "Improved Deception +5"),
+                     ("tooltip", row["tooltips"][label]),
+                     ("tooltip", direct["tooltip"].replace("a chance", "a 10% chance")),
+                     ("adjacent_bug", ""), ("adjacent_bug", direct["adjacent_bug"].lstrip()),
+                     ("adjacent_bug", direct["adjacent_bug"].replace("+5", "+17"))):
+        changed = dict(row, improved_deception_receipt={**direct, key: bad})
+        signed = dict(item, armor_effect_source=effects.signature(changed, [], None))
+        with TestCase().assertRaisesRegex(ValueError, "changed qualified bonus"):
+            effects.restore(signed, changed, meta)
     grants = effects.restore(item, row, meta)
     assert grants[3] == dict(name="Improved Deception +17 (Bug: Provides +5 to bluff, not", value="17")
     assert [a for a in grants if a["name"] == "Bluff"] == [dict(name="Bluff", type="Competence", value="17")]

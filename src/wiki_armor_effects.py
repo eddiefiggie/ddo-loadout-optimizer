@@ -1559,6 +1559,17 @@ def restore(item, row, metadata):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
     if row["name"] == "Epic Golden Guile":
         label = "Improved Deception +17"
+        # #911 comment 8099176908. Preserve the space before the adjacent
+        # bug note and check both rendered fields separately from the summary.
+        direct = dict(
+            source_revision_url="https://ddowiki.com/index.php?title=Item:Epic_Golden_Guile&oldid=630146",
+            printed_index=3, printed=label,
+            tooltip=("Improved Deception: This item makes your weapons hard to focus upon and thus provides "
+                     "a +17 enhancement bonus to Bluff checks. In addition, while using this item your weapons "
+                     "have a chance to envelop the target in darkness, making them vulnerable to sneak attacks "
+                     "for a short time."),
+            adjacent_bug=" (Bug: Provides +5 to bluff, not +17)",
+        )
         typed = _records(SHARD, SHARD.stat().st_mtime_ns).get(row["name"])
         if (tail or item.get("affix_carrier_source") is not None
                 or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
@@ -1566,6 +1577,7 @@ def restore(item, row, metadata):
                 or row["prefix"] != ["Ghostly", "Bluff +17", "Diplomacy +17", label,
                                      "Exceptional Alluring Skills +8", "Yellow Augment Slot"]
                 or row["positions"] != [[i, i] for i in range(5)]
+                or row.get("improved_deception_receipt") != direct
                 or row["tooltips"].get(label) !=
                 "Printed +17 Enhancement Bluff and chance of darkness briefly making target vulnerable "
                 "to sneak attacks. Bug note: actual Bluff bonus +5."
