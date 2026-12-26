@@ -2,6 +2,8 @@
 import json
 import os
 import sys
+from copy import deepcopy
+from functools import cache
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -11,8 +13,14 @@ from src import set_catalog as SC
 from src import spell_focus as SF
 
 
-def _build():
+@cache
+def _reference_build():
     return B.build()
+
+
+def _build():
+    # Only default-input checks share setup. Each gets an independent graph.
+    return deepcopy(_reference_build())
 
 
 def _key(it):

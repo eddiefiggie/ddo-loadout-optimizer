@@ -9,6 +9,8 @@ import json
 import os
 import sys
 from collections import Counter
+from copy import deepcopy
+from functools import cache
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -62,9 +64,15 @@ def test_records_carry_value_apart_from_a_tiny_empty_tail():
     assert len(empty) < 20, f"{len(empty)} empty records — reader likely dropped content: {empty[:10]}"
 
 
-def _built_items():
+@cache
+def _reference_items():
     import build_dataset
     return build_dataset.build()["items"]
+
+
+def _built_items():
+    # Keep the default build private. Reader calls still run independently.
+    return deepcopy(_reference_items())
 
 
 def test_no_variant_id_is_double_listed_in_the_built_dataset():
