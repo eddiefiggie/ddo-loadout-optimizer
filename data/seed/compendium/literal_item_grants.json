@@ -3052,8 +3052,18 @@
       "type": "Waist items",
       "url": "/page/Item:Daggertooth%27s_Belt_(level_12)",
       "revision": 641402,
-      "residual": "b148ebd806082521b7fa874527e4b89dfdf0cc06f21171473539a76ea1eef14b",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Armor Mastery +2",
+          "tooltip": " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          "rank_category": "Armor Mastery 2 items",
+          "source_evidence_sha": "5e82ae4ca3ec37edb25df1354c5dfe5200efd83e90ddaf08d93442a5ae43122e"
+        },
         {
           "table": "direct_item_passive_values",
           "position": 1,
@@ -20048,6 +20058,106 @@
           "tooltip": "Improved DeceptionImproved Deception: This item makes your weapons hard to focus upon and thus provides a +5 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.",
           "rank_category": "Improved Deception items",
           "source_evidence_sha": "4a301457bc923d195bf07dfea301366ab5f30476572fe261814ef338c6772428"
+        }
+      ]
+    },
+    "Daggertooth's Belt (level 25)": {
+      "ml": 25,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_25)",
+      "revision": 641406,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Armor Mastery +4",
+          "tooltip": " Armor Mastery +4 Armor Mastery +4: Passive: +4 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          "rank_category": "Armor Mastery 4 items",
+          "source_evidence_sha": "31aeee4d984049e271971df3ee73df6fa57a49b6464702f5a32f9fd761a71fed"
+        }
+      ]
+    },
+    "Daggertooth's Belt (level 13)": {
+      "ml": 13,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_13)",
+      "revision": 641403,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Armor Mastery +2",
+          "tooltip": " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          "rank_category": "Armor Mastery 2 items",
+          "source_evidence_sha": "b5298a65afc0b2f79ace84dd900b61733742c7c88904524837de716512389b2a"
+        }
+      ]
+    },
+    "Daggertooth's Belt (level 14)": {
+      "ml": 14,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_14)",
+      "revision": 641404,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Armor Mastery +2",
+          "tooltip": " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          "rank_category": "Armor Mastery 2 items",
+          "source_evidence_sha": "27a95cc512bc428a7df938799fd6b2df46ce4ffb586dbeaa54a6a893fe52a0dc"
+        }
+      ]
+    },
+    "Daggertooth's Belt (level 23)": {
+      "ml": 23,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_23)",
+      "revision": 629299,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Armor Mastery +3",
+          "tooltip": " Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          "rank_category": "Armor Mastery 3 items",
+          "source_evidence_sha": "68d91ebb0066d20b67cf5b2380a79c3479c89e5200ede34290d586b63a31bb2f"
+        }
+      ]
+    },
+    "Daggertooth's Belt (level 24)": {
+      "ml": 24,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_24)",
+      "revision": 641405,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Armor Mastery +3",
+          "tooltip": " Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          "rank_category": "Armor Mastery 3 items",
+          "source_evidence_sha": "886a8cf04d690a34fbfa4b9e40f54d06e7510c1dc2660682856fbfb54c1857dd"
         }
       ]
     }

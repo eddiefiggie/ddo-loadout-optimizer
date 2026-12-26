@@ -11515,3 +11515,41 @@ def test_exact_buckle_and_seal_fixed_effects_preserve_separate_owners():
             bad["occurrences"][0][field] = change
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item,literal_wiki_source=source.digest(bad)),metadata[name],bad)
+
+
+def test_exact_daggertooth_armor_mastery_excludes_tower_shields():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for i, name, amount in (
+        (1227, "Daggertooth's Belt (level 12)", "2"),
+        (1228, "Daggertooth's Belt (level 13)", "2"),
+        (1229, "Daggertooth's Belt (level 14)", "2"),
+        (1230, "Daggertooth's Belt (level 23)", "3"),
+        (1231, "Daggertooth's Belt (level 24)", "3"),
+        (1232, "Daggertooth's Belt (level 25)", "4"),
+    ):
+        item = items[i]
+        proof = source._rows(source.RECEIPTS)[name]
+        expected = [dict(name="Armor Mastery", type="Enhancement", value=amount)]
+        if i == 1227:
+            expected.append(dict(name="Constitution", type="Enhancement", value="4"))
+        assert source.restore(item, metadata[name])["affixes"] == expected
+        for key, value in (
+            ("tooltip", f"+{amount} Enhancement to all armor and tower shields."),
+            ("rank_category", "Strength items"),
+            ("position", 1), ("raw", 1),
+            ("source_evidence_sha", "not the exact item source"),
+        ):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][key] = value
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),metadata[name],bad)
+        if i == 1227:
+            bad = deepcopy(proof)
+            bad["occurrences"].pop()
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),metadata[name],bad)

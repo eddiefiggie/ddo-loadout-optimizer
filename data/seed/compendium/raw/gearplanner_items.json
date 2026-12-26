@@ -11897,94 +11897,63 @@
         "affix_carrier_source": "numeric:c8b55dc17c9c9c424f5c9b33eb3c155ab393c04e5c7ed870cac3c4d3f8b4fdbd"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Daggertooth's Belt (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b01ebefc0a48c36f47f2a8732893dcc784d858f2fddecc42a313474abd9e74f7",
-        "literal_wiki_source": "51275d545b56123abe9544ab14efc706d6d12ace74b5ebe8d064623d549af201"
+        "literal_wiki_source": "e98a0e8b1cf5110003199e5fa3f11aba6658d556b3f0a8405578b8bcd936106a"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Daggertooth's Belt (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fb75f010fddef1769e8c25feb8556a5a43193b6f3a163f63ed6fb922e3c53b89"
+        "url_source": "wiki_socket_path:fb75f010fddef1769e8c25feb8556a5a43193b6f3a163f63ed6fb922e3c53b89",
+        "literal_wiki_source": "c684b56841cd8ed077d0cb1cb5d0afc3a488f31762ae66ab809dd25d1ff01df9"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Daggertooth's Belt (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:92e9154effa4fd3c9edd88830c652dcfb34019aaf12eada1551f0ec33720cde7"
+        "url_source": "wiki_socket_path:92e9154effa4fd3c9edd88830c652dcfb34019aaf12eada1551f0ec33720cde7",
+        "literal_wiki_source": "7e5862d4a2e7219976d3cf7a0552e72874f8ade66264a9eebc2b4e7e2d92f4fd"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Daggertooth's Belt (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:dd4b1bc3ebddb5fdb25837797ee3f426816a6e21cb8dd54804acd5be5e04fc39"
+        "url_source": "wiki_socket_path:dd4b1bc3ebddb5fdb25837797ee3f426816a6e21cb8dd54804acd5be5e04fc39",
+        "literal_wiki_source": "c170ace290bf801ff1c2098873eeecc0728d926fd9ea99227f5f404909804eb2"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Daggertooth's Belt (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_mythic",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f893d6eb41185580a305e4b606a6c0ca90535628b82161e76f350a4b0eb5040a"
+        "url_source": "wiki_receipt_path:f893d6eb41185580a305e4b606a6c0ca90535628b82161e76f350a4b0eb5040a",
+        "literal_wiki_source": "b572ca3d9364655bdda0e4127fdcfdd718413dc88d6ee3b0c5acd94b9a318180"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Mastery",
-                "type": "Enhancement",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Daggertooth's Belt (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_mythic",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:406a018c6588262784501d39363b6549d63856bb2230ca192eea645e5d8dfa6f"
+        "url_source": "wiki_receipt_path:406a018c6588262784501d39363b6549d63856bb2230ca192eea645e5d8dfa6f",
+        "literal_wiki_source": "0e352b1a337a2de53aa254719c1ff21775ef12f59ace435076c7a63371af365d"
     },
     {
         "affixes": [],
