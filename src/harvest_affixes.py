@@ -649,6 +649,37 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             stats["weapon_kind_on_non_weapon"] = stats.get("weapon_kind_on_non_weapon", 0) + 1
             out.append(it)
             continue
+        if it["name"] == "Legendary Madness of the Demon Lords":
+            # Do not overwrite the historical r700230 typed receipt. Rebind
+            # only its already superseded +5 field for the current projection.
+            # The armor source independently validates the direct r743644
+            # printed +16 and its raw coordinates before reaching this stage.
+            from src import wiki_armor_effects
+            source = wiki_armor_effects.armor_effect_hosts()[it["name"]]["enhancement_source"]
+            expected = {"affixes": [["Enhancement Bonus (Weapon)", "Enhancement", 5],
+                                    ["Unbalancing", "Bool", 1]], "revid": 700230}
+            current = [a for a in it.get("affixes", []) if a["name"] == "Enhancement Bonus (Weapon)"]
+            if (h != expected or (it.get("url"), it.get("ml"), it.get("slot"), it.get("type")) !=
+                    ("/page/Item:Legendary_Madness_of_the_Demon_Lords", 35, "Weapon", "Great Swords")
+                    or source["revision"] != 743644 or source["printed"] != "+16 Enhancement Bonus"
+                    or current != [dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="+16")]):
+                raise ValueError("Legendary Madness: changed historical or direct enhancement overlay")
+            h = dict(h, affixes=[["Enhancement Bonus (Weapon)", "Enhancement", 16], h["affixes"][1]])
+        if it["name"] == "Legendary Null Blade":
+            # Preserve the historical typed receipt while projecting the
+            # direct current +16; the armor owner has checked exact source.
+            from src import wiki_armor_effects
+            source = wiki_armor_effects.armor_effect_hosts()[it["name"]]["enhancement_source"]
+            expected = {"affixes": [["Enhancement Bonus (Weapon)", "Enhancement", 5],
+                                    ["Unholy", "Bool", 1], ["Lawful Outsider Bane", "Bool", 1],
+                                    ["Taint of Evil", "Bool", 1]], "revid": 719379}
+            current = [a for a in it.get("affixes", []) if a["name"] == "Enhancement Bonus (Weapon)"]
+            if (h != expected or (it.get("url"), it.get("ml"), it.get("slot"), it.get("type")) !=
+                    ("/page/Item:Legendary_Null_Blade", 35, "Weapon", "Short Swords")
+                    or source["revision"] != 743666 or source["printed"] != "+16 Enhancement Bonus"
+                    or current != [dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="+16")]):
+                raise ValueError("Legendary Null Blade: changed historical or direct enhancement overlay")
+            h = dict(h, affixes=[["Enhancement Bonus (Weapon)", "Enhancement", 16], *h["affixes"][1:]])
         affixes, ours = _merge([dict(a) for a in it.get("affixes") or []],
                                [(n, t, fmt(n, v, t)) for n, t, v in h.get("affixes") or []], stats)
         if it["name"] in PHIARLAN_SHIELDS:

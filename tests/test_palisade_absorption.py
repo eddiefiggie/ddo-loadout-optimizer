@@ -10,7 +10,7 @@ def test_rejects_stale_source_or_projection():
                          ("prefix", ["x"] * 5), ("tooltips", {"Curse Absorption": "click to activate"}),
                          ("value", 10), ("type", "Enhancement")):
         receipt = copy.deepcopy(armor_effect_hosts()[name])
-        host = dict(receipt, slot="Off Hand", affixes=[dict(name="Curse Absorption clicky", type="Bool", value=1)])
+        host = dict(receipt, slot="Off Hand", affixes=[dict(name="Curse Absorption", type="Bool", value=1)])
         if field in ("type", "value"):
             host["affixes"][0][field] = value
         else:

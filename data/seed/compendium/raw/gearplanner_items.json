@@ -32497,11 +32497,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "3"
-            },
-            {
-                "name": "Diversion 20% (Insight)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Iron Cloak of the Wolf",
@@ -32510,7 +32505,8 @@
         "url_source": "wiki_receipt_path:321a215e770818d50efba3039c0ca73a234996a5c9f2b07d6047fd2e9bc08157",
         "affix_carrier_source": "partial:item:occurrences",
         "occurrence_source": "a98d51cad3963c555ae7961eba4fdd13a2b79578605bea8ca0d3cf213497f798",
-        "armor_effect_source": "24f26c0dff00450acd810997ba9e8f0de68014b24c3284987c15a8461e5dd023"
+        "armor_effect_source": "24f26c0dff00450acd810997ba9e8f0de68014b24c3284987c15a8461e5dd023",
+        "literal_wiki_source": "811a296b630538c7fe7f29afdcb92a4336c16b6988eced509d4edfccd9c2deca"
     },
     {
         "affixes": [],
@@ -46123,20 +46119,14 @@
         "occurrence_source": "f0a44ccb6647049b9d666fe93c82467c641f76d71edb919312c40a4dcc189bb0"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Madness of the Demon Lords",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "6c14c4eb0e2f4b13449282bd6024914881f520d3c1d68981cf19aa9c8ba37a80"
+        "armor_effect_source": "3897e3a43e73232f51829d9054200c1877fdab00d9b759daa2178e3339f2aa62"
     },
     {
         "affixes": [],
@@ -47033,20 +47023,14 @@
         "affix_carrier_source": "numeric:717b3c16b23bec15e55f9ecfb5948a3d983c0869288c05b8e8e89fe4193fddff"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Null Blade",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "f03d8865749333de93012c243741c9826ffb9637c6bd0ca2dcde4fa5eadffc8b"
+        "armor_effect_source": "70a60e132848094bad5b52d166a63b8eb0bdc3684220102ac3437c3782a4651e"
     },
     {
         "affixes": [],
@@ -59668,20 +59652,14 @@
         "affix_carrier_source": "numeric:8a661907e49f952707a9a90de5775ee599974ffe2f0dfb3f13453c7525f1acb5"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Null, the Darkness Without",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f561d5558292de979000c22615e93e7e6f9f8a6a5e6f0fc20729e3776950699c",
-        "armor_effect_source": "4b283acd67666cab5205b8d4a90158aba73017a9ba3109a46074670ea81d31e1"
+        "armor_effect_source": "99e42e936ae95dbdcd8417a6288ef34c5e341cd886908bb891cfd1a00f351168"
     },
     {
         "affixes": [],
@@ -60446,13 +60424,7 @@
         "affix_carrier_source": "numeric:4a1707972ad3df57bffe9f5d293e5daf7a6aac76e927e3a163881441c0810be8"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Palisade, the Ward of Karliath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -60461,7 +60433,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:category:0:0:2b81575a1aa5953b2732dbbdfb58932ec36a5139083b4cbe355aae1621941bf4",
-        "armor_effect_source": "713567cfeb7c6c7d038bfdf6304fac29df12a4e4217e6008f39d27addf838e9c"
+        "armor_effect_source": "f0c9171f81d440d09f8d870f6feb75ed4687adb422c78386806ef1d43c85e639"
     },
     {
         "affixes": [],

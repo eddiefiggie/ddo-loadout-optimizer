@@ -2817,7 +2817,8 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    assert count == 1253
+    # Four additional reviewed occurrences, including direct Null and Palisade.
+    assert count == 1257
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -4792,7 +4793,7 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Planar Lariat", {"tooltips": {"Quality Shield +1": "+1 base shield bonus."}}),
         ("Official Kobold Union Buckle", {"positions": [[0, 0], [3, 1]]}),
         ("Palisade, the Ward of Karliath", {"tooltips": {"Legendary Conditioning +15%": "+15 hit points."}}),
-        ("Palisade, the Ward of Karliath", {"positions": [[1, 0], [3, 1]]}),
+        ("Palisade, the Ward of Karliath", {"positions": [[1, 0]]}),
         ("Noxious Embers", {"tooltips": {"Lesser Maximize": "Five charges per day on the base item."}}),
         ("Noxious Embers", {"positions": [[0, 0]]}),
         ("Null, the Darkness Without", {"positions": [[0, 0], [8, 8], [9, 9]]}),
@@ -11553,3 +11554,136 @@ def test_exact_daggertooth_armor_mastery_excludes_tower_shields():
             bad["occurrences"].pop()
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item,literal_wiki_source=source.digest(bad)),metadata[name],bad)
+
+
+def test_exact_iron_wolf_diversion():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    name = "Iron Cloak of the Wolf"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[3346]
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert proof["revision"] == meta["revid"] == 631587
+    seeker = dict(name="Seeker", type="Exceptional", value="3")
+    assert item["affixes"] == [seeker]
+    assert source.restore(item, meta)["affixes"] == [seeker, dict(name="Diversion 20% (Insight)", type="Bool", value=1)]
+    for key, value in (("tooltip", "all threat"), ("source_evidence_sha", "changed"), ("raw", 0), ("position", 2)):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = value
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    bad = dict(item, occurrence_source="changed")
+    with TestCase().assertRaisesRegex(ValueError, "changed exact Iron Wolf Diversion"):
+        source.restore(bad, meta)
+
+
+def test_exact_legendary_madness_direct_enhancement():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    from src import value_corrections
+    name = "Legendary Madness of the Demon Lords"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[4700]
+    meta = HM.load()["records"][name]
+    row = effects.armor_effect_hosts()[name]
+    assert item["affixes"] == []
+    assert effects.restore(item, row, meta) == [
+        dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="+16"),
+        dict(name="Wild Frenzy", value="122"),
+        dict(name="Unbalancing", type="Bool", value=1)]
+    source = next(HM.resolve_structure([item]))
+    from src import harvest_affixes
+    typed = harvest_affixes.load()
+    historical = deepcopy(typed["records"][name])
+    unresolved_source = deepcopy(source)
+    [source], stats = harvest_affixes.apply([source], typed)
+    assert typed["records"][name] == historical
+    assert stats["replaced"] == 0 and stats["unchanged"] == 2
+    assert source["affixes"][0]["value"] == "+16"
+    bad_typed = {"records": {name: dict(historical, revid=743644)}}
+    with TestCase().assertRaisesRegex(ValueError, "changed historical or direct enhancement overlay"):
+        harvest_affixes.apply([unresolved_source], bad_typed)
+    value_corrections.correct_legendary_madness([source])
+    assert source["affixes"][0] == dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="16")
+    for key, value in (("revision", 730992), ("tooltip", "+16 damage only"),
+                       ("printed_damage", "+5"), ("position", 1), ("printed", "+5 Enhancement Bonus")):
+        changed = deepcopy(row)
+        changed["enhancement_source"][key] = value
+        with TestCase().assertRaisesRegex(ValueError, "changed direct enhancement source"):
+            effects.restore(dict(item, armor_effect_source=effects.signature(changed, [], None)), changed, meta)
+    bad = dict(source, affixes=[dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="+5")])
+    with TestCase().assertRaisesRegex(ValueError, "recheck enhancement"):
+        value_corrections.correct_legendary_madness([bad])
+
+
+def test_exact_legendary_null_blade_direct_enhancement():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects, value_corrections, harvest_affixes
+    name = "Legendary Null Blade"
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[4791]
+    meta = HM.load()["records"][name]
+    row = effects.armor_effect_hosts()[name]
+    assert item["affixes"] == []
+    expected = [
+        dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="+16"),
+        dict(name="Unholy", type="Bool", value=1),
+        dict(name="Murderous Edge", type="Bool", value=1),
+        dict(name="Lawful Outsider Bane", type="Bool", value=1),
+        dict(name="Taint of Evil", type="Bool", value=1),
+    ]
+    assert effects.restore(item, row, meta) == expected
+    source = next(HM.resolve_structure([item]))
+    typed = harvest_affixes.load()
+    historical = deepcopy(typed["records"][name])
+    unresolved = deepcopy(source)
+    [source], stats = harvest_affixes.apply([source], typed)
+    assert typed["records"][name] == historical
+    assert stats["replaced"] == 0 and stats["unchanged"] == 4
+    assert source["affixes"][0]["value"] == "+16"
+    with TestCase().assertRaisesRegex(ValueError, "changed historical or direct enhancement overlay"):
+        harvest_affixes.apply([unresolved], {"records": {name: dict(historical, revid=743666)}})
+    value_corrections.correct_legendary_null_blade([source])
+    assert source["affixes"][0] == dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value="16")
+    for key, value in (("revision", 739958), ("tooltip", "+16 damage only"),
+                       ("printed_damage", "+5"), ("position", 1), ("printed", "+5 Enhancement Bonus")):
+        changed = deepcopy(row)
+        changed["enhancement_source"][key] = value
+        with TestCase().assertRaisesRegex(ValueError, "changed direct enhancement source"):
+            effects.restore(dict(item, armor_effect_source=effects.signature(changed, [], None)), changed, meta)
+
+
+def test_exact_null_offhand_metamagic_and_palisade_absorption():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects, wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]
+    for index, name, key, changes, expected in (
+        (6074, "Null, the Darkness Without", "metamagic_source",
+         (("hand", "Main hand:"), ("discount_sp", 3), ("stated_bonus_type", "Enhancement"),
+          ("tooltip", "All spells cost less."), ("position", 6)),
+         dict(name="Efficient Metamagic - Empower Healing", type="Enhancement", value="2")),
+        (6153, "Palisade, the Ward of Karliath", "absorption_source",
+         (("activation", "click"), ("charges", 20), ("recharge_per_day", 5),
+          ("tooltip", "Absorbs all spells."), ("position", 2)),
+         dict(name="Curse Absorption", type="Bool", value=1)),
+    ):
+        item = raw[index]
+        row = effects.armor_effect_hosts()[name]
+        assert item["name"] == name and item["affixes"] == []
+        got = next(HM.resolve_structure([item]))["affixes"]
+        assert got.count(expected) == 1
+        assert got[7 if index == 6074 else 2] == expected
+        for field, value in changes:
+            bad = deepcopy(row)
+            bad[key][field] = value
+            candidate = dict(item, armor_effect_source=effects.signature(bad, [], item.get("affix_carrier_source")))
+            with TestCase().assertRaisesRegex(ValueError, "changed exact"):
+                effects.restore(candidate, bad, meta[name])
+    item = raw[6153]
+    resolved = next(HM.resolve_structure([item]))
+    resolved["slot"] = "Off Hand"
+    effects.correct_palisade_absorption([resolved], effects.armor_effect_hosts())
+    assert resolved["affixes"][-1] == dict(name="Curse Absorption", type="Bool", value=1)
