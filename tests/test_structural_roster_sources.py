@@ -679,8 +679,19 @@ def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift()
     assert len(owners) == 23
     resolved = list(HM.resolve_structure(owners))
     assert sum(len(r["affixes"]) for r in resolved) == 25
-    # Digests measured on sealed .12 before deleting the placements.
+    # The current direct Wiki Palisade source adds only its neutral presence
+    # name to the assembled inventory. The previously frozen clicky label
+    # remains because another occurrence still carries it. Reverse exactly the
+    # new name to preserve every historical vocabulary digest below.
     population = vocab.generate_registries()
+    names = population["affix_names"]
+    assert hashlib.sha256(json.dumps(names).encode()).hexdigest() == (
+        "8113eb3b7f9c3d545d9df1240fb17c035c0224e466acd6633a15fafc95d2d756"
+    )
+    assert names.count("Curse Absorption") == names.count("Curse Absorption clicky") == 1
+    assert "Curse Absorption" in vocab._load(vocab.VOCAB_REGISTRIES_PATH)["affix_names"]
+    population["affix_names"] = [name for name in names if name != "Curse Absorption"]
+    # Digests measured on sealed .12 before deleting the placements.
     for field, expected in {
         "affix_names": "c3bcad1932bfe010f749363cc48d7315595699150a8f2d91bccedcefe874a80f",
         "bonus_types": "f0de7fa23d3e66c718ab8480cd4ef3ab79f3eded6215ae3d0bfb4cbe30fdc19f",
