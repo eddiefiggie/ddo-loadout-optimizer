@@ -2872,8 +2872,8 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    # One more qualifying attack placement. #1300 separately supplies damage.
-    assert count == 1266
+    # Guile adds the qualified intake field. #1043 still supplies Bluff.
+    assert count == 1267
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -3061,6 +3061,9 @@ def test_insight_receipts_restore_exact_intake_and_preserve_scope():
         (7154, "Slice", 671155, 0, 2, 2, 3),
         (3243, "Horseshoe Crab Shield (level 26)", 700838, 0, 3, None, 5),
         (3381, "Jeweled Cloak (level 25)", 649321, 0, 0, None, 10),
+        (1891, "Epic Chain of Conviction", 684804, 0, 3, 4, 10),
+        (1939, "Epic Death's Rampart", 684797, 0, 3, 4, 10),
+        (3379, "Jeweled Cloak (level 23)", 650027, 0, 0, 0, 10),
     )
     for index, name, rev, pos, typed, printed, value in hosts:
         item = raw[index]
@@ -3068,18 +3071,18 @@ def test_insight_receipts_restore_exact_intake_and_preserve_scope():
         held = []
         if index in (3214, 4546):
             held = [dict(name="Action Boost Charges", type="Enhancement", value="3")]
-        if index in (3380, 3381):
+        if index in (3379, 3380, 3381):
             held = [dict(name="Spell Absorption clicky", type="Bool", value=1)]
         assert item["affixes"] == held
         proof = records[name]
         field = proof["insight"]
         assert proof["revision"] == metadata[name]["revid"] == rev
         assert (field["raw"], field["typed_index"], field["printed_index"]) == (pos, typed, printed)
-        historical, = evidence[name]
+        historical, = archive[name] if index == 3379 else evidence[name]
         assert field["tooltip"] == historical["tooltip"] and historical["to"] == "Insight"
         assert historical["value"] == str(value)
         if historical["name"] == "Elemental Resistance":
-            four, = scope[name]["affixes"]
+            four, = [a for a in scope[name]["affixes"] if a["type"] == "Insight"]
             assert four["sonic"] is False and four["tooltip"] == field["tooltip"]
         grant = dict(name=historical["name"], type=historical["from"], value=str(value))
         restored = source.resolve_raw(item, metadata)["affixes"]
@@ -3141,7 +3144,30 @@ def test_wolf_cloaks_restore_seeker_before_independent_dodge():
             c.restore_item_occurrences(item, receipt, dict(row, positions=[[0, 0, 0], [1, 1, 1]]))
 
 
-def test_elemental_resistance_occurrences_leave_the_disputed_four_element_row_raw():
+def test_guile_restores_qualified_field_before_the_existing_bluff_correction():
+    from unittest import TestCase
+    from src import wiki_armor_effects as effects
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[2061]
+    name = "Epic Golden Guile"
+    assert item["name"] == name and item["affixes"] == []
+    meta = HM.load()["records"][name]
+    row = effects.armor_effect_hosts()[name]
+    assert row["revision"] == meta["revid"] == 630146
+    label = "Improved Deception +17"
+    assert row["prefix"][3] == label
+    grants = effects.restore(item, row, meta)
+    assert grants[3] == dict(name="Improved Deception +17 (Bug: Provides +5 to bluff, not", value="17")
+    assert [a for a in grants if a["name"] == "Bluff"] == [dict(name="Bluff", type="Competence", value="17")]
+    for changed in (dict(row, positions=row["positions"][:3] + [[4, 3]]),
+                    dict(row, tooltips={**row["tooltips"], label: "Printed +17 Enhancement Bluff."}),
+                    dict(row, prefix=[*row["prefix"][:3], "Improved Deception +5", *row["prefix"][4:]])):
+        signed = dict(item, armor_effect_source=effects.signature(changed, [], None))
+        with TestCase().assertRaises(ValueError):
+            effects.restore(signed, changed, meta)
+
+
+def test_elemental_resistance_occurrences_keep_four_element_insight_separate():
+    from src.wiki_literal_grants import resolve_raw
     from src import wiki_affix_carriers as c
     scope = json.loads(c.SHARD.with_name("elemental_resistance.json").read_text())["harvested"]
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
@@ -3150,7 +3176,8 @@ def test_elemental_resistance_occurrences_leave_the_disputed_four_element_row_ra
         row = rows[name]
         assert row["positions"] == [[3, 2, 0]] and row["revision"] == revision
         assert row["prefix"][3] == "Elemental Resistance +30"
-        assert raw[name]["affixes"] == [{"name": "Elemental Resistance", "type": "Competence", "value": "10"}]
+        assert raw[name]["affixes"] == []
+        assert resolve_raw(raw[name])["affixes"] == [dict(name="Elemental Resistance", type="Competence", value="10")]
         enhancement, insight = scope[name]["affixes"]
         assert (enhancement["type"], enhancement["value"], enhancement["sonic"]) == ("Enhancement", 30, True)
         assert (insight["type"], insight["value"], insight["sonic"]) == ("Insight", 10, False)
@@ -6543,9 +6570,10 @@ def test_jeweled_cloak_magnetism_remains_chest_only_presence():
     proof = source._rows(source.RECEIPTS)[name]
     label = "Magnetism +108 (only from chest)"
     assert item["name"] == name and meta["revid"] == proof["revision"] == 650027
-    assert [a["name"] for a in item["affixes"]] == ["Elemental Resistance", "Spell Absorption clicky"]
+    assert item["affixes"] == [dict(name="Spell Absorption clicky", type="Bool", value=1)]
     assert source.restore(item, meta, proof)["affixes"] == [
-        item["affixes"][0], dict(name=label, type="Bool", value=1), item["affixes"][1],
+        dict(name="Elemental Resistance", type="Competence", value="10"),
+        dict(name=label, type="Bool", value=1), item["affixes"][0],
     ]
     wrong = deepcopy(proof)
     wrong["occurrences"][0]["tooltip"] += " "

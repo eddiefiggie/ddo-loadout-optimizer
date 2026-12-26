@@ -3250,7 +3250,7 @@
       "type": "Back items",
       "revision": 650027,
       "url": "/page/Item:Jeweled_Cloak_(level_23)",
-      "residual": "2440a4809c324ed726644c3cea3b32f511f079936baaf3321b5b0c621eb4e85a",
+      "residual": "aac61529a100c1ebd7d0b1a6e74a3def373e59e687c6c762d02e77f1520466ee",
       "occurrences": [
         {
           "table": "direct_item_literal_flags",
@@ -3260,7 +3260,14 @@
           "printed": "Magnetism +108 (only from chest)",
           "tooltip": "Magnetism +108: Passive: +108 Equipment bonus to Electricity Spell Power."
         }
-      ]
+      ],
+      "insight": {
+        "raw": 0,
+        "typed_index": 0,
+        "printed_index": 0,
+        "tooltip": "Competence Elemental Resistance - 10: This item provides a +10 Insight bonus to your Acid, Cold, Fire, and Electrical resistances.",
+        "typed_sha256": "28ba305e4043664be7c69c4e36b35dc74aeea90192243d3221c73939c13cef3a"
+      }
     },
     "Arcane Goggles": {
       "ml": 1,
@@ -20320,6 +20327,38 @@
         "printed_index": null,
         "tooltip": "Competence Elemental Resistance - 10: This item provides a +10 Insight bonus to your Acid, Cold, Fire, and Electrical resistances.",
         "typed_sha256": "b1f3afb5d12f4ae55ced9f5cb05acc352a25a3f3eec98e60c69946078e3d1f72"
+      }
+    },
+    "Epic Chain of Conviction": {
+      "revision": 684804,
+      "url": "/page/Item:Epic_Chain_of_Conviction",
+      "ml": 27,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "insight": {
+        "raw": 0,
+        "typed_index": 3,
+        "printed_index": 4,
+        "tooltip": "Competence Elemental Resistance - 10: This item provides a +10 Insight bonus to your Acid, Cold, Fire, and Electrical resistances.",
+        "typed_sha256": "9d395926cd2b8116ff1571093095ce0a4f51ec6bd323deb60d0cc77f5f357f94"
+      }
+    },
+    "Epic Death's Rampart": {
+      "revision": 684797,
+      "url": "/page/Item:Epic_Death%27s_Rampart",
+      "ml": 27,
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "insight": {
+        "raw": 0,
+        "typed_index": 3,
+        "printed_index": 4,
+        "tooltip": "Competence Elemental Resistance - 10: This item provides a +10 Insight bonus to your Acid, Cold, Fire, and Electrical resistances.",
+        "typed_sha256": "9d6b38f2925f940e1cddf41d577fd6b8a2f9cb7be5a37bae58b93c13c7746419"
       }
     }
   }

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12262026.5 sources the remaining three [Elemental Resistance](docs/wiki-evidence/elemental-resistance.md) placements and [Epic Golden Guile’s qualified Improved Deception](docs/wiki-evidence/epic-golden-guile.md) from DDO Wiki. Both ML27 armors keep +30 Enhancement to all five elements and +10 Insight to the four excluding Sonic. The ML23 Jeweled Cloak keeps its chest and chain qualifiers. Guile still grants +5 Enhancement Bluff despite its printed +17. The public catalog and scoring are unchanged. Fixed-effect Wiki coverage reaches 26,175 of 26,528, leaving 353 fallbacks.
+
 Build 12262026.4 moves seven [Seeker](docs/wiki-evidence/seeker-bonus-type.md) and three [Elemental Resistance](docs/wiki-evidence/elemental-resistance.md) placements to their individual DDO Wiki receipts. Seeker retains its Insight bonus to critical confirmation and critical damage before multipliers. The +10 Insight resistance covers Acid, Cold, Fire and Electricity only. The public catalog and scoring are unchanged. Fixed-effect Wiki coverage reaches 26,171 of 26,528, leaving 357 fallbacks.
 
 Build 12262026.3 sources the Epic Quiver of Alacrity’s +4 Insight attack bonus from [its retained DDO Wiki revision](https://ddowiki.com/index.php?title=Item:Epic_Quiver_of_Alacrity&oldid=717902). The existing #1300 correction still supplies +6 Insight damage once. Both bonuses apply only to qualifying sneak attacks, including those by non-Rogues. The public catalog and scoring are unchanged. Fixed-effect Wiki coverage reaches 26,161 of 26,528, leaving 367 fallbacks.
@@ -288,7 +290,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12262026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12262026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

@@ -981,6 +981,9 @@ SCOPED_ITEM_GRANTS = {
         "Ghostly": ("Ghostly", "Bool", 1),
         "Bluff +17": ("Bluff", "Competence", "17"),
         "Diplomacy +17": ("Diplomacy", "Competence", "17"),
+        # Preserve the split intake text. #1043 applies the qualified
+        # +5 Enhancement Bluff once in harvest_affixes.
+        "Improved Deception +17": ("Improved Deception +17 (Bug: Provides +5 to bluff, not", None, "17"),
         "Exceptional Alluring Skills +8": ("Alluring Skills Bonus", "Exceptional", "8"),
     },
     "The Brass Admiral": {
@@ -1554,6 +1557,22 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    if row["name"] == "Epic Golden Guile":
+        label = "Improved Deception +17"
+        typed = _records(SHARD, SHARD.stat().st_mtime_ns).get(row["name"])
+        if (tail or item.get("affix_carrier_source") is not None
+                or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
+                (630146, "/page/Item:Epic_Golden_Guile", 20, "Necklace", "Neck items")
+                or row["prefix"] != ["Ghostly", "Bluff +17", "Diplomacy +17", label,
+                                     "Exceptional Alluring Skills +8", "Yellow Augment Slot"]
+                or row["positions"] != [[i, i] for i in range(5)]
+                or row["tooltips"].get(label) !=
+                "Printed +17 Enhancement Bluff and chance of darkness briefly making target vulnerable "
+                "to sneak attacks. Bug note: actual Bluff bonus +5."
+                or typed != {"revid": 630146, "unread": ["<qualified>"], "affixes": [
+                    ["Ghostly", "Bool", 1], ["Bluff", "Competence", 17],
+                    ["Diplomacy", "Competence", 17], ["Alluring Skills Bonus", "Exceptional", 8]]}):
+            raise ValueError("Epic Golden Guile: changed qualified bonus or ownership")
     if row["name"] == "Epic Quiver of Alacrity":
         label = "Insightful Sneak Attack Bonus +4"
         if (tail or item.get("affix_carrier_source") is not None

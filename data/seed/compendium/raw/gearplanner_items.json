@@ -18441,20 +18441,15 @@
         "armor_effect_source": "c1c825794d63fce49c5c979ae993e493f5c4be8d6932d5dfd676e674ab186274"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Chain of Conviction",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "upgrade_host_source": "492179aa9543563745328fb39189cec2583027dc0c436ce5ede69c927f49f7f0",
         "affix_carrier_source": "partial:lines:94b037355db76484bf4bd945196c83fe66b542d1d2c5bac61ed5df532a856166",
-        "occurrence_source": "d7e7f1e724a759238b6a343a000ddba8585db224f9a1b0bd5dc6f3a7a404289f"
+        "occurrence_source": "d7e7f1e724a759238b6a343a000ddba8585db224f9a1b0bd5dc6f3a7a404289f",
+        "literal_wiki_source": "c35204d03a442876ab913e967e34c3dcea90f9e213c1ba742795f8b3c4debdfc"
     },
     {
         "affixes": [
@@ -18893,20 +18888,15 @@
         "literal_wiki_source": "b1fb4809c06d0b6fe82f7e64596dbb2636cb1c67ec017862fc519134a3e41fb2"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Death's Rampart",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "upgrade_host_source": "31350e4dabee9c3cd91d39f65a253a4585dc92270f66314de5d626d26d445efa",
         "affix_carrier_source": "partial:lines:a4e1aa4640432d8a4d5117ea6af93b65c68a5f3dc524085a8073212ece0934e3",
-        "occurrence_source": "fba0523a5629a2d82a6eea34c2610790e79c08c8d2f338be299b328ade214295"
+        "occurrence_source": "fba0523a5629a2d82a6eea34c2610790e79c08c8d2f338be299b328ade214295",
+        "literal_wiki_source": "87c8c6e078cb176b1d66cbb10b57e5151dc38548e049b30fc4313905b8beed23"
     },
     {
         "affixes": [],
@@ -20046,17 +20036,12 @@
         "literal_wiki_source": "1623d3294ba0b087cfa2556040e62b3d3d143263aa8bef7edeb959bd0505dd9c"
     },
     {
-        "affixes": [
-            {
-                "name": "Improved Deception +17 (Bug: Provides +5 to bluff, not",
-                "value": "17"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Golden Guile",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:bf5080e7ba685de1c2efc6166aa65e0e2176cfa7efbd8eb6dc2c8830bde08778",
-        "armor_effect_source": "8a56f871ef81040faa779178a4da8e8db46fc5bd11d94442b37dccff32d123ba"
+        "armor_effect_source": "84c337194d778cb118b19bcd86bae3cd0a85c183acf62f0c5535baba62cee9fd"
     },
     {
         "affixes": [],
@@ -32775,11 +32760,6 @@
     {
         "affixes": [
             {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -32791,7 +32771,7 @@
         "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:68e1e574df89988a763d5292bc030dd72771d07970dfa01f6d6f63fb9e2399c5",
-        "literal_wiki_source": "575800d434eb4595ed6e4ee41f5cb059a4f4d0ad95eeeb7847a275b335513b84"
+        "literal_wiki_source": "f10350aacc09c749472e2860b54bedfb8b4e30c184b8026965fb1900f8433e34"
     },
     {
         "affixes": [
