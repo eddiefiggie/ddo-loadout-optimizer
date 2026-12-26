@@ -50,11 +50,106 @@
       "url": "/page/Item:Daggertooth%27s_Belt_(level_12)",
       "revision": 641402,
       "lines": [
-        null,
-        "Constitution +4"
+        "Armor Mastery +2",
+        "Constitution +4",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
       ],
       "tooltips": {
+        "0": " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
         "1": "This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "categories": {
+        "0": "Armor Mastery 2 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_12)&oldid=641402",
+      "direct_fields": {
+        "raw": 1227,
+        "name": "Daggertooth's Belt (level 12)",
+        "revision": 641402,
+        "url": "https://ddowiki.com/page/Item:Daggertooth%27s_Belt_(level_12)",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_12)&oldid=641402",
+        "ml": 12,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Character on Equip",
+        "location": "The Crucible, Daggertooth chest (Heroic Normal)",
+        "lines": [
+          "Armor Mastery +2",
+          "Constitution +4",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.",
+          " Constitution +4 Constitution +4: This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
+        ],
+        "rank_category": "Armor Mastery 2 items",
+        "position": 0,
+        "legacy": {
+          "name": "Armor Mastery",
+          "type": "Enhancement",
+          "value": "2"
+        },
+        "typed_receipt": {
+          "affixes": [
+            [
+              "Constitution",
+              "Enhancement",
+              4
+            ]
+          ],
+          "revid": 641402
+        },
+        "prior_direct_row": {
+          "ml": 12,
+          "slot": "Belt",
+          "type": "Waist items",
+          "url": "/page/Item:Daggertooth%27s_Belt_(level_12)",
+          "revision": 641402,
+          "lines": [
+            null,
+            "Constitution +4"
+          ],
+          "tooltips": {
+            "1": "This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
+          }
+        },
+        "prior_literal_proof": {
+          "ml": 12,
+          "slot": "Belt",
+          "type": "Waist items",
+          "url": "/page/Item:Daggertooth%27s_Belt_(level_12)",
+          "revision": 641402,
+          "residual": "b148ebd806082521b7fa874527e4b89dfdf0cc06f21171473539a76ea1eef14b",
+          "occurrences": [
+            {
+              "table": "direct_item_passive_values",
+              "position": 1,
+              "raw": 1,
+              "printed": "Constitution +4",
+              "kind": "direct_passive",
+              "tooltip": "This item gives the wearer improved health, granting a +4 Enhancement bonus to Constitution."
+            }
+          ]
+        },
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:b01ebefc0a48c36f47f2a8732893dcc784d858f2fddecc42a313474abd9e74f7"
+        }
       }
     },
     "Fanged Gloves": {
@@ -5902,6 +5997,354 @@
           "url_source": "wiki_receipt_path:2ae4a91816e55b747a29ab76fe99212e03f781a91fc6a028b67f9c54685b19a6",
           "ordered_roll_source": "8aec8ab94ab3b237e7371b7dbe712faafb8bf231001d5dabf2eec39b2603eb4c",
           "armor_effect_source": "31f98b1f6e4680a523c0d8a8087431a3bf31f45ff910b6a8d7912b83fdec05e7"
+        }
+      }
+    },
+    "Daggertooth's Belt (level 25)": {
+      "ml": 25,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_25)",
+      "revision": 641406,
+      "lines": [
+        "Armor Mastery +4",
+        "Green Augment Slot",
+        "Yellow Augment Slot (only with mythic bonus)",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Armor Mastery +4 Armor Mastery +4: Passive: +4 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "categories": {
+        "0": "Armor Mastery 4 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_25)&oldid=641406",
+      "direct_fields": {
+        "raw": 1232,
+        "name": "Daggertooth's Belt (level 25)",
+        "revision": 641406,
+        "url": "https://ddowiki.com/page/Item:Daggertooth%27s_Belt_(level_25)",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_25)&oldid=641406",
+        "ml": 25,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Character on Equip",
+        "location": "The Crucible, Daggertooth chest (Epic Elite)",
+        "lines": [
+          "Armor Mastery +4",
+          "Green Augment Slot",
+          "Yellow Augment Slot (only with mythic bonus)",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Armor Mastery +4 Armor Mastery +4: Passive: +4 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+        ],
+        "rank_category": "Armor Mastery 4 items",
+        "position": 0,
+        "legacy": {
+          "name": "Armor Mastery",
+          "type": "Enhancement",
+          "value": "4"
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 641406
+        },
+        "prior_direct_row": null,
+        "prior_literal_proof": null,
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki_mythic",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:406a018c6588262784501d39363b6549d63856bb2230ca192eea645e5d8dfa6f"
+        }
+      }
+    },
+    "Daggertooth's Belt (level 13)": {
+      "ml": 13,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_13)",
+      "revision": 641403,
+      "lines": [
+        "Armor Mastery +2",
+        "Yellow Augment Slot",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "categories": {
+        "0": "Armor Mastery 2 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_13)&oldid=641403",
+      "direct_fields": {
+        "raw": 1228,
+        "name": "Daggertooth's Belt (level 13)",
+        "revision": 641403,
+        "url": "https://ddowiki.com/page/Item:Daggertooth%27s_Belt_(level_13)",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_13)&oldid=641403",
+        "ml": 13,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Character on Equip",
+        "location": "The Crucible, Daggertooth chest (Heroic Hard)",
+        "lines": [
+          "Armor Mastery +2",
+          "Yellow Augment Slot",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+        ],
+        "rank_category": "Armor Mastery 2 items",
+        "position": 0,
+        "legacy": {
+          "name": "Armor Mastery",
+          "type": "Enhancement",
+          "value": "2"
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 641403
+        },
+        "prior_direct_row": null,
+        "prior_literal_proof": null,
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_socket_path:fb75f010fddef1769e8c25feb8556a5a43193b6f3a163f63ed6fb922e3c53b89"
+        }
+      }
+    },
+    "Daggertooth's Belt (level 14)": {
+      "ml": 14,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_14)",
+      "revision": 641404,
+      "lines": [
+        "Armor Mastery +2",
+        "Green Augment Slot",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "categories": {
+        "0": "Armor Mastery 2 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_14)&oldid=641404",
+      "direct_fields": {
+        "raw": 1229,
+        "name": "Daggertooth's Belt (level 14)",
+        "revision": 641404,
+        "url": "https://ddowiki.com/page/Item:Daggertooth%27s_Belt_(level_14)",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_14)&oldid=641404",
+        "ml": 14,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Character on Equip",
+        "location": "The Crucible, Daggertooth chest (Heroic Elite)",
+        "lines": [
+          "Armor Mastery +2",
+          "Green Augment Slot",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+        ],
+        "rank_category": "Armor Mastery 2 items",
+        "position": 0,
+        "legacy": {
+          "name": "Armor Mastery",
+          "type": "Enhancement",
+          "value": "2"
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 641404
+        },
+        "prior_direct_row": null,
+        "prior_literal_proof": null,
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_socket_path:92e9154effa4fd3c9edd88830c652dcfb34019aaf12eada1551f0ec33720cde7"
+        }
+      }
+    },
+    "Daggertooth's Belt (level 23)": {
+      "ml": 23,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_23)",
+      "revision": 629299,
+      "lines": [
+        "Armor Mastery +3",
+        "Yellow Augment Slot",
+        "Colorless Augment Slot",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "categories": {
+        "0": "Armor Mastery 3 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_23)&oldid=629299",
+      "direct_fields": {
+        "raw": 1230,
+        "name": "Daggertooth's Belt (level 23)",
+        "revision": 629299,
+        "url": "https://ddowiki.com/page/Item:Daggertooth%27s_Belt_(level_23)",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_23)&oldid=629299",
+        "ml": 23,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Character on Equip",
+        "location": "The Crucible, Daggertooth chest (Epic Normal)",
+        "lines": [
+          "Armor Mastery +3",
+          "Yellow Augment Slot",
+          "Colorless Augment Slot",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+        ],
+        "tips": "This item was corrupted in update 48.2. Non-mythic version that drops in chest lost colorless augment slot.",
+        "rank_category": "Armor Mastery 3 items",
+        "position": 0,
+        "legacy": {
+          "name": "Armor Mastery",
+          "type": "Enhancement",
+          "value": "3"
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 629299
+        },
+        "prior_direct_row": null,
+        "prior_literal_proof": null,
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_socket_path:dd4b1bc3ebddb5fdb25837797ee3f426816a6e21cb8dd54804acd5be5e04fc39"
+        }
+      }
+    },
+    "Daggertooth's Belt (level 24)": {
+      "ml": 24,
+      "slot": "Belt",
+      "type": "Waist items",
+      "url": "/page/Item:Daggertooth%27s_Belt_(level_24)",
+      "revision": 641405,
+      "lines": [
+        "Armor Mastery +3",
+        "Green Augment Slot",
+        "Colorless Augment Slot (only with mythic bonus)",
+        "Mythic Belt Boost +1 or +3",
+        "Possible Reaper bonuses (at most one of the following):"
+      ],
+      "tooltips": {
+        "0": " Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "categories": {
+        "0": "Armor Mastery 3 items"
+      },
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_24)&oldid=641405",
+      "direct_fields": {
+        "raw": 1231,
+        "name": "Daggertooth's Belt (level 24)",
+        "revision": 641405,
+        "url": "https://ddowiki.com/page/Item:Daggertooth%27s_Belt_(level_24)",
+        "revision_url": "https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_24)&oldid=641405",
+        "ml": 24,
+        "slot": "Waist",
+        "item_type": "Clothing / Belt",
+        "category": "Waist items",
+        "binding": "Bound to Character on Equip",
+        "location": "The Crucible, Daggertooth's chest (Epic Hard)",
+        "lines": [
+          "Armor Mastery +3",
+          "Green Augment Slot",
+          "Colorless Augment Slot (only with mythic bonus)",
+          "Mythic Belt Boost +1 or +3",
+          "Possible Reaper bonuses (at most one of the following):"
+        ],
+        "tooltips": [
+          " Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield."
+        ],
+        "tips": "",
+        "rank_category": "Armor Mastery 3 items",
+        "position": 0,
+        "legacy": {
+          "name": "Armor Mastery",
+          "type": "Enhancement",
+          "value": "3"
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 641405
+        },
+        "prior_direct_row": null,
+        "prior_literal_proof": null,
+        "owner_tokens": {
+          "pack_source": "wiki_quests",
+          "quest_source": "wiki",
+          "socket_source": "wiki_mythic",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:f893d6eb41185580a305e4b606a6c0ca90535628b82161e76f350a4b0eb5040a"
         }
       }
     }

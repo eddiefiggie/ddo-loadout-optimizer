@@ -111,6 +111,13 @@ _DIRECT_PASSIVE_FIELDS = {
 
 
 _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
+    # Armor-only Max Dex Bonus, excluding tower shields.
+    ("Daggertooth's Belt (level 23)", 0): (629299, 0, 'Armor Mastery +3', ' Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '3'}),
+    ("Daggertooth's Belt (level 24)", 0): (641405, 0, 'Armor Mastery +3', ' Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '3'}),
+    ("Daggertooth's Belt (level 13)", 0): (641403, 0, 'Armor Mastery +2', ' Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '2'}),
+    ("Daggertooth's Belt (level 14)", 0): (641404, 0, 'Armor Mastery +2', ' Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '2'}),
+    ("Daggertooth's Belt (level 12)", 0): (641402, 0, 'Armor Mastery +2', ' Armor Mastery +2 Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '2'}),
+    ("Daggertooth's Belt (level 25)", 0): (641406, 0, 'Armor Mastery +4', ' Armor Mastery +4 Armor Mastery +4: Passive: +4 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '4'}),
     ("Guardian's Girdle (level 26)", 1): (649947, 1, 'Lightning Guard VII', 'Lightning Guard VIILightning Guard VII: When Hit in Melee: Deals 7 to 28 Electric damage to your attacker.', {'name': 'Lightning Guard', 'value': '7'}),
     ('Conduit of the Soul', 0): (629110, 0, 'Lesser Divine Augmentation IX', 'Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one.', {'name': 'Lesser Divine Augmentation', 'value': '9'}),
     ("Ik'thanor's Signet Ring", 1): (664079, 1, 'Lesser Divine Augmentation IX', 'Lesser Divine Augmentation IX Divine Augmentation IX: This item increases your caster level when casting first through ninth level Divine spells by one.', {'name': 'Lesser Divine Augmentation', 'value': '9'}),
@@ -455,6 +462,27 @@ def restore(item, meta, receipt=None):
                     or (r, pos, lines[pos], o.get("tooltip")) != expected[:4]
                     or observed["tooltips"].get(str(pos)) != expected[3]):
                 raise ValueError(f"{name}: direct passive source or tooltip changed")
+            if name in ("Daggertooth's Belt (level 12)", "Daggertooth's Belt (level 13)", "Daggertooth's Belt (level 14)", "Daggertooth's Belt (level 23)", "Daggertooth's Belt (level 24)", "Daggertooth's Belt (level 25)") and pos == 0:
+                variants = {
+                    "Daggertooth's Belt (level 23)": (23, 'Armor Mastery 3 items', 'https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_23)&oldid=629299', '68d91ebb0066d20b67cf5b2380a79c3479c89e5200ede34290d586b63a31bb2f'),
+                    "Daggertooth's Belt (level 24)": (24, 'Armor Mastery 3 items', 'https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_24)&oldid=641405', '886a8cf04d690a34fbfa4b9e40f54d06e7510c1dc2660682856fbfb54c1857dd'),
+                    "Daggertooth's Belt (level 13)": (13, 'Armor Mastery 2 items', 'https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_13)&oldid=641403', 'b5298a65afc0b2f79ace84dd900b61733742c7c88904524837de716512389b2a'),
+                    "Daggertooth's Belt (level 14)": (14, 'Armor Mastery 2 items', 'https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_14)&oldid=641404', '27a95cc512bc428a7df938799fd6b2df46ce4ffb586dbeaa54a6a893fe52a0dc'),
+                    "Daggertooth's Belt (level 12)": (12, 'Armor Mastery 2 items', 'https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_12)&oldid=641402', '5e82ae4ca3ec37edb25df1354c5dfe5200efd83e90ddaf08d93442a5ae43122e'),
+                    "Daggertooth's Belt (level 25)": (25, 'Armor Mastery 4 items', 'https://ddowiki.com/index.php?title=Item:Daggertooth%27s_Belt_(level_25)&oldid=641406', '31aeee4d984049e271971df3ee73df6fa57a49b6464702f5a32f9fd761a71fed'),
+                }
+                ml, category, permalink, evidence_sha = variants[name]
+                fields = observed.get("direct_fields")
+                if ((proof["ml"], proof["slot"], proof["type"], pos, raw) != (ml, "Belt", "Waist items", 0, 0)
+                        or observed.get("positions") != ([[0, 0], [1, 1]] if ml == 12 else [[0, 0]])
+                        or observed.get("categories") != {"0": category} or o.get("rank_category") != category
+                        or observed.get("source_revision_url") != permalink
+                        or digest(fields) != evidence_sha or o.get("source_evidence_sha") != evidence_sha
+                        or lines != fields["lines"] or _rows(SHARD / "wiki_item_affixes.json")[name] != fields["typed_receipt"]
+                        or any(item.get(k) != v for k, v in fields["owner_tokens"].items())
+                        or proof["occurrences"][1:] != (fields["prior_literal_proof"]["occurrences"] if ml == 12 else [])
+                        or observed.get("tooltips") != ({"0": fields["tooltips"][0], **fields["prior_direct_row"]["tooltips"]} if ml == 12 else {"0": fields["tooltips"][0]})):
+                    raise ValueError(f"{name}: changed exact Armor Mastery direct passive or prior adjacent receipt")
             if name in ("Legendary Official Kobold Union Buckle", "Seal of House Avithoul"):
                 variants = {
                     'Legendary Official Kobold Union Buckle': (33, 'Belt', 'Waist items', 3, 'Carrying Capacity +15 items', 'https://ddowiki.com/index.php?title=Item:Legendary_Official_Kobold_Union_Buckle&oldid=685405', '874cbc71ec994aeac4c2efff5dd47ddd14c87e4ac01e7d6dbde0fe4a84df3c0c'),
