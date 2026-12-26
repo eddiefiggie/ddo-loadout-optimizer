@@ -362,6 +362,12 @@ _METAMAGIC_HOSTS = {
     "Acidic Insignia": (628144, 27, "Trinket", "Trinket items", "Riding the Storm Out", 1, "Intensify", 2),
     "Elder's Focus": (629716, 7, "Necklace", "Neck items", "The Last Stand", 0, "Extend", 1),
     "Attunement's Gaze": (691213, 29, "Goggles", "Eye items", "Project Nemesis", 2, "Embolden", 2),
+    # #911 direct observations 8102413779, 8102708159 and 8103863369.
+    "Bolt Insignia": (628652, 27, "Trinket", "Trinket items", "Riding the Storm Out", 1, "Intensify", 2),
+    "Flame Insignia": (630877, 27, "Trinket", "Trinket items", "Riding the Storm Out", 1, "Intensify", 2),
+    "Glacial Insignia": (631097, 27, "Trinket", "Trinket items", "Riding the Storm Out", 1, "Intensify", 2),
+    "Bluescale Guides": (628648, 27, "Gloves", "Hand items", "Riding the Storm Out", 0, "Embolden", 2),
+    "Legendary Night Hag's Heartstone": (691068, 31, "Trinket", "Trinket items", "Siegebreaker", 3, "Embolden", 2),
 }
 
 

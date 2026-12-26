@@ -2100,6 +2100,49 @@ def test_three_metamagic_receipts_pin_rule_and_restore_only_the_prior_rank():
             source.restore(dict(item, affixes=[grant]), meta[name])
 
 
+def test_five_rank_ii_receipts_keep_printed_and_structural_coordinates_separate():
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]
+    for index, name, rev, printed, assembled, feat in (
+        (531, "Bolt Insignia", 628652, 1, 1, "Intensify"),
+        (2612, "Flame Insignia", 630877, 1, 1, "Intensify"),
+        (2844, "Glacial Insignia", 631097, 1, 1, "Intensify"),
+        (526, "Bluescale Guides", 628648, 0, 0, "Embolden"),
+        (4786, "Legendary Night Hag's Heartstone", 691068, 3, 2, "Embolden"),
+    ):
+        item = raw[index]
+        assert item["name"] == name and item["affixes"] == []
+        proof = source._rows(source.RECEIPTS)[name]
+        field = proof["metamagic"]
+        stat = "Efficient Metamagic - " + feat
+        assert proof["revision"] == meta[name]["revid"] == rev
+        assert (field["raw"], field["printed_index"], field["typed_index"]) == (0, printed, None)
+        assert field["tooltip"] == (f"{stat} II: The additional spell point cost for using the "
+                                    f"{feat} Metamagic feat is reduced by 2 SP.")
+        assert field["stated_bonus_type"] is None and field["discount_sp"] == 2
+        table = "passive_item_prefix_rows" if index == 526 else "ordered_numeric_category_rows"
+        row = source._rows(source.SHARD / (table + ".json"))[name]
+        assert row["item_revision"] == rev and row["lines"][printed] == field["printed"] == stat + " II"
+        grant = dict(name=stat, type="Enhancement", value="2")
+        assert source.resolve_raw(item, meta)["affixes"] == [grant]
+        grants = next(HM.resolve_structure([item]))["affixes"]
+        assert grants[assembled] == grant and grants.count(grant) == 1
+        for key, bad in (("raw", 1), ("printed_index", printed + 1), ("typed_index", 0),
+                         ("source_revision_url", field["source_revision_url"] + "0"),
+                         ("tooltip", field["tooltip"] + " "), ("stated_bonus_type", "Enhancement"),
+                         ("discount_sp", 3), ("rule_revision", 741330), ("stacking", "Stacks."),
+                         ("carrier", "changed"), ("typed_sha256", "changed")):
+            wrong = dict(proof, metamagic={**field, key: bad})
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta[name], wrong)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta[name], revid=rev + 1))
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affixes=[grant]), meta[name])
+
+
 def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
@@ -2111,10 +2154,9 @@ def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
         row = hosts[name]
         item = next(r for r in raw if r["name"] == name)
         assert row["positions"] == [0, 1, 2]
-        if prefix == "Acidic":
-            from src.wiki_literal_grants import resolve_raw
-            assert item["affixes"] == []
-            item = resolve_raw(item)
+        from src.wiki_literal_grants import resolve_raw
+        assert item["affixes"] == []
+        item = resolve_raw(item)
         assert item["affixes"][0]["name"] == "Efficient Metamagic - Intensify"
         for change in ({"positions": [0, 1]}, {"positions": [0, 2]}, {"item_revision": 0},
                        {"lines": [row["lines"][0].replace("21%", "21"), *row["lines"][1:]]}):

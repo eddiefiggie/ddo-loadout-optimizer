@@ -20426,6 +20426,131 @@
         "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
         "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
       }
+    },
+    "Bolt Insignia": {
+      "revision": 628652,
+      "url": "/page/Item:Bolt_Insignia",
+      "ml": 27,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Bolt_Insignia&oldid=628652",
+        "raw": 0,
+        "printed_index": 1,
+        "printed": "Efficient Metamagic - Intensify II",
+        "typed_index": null,
+        "typed_sha256": "34745c14ae0202bb1cc36b2f57811f9906718310c1ca3041ac9c82c1dfb64d62",
+        "carrier": "partial:lines:5c02044c1c219471fb2661b65588de68da85030a2bd931e4e5a9351cc0ace785",
+        "tooltip": "Efficient Metamagic - Intensify II: The additional spell point cost for using the Intensify Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Flame Insignia": {
+      "revision": 630877,
+      "url": "/page/Item:Flame_Insignia",
+      "ml": 27,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flame_Insignia&oldid=630877",
+        "raw": 0,
+        "printed_index": 1,
+        "printed": "Efficient Metamagic - Intensify II",
+        "typed_index": null,
+        "typed_sha256": "d3ce817202936684215ef653abe2ec0bb7bd2f723a54e673605fbbd3431fb3be",
+        "carrier": "partial:lines:938c4cf671b1c337a81ee9d14e3e9791c8dca6125f16e6a93bda0319d505ae3b",
+        "tooltip": "Efficient Metamagic - Intensify II: The additional spell point cost for using the Intensify Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Glacial Insignia": {
+      "revision": 631097,
+      "url": "/page/Item:Glacial_Insignia",
+      "ml": 27,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Glacial_Insignia&oldid=631097",
+        "raw": 0,
+        "printed_index": 1,
+        "printed": "Efficient Metamagic - Intensify II",
+        "typed_index": null,
+        "typed_sha256": "de552461001edf43ba6669e13aa484691d87f13f0881f8970ad7f63812ae4bd9",
+        "carrier": "partial:lines:b4f9d210f115ec877501234cb92ba7ee87e4f9aa1b1a7c0297bf560efcfd717a",
+        "tooltip": "Efficient Metamagic - Intensify II: The additional spell point cost for using the Intensify Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Bluescale Guides": {
+      "revision": 628648,
+      "url": "/page/Item:Bluescale_Guides",
+      "ml": 27,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Bluescale_Guides&oldid=628648",
+        "raw": 0,
+        "printed_index": 0,
+        "printed": "Efficient Metamagic - Embolden II",
+        "typed_index": null,
+        "typed_sha256": "6613ca8af0a691810c2493019cd7ff2a1600746d191a65b02f8c3ff434bde457",
+        "carrier": "partial:item:passive:612d84a53dbe48dbfc3e40320530cb194c381d42368aadbdf42ef00c6bc4c9f8",
+        "tooltip": "Efficient Metamagic - Embolden II: The additional spell point cost for using the Embolden Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Legendary Night Hag's Heartstone": {
+      "revision": 691068,
+      "url": "/page/Item:Legendary_Night_Hag%27s_Heartstone",
+      "ml": 31,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Night_Hag%27s_Heartstone&oldid=691068",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Efficient Metamagic - Embolden II",
+        "typed_index": null,
+        "typed_sha256": "b9df85e81653fa48f310e1632b12b00bdf6d8c38233f0fd3b4e7882f69c2381c",
+        "carrier": "partial:lines:59f559f533d49c097df8c71132b517e61167e9f1ba17b21a109717e4ae1c6ef9",
+        "tooltip": "Efficient Metamagic - Embolden II: The additional spell point cost for using the Embolden Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
     }
   }
 }
