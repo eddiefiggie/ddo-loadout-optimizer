@@ -2051,6 +2051,55 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
             c.individual_first_grant(dict(row, affixes=[{"name": "Enhancement Bonus (Weapon)"}]), receipt)
 
 
+def test_three_metamagic_receipts_pin_rule_and_restore_only_the_prior_rank():
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]
+    observed = json.loads((source.SHARD / "affix_tooltip.json").read_bytes())["harvested"]
+    for index, name, rev, printed, feat, amount in (
+        (34, "Acidic Insignia", 628144, 1, "Intensify", 2),
+        (1716, "Elder's Focus", 629716, 0, "Extend", 1),
+        (268, "Attunement's Gaze", 691213, 2, "Embolden", 2),
+    ):
+        item = raw[index]
+        assert item["name"] == name and item["affixes"] == []
+        proof = source._rows(source.RECEIPTS)[name]
+        field = proof["metamagic"]
+        stat = "Efficient Metamagic - " + feat
+        assert proof["revision"] == meta[name]["revid"] == rev
+        assert (field["raw"], field["printed_index"], field["typed_index"]) == (0, printed, None)
+        assert field["tooltip"] == observed[stat]["tooltip"]
+        assert field["printed"] == observed[stat]["label"]
+        assert field["stated_bonus_type"] is None and field["discount_sp"] == amount
+        grant = dict(name=stat, type="Enhancement", value=str(amount))
+        expected = [grant]
+        if index == 268:
+            expected.append(dict(name="Improved Metamagic: Heighten", type="Bool", value=1))
+        assert source.resolve_raw(item, meta)["affixes"] == expected
+        assembled = next(HM.resolve_structure([item]))["affixes"]
+        assert assembled[printed] == grant and assembled.count(grant) == 1
+        if index == 268:
+            assert assembled[3:] == expected[1:]
+            missing = dict(proof, occurrences=[])
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(missing)), meta[name], missing)
+        for key, bad in (("raw", 1), ("printed_index", printed + 1), ("typed_index", 0),
+                         ("printed", "Improved Metamagic: Heighten"), ("tooltip", field["tooltip"] + " "),
+                         ("stated_bonus_type", "Enhancement"), ("discount_sp", amount + 1),
+                         ("rule_revision", 741330), ("stacking", "Stacks with like item effects."),
+                         ("rule_effect", "All spells cost less."), ("typed_sha256", "changed")):
+            wrong = dict(proof, metamagic={**field, key: bad})
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta[name], wrong)
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affix_carrier_source="changed"), meta[name])
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta[name], revid=rev + 1))
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affixes=[grant]), meta[name])
+
+
 def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
@@ -2062,6 +2111,10 @@ def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
         row = hosts[name]
         item = next(r for r in raw if r["name"] == name)
         assert row["positions"] == [0, 1, 2]
+        if prefix == "Acidic":
+            from src.wiki_literal_grants import resolve_raw
+            assert item["affixes"] == []
+            item = resolve_raw(item)
         assert item["affixes"][0]["name"] == "Efficient Metamagic - Intensify"
         for change in ({"positions": [0, 1]}, {"positions": [0, 2]}, {"item_revision": 0},
                        {"lines": [row["lines"][0].replace("21%", "21"), *row["lines"][1:]]}):
@@ -7336,6 +7389,10 @@ def test_gaze_marro_staff_dagger_exact_flags_preserve_residual_order():
         restored = source.restore(item, meta)["affixes"]
         assert restored[raw_position] == dict(name=printed, type="Bool", value=1)
         owned = {o["raw"] for o in proof["occurrences"]}
+        if index == 268:
+            assert item["affixes"] == []
+            assert restored[0] == dict(name="Efficient Metamagic - Embolden", type="Enhancement", value="2")
+            owned.add(proof["metamagic"]["raw"])
         assert [a for i,a in enumerate(restored) if i not in owned] == item["affixes"]
         for key in ("printed", "tooltip"):
             bad = deepcopy(proof)

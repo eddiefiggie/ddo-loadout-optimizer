@@ -310,20 +310,15 @@
         "rune_arm_essence_source": "154d0ba31afc998d17e3628890d7df03914c664364a7be48e56f1c0233108b6d"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Acidic Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a2b290c18834992734b02fafbf29e99eebac26a4b9a8d879d2191ccc4f5802ba",
-        "affix_carrier_source": "partial:lines:7313b124fc7e05305fe51241379eb30e6b777e1258e3746a76bbb5333c4a069d"
+        "affix_carrier_source": "partial:lines:7313b124fc7e05305fe51241379eb30e6b777e1258e3746a76bbb5333c4a069d",
+        "literal_wiki_source": "f43fd167e0b6c8df760dd6a58b65e93efa2a9bffde0da984e970e49a36a38ca6"
     },
     {
         "affixes": [],
@@ -2605,13 +2600,7 @@
         "affix_carrier_source": "numeric:cc098224db2aec77d956d5ac3d3a9b035854d24ef6bf4263fe48c7b461ab3b24"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Embolden",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Attunement's Gaze",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -2619,7 +2608,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:item:passive:334901322ef93c89597d0ca19de8bd274cfbc37de6ce44b25f8fbf4c62e41e0c",
-        "literal_wiki_source": "4b12b749279d6779ede352e5929bbe0a403196eb58a76926fc5930b04fbb1564"
+        "literal_wiki_source": "8126b366b65bb44c76a477f7a2e82a24eb894cbbed0425340c0f15bb7cd4c1fb"
     },
     {
         "affixes": [],
@@ -16770,19 +16759,14 @@
         "affix_carrier_source": "numeric:000e93fb68a1a9ef7c475e23ed92e36966e208e5c41631b2a0dbc8a7ea38b1aa"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Elder's Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:eda39eba8c7a6ea847df5a6a1621d5b8ea8f97542371e1bdc7a345989064aa9a"
+        "affix_carrier_source": "partial:item:passive:eda39eba8c7a6ea847df5a6a1621d5b8ea8f97542371e1bdc7a345989064aa9a",
+        "literal_wiki_source": "694b8f64a4e130e71fa91985cd680617a3556ab47c28546033b9b6c2a5a9e46e"
     },
     {
         "affixes": [],
