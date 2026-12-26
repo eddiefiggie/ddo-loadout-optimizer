@@ -355,6 +355,49 @@ def _restore_insight(name, proof, out):
     out.insert(raw, dict(name=stat, type=engraved, value=str(value)))
 
 
+# #911 observations 8100681046 and 8101849393. The typed harvest omits
+# these ranks. Bind its neighboring grants and the existing carrier separately.
+_METAMAGIC_HOSTS = {
+    # revision, ML, slot, type, quest, printed index, feat, magnitude
+    "Acidic Insignia": (628144, 27, "Trinket", "Trinket items", "Riding the Storm Out", 1, "Intensify", 2),
+    "Elder's Focus": (629716, 7, "Necklace", "Neck items", "The Last Stand", 0, "Extend", 1),
+    "Attunement's Gaze": (691213, 29, "Goggles", "Eye items", "Project Nemesis", 2, "Embolden", 2),
+}
+
+
+def _restore_metamagic(item, meta, proof):
+    name = item["name"]
+    rev, ml, slot, kind, quest, pos, feat, amount = _METAMAGIC_HOSTS[name]
+    title = "Item:" + name.replace(" ", "_").replace("'", "%27")
+    stat = "Efficient Metamagic - " + feat
+    label = stat + (" I" if amount == 1 else " II")
+    typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+    expected = dict(
+        source_revision_url=f"https://ddowiki.com/index.php?title={title}&oldid={rev}",
+        raw=0, printed_index=pos, printed=label, typed_index=None, typed_sha256=digest(typed),
+        carrier=item.get("affix_carrier_source"),
+        tooltip=f"{label}: The additional spell point cost for using the {feat} Metamagic feat is reduced by {amount} SP.",
+        stated_bonus_type=None, discount_sp=amount,
+        rule_revision=741329, rule_url="https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        rule_effect=("The additional spell point cost for using the Metamagic feat is reduced by 1 SP "
+                     "per magnitude (doubled for Maximize)."),
+        stacking=("These effects stack with the similarly-named enhancements, but do not stack with like item "
+                  "effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not "
+                  "stack, only the higher effect would apply."),
+    )
+    # The existing literal owner checks the separate Heighten tooltip.
+    neighbors = [(o["table"], o["position"], o["raw"], o["printed"]) for o in proof["occurrences"]]
+    gaze = [(DIRECT_FLAGS, 3, 1, "Improved Metamagic: Heighten")]
+    if (item["affixes"] or not expected["carrier"] or proof.get("metamagic") != expected
+            or neighbors != (gaze if name == "Attunement's Gaze" else [])
+            or (proof["revision"], proof["ml"], proof["slot"], proof["type"]) != (rev, ml, slot, kind)
+            or proof["url"] != "/page/" + title or meta.get("quests") != [quest]
+            or typed["revid"] != rev or any(a[0] == stat for a in typed["affixes"])):
+        raise ValueError(f"{name}: changed metamagic field, rule or owner")
+    # Enhancement is only the historical rank encoding. No bonus type is stated.
+    return dict(name=stat, type="Enhancement", value=str(amount))
+
+
 def restore(item, meta, receipt=None):
     """Restore only the pinned occurrences, before existing owners and scoring."""
     name = item["name"]
@@ -375,6 +418,11 @@ def restore(item, meta, receipt=None):
     elif "insight" in proof:
         raise ValueError(f"{name}: unsupported Insight receipt")
     before = -1
+    if name in _METAMAGIC_HOSTS:
+        out.append(_restore_metamagic(item, meta, proof))
+        before = 0
+    elif "metamagic" in proof:
+        raise ValueError(f"{name}: unsupported metamagic receipt")
     for o in proof["occurrences"]:
         t = o["table"]
         if t not in CARRIERS:
