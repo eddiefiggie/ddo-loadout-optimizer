@@ -5145,20 +5145,15 @@
         "armor_effect_source": "eaf9bb16497515b6833880eedeac4130d27124b09a4007a613a8895188684c46"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Embolden",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Bluescale Guides",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:612d84a53dbe48dbfc3e40320530cb194c381d42368aadbdf42ef00c6bc4c9f8"
+        "affix_carrier_source": "partial:item:passive:612d84a53dbe48dbfc3e40320530cb194c381d42368aadbdf42ef00c6bc4c9f8",
+        "literal_wiki_source": "52d1e03679aa9fa30b69addcd83045dbfe439c392e282ccbbb97ed1a339a1a39"
     },
     {
         "affixes": [],
@@ -5200,20 +5195,15 @@
         "affix_carrier_source": "numeric:ae6f24de5f3d6dac193a70c25e72b2cf5084cf348523456a0e90ffca68cd36c6"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Bolt Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a721ecba4ec8d610b4da7bbe084c782c542d68a5459141206f555e61bd4bdc36",
-        "affix_carrier_source": "partial:lines:5c02044c1c219471fb2661b65588de68da85030a2bd931e4e5a9351cc0ace785"
+        "affix_carrier_source": "partial:lines:5c02044c1c219471fb2661b65588de68da85030a2bd931e4e5a9351cc0ace785",
+        "literal_wiki_source": "890d13b290b2ff79aee986d776fa6a952dbe993b15a260db24f3809702657f7d"
     },
     {
         "affixes": [],
@@ -25287,20 +25277,15 @@
         "url_source": "wiki_receipt_path:2c21cf05649b294027531a3be193e43b386e2b36984a8df7ccb16621719369d6"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Flame Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8c7f3a4f62ae132241a12ae49c27c08af6fc1c42de8cd4b96479a34ac8ca1e0e",
-        "affix_carrier_source": "partial:lines:938c4cf671b1c337a81ee9d14e3e9791c8dca6125f16e6a93bda0319d505ae3b"
+        "affix_carrier_source": "partial:lines:938c4cf671b1c337a81ee9d14e3e9791c8dca6125f16e6a93bda0319d505ae3b",
+        "literal_wiki_source": "ab84df47219852b0c3d28753fb9fa4c3f55e3846352aef76d58b3b028e808028"
     },
     {
         "affixes": [],
@@ -27572,20 +27557,15 @@
         "affix_carrier_source": "numeric:dae5c116ecfb62c67c1f6b496588dfdaee884e7e1e7e6a6a87f82e8f72c168f8"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Intensify",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Glacial Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3f85584015a14d99f43a43bb4f634c8fb12fca6ffa46a772caf1226b4af87cb3",
-        "affix_carrier_source": "partial:lines:b4f9d210f115ec877501234cb92ba7ee87e4f9aa1b1a7c0297bf560efcfd717a"
+        "affix_carrier_source": "partial:lines:b4f9d210f115ec877501234cb92ba7ee87e4f9aa1b1a7c0297bf560efcfd717a",
+        "literal_wiki_source": "a901a52c0f8893ba8194cb7c10d6be7dca0c703eb7804f4efdd627884c7ff35d"
     },
     {
         "affixes": [],
@@ -46856,13 +46836,7 @@
         "affix_carrier_source": "numeric:d525d9a5757b6e41b6ab5bbd070fca121035e506efde10e47df4907e329bb21c"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Embolden",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "Legendary Night Hag's Heartstone",
         "pack_source": "wiki_quests",
@@ -46870,7 +46844,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:59f559f533d49c097df8c71132b517e61167e9f1ba17b21a109717e4ae1c6ef9"
+        "affix_carrier_source": "partial:lines:59f559f533d49c097df8c71132b517e61167e9f1ba17b21a109717e4ae1c6ef9",
+        "literal_wiki_source": "2a68415e87a8f8850789f809c6484fc6ec72d57cac539b59f035fce536af23a7"
     },
     {
         "affixes": [],
