@@ -10731,10 +10731,21 @@
           2
         ],
         [
+          3,
+          3
+        ],
+        [
           4,
           4
         ]
       ],
+      "improved_deception_receipt": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Golden_Guile&oldid=630146",
+        "printed_index": 3,
+        "printed": "Improved Deception +17",
+        "tooltip": "Improved Deception: This item makes your weapons hard to focus upon and thus provides a +17 enhancement bonus to Bluff checks. In addition, while using this item your weapons have a chance to envelop the target in darkness, making them vulnerable to sneak attacks for a short time.",
+        "adjacent_bug": " (Bug: Provides +5 to bluff, not +17)"
+      },
       "tooltips": {
         "Ghostly": "Partial incorporeality: melee bypasses incorporeal miss chance, enemy attacks have 10% incorporeal miss chance, +5 Enhancement to Hide and Move Silently.",
         "Bluff +17": "+17 Competence Bluff.",

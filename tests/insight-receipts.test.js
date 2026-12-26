@@ -13,7 +13,7 @@ test("engraved Seeker and four-element resistance use one Insight channel per ta
     ["Adamantine Cloak of the Wolf", 5], ["Helm of the Warblade", 3],
     ["Legendary Helm of the Warblade", 5], ["Slice", 3],
     ["Horseshoe Crab Shield (level 26)", 5], ["Barnacled Buckler", 10],
-    ["Jeweled Cloak (level 24)", 10], ["Jeweled Cloak (level 25)", 10],
+    ["Jeweled Cloak (level 23)", 10], ["Jeweled Cloak (level 24)", 10], ["Jeweled Cloak (level 25)", 10],
   ]) {
     const host = dataset.items.find(i => i.variant_id === id);
     const slot = host.slot === "Weapon" ? "Main Hand" : host.slot;
@@ -44,5 +44,29 @@ test("engraved Seeker and four-element resistance use one Insight channel per ta
         [["Insight", value + 1], ["Enhancement", 2]].map(([type, amount]) =>
           ({ name, eligible: true, type, value: amount, unit: "flat" }))) };
     check(await solve(host, host.ml, control), value + 3);
+  }
+});
+
+test("ML27 armor keeps five Enhancement resistances and only four Insight resistances", async () => {
+  const { dataset, highs } = await solveEnv();
+  const targets = ["Acid", "Cold", "Fire", "Electric", "Sonic"].map(e => e + " Resistance");
+  for (const id of ["Epic Chain of Conviction", "Epic Death's Rampart"]) {
+    const host = dataset.items.find(i => i.variant_id === id);
+    for (const stat of targets) {
+      const expected = [["Enhancement", 30]];
+      if (stat !== "Sonic Resistance") expected.push(["Insight", 10]);
+      assert.deepEqual(host.affixes.filter(a => a.name === stat).map(a => [a.type, a.value]), expected, id);
+    }
+    const solve = (remove, mlCap = 27) => {
+      const affixes = host.affixes.filter(a => !targets.includes(a.name) || a.type !== remove);
+      return solveLexicographic(buildModel([{ ...host, affixes }], { mlCap, race: "Human", targets,
+        slotConstraints: { Armor: { type: "pin", variant_id: id } } }), highs);
+    };
+    assert.equal((await solve(null, 26)).status, "infeasible", id);
+    for (const [remove, four, sonic] of [[null, 40, 30], ["Insight", 30, 30], ["Enhancement", 10, 0]]) {
+      const result = await solve(remove);
+      assert.equal(result.status, "optimal", id);
+      assert.deepEqual(targets.map(t => result.effective[t] || 0), [four, four, four, four, sonic], id);
+    }
   }
 });
