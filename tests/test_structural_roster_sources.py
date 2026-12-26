@@ -11314,7 +11314,7 @@ def test_cormyrian_challenge_marker_does_not_infer_random_enchantments():
     from src import wiki_literal_grants as source
     roster=json.loads(Path(planner_items.RAW_PATH).read_bytes())
     label="See: Eveningstar Challenge Pack"
-    for i,name,rev in ((1078,"Cormyrian Breastplate",744767),(1079,"Cormyrian Breeches",744768),(1081,"Cormyrian Docent",744770),(1082,"Cormyrian Full Plate",744771),(1088,"Cormyrian Leather Armor",744777),(1089,"Cormyrian Light Plate",744778),(1095,"Cormyrian Robes",744784),(1096,"Cormyrian Scalemail",744785)):
+    for i,name,rev in ((1078,"Cormyrian Breastplate",744767),(1079,"Cormyrian Breeches",744768),(1080,"Cormyrian Chainmail Shirt",744769),(1081,"Cormyrian Docent",744770),(1082,"Cormyrian Full Plate",744771),(1088,"Cormyrian Leather Armor",744777),(1089,"Cormyrian Light Plate",744778),(1095,"Cormyrian Robes",744784),(1096,"Cormyrian Scalemail",744785)):
         item,meta=roster[i],HM.load()["records"][name]
         proof=source._rows(source.RECEIPTS)[name]
         observed=source._rows(source.SHARD/(source.DIRECT_FLAGS+".json"))[name]
@@ -11455,3 +11455,63 @@ def test_exact_guardians_girdle_lightning_guard():
         bad=deepcopy(proof);bad["occurrences"][0][key]="changed"
         with TestCase().assertRaises(ValueError):
             source.restore(dict(item,literal_wiki_source=source.digest(bad)),metadata,bad)
+
+
+def test_exact_packrat_capacity_only_not_general_strength():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw_items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for i, name, amount in (
+        (6136, "Packrat's Rat Pack", "5"),
+        (4808, "Legendary Packrat's Rat Pack", "15"),
+    ):
+        item = raw_items[i]
+        assert item["name"] == name and item["affixes"] == []
+        proof = source._rows(source.RECEIPTS)[name]
+        row = source._rows(source.SHARD / (source.DIRECT_PASSIVE + ".json"))[name]
+        assert row["positions"] == [[4, 0]]
+        assert row["categories"] == {"4": f"Carrying Capacity +{amount} items"}
+        assert source.restore(item, metadata[name])["affixes"] == [
+            dict(name="Carrying Capacity", type="Enhancement", value=amount)]
+        for field, change in (
+            ("tooltip", f"Grants +{amount} Enhancement to Strength."),
+            ("rank_category", "Strength items"),
+            ("position", 3), ("raw", 1),
+            ("source_evidence_sha", "not the exact item source"),
+        ):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = change
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), metadata[name], bad)
+
+
+def test_exact_buckle_and_seal_fixed_effects_preserve_separate_owners():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw_items = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    for i, name, label, amount in (
+        (4794, "Legendary Official Kobold Union Buckle", "Carrying Capacity", "15"),
+        (6810, "Seal of House Avithoul", "Improved Deception", "5"),
+    ):
+        item = raw_items[i]
+        assert item["name"] == name and item["affixes"] == []
+        proof = source._rows(source.RECEIPTS)[name]
+        result = source.restore(item, metadata[name])
+        assert result["affixes"] == [dict(name=label, type="Enhancement", value=amount)]
+        assert {k:v for k,v in result.items() if k != "affixes"} == {
+            k:v for k,v in item.items() if k not in ("literal_wiki_source","affixes")}
+        for field, change in (
+            ("tooltip", "Unconditional general Strength or damage."),
+            ("rank_category", "Changed items"), ("position", 2), ("raw", 1),
+            ("source_evidence_sha", "not the exact item source"),
+        ):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = change
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item,literal_wiki_source=source.digest(bad)),metadata[name],bad)

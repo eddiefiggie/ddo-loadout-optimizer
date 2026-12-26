@@ -13233,6 +13233,104 @@
         "identity_table": "docent_identity_rows.csv",
         "identity_row": "/page/Item:Cormyrian_Docent,16"
       }
+    },
+    "Cormyrian Chainmail Shirt": {
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Cormyrian_Chainmail_Shirt",
+      "revision": 744769,
+      "lines": [
+        "See: Eveningstar Challenge Pack"
+      ],
+      "tooltips": {},
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Chainmail_Shirt&oldid=744769",
+      "direct_fields": {
+        "raw": 1080,
+        "name": "Cormyrian Chainmail Shirt",
+        "prior": 692208,
+        "revision": 744769,
+        "url": "https://ddowiki.com/index.php?title=Item:Cormyrian_Chainmail_Shirt&oldid=744769",
+        "canonical": "/page/Item:Cormyrian_Chainmail_Shirt",
+        "printed_type": "Light Armor",
+        "type": "Light armor",
+        "feat": "Light Armor Proficiency",
+        "material": "Spiritforged Iron",
+        "weight": "15 lbs.",
+        "description": "This exquisite chainmail shirt is a prime example of quality Cormyrian craftmanship, and equipment intended for use in service to the kingdom is layered with powerful enchantments by the War Wizards.",
+        "example": "/page/File:Cormyrian_Chainmail_Shirt_(example).png",
+        "printed_ml": "16",
+        "binding": "Bound to Account on Acquire",
+        "race_excluded": "Warforged",
+        "armor_bonus": "",
+        "max_dexterity": "",
+        "armor_check_penalty": "",
+        "arcane_spell_failure": "",
+        "durability": "Level dependent",
+        "hardness": "Level dependent",
+        "base_value": "None",
+        "location": "Eveningstar Challenge Pack, Turn in various Eveningstar Challenge Pack ingredients",
+        "lines": [
+          "See: Eveningstar Challenge Pack"
+        ],
+        "marker_link": "/page/Eveningstar_Challenge_Pack",
+        "upgradeable": "",
+        "notes": [
+          "Minimum Levels available are 16, 20 and 24.",
+          "Cormyrian / Cormyrean items spawn with random prefix in their name.",
+          "The item description image shows one of many possible enchantment combinations."
+        ],
+        "tips": "",
+        "last_modified": "18:25, December 24, 2026 (Update 82.2)",
+        "ml": 16,
+        "slot": "Armor",
+        "position": 0,
+        "marker": "See: Eveningstar Challenge Pack",
+        "prior_metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 692208
+        },
+        "prior_typed_receipt": {
+          "affixes": [],
+          "revid": 692208
+        },
+        "metadata": {
+          "ml": 16,
+          "slot": "Armor",
+          "type": "Light armor",
+          "quests": [
+            "Eveningstar Challenge Pack"
+          ],
+          "revid": 744769
+        },
+        "typed_receipt": {
+          "affixes": [],
+          "revid": 744769
+        },
+        "owner_tokens": {
+          "quest_source": "wiki",
+          "structure_source": "wiki",
+          "url_source": "wiki_receipt_path:7feb5dab2a451c4ae982d4ab066ace4f0aaf09159450edc8de0df2e5cf0792cf"
+        },
+        "old_grant": {
+          "name": "See: Eveningstar Challenge Pack",
+          "type": "Bool",
+          "value": 1
+        },
+        "identity_table": "armor_ac.csv",
+        "identity_row": "Light armor,/page/Item:Cormyrian_Chainmail_Shirt,16,0,no"
+      }
     }
   }
 }
