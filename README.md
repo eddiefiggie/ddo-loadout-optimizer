@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12262026.2 sources the fixed Dusk presence on the ML8 and ML12 Cloaks of Night from [their individual DDO Wiki receipts](docs/wiki-evidence/cloak-of-night-dusk.md). Invisibility Guard and the ML12 Deathblock keep their existing sources. The public catalog and scoring are unchanged. Fixed-effect Wiki coverage reaches 26,160 of 26,528, leaving 368 fallbacks.
+
 Build 12262026.1 carries the six verified DDO Wiki effects from [#1417](https://github.com/eddiefiggie/ddo-loadout-optimizer/pull/1417). Build 12252026.11 merged on December 25 Pacific time, but the [publication check](https://github.com/eddiefiggie/ddo-loadout-optimizer/actions/runs/51918548395/job/160523397785) ran after midnight and blocked that stamp. Build 12252026.10 remained live.
 
 The December 26 release changes only the build number and release notes. Both Battered Phiarlan Shield variants and the ML10 Shield of Reflecting retain their five absorption charges and five daily recharges. The ML32 and ML36 Legendary Cloaks of Night retain +14% and +15% Enhancement Dodge. Incandescent Band keeps its existing ID and +6 Enhancement Wisdom through the Wiki redirect to Incandescent Bead. The public catalog and scoring are unchanged.
@@ -282,7 +284,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12262026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12262026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

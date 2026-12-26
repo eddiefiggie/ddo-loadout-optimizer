@@ -9253,16 +9253,12 @@
                 "name": "Invisibility Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dusk",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Cloak of Night (level 12)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eaec8a0ec258e423e8682e92d688739e7add651a60a5d1388af490b1eb1814ca"
+        "url_source": "wiki_receipt_path:eaec8a0ec258e423e8682e92d688739e7add651a60a5d1388af490b1eb1814ca",
+        "armor_effect_source": "204e5ba25232f61358b572e4246d376c0120af3c55189ade043e3a92faba62a5"
     },
     {
         "affixes": [],
@@ -9289,16 +9285,12 @@
                 "name": "Invisibility Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dusk",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Cloak of Night (level 8)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:89868957045c6f49a82648b06c2cfab2ae86e1878615017c5f7040aacd23905b"
+        "url_source": "wiki_receipt_path:89868957045c6f49a82648b06c2cfab2ae86e1878615017c5f7040aacd23905b",
+        "armor_effect_source": "a053120969f173b7798d2e84d548cb935c6c95984c3674e83c0fda027a9752ab"
     },
     {
         "affixes": [],

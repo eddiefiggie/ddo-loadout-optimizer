@@ -2642,7 +2642,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 750 and owners.keys() == records.keys()
+    assert len(records) == 752 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -2843,8 +2843,8 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
-    # Six additional placements across three shields, two cloaks and one necklace.
-    assert count == 1263
+    # Two more fixed Dusk presences, one per heroic cloak.
+    assert count == 1265
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -11781,3 +11781,42 @@ def test_direct_shield_absorption_and_legendary_cloak_and_bead_receipts():
     rejects(item, row, grant=dict(row["grant"], raw_position=0))
     rejects(item, row, grant=dict(row["grant"], value=7))
     rejects(dict(item, affixes=[]), row)
+
+
+def test_cloak_of_night_dusk_uses_only_the_individual_typed_presence():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import vocabulary, wiki_armor_effects as effects
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    guard = dict(name="Invisibility Guard", type="Bool", value=1)
+    dusk = dict(name="Dusk", type="Bool", value=1)
+    for index, level, revision in ((948, 12, 722705), (951, 8, 722704)):
+        name = f"Cloak of Night (level {level})"
+        item = raw[index]
+        assert item["name"] == name and item["affixes"] == [guard]
+        row, meta = effects.armor_effect_hosts()[name], metadata[name]
+        assert row["revision"] == meta["revid"] == revision
+        assert row["ml"] == level and row["typed_index"] == 0 and row["raw_index"] == 1
+        assert effects.restore(item, row, meta) == [guard, dusk]
+        assert list(vocabulary.iter_affixes(item)) == [guard, dusk]
+        host, = HM.resolve_structure([item])
+        assert host["affixes"] == [guard, dusk]
+        for changed in (dict(row, typed_index=1), dict(row, raw_index=0),
+                        dict(row, source_revision_url="wrong"), dict(row, prefix=["Dusk"]),
+                        dict(row, url="/page/Item:Cloak_of_Night_(level_16)")):
+            signed = effects.signature(changed, [guard], None)
+            with TestCase().assertRaises(ValueError):
+                effects.restore(dict(item, armor_effect_source=signed), changed, meta)
+        for tail in ([], [guard, dusk], [dusk]):
+            signed = effects.signature(row, tail, None)
+            with TestCase().assertRaises(ValueError):
+                effects.restore(dict(item, affixes=tail, armor_effect_source=signed), row, meta)
+        receipt = {"affixes": [["Dusk", "Bool", 1]], "revid": revision}
+        for changed in (None, dict(receipt, revid=revision + 1), dict(receipt, unread=["Concealment"]),
+                        dict(receipt, affixes=[["Dusk", "Bool", True]]),
+                        dict(receipt, affixes=[["Dusk", "Bool", 10]]),
+                        dict(receipt, affixes=[["Ghostly", "Bool", 1]]),
+                        dict(receipt, affixes=receipt["affixes"] * 2)):
+            with patch.object(effects, "_records", return_value={name: changed}), TestCase().assertRaises(ValueError):
+                effects.restore(item, row, meta)

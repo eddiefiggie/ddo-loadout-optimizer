@@ -3,7 +3,7 @@ import hashlib
 import json
 from functools import lru_cache
 
-from src.wiki_affix_carriers import SHARD
+from src.wiki_affix_carriers import SHARD, _records
 
 
 @lru_cache(maxsize=1)
@@ -1552,6 +1552,26 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    # The retained individual-page harvest gives a typed presence, not a
+    # printed ordinal. Keep the residual Guard and the separate ML12 Deathblock.
+    dusk = {"Cloak of Night (level 8)": (8, 722704),
+            "Cloak of Night (level 12)": (12, 722705)}.get(row["name"])
+    if dusk:
+        ml, revision = dusk
+        title = row["name"].replace(" ", "_")
+        receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(row["name"])
+        if ((row["revision"], row["ml"], row["url"], row["slot"], row["type"]) !=
+                (revision, ml, "/page/Item:" + title, "Cloak", "Back items")
+                or row.get("source_revision_url") != f"https://ddowiki.com/index.php?title=Item:{title}&oldid={revision}"
+                or row.get("prefix") != [] or row.get("positions") != []
+                or (row.get("typed_index"), row.get("raw_index")) != (0, 1)
+                or item.get("affix_carrier_source") is not None
+                or tail != [dict(name="Invisibility Guard", type="Bool", value=1)]
+                or receipt != {"revid": revision, "affixes": [["Dusk", "Bool", 1]]}
+                or type(receipt["affixes"][0][2]) is not int):
+            raise ValueError(f"{row['name']}: changed Dusk receipt or ownership")
+        stat, bonus, value = receipt["affixes"][0]
+        return [*tail, dict(name=stat, type=bonus, value=value)]
     if row["name"] == "Shield of Reflecting":
         expected = dict(position=3, printed="Absorb Petrification - 5 Charges (Recharged/Day:  5)",
                         scope="Absorbs most petrification spells targeting the wielder.",
