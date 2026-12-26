@@ -3041,7 +3041,62 @@ def test_four_heavy_armor_occurrences_match_individual_and_typed_receipts():
         assert row["prefix"][printed] == label and typed[name]["affixes"][typed_pos] == grant
 
 
-def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
+def test_insight_receipts_restore_exact_intake_and_preserve_scope():
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    records = source._rows(source.RECEIPTS)
+    metadata = HM.load()["records"]
+    archive = json.loads((source.SHARD / "affix_type_corrections.json").read_bytes())
+    evidence = archive["_retired_2026_10_19_own_item_harvest"]["entries"]
+    scope = json.loads((source.SHARD / "elemental_resistance.json").read_bytes())["harvested"]
+    hosts = (
+        (42, "Adamantine Cloak of the Wolf", 628152, 0, 0, 0, 5),
+        (5793, "Mithral Cloak of the Wolf", 633509, 0, 0, 0, 4),
+        (3346, "Iron Cloak of the Wolf", 631587, 0, 0, 0, 3),
+        (318, "Barnacled Buckler", 628429, 0, 1, 2, 10),
+        (3380, "Jeweled Cloak (level 24)", 650021, 0, 0, 0, 10),
+        (3214, "Helm of the Warblade", 685233, 1, 1, 3, 3),
+        (4546, "Legendary Helm of the Warblade", 685371, 1, 1, 3, 5),
+        (7154, "Slice", 671155, 0, 2, 2, 3),
+        (3243, "Horseshoe Crab Shield (level 26)", 700838, 0, 3, None, 5),
+        (3381, "Jeweled Cloak (level 25)", 649321, 0, 0, None, 10),
+    )
+    for index, name, rev, pos, typed, printed, value in hosts:
+        item = raw[index]
+        assert item["name"] == name
+        held = []
+        if index in (3214, 4546):
+            held = [dict(name="Action Boost Charges", type="Enhancement", value="3")]
+        if index in (3380, 3381):
+            held = [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+        assert item["affixes"] == held
+        proof = records[name]
+        field = proof["insight"]
+        assert proof["revision"] == metadata[name]["revid"] == rev
+        assert (field["raw"], field["typed_index"], field["printed_index"]) == (pos, typed, printed)
+        historical, = evidence[name]
+        assert field["tooltip"] == historical["tooltip"] and historical["to"] == "Insight"
+        assert historical["value"] == str(value)
+        if historical["name"] == "Elemental Resistance":
+            four, = scope[name]["affixes"]
+            assert four["sonic"] is False and four["tooltip"] == field["tooltip"]
+        grant = dict(name=historical["name"], type=historical["from"], value=str(value))
+        restored = source.resolve_raw(item, metadata)["affixes"]
+        assert restored[pos] == grant and restored.count(grant) == 1
+        for key, bad in (("raw", 1 - pos), ("typed_index", typed + 1), ("printed_index", 9),
+                         ("tooltip", field["tooltip"].replace("Insight", "Competence")),
+                         ("tooltip", field["tooltip"].split(",")[0]), ("typed_sha256", "changed")):
+            wrong = dict(proof, insight={**field, key: bad})
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), metadata[name], wrong)
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affixes=[*held, grant]), metadata[name])
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(metadata[name], revid=rev + 1))
+
+
+def test_wolf_cloaks_restore_seeker_before_independent_dodge():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
     raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
@@ -3054,6 +3109,9 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
         assert row["prefix"] == [f"Exceptional Seeker +{seeker}", f"Dodge +{dodge}%"]
         assert row["positions"] == [[1, 1, 1]]
         assert receipt["affixes"][:2] == [["Seeker", "Insight", seeker], ["Dodge", "Enhancement", dodge]]
+        from src.wiki_literal_grants import resolve_raw
+        assert item["affixes"] == []
+        item = resolve_raw(item)
         assert item["affixes"][0] == {"name": "Seeker", "type": "Exceptional", "value": str(seeker)}
         if name == "Adamantine Cloak of the Wolf":
             assert item["affixes"] == [item["affixes"][0]]
@@ -3066,16 +3124,10 @@ def test_wolf_cloaks_source_only_dodge_and_keep_conflicting_seeker_raw():
             ]
             item = dict(item, affixes=affixes)
         else:
-            # .10 removed only the legacy Diversion occurrence. Preserve
-            # the independently held Exceptional Seeker before restoring the
-            # exact literal receipt, then exercise the prior armor owner.
-            from src.wiki_literal_grants import resolve_raw
-            seeker_raw, = item["affixes"]
-            assert "literal_wiki_source" in item
-            literal = resolve_raw(item)
+            seeker_raw = item["affixes"][0]
             diversion_raw = {"name": "Diversion 20% (Insight)", "type": "Bool", "value": 1}
-            assert literal["affixes"] == [seeker_raw, diversion_raw]
-            armor_revision, affixes = c.armor_effect_affixes(literal)
+            assert item["affixes"] == [seeker_raw, diversion_raw]
+            armor_revision, affixes = c.armor_effect_affixes(item)
             assert armor_revision == revision
             assert affixes == [seeker_raw, {"name": "Accuracy", "type": "Competence", "value": "2"}, diversion_raw]
             item = dict(item, affixes=affixes)
@@ -6565,7 +6617,7 @@ def test_vestments_and_slice_restore_order_without_inferring_ki_seeker_or_set_ru
     for index, revision, placement, remaining, full in (
         (8067, 708529, [(1, 0), (4, 2)], ["Ki"],
          ["Resistance", "Ki", "Way of the Sun Soul"]),
-        (7154, 671155, [(4, 1), (5, 2)], ["Seeker"],
+        (7154, 671155, [(4, 1), (5, 2)], [],
          ["Seeker", "Enhancement Bonus (Weapon)", "Slice 'n Dice Set"]),
     ):
         item = items[index]
@@ -11630,7 +11682,7 @@ def test_exact_iron_wolf_diversion():
     proof = source._rows(source.RECEIPTS)[name]
     assert proof["revision"] == meta["revid"] == 631587
     seeker = dict(name="Seeker", type="Exceptional", value="3")
-    assert item["affixes"] == [seeker]
+    assert item["affixes"] == []
     assert source.restore(item, meta)["affixes"] == [seeker, dict(name="Diversion 20% (Insight)", type="Bool", value=1)]
     for key, value in (("tooltip", "all threat"), ("source_evidence_sha", "changed"), ("raw", 0), ("position", 2)):
         bad = deepcopy(proof)

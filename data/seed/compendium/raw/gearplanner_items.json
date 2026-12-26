@@ -391,20 +391,15 @@
         "affix_carrier_source": "numeric:87e2b8cc8e108e36564acf1af341409f6ce10cd66ce20bdd75a51c59579ff1b7"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Adamantine Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cd3736982d1c19fbaaec06fb412b5e395164966d19007fe7f1333d55e4559076",
         "affix_carrier_source": "partial:item:occurrences",
         "occurrence_source": "52489da1c432fe6273ad12c572f095547659edb88d9ae34f934add6a63952ada",
-        "armor_effect_source": "4f632b938aa1dad6336aaf5e7aa128fbfd6353bc4eb4af1bf71387c0c2eb33f5"
+        "armor_effect_source": "4f632b938aa1dad6336aaf5e7aa128fbfd6353bc4eb4af1bf71387c0c2eb33f5",
+        "literal_wiki_source": "5a9cc295c4d53e70d9768ccae8464c03c7da194f78d1f70615936cd05059719f"
     },
     {
         "affixes": [],
@@ -3131,20 +3126,15 @@
         "armor_effect_source": "31f57bdb1e921308bafe1676f8deae69fa92db07aa3861879c6da98beb59061a"
     },
     {
-        "affixes": [
-            {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Barnacled Buckler",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "91456c62fa63e79c2d7be73e0a31a040459f88868cc1fe86477e3604596e870e"
+        "occurrence_source": "91456c62fa63e79c2d7be73e0a31a040459f88868cc1fe86477e3604596e870e",
+        "literal_wiki_source": "d7c2ae9e24e4c207b09f0dbb1a2c41cbf1f7abe3b9e2747ff6227d6e54926e9d"
     },
     {
         "affixes": [],
@@ -31184,11 +31174,6 @@
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
             }
         ],
         "name": "Helm of the Warblade",
@@ -31198,7 +31183,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:02b28fa5989bb1ffa37ee9db3af417d4e7c6bb7dc9113990d3576c94ee32801c"
+        "affix_carrier_source": "partial:item:passive:02b28fa5989bb1ffa37ee9db3af417d4e7c6bb7dc9113990d3576c94ee32801c",
+        "literal_wiki_source": "e1cb759cd17ffab12fdd57fc420754f06f0625bc15546342bea49db415966e6a"
     },
     {
         "affixes": [],
@@ -31469,20 +31455,15 @@
         "affix_carrier_source": "numeric:9b2e645b291f5c09919a37c877d29773ad373d636855c9de48c3b5261b70ac55"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Horseshoe Crab Shield (level 26)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "9b74a804cb5d111e4104a7f1448fceaabc2c8830985ec9d2b22dd22951003c16"
+        "occurrence_source": "9b74a804cb5d111e4104a7f1448fceaabc2c8830985ec9d2b22dd22951003c16",
+        "literal_wiki_source": "3eb402065cff2ab6cd033f78b58cfbcd92f04a446372e8fe67e27a465ed85227"
     },
     {
         "affixes": [],
@@ -32462,13 +32443,7 @@
         "affix_carrier_source": "numeric:298544da1706c972b3a137a127cb74b0c37faabbe124cebf5501bd7ab0fa8060"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Iron Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -32476,7 +32451,7 @@
         "affix_carrier_source": "partial:item:occurrences",
         "occurrence_source": "a98d51cad3963c555ae7961eba4fdd13a2b79578605bea8ca0d3cf213497f798",
         "armor_effect_source": "24f26c0dff00450acd810997ba9e8f0de68014b24c3284987c15a8461e5dd023",
-        "literal_wiki_source": "811a296b630538c7fe7f29afdcb92a4336c16b6988eced509d4edfccd9c2deca"
+        "literal_wiki_source": "6a00f8b23723d2db126b47d170e5dce8d28e4bccac199a297adc2f4eab1dc2fa"
     },
     {
         "affixes": [],
@@ -32821,11 +32796,6 @@
     {
         "affixes": [
             {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -32838,15 +32808,11 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:153359b7fde5696689bb9089e322402f0937141236c0f76741b66deb4403b7b7",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "bf8e430756cb20f273dcf513335ab622f26156ac34e42c2d2cadfb765d9f1b50"
+        "occurrence_source": "bf8e430756cb20f273dcf513335ab622f26156ac34e42c2d2cadfb765d9f1b50",
+        "literal_wiki_source": "82ec762167ff3a0a970f6788abc974bc0ab9e470fb97cbf5988376c470445885"
     },
     {
         "affixes": [
-            {
-                "name": "Elemental Resistance",
-                "type": "Competence",
-                "value": "10"
-            },
             {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
@@ -32858,7 +32824,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:497da41d6c46d1c1729023aa0dfc76aff4ad5851736518eebde14f76a2309e56"
+        "url_source": "wiki_receipt_path:497da41d6c46d1c1729023aa0dfc76aff4ad5851736518eebde14f76a2309e56",
+        "literal_wiki_source": "a1bb9e3b4a9d2af2252ecb101fcb0e1c09b90337f6730721636826e3ab8b690a"
     },
     {
         "affixes": [],
@@ -44521,11 +44488,6 @@
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "name": "Legendary Helm of the Warblade",
@@ -44535,7 +44497,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:d9cbb288ed4e951184899196af0a7a00f9cdc66d83d19dd868893c10cabc0f70"
+        "affix_carrier_source": "partial:item:passive:d9cbb288ed4e951184899196af0a7a00f9cdc66d83d19dd868893c10cabc0f70",
+        "literal_wiki_source": "7412526802ccf4a4cdaa77ba40182b12debbe20ee3ded693c1d01e77c5bcee8b"
     },
     {
         "affixes": [],
@@ -56912,18 +56875,13 @@
         "affix_carrier_source": "numeric:9ceeb4c24deffa996d2bf8241abd6244b62236be21f27ef571f5f342eb66426b"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Mithral Cloak of the Wolf",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3140249cd93e2ea5a1cea6f7845dc311e7594380a08639769bee6dc86adeef12",
-        "armor_effect_source": "dec988f98584f99681f1c40be0bef68fb1b579063608d48ac8cbb7d86916e9c4"
+        "armor_effect_source": "dec988f98584f99681f1c40be0bef68fb1b579063608d48ac8cbb7d86916e9c4",
+        "literal_wiki_source": "1ee20bf216cc8a695a766d140f9f859aae958e9840f1e564e7f39254be5b17e2"
     },
     {
         "affixes": [],
@@ -70149,13 +70107,7 @@
         "armor_effect_source": "c8a4fac55b40bc7b4160fcf588d45a0122943c874568ad76dac76c7d754ee037"
     },
     {
-        "affixes": [
-            {
-                "name": "Seeker",
-                "type": "Exceptional",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Slice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -70163,7 +70115,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3e0596bbad0302632f8b29301e37d79f43e9cbf18b16c291adbe9b7ced116e44",
         "affix_carrier_source": "partial:item:passive:f5a3e19e49932740a50d6d7510e9a157ac7f90beeab4bef85d5fd110ba11824f",
-        "literal_wiki_source": "327d5d85d0faa56e3d0794f761016399b204619507eb017b85e4239cec363c30"
+        "literal_wiki_source": "4636414614986ecb4923ce4522f4036b8fe3a762fedcbe6bf8b57ed9aae6365f"
     },
     {
         "affixes": [],

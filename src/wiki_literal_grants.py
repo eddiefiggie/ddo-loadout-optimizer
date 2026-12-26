@@ -313,6 +313,45 @@ def literal_grant(text, kind):
     return dict(name=stat, type=TYPES[printed_type], value=magnitude)
 
 
+# Host-specific printed labels differ from the Insight type in the item harvest.
+# Revision, intake index, typed index, printed index (None if unobserved), stat, value.
+_INSIGHT_FIELDS = {
+    "Adamantine Cloak of the Wolf": (628152, 0, 0, 0, "Seeker", 5),
+    "Mithral Cloak of the Wolf": (633509, 0, 0, 0, "Seeker", 4),
+    "Iron Cloak of the Wolf": (631587, 0, 0, 0, "Seeker", 3),
+    "Barnacled Buckler": (628429, 0, 1, 2, "Elemental Resistance", 10),
+    "Jeweled Cloak (level 24)": (650021, 0, 0, 0, "Elemental Resistance", 10),
+    "Helm of the Warblade": (685233, 1, 1, 3, "Seeker", 3),
+    "Legendary Helm of the Warblade": (685371, 1, 1, 3, "Seeker", 5),
+    "Slice": (671155, 0, 2, 2, "Seeker", 3),
+    "Horseshoe Crab Shield (level 26)": (700838, 0, 3, None, "Seeker", 5),
+    "Jeweled Cloak (level 25)": (649321, 0, 0, None, "Elemental Resistance", 10),
+}
+
+
+def _restore_insight(name, proof, out):
+    """Reconstruct the engraved intake once, before the existing typed overlay."""
+    revision, raw, typed, printed, stat, value = _INSIGHT_FIELDS[name]
+    receipt = _rows(SHARD / "wiki_item_affixes.json")[name]
+    if stat == "Seeker":
+        engraved = "Exceptional"
+        tooltip = (f"Exceptional Seeker +{value}: Provides a +{value} Insight bonus to confirm critical hits, "
+                   f"and a +{value} Insight bonus to critical hit damage (before multipliers are applied).")
+    else:
+        engraved = "Competence"
+        tooltip = ("Competence Elemental Resistance - 10: This item provides a +10 Insight bonus "
+                   "to your Acid, Cold, Fire, and Electrical resistances.")
+    expected = dict(raw=raw, typed_index=typed, printed_index=printed,
+                    tooltip=tooltip, typed_sha256=digest(receipt))
+    if (proof["revision"] != revision or receipt["revid"] != revision
+            or proof.get("insight") != expected or typed >= len(receipt["affixes"])
+            or receipt["affixes"][typed] != [stat, "Insight", value]
+            or type(receipt["affixes"][typed][2]) is not int
+            or raw > len(out) or any(a["name"] == stat for a in out)):
+        raise ValueError(f"{name}: changed Insight receipt, scope or ownership")
+    out.insert(raw, dict(name=stat, type=engraved, value=str(value)))
+
+
 def restore(item, meta, receipt=None):
     """Restore only the pinned occurrences, before existing owners and scoring."""
     name = item["name"]
@@ -328,6 +367,10 @@ def restore(item, meta, receipt=None):
             or proof["residual"] != digest(item["affixes"])):
         raise ValueError(f"{name}: mismatched literal source identity or residual order")
     out = list(item["affixes"])
+    if name in _INSIGHT_FIELDS:
+        _restore_insight(name, proof, out)
+    elif "insight" in proof:
+        raise ValueError(f"{name}: unsupported Insight receipt")
     before = -1
     for o in proof["occurrences"]:
         t = o["table"]
@@ -2008,7 +2051,7 @@ def restore(item, meta, receipt=None):
             continue
         elif t == DIRECT_FLAGS and o["kind"] == "direct_exact_iron_wolf_diversion":
             # Exact printed Insight diversion is limited to threat from melee damage.
-            # Preserve the existing Boolean only; do not resolve the adjacent Seeker conflict.
+            # The adjacent Seeker is restored independently before this Boolean.
             fields = observed.get("direct_fields", {})
             expected_sha = 'c86100f33ecec883c70e550eedc44b55d5d8daea9b935385d6b8e737ed84d4c8'
             if ((name, r, proof["ml"], proof["slot"], proof["type"], pos, raw) !=
