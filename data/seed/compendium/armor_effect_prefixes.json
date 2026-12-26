@@ -22269,6 +22269,32 @@
       },
       "prefix": [],
       "positions": []
+    },
+    "Cloak of Night (level 12)": {
+      "name": "Cloak of Night (level 12)",
+      "url": "/page/Item:Cloak_of_Night_(level_12)",
+      "ml": 12,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 722705,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cloak_of_Night_(level_12)&oldid=722705",
+      "typed_index": 0,
+      "raw_index": 1,
+      "prefix": [],
+      "positions": []
+    },
+    "Cloak of Night (level 8)": {
+      "name": "Cloak of Night (level 8)",
+      "url": "/page/Item:Cloak_of_Night_(level_8)",
+      "ml": 8,
+      "slot": "Cloak",
+      "type": "Back items",
+      "revision": 722704,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Cloak_of_Night_(level_8)&oldid=722704",
+      "typed_index": 0,
+      "raw_index": 1,
+      "prefix": [],
+      "positions": []
     }
   }
 }
