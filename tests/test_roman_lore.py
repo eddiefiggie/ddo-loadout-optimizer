@@ -150,3 +150,44 @@ def test_shroud_receipt_rejects_changed_host_revision_or_grant():
                    [source, dict(source, name="Poison Lore")]):
         with TestCase().assertRaises(ValueError):
             _shroud_void_lore(key, grants, 708661)
+
+
+def test_verified_roman_void_ownership_and_scope():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    from src.harvest_affixes import _roman_void_source
+
+    directory = carriers.SHARD.parent
+    raw = json.loads((directory / "raw/gearplanner_items.json").read_text())
+    typed = json.loads(carriers.SHARD.read_text())["records"]
+    items = _built()["items"]
+    for index, name, revision, pos, rank, amount in (
+        (6150, "Pale Rod", 633869, 3, "6", "16"),
+        (7121, "Skull Fetish Mask", 718598, 1, "3", "13"),
+    ):
+        row = raw[index]
+        assert row["name"] == name and row["affixes"] == []
+        rev, restored = carriers.carrier_affixes(row)
+        original = {"name": "Negative Lore", "type": "Equipment", "value": rank}
+        assert rev == revision and restored[pos] == original
+        receipt = typed[name]
+        for corrupted in (dict(receipt, revid=revision + 1), dict(receipt, unread=["Void Lore"]),
+                          dict(receipt, affixes=receipt["affixes"][::-1]),
+                          dict(receipt, affixes=receipt["affixes"] + [receipt["affixes"][pos]])):
+            with TestCase().assertRaises(ValueError):
+                carriers._roman_void_tail(row, corrupted)
+        with TestCase().assertRaises(ValueError):
+            carriers.carrier_affixes(dict(row, affixes=[original]))
+        key = carriers.ROMAN_VOID_LORE[name][0]
+        source = dict(original, value=amount)
+        grants = restored.copy()
+        grants[pos] = source
+        assert _roman_void_source(key, grants, revision) is source
+        for invalid in (restored, grants[::-1], grants + [source], grants + [dict(source, name="Poison Lore")]):
+            with TestCase().assertRaises(ValueError):
+                _roman_void_source(key, invalid, revision)
+        with TestCase().assertRaises(ValueError):
+            _roman_void_source(("wrong", *key[1:]), grants, revision)
+        item, = [v for v in items if v["variant_id"] == name]
+        assert [(a["name"], a["type"], a["value"], a.get("via")) for a in item["affixes"][pos:pos+2]] == [
+            ("Void Lore", "Equipment", amount, None), ("Poison Lore", "Equipment", amount, "Void Lore")]

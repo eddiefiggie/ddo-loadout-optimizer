@@ -6,7 +6,7 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-from src.harvest_affixes import fmt, offhand_affixes, _OFFHAND_RECEIPTS
+from src.harvest_affixes import ROMAN_VOID_LORE, fmt, offhand_affixes, _OFFHAND_RECEIPTS
 
 SHARD = Path(__file__).resolve().parents[1] / "data/seed/compendium/wiki_item_affixes.json"
 
@@ -4094,6 +4094,25 @@ def armor_effect_affixes(item):
     return row["revision"], restored
 
 
+def _roman_void_tail(item, receipt):
+    """Recover the signed historical rank before the ordinary typed overlay supplies the percentage."""
+    name = item["name"]
+    identity, revision, position, numeral, percent = ROMAN_VOID_LORE[name]
+    path = SHARD.with_name("roman_element_lore.json")
+    members = _lore_members(path, path.stat().st_mtime_ns).get(name)
+    rank = {"VI": "6", "III": "3"}[numeral]
+    expected = {"stat": "Void Lore", "numeral": numeral, "from": rank, "to": str(percent),
+                "category": f"Category:Void Lore {numeral} items"}
+    grants = receipt.get("affixes", [])
+    typed = ["Negative Lore", "Equipment", percent]
+    if (item.get("affixes") != [] or members != [expected]
+            or any(item.get(k, v) != v for k, v in zip(("url", "ml", "type", "name", "slot"), identity))
+            or receipt.get("revid") != revision or receipt.get("unread")
+            or grants[position:position + 1] != [typed] or grants.count(typed) != 1):
+        raise ValueError(f"{name}: changed Roman Void Lore receipt")
+    return [{"name": "Negative Lore", "type": "Equipment", "value": rank}]
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -4101,6 +4120,8 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if name in ROMAN_VOID_LORE:
+        item = dict(item, affixes=_roman_void_tail(item, receipt))
     if "armor_effect_source" in item:
         revision, restored = armor_effect_affixes(item)
         item = dict(item, affixes=restored)
