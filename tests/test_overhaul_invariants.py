@@ -99,6 +99,11 @@ _CHARGED_ABSORPTION = {
     "Legendary Phiarlan Mirror Cloak": (30, "Cloak", "Spell Absorption", 20, 5, "passive"),
     "Jeweled Cloak (level 13)": (13, "Cloak", "Spell Absorption", 5, 5, "passive"),
     "Jeweled Cloak (level 14)": (14, "Cloak", "Spell Absorption", 8, 8, "passive"),
+    "Jeweled Cloak (level 23)": (23, "Cloak", "Spell Absorption", 20, 10, "passive"),
+    "Jeweled Cloak (level 23) [End chest]": (23, "Cloak", "Spell Absorption", 20, 10, "passive"),
+    "Jeweled Cloak (level 23) [Chain end reward]": (23, "Cloak", "Spell Absorption", 20, 10, "passive"),
+    "Jeweled Cloak (level 24)": (24, "Cloak", "Spell Absorption", 20, 10, "passive"),
+    "Jeweled Cloak (level 25)": (25, "Cloak", "Spell Absorption", 25, 10, "passive"),
     "The Two-Headed Platinum Piece": (29, "Trinket", "Spell Absorption", 50, 10, "passive"),
     "Mantle of the Worldshaper": (5, "Cloak", "Spell Absorption", 5, 1, "passive"),
 }

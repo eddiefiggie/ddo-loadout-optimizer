@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 from urllib.parse import unquote
 
+from src import charged_absorption
+
 SHARD = Path(__file__).resolve().parents[1] / "data" / "seed" / "compendium"
 RECEIPTS = SHARD / "literal_item_grants.json"
 DIRECT_DR = "direct_item_damage_reduction"
@@ -425,6 +427,10 @@ def restore(item, meta, receipt=None):
     proof = _rows(RECEIPTS).get(name) if receipt is None else receipt
     if not proof or item.get("literal_wiki_source") != digest(proof):
         raise ValueError(f"{name}: missing or changed literal Wiki receipt")
+    if name in charged_absorption.OWNED_HOSTS:
+        item = charged_absorption.restore_presence(
+            item, proof, _rows(SHARD / "charged_absorption_receipts.json")[name],
+            _rows(SHARD / "wiki_item_affixes.json")[name])
     path = proof["url"]
     if (not path.startswith("/page/Item:") or unquote(path[11:]).replace("_", " ") != name
             or proof["revision"] != meta.get("revid")

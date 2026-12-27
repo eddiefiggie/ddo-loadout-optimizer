@@ -2935,7 +2935,7 @@ def build() -> dict:
     with open(os.path.join(COMPENDIUM_DIR, "minor_artifact_capacity.csv"), newline="", encoding="utf-8") as fh:
         check_list_members(out["items"], artifact_records, csv.DictReader(fh))
 
-    # Correct charged absorption at export only. Raw fallbacks stay in the census.
+    # Apply the reviewed charged absorption labels after acquisition variants are expanded.
     from src.charged_absorption import correct_exports
     correct_exports(out["items"], GEARPLANNER_ITEMS_PATH, artifact_records, _wiki_affixes["records"])
 
@@ -2999,11 +2999,10 @@ def _serialize_item(it: dict) -> dict:
         for affix in affixes:
             if affix["name"] == harvest_affixes_mod.ABSORB_ENCHANTMENTS:
                 affix.update(charges=5, recharge_per_day=5)
-    if it.get("acquisition_origin") and it["variant_id"].startswith("Jeweled Cloak"):
-        heroic = it["ml"] == 12
+    if it.get("acquisition_origin") and it["variant_id"].startswith("Jeweled Cloak (level 12)"):
         for affix in affixes:
             if affix["name"] in ("Spell Absorption", "Spell Absorption clicky"):
-                affix.update(charges=5 if heroic else 20, recharge_per_day=5 if heroic else 10)
+                affix.update(charges=5, recharge_per_day=5)
     if it.get("variant_id") in ("Divinity, the Morninglord's Goal", "Sanctity, the Morninglord's Keep"):
         requirement = "Paladin" if it["variant_id"].startswith("Divinity,") else "20 Paladin levels"
         return {**it, "affixes": affixes, "effect_note":

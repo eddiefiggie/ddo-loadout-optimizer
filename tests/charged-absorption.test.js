@@ -20,6 +20,11 @@ const cases = [
   ["Legendary Phiarlan Mirror Cloak", spell, 20, 5],
   ["Jeweled Cloak (level 13)", spell, 5, 5],
   ["Jeweled Cloak (level 14)", spell, 8, 8],
+  ["Jeweled Cloak (level 23)", spell, 20, 10],
+  ["Jeweled Cloak (level 23) [End chest]", spell, 20, 10],
+  ["Jeweled Cloak (level 23) [Chain end reward]", spell, 20, 10],
+  ["Jeweled Cloak (level 24)", spell, 20, 10],
+  ["Jeweled Cloak (level 25)", spell, 25, 10],
   ["The Two-Headed Platinum Piece", spell, 50, 10],
   ["Mantle of the Worldshaper", spell, 5, 1],
 ];
@@ -143,4 +148,23 @@ test("Spell Absorption credits one presence across the cloak and artifact", asyn
   assert.ok(text.includes("5 charges, recharges 1 per day"));
   assert.ok(text.includes("50 charges, recharges 10 per day"));
   assert.ok(!text.includes("55 charges"));
+});
+
+test("#1437 epic cloak acquisition copies keep independent sockets and Magnetism", async () => {
+  const {dataset} = await env;
+  const copies = dataset.items.filter(v => /^Jeweled Cloak \(level 2[345]\)/.test(v.variant_id));
+  assert.strictEqual(copies.length, 5);
+  for (const [suffix, origin, slots, magnetism] of [
+    ["23)", "Unknown", ["Yellow"], 0],
+    ["23) [End chest]", "End chest", ["Yellow"], 108],
+    ["23) [Chain end reward]", "Chain end reward", ["Yellow", "Colorless"], 0],
+    ["24)", undefined, ["Green"], 114],
+    ["25)", undefined, ["Green", "Yellow"], 0],
+  ]) {
+    const v = copies.find(i => i.variant_id === "Jeweled Cloak (level " + suffix);
+    assert.strictEqual(v.acquisition_origin, origin);
+    assert.deepStrictEqual(v.augment_slots, slots);
+    const result = await solve([v], pinned([v], [spell, "Magnetism"]));
+    assert.deepStrictEqual([result.effective[spell], result.effective.Magnetism], [1, magnetism]);
+  }
 });
