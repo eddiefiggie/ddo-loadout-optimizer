@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12272026.5 uses verified DDO Wiki records for nine more [passive Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434) effects. The [item catalog, charge labels and saved priorities](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911) stay unchanged.
+
 Build 12272026.4 credits passive [Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434) on all five [epic Jeweled Cloak variants](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1437). Levels 23 and 24 carry 20 charges, level 25 carries 25, and each recharges 10 per day. Saved priorities still work. The level 23 end chest retains Magnetism +108 and the chain reward retains its extra Colorless socket.
 
 Build 12272026.3 fixes [Void Lore on two items](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1435). [Pale Rod](https://ddowiki.com/index.php?title=Item:Pale_Rod&oldid=633869) and [Skull Fetish Mask](https://ddowiki.com/index.php?title=Item:Skull_Fetish_Mask&oldid=718598) now credit both Negative Energy and Poison spell critical chance. Their [Equipment bonuses](https://ddowiki.com/index.php?title=Spell_Lore&oldid=682774) are 16% and 13% respectively. Equipping both gives 16% in each school.
@@ -308,7 +310,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12272026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12272026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

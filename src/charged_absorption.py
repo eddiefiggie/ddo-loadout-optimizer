@@ -1,4 +1,4 @@
-"""#1432 — correct exported presence labels, retaining raw ownership except for the three verified epic cloaks (#1437).
+"""Verified passive Spell Absorption and the separate export-only Curse Absorption correction.
 
 Direct rendered receipts on #911, 2026-12-27 UTC:
 https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8112944601
@@ -17,10 +17,12 @@ from pathlib import Path
 
 
 # raw position, host, ML, slot, retained revision, printed position, effect, capacity, daily, output index
-_RECEIPTS = (
+_PREFIX_SPELL = (
     (1577, "Dream of the Worldshaper", 11, "Cloak", 715859, 1, "Spell Absorption", 5, 1, 1),
     (4085, "Legendary Dream of the Worldshaper", 35, "Cloak", 715860, 1, "Spell Absorption", 20, 5, 1),
     (1179, "Crystalline Gauntlets", 29, "Gloves", 681172, 2, "Spell Absorption", 20, 10, 2),
+)
+_RECEIPTS = _PREFIX_SPELL + (
     (1356, "Demogorgon's Reign", 35, "Trinket", 703543, 2, "Curse Absorption", 10, 10, 12),
 )
 
@@ -45,6 +47,36 @@ _OWNED = (
     (3381, "Jeweled Cloak (level 25)", 25, "Cloak", 649321, 1, "Spell Absorption", 25, 10, 4),
 )
 OWNED_HOSTS = {row[1]: row for row in _OWNED}
+
+
+# Unlike the epic cloaks, these items have signed partial carriers. Restore
+# the single historical Bool before any independent occurrence is inserted.
+_CARRIER_ROWS = {row[1]: row for row in _PREFIX_SPELL + _DIRECT_RECEIPTS}
+CARRIER_FILES = {
+    **{row[1]: "passive_item_prefix_rows.json" for row in _PREFIX_SPELL},
+    **{row[1]: "charged_absorption_receipts.json" for row in _DIRECT_RECEIPTS},
+}
+
+
+def _label(revision, effect, charges, daily):
+    dash = "—" if revision == 700356 else "-"
+    return f"{effect} {dash} {charges} Charges (Recharged/Day: {daily})"
+
+
+def restore_carrier(item, observation, typed):
+    name = item["name"]
+    _, _, ml, slot, rev, ordinal, effect, charges, daily, _ = _CARRIER_ROWS[name]
+    url = "/page/Item:" + name.replace(" ", "_")
+    label = _label(rev, effect, charges, daily)
+    lines = observation["lines"]
+    if (item["affixes"] != [] or typed["revid"] != rev or typed.get("unread")
+            or observation["name"] != name or observation["item_revision"] != rev
+            or observation["url"] != url or observation["ml"] != ml or observation["slot"] != slot
+            or any(item.get(k, v) != v for k, v in (("url", url), ("ml", ml), ("slot", slot)))
+            or lines[ordinal:ordinal + 1] != [label] or lines.count(label) != 1
+            or any(a[0] in (effect, effect + " clicky") for a in typed["affixes"])):
+        raise ValueError(f"{name}: changed passive absorption carrier or duplicate ownership")
+    return dict(item, affixes=[dict(name=effect + " clicky", type="Bool", value=1)])
 
 
 def restore_presence(item, proof, observation, typed):
@@ -76,11 +108,9 @@ def apply_receipts(items, raw, meta, typed, prefixes, observations):
         raise ValueError("changed direct spell absorption host list")
     for index, name, ml, slot, revision, ordinal, effect, charges, daily, output in _RECEIPTS + _DIRECT_RECEIPTS + _OWNED:
         prefix = observations[name] if name in observations else prefixes[name]
-        # The Mantle receipt uses an em dash. Keep original prefix comparisons exact.
-        dash = "—" if revision == 700356 else "-"
-        label = f"{effect} {dash} {charges} Charges (Recharged/Day: {daily})"
+        label = _label(revision, effect, charges, daily)
         old = effect + " clicky"
-        expected = [] if name in OWNED_HOSTS else [dict(name=old, type="Bool", value=1)]
+        expected = [] if name in OWNED_HOSTS or name in CARRIER_FILES else [dict(name=old, type="Bool", value=1)]
         if (raw[index]["name"] != name or raw[index]["affixes"] != expected
                 or meta[name]["revid"] != revision or typed[name]["revid"] != revision
                 or prefix["item_revision"] != revision or prefix["name"] != name

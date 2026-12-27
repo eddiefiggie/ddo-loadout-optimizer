@@ -2397,6 +2397,16 @@ def test_individual_activations_preserve_separate_owners_and_base_charges():
     _assert_noxious_enlarge_sources_preserve_rank_order_and_single_ownership()
 
 
+def _before_absorption_occurrences(item, receipt):
+    from src import wiki_affix_carriers as carriers
+    name = item["name"]
+    if name not in carriers.charged_absorption.CARRIER_FILES:
+        return item
+    path = carriers.SHARD.with_name(carriers.charged_absorption.CARRIER_FILES[name])
+    observation = json.loads(path.read_bytes())["records"][name]
+    return carriers.charged_absorption.restore_carrier(item, observation, receipt)
+
+
 def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     from collections import Counter
     from unittest import TestCase
@@ -2414,6 +2424,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
         n = item["name"]
         row = rows[n]
         _, rebuilt = c.carrier_affixes(item)
+        item = _before_absorption_occurrences(item, receipts[n])
         p, t, e = row["coordinates"][0]
         for change in ({"item_revision": 0}, {"coordinates": [[p+1,t,e], *row["coordinates"][1:]]},
                        {"coordinates": [[p,t,e+1], *row["coordinates"][1:]]},
@@ -2570,9 +2581,10 @@ def test_leaden_clouds_and_worldshaper_keep_distinct_intervening_grants():
     ):
         row = rows[name]
         lines = list(row["lines"])
+        item = _before_absorption_occurrences(items[name], receipts[name])
         lines[index] = wrong
         with TestCase().assertRaises(ValueError):
-            c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))
+            c.passive_item_carrier(item, receipts[name], dict(row, lines=lines))
 
 def test_longbow_receipts_reject_changed_ranks_and_conditional_effects():
     from unittest import TestCase
@@ -2783,6 +2795,7 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
                 item, wiki_armor_effects.armor_effect_hosts()[name], meta[name]))
         row = records[name]
         receipt = receipts[name]
+        item = _before_absorption_occurrences(item, receipt)
         restored = carriers.restore_item_occurrences(item, receipt, row)
         printed, typed, residual = row["positions"][0]
         for changed in (dict(row, revision=0), dict(row, prefix=row["prefix"][1:]),
@@ -3041,10 +3054,23 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert restored[position] == grant and restored.count(grant) == 1
         restored_void_ranks += 1
     assert restored_void_ranks == 2
+    restored_absorption = 0
+    for index, revision, position in (
+        (2163, 630272, 4), (4859, 632696, 4), (3377, 650022, 2), (3378, 650017, 2),
+        (7792, 635447, 2), (5687, 700356, 1), (1577, 715859, 1), (4085, 715860, 1), (1179, 681172, 2),
+    ):
+        item = raw[index]
+        rev, restored = carriers.carrier_affixes(item)
+        assert rev == revision and not item["affixes"]
+        grant = dict(name="Spell Absorption clicky", type="Bool", value=1)
+        assert restored[position] == grant and restored.count(grant) == 1
+        restored_absorption += 1
+    assert restored_absorption == 9
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
-            + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks) == 2178 + 342
+            + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
+            + restored_absorption) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
     assert count == 1267
     for name, spell, ml, revision in (

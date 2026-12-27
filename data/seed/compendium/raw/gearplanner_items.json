@@ -11397,13 +11397,7 @@
         "affix_carrier_source": "numeric:80b7f539992d4e7d4a7307b5de5686760e5a9cad1a5999055a6bad8388edeb87"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Gauntlets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -15341,13 +15335,7 @@
         "literal_wiki_source": "fea09b8ee38855013e21bbf5514c192a64b5e10e3538915ef4683d8b125f9bb6"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dream of the Worldshaper",
         "quest_source": "wiki",
         "rare": true,
@@ -20974,13 +20962,7 @@
         "affix_carrier_source": "numeric:9080603e476958f4e7c5c30ce742921dce5f418374b4f2a772d1881c49a2f42f"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Phiarlan Mirror Cloak",
         "socket_source": "wiki",
         "structure_source": "wiki",
@@ -32675,13 +32657,7 @@
         "literal_wiki_source": "9e3bb145e62d1568dea3b677bfcfe0cbb6ec0dc5901f1f44b7f3d0bf9619136d"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jeweled Cloak (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -32690,13 +32666,7 @@
         "affix_carrier_source": "partial:lines:5d9d64fea9dcefe98f38d8a7128f40dba1feb5d294add4e280f7b43db2f0166a"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jeweled Cloak (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -39822,13 +39792,7 @@
         "affix_carrier_source": "numeric:29f1ed80d720bcdcf391ed4ac4ba02570326e26f1a007c67efdfe2570285078a"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Dream of the Worldshaper",
         "quest_source": "wiki",
         "rare": true,
@@ -47524,13 +47488,7 @@
         "affix_carrier_source": "numeric:e2abd56c40813b6e9cd48d1925d8d9fb0363eb3a92691f2cd2d54e247d23f00e"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Phiarlan Mirror Cloak",
         "socket_source": "wiki",
         "structure_source": "wiki",
@@ -55749,13 +55707,7 @@
         "affix_carrier_source": "numeric:5df6ca237fbbebf2cda327b2d67080ada536dc4776630d76f43430e1f5305cf6"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Mantle of the Worldshaper",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -76208,13 +76160,7 @@
         "armor_effect_source": "2326032b82c850ca4d62a3720a2f51286a4fc1f7332cebd4303301b5c4df4c23"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "The Two-Headed Platinum Piece",
         "pack_source": "wiki_quests",
