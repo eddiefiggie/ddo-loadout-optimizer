@@ -368,6 +368,12 @@ _METAMAGIC_HOSTS = {
     "Glacial Insignia": (631097, 27, "Trinket", "Trinket items", "Riding the Storm Out", 1, "Intensify", 2),
     "Bluescale Guides": (628648, 27, "Gloves", "Hand items", "Riding the Storm Out", 0, "Embolden", 2),
     "Legendary Night Hag's Heartstone": (691068, 31, "Trinket", "Trinket items", "Siegebreaker", 3, "Embolden", 2),
+    # #911 Extend receipts 8105447671, 8105833329 and 8106250263.
+    "Ring of the Black Abishai": (690556, 5, "Ring", "Finger items", "The Chronoscope", 3, "Extend", 1),
+    "Epic Ring of the Black Abishai": (690516, 20, "Ring", "Finger items", "Epic Crafting", 3, "Extend", 2),
+    "Legendary Ring of the Black Abishai": (690537, 30, "Ring", "Finger items", "The Chronoscope (Legendary)", 3, "Extend", 2),
+    "Epic Elder's Focus": (690949, 20, "Necklace", "Neck items", "Altar of Epic Rituals", 3, "Extend", 2),
+    "Intricate Lenses": (631572, 15, "Goggles", "Eye items", "Advance to level 15", 1, "Extend", 2),
 }
 
 
@@ -393,9 +399,18 @@ def _restore_metamagic(item, meta, proof):
     )
     # The existing literal owner checks the separate Heighten tooltip.
     neighbors = [(o["table"], o["position"], o["raw"], o["printed"]) for o in proof["occurrences"]]
-    gaze = [(DIRECT_FLAGS, 3, 1, "Improved Metamagic: Heighten")]
+    required = [(DIRECT_FLAGS, 3, 1, "Improved Metamagic: Heighten")] if name == "Attunement's Gaze" else []
+    if name == "Intricate Lenses":
+        # Intelligence is already owned directly, without an affix carrier.
+        if "affix_carrier_source" in item:
+            raise ValueError(f"{name}: unexpected second carrier")
+        required = [(DIRECT_PASSIVE, 0, 0, "Intelligence +6")]
+        direct = _rows(SHARD / (DIRECT_PASSIVE + ".json"))[name]
+        expected.update(carrier=DIRECT_PASSIVE + ":" + digest(direct),
+                        race_required="Deep Gnome", binding="Bound to Character on Acquire",
+                        acquisition="Advance to level 15 end reward", sentient_food=False)
     if (item["affixes"] or not expected["carrier"] or proof.get("metamagic") != expected
-            or neighbors != (gaze if name == "Attunement's Gaze" else [])
+            or neighbors != required
             or (proof["revision"], proof["ml"], proof["slot"], proof["type"]) != (rev, ml, slot, kind)
             or proof["url"] != "/page/" + title or meta.get("quests") != [quest]
             or typed["revid"] != rev or any(a[0] == stat for a in typed["affixes"])):
@@ -426,7 +441,9 @@ def restore(item, meta, receipt=None):
     before = -1
     if name in _METAMAGIC_HOSTS:
         out.append(_restore_metamagic(item, meta, proof))
-        before = 0
+        # Lenses raw residual 0 follows the separately validated Intelligence at 0.
+        if name != "Intricate Lenses":
+            before = 0
     elif "metamagic" in proof:
         raise ValueError(f"{name}: unsupported metamagic receipt")
     for o in proof["occurrences"]:

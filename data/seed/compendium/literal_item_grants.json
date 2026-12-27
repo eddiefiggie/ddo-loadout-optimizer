@@ -6085,12 +6085,11 @@
       ]
     },
     "Intricate Lenses": {
+      "revision": 631572,
+      "url": "/page/Item:Intricate_Lenses",
       "ml": 15,
       "slot": "Goggles",
       "type": "Eye items",
-      "revision": 631572,
-      "url": "/page/Item:Intricate_Lenses",
-      "residual": "9ca65a3d40a071d96d188124d72184686cd4daf3c3f4474490df1dc636a4d4e4",
       "occurrences": [
         {
           "table": "direct_item_passive_values",
@@ -6100,7 +6099,28 @@
           "printed": "Intelligence +6",
           "tooltip": " Intelligence +6 Intelligence +6: This item focuses the power of the wearer's mind, granting a +6 Enhancement bonus to Intelligence."
         }
-      ]
+      ],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Intricate_Lenses&oldid=631572",
+        "raw": 0,
+        "printed_index": 1,
+        "printed": "Efficient Metamagic - Extend II",
+        "typed_index": null,
+        "typed_sha256": "0ecfde5a703579324f4a81aadaea06578622b3ed83bf2ba8263fa1278f611725",
+        "carrier": "direct_item_passive_values:4dc7795e5451d787930b5c2543d5ae66a8e29579e435bc29bc0e48aef523fb35",
+        "tooltip": "Efficient Metamagic - Extend II: The additional spell point cost for using the Extend Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply.",
+        "race_required": "Deep Gnome",
+        "binding": "Bound to Character on Acquire",
+        "acquisition": "Advance to level 15 end reward",
+        "sentient_food": false
+      }
     },
     "+5 Heirloom Spelltouched Dart": {
       "ml": 20,
@@ -20544,6 +20564,106 @@
         "typed_sha256": "b9df85e81653fa48f310e1632b12b00bdf6d8c38233f0fd3b4e7882f69c2381c",
         "carrier": "partial:lines:59f559f533d49c097df8c71132b517e61167e9f1ba17b21a109717e4ae1c6ef9",
         "tooltip": "Efficient Metamagic - Embolden II: The additional spell point cost for using the Embolden Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Ring of the Black Abishai": {
+      "revision": 690556,
+      "url": "/page/Item:Ring_of_the_Black_Abishai",
+      "ml": 5,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ring_of_the_Black_Abishai&oldid=690556",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Efficient Metamagic - Extend I",
+        "typed_index": null,
+        "typed_sha256": "9e10e5090f6cbef18c0a9d332ab8285dd6ddbe5109ed0d672d4706cba14bf6f2",
+        "carrier": "partial:item:passive:ebbb682caf81ea6d0c3b02d040206ef5503524921073fa0be255872d51879e0e",
+        "tooltip": "Efficient Metamagic - Extend I: The additional spell point cost for using the Extend Metamagic feat is reduced by 1 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 1,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Epic Ring of the Black Abishai": {
+      "revision": 690516,
+      "url": "/page/Item:Epic_Ring_of_the_Black_Abishai",
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Ring_of_the_Black_Abishai&oldid=690516",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Efficient Metamagic - Extend II",
+        "typed_index": null,
+        "typed_sha256": "16b567269f8f2b3e9b8d5819a665671afca37747979abe574939049c25564fe8",
+        "carrier": "partial:item:passive:4aad431a7abfb007a121f2b4ba86cbb987cf949b1efab6117fc92c012642d730",
+        "tooltip": "Efficient Metamagic - Extend II: The additional spell point cost for using the Extend Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Legendary Ring of the Black Abishai": {
+      "revision": 690537,
+      "url": "/page/Item:Legendary_Ring_of_the_Black_Abishai",
+      "ml": 30,
+      "slot": "Ring",
+      "type": "Finger items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Ring_of_the_Black_Abishai&oldid=690537",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Efficient Metamagic - Extend II",
+        "typed_index": null,
+        "typed_sha256": "79172760ca74854ff018131671cee1a10f74dd51db6c2ee41501128541b485ab",
+        "carrier": "partial:item:passive:4306cd7afa8ea59741a9d30aee0f026f4334c681d07f12706406066ba27111cc",
+        "tooltip": "Efficient Metamagic - Extend II: The additional spell point cost for using the Extend Metamagic feat is reduced by 2 SP.",
+        "stated_bonus_type": null,
+        "discount_sp": 2,
+        "rule_revision": 741329,
+        "rule_url": "https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329",
+        "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
+        "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
+      }
+    },
+    "Epic Elder's Focus": {
+      "revision": 690949,
+      "url": "/page/Item:Epic_Elder%27s_Focus",
+      "ml": 20,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "occurrences": [],
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metamagic": {
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Epic_Elder%27s_Focus&oldid=690949",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Efficient Metamagic - Extend II",
+        "typed_index": null,
+        "typed_sha256": "7ab2f1345ad1da6822956f9c8854aed8e4fbb28dab1c938248f8a0884b381b6b",
+        "carrier": "partial:lines:2dc5cd74922c50917ad8d27a228df2832674ba2dfef358f93e77edcefd5a1838",
+        "tooltip": "Efficient Metamagic - Extend II: The additional spell point cost for using the Extend Metamagic feat is reduced by 2 SP.",
         "stated_bonus_type": null,
         "discount_sp": 2,
         "rule_revision": 741329,

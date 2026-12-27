@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12262026.8 sources five Extend discounts from individual DDO Wiki receipts. The [Ring of the Black Abishai](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8105447671) reduces the additional cost by 1 SP. The Epic ring, [Legendary ring and Epic Elder’s Focus](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8105833329), and [Intricate Lenses](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8106250263) each reduce it by 2 SP. Only the highest matching item discount applies. Catalog and scoring remain unchanged. Fixed-effect Wiki coverage reaches 26,188 of 26,528, leaving 340 fallbacks.
+
 Build 12262026.7 sources five more [Efficient Metamagic](https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329) placements from individual Wiki receipts. The [Bolt and Flame](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8102413779) and [Glacial](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8102708159) Insignias reduce the additional cost of Intensify by 2 SP. Bluescale Guides and [Legendary Night Hag’s Heartstone](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8103863369) reduce the additional cost of Embolden by 2 SP. Like item effects use the highest rank. Catalog and scoring are unchanged. Fixed-effect Wiki coverage reaches 26,183 of 26,528, leaving 345 fallbacks.
 
 Build 12262026.6 sources three [Efficient Metamagic](https://ddowiki.com/index.php?title=Efficient_Metamagic&oldid=741329) ranks from [Acidic Insignia and Elder’s Focus](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8100681046) and [Attunement’s Gaze](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8101849393). They reduce the additional cost of Intensify by 2 SP, Extend by 1 SP and Embolden by 2 SP, respectively. The Wiki states no bonus type. Heighten remains separate. Catalog and scoring are unchanged. Fixed-effect Wiki coverage reaches 26,178 of 26,528, leaving 350 fallbacks.
@@ -294,7 +296,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12262026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12262026.8 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
