@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12272026.7 shows [Legendary Shield of Reflecting](https://ddowiki.com/index.php?title=Item:Legendary_Shield_of_Reflecting&oldid=632848) with passive Absorb Petrification (5 charges, 5 restored daily). Saved clicky priorities still work. [Demogorgon's Reign](https://ddowiki.com/index.php?title=Item:Demogorgon%27s_Reign&oldid=703543) keeps its existing Curse Absorption behavior.
+
 Build 12272026.6 sources [Arcane Casting Dexterity](https://ddowiki.com/index.php?title=Arcane_Casting_Dexterity&oldid=270270) on 12 items. The catalog and [spell failure calculations](https://ddowiki.com/index.php?title=Arcane_spell_failure&oldid=723385) stay unchanged.
 
 Build 12272026.5 uses verified DDO Wiki records for nine more [passive Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434) effects. The [item catalog, charge labels and saved priorities](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911) stay unchanged.
@@ -312,7 +314,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12272026.6 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12272026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

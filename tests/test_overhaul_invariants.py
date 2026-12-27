@@ -91,6 +91,7 @@ def test_passive_shield_charge_receipts_reject_drift():
 
 # #1432 — the old priority is an alternate lookup only on these reviewed receipts.
 _CHARGED_ABSORPTION = {
+    "Legendary Shield of Reflecting": (31, "Off Hand", "Absorb Petrification", 5, 5, "passive"),
     "Dream of the Worldshaper": (11, "Cloak", "Spell Absorption", 5, 1, "passive"),
     "Legendary Dream of the Worldshaper": (35, "Cloak", "Spell Absorption", 20, 5, "passive"),
     "Crystalline Gauntlets": (29, "Gloves", "Spell Absorption", 20, 10, "passive"),
@@ -385,3 +386,41 @@ def test_affix_synonyms_gate_flags_repointed_synonym():
         assert moved in str(exc), f"message must name the re-pointed synonym, got: {exc}"
     else:
         raise AssertionError("a re-pointed synonym must raise IntegrityError")
+
+
+def test_reflecting_shields_reject_wrong_revision_ordinal_or_ownership():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import harvest_meta, wiki_armor_effects as effects
+
+    meta = harvest_meta.load()["records"]
+    raw = json.loads((effects.SHARD.parent / "raw/gearplanner_items.json").read_bytes())
+    old = dict(name="Absorb Petrification clicky", type="Bool", value=1)
+    assert raw[5038]["name"] == "Legendary Shield of Reflecting" and raw[5038]["affixes"] == []
+    hosts = []
+    for name, ml, rev, guard in (
+        ("Shield of Reflecting", 10, 634637, "Stone Prison Guard"),
+        ("Legendary Shield of Reflecting", 31, 632848, "Legendary Stone Guard"),
+    ):
+        assert meta[name]["revid"] == rev
+        hosts.append(dict(name=name, ml=ml, slot="Off Hand", type="Large shields",
+                          url="/page/Item:" + name.replace(" ", "_"),
+                          affixes=[dict(name=k) for k in ("Armor Class", "Enhancement Bonus (Armor)",
+                                                         "Parrying", "Physical Sheltering")]
+                          + [old.copy(), dict(name=guard)]))
+    pristine = deepcopy(hosts)
+    effects.correct_reflecting_absorption(hosts, meta)
+    for host in hosts:
+        assert host["affixes"][4] == dict(old, name="Absorb Petrification")
+    for host in pristine:
+        name = host["name"]
+        with TestCase().assertRaises(ValueError):
+            effects.correct_reflecting_absorption(deepcopy(pristine), {**meta, name: dict(meta[name], revid=0)})
+        affixes = host["affixes"]
+        for change in (dict(ml=0), dict(slot="Ring"), dict(type="Small shields"), dict(url="other"),
+                       dict(affixes=affixes + [old]), dict(affixes=affixes[:3] + affixes[4:5] + affixes[3:4] + affixes[5:]),
+                       dict(affixes=[*affixes[:4], dict(old, type="Enhancement"), affixes[5]]),
+                       dict(affixes=[*affixes[:4], dict(old, value=5), affixes[5]])):
+            changed = [dict(r, **change) if r["name"] == name else r for r in pristine]
+            with TestCase().assertRaises(ValueError):
+                effects.correct_reflecting_absorption(deepcopy(changed), meta)

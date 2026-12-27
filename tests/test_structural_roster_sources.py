@@ -2844,7 +2844,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     raw = [resolve_raw(item) for item in json.loads(Path(planner_items.RAW_PATH).read_text())]
     owners = {r["name"]: r for r in raw if "armor_effect_source" in r}
     records = effects.armor_effect_hosts()
-    assert len(records) == 752 and owners.keys() == records.keys()
+    assert len(records) == 753 and owners.keys() == records.keys()
     meta = HM.load()["records"]
     count = 0
     for name, row in records.items():
@@ -3066,6 +3066,12 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert restored[position] == grant and restored.count(grant) == 1
         restored_absorption += 1
     assert restored_absorption == 9
+    reign = raw[1356]
+    rev, restored = carriers.carrier_affixes(reign)
+    assert reign["name"] == "Demogorgon's Reign" and rev == 703543 and not reign["affixes"]
+    curse = dict(name="Curse Absorption clicky", type="Bool", value=1)
+    assert restored[1] == curse and restored.count(curse) == 1
+    restored_absorption += 1
     # Five Nether Grasps tails are already in resolve_raw above. ML16 enters
     # through the armor receipt. Only the six other carriers remain to count.
     restored_acd = 0
@@ -3084,7 +3090,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
             + restored_absorption + restored_acd) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
-    assert count == 1267 + 1  # ML16 Nether Grasps
+    assert count == 1269  # Includes ML16 Nether Grasps and Legendary Shield of Reflecting
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -12090,6 +12096,7 @@ def test_direct_shield_absorption_and_legendary_cloak_and_bead_receipts():
         (380, "Battered Phiarlan Shield (angular)", 677539, "Absorb Enchantment Spells"),
         (381, "Battered Phiarlan Shield (round)", 677528, "Absorb Enchantment Spells"),
         (6923, "Shield of Reflecting", 634637, "Absorb Petrification"),
+        (5038, "Legendary Shield of Reflecting", 632848, "Absorb Petrification"),
     ):
         item, row = raw[index], records[name]
         assert item["name"] == name and item["affixes"] == []
@@ -12102,7 +12109,24 @@ def test_direct_shield_absorption_and_legendary_cloak_and_bead_receipts():
         assert restored["affixes"][-1] == dict(name=label + " clicky", type="Bool", value=1)
         for key, value in (("activation", "clicky"), ("charges", 6), ("recharge_per_day", 4), ("position", 2)):
             rejects(item, row, absorb_receipt=dict(receipt, **{key: value}))
-        rejects(item, row, url="/page/Item:Legendary_Shield_of_Reflecting")
+        if index == 5038:
+            assert restored["affixes"] == [
+                dict(name="Enhancement Bonus (Armor)", type="Enhancement", value="+15"),
+                dict(name="Parrying", type="Insight", value="6"),
+                dict(name="Physical Sheltering", type="Insight", value="17"),
+                dict(name="Absorb Petrification clicky", type="Bool", value=1),
+            ]
+            rejects(item, row, url="/page/Item:Shield_of_Reflecting")
+            rejects(item, row, revision=634637)
+            rejects(item, row, rule_revision_url="wrong rule")
+            rejects(item, row, positions=[[3, 1]])
+            rejects(dict(item, affix_carrier_source=raw[6923]["affix_carrier_source"]), row)
+            for key in ("printed", "tooltip", "scope"):
+                rejects(item, row, absorb_receipt=dict(receipt, **{key: receipt[key] + " "}))
+            with TestCase().assertRaises(ValueError):
+                list(HM.resolve_structure([dict(item, armor_effect_source="altered")]))
+        else:
+            rejects(item, row, url="/page/Item:Legendary_Shield_of_Reflecting")
         rejects(item, row, source_revision_url="wrong revision")
         rejects(item, row, positions=[])
         rejects(dict(item, affixes=restored["affixes"][-1:]), row)
