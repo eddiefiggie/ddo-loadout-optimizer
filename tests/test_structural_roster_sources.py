@@ -3028,10 +3028,23 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert restored[position] == grant and restored.count(grant) == 1
         sixth_count += 1
     assert sixth_count == 3
+    # #1435 counts each original rank once. Poison Lore is a derived component.
+    restored_void_ranks = 0
+    for index, name, revision, position, rank in (
+        (6150, "Pale Rod", 633869, 3, "6"),
+        (7121, "Skull Fetish Mask", 718598, 1, "3"),
+    ):
+        item = raw[index]
+        rev, restored = carriers.carrier_affixes(item)
+        assert item["name"] == name and rev == revision and not item["affixes"]
+        grant = dict(name="Negative Lore", type="Equipment", value=rank)
+        assert restored[position] == grant and restored.count(grant) == 1
+        restored_void_ranks += 1
+    assert restored_void_ranks == 2
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
-            + independent_third_count + fourth_count + fifth_count + sixth_count) == 2178 + 342
+            + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
     assert count == 1267
     for name, spell, ml, revision in (
