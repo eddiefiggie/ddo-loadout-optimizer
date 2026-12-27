@@ -121,6 +121,9 @@ const _solverPoolStatNames = (typeof poolStatNames !== "undefined")
   // eslint-disable-next-line global-require
   : require("./model.js").poolStatNames;
 
+const _presencePriorityName = typeof presencePriorityName === "function"
+  ? presencePriorityName : require("./model.js").presencePriorityName;
+
 const _equivType = (typeof equivType !== "undefined")
   ? equivType
   // eslint-disable-next-line global-require
@@ -468,8 +471,9 @@ function buildProgram(model) {
     // it never affects which contribution wins.
     const best = new Map();
     for (const a of xv.variant.affixes || []) {
-      const k = `${a.name}||${_equivType(a.type)}`;
-      if (targetSet.has(a.name) && a.value > 0 && (!best.has(k) || best.get(k).value < a.value)) {
+      const stat = _presencePriorityName(a, targetSet);
+      const k = `${stat}||${_equivType(a.type)}`;
+      if (targetSet.has(stat) && a.value > 0 && (!best.has(k) || best.get(k).value < a.value)) {
         best.set(k, { value: a.value, via: a.via || null, affix: a });
       }
     }

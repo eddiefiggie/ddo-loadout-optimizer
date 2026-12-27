@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12272026.1 fixes [absorption priorities](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1432). Both Dream of the Worldshaper cloaks and Crystalline Gauntlets now count toward [Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434). Demogorgon's Reign counts toward [Curse Absorption](https://ddowiki.com/index.php?title=Curse_Absorption&oldid=601294). Each priority counts presence once. Charges and daily recharge appear on each item. A saved clicky priority still finds these items when the corresponding neutral priority is absent.
+
 Build 12262026.10 lists the Fashion Madness end chest as historical for [Mythic Arcane Armor](https://ddowiki.com/index.php?title=Item:Mythic_Arcane_Armor&oldid=745188). The wiki says this version no longer drops. Owners can still import, pin and equip it. Arcane Armor and Epic Arcane Armor keep their existing farming routes.
 
 Build 12262026.9 fixes [double counting of arcane spell failure reductions](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1427). [Arcane Casting Dexterity](https://ddowiki.com/index.php?title=Arcane_Casting_Dexterity&oldid=270270) and a Sapphire of Spell Agility share a [single global item maximum](https://ddowiki.com/index.php?title=Arcane_spell_failure&oldid=723385#Item_enchantments). For example, Nether Grasps at level 24 and a 5% Sapphire reduce the total failure chance by 10 percentage points together. Twilight still applies only to its host. No item records or source coverage changed.
@@ -300,7 +302,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12262026.10 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12272026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

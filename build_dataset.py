@@ -2935,6 +2935,10 @@ def build() -> dict:
     with open(os.path.join(COMPENDIUM_DIR, "minor_artifact_capacity.csv"), newline="", encoding="utf-8") as fh:
         check_list_members(out["items"], artifact_records, csv.DictReader(fh))
 
+    # #1432 changes only the exported effect. The four raw fallbacks stay in the census.
+    from src.charged_absorption import correct_exports
+    correct_exports(out["items"], GEARPLANNER_ITEMS_PATH, artifact_records, _wiki_affixes["records"])
+
     # build_id hashes the full assembled dataset (everything except metadata) so
     # drift in sets, augments, or crafting inputs — not just base variants —
     # marks a saved snapshot stale.
@@ -2971,6 +2975,9 @@ def _native_affix(a: dict) -> dict:
         out[spell_focus_mod.PROVENANCE_KEY] = a[spell_focus_mod.PROVENANCE_KEY]
     if "origin_stat" in a:
         out["origin_stat"] = a["origin_stat"]
+    if a.get("legacy_clicky"):
+        for key in ("charges", "recharge_per_day", "activation", "legacy_clicky"):
+            out[key] = a[key]
     return out
 
 

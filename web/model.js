@@ -554,7 +554,7 @@ function variantBuckets(variant, targetSet, mlCap) {
     const key = `${stat}||${equivType(type)}`;
     if (!b.has(key) || b.get(key) < val) b.set(key, val);
   };
-  for (const a of variant.affixes || []) put(a.name, a.type, a.value);
+  for (const a of variant.affixes || []) put(presencePriorityName(a, targetSet), a.type, a.value);
   for (const s of variant.scaling || []) put(s.stat, s.bonus_type, scaledValue(s, mlCap));
   return b;
 }
@@ -1202,6 +1202,15 @@ function _overridesMod() {
   }
   return null;
 }
+// #1432 — old saved queries can still reach a reviewed host through its former
+// key. One affix supplies one bucket. The neutral key wins if both are ranked.
+// Leave every other clicky and the displayed name on the chosen item intact.
+function presencePriorityName(a, targets) {
+  if (!a.legacy_clicky || targets.has(a.name)) return a.name;
+  const old = a.name + " clicky";
+  return targets.has(old) ? old : a.name;
+}
+
 function _affixStat(a) {
   const O = _overridesMod();
   if (O && O.readStat) return O.readStat(a);
@@ -1235,7 +1244,7 @@ function _affixesOf(rec) {
 function _typesSupplying(rec, stat) {
   const out = [];
   for (const a of _affixesOf(rec)) {
-    if (_affixStat(a) !== stat) continue;
+    if (_affixStat(a) !== stat && !(a?.legacy_clicky && a.name + " clicky" === stat)) continue;
     const t = _affixType(a);
     if (t && !out.includes(t)) out.push(t);
   }
@@ -2915,6 +2924,7 @@ function _collectStatNames(into, affixes) {
   for (const a of affixes || []) {
     const n = a && (a.name != null ? a.name : a.stat);
     if (n) into.add(n);
+    if (n && a.legacy_clicky) into.add(n + " clicky");
   }
 }
 
@@ -2961,7 +2971,7 @@ if (typeof module !== "undefined" && module.exports) {
     slotReachabilityFor, slotReachabilityReport, filterEligiblePool,
     classifySetPins, setAugmentGateReasons, lowestSetTier, intrinsicPieceSlots, acquisitionConflict, pinConflict, pinnedVariantIds, pinnedAugmentIds, dominanceFilter, dominates,
     offHandItemsExcluded, twfDeclaredButInert, allowedOffHandWeaponTypes, pinSlotConflict,
-    variantBuckets, variantSets, setItemIdentity, requiredSetItems, setRequirementsMet, scaledValue, ncTier, NC_HEROIC_ML, NC_LEGENDARY_ML,
+    presencePriorityName, variantBuckets, variantSets, setItemIdentity, requiredSetItems, setRequirementsMet, scaledValue, ncTier, NC_HEROIC_ML, NC_LEGENDARY_ML,
     NICHE_CRAFTING_POOLS, nicheCraftingClause,
     lamordiaTier, lamordiaSlotKeys, lamordiaWeaponVariant,
     dinoWeaponVariant, dinoSlotKeys,

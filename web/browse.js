@@ -299,8 +299,7 @@ function affixEntries(v) {
     const turningLabel = _browseProjection.turningGrantLabel(v, a);
     if (_browseIsPresenceType(bt)) {
       // U4: presence, not a magnitude.
-      const detail = a.charges != null && a.recharge_per_day != null
-        ? ` (passive, ${a.charges} charges, recharges ${a.recharge_per_day} per day)` : "";
+      const detail = _browseProjection.chargeDetail(a);
       const note = _browseCarrierNote(a);
       return { text: `✓ ${turningLabel || name}${detail}${note ? " · " + note : ""}`, presenceName: name, markName: name };
     }

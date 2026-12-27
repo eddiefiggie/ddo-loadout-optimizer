@@ -89,6 +89,30 @@ def test_passive_shield_charge_receipts_reject_drift():
                 _verified_passive_charge_affix(dict(host, affixes=effects))
 
 
+# #1432 — the old priority is an alternate lookup only on these four receipts.
+_CHARGED_ABSORPTION = {
+    "Dream of the Worldshaper": (11, "Cloak", "Spell Absorption", 5, 1, "passive"),
+    "Legendary Dream of the Worldshaper": (35, "Cloak", "Spell Absorption", 20, 5, "passive"),
+    "Crystalline Gauntlets": (29, "Gloves", "Spell Absorption", 20, 10, "passive"),
+    "Demogorgon's Reign": (35, "Trinket", "Curse Absorption", 10, 10, "unspecified"),
+}
+
+
+def _verified_absorption_affix(item):
+    name = item["variant_id"]
+    if name not in _CHARGED_ABSORPTION:
+        return None
+    level, slot, effect, charges, daily, mode = _CHARGED_ABSORPTION[name]
+    assert item["source_item"] == name and item["slot"] == slot
+    assert item["ml"] == item["minimum_level"] == level
+    affix, = [a for a in item["affixes"] if a["name"] in (effect, effect + " clicky")]
+    assert affix == dict(name=effect, type="Bool", value="1", eligible=True, charges=charges,
+                         recharge_per_day=daily, activation=mode, legacy_clicky=True)
+    assert affix["legacy_clicky"] is True and affix["eligible"] is True
+    assert type(affix["charges"]) is int and type(affix["recharge_per_day"]) is int
+    return affix
+
+
 def test_no_legacy_affix_keys_at_rest():
     """Every item affix carries only native keys; no stat/bonus_type/unit."""
     data = _load()
@@ -161,15 +185,19 @@ def test_no_legacy_affix_keys_at_rest():
                  "Potent 49 Sceptre", "Allegiance (historic)",
                  "Legendary Dart of the Oozing Hunger of the Oozing Hunger"):
         assert name not in by_name, name
+    assert _CHARGED_ABSORPTION.keys() <= by_name
     offenders = []
     extra = set()
     for it in items:
         passive_charge_affix = _verified_passive_charge_affix(it)
+        absorption = _verified_absorption_affix(it)
         for a in it.get("affixes") or []:
             keys = set(a.keys())
             if keys & _LEGACY_AFFIX_KEYS:
                 offenders.append((it.get("source_item"), sorted(keys)))
             allowed = _ALLOWED_AFFIX_KEYS
+            if a is absorption:
+                allowed = allowed | {"charges", "recharge_per_day", "activation", "legacy_clicky"}
             if a is passive_charge_affix:
                 allowed = allowed | {"charges", "recharge_per_day"}
             if (a.get("name") == "Absorb Enchantment Spells" and it["variant_id"] in {
