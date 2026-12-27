@@ -427,6 +427,8 @@ def restore(item, meta, receipt=None):
     proof = _rows(RECEIPTS).get(name) if receipt is None else receipt
     if not proof or item.get("literal_wiki_source") != digest(proof):
         raise ValueError(f"{name}: missing or changed literal Wiki receipt")
+    from src.wiki_affix_carriers import restore_acd
+    item = restore_acd(item, "literal")
     if name in charged_absorption.OWNED_HOSTS:
         item = charged_absorption.restore_presence(
             item, proof, _rows(SHARD / "charged_absorption_receipts.json")[name],

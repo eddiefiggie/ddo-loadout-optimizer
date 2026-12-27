@@ -1612,13 +1612,7 @@
         "affix_carrier_source": "numeric:d463cae20bc6d4998a12dec078a5881c85ab378b6bdb6fa40c5b86aac3cf67ba"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Arcane Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -16617,13 +16611,7 @@
         "literal_wiki_source": "1145de7a6dd50259946462a092d9647c29ddfc325c8e407fcedd22b591a6516e"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Echo of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -17679,13 +17667,7 @@
         "affix_carrier_source": "numeric:046bcc65c8e77066cfd8e67780c841eb919c16ff6bca662ca7410b1e83533997"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Arcane Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -19746,13 +19728,7 @@
         "armor_effect_source": "9b537cc5bc99428561d00eb53eba2b8dd073858d5378e736fe505b748f009634"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Fanged Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -40640,13 +40616,7 @@
         "literal_wiki_source": "9eb48e54645af8d9d3d5284c2a9afb79c1792ad2abcabcad2270d1dc945db4fc"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Echo of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -58363,13 +58333,7 @@
         "affix_carrier_source": "numeric:4c3d41fab86b9053c0042041febf92704cbde9276db6d4e5dc4272ee11200011"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Nether Grasps (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -58379,13 +58343,7 @@
         "armor_effect_source": "f5bf54efa5043a1c5d07ba7a3d94d7d554fdf0740b380ba0f9207a0f578ead86"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Nether Grasps (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -58395,13 +58353,7 @@
         "literal_wiki_source": "edef3e9c01f0ac0f0484a4c8a055fb05048ba7b3a5633fc6ef914e782bce7dd9"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Nether Grasps (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -58411,13 +58363,7 @@
         "literal_wiki_source": "c173b41c7c5750d13dfed4347010173ab31fc852a669970518657b30bec75b4e"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Nether Grasps (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -58427,13 +58373,7 @@
         "literal_wiki_source": "367ccc63a8a64794aac03358584d2132dbc8e15fabbe24cf2c5226682e8c6462"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Nether Grasps (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -58443,13 +58383,7 @@
         "literal_wiki_source": "2e5330f124f04f822fb86fc2612420ea2093c1a2b634f9d4432675a53b32c009"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Nether Grasps (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -66682,13 +66616,7 @@
         "affix_carrier_source": "numeric:05a4357aae5a7897586ebbff3c75c85f0ab9c6f1de3d110882ce15141b7884ba"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Seven Fingered Gloves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
