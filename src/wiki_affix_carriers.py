@@ -4114,7 +4114,64 @@ def _roman_void_tail(item, receipt):
     return [{"name": "Negative Lore", "type": "Equipment", "value": rank}]
 
 
+# Direct Wiki observations on #911 (2026-12-27 UTC), rule receipt 8107689976:
+# https://ddowiki.com/index.php?title=Arcane_Casting_Dexterity&oldid=270270
+# https://ddowiki.com/index.php?title=Arcane_spell_failure&oldid=723385
+# Reduces total arcane spell failure, highest global item reduction only.
+# "Untyped" is solely the existing #1429 catalog key. No formal type stated.
+_ACD = "Arcane Casting Dexterity"
+_ACD_RANKS = {"Lesser " + _ACD: "5", _ACD: "10", "Greater " + _ACD: "15"}
+# Host: revision, ML, slot, printed ordinal, exact rank, first signed owner.
+_ACD_HOSTS = {
+    # 8107394754, 8107971788, 8108534251. Restore before independent Diversion.
+    "Nether Grasps (level 16)": (649299, 16, "Gloves", 1, "Lesser " + _ACD, "armor"),
+    "Nether Grasps (level 17)": (649309, 17, "Gloves", 1, "Lesser " + _ACD, "literal"),
+    "Nether Grasps (level 18)": (649290, 18, "Gloves", 1, "Lesser " + _ACD, "literal"),
+    "Nether Grasps (level 23)": (649253, 23, "Gloves", 1, "Lesser " + _ACD, "literal"),
+    "Nether Grasps (level 24)": (649313, 24, "Gloves", 1, _ACD, "literal"),
+    "Nether Grasps (level 25)": (649311, 25, "Gloves", 1, _ACD, "literal"),
+    # 8111054679, 8111732956
+    "Echo of the Artblade": (678601, 13, "Weapon", 4, "Greater " + _ACD, "passive"),
+    "Legendary Echo of the Artblade": (678635, 33, "Weapon", 4, "Greater " + _ACD, "passive"),
+    "Epic Fanged Gloves": (684801, 27, "Gloves", 0, _ACD, "passive"),
+    # 8110475961, 8110769685, 8112041631
+    "Arcane Armor": (708260, 18, "Armor", 4, _ACD, "numeric"),
+    "Epic Arcane Armor": (665901, 26, "Armor", 4, _ACD, "numeric"),
+    "Seven Fingered Gloves": (634554, 9, "Gloves", 3, _ACD, "numeric"),
+}
+
+
+def _acd_tail(item, row, typed):
+    name = item["name"]
+    revision, ml, slot, pos, label, owner = _ACD_HOSTS[name]
+    url = "/page/Item:" + name.replace(" ", "_")
+    lines = row["lines"]
+    if (item["affixes"] != [] or row["item_revision"] != revision or typed["revid"] != revision
+            or row["name"] != name or row["ml"] != ml or row["slot"] != slot or row["url"] != url
+            or any(item.get(k, v) != v for k, v in (("ml", ml), ("slot", slot), ("url", url)))
+            or lines[pos:pos+1] != [label] or sum(line in _ACD_RANKS for line in lines) != 1
+            or (owner in ("armor", "literal") and row.get("effect_revision") != 270270)
+            or typed.get("unread") or any(a[0] in _ACD_RANKS for a in typed["affixes"])):
+        raise ValueError(f"{name}: changed casting dexterity receipt or duplicate ownership")
+    return [dict(name=_ACD, type="Untyped", value=_ACD_RANKS[lines[pos]])]
+
+
+def restore_acd(item, stage):
+    name = item["name"]
+    if name not in _ACD_HOSTS:
+        return item
+    owner = _ACD_HOSTS[name][-1]
+    if stage != ("carrier" if owner in ("passive", "numeric") else owner):
+        return item
+    path = SHARD.with_name("ordered_numeric_category_rows.json" if owner == "numeric"
+                           else "passive_item_prefix_rows.json")
+    row = _records(path, path.stat().st_mtime_ns)[name]
+    typed = _records(SHARD, SHARD.stat().st_mtime_ns)[name]
+    return dict(item, affixes=_acd_tail(item, row, typed))
+
+
 def carrier_affixes(item):
+    item = restore_acd(item, "carrier")
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
     values = receipt.get("affixes")

@@ -3,7 +3,7 @@ import hashlib
 import json
 from functools import lru_cache
 
-from src.wiki_affix_carriers import SHARD, _records
+from src.wiki_affix_carriers import SHARD, _records, restore_acd
 
 
 @lru_cache(maxsize=1)
@@ -1545,6 +1545,7 @@ _NOXIOUS_ENLARGE = {
 
 
 def restore(item, row, metadata):
+    item = restore_acd(item, "armor")
     tail = list(item["affixes"])
     identity_revision = metadata.get("revid")
     effect_revision = identity_revision

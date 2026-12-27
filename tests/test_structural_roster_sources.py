@@ -2424,7 +2424,7 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
         n = item["name"]
         row = rows[n]
         _, rebuilt = c.carrier_affixes(item)
-        item = _before_absorption_occurrences(item, receipts[n])
+        item = c.restore_acd(_before_absorption_occurrences(item, receipts[n]), "carrier")
         p, t, e = row["coordinates"][0]
         for change in ({"item_revision": 0}, {"coordinates": [[p+1,t,e], *row["coordinates"][1:]]},
                        {"coordinates": [[p,t,e+1], *row["coordinates"][1:]]},
@@ -3066,13 +3066,25 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert restored[position] == grant and restored.count(grant) == 1
         restored_absorption += 1
     assert restored_absorption == 9
+    # Five Nether Grasps tails are already in resolve_raw above. ML16 enters
+    # through the armor receipt. Only the six other carriers remain to count.
+    restored_acd = 0
+    for index, position, value in ((1705, 3, "15"), (4168, 3, "15"), (2035, 0, "10"),
+                                   (171, 4, "10"), (1815, 4, "10"), (6825, 3, "10")):
+        item = raw[index]
+        assert item["affixes"] == []
+        _, restored = carriers.carrier_affixes(item)
+        grant = dict(name="Arcane Casting Dexterity", type="Untyped", value=value)
+        assert restored[position] == grant and restored.count(grant) == 1
+        restored_acd += 1
+    assert restored_acd == 6
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
-            + restored_absorption) == 2178 + 342
+            + restored_absorption + restored_acd) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
-    assert count == 1267
+    assert count == 1267 + 1  # ML16 Nether Grasps
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -6473,7 +6485,11 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
         restored = source.restore(item, metadata[name])
         assert "literal_wiki_source" not in restored
         indices = {o["raw"] for o in records[name]["occurrences"]}
-        assert [a for i, a in enumerate(restored["affixes"]) if i not in indices] == item["affixes"]
+        tail = item["affixes"]
+        if name in {f"Nether Grasps (level {level})" for level in (17, 18, 23, 24, 25)}:
+            assert tail == []
+            tail = [dict(name="Arcane Casting Dexterity", type="Untyped", value="5" if proof["ml"] < 24 else "10")]
+        assert [a for i, a in enumerate(restored["affixes"]) if i not in indices] == tail
         for o in classic.get(name, []):
             grant = restored["affixes"][o["raw"]]
             assert grant == source.literal_grant(o["printed"], o["kind"])
