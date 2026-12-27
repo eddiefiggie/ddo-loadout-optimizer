@@ -1,0 +1,89 @@
+{
+  "rule": "https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434",
+  "scope": "Direct rendered item observations, 2026-12-27 UTC. The hover on each item confirms absorption of harmful spells targeting the wearer. The rule establishes passive presence. No modeling of consumption, stacking or the named last-equipped interaction. Nulls mark untranscribed positions.",
+  "records": {
+    "Epic Phiarlan Mirror Cloak": {
+      "name": "Epic Phiarlan Mirror Cloak",
+      "url": "/page/Item:Epic_Phiarlan_Mirror_Cloak",
+      "ml": 20,
+      "slot": "Cloak",
+      "item_revision": 630272,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "Spell Absorption - 5 Charges (Recharged/Day: 1)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8116592657"
+    },
+    "Legendary Phiarlan Mirror Cloak": {
+      "name": "Legendary Phiarlan Mirror Cloak",
+      "url": "/page/Item:Legendary_Phiarlan_Mirror_Cloak",
+      "ml": 30,
+      "slot": "Cloak",
+      "item_revision": 632696,
+      "lines": [
+        null,
+        null,
+        null,
+        null,
+        "Spell Absorption - 20 Charges (Recharged/Day: 5)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8116592657"
+    },
+    "Jeweled Cloak (level 13)": {
+      "name": "Jeweled Cloak (level 13)",
+      "url": "/page/Item:Jeweled_Cloak_(level_13)",
+      "ml": 13,
+      "slot": "Cloak",
+      "item_revision": 650022,
+      "lines": [
+        null,
+        null,
+        "Spell Absorption - 5 Charges (Recharged/Day: 5)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8117125400"
+    },
+    "Jeweled Cloak (level 14)": {
+      "name": "Jeweled Cloak (level 14)",
+      "url": "/page/Item:Jeweled_Cloak_(level_14)",
+      "ml": 14,
+      "slot": "Cloak",
+      "item_revision": 650017,
+      "lines": [
+        null,
+        null,
+        "Spell Absorption - 8 Charges (Recharged/Day: 8)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8117125400"
+    },
+    "The Two-Headed Platinum Piece": {
+      "name": "The Two-Headed Platinum Piece",
+      "url": "/page/Item:The_Two-Headed_Platinum_Piece",
+      "ml": 29,
+      "slot": "Trinket",
+      "item_revision": 635447,
+      "lines": [
+        null,
+        null,
+        null,
+        "Spell Absorption - 50 Charges (Recharged/Day: 10)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8117452917"
+    },
+    "Mantle of the Worldshaper": {
+      "name": "Mantle of the Worldshaper",
+      "url": "/page/Item:Mantle_of_the_Worldshaper",
+      "ml": 5,
+      "slot": "Cloak",
+      "item_revision": 700356,
+      "lines": [
+        null,
+        null,
+        "Spell Absorption — 5 Charges (Recharged/Day: 1)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8117773261"
+    }
+  }
+}

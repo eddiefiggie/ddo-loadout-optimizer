@@ -16,11 +16,19 @@ const cases = [
   ["Legendary Dream of the Worldshaper", spell, 20, 5],
   ["Crystalline Gauntlets", spell, 20, 10],
   ["Demogorgon's Reign", curse, 10, 10],
+  ["Epic Phiarlan Mirror Cloak", spell, 5, 1],
+  ["Legendary Phiarlan Mirror Cloak", spell, 20, 5],
+  ["Jeweled Cloak (level 13)", spell, 5, 5],
+  ["Jeweled Cloak (level 14)", spell, 8, 8],
+  ["The Two-Headed Platinum Piece", spell, 50, 10],
+  ["Mantle of the Worldshaper", spell, 5, 1],
 ];
 
 function pinned(hosts, targets) {
   return {mlCap: 36, race: "Human", includeArtifact: true, targets,
-    slotConstraints: Object.fromEntries(hosts.map(v => [v.slot, {type: "pin", variant_id: v.variant_id}]))};
+    slotConstraints: Object.fromEntries(hosts.map(v => [
+      v.slot === "Weapon" ? "Main Hand" : v.slot, {type: "pin", variant_id: v.variant_id},
+    ]))};
 }
 
 async function solve(hosts, query) {
@@ -86,12 +94,25 @@ test("#1432 separate spell and curse presence, no addition and no global clicky 
   assert.deepStrictEqual([pair.effective[spell], pair.effective[curse]], [1, 1]);
   for (const [name, stat, value] of [
     ["Jeweled Cloak (level 12)", spell, 1], ["Palisade, the Ward of Karliath", curse, 1],
-    ["Mantle of the Worldshaper", spell, 0], ["Reflection of the Artblade", curse, 0],
+    ["Pale Lavender Ioun Stone (unsuppressed)", spell, 0], ["Reflection of the Artblade", curse, 0],
   ]) {
     const v = item(name), legacy = stat + " clicky";
+    if (!value) {
+      assert.ok(affixText(v).includes("✓ " + legacy));
+      assert.strictEqual((await solve([v], pinned([v], [stat]))).effective[stat], 0);
+    }
     const r = await solve([v], pinned([v], [stat, legacy]));
     assert.deepStrictEqual([r.effective[stat], r.effective[legacy]], [value, 1 - value]);
-    assert.strictEqual((await solve([v], pinned([v], [legacy]))).effective[legacy], 1 - value);
+    const query = pinned([v], [legacy]);
+    const previous = await solve([v], query);
+    assert.strictEqual(previous.effective[legacy], 1 - value);
+    if (!value) {
+      const saved = Store.serializeCharacter(name, {priorities: [legacy]}, {query, result: previous});
+      const row = X.toPortableJSON(saved).resolved.loadout.find(i => i.item === name);
+      const held = row.affixes.find(a => a.name === legacy);
+      assert.ok(held && !("charges" in held) && !("activation" in held));
+      assert.ok(!row.affixes.some(a => a.name === stat));
+    }
   }
 });
 
@@ -108,4 +129,18 @@ test("#1432 unpinned choices keep unrelated activations and reviewed hosts separ
     assert.deepStrictEqual([result.effective[first], result.effective[second]], [1, 0]);
   }
   assert.ok(affixText(hosts[0]).includes("✓ " + other));
+});
+
+test("Spell Absorption credits one presence across the cloak and artifact", async () => {
+  const {dataset} = await env;
+  const hosts = ["Mantle of the Worldshaper", "The Two-Headed Platinum Piece"].map(
+    name => dataset.items.find(v => v.variant_id === name));
+  const query = pinned(hosts, [spell]);
+  const result = await solve(hosts, query);
+  assert.strictEqual(result.effective[spell], 1);
+  assert.strictEqual(R.attributionByTarget(result)[spell].length, 1);
+  const text = X.toCsv(Store.serializeCharacter("Combined", {priorities: [spell]}, {query, result}));
+  assert.ok(text.includes("5 charges, recharges 1 per day"));
+  assert.ok(text.includes("50 charges, recharges 10 per day"));
+  assert.ok(!text.includes("55 charges"));
 });

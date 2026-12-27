@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12272026.2 extends [Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434) priority credit to the Epic and Legendary Phiarlan Mirror Cloaks, level 13 and 14 Jeweled Cloaks, The Two-Headed Platinum Piece and Mantle of the Worldshaper. Each item shows its own charges and daily recharge. The priority counts presence once, and saved clicky priorities still work.
+
 Build 12272026.1 fixes [absorption priorities](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1432). Both Dream of the Worldshaper cloaks and Crystalline Gauntlets now count toward [Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434). Demogorgon's Reign counts toward [Curse Absorption](https://ddowiki.com/index.php?title=Curse_Absorption&oldid=601294). Each priority counts presence once. Charges and daily recharge appear on each item. A saved clicky priority still finds these items when the corresponding neutral priority is absent.
 
 Build 12262026.10 lists the Fashion Madness end chest as historical for [Mythic Arcane Armor](https://ddowiki.com/index.php?title=Item:Mythic_Arcane_Armor&oldid=745188). The wiki says this version no longer drops. Owners can still import, pin and equip it. Arcane Armor and Epic Arcane Armor keep their existing farming routes.
@@ -302,7 +304,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12272026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12272026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
