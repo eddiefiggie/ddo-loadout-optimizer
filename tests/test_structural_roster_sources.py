@@ -2143,6 +2143,71 @@ def test_five_rank_ii_receipts_keep_printed_and_structural_coordinates_separate(
             source.restore(dict(item, affixes=[grant]), meta[name])
 
 
+def test_extend_receipts_bind_exact_host_order_type_and_existing_rank():
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]
+    stat = "Efficient Metamagic - Extend"
+    for index, name, rev, ml, pos, rank in (
+        (6553, "Ring of the Black Abishai", 690556, 5, 3, 1),
+        (2198, "Epic Ring of the Black Abishai", 690516, 20, 3, 2),
+        (4938, "Legendary Ring of the Black Abishai", 690537, 30, 3, 2),
+        (1974, "Epic Elder's Focus", 690949, 20, 3, 2),
+        (3333, "Intricate Lenses", 631572, 15, 1, 2),
+    ):
+        item = raw[index]
+        assert item["name"] == name and item["affixes"] == []
+        proof = source._rows(source.RECEIPTS)[name]
+        field = proof["metamagic"]
+        assert (proof["revision"], proof["ml"]) == (rev, ml)
+        assert (field["raw"], field["printed_index"], field["typed_index"]) == (0, pos, None)
+        label = stat + (" I" if rank == 1 else " II")
+        assert field["printed"] == label
+        assert field["tooltip"] == (f"{label}: The additional spell point cost for using the "
+                                    f"Extend Metamagic feat is reduced by {rank} SP.")
+        assert field["discount_sp"] == rank and field["stated_bonus_type"] is None
+        assert field["rule_revision"] == 741329
+        table = {3333: source.DIRECT_PASSIVE, 1974: "ordered_numeric_category_rows"}.get(
+            index, "passive_item_prefix_rows")
+        prefix = source._rows(source.SHARD / (table + ".json"))[name]
+        assert prefix.get("item_revision", prefix.get("revision")) == rev
+        assert len(prefix["lines"]) == pos
+        typed = source._rows(source.SHARD / "wiki_item_affixes.json")[name]
+        assert typed["revid"] == rev and field["typed_sha256"] == source.digest(typed)
+        assert all(a[0] != stat for a in typed["affixes"])
+        grant = dict(name=stat, type="Enhancement", value=str(rank))
+        expected = [grant]
+        if index == 3333:
+            expected.insert(0, dict(name="Intelligence", type="Enhancement", value="6"))
+            assert field["race_required"] == "Deep Gnome"
+            assert field["binding"] == "Bound to Character on Acquire"
+            assert field["sentient_food"] is False and field["acquisition"] == "Advance to level 15 end reward"
+            for occurrences in ([], proof["occurrences"] * 2, [dict(proof["occurrences"][0], raw=1)]):
+                wrong = dict(proof, occurrences=occurrences)
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta[name], wrong)
+        assert source.resolve_raw(item, meta)["affixes"] == expected
+        assembled = next(HM.resolve_structure([item]))["affixes"]
+        assert assembled[pos] == grant and assembled.count(grant) == 1
+        for key, bad in (("raw", 1), ("printed_index", pos - 1), ("typed_index", 0),
+                         ("source_revision_url", field["source_revision_url"] + "0"),
+                         ("printed", label + "I"), ("tooltip", field["tooltip"] + " "),
+                         ("stated_bonus_type", "Enhancement"), ("discount_sp", 3),
+                         ("rule_revision", 741330), ("stacking", "Stacks."), ("carrier", "changed"),
+                         ("typed_sha256", "changed"), ("race_required", "Human"), ("binding", "Unbound"),
+                         ("sentient_food", True), ("acquisition", "Other")):
+            wrong = dict(proof, metamagic={**field, key: bad})
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(wrong)), meta[name], wrong)
+        with TestCase().assertRaises(ValueError):
+            source.restore(item, dict(meta[name], revid=rev + 1))
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affixes=[grant]), meta[name])
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affix_carrier_source="other"), meta[name])
+
+
 def test_insignia_owns_lore_and_numeric_grants_around_retained_metamagic():
     from unittest import TestCase
     from src import wiki_affix_carriers as c
@@ -7735,7 +7800,7 @@ def test_intricate_and_heirloom_exact_fields_leave_untyped_extend_and_proc_numbe
         proof = source._rows(source.RECEIPTS)[name]
         assert proof["revision"] == meta["revid"] == revision
         assert source.restore(item, meta)["affixes"] == expected
-        assert len(item["affixes"]) == (1 if index == 3333 else 0)
+        assert item["affixes"] == []
         for o in proof["occurrences"]:
             bad = deepcopy(proof)
             next(x for x in bad["occurrences"] if x["raw"] == o["raw"])["tooltip"] += " "

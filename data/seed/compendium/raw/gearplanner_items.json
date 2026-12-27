@@ -19202,19 +19202,14 @@
         "affix_carrier_source": "numeric:5368b56ba78b3c63b8255f5e42a30dbe897567c17a79dc83ab2f05a8efe56401"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Elder's Focus",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:2dc5cd74922c50917ad8d27a228df2832674ba2dfef358f93e77edcefd5a1838"
+        "affix_carrier_source": "partial:lines:2dc5cd74922c50917ad8d27a228df2832674ba2dfef358f93e77edcefd5a1838",
+        "literal_wiki_source": "cb516561cabd2d3dd0a383ecff1c9b935c0f24c9a418e59b6119e8c7b456785a"
     },
     {
         "affixes": [],
@@ -21308,19 +21303,14 @@
         "affix_carrier_source": "numeric:bec90f7c1b72411bb4f9bb5512dbc18b012de8dc51bd65b20208e49d957ff3cb"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of the Black Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4aad431a7abfb007a121f2b4ba86cbb987cf949b1efab6117fc92c012642d730"
+        "affix_carrier_source": "partial:item:passive:4aad431a7abfb007a121f2b4ba86cbb987cf949b1efab6117fc92c012642d730",
+        "literal_wiki_source": "1410fd86fa981990c18f0ac01ac83af4caa6ee13d457aae8813d7df8a770ad0e"
     },
     {
         "affixes": [],
@@ -32259,18 +32249,12 @@
         "ability_roll_source": "4bb13ec01f36db630b705349b3a46c3a99afd5d65cbee47188ab20e2a8fa9d86"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Intricate Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fd60a13c0828e33a1dbf923389f1936d1cdcb9334193b67628d7567e47c26513",
-        "literal_wiki_source": "d0ca9685bd7338f54bd4398e34f0803213517099e580c1b3df5c7ee1043d0226"
+        "literal_wiki_source": "a16d5914d202a8ed4b9dd24e9319446722cfa6bcccb92874c45b2eb827416e8c"
     },
     {
         "affixes": [],
@@ -48350,19 +48334,14 @@
         "affix_carrier_source": "numeric:d48701ce10cf94145ac708ef6296ca119a5eec99a242ee4e7523cf6fff3dd90f"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Ring of the Black Abishai",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:4306cd7afa8ea59741a9d30aee0f026f4334c681d07f12706406066ba27111cc"
+        "affix_carrier_source": "partial:item:passive:4306cd7afa8ea59741a9d30aee0f026f4334c681d07f12706406066ba27111cc",
+        "literal_wiki_source": "5fe38428f8fbfdd8a0fd1c01329e665c5a303f565c069f018b3065f7a4f9cd69"
     },
     {
         "affixes": [],
@@ -64194,20 +64173,15 @@
         "affix_carrier_source": "numeric:1c8a0e074fb4bc24b7377b4904304ac1ee35c3e92bbb35f9a73758413343935c"
     },
     {
-        "affixes": [
-            {
-                "name": "Efficient Metamagic - Extend",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Black Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:ebbb682caf81ea6d0c3b02d040206ef5503524921073fa0be255872d51879e0e"
+        "affix_carrier_source": "partial:item:passive:ebbb682caf81ea6d0c3b02d040206ef5503524921073fa0be255872d51879e0e",
+        "literal_wiki_source": "38a314d1bfd6b0840f92a4f660e9787686332bcfd3e9b1f9a17f3f2a603673b9"
     },
     {
         "affixes": [],
