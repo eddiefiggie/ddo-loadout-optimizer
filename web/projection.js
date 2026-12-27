@@ -498,6 +498,9 @@
   function itemSource(v) {
     if (!v) return null;
     if (v.player_authored === true) return { text: PLAYER_SOURCE, recorded: false };
+    if (v.no_drop_source && v.historical_source) {
+      return { text: `Historical only — ${v.historical_source}`, recorded: true };
+    }
     const quest = v.location_quest;
     if (quest) {
       const pack = (v.location_pack && v.location_pack !== quest) ? v.location_pack : null;

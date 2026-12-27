@@ -3872,6 +3872,7 @@ function farmingPanel(plan, acquired, opts) {
       </label>
       <span class="farm-item-name">${wikiLink(i.item, i.wikiUrl)}${i.copies > 1 ? ` <span class="farm-copies">×${esc(i.copies)}</span>` : ""}</span>
       <span class="farm-item-meta">${esc(i.slots.join(", "))}${i.ml != null ? ` · ML ${esc(i.ml)}` : ""}</span>
+      ${i.historicalSource ? `<span class="farm-item-meta">${esc(i.historicalSource)}</span>` : ""}
       ${i.noDropSource ? `<span class="farm-nodrop">${esc(Proj.NO_DROP_SOURCE_WORDING)}</span>` : ""}
     </li>`;
   };
@@ -3951,6 +3952,10 @@ function farmingPanel(plan, acquired, opts) {
           <span class="farm-item-meta">→ ${esc(x.host)}</span></li>`).join("")}</ul>
       </section>` : "";
 
+  const retired = plan.retired?.length
+    ? `<section class="farm-source"><h4 class="farm-source-name">No longer drops</h4>
+        <ul class="farm-items">${plan.retired.map(tick).join("")}</ul></section>` : "";
+
   return `<p class="wz-help">Everything this build needs, grouped by where it comes from and ordered by how much
       each place gives you — so the run at the top is the one worth doing first. Tick things off as you get them;
       the ticks are saved with this character.</p>
@@ -3969,7 +3974,7 @@ function farmingPanel(plan, acquired, opts) {
       <button class="btn ghost farm-print" type="button">Print</button>
       <span class="farm-note" role="status">${o.note ? esc(o.note) : ""}</span>
     </div>
-    <div class="farm-groups">${plan.sources.map(sourceBlock).join("")}${unsourced}${augs}${crafts}</div>`;
+    <div class="farm-groups">${plan.sources.map(sourceBlock).join("")}${unsourced}${retired}${augs}${crafts}</div>`;
 }
 
 // Wire the result sub-tabs (Ranked / Sets / …). Re-run on every render.
