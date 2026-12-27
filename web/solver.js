@@ -263,6 +263,8 @@ function slotConstraintBodies(xVars, slotConstraints) {
 // for Dexterity, not a ruling on its bonus type. Twilight is host-local,
 // filigrees stack separately, and a Bool Lesser Arcane Sigil has no magnitude.
 const ASF_ITEM_KEYS = ["Arcane Casting Dexterity||Untyped", "Arcane Casting Dexterity||Enhancement"];
+const ASF_GLOBAL_KEY = "Arcane Casting Dexterity||Global ASF reduction";
+const ASF_REPORT_KEYS = [...ASF_ITEM_KEYS, ASF_GLOBAL_KEY];
 function groupGlobalAsf(zByBucket, creditMeta, extraConstraints) {
   if (!ASF_ITEM_KEYS.every(key => zByBucket.has(key))) return;
   if (!ASF_ITEM_KEYS.every(key => zByBucket.get(key).some(z => !creditMeta.has(z.name)))) return;
@@ -279,7 +281,39 @@ function groupGlobalAsf(zByBucket, creditMeta, extraConstraints) {
     for (const z of zByBucket.get(key)) z.sourceType = key.split("||")[1];
     zByBucket.delete(key);
   }
-  zByBucket.set("Arcane Casting Dexterity||Global ASF reduction", sources);
+  zByBucket.set(ASF_GLOBAL_KEY, sources);
+}
+
+// #1427 — once the cap is met, the LP is indifferent to which item
+// supplies it. Reconcile only the contribution variables for reporting.
+// The equipped gates, credited floors and optimization locks stay intact.
+function cappedAsfPrimal(program, prim, visible) {
+  if (program.cappedStats?.["Arcane Casting Dexterity"] == null) return prim;
+  const choices = new Map();
+  let winner = null, gain = 0;
+  for (const key of ASF_REPORT_KEYS) {
+    const zs = program.zByBucket.get(key);
+    if (!zs) continue;
+    const floor = program.creditBuckets?.get(key) || 0;
+    for (const z of zs) {
+      choices.set(z.name, program.creditMeta?.has(z.name) ? 1 : 0);
+      if (!z.gates.length || !z.gates.every(g => prim(g) > 0.5)) continue;
+      // An unpinned augment may float in a spare socket. Count it only
+      // when reported, or during the visibility pass when its z fired.
+      if (z.gates.some(g => program.placeMeta?.has(g) &&
+          !program.pinnedAugs?.has(program.placeMeta.get(g).variant_id) &&
+          !(visible ? visible.has(g) : prim(z.name) > 0.5))) continue;
+      const improvement = z.value - floor;
+      if (improvement > gain || (improvement === gain && gain > 0 && prim(z.name) > 0.5)) {
+        gain = improvement;
+        winner = {key, z};
+      }
+    }
+  }
+  if (winner) {
+    for (const z of program.zByBucket.get(winner.key)) choices.set(z.name, +(z === winner.z));
+  }
+  return choices.size ? name => choices.get(name) ?? prim(name) : prim;
 }
 
 function buildProgram(model) {
@@ -2223,6 +2257,7 @@ function breakdownByTarget(program, prim, precomputedVisible) {
   // readSolution's set to avoid computing it twice per solve; the 2-arg test
   // seam computes it here.
   const visible = precomputedVisible || visibleGateSet(program, prim);
+  prim = cappedAsfPrimal(program, prim, visible);
   const hiddenPlacementGate = hiddenPlacementGateFn(program, visible);
   const creditFloors = program.creditBuckets || new Map();
   // Equipped item identity -> its worn slot, so an item-craft (nc/roll/vik/seal)
@@ -2419,13 +2454,12 @@ function rawTotalOf(program, prim, stat) {
   if (!(program.cappedStats && program.cappedStats[stat] != null)) {
     return rawExpr(program, stat).reduce((sum, t) => sum + (prim(t.name) > 0.5 ? t.coef : 0), 0);
   }
+  if (stat === "Arcane Casting Dexterity") prim = cappedAsfPrimal(program, prim);
   let total = 0;
   for (const [key, zs] of program.zByBucket) {
     if (!bucketCountsFor(key, stat)) continue;
-    // When a credit keeps ASF types separate, only the bucket that
-    // actually seated gear can substitute a stronger equipped item (#626).
-    const allowGear = !zs.some(z => z.sharedAsf) ||
-      zs.some(z => z.gates.length && prim(z.name) > 0.5);
+    // Shared ASF has already resolved the single item across both types.
+    const allowGear = !ASF_REPORT_KEYS.includes(key);
     let best = 0;
     for (const z of zs) {
       const available = prim(z.name) > 0.5
@@ -2586,11 +2620,25 @@ function visibleGateSet(program, prim) {
       for (const [s, sum] of sums) adjustedRaw.set(s, adjRawOf(s) - sum);
     }
   }
+  // Like readSolution, retain physically pinned stones even when the
+  // capped LP left their contribution off.
+  if (capped["Arcane Casting Dexterity"] != null) {
+    for (const key of ASF_REPORT_KEYS) {
+      for (const z of program.zByBucket.get(key) || []) {
+        for (const gate of z.gates) {
+          const stone = program.placeMeta?.get(gate);
+          if (stone && program.pinnedAugs?.has(stone.variant_id) && prim(gate) > 0.5) visible.add(gate);
+        }
+      }
+    }
+  }
   return visible;
 }
 
 function readSolution(res, program, precomputedVisible) {
-  const prim = (name) => (res.Columns[name] ? res.Columns[name].Primal : 0);
+  const lp = (name) => (res.Columns[name] ? res.Columns[name].Primal : 0);
+  const fired = precomputedVisible || visibleGateSet(program, lp);
+  const prim = cappedAsfPrimal(program, lp, fired);
   let chosen = program.xVars.filter((xv) => prim(xv.name) > 0.5).map((xv) => ({ slot: xv.slot, variant: xv.variant, _twinOf: xv.twinOf || null }));
   const effective = {};
   for (const stat of program.targetList) {
@@ -2610,7 +2658,6 @@ function readSolution(res, program, precomputedVisible) {
   // merely substitute for a declared credit. Reporting either would prescribe
   // useless farming and skew the fewer-crafts counting. Report a placement only
   // when a contribution it gates fired AND is visible (visibleGateSet).
-  const fired = precomputedVisible || visibleGateSet(program, prim);
   // Ordinary augments: value gates ride on the pu identity var (placeMeta), not
   // the reported per-color p var (augMeta); Σp = pu ties them, and the join key
   // is variant_id (at most one pu per unique-equipped id can be 1).
@@ -3511,8 +3558,9 @@ async function solveLexicographic(model, highs, opts = {}) {
   const tbRes = tb.Status === "Optimal" ? tb : tbFallback();
   const finalRes = preferColorlessSetAugments(
     program, highs, dropNoOpAugments(program, highs, tbRes, locks, utilityExtra), locks, utilityExtra);
-  const prim = (name) => (finalRes.Columns[name] ? finalRes.Columns[name].Primal : 0);
-  const visible = visibleGateSet(program, prim);
+  const lp = (name) => (finalRes.Columns[name] ? finalRes.Columns[name].Primal : 0);
+  const visible = visibleGateSet(program, lp);
+  const prim = cappedAsfPrimal(program, lp, visible);
   const sol = readSolution(finalRes, program, visible);
 
   return {
@@ -3922,6 +3970,7 @@ function buildCreditReport(program, prim, model, floorReport, precomputedVisible
   // not gear — supplies its bucket's floor. Production passes readSolution's
   // visible set; the 4-arg test seam computes it here.
   const visible = precomputedVisible || visibleGateSet(program, prim);
+  prim = cappedAsfPrimal(program, prim, visible);
   const hiddenPlacementGate = hiddenPlacementGateFn(program, visible);
   const hiddenSeated = (z) => prim(z.name) > 0.5 && (z.gates || []).some(hiddenPlacementGate);
 
@@ -3937,6 +3986,9 @@ function buildCreditReport(program, prim, model, floorReport, precomputedVisible
       if (!reachable(z)) continue;
       if (z.value > bestGearInBucket) bestGearInBucket = z.value;
     }
+    // A credit can coexist with the winning item from the other type.
+    // It did not beat a stronger stone that lost the shared item slot.
+    if (bestGearInBucket > c.value && zs.some(z => z.sharedAsf)) bestGearInBucket = 0;
     const creditZ = zs.find((z) => program.creditMeta.get(z.name) === c);
     // #325 — the credit also "wins" when the bucket's seated non-credit z is a
     // hidden placement: the endorsed build omits that craft, the credit

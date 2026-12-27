@@ -135,3 +135,89 @@ atest("the optimizer selects the strongest available global reduction without pi
   assert.deepEqual(result.augmentsPlaced.map(a => a.variant_id), ["Sapphire of Spell Agility +15%"]);
   assert.deepEqual(result.breakdown[stat].map(p => p.value), [15]);
 });
+
+atest("capped ASF uses the equipped winner in projection and all six exports", async () => {
+  const snapshot = await pinned([gloves(24)], 15, {
+    declaredCredits: [{stat, bonus_type: "Enhancement", value: 2}], targetCaps: {[stat]: 12},
+  });
+  const rec = {name: "ASF", inputs: {ml: 36, race: "Human", priorities: [stat]}, snapshot};
+  const out = require("../web/exporters");
+  const attr = require("../web/projection").project(rec).attribution[stat];
+  assert.equal(attr.total, 12);
+  assert.deepEqual(attr.sources.map(p => [p.bonusType, p.value]), [["Enhancement", 15]]);
+  assert.equal(snapshot.creditReport[0].won, false);
+  assert.equal(snapshot.creditReport[0].gearInLoadout, 15);
+  assert.equal(snapshot.ceilingReport[0].allFilled, true);
+  for (const format of ["toMarkdown", "toPrintHtml", "toBBCode"]) {
+    assert.match(out[format](rec), /capped at 12 · raw 15/);
+  }
+  assert.match(out.toCsv(rec), /Arcane Casting Dexterity,12,capped at 12 \(raw 15\),Enhancement \+15 — Sapphire of Spell Agility/);
+  const portable = JSON.parse(JSON.stringify(out.toPortableJSON(rec)));
+  assert.deepEqual(portable.resolved.attribution[stat], attr);
+  assert.deepEqual(portable.core.snapshot.breakdown[stat].map(p => p.value), [15]);
+  const gearset = out.toGearset(rec);
+  assert.match(gearset, /Arcane Casting Dexterity  12 \(capped at 12\)/);
+  assert.match(gearset, /enhancement arcane casting dexterity 15/);
+  assert.doesNotMatch(gearset, /beat your best/);
+});
+
+atest("shared ASF chooses the largest gain over credit floors across caps and ties", async () => {
+  for (const [enh, untyped, raw] of [[0, 0, 15], [2, 0, 15], [5, 0, 15], [9, 0, 19], [0, 4, 19],
+                                     [7, 4, 19], [12, 1, 22], [17, 11, 28]]) {
+    for (const cap of [4, 10, 12, 14, 15, 30]) {
+      const result = await pinned([gloves(24)], 15, {
+        targetCaps: {[stat]: cap}, declaredCredits: [
+          {stat, bonus_type: "Enhancement", value: enh}, {stat, bonus_type: "Untyped", value: untyped},
+        ].filter(c => c.value),
+      });
+      const parts = result.breakdown[stat];
+      assert.equal(result.effective[stat], Math.min(cap, raw));
+      assert.equal(parts.reduce((s, p) => s + p.value, 0), raw, JSON.stringify({enh, untyped, cap}));
+      assert.ok(parts.filter(p => p.sourceKind !== "declared").length <= 1);
+      for (const c of result.creditReport) {
+        assert.ok(c.beatGear == null || c.beatGear <= c.value);
+        assert.equal(c.won, parts.some(p => p.sourceKind === "declared" && p.bonus_type === c.bonus_type));
+      }
+    }
+  }
+});
+
+atest("capped ASF raw, credit and breakdown agree even at a forced weaker LP vertex", async () => {
+  const {encodeStage, rawTotalOf, breakdownByTarget, buildCreditReport, solveConstrained} = require("../web/solver");
+  const {highs} = await env;
+  const {program} = await pinned([gloves(24)], 15, {
+    targetCaps: {[stat]: 12}, declaredCredits: [{stat, bonus_type: "Enhancement", value: 2}],
+  });
+  const weaker = program.zByBucket.get(stat + "||Untyped").find(z => z.value === 10);
+  const options = {objectiveStat: stat, sense: "max", extra: [weaker.name + " = 1"]};
+  const lp = highs.solve(encodeStage(program, options));
+  assert.equal(lp.Status, "Optimal");
+  const prim = name => lp.Columns[name]?.Primal || 0;
+  assert.equal(prim(weaker.name), 1);
+  assert.equal(rawTotalOf(program, prim, stat), 15);
+  assert.deepEqual(breakdownByTarget(program, prim)[stat].map(p => p.value), [15]);
+  assert.equal(buildCreditReport(program, prim, program.model, [])[0].gearInLoadout, 15);
+  for (const tieBreak of [true, false]) {
+    const alt = solveConstrained(program, highs, {...options, tieBreak});
+    assert.equal(alt.effective[stat], 12);
+    assert.deepEqual(alt.breakdown[stat].map(p => p.value), [15]);
+  }
+});
+
+atest("capped ASF respects exclusions and ignores an unplaced stronger Sapphire", async () => {
+  const query = {targetCaps: {[stat]: 6}, declaredCredits: [{stat, bonus_type: "Enhancement", value: 2}]};
+  for (const [bonus_type, raw] of [["Enhancement", 10], ["Untyped", 15]]) {
+    const result = await pinned([gloves(24)], 15, {...query, excludedTypes: [{stat, bonus_type}]});
+    assert.deepEqual(result.breakdown[stat].map(p => p.value), [raw]);
+    const low = await pinned([gloves(24)], 15, {...query, targetCaps: {[stat]: 2}, excludedTypes: [{stat, bonus_type}]});
+    assert.deepEqual(low.breakdown[stat].map(p => p.value), [raw]);
+  }
+  const {dataset, highs} = await env;
+  const items = [gloves(24), ring, "Sapphire of Spell Agility +15%"].map(id => dataset.items.find(i => i.variant_id === id));
+  const result = await solveLexicographic(buildModel(items, {...query, targets: [stat], mlCap: 36, race: "Human",
+    slotConstraints: {Gloves: {type: "pin", variant_id: gloves(24)}, Ring: {type: "pin", variant_id: ring}},
+  }), highs);
+  assert.equal(result.status, "optimal");
+  assert.deepEqual(result.augmentsPlaced, []);
+  assert.deepEqual(result.breakdown[stat].map(p => p.value), [10, 2]);
+});
