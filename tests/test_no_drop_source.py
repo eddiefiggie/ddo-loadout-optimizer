@@ -335,7 +335,8 @@ def test_the_shipped_shard_passes_the_guards_against_the_real_roster():
     # rather than deleted: they must now be absent from the live shard and present
     # in the retirement, which is a stronger statement than dropping the names.
     entries = no_drop_source.load(SHARD)
-    assert len(entries) == 208
+    # #1430 adds a confirmed historical chest, with no new live route.
+    assert len(entries) == 209
     retired = _retired_2026_08_18()
     assert len(retired) == 6 and not (set(retired) & set(entries)), \
         "a retired entry must leave the live shard, not sit in both"
@@ -347,7 +348,7 @@ def test_the_shipped_shard_passes_the_guards_against_the_real_roster():
     assert "Coronach (historic) [Crafted]" not in entries
     records, _stats = planner_items.load_planner_items()
     result = no_drop_source.check(entries, records)
-    assert len(result["confirmed"]) == 28
+    assert len(result["confirmed"]) == 29
     assert BRACERS_HEROIC not in result["confirmed"]
     assert BRACERS_LEGENDARY not in result["confirmed"]
     assert "Cataclysmic Buckler" in result["confirmed"]  # the #244 verdict
@@ -355,7 +356,7 @@ def test_the_shipped_shard_passes_the_guards_against_the_real_roster():
     assert "Seeker Tap of Spellsight" in result["confirmed"]
     assert "Green Steel Greatclub" in result["wiki_has_source"]
     assert "The Admiral of Bling" in result["wiki_has_source"]
-    assert result["checked"] == 208
+    assert result["checked"] == 209
     # Every confirmed entry carries its evidence chain (the guard enforces it;
     # this asserts the shipped data actually exercises that path 19 times).
     for name in result["confirmed"]:
@@ -379,7 +380,12 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
     # 397c673 — re-ratified 36 -> 28: the eight `Raiding the Raiders` retirements,
     # all of which had carried `confirmed_no_source`. The Spider Queen bracers are
     # two of them, so their pin is inverted (see the sibling shard test).
-    assert len(flagged) == 28
+    assert len(flagged) == 29
+    assert [v["source_item"] for v in ds["items"] if "historical_source" in v] == ["Mythic Arcane Armor"]
+    armor = next(v for v in ds["items"] if v["variant_id"] == "Mythic Arcane Armor")
+    assert armor["historical_source"] == "Fashion Madness end chest"
+    assert armor["no_drop_source"] and armor["location_quest"] == ""
+    assert not any(armor.get(k) for k in ("location_pack", "location_url", "location_pack_url", "acquisition_routes"))
     assert BRACERS_HEROIC not in flagged and BRACERS_LEGENDARY not in flagged
     assert "Cataclysmic Buckler" in flagged
     assert "Seeker Tap of Spellsight" in flagged   # the #93 exemplar
@@ -432,13 +438,13 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
     # shows the player nothing.
     # Sir Squilliam IV now has a predecessor instead of the generic Epic Crafting
     # quest label. The empty-direct-quest triage census therefore includes it.
-    assert cov["triage_universe"] == 240
-    assert cov["confirmed_no_source"] == 28
+    assert cov["triage_universe"] == 241
+    assert cov["confirmed_no_source"] == 29
     assert cov["wiki_has_source"] == 180
     # 224-item universe, 216 dispositioned in the shard: the remainder is the
     # single invalid-title item recorded tracker-only, plus the seven new
     # `Flame Blade` tiers awaiting triage. Named, so a NINTH cannot appear silently.
-    assert cov["unverified"] == cov["triage_universe"] - 208 == 32
+    assert cov["unverified"] == cov["triage_universe"] - 209 == 32
     undispositioned = sorted({v["source_item"] for v in universe}
                              - set(no_drop_source.load(SHARD)))
     # Named in full, so a THIRTY-FIRST cannot appear silently. Everything here is
@@ -449,10 +455,10 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
         + [f"{fam} (level {n})"
            for fam in ("Flame Blade", "Mindcleaver", "Shadowblade", "Thorn Blade")
            for n in (1, 5, 10, 15, 20, 25, 30)]), undispositioned
-    assert cov["flagged_variants"] == 28
+    assert cov["flagged_variants"] == 29
     assert BRACERS_HEROIC not in cov["confirmed_items"]
     assert BRACERS_LEGENDARY not in cov["confirmed_items"]
-    assert len(cov["confirmed_items"]) == 28
+    assert len(cov["confirmed_items"]) == 29
     # the six retired items really did leave the universe — that is the premise
     # the retirement rests on, checked at the built-dataset level too
     assert not (set(_retired_2026_08_18()) & {v["source_item"] for v in universe})
@@ -495,6 +501,35 @@ def test_374_every_retired_entry_records_the_review_that_un_flagged_it():
             f"but the refreshed roster still records none — the no-drop flag is "
             f"still live and must not be retired")
     # and the retirement really is what moved the pinned counts
-    assert len(no_drop_source.load(SHARD)) + len(entries) == 222, \
+    assert len(no_drop_source.load(SHARD)) + len(entries) == 223, \
         ("222 was the entry count before the 2026-08-18 refresh; every departure since "
-         "must be a recorded retirement, not a deletion. 208 live + 6 + 8 retired = 222.")
+         "must be a recorded retirement, not a deletion. One #1430 addition gives 209 live + 6 + 8 retired = 223.")
+
+
+def test_historical_chest_requires_the_exact_variant_route_and_notice():
+    name = "Mythic Arcane Armor"
+    entry = no_drop_source.load(SHARD)[name]
+    h = entry["historical_drop"]
+    assert h["notice_url"] == "https://ddowiki.com/index.php?title=Item:Mythic_Arcane_Armor&oldid=745188"
+    assert h["receipt"].endswith("/issues/911#issuecomment-8111339920")
+    rec = dict(name=name, wiki_url="https://ddowiki.com/page/Item:Mythic_Arcane_Armor",
+               ml=26, slot="Armor", type="Light armor", quests=["Fashion Madness"])
+    entries = {name: entry}
+    assert no_drop_source.check(entries, [rec])["confirmed"] == [name]
+    for change in (dict(ml=18), dict(type="Heavy armor"), dict(slot="Hand"),
+                   dict(quests=[]), dict(quests=["Fashion Madness", "New source"]),
+                   dict(quests=["Another quest"]), dict(wiki_url="https://ddowiki.com/page/Item:Arcane_Armor")):
+        _raises(SystemExit, no_drop_source.check, entries, [dict(rec, **change)])
+    for change in (dict(notice_revision=708601), dict(notice_url=""), dict(receipt="")):
+        bad = dict(entry, historical_drop=dict(h, **change))
+        _raises(SystemExit, no_drop_source.check, {name: bad}, [rec])
+    ordinary = dict(entry)
+    del ordinary["historical_drop"]
+    _raises(SystemExit, no_drop_source.check, {name: ordinary}, [rec])
+    v = dict(source_item=name, variant_id=name, location_quest="Fashion Madness")
+    for variants, revision in (([], 708601), ([v, v], 708601), ([v], 745188),
+                               ([dict(v, variant_id="Arcane Armor")], 708601)):
+        _raises(SystemExit, no_drop_source.separate_historical_drops, variants, entries,
+                {name: {"revid": revision}})
+    no_drop_source.separate_historical_drops([v], entries, {name: {"revid": 708601}})
+    assert v["location_quest"] == "" and v["historical_source"] == "Fashion Madness end chest"

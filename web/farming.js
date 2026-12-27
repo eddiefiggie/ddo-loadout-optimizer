@@ -74,6 +74,7 @@
         slots: [c.slot],
         copies: 1,
         ml: v.minimum_level ?? v.ml ?? null,
+        ...(v.no_drop_source && v.historical_source ? { historicalSource: _Proj.itemSource(v).text } : {}),
         source: v.acquisition_source || v.location_quest || NO_SOURCE,
         // #495 — the curated, wiki-sourced join. `pack` is null when the mapping
         // could not source one; `kind` says WHY, so the view can group a vendor
@@ -197,7 +198,9 @@
     const entries = equippedEntries(snapshot);
     const bySource = new Map();
     const unsourced = [];
+    const retired = [];
     for (const e of entries) {
+      if (e.historicalSource) { retired.push(e); continue; }
       // #285 — an item with a recorded predecessor is NOT unsourced. It was landing in
       // the no-source group, which told a player nothing about an item whose
       // acquisition the wiki documents perfectly well. It groups by its lineage
@@ -279,6 +282,7 @@
       sources,
       groups,
       unsourced,
+      retired,
       augments,
       crafts,
       hunt,
@@ -505,6 +509,13 @@
           // It matters more on THIS surface than anywhere else in the app: this is
           // the list that sends a player out to hunt for the thing.
           + (i.noDropSource ? ` — **${(_Proj && _Proj.NO_DROP_SOURCE_WORDING) || ""}**` : ""));
+      }
+      lines.push("");
+    }
+    if (plan.retired?.length) {
+      lines.push("## No longer drops", "");
+      for (const i of plan.retired) {
+        lines.push(`- ${link(i.item, i.wikiUrl)} — ${mdEsc(i.historicalSource)}`);
       }
       lines.push("");
     }

@@ -248,3 +248,51 @@ test("#1256 exact raid-dependent armor and sword pins obey the no-raid filter", 
   }
   assert.equal(M.acquisitionConflict(item("Dinosaur Bone Belt"), {...q, excludeRaidGear: true}), null);
 });
+
+test("#1430 Mythic Arcane Armor remains usable without a live farming route", async () => {
+  const F = require("../web/farming");
+  const I = require("../web/import");
+  const R = require("../web/results");
+  const P = require("../web/projection");
+  const {highs} = await require("./parity/capture_golden").solveEnv();
+  const name = "Mythic Arcane Armor", armor = item(name);
+  const owned = I.parseTroveCsv("Name,Quantity\n" + name + ",1");
+  const pool = I.filterItemsToOwned(d.items, owned.ownedNames);
+  assert.deepStrictEqual(pool, [armor]);
+  const stat = "Arcane Casting Dexterity";
+  const query = {...q, targets: [stat], mlCap: 26, race: "Human", excludeRaidGear: true,
+    excludeEventGear: true, slotConstraints: {Armor: {type: "pin", variant_id: name}}};
+  assert.equal(M.acquisitionConflict(armor, query), null);
+  assert.equal(M.pinConflict(armor, query), null);
+  assert.ok(M.pinConflict(armor, {...query, mlCap: 25}));
+  assert.equal(I.filterItemsToOwned([armor], new Set(["Arcane Armor"])).length, 0);
+  const snapshot = await S.solveLexicographic(M.buildModel(pool, query), highs);
+  assert.equal(snapshot.status, "optimal");
+  assert.equal(snapshot.chosen[0].variant.variant_id, name);
+  assert.equal(snapshot.effective[stat], 15);
+  const rec = {name, inputs: {priorities: [stat]}, query, snapshot};
+  const plan = F.farmingPlan(rec);
+  assert.deepStrictEqual(plan.sources, []);
+  assert.deepStrictEqual(plan.groups, []);
+  assert.deepStrictEqual(plan.unsourced, []);
+  assert.deepStrictEqual(plan.retired.map(i => i.item), [name]);
+  assert.equal(armor.no_drop_source, true);
+  const historical = "Historical only — Fashion Madness end chest";
+  assert.equal(P.itemSource(armor).text, historical);
+  const html = R.farmingPanel(plan, {[name]: true});
+  assert.match(html, /is-got/);
+  for (const text of [html, F.farmingMarkdown(plan), R.sourceLine(armor), X.toMarkdown(rec), X.toCsv(rec),
+                      X.toBBCode(rec), X.toGearset(rec), X.toPrintHtml(rec),
+                      JSON.stringify(X.toPortableJSON(rec, "2026-12-27T03:58:00Z").resolved)]) {
+    assert.ok(text.includes(historical), text);
+    assert.doesNotMatch(text, /Heart of Madness|page\/Fashion_Madness/);
+  }
+  for (const id of ["Arcane Armor", "Epic Arcane Armor"]) {
+    const variant = item(id);
+    const normal = F.farmingPlan({snapshot: {chosen: [{slot: "Armor", variant}]}});
+    assert.equal(normal.sources[0].name, "Fashion Madness");
+    assert.equal(normal.sources[0].adventurePack, "Heart of Madness");
+    assert.equal(variant.no_drop_source, undefined);
+    assert.equal(variant.historical_source, undefined);
+  }
+});

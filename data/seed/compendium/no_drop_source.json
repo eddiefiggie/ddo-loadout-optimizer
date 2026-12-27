@@ -2,12 +2,12 @@
   "_meta": {
     "field": "no_drop_source",
     "title": "wiki-confirmed no-drop-source verdicts (#262)",
-    "note": "Curated evidence shard for the 'no known live drop source' disclosure. Each entry records a per-item verdict harvested from that item's own DDO wiki page: `confirmed_no_source` means the RENDERED page's Location/acquisition reading shows no quest and no chest (verified on the rendered page, never from wikitext alone), and flags the item in the built dataset; `wiki_has_source` means the wiki records a source our data lacks (the item stays unflagged; the entry exists so re-triage skips it and the location backfill can find it). The vocabulary is CLOSED at those two verdicts: an unverified or page-missing item is NEVER written here — it lives in the docs tracker only, because this shard may only carry claims the wiki settled. The wording bar (three claim strengths, kept distinct): 'Location section empty' is the observation, 'no known live drop source' is the disclosable claim, 'unobtainable' is never claimed — the wiki proves its page records no source, not that the item cannot exist. #93 extension: the triage universe also includes items whose location is a RETIRED PSEUDO-SOURCE (`Special event items` — the wiki's bucket for retired one-off live events, discontinued promos, and the closed European servers); for those entries the non-empty upstream `quests` array is the admission signal, not staleness. Items from events that still run (Festivult, Crystal Cove) carry `wiki_has_source` and stay unflagged.",
+    "note": "Curated evidence shard for the 'no known live drop source' disclosure. Each entry records a per-item verdict harvested from that item's own DDO wiki page: `confirmed_no_source` means the RENDERED page's Location/acquisition reading shows no quest and no chest (verified on the rendered page, never from wikitext alone), and flags the item in the built dataset; `wiki_has_source` means the wiki records a source our data lacks (the item stays unflagged; the entry exists so re-triage skips it and the location backfill can find it). The vocabulary is CLOSED at those two verdicts: an unverified or page-missing item is NEVER written here — it lives in the docs tracker only, because this shard may only carry claims the wiki settled. The wording bar (three claim strengths, kept distinct): 'Location section empty' is the observation, 'no known live drop source' is the disclosable claim, 'unobtainable' is never claimed — the wiki proves its page records no source, not that the item cannot exist. #93 extension: the triage universe also includes items whose location is a RETIRED PSEUDO-SOURCE (`Special event items` — the wiki's bucket for retired one-off live events, discontinued promos, and the closed European servers); for those entries the non-empty upstream `quests` array is the admission signal, not staleness. Items from events that still run (Festivult, Crystal Cove) carry `wiki_has_source` and stay unflagged. #1430 also accepts an explicit no-longer-drops notice with a reviewed historical chest.",
     "verdict_vocabulary": [
       "confirmed_no_source",
       "wiki_has_source"
     ],
-    "guard_rules": "The build FAILS when (a) an entry carries a verdict outside the closed vocabulary; (b) an entry names an item absent from the planner roster (anti-orphan — renamed or dropped upstream); (c) a confirmed_no_source entry is missing its evidence snapshot, wiki_url, or harvested date; (d) STALENESS: an entry's item carries a non-empty upstream `quests` array (the raw planner list, NOT the derived location_quest string) — the wiki/gear-planner now records a source, and un-flagging is a manual review event, never automatic. An ABSENT shard or an EMPTY harvested map is fully inert (no flags, no coverage block) — the deliberate exclude-until-verified empty-seed exception; once entries exist, every guard fires and a zero-inspected pass is refused.",
+    "guard_rules": "The build FAILS when (a) an entry carries a verdict outside the closed vocabulary; (b) an entry names an item absent from the planner roster (anti-orphan — renamed or dropped upstream); (c) a confirmed_no_source entry is missing its evidence snapshot, wiki_url, or harvested date; (d) STALENESS: an entry's item carries a non-empty upstream `quests` array (the raw planner list, NOT the derived location_quest string) — the wiki/gear-planner now records a source, and un-flagging is a manual review event, never automatic. A historical_drop requires the exact reviewed single route, variant and retained revision alongside the newer retirement notice. An ABSENT shard or an EMPTY harvested map is fully inert (no flags, no coverage block) — the deliberate exclude-until-verified empty-seed exception; once entries exist, every guard fires and a zero-inspected pass is refused.",
     "provenance_vocabulary": "`stated` — the verdict was read off the item's own rendered wiki page (the absorption/enchantment discipline; nothing weaker is admitted here).",
     "_note_397c673": "2026-09-22 — 8 entries flipped confirmed_no_source -> wiki_has_source after the 397c673 refresh surfaced a non-empty upstream `quests` array ('Raiding the Raiders') for each. This is the shard's staleness guard working as designed: it refuses to un-flag automatically, and each flip was re-verified on the item's own rendered wiki page. The prior verdict and its evidence are preserved per entry under `prior_verdict` — the original reading was not wrong, the game changed under it."
   },
@@ -1397,6 +1397,24 @@
       "evidence": "chest = [[Special event history#New Theater Event (September 2007)|New Theater Event for correct answer.]] — retired 2007 live event",
       "wiki_url": "https://ddowiki.com/page/Item:Lucky_Hat",
       "harvested": "2026-08-13"
+    },
+    "Mythic Arcane Armor": {
+      "verdict": "confirmed_no_source",
+      "provenance": "stated",
+      "evidence": "The rendered historical banner says this item no longer drops in-game. The Location row still lists the Fashion Madness end chest.",
+      "wiki_url": "https://ddowiki.com/page/Item:Mythic_Arcane_Armor",
+      "harvested": "2026-12-27",
+      "historical_drop": {
+        "quest": "Fashion Madness",
+        "location": "Fashion Madness end chest",
+        "ml": 26,
+        "slot": "Armor",
+        "type": "Light armor",
+        "retained_revision": 708601,
+        "notice_revision": 745188,
+        "notice_url": "https://ddowiki.com/index.php?title=Item:Mythic_Arcane_Armor&oldid=745188",
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8111339920"
+      }
     },
     "Pirate's Bandana": {
       "verdict": "confirmed_no_source",

@@ -1378,6 +1378,9 @@ def build() -> dict:
     # crafted twin) is classified by the same rule a native one is rather than
     # silently missing the fields. Coverage is measured against this same list, so
     # the number in `metadata` describes what shipped, not what the seed hoped for.
+    # Historical chest records must never enter the live pack or quest-link join.
+    no_drop_source_mod.separate_historical_drops(
+        variants, _no_drop_entries, harvest_meta_mod.load()["records"])
     _pack_mapping = packs_mod.load()
     packs_mod.apply_to(variants, _pack_mapping)
     _pack_coverage = packs_mod.check(variants, _pack_mapping)

@@ -40,7 +40,9 @@ Guards, each failing the build rather than warning (all raised from ``check``):
   not the derived ``location_quest`` string on variants — which is why
   ``check`` is wired in ``build_dataset.py`` pre-variant-expansion, where the
   planner records are in scope. The wiki/gear-planner now records a source;
-  un-flagging is a manual review event, never automatic.
+  un-flagging is a manual review event, never automatic. An explicit
+  retirement notice (#1430) can retain exactly one reviewed historical
+  route on that item alone. Additional routes still fail the guard.
 
 Stamping is ONLY-WHEN-SET (the ``QUARANTINE_FIELD`` precedent in
 ``src/variants.py`` — its 353KB null-stamping lesson): a flagged variant
@@ -175,6 +177,25 @@ def check(entries: dict, planner_records: list) -> dict:
         # read as "upstream now records a source" for its own entry.
         quests = [q for q in rec.get("quests") or []
                   if q and q not in RETIRED_PSEUDO_SOURCES]
+        if "historical_drop" in e:
+            # #1430 — a historical Location row is neither a missing location
+            # nor a retired quest. Never exempt that quest for other items.
+            h = e["historical_drop"]
+            page = rec.get("wiki_url", "")
+            if (verdict != CONFIRMED or e.get("provenance") != "stated"
+                    or not isinstance(h, dict) or not h.get("quest")
+                    or rec.get("quests") != [h["quest"]]
+                    or not all(h.get(k) and rec.get(k) == h[k] for k in ("ml", "slot", "type"))
+                    or not h.get("location", "").startswith(h["quest"])
+                    or page != e["wiki_url"] or not page.startswith("https://ddowiki.com/page/Item:")
+                    or not h.get("receipt") or not isinstance(h.get("notice_revision"), int)
+                    or not isinstance(h.get("retained_revision"), int)
+                    or h["notice_revision"] <= h["retained_revision"]
+                    or h.get("notice_url") != page.replace("/page/", "/index.php?title=")
+                    + "&oldid=" + str(h["notice_revision"])):
+                problems.append(f"{name}: historical drop evidence or original route changed; re-verify")
+                continue
+            quests = []
         if quests:
             problems.append(
                 f"{name}: upstream `quests` now records a source "
@@ -196,6 +217,21 @@ def check(entries: dict, planner_records: list) -> dict:
             "entries — refusing to report a clean pass over nothing")
     return {"checked": checked, "confirmed": confirmed,
             "wiki_has_source": has_source}
+
+
+def separate_historical_drops(variants, entries, item_meta):
+    """Move only reviewed historical routes out of the live pack and link joins."""
+    for name, entry in entries.items():
+        history = entry.get("historical_drop")
+        if not history:
+            continue
+        matches = [v for v in variants if v.get("source_item") == name]
+        if (len(matches) != 1 or matches[0]["variant_id"] != name
+                or matches[0].get("location_quest") != history["quest"]
+                or item_meta.get(name, {}).get("revid") != history["retained_revision"]):
+            raise SystemExit(f"{name}: historical drop variant or retained revision changed; re-verify")
+        matches[0]["location_quest"] = ""
+        matches[0]["historical_source"] = history["location"]
 
 
 def stamp(variants: list, entries: dict) -> int:
