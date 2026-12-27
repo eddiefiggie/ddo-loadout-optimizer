@@ -2,6 +2,8 @@
 import json
 import os
 import sys
+from copy import deepcopy
+from functools import cache
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -73,11 +75,20 @@ def test_per_option_bonus_type_preserved():
     assert types["Negative Healing Amplification"] == "Profane"
 
 
+@cache
+def _reference_build():
+    import build_dataset
+    return build_dataset.build()
+
+
+def _build():
+    # Only default-input checks share setup. Each gets an independent graph.
+    return deepcopy(_reference_build())
+
 
 def test_built_dataset_carries_nearly_complete_pool():
     # U3: the real build wires the pool + coverage into the dataset.
-    import build_dataset
-    dataset = build_dataset.build()
+    dataset = _build()
     assert "nearly_complete" in dataset
     assert len(dataset["nearly_complete"]) >= 60
     nc_cov = dataset["metadata"]["nc_coverage"]
@@ -90,8 +101,7 @@ def test_pass2_grafts_nc_and_lamordia_markers_onto_the_winner():
     # gear-planner collision flip because Pass-2 grafts them from ANY loaded record
     # onto the winning body. Without the graft, a flip-only build strands them
     # (nearly_complete 70->0, lamordia 108->6). Guard the full host counts.
-    import build_dataset
-    items = build_dataset.build()["items"]
+    items = _build()["items"]
     nc_hosts = sum(1 for it in items if it.get("nearly_complete"))
     lam_hosts = sum(1 for it in items if it.get("lamordia_slots"))
     # Floors, not exact counts: the regression to catch is the flip STRANDING these

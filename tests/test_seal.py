@@ -1,6 +1,8 @@
 """Wiki seal menus, exact host membership and native solver-facing records."""
 import os
 import sys
+from copy import deepcopy
+from functools import cache
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -163,8 +165,18 @@ def test_seal_slots_flow_through_expand_dataset_onto_variant():
         for v in variants)
 
 
+@cache
+def _reference_build():
+    return build_dataset.build()
+
+
+def _build():
+    # Only default-input checks share setup. Each gets an independent graph.
+    return deepcopy(_reference_build())
+
+
 def test_build_exposes_seal_pool_and_counts_hosts():
-    out = build_dataset.build()
+    out = _build()
     assert len(out["seal"]) == 48                       # (Undeath + Gloom) 18 each + (Fire + Mist) 6 each
     assert out["metadata"]["seal_coverage"]["hosts_active"] >= 1
     assert out["metadata"]["seal_coverage"]["seal_types_sourced"] == [
@@ -176,7 +188,7 @@ def test_fire_hosts_reach_the_solver():
     pool, so the whole Undying Age weapon family shipped with an inert slot. A
     player ranking `Legendary Ash` saw Viktranium weapons respond and these stay
     silent, which is what surfaced #195."""
-    out = build_dataset.build()
+    out = _build()
     fire_hosts = [it for it in out["items"]
                   if any(s.get("seal_type") == "Fire" for s in (it.get("seal_slots") or []))]
     assert len(fire_hosts) >= 60, len(fire_hosts)
@@ -191,7 +203,7 @@ def test_mist_hosts_reach_the_solver():
     unsourced pool. Player-reported exemplar (2026-08-14 batch): "It's not seeing
     Clank's Sealed in Mist attribute." The wiki's Sealed_in_Mist page lists
     exactly these 18 weapons."""
-    out = build_dataset.build()
+    out = _build()
     mist_hosts = [it for it in out["items"]
                   if any(s.get("seal_type") == "Mist" for s in (it.get("seal_slots") or []))]
     names = {h["source_item"] for h in mist_hosts}
@@ -204,7 +216,7 @@ def test_mist_hosts_reach_the_solver():
 def test_gloom_hosts_reach_the_solver():
     """4 Den of Vipers raid accessories carry Sealed in Gloom; the wiki's
     Sealed_in_Gloom page lists exactly these 4."""
-    out = build_dataset.build()
+    out = _build()
     gloom_hosts = [it for it in out["items"]
                    if any(s.get("seal_type") == "Gloom" for s in (it.get("seal_slots") or []))]
     names = {h["source_item"] for h in gloom_hosts}
@@ -217,7 +229,7 @@ def test_gloom_hosts_reach_the_solver():
 def test_undeath_hosts_reach_the_solver_natively():
     # The 9 Undeath seal hosts are surfaced NATIVELY from gear-planner crafting[]
     # (e.g. Ophael's Cincture), no cross-source graft. Invariant: 9 solver-active.
-    out = build_dataset.build()
+    out = _build()
 
     def key(it):
         return it.get("source_item") or it.get("variant_id") or it.get("name")
