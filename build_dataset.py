@@ -2935,7 +2935,7 @@ def build() -> dict:
     with open(os.path.join(COMPENDIUM_DIR, "minor_artifact_capacity.csv"), newline="", encoding="utf-8") as fh:
         check_list_members(out["items"], artifact_records, csv.DictReader(fh))
 
-    # #1432 changes only the exported effect. The four raw fallbacks stay in the census.
+    # Correct charged absorption at export only. Raw fallbacks stay in the census.
     from src.charged_absorption import correct_exports
     correct_exports(out["items"], GEARPLANNER_ITEMS_PATH, artifact_records, _wiki_affixes["records"])
 

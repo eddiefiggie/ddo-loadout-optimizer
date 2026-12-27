@@ -89,12 +89,18 @@ def test_passive_shield_charge_receipts_reject_drift():
                 _verified_passive_charge_affix(dict(host, affixes=effects))
 
 
-# #1432 — the old priority is an alternate lookup only on these four receipts.
+# #1432 — the old priority is an alternate lookup only on these reviewed receipts.
 _CHARGED_ABSORPTION = {
     "Dream of the Worldshaper": (11, "Cloak", "Spell Absorption", 5, 1, "passive"),
     "Legendary Dream of the Worldshaper": (35, "Cloak", "Spell Absorption", 20, 5, "passive"),
     "Crystalline Gauntlets": (29, "Gloves", "Spell Absorption", 20, 10, "passive"),
     "Demogorgon's Reign": (35, "Trinket", "Curse Absorption", 10, 10, "unspecified"),
+    "Epic Phiarlan Mirror Cloak": (20, "Cloak", "Spell Absorption", 5, 1, "passive"),
+    "Legendary Phiarlan Mirror Cloak": (30, "Cloak", "Spell Absorption", 20, 5, "passive"),
+    "Jeweled Cloak (level 13)": (13, "Cloak", "Spell Absorption", 5, 5, "passive"),
+    "Jeweled Cloak (level 14)": (14, "Cloak", "Spell Absorption", 8, 8, "passive"),
+    "The Two-Headed Platinum Piece": (29, "Trinket", "Spell Absorption", 50, 10, "passive"),
+    "Mantle of the Worldshaper": (5, "Cloak", "Spell Absorption", 5, 1, "passive"),
 }
 
 
