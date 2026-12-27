@@ -84,6 +84,44 @@
         "Spell Absorption — 5 Charges (Recharged/Day: 1)"
       ],
       "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8117773261"
+    },
+    "Jeweled Cloak (level 23)": {
+      "name": "Jeweled Cloak (level 23)",
+      "url": "/page/Item:Jeweled_Cloak_(level_23)",
+      "ml": 23,
+      "slot": "Cloak",
+      "item_revision": 650027,
+      "lines": [
+        null,
+        null,
+        "Spell Absorption - 20 Charges (Recharged/Day: 10)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8119999661"
+    },
+    "Jeweled Cloak (level 24)": {
+      "name": "Jeweled Cloak (level 24)",
+      "url": "/page/Item:Jeweled_Cloak_(level_24)",
+      "ml": 24,
+      "slot": "Cloak",
+      "item_revision": 650021,
+      "lines": [
+        null,
+        null,
+        "Spell Absorption - 20 Charges (Recharged/Day: 10)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8119999661"
+    },
+    "Jeweled Cloak (level 25)": {
+      "name": "Jeweled Cloak (level 25)",
+      "url": "/page/Item:Jeweled_Cloak_(level_25)",
+      "ml": 25,
+      "slot": "Cloak",
+      "item_revision": 649321,
+      "lines": [
+        null,
+        "Spell Absorption - 25 Charges (Recharged/Day: 10)"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8120280220"
     }
   }
 }

@@ -3244,8 +3244,6 @@ def test_insight_receipts_restore_exact_intake_and_preserve_scope():
         held = []
         if index in (3214, 4546):
             held = [dict(name="Action Boost Charges", type="Enhancement", value="3")]
-        if index in (3379, 3380, 3381):
-            held = [dict(name="Spell Absorption clicky", type="Bool", value=1)]
         assert item["affixes"] == held
         proof = records[name]
         field = proof["insight"]
@@ -3260,6 +3258,9 @@ def test_insight_receipts_restore_exact_intake_and_preserve_scope():
         grant = dict(name=historical["name"], type=historical["from"], value=str(value))
         restored = source.resolve_raw(item, metadata)["affixes"]
         assert restored[pos] == grant and restored.count(grant) == 1
+        if index in (3379, 3380, 3381):
+            absorption = dict(name="Spell Absorption clicky", type="Bool", value=1)
+            assert restored[-1] == absorption and restored.count(absorption) == 1
         for key, bad in (("raw", 1 - pos), ("typed_index", typed + 1), ("printed_index", 9),
                          ("tooltip", field["tooltip"].replace("Insight", "Competence")),
                          ("tooltip", field["tooltip"].split(",")[0]), ("typed_sha256", "changed")):
@@ -6763,10 +6764,10 @@ def test_jeweled_cloak_magnetism_remains_chest_only_presence():
     proof = source._rows(source.RECEIPTS)[name]
     label = "Magnetism +108 (only from chest)"
     assert item["name"] == name and meta["revid"] == proof["revision"] == 650027
-    assert item["affixes"] == [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+    assert item["affixes"] == []
     assert source.restore(item, meta, proof)["affixes"] == [
         dict(name="Elemental Resistance", type="Competence", value="10"),
-        dict(name=label, type="Bool", value=1), item["affixes"][0],
+        dict(name=label, type="Bool", value=1), dict(name="Spell Absorption clicky", type="Bool", value=1),
     ]
     wrong = deepcopy(proof)
     wrong["occurrences"][0]["tooltip"] += " "

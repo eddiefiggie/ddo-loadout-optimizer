@@ -1,4 +1,4 @@
-"""#1432 — correct exported presence labels, retaining raw ownership.
+"""#1432 — correct exported presence labels, retaining raw ownership except for the three verified epic cloaks (#1437).
 
 Direct rendered receipts on #911, 2026-12-27 UTC:
 https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8112944601
@@ -37,6 +37,29 @@ _DIRECT_RECEIPTS = (
 )
 
 
+# The original literal receipts sign the historical Bool carrier. Reconstruct
+# it before resolving their independent resistance and chest-only placements.
+_OWNED = (
+    (3379, "Jeweled Cloak (level 23)", 23, "Cloak", 650027, 2, "Spell Absorption", 20, 10, 4),
+    (3380, "Jeweled Cloak (level 24)", 24, "Cloak", 650021, 2, "Spell Absorption", 20, 10, 5),
+    (3381, "Jeweled Cloak (level 25)", 25, "Cloak", 649321, 1, "Spell Absorption", 25, 10, 4),
+)
+OWNED_HOSTS = {row[1]: row for row in _OWNED}
+
+
+def restore_presence(item, proof, observation, typed):
+    name = item["name"]
+    _, _, ml, slot, rev, ordinal, effect, charges, daily, _ = OWNED_HOSTS[name]
+    label = f"{effect} - {charges} Charges (Recharged/Day: {daily})"
+    if (item["affixes"] != [] or typed["revid"] != rev or proof["revision"] != rev
+            or proof["url"] != observation["url"] or observation["name"] != name
+            or observation["item_revision"] != rev or observation["ml"] != ml or observation["slot"] != slot
+            or observation["lines"] != [None] * ordinal + [label]
+            or any(a[0] in (effect, effect + " clicky") for a in typed["affixes"])):
+        raise ValueError(f"{name}: changed passive absorption receipt or duplicate ownership")
+    return dict(item, affixes=[dict(name=effect + " clicky", type="Bool", value=1)])
+
+
 def correct_exports(items, raw_path, meta, typed):
     path = Path(raw_path)
     with path.open(encoding="utf-8") as stream:
@@ -49,28 +72,42 @@ def correct_exports(items, raw_path, meta, typed):
 
 
 def apply_receipts(items, raw, meta, typed, prefixes, observations):
-    if observations.keys() != {row[1] for row in _DIRECT_RECEIPTS}:
+    if observations.keys() != {row[1] for row in _DIRECT_RECEIPTS + _OWNED}:
         raise ValueError("changed direct spell absorption host list")
-    for index, name, ml, slot, revision, ordinal, effect, charges, daily, output in _RECEIPTS + _DIRECT_RECEIPTS:
+    for index, name, ml, slot, revision, ordinal, effect, charges, daily, output in _RECEIPTS + _DIRECT_RECEIPTS + _OWNED:
         prefix = observations[name] if name in observations else prefixes[name]
         # The Mantle receipt uses an em dash. Keep original prefix comparisons exact.
         dash = "—" if revision == 700356 else "-"
         label = f"{effect} {dash} {charges} Charges (Recharged/Day: {daily})"
         old = effect + " clicky"
-        if (raw[index]["name"] != name or raw[index]["affixes"] != [dict(name=old, type="Bool", value=1)]
+        expected = [] if name in OWNED_HOSTS else [dict(name=old, type="Bool", value=1)]
+        if (raw[index]["name"] != name or raw[index]["affixes"] != expected
                 or meta[name]["revid"] != revision or typed[name]["revid"] != revision
                 or prefix["item_revision"] != revision or prefix["name"] != name
                 or prefix["ml"] != ml or prefix["slot"] != slot
                 or prefix["lines"][ordinal:ordinal + 1] != [label]):
             raise ValueError(f"{name}: changed absorption receipt or fallback")
-        host, = [v for v in items if v["variant_id"] == name]
-        affix, = [a for a in host["affixes"] if a["stat"] in (old, effect)]
-        if output >= len(host["affixes"]) or host["affixes"][output] is not affix:
-            raise ValueError(f"{name}: changed absorption export position")
-        if (host["source_item"] != name or host["wiki_url"] != "https://ddowiki.com" + prefix["url"]
-                or host["ml"] != ml or host["minimum_level"] != ml or host["slot"] != slot
-                or affix["bonus_type"] != "Bool" or affix["value"] != 1 or affix["stat"] != old
-                or affix["eligible"] is not True or affix["unit"] != "flat"):
-            raise ValueError(f"{name}: changed absorption export")
-        affix.update(stat=effect, charges=charges, recharge_per_day=daily, legacy_clicky=True,
-                     activation="passive" if effect == "Spell Absorption" else "unspecified")
+        variants = {name: None}
+        if index == 3379:
+            variants = {name: "Unknown", name + " [End chest]": "End chest",
+                        name + " [Chain end reward]": "Chain end reward"}
+        hosts = [v for v in items if v["variant_id"] in variants or v.get("acquisition_base") == name]
+        if len(hosts) != len(variants) or {v["variant_id"] for v in hosts} != variants.keys():
+            raise ValueError(f"{name}: changed absorption variants")
+        for host in hosts:
+            variant = host["variant_id"]
+            if index == 3379 and (host.get("acquisition_origin") != variants[variant]
+                                  or host.get("acquisition_base", variant) != name):
+                raise ValueError(f"{name}: changed absorption origin")
+            affix, = [a for a in host["affixes"] if a["stat"] in (old, effect)]
+            if output >= len(host["affixes"]) or host["affixes"][output] is not affix:
+                raise ValueError(f"{name}: changed absorption export position")
+            if (host["source_item"] != variant or host["wiki_url"] != "https://ddowiki.com" + prefix["url"]
+                    or host["ml"] != ml or host["minimum_level"] != ml or host["slot"] != slot
+                    or affix["bonus_type"] != "Bool" or affix["value"] != 1 or affix["stat"] != old
+                    or affix["eligible"] is not True or affix["unit"] != "flat"):
+                raise ValueError(f"{name}: changed absorption export")
+            if any(k in affix and affix[k] != value for k, value in (("charges", charges), ("recharge_per_day", daily))):
+                raise ValueError(f"{variant}: changed existing charge metadata")
+            affix.update(stat=effect, charges=charges, recharge_per_day=daily, legacy_clicky=True,
+                         activation="passive" if effect == "Spell Absorption" else "unspecified")

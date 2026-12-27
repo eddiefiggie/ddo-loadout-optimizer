@@ -32706,13 +32706,7 @@
         "affix_carrier_source": "partial:lines:ed8d5425c764c0e66e7a69a011410aa65a22183f5846c132e9d5c1a907d1c282"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jeweled Cloak (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -32722,13 +32716,7 @@
         "literal_wiki_source": "f10350aacc09c749472e2860b54bedfb8b4e30c184b8026965fb1900f8433e34"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jeweled Cloak (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -32740,13 +32728,7 @@
         "literal_wiki_source": "82ec762167ff3a0a970f6788abc974bc0ab9e470fb97cbf5988376c470445885"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jeweled Cloak (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
