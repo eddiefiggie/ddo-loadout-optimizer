@@ -6,6 +6,7 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
+from src import charged_absorption
 from src.harvest_affixes import ROMAN_VOID_LORE, fmt, offhand_affixes, _OFFHAND_RECEIPTS
 
 SHARD = Path(__file__).resolve().parents[1] / "data/seed/compendium/wiki_item_affixes.json"
@@ -4120,6 +4121,9 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if name in charged_absorption.CARRIER_FILES:
+        path = SHARD.with_name(charged_absorption.CARRIER_FILES[name])
+        item = charged_absorption.restore_carrier(item, _records(path, path.stat().st_mtime_ns)[name], receipt)
     if name in ROMAN_VOID_LORE:
         item = dict(item, affixes=_roman_void_tail(item, receipt))
     if "armor_effect_source" in item:

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from unittest import TestCase
 
-from src.charged_absorption import apply_receipts, restore_presence
+from src.charged_absorption import CARRIER_FILES, apply_receipts, restore_carrier, restore_presence
 
 
 def test_charged_absorption_preserves_fallbacks_and_rejects_drift():
@@ -35,6 +35,8 @@ def test_charged_absorption_preserves_fallbacks_and_rejects_drift():
         entry = raw[index]
         name = entry["name"]
         p = observations[name] if name in observations else prefixes[name]
+        if name in CARRIER_FILES:
+            entry = restore_carrier(entry, p, typed[name])
         if index in (3379, 3380, 3381):
             assert entry["affixes"] == []
             proof = load("literal_item_grants")["records"][name]
@@ -85,3 +87,58 @@ def test_charged_absorption_preserves_fallbacks_and_rejects_drift():
             with TestCase().assertRaises(ValueError, msg=(name, key)):
                 apply_receipts(deepcopy(hosts), raw, meta, typed, prefixes, observations)
             record[key] = original
+
+
+def test_nine_passive_sources_reconstruct_exactly_once_before_other_owners():
+    from src import wiki_affix_carriers as carriers
+    from src import charged_absorption as absorption
+
+    directory = carriers.SHARD.parent
+    raw = json.loads((directory / "raw/gearplanner_items.json").read_bytes())
+    typed = json.loads(carriers.SHARD.read_bytes())["records"]
+    expected = dict(name="Spell Absorption clicky", type="Bool", value=1)
+    # Raw record, host, revision, printed ordinal and historical carrier index.
+    rows = (
+        (2163, "Epic Phiarlan Mirror Cloak", 630272, 4, 4),
+        (4859, "Legendary Phiarlan Mirror Cloak", 632696, 4, 4),
+        (3377, "Jeweled Cloak (level 13)", 650022, 2, 2),
+        (3378, "Jeweled Cloak (level 14)", 650017, 2, 2),
+        (7792, "The Two-Headed Platinum Piece", 635447, 3, 2),
+        (5687, "Mantle of the Worldshaper", 700356, 2, 1),
+        (1577, "Dream of the Worldshaper", 715859, 1, 1),
+        (4085, "Legendary Dream of the Worldshaper", 715860, 1, 1),
+        (1179, "Crystalline Gauntlets", 681172, 2, 2),
+    )
+    for index, name, revision, ordinal, position in rows:
+        item = raw[index]
+        assert item["name"] == name and item["affixes"] == []
+        assert ("occurrence_source" in item) == (index in (1577, 4085))
+        actual_rev, result = carriers.carrier_affixes(item)
+        assert actual_rev == revision and result[position] == expected and result.count(expected) == 1
+        assert item["affixes"] == []
+        for bad in (dict(item, affixes=[expected]), dict(item, affix_carrier_source="partial:lines:changed")):
+            with TestCase().assertRaises(ValueError):
+                carriers.carrier_affixes(bad)
+        if "occurrence_source" in item:
+            with TestCase().assertRaises(ValueError):
+                carriers.carrier_affixes(dict(item, occurrence_source="changed"))
+        path = directory / absorption.CARRIER_FILES[name]
+        observation = json.loads(path.read_bytes())["records"][name]
+        receipt = typed[name]
+        restore = absorption.restore_carrier
+        assert restore(item, observation, receipt) == dict(item, affixes=[expected])
+        lines = observation["lines"].copy()
+        lines[ordinal] += " "
+        for bad in (dict(observation, lines=observation["lines"] + [observation["lines"][ordinal]]),
+                    dict(observation, lines=lines), dict(observation, item_revision=revision + 1),
+                    dict(observation, url="/page/Item:Other"), dict(observation, slot="Ring"),
+                    dict(observation, ml=0), dict(observation, name="Other")):
+            with TestCase().assertRaises(ValueError):
+                restore(item, bad, receipt)
+        for label in ("Spell Absorption", "Spell Absorption clicky"):
+            with TestCase().assertRaises(ValueError):
+                restore(item, observation, dict(receipt, affixes=receipt["affixes"] + [[label, "Bool", 1]]))
+        with TestCase().assertRaises(ValueError):
+            restore(item, observation, dict(receipt, revid=revision + 1))
+        with TestCase().assertRaises(ValueError):
+            restore(item, observation, dict(receipt, unread=["unknown"]))
