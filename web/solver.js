@@ -258,6 +258,30 @@ function slotConstraintBodies(xVars, slotConstraints) {
   return bodies;
 }
 
+// #1427 — https://ddowiki.com/index.php?title=Arcane_spell_failure&oldid=723385
+// Global item reductions share one maximum. Untyped is the catalog carrier
+// for Dexterity, not a ruling on its bonus type. Twilight is host-local,
+// filigrees stack separately, and a Bool Lesser Arcane Sigil has no magnitude.
+const ASF_ITEM_KEYS = ["Arcane Casting Dexterity||Untyped", "Arcane Casting Dexterity||Enhancement"];
+function groupGlobalAsf(zByBucket, creditMeta, extraConstraints) {
+  if (!ASF_ITEM_KEYS.every(key => zByBucket.has(key))) return;
+  if (!ASF_ITEM_KEYS.every(key => zByBucket.get(key).some(z => !creditMeta.has(z.name)))) return;
+  const sources = ASF_ITEM_KEYS.flatMap(key => zByBucket.get(key));
+  const gear = sources.filter(z => !creditMeta.has(z.name));
+  if (gear.length !== sources.length) {
+    // A declared non-item credit competes only in its original type.
+    // Keep both type floors intact and constrain just the item choices.
+    for (const z of gear) z.sharedAsf = true;
+    extraConstraints.push(gear.map(z => z.name).join(" + ") + " <= 1");
+    return;
+  }
+  for (const key of ASF_ITEM_KEYS) {
+    for (const z of zByBucket.get(key)) z.sourceType = key.split("||")[1];
+    zByBucket.delete(key);
+  }
+  zByBucket.set("Arcane Casting Dexterity||Global ASF reduction", sources);
+}
+
 function buildProgram(model) {
   const originView = (typeof originExclusionView === "function" ? originExclusionView
     : require("./model.js").originExclusionView)(model.excludedTypes);
@@ -1738,6 +1762,8 @@ function buildProgram(model) {
   // placed FOR it. Items are still free to be chosen for their other stats, which
   // is the correct reading — the player excluded a bonus type, not an item.
   for (const key of excludedBuckets) zByBucket.delete(key);
+  // Honor individual type exclusions before applying the item rule.
+  groupGlobalAsf(zByBucket, creditMeta, extraConstraints);
 
   for (const [key, floorValue] of creditBuckets) {
     // NOTE on the skip interaction: a bucket deleted just above is absent from
@@ -2331,7 +2357,7 @@ function breakdownByTarget(program, prim, precomputedVisible) {
             ? { kind: "declared", label: DECLARED_LABEL }
             : sourceOf(z.gates[0]);
           parts.push({
-            bonus_type: bonusType, value: z.value, source: src.label, sourceKind: src.kind,
+            bonus_type: z.sourceType || bonusType, value: z.value, source: src.label, sourceKind: src.kind,
             slot: src.slot != null ? src.slot : null,
             setYieldingSlots: src.setYieldingSlots || null,
             // host variant_id(s) driving this contribution — worn is its own item;
@@ -2396,10 +2422,14 @@ function rawTotalOf(program, prim, stat) {
   let total = 0;
   for (const [key, zs] of program.zByBucket) {
     if (!bucketCountsFor(key, stat)) continue;
+    // When a credit keeps ASF types separate, only the bucket that
+    // actually seated gear can substitute a stronger equipped item (#626).
+    const allowGear = !zs.some(z => z.sharedAsf) ||
+      zs.some(z => z.gates.length && prim(z.name) > 0.5);
     let best = 0;
     for (const z of zs) {
       const available = prim(z.name) > 0.5
-        || (z.gates.length > 0 && z.gates.every((g) => prim(g) > 0.5));
+        || (allowGear && z.gates.length > 0 && z.gates.every((g) => prim(g) > 0.5));
       if (available && z.value > best) best = z.value;
     }
     total += best;
@@ -3734,6 +3764,7 @@ function buildCeilingCensus(program, prim) {
     if (stat === _UTILITY_SENTINEL) continue; // #91 (KTD1) — not a stat; no per-stat parts
     const bonusTypes = [];
     let unusedSources = 0, total = 0, ceiling = 0, allFilled = true;
+    let asfGain = 0, asfTaken = 0;
 
     // U2 (#290/#291) — a target's census spans its own buckets plus its
     // cross-add source stats' (bucketCountsFor), the same reach every other
@@ -3772,7 +3803,15 @@ function buildCeilingCensus(program, prim) {
         // A bucket caps at one contributor, so at most one z is on.
         if (prim(z.name) > 0.5) taken = z.value;
       }
-      if (taken < best) allFilled = false;
+      const sharedAsf = ASF_ITEM_KEYS.includes(key) && zs.some(z => z.sharedAsf);
+      if (sharedAsf) {
+        // #1427 — credits retain their individual floors. Only one item
+        // can improve on its own floor, even when both types have gear.
+        const floor = program.creditBuckets.get(key) || 0;
+        asfGain = Math.max(asfGain, best - floor);
+        asfTaken += taken - floor;
+        best = floor;
+      } else if (taken < best) allFilled = false;
       total += taken;
       ceiling += best;  // finite: the bucket was skipped above unless it holds a live z
       unusedSources += live.filter((z) => prim(z.name) <= 0.5).length;
@@ -3780,10 +3819,16 @@ function buildCeilingCensus(program, prim) {
       // The absent-bonus-type bucket keys as the string "null" (equivType returns
       // the type unchanged, and it is null). Render it as a word — a player must
       // never be shown the literal "null" as a bonus type.
+      if (sharedAsf) {
+        if (!bonusTypes.includes("Global ASF reduction")) bonusTypes.push("Global ASF reduction");
+        continue;
+      }
       const type = key.split("||")[1];
       bonusTypes.push(type === "null" || type === "undefined" ? "untyped" : type);
     }
 
+    ceiling += asfGain;
+    if (asfTaken < asfGain) allFilled = false;
     out.push({ stat, total, ceiling, bonusTypes, unusedSources, allFilled });
   }
   return out;

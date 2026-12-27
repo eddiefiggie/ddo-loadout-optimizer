@@ -3308,6 +3308,10 @@
    */
   function saturationSentence(e) {
     const types = e.bonusTypes || [];
+    // #1427 — the shared maximum is a stacking rule, not a bonus type.
+    if (e.stat === "Arcane Casting Dexterity" && types.includes("Global ASF reduction")) {
+      return `${e.stat} is at its ceiling of ${e.total}%. Only the highest global item reduction applies.`;
+    }
     const art = (t) => `${/^[aeiou]/i.test(t) ? "an" : "a"} ${t} bonus`;
     const named = types.length === 1
       ? art(types[0])

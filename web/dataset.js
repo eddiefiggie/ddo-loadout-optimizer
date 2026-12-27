@@ -67,6 +67,10 @@ function normalizeAffix(a) {
   } else if (a.unit == null) {
     a.unit = "flat";
   }
+  // #1427 — https://ddowiki.com/index.php?title=Arcane_Casting_Dexterity&oldid=270270
+  // Lesser, regular and Greater are percentage points even on bare-number gear.
+  if (a.name === "Arcane Casting Dexterity" && a.type === "Untyped" &&
+      [5, 10, 15].includes(a.value)) a.unit = "pct";
   return a;
 }
 
