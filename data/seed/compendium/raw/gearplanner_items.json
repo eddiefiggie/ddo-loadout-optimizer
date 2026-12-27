@@ -60229,13 +60229,7 @@
         "url_source": "wiki_receipt_path:3e1e59c045dd58e8ca5ff6bedebf809810e3aa7427fa6f11b3749c021bf8831a"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Pale Rod",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -69667,13 +69661,7 @@
         "armor_effect_source": "6c4a135bded54cc1b408f78e48ed4aa7d362eec332ef0e99146d80a757440dae"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Skull Fetish Mask",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",

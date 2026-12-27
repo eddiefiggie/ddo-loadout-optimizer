@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12272026.3 fixes [Void Lore on two items](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1435). [Pale Rod](https://ddowiki.com/index.php?title=Item:Pale_Rod&oldid=633869) and [Skull Fetish Mask](https://ddowiki.com/index.php?title=Item:Skull_Fetish_Mask&oldid=718598) now credit both Negative Energy and Poison spell critical chance. Their [Equipment bonuses](https://ddowiki.com/index.php?title=Spell_Lore&oldid=682774) are 16% and 13% respectively. Equipping both gives 16% in each school.
+
 Build 12272026.2 extends [Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434) priority credit to the Epic and Legendary Phiarlan Mirror Cloaks, level 13 and 14 Jeweled Cloaks, The Two-Headed Platinum Piece and Mantle of the Worldshaper. Each item shows its own charges and daily recharge. The priority counts presence once, and saved clicky priorities still work.
 
 Build 12272026.1 fixes [absorption priorities](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1432). Both Dream of the Worldshaper cloaks and Crystalline Gauntlets now count toward [Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434). Demogorgon's Reign counts toward [Curse Absorption](https://ddowiki.com/index.php?title=Curse_Absorption&oldid=601294). Each priority counts presence once. Charges and daily recharge appear on each item. A saved clicky priority still finds these items when the corresponding neutral priority is absent.
@@ -304,7 +306,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12272026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12272026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

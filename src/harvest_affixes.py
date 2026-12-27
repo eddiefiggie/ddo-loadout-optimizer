@@ -396,6 +396,27 @@ def _fixed_destruction():
                 (r["effect"], int(r["position"])) for r in csv.DictReader(stream)}
 
 
+# #1435, #911 receipts 8119176776 and 8119677434. The item tooltips and
+# Spell Lore r682774 grant passive Equipment critical chance to Negative
+# Energy and Poison spells. Printed, typed and exported positions coincide.
+# Identity, item revision, zero-based ordinal, printed numeral, percentage.
+ROMAN_VOID_LORE = {
+    "Pale Rod": (("/page/Item:Pale_Rod", 20, "Clubs", "Pale Rod", "Weapon"), 633869, 3, "VI", 16),
+    "Skull Fetish Mask": (("/page/Item:Skull_Fetish_Mask", 9, "Head items", "Skull Fetish Mask", "Helm"),
+                          718598, 1, "III", 13),
+}
+
+
+def _roman_void_source(key, affixes, revision):
+    identity, expected_revision, position, _, percent = ROMAN_VOID_LORE[key[3]]
+    source = {"name": "Negative Lore", "type": "Equipment", "value": str(percent)}
+    if (key != identity or revision != expected_revision
+            or affixes[position:position + 1] != [source]
+            or [a for a in affixes if a["name"] in ("Negative Lore", "Poison Lore")] != [source]):
+        raise ValueError(f"Recheck Equipment Void Lore on {key[3]}")
+    return affixes[position]
+
+
 _SHROUD_NAME = "Shroud of the Abbot"
 _SHROUD_PATH = "/page/Item:Shroud_of_the_Abbot"
 
@@ -696,6 +717,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
         sources = [source for _, source in equipment_lore.get(key, [])]
         if item["name"] == _SHROUD_NAME or item.get("url") == _SHROUD_PATH:
             sources.append(_shroud_void_lore(key, item["affixes"], recs.get(_SHROUD_NAME, {}).get("revid")))
+        if item["name"] in ROMAN_VOID_LORE:
+            sources.append(_roman_void_source(key, item["affixes"], recs.get(item["name"], {}).get("revid")))
         for source in sources:
             if source["name"] == "Negative Lore":
                 affixes = list(item["affixes"])

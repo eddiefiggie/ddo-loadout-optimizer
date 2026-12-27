@@ -10,11 +10,12 @@ const { resolveBundle } = require("../web/wizard");
   const { dataset, highs, vocab } = await solveEnv();
   async function pinned(items, targets, declaredCredits = {}) {
     const slotConstraints = Object.fromEntries(items.map(item =>
-      [item.slot, { type: "pin", variant_id: item.variant_id }]));
+      [item.slot === "Weapon" ? "Main Hand" : item.slot, { type: "pin", variant_id: item.variant_id }]));
     const result = await solveLexicographic(buildModel(items, {
       mlCap: 36, targets, declaredCredits, slotConstraints
     }), highs);
     assert.strictEqual(result.status, "optimal");
+    assert.deepStrictEqual(result.chosen.map(c => c.variant.variant_id).sort(), items.map(i => i.variant_id).sort());
     return result.perTarget;
   }
   await atest("Both Ghostly tiers retain one pair of Enhancement stealth grants", async () => {
@@ -50,6 +51,23 @@ const { resolveBundle } = require("../web/wizard");
     assert.deepStrictEqual(await pinned(overlap, targets), expected(23));
     assert.deepStrictEqual(await pinned([...overlap, item("Drow Priestess' Mantle")], targets), expected(31));
     assert.deepStrictEqual(await pinned([item("Epic Vulkoorim Pendant")], ["Healing Lore"]), { "Healing Lore": 16 });
+  });
+  for (const [name, amount] of [["Pale Rod", 16], ["Skull Fetish Mask", 13]]) {
+    await atest("#1435 Equipment Void Lore on " + name, async () => {
+      const host = dataset.items.find(v => v.variant_id === name);
+      assert.deepStrictEqual(await pinned([host], ["Void Lore", "Poison Lore", "Healing Lore", "Fire Lore"]),
+        {"Void Lore": amount, "Poison Lore": amount, "Healing Lore": 0, "Fire Lore": 0});
+      assert.deepStrictEqual(host.affixes.filter(a => a.name === "Poison Lore")
+        .map(a => [a.type, a.value, a.eligible, a.via]), [["Equipment", amount, true, "Void Lore"]]);
+    });
+  }
+  await atest("#1435 highest Equipment once plus separate Insight on both channels", async () => {
+    const hosts = ["Pale Rod", "Skull Fetish Mask", "Drow Priestess' Mantle"]
+      .map(name => dataset.items.find(v => v.variant_id === name));
+    const targets = ["Poison Lore", "Void Lore"];
+    for (const [items, value] of [[hosts.slice(0, 2), 16], [hosts, 24], [hosts.slice(1), 21]]) {
+      assert.deepStrictEqual(await pinned(items, targets), {"Poison Lore": value, "Void Lore": value});
+    }
   });
   await atest("Insightful Void Lore credits both wizard targets once and uses the strongest Insight", async () => {
     const targets = ["Void Lore", "Poison Lore"];

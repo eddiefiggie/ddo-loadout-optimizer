@@ -448,7 +448,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1311 adds twenty-five derived damage components; #1312 attributes one Bluff component.
   // #1321 adds the printed Bluff component on Rahl's Might.
   // #1347 adds the Poison Lore companion on the base and upgraded Shroud.
-  assert.strictEqual(total, 46394, "post-normalize pool size");
+  // #1435 adds a derived Poison Lore companion to Pale Rod and Skull Fetish Mask.
+  assert.strictEqual(total, 46396, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
