@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12272026.6 uses verified Wiki records for [Arcane Casting Dexterity](https://ddowiki.com/index.php?title=Arcane_Casting_Dexterity&oldid=270270) on 12 items. The catalog and [spell failure calculations](https://ddowiki.com/index.php?title=Arcane_spell_failure&oldid=723385) stay unchanged.
+Build 12272026.6 sources [Arcane Casting Dexterity](https://ddowiki.com/index.php?title=Arcane_Casting_Dexterity&oldid=270270) on 12 items. The catalog and [spell failure calculations](https://ddowiki.com/index.php?title=Arcane_spell_failure&oldid=723385) stay unchanged.
 
 Build 12272026.5 uses verified DDO Wiki records for nine more [passive Spell Absorption](https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434) effects. The [item catalog, charge labels and saved priorities](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911) stay unchanged.
 
