@@ -14,7 +14,7 @@ test("#1322 Palisade absorbs curses passively in its off-hand slot", async () =>
   assert.ok(vocab.presence.has(passive));
   const cases = [
     ["Palisade, the Ward of Karliath", "Off Hand", [0, 1, 15, 1]],
-    ["Demogorgon's Reign", "Trinket", [1, 0, 0, 0]],
+    ["Demogorgon's Reign", "Trinket", [0, 1, 0, 0]], // #1432 neutral presence, activation unspecified
     ["Reflection of the Artblade", "Main Hand", [1, 0, 0, 0]]
   ];
   for (const [name, slot, expected] of cases) {

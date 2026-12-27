@@ -884,7 +884,12 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
     const craftLines = [];
     const noDropLines = [];
     const sourceLines = [];
+    const chargeLines = [];
     for (const it of view.loadout) {
+      // #1432 — item-local charge disclosures belong below the import split.
+      for (const a of it.affixes || []) {
+        if (a.activation && Proj.chargeDetail(a)) chargeLines.push(`  ${it.slot} (${it.item}) — ${fmtAffix(a)}`);
+      }
       for (const aug of it.augments || []) {
         const eff = affixList(aug.affixes, (s) => s);
         augLines.push(`  ${it.slot} (${it.item}) — ${aug.name}${eff ? `: ${eff}` : ""}`);
@@ -927,6 +932,11 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
       rl.push("#");
       say("Drop-source disclosure (per the DDO wiki)");
       noDropLines.forEach(say);
+    }
+    if (chargeLines.length) {
+      rl.push("#");
+      say("Charges per item");
+      chargeLines.forEach(say);
     }
     // #866 — where each item comes from, as the Loadout card words it.
     if (sourceLines.length) {

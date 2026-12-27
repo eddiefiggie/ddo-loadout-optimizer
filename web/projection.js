@@ -161,6 +161,12 @@
     return [...affixes, ...v.upgrade_tiers.map(n => ({effect_detail: "Upgradeable - Tier " + n}))];
   }
 
+  function chargeDetail(a) {
+    if (a.charges == null || a.recharge_per_day == null) return "";
+    const mode = a.activation === "unspecified" ? "" : "passive, ";
+    return ` (${mode}${a.charges} charges, recharges ${a.recharge_per_day} per day)`;
+  }
+
   function affixLabel(a, opts) {
     if (!a) return "";
     if (a.effect_detail && !a.stat && !a.name) return a.effect_detail;
@@ -178,7 +184,10 @@
     // gutter, and printing a check beside it says "present" twice, in two
     // vocabularies, for one fact. Every export keeps the mark, because there is no
     // gutter there to carry it.
-    if (isPresenceType(bt)) return (opts && opts.mark === false) ? name : `✓ ${name}`;
+    if (isPresenceType(bt)) {
+      const detail = a.activation ? chargeDetail(a) : "";
+      return ((opts && opts.mark === false) ? name : `✓ ${name}`) + detail;
+    }
     const type = bt && bt !== "Enhancement" ? ` ${bt}` : "";
     return `${name} +${a.value}${a.unit === "pct" ? "%" : ""}${type}`;
   }
@@ -338,6 +347,9 @@
       if (!cover.has(key)) cover.set(key, { stats: [], presence: false });
       const e = cover.get(key);
       if (own != null && e.stats.indexOf(own) === -1) e.stats.push(own);
+      // A saved priority can credit the old key. Its contribution is already
+      // shown by this neutral chip, so the card must not add a residual row.
+      if (a.legacy_clicky) e.stats.push(own + " clicky");
       if (isPresence(a)) e.presence = true;
     }
     return cover;
@@ -3942,7 +3954,7 @@
     // model.js; re-exported so exporters can recognize the sentinel row)
     utilityLine, utilityPriceLine, utilityUnsecuredLines, UTILITY_SENTINEL: UTILITY_NAME,
     // pure primitives (results.js binds these; single definition, no drift)
-    carrierPresenceNote, turningGrantLabel, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
+    chargeDetail, carrierPresenceNote, turningGrantLabel, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
     attributionByTarget, whyThis, itemContributions, saturatedStats, saturationLineFor,
     // #449 (U2) — the achieved/ceiling fraction: numbers, state and wording from
     // one place, plus the once-per-document full statement.
