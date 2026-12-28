@@ -22367,6 +22367,149 @@
         "race": "excludes Warforged",
         "proficiency": "Light Armor"
       }
+    },
+    "Widow Weave Cloak": {
+      "ml": 9,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Widow_Weave_Cloak",
+      "revision": 635811,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8162382312",
+        "material": "Cloth",
+        "binding": "BtCoE",
+        "acquisition": [
+          "The Spawn of Whisperdoom — turn in Silver Goblet to Ungurz Lieutenant for a small chance"
+        ],
+        "carrier": null,
+        "neighbors": [
+          [
+            1,
+            "Web Immunity",
+            "Bool",
+            1
+          ],
+          [
+            2,
+            "Proof Against Poison",
+            "Enhancement",
+            6
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock III",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189",
+            "tooltip": "Spearblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Slashing weapons. (Damage Reduction: 6/Slash, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Yellow"
+        ],
+        "printed_ml": "9",
+        "race": "no race requirement"
+      }
+    },
+    "The Falling Darkness": {
+      "ml": 27,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "url": "/page/Item:The_Falling_Darkness",
+      "revision": 635339,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8162793998",
+        "material": "Dwarven Iron",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Flesh Maker's Laboratory (epic) end chest"
+        ],
+        "carrier": "partial:category:item:passive:c6e88d3674ce5b5988c00954497d0e52992e71175a2898160e0f74a20e1e7ca1",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            8
+          ],
+          [
+            1,
+            "Sheltering",
+            "Enhancement",
+            24
+          ],
+          [
+            2,
+            "Armor Class",
+            "Natural",
+            10
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock VII",
+            "raw": 0,
+            "printed_index": 3,
+            "typed_index": null,
+            "rank": 7,
+            "physical_dr": 14,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189",
+            "tooltip": "Spearblock VII: Passive: Reduces physical damage taken by 14, except from Bludgeoning or Slashing weapons. (Damage Reduction: 14/Slash, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Yellow or Blue or Red",
+          "Green or Orange or Purple"
+        ],
+        "printed_ml": "27",
+        "race": "no race requirement",
+        "proficiency": "Shield Proficiency (General)",
+        "separate_shield_dr": 12
+      }
     }
   }
 }

@@ -25,6 +25,8 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
     ["Epic Bramble-Casters", 20, "Gloves", 6, 5, ["Spearblock"]],
     ["Legendary Bramble-Casters", 30, "Gloves", 6, 5, ["Spearblock"]],
     ["Silken Mail", 10, "Armor", 5, 5, ["Axeblock"]],
+    ["Widow Weave Cloak", 9, "Cloak", 0, 3, ["Spearblock"]],
+    ["The Falling Darkness", 27, "Offhand", 5, 7, ["Spearblock"]],
   ]) {
     const host = dataset.items.find(h => h.variant_id === id);
     const targets = [...stats, "DR"];

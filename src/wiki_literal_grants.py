@@ -504,6 +504,8 @@ def _restore_tendon_duration(item, meta, proof):
 # Only the printed rank enters historical intake, as for Stone Wall. Physical
 # DR, bypasses and highest-applicable scope are evidence, not scored grants.
 _BLOCK_RANK_HOSTS = {
+    'Widow Weave Cloak': "70d50616576a589fa29c8e08e95028f46baf59853248b03d5e6241abf47ec38e",
+    'The Falling Darkness': "59d2165235e92fb32ba3fe98062032798d12d1c5e3586e4d45d189b56d456436",
     "Furor's Hide": "524a1056fcbc03d36fedc53b21c6f0d9f630098a70b2b1a656aaa069674c7517",
     'Ring of the Mire': "90032248b446e09738b8dea7c98c192af76bc32fc015ec22df4a6bc466a03d51",
     'Epic Ring of the Mire': "478bae53ecef9874b75b72b353fd9cc98da29563be15a532dbb779b593d92121",
