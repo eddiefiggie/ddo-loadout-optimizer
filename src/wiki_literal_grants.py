@@ -261,6 +261,7 @@ _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
     ('Staff of the Demonic Resurrector', 3): (699660, 3, 'Blighted Lore +13%', 'Blighted Lore +13%Blighted Lore +13: Passive: Your Acid, Negative, Poison and Evil spells gain a 13% Equipment bonus to their chance to critical hit.', {'name': 'Blighted Lore', 'type': 'Equipment', 'value': '13'}),
     ('Legendary Staff of the Demonic Resurrector', 3): (700285, 3, 'Blighted Lore +25%', 'Blighted Lore +25%Blighted Lore +25: Passive: Your Acid, Negative, Poison and Evil spells gain a 25% Equipment bonus to their chance to critical hit.', {'name': 'Blighted Lore', 'type': 'Equipment', 'value': '25'}),
     ('Ring of Waterbreathing', 1): (741890, 1, 'Starter', 'StarterStarter: Starter equipment cannot be traded, sold or crafted.This item cannot be fed to sentient jewels.', {'name': 'Starter', 'type': 'Bool', 'value': 1}),
+    ('Flame Blade (level 10)', 4): (742747, 4, 'Incineration', 'IncinerationIncineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with massive fire damage.', {'name': 'Incineration', 'type': 'Bool', 'value': 1}),
     ('Flame Blade (level 15)', 4): (742748, 4, 'Incineration', 'IncinerationIncineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with massive fire damage.', {'name': 'Incineration', 'type': 'Bool', 'value': 1}),
     ('Flame Blade (level 15)', 5): (742748, 5, 'Blinding Embers', ' Blinding Embers Blinding Embers: This weapon sheds tiny embers that can impair a creatures sight. If you roll a 20 when attacking and confirm the critical hit, the target will become blinded by a burst of fiery sparks.', {'name': 'Blinding Embers', 'type': 'Bool', 'value': 1}),
     ('Flame Blade (level 20)', 4): (742749, 4, 'Overwhelming Incineration', 'Overwhelming IncinerationOverwhelming Incineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with overwhelming fire damage.', {'name': 'Overwhelming Incineration', 'type': 'Bool', 'value': 1}),
@@ -431,6 +432,39 @@ def _restore_metamagic(item, meta, proof):
         raise ValueError(f"{name}: changed metamagic field, rule or owner")
     # Enhancement is only the historical rank encoding. No bonus type is stated.
     return dict(name=stat, type="Enhancement", value=str(amount))
+
+
+# #911 / 8141783671. Pin the complete ordered proof and separately the rendered
+# evidence, including prior signatures. The set and category keep their own dates.
+_RECERTIFIED = {
+    'Flame Blade (level 10)': (
+        DIRECT_PASSIVE,
+        "79a2468afc97af96f2a6130dc0ecb3c7cd3c9bfbcd228895fc805aa668e9147f",
+        "db07462b5e931155b488199f4dd93959fcd2dd00e1827f54506638645f92aa04",
+    ),
+    "Protector's Gloves": (
+        DIRECT_DR,
+        "e6a987571ef038b524f763c25bfd010b6f69fffaf78a3728c82c05ab10045aa8",
+        "f6a03cab6e0bb1ae75ae1b649701bd6c06f60d85595ea93b8a38367e5c76aefe",
+    ),
+}
+
+
+def _check_recertification(item, meta, proof, direct):
+    name = item["name"]
+    table, proof_hash, direct_hash = _RECERTIFIED[name]
+    if digest(proof) != proof_hash or digest(direct) != direct_hash:
+        raise ValueError(f"{name}: changed recertified field or historical evidence")
+    revision = direct["revision"]
+    typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+    prefix = _rows(SHARD / "passive_item_prefix_rows.json")[name]
+    if (proof["occurrences"][0]["table"] != table
+            or meta != dict(direct["prior_metadata"], revid=revision)
+            or typed != dict(direct["prior_typed_affix_receipt"], revid=revision)
+            or prefix != dict(direct["prior_passive_receipt"], item_revision=revision)
+            or item.get("affix_carrier_source") != direct["current_affix_carrier"]
+            or item.get("url_source") != direct["prior_url_source"]):
+        raise ValueError(f"{name}: changed revision, neighbor or carrier")
 
 
 def restore(item, meta, receipt=None):
@@ -3885,6 +3919,9 @@ def restore(item, meta, receipt=None):
             raise ValueError(f"{name}: duplicate literal source effect")
         out.insert(raw, grant)
         before = raw
+    if name in _RECERTIFIED:
+        direct = _rows(SHARD / (_RECERTIFIED[name][0] + ".json"))[name]
+        _check_recertification(item, meta, proof, direct)
     result = dict(item, affixes=out)
     del result["literal_wiki_source"]
     return result

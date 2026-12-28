@@ -25167,17 +25167,12 @@
         "url_source": "wiki_receipt_path:ec5f78dcaea95be8c87fc31272dd09730c35f015949a7db5c8999063105ab5af"
     },
     {
-        "affixes": [
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Flame Blade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:359bc1237d9898cbd0a0d5348d3a1416d3aed2f563009e1e613eefa3d6bc7509",
-        "affix_carrier_source": "partial:category:item:passive:55dc96375743c9e409bc5a608a24abed1bddbc5fe5f78490ee6e8e56b2a7ebcb"
+        "affix_carrier_source": "partial:category:item:passive:45c152f26c62405290ac33cf19cb51842e5b3528c08e8c3cf3ccc1ad6100ea03",
+        "literal_wiki_source": "79a2468afc97af96f2a6130dc0ecb3c7cd3c9bfbcd228895fc805aa668e9147f"
     },
     {
         "affixes": [],
@@ -62109,18 +62104,13 @@
         "affix_carrier_source": "numeric:d78df798d4d15daef44c4781377a4a6daf59c28701e27967b4a4fbe9b1188507"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "-",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Protector's Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:341ee26380b80c5f3afe38667b91e368b88e50737e2bbe2b82dd15a0e9355f11"
+        "affix_carrier_source": "partial:item:passive:0fab34149da9263829c4b2924b751b62a3e240889618b79ed9f60a55ad1b3e57",
+        "literal_wiki_source": "e6a987571ef038b524f763c25bfd010b6f69fffaf78a3728c82c05ab10045aa8"
     },
     {
         "affixes": [],

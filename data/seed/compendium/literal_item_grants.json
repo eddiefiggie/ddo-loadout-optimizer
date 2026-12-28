@@ -20716,6 +20716,44 @@
           "tooltip": "Inherent Acid Resistance - 10Inherent Acid Resistance - 10: This item provides a +10 Insight bonus to your Acid resistance."
         }
       ]
+    },
+    "Flame Blade (level 10)": {
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "url": "/page/Item:Flame_Blade_(level_10)",
+      "revision": 742747,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 4,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Incineration",
+          "tooltip": "IncinerationIncineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with massive fire damage.",
+          "direct_digest": "db07462b5e931155b488199f4dd93959fcd2dd00e1827f54506638645f92aa04"
+        }
+      ]
+    },
+    "Protector's Gloves": {
+      "ml": 1,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Protector%27s_Gloves",
+      "revision": 741886,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_damage_reduction",
+          "position": 1,
+          "raw": 0,
+          "kind": "damage_reduction",
+          "printed": "DR 1/-",
+          "tooltip": "Damage Reduction 1/-: Reduces all physical damage by 1.",
+          "direct_digest": "f6a03cab6e0bb1ae75ae1b649701bd6c06f60d85595ea93b8a38367e5c76aefe"
+        }
+      ]
     }
   }
 }
