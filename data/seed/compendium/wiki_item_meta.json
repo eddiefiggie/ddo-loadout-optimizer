@@ -22792,7 +22792,7 @@
    "ml": 10,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707103,
+   "revid": 742747,
    "quests": []
   },
   "Flame Blade (level 15)": {
@@ -55841,7 +55841,7 @@
    "quests": [
     "Sacrifices"
    ],
-   "revid": 634057
+   "revid": 741886
   },
   "Prototype I: Siren Test": {
    "ml": 18,
@@ -72259,7 +72259,7 @@
   "Thorn Blade (level 30)": 707100,
   "Flame Blade (level 1)": 707101,
   "Flame Blade (level 5)": 707102,
-  "Flame Blade (level 10)": 707103,
+  "Flame Blade (level 10)": 742747,
   "Flame Blade (level 15)": 742748,
   "Flame Blade (level 20)": 742749,
   "Flame Blade (level 25)": 742750,

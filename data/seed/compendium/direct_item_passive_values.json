@@ -6408,6 +6408,151 @@
         "/page/Insight_bonus"
       ],
       "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138663103"
+    },
+    "Flame Blade (level 10)": {
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Scimitars",
+      "url": "/page/Item:Flame_Blade_(level_10)",
+      "revision": 742747,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 3",
+        "Flaming Blast 3",
+        "Incineration"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Flame_Blade_(level_10)&oldid=742747",
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8141783671",
+      "rendered_identity": "Martial Weapon Proficiency, Accepts Sentience? No; 1.5[1d6] + 4 Fire, 18-20 / x2, Scimitar / Slashing weapons, race None, ML10, required trait None, No UMD needed, Handedness blank, WIS/WIS, `Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable`, durability30, Made from Fire, hardness8, value None, weight1 lb, location blank; spell-created, upgrades via Spell Casting to Flame Blade level15; does not uncenter monks, immune to durability damage.",
+      "printed_binding": "Bound to Character on Acquire, Expires in: 30 minutes, Destroyed on Exiting Adventure, Destroyed on Death, Destroyed after Logout, Not Bankable",
+      "rank_categories": [
+        "/page/Category:Minimum_level_10_weapons",
+        "/page/Category:Binds_to_character",
+        "/page/Category:Binds_on_acquire",
+        "/page/Category:Destroyed_on_Leaving_Adventure",
+        "/page/Category:Destroyed_on_Death",
+        "/page/Category:Destroyed_after_Logout",
+        "/page/Category:Fire_items",
+        "/page/Category:Energy_Weapons",
+        "/page/Category:Flameblade_items",
+        "/page/Category:Fiery_3_items",
+        "/page/Category:Flaming_Blast_3_items",
+        "/page/Category:Incineration_items",
+        "/page/Category:Weapons",
+        "/page/Category:Scimitars",
+        "/page/Category:Slashing_weapons",
+        "/page/Category:One-handed_weapons",
+        "/page/Category:Martial_weapons",
+        "/page/Category:Light_weapons",
+        "/page/Category:Scimitars_(level_10)",
+        "/page/Category:Weapons_with_a_WIS_attack_modifier",
+        "/page/Category:Weapons_with_a_WIS_damage_modifier",
+        "/page/Category:Named_items"
+      ],
+      "prior_metadata": {
+        "ml": 10,
+        "slot": "Weapon",
+        "type": "Scimitars",
+        "revid": 707103,
+        "quests": []
+      },
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            4
+          ],
+          [
+            "Flameblade",
+            "Bool",
+            1
+          ],
+          [
+            "Fiery",
+            "Bool",
+            1
+          ],
+          [
+            "Flaming Blast",
+            "Bool",
+            1
+          ]
+        ],
+        "revid": 707103
+      },
+      "prior_passive_receipt": {
+        "name": "Flame Blade (level 10)",
+        "url": "/page/Item:Flame_Blade_(level_10)",
+        "ml": 10,
+        "type": "Scimitars",
+        "slot": "Weapon",
+        "item_revision": 707103,
+        "category_revision": 671063,
+        "lines": [
+          "+4 Enhancement Bonus",
+          "Flameblade",
+          "Fiery 3",
+          "Flaming Blast 3"
+        ],
+        "coordinates": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "prior_affix_carrier": "partial:category:item:passive:55dc96375743c9e409bc5a608a24abed1bddbc5fe5f78490ee6e8e56b2a7ebcb",
+      "prior_url_source": "wiki_receipt_path:359bc1237d9898cbd0a0d5348d3a1416d3aed2f563009e1e613eefa3d6bc7509",
+      "prior_category_enhancement_receipt": {
+        "item": "Flame Blade (level 10)",
+        "path": "/page/Item:Flame_Blade_(level_10)",
+        "category": "Scimitars",
+        "category_revision": "671063",
+        "item_revision": "707103",
+        "ml": "10",
+        "line": "+4 Enhancement Bonus"
+      },
+      "positions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "printed_location": "",
+      "printed_damage": "1.5[1d6] + 4 Fire",
+      "printed_critical": "18-20 / x2",
+      "printed_weapon_type": "Scimitar / Slashing weapons",
+      "printed_umd": "No UMD needed",
+      "links": [
+        "/page/Enhancement_bonus",
+        "/page/Flameblade",
+        "/page/Fiery",
+        "/page/Blast_(enchantment)",
+        "/page/Incineration"
+      ],
+      "tooltips": {
+        "4": "IncinerationIncineration: This weapon stores the power of a raging inferno deep within. Occasionally, this destructive power comes to the surface, devastating enemies with massive fire damage."
+      },
+      "printed_adjacent_tooltips": [
+        "+4 Enhancement Bonus+4 Enhancement Bonus: +4 enhancement bonus to attack and damage rolls.",
+        "FlamebladeFlameblade: This blade is made of pure fire and is surprisingly light to the touch. It bypasses the Incorporeal chances of Ethereal monsters innately.",
+        "Fiery 3Fiery 3: This effect causes the edges of this weapon to burn with enchanted flames, dealing 3d6 Fire damage on each hit.",
+        "Flaming Blast 3Flaming Blast 3: This weapon burns with deadly magical fire, dealing 3d63 to 18 Fire damage on a successful hit, and an additional 3d63 to 18 Fire damage on a critical hit."
+      ],
+      "current_affix_carrier": "partial:category:item:passive:45c152f26c62405290ac33cf19cb51842e5b3528c08e8c3cf3ccc1ad6100ea03"
     }
   }
 }

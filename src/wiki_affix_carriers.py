@@ -1634,7 +1634,7 @@ _SERIES_WEAPON_LINES = {
     672552: ('Light Hammers', 20, 'Negative Energy Absorption +27%', 'Negative Resistance +36', 'Blazing 10', 'Coruscating 4'),
     672553: ('Light Hammers', 25, 'Negative Energy Absorption +31%', 'Negative Resistance +44', 'Blazing 12', 'Coruscating 5'),
     672554: ('Light Hammers', 30, 'Negative Energy Absorption +35%', 'Negative Resistance +51', 'Blazing 14', 'Coruscating 6'),
-    707103: ('Scimitars', 10, 'Flameblade', 'Fiery 3', 'Flaming Blast 3'),
+    742747: ('Scimitars', 10, 'Flameblade', 'Fiery 3', 'Flaming Blast 3'),
     742748: ('Scimitars', 15, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
     742749: ('Scimitars', 20, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
     742750: ('Scimitars', 25, 'Flameblade', 'Fiery 5', 'Flaming Blast 5'),

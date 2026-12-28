@@ -6537,6 +6537,7 @@ def test_direct_damage_reduction_preserves_exact_variant_and_tooltip():
     expected = {
         "Adamantine Bracers": (705984, 29, "DR 30/Adamantine"),
         "Garzad's Helm": (631032, 1, "DR 1/-"),
+        "Protector's Gloves": (741886, 1, "DR 1/-"),
         "Golden Greaves": (631196, 11, "DR 15/-"),
         "Epic Golden Greaves": (630145, 20, "DR 15/-"),
         "Legendary Golden Greaves": (632353, 30, "DR 15/-"),
@@ -12278,3 +12279,43 @@ def test_turmoil_ml25_restores_two_typed_resistances_before_independent_accuracy
             return {name: dict(data[name], **{key: value})} if path.stem == table else data
         with patch.object(source, "_rows", changed), TestCase().assertRaises(ValueError):
             source.restore(item, meta, proof)
+
+
+def test_recertified_flame_blade_and_protector_preserve_prior_receipts():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source, wiki_affix_carriers as carriers
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    for index, name, revision, old, position, grant in (
+        (2606, "Flame Blade (level 10)", 742747, 707103, 4, dict(name="Incineration", type="Bool", value=1)),
+        (6353, "Protector's Gloves", 741886, 634057, 1, dict(name="DR", type="-", value="1")),
+    ):
+        item, meta = raw[index], HM.load()["records"][name]
+        assert item["name"] == name and item["affixes"] == []
+        proof = source._rows(source.RECEIPTS)[name]
+        occurrence, = proof["occurrences"]
+        direct = source._rows(source.SHARD / (occurrence["table"] + ".json"))[name]
+        assert occurrence["position"] == position and occurrence["raw"] == 0
+        assert meta["revid"] == proof["revision"] == direct["revision"] == revision
+        assert direct["prior_metadata"]["revid"] == direct["prior_typed_affix_receipt"]["revid"] == old
+        assert direct["prior_passive_receipt"]["item_revision"] == old
+        assert direct["prior_passive_receipt"]["lines"] == direct["lines"][:position]
+        restored = source.restore(item, meta)
+        assert restored["affixes"] == [grant]
+        rev, ordered = carriers.carrier_affixes(restored)
+        assert rev == revision and ordered[position] == grant and ordered.count(grant) == 1
+        for field in ("tooltip", "position", "raw", "table", "kind", "printed", "direct_digest"):
+            bad = deepcopy(proof)
+            bad["occurrences"][0][field] = "changed"
+            with TestCase().assertRaises((ValueError, KeyError)):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        for bad_meta in (dict(meta, revid=old), dict(meta, ml=9), dict(meta, quests=["other"])):
+            with TestCase().assertRaises(ValueError):
+                source.restore(item, bad_meta)
+        for field in ("lines", "tooltips", "printed_adjacent_tooltips", "rank_categories",
+                      "prior_typed_affix_receipt", "prior_passive_receipt", "printed_binding",
+                      "prior_affix_carrier", "current_affix_carrier", "revision"):
+            bad = dict(direct, **{field: "changed"})
+            with TestCase().assertRaises(ValueError):
+                source._check_recertification(item, meta, proof, bad)

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12282026.1 uses the [current item tooltips](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8141783671) for Incineration on the level 10 Flame Blade and DR 1/- on Protector’s Gloves. Both items keep their existing effects and level requirements.
+
 Build 12272026.9 uses the item tooltips for [Jeweled Cloak](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138182854) and [The Turmoil Within](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138663103). The level 12 cloak retains five Spell Absorption charges and restores five daily. The level 25 rune arm retains its +5 Competence and +10 Insight bonuses to Acid Resistance. Saved priorities and scoring are unchanged.
 
 Build 12272026.8 uses the [Ruler of Ruin tooltip](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8136000381) for Kinetic Intensity. The level 11 ring retains its +12% Enhancement bonus to critical damage with Force and Physical spells. Saved priorities and scoring are unchanged.
@@ -318,7 +320,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12272026.9 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12282026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

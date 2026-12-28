@@ -321,6 +321,102 @@
         "file": "garzad-protector-no-minimum-dr.jsonl",
         "line": 1
       }
+    },
+    "Protector's Gloves": {
+      "ml": 1,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Protector%27s_Gloves",
+      "revision": 741886,
+      "lines": [
+        "Intimidate +3",
+        "DR 1/-",
+        "Protector's Heart"
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Protector%27s_Gloves&oldid=741886",
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8141783671",
+      "rendered_identity": "Minimum level None (existing documented catalog convention maps 0/no ML to 1; raw wikitext not separately captured), Clothing / Gloves, Slot Hand, race required None, `Bound to Character on Acquire`, durability30, Leather, hardness8, value None, weight0.10 lbs., Sacrifices, End reward; upgrade blank; tips non-sentient food, early-level DR and Veteran I/II starter sets.",
+      "printed_binding": "Bound to Character on Acquire",
+      "rank_categories": [
+        "/page/Category:No_minimum_level_items",
+        "/page/Category:Binds_to_character",
+        "/page/Category:Binds_on_acquire",
+        "/page/Category:Leather_items",
+        "/page/Category:Sacrifices_reward_items",
+        "/page/Category:Intimidate_%2B3_items",
+        "/page/Category:DR_1/-_items",
+        "/page/Category:Protector%27s_Heart_set_items",
+        "/page/Category:Non-sentient_food_items",
+        "/page/Category:Hand_items"
+      ],
+      "prior_metadata": {
+        "ml": 1,
+        "slot": "Gloves",
+        "type": "Hand items",
+        "quests": [
+          "Sacrifices"
+        ],
+        "revid": 634057
+      },
+      "prior_typed_affix_receipt": {
+        "affixes": [
+          [
+            "Intimidate",
+            "Competence",
+            3
+          ]
+        ],
+        "revid": 634057
+      },
+      "prior_passive_receipt": {
+        "name": "Protector's Gloves",
+        "url": "/page/Item:Protector%27s_Gloves",
+        "ml": 1,
+        "type": "Hand items",
+        "slot": "Gloves",
+        "item_revision": 634057,
+        "lines": [
+          "Intimidate +3"
+        ],
+        "coordinates": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "prior_affix_carrier": "partial:item:passive:341ee26380b80c5f3afe38667b91e368b88e50737e2bbe2b82dd15a0e9355f11",
+      "prior_url_source": "wiki",
+      "printed_ml": "None",
+      "printed_location": "Sacrifices, End reward",
+      "printed_slot": "Hand",
+      "printed_item_type": "Clothing / Gloves",
+      "links": [
+        "/page/Intimidate",
+        "/page/Competence_bonus",
+        "/page/Damage_Reduction",
+        "/page/Named_item_sets#Protector's_Heart",
+        "/page/Light_Fortification"
+      ],
+      "dr_text_content": "DRDamage Reduction 1/-: Reduces all physical damage by 1. 1/-",
+      "prior_membership": {
+        "item_path": "/page/Item:Protector%27s_Gloves",
+        "ml": "1",
+        "category": "Hand items",
+        "slot": "Gloves",
+        "membership": "Protector's Heart",
+        "source_revision": "634057",
+        "copies": "1"
+      },
+      "tooltips": {
+        "1": "Damage Reduction 1/-: Reduces all physical damage by 1."
+      },
+      "printed_adjacent_tooltips": [
+        "Intimidate +3: Passive: +3 Competence bonus to the Intimidate skill.",
+        "Protector's Heart: Light Fortification, Insight AC Bonus +1 (non-stacking)"
+      ],
+      "current_affix_carrier": "partial:item:passive:0fab34149da9263829c4b2924b751b62a3e240889618b79ed9f60a55ad1b3e57"
     }
   }
 }
