@@ -45,7 +45,12 @@ _OWNED = (
     (3380, "Jeweled Cloak (level 24)", 24, "Cloak", 650021, 2, "Spell Absorption", 20, 10, 5),
     (3381, "Jeweled Cloak (level 25)", 25, "Cloak", 649321, 1, "Spell Absorption", 25, 10, 4),
 )
-OWNED_HOSTS = {row[1]: row for row in _OWNED}
+# ML12 already exports neutral 5/5 on all three origins. Reconstruct only
+# the signed intake here. Applying the epic export fix would add legacy credit.
+_INTAKE_ONLY = (
+    (3376, "Jeweled Cloak (level 12)", 12, "Cloak", 650013, 2, "Spell Absorption", 5, 5, 4),
+)
+OWNED_HOSTS = {row[1]: row for row in _OWNED + _INTAKE_ONLY}
 
 
 # Unlike the epic cloaks, these items have signed partial carriers. Restore
@@ -83,8 +88,16 @@ def restore_carrier(item, observation, typed):
 
 def restore_presence(item, proof, observation, typed):
     name = item["name"]
-    _, _, ml, slot, rev, ordinal, effect, charges, daily, _ = OWNED_HOSTS[name]
+    index, _, ml, slot, rev, ordinal, effect, charges, daily, _ = OWNED_HOSTS[name]
     label = f"{effect} - {charges} Charges (Recharged/Day: {daily})"
+    if index == 3376:
+        if (observation["url"] != "/page/Item:Jeweled_Cloak_(level_12)"
+                or observation.get("tooltip") != label + "Spell Absorption: This effect absorbs harmful spells targeted at the wearer."
+                or observation.get("category") != "Spell Absorption items"
+                or observation.get("category_href") != "/page/Category:Spell_Absorption_items"
+                or observation.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Jeweled_Cloak_(level_12)&oldid=650013"
+                or observation.get("receipt") != "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138182854"):
+            raise ValueError(f"{name}: changed ML12 absorption source")
     if (item["affixes"] != [] or typed["revid"] != rev or proof["revision"] != rev
             or proof["url"] != observation["url"] or observation["name"] != name
             or observation["item_revision"] != rev or observation["ml"] != ml or observation["slot"] != slot
@@ -106,7 +119,7 @@ def correct_exports(items, raw_path, meta, typed):
 
 
 def apply_receipts(items, raw, meta, typed, prefixes, observations):
-    if observations.keys() != {row[1] for row in _DIRECT_RECEIPTS + _OWNED}:
+    if observations.keys() != {row[1] for row in _DIRECT_RECEIPTS} | OWNED_HOSTS.keys():
         raise ValueError("changed direct spell absorption host list")
     for index, name, ml, slot, revision, ordinal, effect, charges, daily, output in _RECEIPTS + _DIRECT_RECEIPTS + _OWNED:
         prefix = observations[name] if name in observations else prefixes[name]

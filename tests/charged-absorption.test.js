@@ -168,3 +168,42 @@ test("#1437 epic cloak acquisition copies keep independent sockets and Magnetism
     assert.deepStrictEqual([result.effective[spell], result.effective.Magnetism], [1, magnetism]);
   }
 });
+
+test("#911 ML12 Jeweled Cloak preserves neutral-only credit across all three origins", async () => {
+  const {dataset, highs} = await env;
+  const base = "Jeweled Cloak (level 12)", legacy = spell + " clicky";
+  const hosts = dataset.items.filter(v => v.variant_id === base || v.acquisition_base === base);
+  assert.deepStrictEqual(hosts.map(v => v.acquisition_origin).sort(), ["Chain end reward", "End chest", "Unknown"]);
+  for (const host of hosts) {
+    const id = host.variant_id, origin = host.acquisition_origin;
+    assert.strictEqual(host.ml, 12);
+    assert.deepStrictEqual(host.augment_slots, origin === "Chain end reward" ? ["Colorless"] : []);
+    const grants = host.affixes.filter(a => a.name === spell || a.name === legacy);
+    assert.strictEqual(grants.length, 1);
+    assert.strictEqual(grants[0], host.affixes[4]);
+    assert.deepStrictEqual([grants[0].name, grants[0].charges, grants[0].recharge_per_day], [spell, 5, 5]);
+    assert.ok(!("activation" in grants[0]) && !grants[0].legacy_clicky);
+    for (const priorities of [[spell], [legacy], [spell, legacy], [legacy, spell]]) {
+      const targets = [...priorities, "Magnetism", "Acid Resistance", "Sonic Resistance"];
+      const query = {...pinned([host], targets), mlCap: 12};
+      const rec = Store.serializeCharacter(id, {priorities: targets}, {query});
+      const store = {getItem() { return this.value; }, setItem(k, v) { this.value = v; }};
+      assert.ok(Store.saveCharacter(rec, store).ok);
+      const saved = Store.loadCharacter(id, store);
+      assert.deepStrictEqual(saved.inputs.priorities, targets);
+      const result = await solve([host], saved.query);
+      if (priorities.includes(spell)) {
+        assert.strictEqual(result.effective[spell], 1);
+        assert.strictEqual(result.breakdown[spell].length, 1);
+      }
+      if (priorities.includes(legacy)) assert.strictEqual(result.effective[legacy], 0);
+      assert.strictEqual(result.effective.Magnetism, origin === "End chest" ? 66 : 0);
+      assert.strictEqual(result.effective["Acid Resistance"], 5);
+      assert.strictEqual(result.effective["Sonic Resistance"], 0);
+    }
+    const q = pinned([host], [spell]);
+    assert.strictEqual((await solveLexicographic(M.buildModel([host], {...q, mlCap: 11}), highs)).status, "infeasible");
+    const removed = {...host, affixes: host.affixes.filter(a => a.name !== spell)};
+    assert.strictEqual((await solve([removed], q)).effective[spell], 0);
+  }
+});

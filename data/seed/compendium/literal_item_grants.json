@@ -20690,6 +20690,32 @@
           "rank_category": "Kinetic Intensity +12% items"
         }
       ]
+    },
+    "The Turmoil Within (level 25)": {
+      "ml": 25,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 699746,
+      "url": "/page/Item:The_Turmoil_Within_(level_25)",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 3,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Inherent Acid Resistance - 5",
+          "tooltip": "Inherent Acid Resistance - 5Inherent Acid Resistance - 5: This item provides a +5 Competence bonus to your Acid resistance."
+        },
+        {
+          "table": "direct_item_passive_values",
+          "position": 4,
+          "raw": 1,
+          "kind": "direct_passive",
+          "printed": "Inherent Acid Resistance - 10",
+          "tooltip": "Inherent Acid Resistance - 10Inherent Acid Resistance - 10: This item provides a +10 Insight bonus to your Acid resistance."
+        }
+      ]
     }
   }
 }

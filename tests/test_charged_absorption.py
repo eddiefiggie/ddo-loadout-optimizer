@@ -22,7 +22,7 @@ def test_charged_absorption_preserves_fallbacks_and_rejects_drift():
     observations = rendered["records"]
     receipts = {2163: 8116592657, 4859: 8116592657, 3377: 8117125400, 3378: 8117125400,
                 7792: 8117452917, 5687: 8117773261,
-                3379: 8119999661, 3380: 8119999661, 3381: 8120280220}
+                3376: 8138182854, 3379: 8119999661, 3380: 8119999661, 3381: 8120280220}
     assert observations.keys() == {raw[i]["name"] for i in receipts}
     for i, comment in receipts.items():
         assert observations[raw[i]["name"]]["receipt"] == (
@@ -178,3 +178,32 @@ def test_reign_restores_only_the_historic_curse_bool():
     for bad in (dict(item, affixes=[grant]), dict(item, affix_carrier_source="partial:item:passive:changed")):
         with TestCase().assertRaises(ValueError):
             carriers.carrier_affixes(bad)
+
+
+def test_ml12_literal_charge_source_rejects_drift_and_duplicate_ownership():
+    from src import wiki_literal_grants as source
+
+    directory = source.SHARD
+    item = json.loads((directory / "raw/gearplanner_items.json").read_bytes())[3376]
+    name = "Jeweled Cloak (level 12)"
+    assert item["name"] == name and item["affixes"] == []
+    proof = source._rows(source.RECEIPTS)[name]
+    observation = source._rows(directory / "charged_absorption_receipts.json")[name]
+    typed = source._rows(directory / "wiki_item_affixes.json")[name]
+    original = dict(name="Spell Absorption clicky", type="Bool", value=1)
+    assert restore_presence(item, proof, observation, typed) == dict(item, affixes=[original])
+    assert observation["lines"] == [None, None, "Spell Absorption - 5 Charges (Recharged/Day: 5)"]
+    for field, value in (
+        ("name", name + " [End chest]"), ("ml", 23), ("slot", "Ring"), ("item_revision", 650027),
+        ("url", "/page/Item:Jeweled_Cloak_(level_23)"), ("lines", observation["lines"][1:]),
+        ("lines", [None, None, "Spell Absorption - 5 Charges (Recharged/Day: 1)"]),
+        ("tooltip", observation["tooltip"].replace("harmful", "all")),
+        ("category", "Curse Absorption items"), ("category_href", "/page/Category:Other"),
+        ("receipt", "other"), ("source_revision_url", "other"),
+    ):
+        with TestCase().assertRaises(ValueError, msg=field):
+            restore_presence(item, proof, dict(observation, **{field: value}), typed)
+    for bad in (dict(typed, revid=0), dict(typed, affixes=[["Spell Absorption", "Bool", 1]]),
+                dict(typed, affixes=[["Spell Absorption clicky", "Bool", 1]])):
+        with TestCase().assertRaises(ValueError):
+            restore_presence(item, proof, observation, bad)

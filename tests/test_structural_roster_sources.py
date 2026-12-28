@@ -6712,7 +6712,11 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         result = source.restore(item, meta)["affixes"]
         assert result[idx] == dict(name=effect, type=kind, value=amount)
         positions = {entry["raw"] for entry in proof["occurrences"]}
-        assert [affix for i, affix in enumerate(result) if i not in positions] == item["affixes"]
+        residual = item["affixes"]
+        if i == 3376:
+            assert residual == []
+            residual = [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+        assert [affix for i, affix in enumerate(result) if i not in positions] == residual
         wrong = deepcopy(proof)
         target = next(entry for entry in wrong["occurrences"]
                       if entry["table"] == source.DIRECT_PASSIVE and entry["raw"] == idx)
@@ -6837,12 +6841,16 @@ def test_followon_jeweled_cloak_12_chest_marker_keeps_neighboring_owners():
     assert [(o["table"], o["raw"]) for o in proof["occurrences"]] == [
         (source.DIRECT_PASSIVE, 0), (source.DIRECT_FLAGS, 1),
     ]
-    assert item["affixes"] == [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+    assert item["affixes"] == []
+    original = dict(name="Spell Absorption clicky", type="Bool", value=1)
+    assert proof["residual"] == source.digest([original])
     assert source.restore(item, meta, proof)["affixes"] == [
         dict(name="Elemental Resistance", type="Competence", value="5"),
         dict(name="Magnetism +66 (only from chest)", type="Bool", value=1),
-        item["affixes"][0],
+        original,
     ]
+    with TestCase().assertRaises(ValueError):
+        source.restore(dict(item, affixes=[original]), meta, proof)
     bad = deepcopy(proof)
     bad["occurrences"][1]["printed"] = "Magnetism +66"
     with TestCase().assertRaisesRegex(ValueError, "source field"):
@@ -12221,3 +12229,52 @@ def test_cloak_of_night_dusk_uses_only_the_individual_typed_presence():
                         dict(receipt, affixes=receipt["affixes"] * 2)):
             with patch.object(effects, "_records", return_value={name: changed}), TestCase().assertRaises(ValueError):
                 effects.restore(item, row, meta)
+
+
+def test_turmoil_ml25_restores_two_typed_resistances_before_independent_accuracy():
+    from copy import deepcopy
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_literal_grants as source
+    from src.vocabulary import _item_affixes
+
+    item = json.loads(Path(planner_items.RAW_PATH).read_bytes())[7791]
+    name = "The Turmoil Within (level 25)"
+    assert item["name"] == name and item["affixes"] == []
+    meta = HM.load()["records"][name]
+    proof = source._rows(source.RECEIPTS)[name]
+    assert proof["revision"] == meta["revid"] == 699746
+    assert [(o["position"], o["raw"]) for o in proof["occurrences"]] == [(3, 0), (4, 1)]
+    grants = [dict(name="Acid Resistance", type=t, value=v) for t, v in (("Competence", "5"), ("Insight", "10"))]
+    original = dict(item, affixes=grants)
+    del original["literal_wiki_source"]
+    assert source.restore(item, meta) == original
+    assert _item_affixes(item) == [dict(name="Accuracy", type="Competence", value="4"), *grants]
+    for idx, expected in enumerate(grants):
+        for key, value in (("position", 4 - idx), ("raw", 1 - idx), ("printed", "Acid Resistance"),
+                           ("tooltip", proof["occurrences"][idx]["tooltip"].replace(expected["type"], "Inherent"))):
+            bad = deepcopy(proof)
+            bad["occurrences"][idx][key] = value
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    for bad in (dict(proof, revision=699744), dict(proof, occurrences=proof["occurrences"][:1]),
+                dict(proof, url="/page/Item:The_Turmoil_Within_(level_24)")):
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+    with TestCase().assertRaises(ValueError):
+        source.restore(dict(item, affixes=grants), meta)
+    rows = source._rows
+    for table, key, value in (
+        ("wiki_item_affixes", "revid", 699744),
+        ("wiki_item_affixes", "affixes", [["Acid Resistance", "Competence", 5]]),
+        ("wiki_item_affixes", "affixes", [["Acid Resistance", "Insight", 5], ["Acid Resistance", "Competence", 10]]),
+        ("wiki_item_affixes", "affixes", [["Acid Resistance", "Competence", 5], ["Acid Resistance", "Insight", 11]]),
+        ("direct_item_passive_values", "bonus_links", ["/page/Insight_bonus", "/page/Competence_bonus"]),
+        ("direct_item_passive_values", "positions", [[3, 1], [4, 0]]),
+        ("direct_item_passive_values", "resistance_link", "/page/Cold_Resistance"),
+    ):
+        def changed(path):
+            data = rows(path)
+            return {name: dict(data[name], **{key: value})} if path.stem == table else data
+        with patch.object(source, "_rows", changed), TestCase().assertRaises(ValueError):
+            source.restore(item, meta, proof)
