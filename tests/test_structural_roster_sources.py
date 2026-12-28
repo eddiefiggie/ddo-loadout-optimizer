@@ -12335,6 +12335,12 @@ def test_tendon_duration_receipts_bind_seconds_and_exclude_percent_and_bugged_ho
         (987, "Cloak of the Forest's Blade", 685090, 2, 6),
         (3863, "Legendary Cloak of the Forest's Arrow", 685293, 2, 12),
         (3864, "Legendary Cloak of the Forest's Blade", 685294, 2, 12),
+        (5554, "Ludendorf Class Ring", 658183, 1, 4),
+        (4695, "Legendary Ludendorf Class Ring", 659071, 1, 12),
+        (5742, "Memories of the Mighty", 633483, 2, 3),
+        (2127, "Epic Memories of the Mighty", 630235, 2, 9),
+        (561, "Bottle o' Rum", 671138, 3, 4),
+        (3665, "Legendary Bottle o' Rum", 671232, 3, 11),
     )
     for index, name, rev, pos, seconds in cases:
         item, meta = raw[index], metadata[name]
@@ -12347,7 +12353,7 @@ def test_tendon_duration_receipts_bind_seconds_and_exclude_percent_and_bugged_ho
         assert receipt["stated_bonus_type"] is None and receipt["tips"] == ""
         expected = [dict(name="Tendon Slice", type="Untyped", value=str(seconds))]
         assert source.resolve_raw(item)["affixes"] == expected
-        for key, value in (("printed", "Tendon Slice 6%"), ("printed_index", 1), ("raw", 1),
+        for key, value in (("printed", "Tendon Slice 6%"), ("printed_index", pos + 1), ("raw", 1),
                            ("duration_seconds", seconds + 1), ("chance_percent", 12), ("slow_percent", 30),
                            ("trigger", "on critical"), ("tips", "does not proc"), ("stated_bonus_type", "Untyped"),
                            ("stacking", "stacks"), ("template_revision", 673271), ("neighbors", []),
@@ -12362,8 +12368,8 @@ def test_tendon_duration_receipts_bind_seconds_and_exclude_percent_and_bugged_ho
         with TestCase().assertRaises(ValueError):
             source.restore(dict(item, affixes=expected), meta)
     assert {k for k, p in records.items() if "tendon_duration" in p} == {c[1] for c in cases}
-    for index in (8104, 1984):
+    for index, legacy in ((8104, "6"), (1984, "6"), (6434, "10"), (6932, "6")):
         item = raw[index]
-        assert item["affixes"] == [dict(name="Tendon Slice", type="Untyped", value="6")]
+        assert item["affixes"] == [dict(name="Tendon Slice", type="Untyped", value=legacy)]
         with TestCase().assertRaises(ValueError):
             source.restore(dict(item, affixes=[], literal_wiki_source=source.digest(proof)), metadata[item["name"]], proof)
