@@ -12319,3 +12319,51 @@ def test_recertified_flame_blade_and_protector_preserve_prior_receipts():
             bad = dict(direct, **{field: "changed"})
             with TestCase().assertRaises(ValueError):
                 source._check_recertification(item, meta, proof, bad)
+
+
+def test_tendon_duration_receipts_bind_seconds_and_exclude_percent_and_bugged_hosts():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    metadata = HM.load()["records"]
+    records = source._rows(source.RECEIPTS)
+    cases = (
+        (5402, "Legendary Wallwatch Circlet", 633161, 0, 10),
+        (986, "Cloak of the Forest's Arrow", 685089, 2, 6),
+        (987, "Cloak of the Forest's Blade", 685090, 2, 6),
+        (3863, "Legendary Cloak of the Forest's Arrow", 685293, 2, 12),
+        (3864, "Legendary Cloak of the Forest's Blade", 685294, 2, 12),
+    )
+    for index, name, rev, pos, seconds in cases:
+        item, meta = raw[index], metadata[name]
+        assert item["name"] == name and item["affixes"] == []
+        proof = records[name]
+        receipt = proof["tendon_duration"]
+        assert proof["revision"] == meta["revid"] == rev
+        assert (receipt["raw"], receipt["printed_index"], receipt["printed"]) == (0, pos, f"Tendon Slice +{seconds}")
+        assert (receipt["chance_percent"], receipt["slow_percent"], receipt["duration_seconds"]) == (6, 50, seconds)
+        assert receipt["stated_bonus_type"] is None and receipt["tips"] == ""
+        expected = [dict(name="Tendon Slice", type="Untyped", value=str(seconds))]
+        assert source.resolve_raw(item)["affixes"] == expected
+        for key, value in (("printed", "Tendon Slice 6%"), ("printed_index", 1), ("raw", 1),
+                           ("duration_seconds", seconds + 1), ("chance_percent", 12), ("slow_percent", 30),
+                           ("trigger", "on critical"), ("tips", "does not proc"), ("stated_bonus_type", "Untyped"),
+                           ("stacking", "stacks"), ("template_revision", 673271), ("neighbors", []),
+                           ("typed_sha256", "changed"), ("carrier", "changed"), ("receipt", "changed")):
+            bad = deepcopy(proof)
+            bad["tendon_duration"][key] = value
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
+        for bad_meta in (dict(meta, revid=rev + 1), dict(meta, ml=1), dict(meta, quests=[])):
+            with TestCase().assertRaises(ValueError):
+                source.restore(item, bad_meta)
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affixes=expected), meta)
+    assert {k for k, p in records.items() if "tendon_duration" in p} == {c[1] for c in cases}
+    for index in (8104, 1984):
+        item = raw[index]
+        assert item["affixes"] == [dict(name="Tendon Slice", type="Untyped", value="6")]
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(item, affixes=[], literal_wiki_source=source.digest(proof)), metadata[item["name"]], proof)

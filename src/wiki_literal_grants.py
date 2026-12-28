@@ -467,6 +467,33 @@ def _check_recertification(item, meta, proof, direct):
         raise ValueError(f"{name}: changed revision, neighbor or carrier")
 
 
+# Numeric +N is duration, distinct from the weapon percentage branch (r673271).
+# Bind the rendered facts, host, pre-existing carrier, typed grants and prefix.
+# Untyped is the historical duration encoding, not a source claim about stacking.
+_TENDON_DURATION = {
+    'Legendary Wallwatch Circlet': (10, "216ac88041ed88487c522b19570aba3296739b7240319705f99fa1133a9533b2"),
+    "Cloak of the Forest's Arrow": (6, "5490735f70c00d18101b7f1ef962e08023cf86fba04d39e76b1d167402685b44"),
+    "Cloak of the Forest's Blade": (6, "3865412b5bbc7474233f17a5f101103f2fd03dc4c2b6ae659e4e30b62555fd1a"),
+    "Legendary Cloak of the Forest's Arrow": (12, "3d3a2f71cb85a51e036624a61ba786b811df77aca6b2e604314c70680d07f4a6"),
+    "Legendary Cloak of the Forest's Blade": (12, "00d7fa77e5f25356f07576633edb666188b973b174568cc2a57258d847cf27c9"),
+}
+
+
+def _restore_tendon_duration(item, meta, proof):
+    name = item["name"]
+    seconds, expected = _TENDON_DURATION[name]
+    typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+    prefix = _rows(SHARD / "passive_item_prefix_rows.json").get(name)
+    field = proof.get("tendon_duration", {})
+    if (digest([proof, meta, item, typed, prefix]) != expected
+            or item["affixes"] or proof["occurrences"]
+            or typed["revid"] != proof["revision"] or any(a[0] == "Tendon Slice" for a in typed["affixes"])
+            or field["printed"] != f"Tendon Slice +{seconds}" or field["duration_seconds"] != seconds
+            or (field["trigger"], field["chance_percent"], field["slow_percent"]) != ("on hit", 6, 50)):
+        raise ValueError(f"{name}: changed numeric Tendon Slice source, scope or carrier")
+    return dict(name="Tendon Slice", type="Untyped", value=str(field["duration_seconds"]))
+
+
 def restore(item, meta, receipt=None):
     """Restore only the pinned occurrences, before existing owners and scoring."""
     name = item["name"]
@@ -511,6 +538,11 @@ def restore(item, meta, receipt=None):
     elif "insight" in proof:
         raise ValueError(f"{name}: unsupported Insight receipt")
     before = -1
+    if name in _TENDON_DURATION:
+        out.append(_restore_tendon_duration(item, meta, proof))
+        before = 0
+    elif "tendon_duration" in proof:
+        raise ValueError(f"{name}: unsupported Tendon Slice duration receipt")
     if name in _METAMAGIC_HOSTS:
         out.append(_restore_metamagic(item, meta, proof))
         # Lenses raw residual 0 follows the separately validated Intelligence at 0.
