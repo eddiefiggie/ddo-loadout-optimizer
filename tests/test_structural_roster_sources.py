@@ -12394,6 +12394,13 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         (5148, "Legendary Slave Master's Cloak", 632948, 2, 8, ("Spearblock",)),
         (3089, "Guardian Mantle", 631313, 1, 3, ("Spearblock",)),
         (5678, "Mantle of Stria", 633413, 0, 3, ("Axeblock",)),
+        (2763, "Furor's Hide", 631018, 0, 2, ("Axeblock",)),
+        (6569, "Ring of the Mire", 634298, 0, 3, ("Spearblock",)),
+        (2204, "Epic Ring of the Mire", 630337, 0, 10, ("Spearblock",)),
+        (619, "Bramble-Casters", 628747, 2, 5, ("Spearblock",)),
+        (1856, "Epic Bramble-Casters", 629870, 2, 5, ("Spearblock",)),
+        (3689, "Legendary Bramble-Casters", 631883, 2, 5, ("Spearblock",)),
+        (7060, "Silken Mail", 708318, 4, 5, ("Axeblock",)),
     )
     scopes = {
         "Axeblock": (617790, "Slashing", ["Bludgeoning", "Piercing"]),
@@ -12408,6 +12415,13 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         block = proof["block_ranks"]
         assert block["rule"]["revision"] == 719268
         assert block["rule"]["stacking"] == "highest applicable non-bypassed passive source only"
+        if i == 2763:
+            assert block["printed_ml"] == "None" and proof["ml"] == 1
+        for key, value in (("printed_ml", "1"), ("sockets", ["wrong socket"]), ("neighbors", ["changed"])):
+            bad = deepcopy(proof)
+            bad["block_ranks"][key] = value
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta[name], bad)
         expected = [dict(name=s, type="Untyped", value=str(rank)) for s in stats]
         assert source.resolve_raw(item)["affixes"] == expected
         ordered = _item_affixes(item)
@@ -12432,7 +12446,8 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
             bad["block_ranks"]["rule"][key] = change
             with TestCase().assertRaises(ValueError):
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta[name], bad)
-        for bad_meta in (dict(meta[name], revid=rev+1), dict(meta[name], ml=1), dict(meta[name], quests=[])):
+        for bad_meta in (dict(meta[name], revid=rev+1), dict(meta[name], ml=1 if meta[name]["ml"] != 1 else 2),
+                         dict(meta[name], quests=[] if meta[name]["quests"] else ["wrong quest"])):
             with TestCase().assertRaises(ValueError):
                 source.restore(item, bad_meta)
         for bad in (dict(item, affixes=expected), dict(item, affix_carrier_source="changed"),
