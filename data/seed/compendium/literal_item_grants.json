@@ -21303,6 +21303,283 @@
         "carrier": "partial:category:0:0:fe7f94a85eb1f215a78a8adfd07edd8f8a1cffd6c97c7cc6acc13f9a0465670c",
         "typed_sha256": "27cc466e2bbe49c380c017a11109f4f8035c5654cd00067425a963090ca3ca4b"
       }
+    },
+    "Kobold Admiral's Tiller": {
+      "ml": 24,
+      "slot": "Offhand",
+      "type": "Bucklers",
+      "url": "/page/Item:Kobold_Admiral%27s_Tiller",
+      "revision": 631680,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+        "material": "Densewood",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Ghost of a Chance epic puzzle chest",
+          "Three-Barrel Cove epic rare encounters"
+        ],
+        "carrier": "partial:category:item:passive:47b799ce45c4bc5d944d7c64e33530bf6256fb4aaac4083d7a5ccf10ae66e323",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            7
+          ],
+          [
+            1,
+            "Dodge",
+            "Enhancement",
+            10
+          ],
+          [
+            4,
+            "Guardbreaking",
+            "Bool",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock VII",
+            "raw": 0,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 7,
+            "physical_dr": 14,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611"
+          },
+          {
+            "name": "Hammerblock",
+            "printed": "Hammerblock VII",
+            "raw": 1,
+            "printed_index": 3,
+            "typed_index": null,
+            "rank": 7,
+            "physical_dr": 14,
+            "against": "Bludgeoning",
+            "bypassed_by": [
+              "Piercing",
+              "Slashing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617788,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155882945"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        }
+      }
+    },
+    "Guardian's Helmet (level 19)": {
+      "ml": 19,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Guardian%27s_Helmet_(level_19)",
+      "revision": 649921,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155882945",
+        "material": "Steel",
+        "binding": "BtCoA",
+        "acquisition": [
+          "Breaking the Ranks end reward"
+        ],
+        "carrier": "partial:item:passive:400864bcf532322aaceb3abbc937b936c3b63d9b24b121c2d878f815a8770aed",
+        "neighbors": [
+          [
+            0,
+            "Fortification",
+            "Enhancement",
+            100
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Hammerblock",
+            "printed": "Hammerblock V",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Bludgeoning",
+            "bypassed_by": [
+              "Piercing",
+              "Slashing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617788,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155882945"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        }
+      }
+    },
+    "Guardian's Cloak (level 19)": {
+      "ml": 19,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Guardian%27s_Cloak_(level_19)",
+      "revision": 649918,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189",
+        "material": "Cloth",
+        "binding": "BtCoA",
+        "acquisition": [
+          "The Tracker's Trap end reward"
+        ],
+        "carrier": null,
+        "neighbors": [],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock V",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611"
+          },
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock V",
+            "raw": 1,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        }
+      }
+    },
+    "Guardian's Cloak (level 27)": {
+      "ml": 27,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Guardian%27s_Cloak_(level_27)",
+      "revision": 649933,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+        "material": "Cloth",
+        "binding": "BtCoA",
+        "acquisition": [
+          "The Tracker's Trap end reward"
+        ],
+        "carrier": "partial:item:passive:837ea5a460ac1dc4ade7ac1ed878294e9aa8f396bb884e8cf42398d5ba07c3d1",
+        "neighbors": [
+          [
+            2,
+            "Accuracy",
+            "Competence",
+            6
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock VI",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 6,
+            "physical_dr": 12,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611"
+          },
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock VI",
+            "raw": 1,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 6,
+            "physical_dr": 12,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        }
+      }
     }
   }
 }
