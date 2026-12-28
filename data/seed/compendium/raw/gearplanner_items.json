@@ -29863,43 +29863,23 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Guardian's Cloak (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:292caa4b41d6d2a97c584ccda59e9017669b750c5e15d92cf56a4cb62fe09918"
+        "url_source": "wiki_receipt_path:292caa4b41d6d2a97c584ccda59e9017669b750c5e15d92cf56a4cb62fe09918",
+        "literal_wiki_source": "aea0ac5d5a163d23f7209a65151ec6b604e9b25f669f37b6954df9f6d26b0688"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Guardian's Cloak (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c76bff991bcbac4a4e9e71afc839bddb4327402cdcd5fea82f2c8c640a277cec",
-        "affix_carrier_source": "partial:item:passive:837ea5a460ac1dc4ade7ac1ed878294e9aa8f396bb884e8cf42398d5ba07c3d1"
+        "affix_carrier_source": "partial:item:passive:837ea5a460ac1dc4ade7ac1ed878294e9aa8f396bb884e8cf42398d5ba07c3d1",
+        "literal_wiki_source": "c1ab8950d694bf62049cf166c234e6a353fd96cb3dda67f5e6dbd247e750bbc3"
     },
     {
         "affixes": [],
@@ -29969,19 +29949,14 @@
         "affix_carrier_source": "numeric:81854a396cdf3fb165dfbaf92989109e4a1484877fa6c83e60a0f2c9b9b9bced"
     },
     {
-        "affixes": [
-            {
-                "name": "Hammerblock",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Guardian's Helmet (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:227407a9d0431b16b48626c8487278f83c3c8d535e3d20d287f42ad9e8abc0d2",
-        "affix_carrier_source": "partial:item:passive:400864bcf532322aaceb3abbc937b936c3b63d9b24b121c2d878f815a8770aed"
+        "affix_carrier_source": "partial:item:passive:400864bcf532322aaceb3abbc937b936c3b63d9b24b121c2d878f815a8770aed",
+        "literal_wiki_source": "c698c2d71dd331a244e9ea7dbde291844eb9d2e4d3a475467fd3db508bcae8f3"
     },
     {
         "affixes": [
@@ -33240,24 +33215,14 @@
         "affix_carrier_source": "partial:item:passive:3691aa3e4f5d5c6a93758168e86e5f1e40a3c059ccc0cf3167ee82a9e29973c4"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "7"
-            },
-            {
-                "name": "Hammerblock",
-                "type": "Untyped",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Kobold Admiral's Tiller",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:46eedb230a1eaa9147221af22cbf5edd39b5eafba8f7ed5a5a251c8551e86051",
-        "affix_carrier_source": "partial:category:item:passive:47b799ce45c4bc5d944d7c64e33530bf6256fb4aaac4083d7a5ccf10ae66e323"
+        "affix_carrier_source": "partial:category:item:passive:47b799ce45c4bc5d944d7c64e33530bf6256fb4aaac4083d7a5ccf10ae66e323",
+        "literal_wiki_source": "b14e1ce04a71f3df56fdd63c7b26ddf8dcdb54f8a1f455a762e321e5b8c25b71"
     },
     {
         "affixes": [

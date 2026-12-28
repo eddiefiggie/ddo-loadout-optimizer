@@ -12373,3 +12373,65 @@ def test_tendon_duration_receipts_bind_seconds_and_exclude_percent_and_bugged_ho
         assert item["affixes"] == [dict(name="Tendon Slice", type="Untyped", value=legacy)]
         with TestCase().assertRaises(ValueError):
             source.restore(dict(item, affixes=[], literal_wiki_source=source.digest(proof)), metadata[item["name"]], proof)
+
+
+def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import wiki_literal_grants as source
+    from src.vocabulary import _item_affixes
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_bytes())
+    meta = HM.load()["records"]
+    proofs = source._rows(source.RECEIPTS)
+    cases = (
+        (3444, "Kobold Admiral's Tiller", 631680, 2, 7, ("Axeblock", "Hammerblock")),
+        (3106, "Guardian's Helmet (level 19)", 649921, 1, 5, ("Hammerblock",)),
+        (3097, "Guardian's Cloak (level 19)", 649918, 0, 5, ("Axeblock", "Spearblock")),
+        (3098, "Guardian's Cloak (level 27)", 649933, 0, 6, ("Axeblock", "Spearblock")),
+    )
+    scopes = {
+        "Axeblock": (617790, "Slashing", ["Bludgeoning", "Piercing"]),
+        "Hammerblock": (617788, "Bludgeoning", ["Piercing", "Slashing"]),
+        "Spearblock": (617789, "Piercing", ["Slashing", "Bludgeoning"]),
+    }
+    for i, name, rev, start, rank, stats in cases:
+        item = raw[i]
+        assert item["name"] == name and item["affixes"] == []
+        proof = proofs[name]
+        assert proof["revision"] == meta[name]["revid"] == rev
+        block = proof["block_ranks"]
+        assert block["rule"]["revision"] == 719268
+        assert block["rule"]["stacking"] == "highest applicable non-bypassed passive source only"
+        expected = [dict(name=s, type="Untyped", value=str(rank)) for s in stats]
+        assert source.resolve_raw(item)["affixes"] == expected
+        ordered = _item_affixes(item)
+        assert ordered[start:start + len(stats)] == expected
+        assert len(block["fields"]) == len(stats)
+        for j, stat in enumerate(stats):
+            field = block["fields"][j]
+            assert (field["raw"], field["printed_index"], field["name"]) == (j, start + j, stat)
+            assert (field["rank"], field["physical_dr"], field["stated_bonus_type"]) == (rank, 2 * rank, None)
+            assert (field["rule_revision"], field["against"], field["bypassed_by"]) == scopes[stat]
+            assert ordered.count(expected[j]) == 1
+            for key, change in (("rank", 2 * rank), ("physical_dr", rank), ("raw", j + 1),
+                                ("printed_index", start + j + 1), ("printed", stat + " IV"),
+                                ("against", "all"), ("bypassed_by", []), ("rule_revision", 1),
+                                ("stated_bonus_type", "Untyped")):
+                bad = deepcopy(proof)
+                bad["block_ranks"]["fields"][j][key] = change
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta[name], bad)
+        for key, change in (("stacking", "sum"), ("revision", 1), ("exceptions", [])):
+            bad = deepcopy(proof)
+            bad["block_ranks"]["rule"][key] = change
+            with TestCase().assertRaises(ValueError):
+                source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta[name], bad)
+        for bad_meta in (dict(meta[name], revid=rev+1), dict(meta[name], ml=1), dict(meta[name], quests=[])):
+            with TestCase().assertRaises(ValueError):
+                source.restore(item, bad_meta)
+        for bad in (dict(item, affixes=expected), dict(item, affix_carrier_source="changed"),
+                    dict(item, name="Stone Wall")):
+            with TestCase().assertRaises(ValueError):
+                source.restore(bad, meta[name], proof)
+    assert {n for n, p in proofs.items() if "block_ranks" in p} == {c[1] for c in cases}

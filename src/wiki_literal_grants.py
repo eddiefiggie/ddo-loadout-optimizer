@@ -500,6 +500,34 @@ def _restore_tendon_duration(item, meta, proof):
     return dict(name="Tendon Slice", type="Untyped", value=str(field["duration_seconds"]))
 
 
+# #911: bind each ordered rank receipt to the host, typed grants and prefix.
+# Only the printed rank enters historical intake, as for Stone Wall. Physical
+# DR, bypasses and highest-applicable scope are evidence, not scored grants.
+_BLOCK_RANK_HOSTS = {
+    "Kobold Admiral's Tiller": "f3d908426fa0a8ecad6b12a36dce986a55b7be6ad887e2393cc8c9d68c5a87db",
+    "Guardian's Helmet (level 19)": "2dde85c8e327e896539017ba9beb653a96e5e44f752a65500d030e93fb42a53d",
+    "Guardian's Cloak (level 19)": "4af74f25f1d6da64fa0981f09907c67e0ba2482c52a36ac28bc7688502dd352f",
+    "Guardian's Cloak (level 27)": "7f4c24884869ebcd7c9807a503b1d73f6d37115522bf740f4929b7ef900455a3",
+}
+
+
+def _restore_block_ranks(item, meta, proof):
+    name = item["name"]
+    typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+    prefix = _rows(SHARD / "passive_item_prefix_rows.json").get(name)
+    if (digest([proof, meta, item, typed, prefix]) != _BLOCK_RANK_HOSTS[name]
+            or item["affixes"] or proof["occurrences"] or typed["revid"] != proof["revision"]):
+        raise ValueError(f"{name}: changed block rank evidence or owner")
+    grants = []
+    for field in proof["block_ranks"]["fields"]:
+        stat, rank = field["name"], field["rank"]
+        if (field["raw"] != len(grants) or field["physical_dr"] != 2 * rank
+                or any(a[0] == stat for a in typed["affixes"])):
+            raise ValueError(f"{name}: inconsistent or duplicate block rank")
+        grants.append(dict(name=stat, type="Untyped", value=str(rank)))
+    return grants
+
+
 def restore(item, meta, receipt=None):
     """Restore only the pinned occurrences, before existing owners and scoring."""
     name = item["name"]
@@ -544,6 +572,11 @@ def restore(item, meta, receipt=None):
     elif "insight" in proof:
         raise ValueError(f"{name}: unsupported Insight receipt")
     before = -1
+    if name in _BLOCK_RANK_HOSTS:
+        out.extend(_restore_block_ranks(item, meta, proof))
+        before = len(out) - 1
+    elif "block_ranks" in proof:
+        raise ValueError(f"{name}: unsupported block rank receipt")
     if name in _TENDON_DURATION:
         out.append(_restore_tendon_duration(item, meta, proof))
         before = 0
