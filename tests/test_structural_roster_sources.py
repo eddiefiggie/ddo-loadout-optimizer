@@ -6712,7 +6712,11 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         result = source.restore(item, meta)["affixes"]
         assert result[idx] == dict(name=effect, type=kind, value=amount)
         positions = {entry["raw"] for entry in proof["occurrences"]}
-        assert [affix for i, affix in enumerate(result) if i not in positions] == item["affixes"]
+        residual = item["affixes"]
+        if i == 3376:
+            assert residual == []
+            residual = [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+        assert [affix for i, affix in enumerate(result) if i not in positions] == residual
         wrong = deepcopy(proof)
         target = next(entry for entry in wrong["occurrences"]
                       if entry["table"] == source.DIRECT_PASSIVE and entry["raw"] == idx)
@@ -6837,12 +6841,16 @@ def test_followon_jeweled_cloak_12_chest_marker_keeps_neighboring_owners():
     assert [(o["table"], o["raw"]) for o in proof["occurrences"]] == [
         (source.DIRECT_PASSIVE, 0), (source.DIRECT_FLAGS, 1),
     ]
-    assert item["affixes"] == [dict(name="Spell Absorption clicky", type="Bool", value=1)]
+    assert item["affixes"] == []
+    original = dict(name="Spell Absorption clicky", type="Bool", value=1)
+    assert proof["residual"] == source.digest([original])
     assert source.restore(item, meta, proof)["affixes"] == [
         dict(name="Elemental Resistance", type="Competence", value="5"),
         dict(name="Magnetism +66 (only from chest)", type="Bool", value=1),
-        item["affixes"][0],
+        original,
     ]
+    with TestCase().assertRaises(ValueError):
+        source.restore(dict(item, affixes=[original]), meta, proof)
     bad = deepcopy(proof)
     bad["occurrences"][1]["printed"] = "Magnetism +66"
     with TestCase().assertRaisesRegex(ValueError, "source field"):

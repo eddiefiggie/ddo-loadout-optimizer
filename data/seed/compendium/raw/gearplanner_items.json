@@ -32611,13 +32611,7 @@
         "affix_carrier_source": "numeric:b7d67884e5d2543132d96489eb4f835ff04b548571c1351eb51c23f0cf79bc66"
     },
     {
-        "affixes": [
-            {
-                "name": "Spell Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Jeweled Cloak (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",

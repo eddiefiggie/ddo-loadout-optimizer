@@ -1,6 +1,6 @@
 {
   "rule": "https://ddowiki.com/index.php?title=Spell_Absorption&oldid=599434",
-  "scope": "Direct rendered item observations, 2026-12-27 UTC. The hover on each item confirms absorption of harmful spells targeting the wearer. The rule establishes passive presence. No modeling of consumption, stacking or the named last-equipped interaction. Nulls mark untranscribed positions.",
+  "scope": "Direct rendered item observations, 2026-12-27 and 2026-12-28 UTC. The hover on each item confirms absorption of harmful spells targeting the wearer. The rule establishes passive presence. No modeling of consumption, stacking or the named last-equipped interaction. Nulls mark untranscribed positions.",
   "records": {
     "Epic Phiarlan Mirror Cloak": {
       "name": "Epic Phiarlan Mirror Cloak",
@@ -122,6 +122,23 @@
         "Spell Absorption - 25 Charges (Recharged/Day: 10)"
       ],
       "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8120280220"
+    },
+    "Jeweled Cloak (level 12)": {
+      "name": "Jeweled Cloak (level 12)",
+      "url": "/page/Item:Jeweled_Cloak_(level_12)",
+      "ml": 12,
+      "slot": "Cloak",
+      "item_revision": 650013,
+      "lines": [
+        null,
+        null,
+        "Spell Absorption - 5 Charges (Recharged/Day: 5)"
+      ],
+      "tooltip": "Spell Absorption - 5 Charges (Recharged/Day: 5)Spell Absorption: This effect absorbs harmful spells targeted at the wearer.",
+      "category": "Spell Absorption items",
+      "category_href": "/page/Category:Spell_Absorption_items",
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Jeweled_Cloak_(level_12)&oldid=650013",
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138182854"
     }
   }
 }
