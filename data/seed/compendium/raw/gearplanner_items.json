@@ -76046,24 +76046,14 @@
         "armor_effect_source": "1c5f79ddd4aa980919d677230dc78449f98c19bdc3f5597717cdbac3b5dd8f75"
     },
     {
-        "affixes": [
-            {
-                "name": "Acid Resistance",
-                "type": "Competence",
-                "value": "5"
-            },
-            {
-                "name": "Acid Resistance",
-                "type": "Insight",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "The Turmoil Within (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:15ab42d377738097364aba268d5149339a543a755c20568cb6f3782bd5303410",
-        "armor_effect_source": "2326032b82c850ca4d62a3720a2f51286a4fc1f7332cebd4303301b5c4df4c23"
+        "armor_effect_source": "2326032b82c850ca4d62a3720a2f51286a4fc1f7332cebd4303301b5c4df4c23",
+        "literal_wiki_source": "9757135f94fe654347f73ffb75cbe0a45d95330c65986cf4382eba3b26e87ab3"
     },
     {
         "affixes": [],

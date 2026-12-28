@@ -6372,6 +6372,42 @@
       "rank_category": "Kinetic Intensity +12% items",
       "rank_category_href": "/page/Category:Kinetic_Intensity_%2B12%25_items",
       "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8136000381"
+    },
+    "The Turmoil Within (level 25)": {
+      "ml": 25,
+      "slot": "Offhand",
+      "type": "Rune Arms",
+      "revision": 699746,
+      "url": "/page/Item:The_Turmoil_Within_(level_25)",
+      "lines": [
+        null,
+        null,
+        null,
+        "Inherent Acid Resistance - 5",
+        "Inherent Acid Resistance - 10"
+      ],
+      "tooltips": {
+        "3": "Inherent Acid Resistance - 5Inherent Acid Resistance - 5: This item provides a +5 Competence bonus to your Acid resistance.",
+        "4": "Inherent Acid Resistance - 10Inherent Acid Resistance - 10: This item provides a +10 Insight bonus to your Acid resistance."
+      },
+      "positions": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?oldid=699746",
+      "source_url": "https://ddowiki.com/page/Item:The_Turmoil_Within_(Level_25)",
+      "resistance_link": "/page/Acid_Resistance#Inherent_Resistances",
+      "bonus_links": [
+        "/page/Competence_bonus",
+        "/page/Insight_bonus"
+      ],
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138663103"
     }
   }
 }

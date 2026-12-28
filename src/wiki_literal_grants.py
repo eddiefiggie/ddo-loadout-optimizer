@@ -113,6 +113,15 @@ _DIRECT_PASSIVE_FIELDS = {
 
 
 _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
+    # #911, 8138663103. The two hovers state different types despite the shared Inherent label.
+    ("The Turmoil Within (level 25)", 3): (
+        699746, 3, "Inherent Acid Resistance - 5",
+        "Inherent Acid Resistance - 5Inherent Acid Resistance - 5: This item provides a +5 Competence bonus to your Acid resistance.",
+        {"name": "Acid Resistance", "type": "Competence", "value": "5"}),
+    ("The Turmoil Within (level 25)", 4): (
+        699746, 4, "Inherent Acid Resistance - 10",
+        "Inherent Acid Resistance - 10Inherent Acid Resistance - 10: This item provides a +10 Insight bonus to your Acid resistance.",
+        {"name": "Acid Resistance", "type": "Insight", "value": "10"}),
     # Armor-only Max Dex Bonus, excluding tower shields.
     ("Daggertooth's Belt (level 23)", 0): (629299, 0, 'Armor Mastery +3', ' Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '3'}),
     ("Daggertooth's Belt (level 24)", 0): (641405, 0, 'Armor Mastery +3', ' Armor Mastery +3 Armor Mastery +3: Passive: +3 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor.  This benefit does not apply to the Max Dex Bonus of a Tower Shield.', {'name': 'Armor Mastery', 'type': 'Enhancement', 'value': '3'}),
@@ -445,6 +454,24 @@ def restore(item, meta, receipt=None):
             or proof["residual"] != digest(item["affixes"])):
         raise ValueError(f"{name}: mismatched literal source identity or residual order")
     out = list(item["affixes"])
+    if name == "The Turmoil Within (level 25)":
+        # Recreate the original two-field tail before the independent Accuracy owner.
+        typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+        observed = _rows(SHARD / "direct_item_passive_values.json")[name]
+        if (out or (path, proof["ml"], proof["slot"], proof["type"]) !=
+                ("/page/Item:The_Turmoil_Within_(level_25)", 25, "Offhand", "Rune Arms")
+                or item.get("armor_effect_source") != "2326032b82c850ca4d62a3720a2f51286a4fc1f7332cebd4303301b5c4df4c23"
+                or typed != {"revid": 699746, "affixes": [["Acid Resistance", "Competence", 5],
+                                                         ["Acid Resistance", "Insight", 10]]}
+                or [(o["table"], o["position"], o["raw"]) for o in proof["occurrences"]] !=
+                   [(DIRECT_PASSIVE, 3, 0), (DIRECT_PASSIVE, 4, 1)]
+                or observed.get("positions") != [[3, 0], [4, 1]]
+                or observed.get("source_revision_url") != "https://ddowiki.com/index.php?oldid=699746"
+                or observed.get("source_url") != "https://ddowiki.com/page/Item:The_Turmoil_Within_(Level_25)"
+                or observed.get("resistance_link") != "/page/Acid_Resistance#Inherent_Resistances"
+                or observed.get("bonus_links") != ["/page/Competence_bonus", "/page/Insight_bonus"]
+                or observed.get("receipt") != "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8138663103"):
+            raise ValueError(f"{name}: changed typed resistance pair or ownership")
     if name in _INSIGHT_FIELDS:
         _restore_insight(name, proof, out)
     elif "insight" in proof:
