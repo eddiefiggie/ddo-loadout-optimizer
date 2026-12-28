@@ -9093,7 +9093,7 @@ def test_exact_lightning_soles_manacles_intensity_printed_channels():
                 source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
 
 
-def test_exact_minotaur_horn_intensity_preserves_ruler_hold():
+def test_exact_minotaur_horn_and_ruler_intensity():
     from copy import deepcopy
     from unittest import TestCase
     from src import wiki_literal_grants as source
@@ -9110,7 +9110,35 @@ def test_exact_minotaur_horn_intensity_preserves_ruler_hold():
         bad["occurrences"][0][key] = changed
         with TestCase().assertRaisesRegex(ValueError, "direct passive"):
             source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta, bad)
-    assert roster[6680]["affixes"] == [dict(name="Kinetic Intensity", type="Enhancement", value="12")]
+    # The former raw hold is now backed by the exact heroic hover (#911, 8136000381).
+    ring = roster[6680]
+    name = "Ruler of Ruin"
+    assert ring["name"] == name and ring["affixes"] == []
+    proof = source._rows(source.RECEIPTS)[name]
+    assert proof["revision"] == metadata[name]["revid"] == 707445
+    assert proof["occurrences"][0]["position"] == proof["occurrences"][0]["raw"] == 0
+    grant = dict(name="Kinetic Intensity", type="Enhancement", value="12")
+    historic = dict(ring, affixes=[grant])
+    del historic["literal_wiki_source"]
+    assert source.restore(ring, metadata[name]) == historic
+    tooltip = proof["occurrences"][0]["tooltip"]
+    assert tooltip == (" Kinetic Intensity +12% Kinetic Intensity +12%: "
+                       "+12% Enhancement bonus to critical damage with Force and Physical spells.")
+    for key, value in (("tooltip", tooltip.lstrip()), ("tooltip", tooltip.replace("12%", "24%")),
+                       ("tooltip", tooltip.replace("Enhancement", "Quality")),
+                       ("tooltip", tooltip.replace("Physical", "Untyped")),
+                       ("printed", "Kinetic Intensity +24%"), ("position", 1), ("raw", 1),
+                       ("rank_category", "Kinetic Intensity +24% items")):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][key] = value
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(ring, literal_wiki_source=source.digest(bad)), metadata[name], bad)
+    for bad in (dict(proof, revision=707447), dict(proof, ml=35),
+                dict(proof, url="/page/Item:Legendary_Ruler_of_Ruin")):
+        with TestCase().assertRaises(ValueError):
+            source.restore(dict(ring, literal_wiki_source=source.digest(bad)), metadata[name], bad)
+    with TestCase().assertRaises(ValueError):
+        source.restore(dict(ring, affixes=[grant]), metadata[name])
 
 
 def test_exact_legendary_cavernous_chill_intensity_and_wizardry_separate():

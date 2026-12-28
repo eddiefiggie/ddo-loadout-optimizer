@@ -20671,6 +20671,25 @@
         "rule_effect": "The additional spell point cost for using the Metamagic feat is reduced by 1 SP per magnitude (doubled for Maximize).",
         "stacking": "These effects stack with the similarly-named enhancements, but do not stack with like item effects. i.e., Efficient Metamagic - Maximize I and Efficient Metamagic - Maximize II do not stack, only the higher effect would apply."
       }
+    },
+    "Ruler of Ruin": {
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 707445,
+      "url": "/page/Item:Ruler_of_Ruin",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [
+        {
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "raw": 0,
+          "kind": "direct_passive",
+          "printed": "Kinetic Intensity +12%",
+          "tooltip": " Kinetic Intensity +12% Kinetic Intensity +12%: +12% Enhancement bonus to critical damage with Force and Physical spells.",
+          "rank_category": "Kinetic Intensity +12% items"
+        }
+      ]
     }
   }
 }

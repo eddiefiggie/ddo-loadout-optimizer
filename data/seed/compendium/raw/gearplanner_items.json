@@ -65214,13 +65214,7 @@
         "affix_carrier_source": "numeric:a84e730ff19fc50ba735c141d70eddc91827d45fce9a61c7563202461ec327ef"
     },
     {
-        "affixes": [
-            {
-                "name": "Kinetic Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "8b0872ceb19cef6e5d8226f69235d9fc86eb6b9e54f25fbed0fa8746b3f39918",
         "name": "Ruler of Ruin",
         "pack_source": "wiki_quests",
@@ -65228,7 +65222,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:68981522b711180b6c8d34a9b00cad6d19a849127b987ea5607c605d3c1511d9"
+        "affix_carrier_source": "partial:item:passive:68981522b711180b6c8d34a9b00cad6d19a849127b987ea5607c605d3c1511d9",
+        "literal_wiki_source": "d7d7460019f996521b4526407c6f2d3142f9b65ae0f90b176e3b09884ac42676"
     },
     {
         "affixes": [],

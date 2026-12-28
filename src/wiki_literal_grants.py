@@ -222,6 +222,9 @@ _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
     ('Icon of Mielikki', 3): (685236, 3, 'Protection from Evil +1', 'Protection from Evil +1Protection from Evil +1: You have a +1 Deflection bonus to AC, and a +1 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '1'}),
     ('Epic Icon of Mielikki', 3): (685172, 3, 'Protection from Evil +5', 'Protection from Evil +5Protection from Evil +5: You have a +5 Deflection bonus to AC, and a +5 Resistance bonus to Saves vs Evil Monsters.', {'name': 'Protection from Evil', 'type': 'Deflection', 'value': '5'}),
     ('Legendary Cavernous Chill', 0): (707457, 0, 'Ice Intensity +24%', ' Ice Intensity +24% Ice Intensity +24%: +24% Enhancement bonus to critical damage with Cold spells.', {'name': 'Ice Intensity', 'type': 'Enhancement', 'value': '24'}),
+    ('Ruler of Ruin', 0): (707445, 0, 'Kinetic Intensity +12%',
+                            ' Kinetic Intensity +12% Kinetic Intensity +12%: +12% Enhancement bonus to critical damage with Force and Physical spells.',
+                            {'name': 'Kinetic Intensity', 'type': 'Enhancement', 'value': '12'}),
     ('Minotaur Calling Horn', 0): (707453, 0, 'Sonic Intensity +12%', ' Sonic Intensity +12% Sonic Intensity +12%: +12% Enhancement bonus to critical damage with Sonic spells.', {'name': 'Sonic Intensity', 'type': 'Enhancement', 'value': '12'}),
     ('Lightning Soles', 0): (707450, 0, 'Lightning Intensity +12%', ' Lightning Intensity +12% Lightning Intensity +12%: +12% Enhancement bonus to critical damage with Electric spells.', {'name': 'Lightning Intensity', 'type': 'Enhancement', 'value': '12'}),
     ("Mad Angels' Manacles", 0): (707448, 0, 'Radiance Intensity +12%', ' Radiance Intensity +12% Radiance Intensity +12%: +12% Enhancement bonus to critical damage with Light and Alignment spells.', {'name': 'Radiance Intensity', 'type': 'Enhancement', 'value': '12'}),
@@ -748,6 +751,18 @@ def restore(item, meta, receipt=None):
                 if (observed.get("rank_category") != category or o.get("rank_category") != category
                         or observed.get("positions") != [[0, 0]]
                         or not observed.get("source_revision_url", "").endswith(f"&oldid={r}")):
+                    raise ValueError(f"{name}: changed direct passive intensity receipt")
+            if name == "Ruler of Ruin":
+                # #911, 8136000381. The item hover only names Force and Physical.
+                if ((path, proof["ml"], proof["slot"], proof["type"], raw) !=
+                        ("/page/Item:Ruler_of_Ruin", 11, "Ring", "Finger items", 0)
+                        or lines != ["Kinetic Intensity +12%", "Kinetic Lore +12%", "Force Absorption +12%"]
+                        or observed.get("positions") != [[0, 0]]
+                        or observed.get("rank_category") != "Kinetic Intensity +12% items"
+                        or o.get("rank_category") != "Kinetic Intensity +12% items"
+                        or observed.get("rank_category_href") != "/page/Category:Kinetic_Intensity_%2B12%25_items"
+                        or observed.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Ruler_of_Ruin&oldid=707445"
+                        or observed.get("receipt") != "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8136000381"):
                     raise ValueError(f"{name}: changed direct passive intensity receipt")
             if name == "Minotaur Calling Horn":
                 if (observed.get("rank_category") != "Sonic Intensity +12% items"
