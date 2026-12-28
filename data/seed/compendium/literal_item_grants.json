@@ -20754,6 +20754,267 @@
           "direct_digest": "f6a03cab6e0bb1ae75ae1b649701bd6c06f60d85595ea93b8a38367e5c76aefe"
         }
       ]
+    },
+    "Legendary Wallwatch Circlet": {
+      "ml": 29,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Legendary_Wallwatch_Circlet",
+      "revision": 633161,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150472616",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 0,
+        "printed": "Tendon Slice +10",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 10,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Wood",
+        "binding": "BtAoA",
+        "end_chest": "Ruinous Schemes",
+        "neighbors": [
+          [
+            1,
+            "Accuracy",
+            "Competence",
+            20
+          ],
+          [
+            2,
+            "Reflex Save",
+            "Resistance",
+            11
+          ],
+          [
+            3,
+            "Doubleshot",
+            "Enhancement",
+            8
+          ]
+        ],
+        "carrier": "partial:item:passive:67e2b7b4b3d180e02e035b5c0c6fdd3e1ecb5606b15e408953b6cc61f8b8014a",
+        "typed_sha256": "0d7347eaada12210ad0b471794f099ab914bff661fa1eb2f5fab4f9e415278b9",
+        "tooltip_body": "On Hit: 6% chance to slow target's movement by 50% for 10 seconds."
+      }
+    },
+    "Cloak of the Forest's Arrow": {
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Cloak_of_the_Forest%27s_Arrow",
+      "revision": 685089,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8151361505",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 2,
+        "printed": "Tendon Slice +6",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 6,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Cloth",
+        "binding": "BtAoA",
+        "end_chest": "Times Long Past",
+        "neighbors": [
+          [
+            0,
+            "Doubleshot",
+            "Quality",
+            1
+          ],
+          [
+            1,
+            "Doubleshot",
+            "Insight",
+            2
+          ],
+          [
+            3,
+            "Wind Through The Trees",
+            "Bool",
+            1
+          ]
+        ],
+        "carrier": null,
+        "typed_sha256": "0957ab21a4cf26d2c83a4aef596edc4d1cb517d1c664c64c5545707db56d6b82"
+      }
+    },
+    "Cloak of the Forest's Blade": {
+      "ml": 13,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Cloak_of_the_Forest%27s_Blade",
+      "revision": 685090,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8151361505",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 2,
+        "printed": "Tendon Slice +6",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 6,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Cloth",
+        "binding": "BtAoA",
+        "end_chest": "Ettercap Incursion",
+        "neighbors": [
+          [
+            0,
+            "Doublestrike",
+            "Quality",
+            1
+          ],
+          [
+            1,
+            "Doublestrike",
+            "Insight",
+            3
+          ],
+          [
+            3,
+            "Wind Through The Trees",
+            "Bool",
+            1
+          ]
+        ],
+        "carrier": "partial:item:passive:962c36a475f84d4dfd947c2df5cdd3f29b0b8910d95b061f613b1272d7976dcc",
+        "typed_sha256": "dbe6f4c03600a589373e6ba8f752cda751e35a5c991fc80cbcceb95748c62833"
+      }
+    },
+    "Legendary Cloak of the Forest's Arrow": {
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Cloak_of_the_Forest%27s_Arrow",
+      "revision": 685293,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8151788223",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 2,
+        "printed": "Tendon Slice +12",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 12,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Cloth",
+        "binding": "BtAoA",
+        "end_chest": "Times Long Past",
+        "neighbors": [
+          [
+            0,
+            "Doubleshot",
+            "Quality",
+            3
+          ],
+          [
+            1,
+            "Doubleshot",
+            "Insight",
+            5
+          ],
+          [
+            3,
+            "Wind Through The Trees",
+            "Bool",
+            1
+          ]
+        ],
+        "carrier": null,
+        "typed_sha256": "4e473321350c640dc9e39d1cd0b84b761f57cd1979b38608c9b445dba9252ef1"
+      }
+    },
+    "Legendary Cloak of the Forest's Blade": {
+      "ml": 33,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Cloak_of_the_Forest%27s_Blade",
+      "revision": 685294,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8151788223",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 2,
+        "printed": "Tendon Slice +12",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 12,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Cloth",
+        "binding": "BtAoA",
+        "end_chest": "Ettercap Incursion",
+        "neighbors": [
+          [
+            0,
+            "Doublestrike",
+            "Quality",
+            3
+          ],
+          [
+            1,
+            "Doublestrike",
+            "Insight",
+            7
+          ],
+          [
+            3,
+            "Wind Through The Trees",
+            "Bool",
+            1
+          ]
+        ],
+        "carrier": "partial:item:passive:e7a5f7cb9c78105b260b9b6265735fbc0057b99441a7bdb8d8b7226b1cb65ed7",
+        "typed_sha256": "f7f39bc5c825d1777c7166d573dc8a27de0cf042250d9d62525c48153f42fd11"
+      }
     }
   }
 }

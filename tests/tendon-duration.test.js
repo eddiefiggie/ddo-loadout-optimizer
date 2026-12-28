@@ -1,0 +1,40 @@
+"use strict";
+const assert = require("assert");
+const {test} = require("./_harness");
+const {solveEnv} = require("./parity/capture_golden");
+const {buildModel} = require("../web/model");
+const {solveLexicographic} = require("../web/solver");
+const Store = require("../web/persist");
+
+test("#911 five duration carriers preserve saved priorities and independent grants", async () => {
+  const {dataset, highs, vocab} = await solveEnv();
+  const stat = "Tendon Slice";
+  assert(vocab.known.has(stat));
+  for (const [id, ml, slot, pos, seconds, neighbor, value] of [
+    ["Legendary Wallwatch Circlet", 29, "Helm", 0, 10, "Accuracy", 20],
+    ["Cloak of the Forest's Arrow", 13, "Cloak", 2, 6, "Doubleshot", 3],
+    ["Cloak of the Forest's Blade", 13, "Cloak", 2, 6, "Doublestrike", 4],
+    ["Legendary Cloak of the Forest's Arrow", 33, "Cloak", 2, 12, "Doubleshot", 8],
+    ["Legendary Cloak of the Forest's Blade", 33, "Cloak", 2, 12, "Doublestrike", 10],
+  ]) {
+    const host = dataset.items.find(h => h.variant_id === id);
+    const field = host.affixes[pos];
+    assert.deepStrictEqual([field.name, field.type, field.value, field.eligible], [stat, "Untyped", seconds, true]);
+    assert.strictEqual(host.affixes.filter(f => f.name === stat).length, 1);
+    const targets = [stat, neighbor];
+    const query = {mlCap: ml, race: "Human", targets, slotConstraints: {[slot]: {type: "pin", variant_id: id}}};
+    const store = {getItem() { return this.value; }, setItem(k, v) { this.value = v; }};
+    assert(Store.saveCharacter(Store.serializeCharacter(id, {priorities: targets}, {query}), store).ok);
+    const loaded = Store.loadCharacter(id, store);
+    assert.deepStrictEqual(loaded.inputs.priorities, targets);
+    const solve = (item, q) => solveLexicographic(buildModel([item], q), highs);
+    const pinned = await solve(host, loaded.query);
+    assert.strictEqual(pinned.status, "optimal");
+    assert.strictEqual(pinned.chosen[0].variant.variant_id, id);
+    assert.deepStrictEqual(targets.map(t => pinned.effective[t]), [seconds, value]);
+    assert.strictEqual(pinned.breakdown[stat].length, 1);
+    const removed = await solve({...host, affixes: host.affixes.filter(f => f.name !== stat)}, query);
+    assert.deepStrictEqual(targets.map(t => removed.effective[t]), [0, value]);
+    assert.strictEqual((await solve(host, {...query, mlCap: ml - 1})).status, "infeasible");
+  }
+});

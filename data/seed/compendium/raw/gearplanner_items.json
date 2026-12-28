@@ -9573,35 +9573,25 @@
         "affix_carrier_source": "numeric:b9ca8b809e2d1286db11738b8e16e16835bb04da1a95a0903ca33d46385ce6d8"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Forest's Arrow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "literal_wiki_source": "7da149f2f9cc82b0d72fa7798e1c9ed96ee143cf182aa3e884b84d2716fb6954"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Cloak of the Forest's Blade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:962c36a475f84d4dfd947c2df5cdd3f29b0b8910d95b061f613b1272d7976dcc"
+        "affix_carrier_source": "partial:item:passive:962c36a475f84d4dfd947c2df5cdd3f29b0b8910d95b061f613b1272d7976dcc",
+        "literal_wiki_source": "decf080c17e729fea3f4024ad17da00ed99739d20e7a485fe681788d15bc121d"
     },
     {
         "affixes": [],
@@ -37571,35 +37561,25 @@
         "literal_wiki_source": "7d049286555f7244e4fb32497411e269c8719c0e521d5a62d89120ed0e6d1821"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cloak of the Forest's Arrow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "literal_wiki_source": "729f4fa8b8a75600ff60c9e0f312e4973a846aee1fcf3cdf4f5f46e21e9e508b"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cloak of the Forest's Blade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:e7a5f7cb9c78105b260b9b6265735fbc0057b99441a7bdb8d8b7226b1cb65ed7"
+        "affix_carrier_source": "partial:item:passive:e7a5f7cb9c78105b260b9b6265735fbc0057b99441a7bdb8d8b7226b1cb65ed7",
+        "literal_wiki_source": "eb5b6a0195855cca2fbebfd01d27a4807da9304f9e2b927ec0b78a79960603e5"
     },
     {
         "affixes": [],
@@ -52794,20 +52774,15 @@
         "affix_carrier_source": "numeric:9e9680f1e6f908c59e6245abfdf4671a974b45f58865300db13a62e212504893"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Wallwatch Circlet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:passive:67e2b7b4b3d180e02e035b5c0c6fdd3e1ecb5606b15e408953b6cc61f8b8014a"
+        "affix_carrier_source": "partial:item:passive:67e2b7b4b3d180e02e035b5c0c6fdd3e1ecb5606b15e408953b6cc61f8b8014a",
+        "literal_wiki_source": "0ec2ec98531e6a7cf591edda82914f6c75a7265374da95ae419c076a2f261cbb"
     },
     {
         "affixes": [],
