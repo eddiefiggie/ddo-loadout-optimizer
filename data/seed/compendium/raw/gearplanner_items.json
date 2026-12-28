@@ -5469,20 +5469,15 @@
         "literal_wiki_source": "75524e0d38c4fb3da6d6e0b3e167cb6ed4209500f59fc452fd16520235e9bee9"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Bottle o' Rum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:f25b76d1bca8584e0a6b29502074ffdb99ed8d9f48c5eaa12506fc2edd238010"
+        "affix_carrier_source": "partial:category:0:0:f25b76d1bca8584e0a6b29502074ffdb99ed8d9f48c5eaa12506fc2edd238010",
+        "literal_wiki_source": "e8a4af3fbfe22e11f1e9cf62c16120755c6b05ab39dbafb33ded84fdaeeeb7a3"
     },
     {
         "affixes": [],
@@ -20588,19 +20583,14 @@
         "affix_carrier_source": "numeric:aac5bc0341583c3f11a73dc9b8fa1aa0c495e99ecb7bce4fa8454858ecc8e48b"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Memories of the Mighty",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:6924db613e7c34283de970be78f00b6ce40b4c7dfc61e2a76b11a9e2587dfffd"
+        "affix_carrier_source": "partial:item:passive:6924db613e7c34283de970be78f00b6ce40b4c7dfc61e2a76b11a9e2587dfffd",
+        "literal_wiki_source": "304c3a23f857828c7450d5a08d481f15a07ac109b10c26382cce7b3ed748d757"
     },
     {
         "affixes": [],
@@ -35457,13 +35447,7 @@
         "affix_carrier_source": "numeric:105288c871fa2c5d7d819d2ca0bebdca863dfea25f024c5fbddfd6b5468780f1"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "11"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Bottle o' Rum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35471,7 +35455,8 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "named_scale_source": 671232,
-        "affix_carrier_source": "partial:category:0:0:fe7f94a85eb1f215a78a8adfd07edd8f8a1cffd6c97c7cc6acc13f9a0465670c"
+        "affix_carrier_source": "partial:category:0:0:fe7f94a85eb1f215a78a8adfd07edd8f8a1cffd6c97c7cc6acc13f9a0465670c",
+        "literal_wiki_source": "9d2b54623b391cf904c5e281e282c6df4c6fab8042151e497f56997ac95ced40"
     },
     {
         "affixes": [],
@@ -45792,13 +45777,7 @@
         "armor_effect_source": "1ce7bb46020f2a24f6ad0fc4cfc267e4c91f68bb73ea9b85dfc6f1f36833410e"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "c1bcb935cb151556077dbe54cff22252fcde67c2435461cfe39ddd039aa0a406",
         "name": "Legendary Ludendorf Class Ring",
         "pack_source": "wiki_quests",
@@ -45806,7 +45785,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88932b0f925d296908f59f1e5c5c8f5c25f40310bf2a5c3f9919da75ff2ba879",
-        "affix_carrier_source": "partial:item:passive:76a2a937ec2eb44b0a5c7625a2c8606267a8b54d658d441e95879c5d5565599b"
+        "affix_carrier_source": "partial:item:passive:76a2a937ec2eb44b0a5c7625a2c8606267a8b54d658d441e95879c5d5565599b",
+        "literal_wiki_source": "421ec184cefbc44c200972b8dcdd15b415bb02513cdf86f7dfe40ebc1132d658"
     },
     {
         "affixes": [],
@@ -54308,13 +54288,7 @@
         "url_source": "wiki_receipt_path:99567ae819e97bb2ee5f3d92a57c90c0e8d82e0ab877efae51d09021d1e6796e"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "finger_prefix_source": "695dfbb41915c59cc52d77c9e7c8831a4b02d3bd8e38e544966719d58b7277b7",
         "name": "Ludendorf Class Ring",
         "pack_source": "wiki_quests",
@@ -54322,7 +54296,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:42ed01c74dc3a36717bfe5e662ec328a567cc7ac2a551b177c4a64e2397860ad",
-        "affix_carrier_source": "partial:item:passive:524a56ccbfbe9c29b24ff6f64cf5d50e8502989b53ea763efb7562eb774b0652"
+        "affix_carrier_source": "partial:item:passive:524a56ccbfbe9c29b24ff6f64cf5d50e8502989b53ea763efb7562eb774b0652",
+        "literal_wiki_source": "4767fa384a12f83dc752504da3070483e61b447653f9ce36cb8a2dd9e01861b4"
     },
     {
         "affixes": [],
@@ -56187,19 +56162,14 @@
         "affix_carrier_source": "numeric:c7dd9b7a2b64f2c0d33dec7b168128a95e2045ffcc8f572da25e746e7d81219b"
     },
     {
-        "affixes": [
-            {
-                "name": "Tendon Slice",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Memories of the Mighty",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:48d333283234213a5d5fec67a51950b92a4cc64ee4b3de7d7bece75f1cb9eded"
+        "affix_carrier_source": "partial:item:passive:48d333283234213a5d5fec67a51950b92a4cc64ee4b3de7d7bece75f1cb9eded",
+        "literal_wiki_source": "c7e2764a8b47e24d0ca3ae593895015322f7ddecfb723db8c0e7351ba2f7bcc8"
     },
     {
         "affixes": [],

@@ -6,7 +6,7 @@ const {buildModel} = require("../web/model");
 const {solveLexicographic} = require("../web/solver");
 const Store = require("../web/persist");
 
-test("#911 five duration carriers preserve saved priorities and independent grants", async () => {
+test("#911 numeric duration carriers preserve saved priorities and independent grants", async () => {
   const {dataset, highs, vocab} = await solveEnv();
   const stat = "Tendon Slice";
   assert(vocab.known.has(stat));
@@ -16,6 +16,12 @@ test("#911 five duration carriers preserve saved priorities and independent gran
     ["Cloak of the Forest's Blade", 13, "Cloak", 2, 6, "Doublestrike", 4],
     ["Legendary Cloak of the Forest's Arrow", 33, "Cloak", 2, 12, "Doubleshot", 8],
     ["Legendary Cloak of the Forest's Blade", 33, "Cloak", 2, 12, "Doublestrike", 10],
+    ["Ludendorf Class Ring", 8, "Ring", 1, 4, "Doublestrike", 2],
+    ["Legendary Ludendorf Class Ring", 34, "Ring", 1, 12, "Doublestrike", 8],
+    ["Memories of the Mighty", 6, "Helm", 2, 3, "Strength", 4],
+    ["Epic Memories of the Mighty", 23, "Helm", 2, 9, "Strength", 11],
+    ["Bottle o' Rum", 7, "Main Hand", 3, 4, "Bleeding", 1],
+    ["Legendary Bottle o' Rum", 31, "Main Hand", 3, 11, "Bleeding", 1],
   ]) {
     const host = dataset.items.find(h => h.variant_id === id);
     const field = host.affixes[pos];

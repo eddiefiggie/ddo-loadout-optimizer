@@ -476,6 +476,12 @@ _TENDON_DURATION = {
     "Cloak of the Forest's Blade": (6, "3865412b5bbc7474233f17a5f101103f2fd03dc4c2b6ae659e4e30b62555fd1a"),
     "Legendary Cloak of the Forest's Arrow": (12, "3d3a2f71cb85a51e036624a61ba786b811df77aca6b2e604314c70680d07f4a6"),
     "Legendary Cloak of the Forest's Blade": (12, "00d7fa77e5f25356f07576633edb666188b973b174568cc2a57258d847cf27c9"),
+    'Ludendorf Class Ring': (4, "c0ec063d6b90c3a7721b52e2e6a830e451bf8dc4b3809682e71b2f02fe77ff0e"),
+    'Legendary Ludendorf Class Ring': (12, "0bcd9e8767e6c8b24a78ed850cb8423b2bd15a88998022fe7a66be81276c1dba"),
+    'Memories of the Mighty': (3, "c901d0f49af799c4af8085caf21a8bb64c57a0a178be08b1afe421c7540f89ec"),
+    'Epic Memories of the Mighty': (9, "72e6b99e0bec52700d072ba862be5500f7b9b4273b2457895bbe61ffc801252c"),
+    "Bottle o' Rum": (4, "a522558ff8a2cb05bf6f5465e110eef6c533d361c329745a11b0ff4b1def42c4"),
+    "Legendary Bottle o' Rum": (11, "39828e3605baf0346d23d60ac731b6b54b0cb339e3a758c21a2dae8fafa8457e"),
 }
 
 

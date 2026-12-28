@@ -21015,6 +21015,294 @@
         "carrier": "partial:item:passive:e7a5f7cb9c78105b260b9b6265735fbc0057b99441a7bdb8d8b7226b1cb65ed7",
         "typed_sha256": "f7f39bc5c825d1777c7166d573dc8a27de0cf042250d9d62525c48153f42fd11"
       }
+    },
+    "Ludendorf Class Ring": {
+      "ml": 8,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ludendorf_Class_Ring",
+      "revision": 658183,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152225481",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 1,
+        "printed": "Tendon Slice +4",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 4,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Gem",
+        "binding": "BtAoA",
+        "end_chest": "The Proper Authorities",
+        "neighbors": [
+          [
+            0,
+            "Doublestrike",
+            "Insight",
+            2
+          ]
+        ],
+        "carrier": "partial:item:passive:524a56ccbfbe9c29b24ff6f64cf5d50e8502989b53ea763efb7562eb774b0652",
+        "typed_sha256": "f870384b86132024bc5b9a3dc54b26b79db89e48aeb69d76073d22455b16578b"
+      }
+    },
+    "Legendary Ludendorf Class Ring": {
+      "ml": 34,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Legendary_Ludendorf_Class_Ring",
+      "revision": 659071,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152225481",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 1,
+        "printed": "Tendon Slice +12",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 12,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Gem",
+        "binding": "BtAoA",
+        "end_chest": "The Proper Authorities",
+        "neighbors": [
+          [
+            0,
+            "Doublestrike",
+            "Insight",
+            8
+          ]
+        ],
+        "carrier": "partial:item:passive:76a2a937ec2eb44b0a5c7625a2c8606267a8b54d658d441e95879c5d5565599b",
+        "typed_sha256": "bd4a434e7972d0f2b82455ca9a933310956aa834ac432cd83092f1f0bf458198"
+      }
+    },
+    "Memories of the Mighty": {
+      "ml": 6,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Memories_of_the_Mighty",
+      "revision": 633483,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152668893",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 2,
+        "printed": "Tendon Slice +3",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 3,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Steel",
+        "binding": "BtAoA",
+        "end_chest": "Memory Lapse",
+        "neighbors": [
+          [
+            0,
+            "Strength",
+            "Enhancement",
+            4
+          ],
+          [
+            1,
+            "Immunity to Fear",
+            "Bool",
+            1
+          ],
+          [
+            3,
+            "Stunning",
+            "Enhancement",
+            5
+          ]
+        ],
+        "carrier": "partial:item:passive:48d333283234213a5d5fec67a51950b92a4cc64ee4b3de7d7bece75f1cb9eded",
+        "typed_sha256": "6c4d15d99a3f844cba12607452da8f7c2c5938fdbd988fd9fd873a15eebd81f4"
+      }
+    },
+    "Epic Memories of the Mighty": {
+      "ml": 23,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Epic_Memories_of_the_Mighty",
+      "revision": 630235,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152668893",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 2,
+        "printed": "Tendon Slice +9",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 9,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Steel",
+        "binding": "BtAoA",
+        "end_chest": "Memory Lapse",
+        "neighbors": [
+          [
+            0,
+            "Strength",
+            "Enhancement",
+            11
+          ],
+          [
+            1,
+            "Immunity to Fear",
+            "Bool",
+            1
+          ],
+          [
+            3,
+            "Stunning",
+            "Enhancement",
+            12
+          ]
+        ],
+        "carrier": "partial:item:passive:6924db613e7c34283de970be78f00b6ce40b4c7dfc61e2a76b11a9e2587dfffd",
+        "typed_sha256": "65a84c64fcc8fb0db33e5d4220d37ef8bd4a1b8d8ef9f36efaf18391d6eeeab9"
+      }
+    },
+    "Bottle o' Rum": {
+      "ml": 7,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "url": "/page/Item:Bottle_o%27_Rum",
+      "revision": 671138,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8153150891",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Tendon Slice +4",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 4,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Glass",
+        "binding": "BtAoA",
+        "end_chest": "Captive of the Hidden God",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            3
+          ],
+          [
+            1,
+            "Vorpal",
+            "Bool",
+            1
+          ],
+          [
+            2,
+            "Bleeding",
+            "Bool",
+            1
+          ]
+        ],
+        "carrier": "partial:category:0:0:f25b76d1bca8584e0a6b29502074ffdb99ed8d9f48c5eaa12506fc2edd238010",
+        "typed_sha256": "c69cdbb892a3cf17a831d8f81b10afb42901b4aabbcb85128101f01ea1c4f8ad"
+      }
+    },
+    "Legendary Bottle o' Rum": {
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "url": "/page/Item:Legendary_Bottle_o%27_Rum",
+      "revision": 671232,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "tendon_duration": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8153150891",
+        "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827",
+        "template_revision": 481712,
+        "template_url": "https://ddowiki.com/index.php?title=Template:Tactics&oldid=481712",
+        "raw": 0,
+        "printed_index": 3,
+        "printed": "Tendon Slice +11",
+        "typed_index": null,
+        "trigger": "on hit",
+        "chance_percent": 6,
+        "slow_percent": 50,
+        "target": "target movement",
+        "duration_seconds": 11,
+        "tips": "",
+        "stated_bonus_type": null,
+        "stacking": null,
+        "material": "Glass",
+        "binding": "BtAoA",
+        "end_chest": "Captive of the Hidden God",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Weapon)",
+            "Enhancement",
+            15
+          ],
+          [
+            1,
+            "Sovereign Vorpal",
+            "Bool",
+            1
+          ],
+          [
+            2,
+            "Bleeding",
+            "Bool",
+            1
+          ]
+        ],
+        "carrier": "partial:category:0:0:fe7f94a85eb1f215a78a8adfd07edd8f8a1cffd6c97c7cc6acc13f9a0465670c",
+        "typed_sha256": "27cc466e2bbe49c380c017a11109f4f8035c5654cd00067425a963090ca3ca4b"
+      }
     }
   }
 }

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12282026.3 uses the item tooltips for both versions of [Ludendorf Class Ring](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152225481), [Memories of the Mighty](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152668893) and [Bottle o’ Rum](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8153150891) to verify Tendon Slice duration. These items keep their existing values and scoring.
+
 Build 12282026.2 uses item tooltips to verify [Tendon Slice duration](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827) on Legendary Wallwatch Circlet and the four Forest’s Arrow and Forest’s Blade cloaks. The displayed number of seconds stays separate from the 6% chance on hit. Item values and scoring are unchanged.
 
 Build 12282026.1 uses the [current item tooltips](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8141783671) for Incineration on the level 10 Flame Blade and DR 1/- on Protector’s Gloves. Both items keep their existing effects and level requirements.
@@ -322,7 +324,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12282026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12282026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
