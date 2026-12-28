@@ -1616,16 +1616,29 @@ def restore(item, row, metadata):
             raise ValueError(f"{row['name']}: changed Dusk receipt or ownership")
         stat, bonus, value = receipt["affixes"][0]
         return [*tail, dict(name=stat, type=bonus, value=value)]
-    if row["name"] == "Shield of Reflecting":
+    if row["name"] in REFLECTING_SHIELDS:
+        name = row["name"]
+        rev, level, _ = REFLECTING_SHIELDS[name]
+        legendary = name == "Legendary Shield of Reflecting"
+        title = "Item:" + name.replace(" ", "_")
         expected = dict(position=3, printed="Absorb Petrification - 5 Charges (Recharged/Day:  5)",
                         scope="Absorbs most petrification spells targeting the wielder.",
                         charges=5, recharge_per_day=5, activation=None)
+        carrier = "partial:category:item:passive:8c63b7aa51190568ef24394c273f90c9ac1f92e51c1840c287a613b744b874f2"
+        if legendary:
+            carrier = "partial:category:item:passive:28a24c957ac0cb0338f503685de74457bac29907f3250a3736c8dadb691a5b25"
+            expected.update(
+                printed="Absorb Petrification – 5 Charges (Recharged/Day: 5)",
+                tooltip=("This effect absorbs most petrification spells. Only a few such spells can be absorbed "
+                         "before the item ceases to function and must have time to dissipate the absorbed energy."))
+            if row.get("rule_revision_url") != "https://ddowiki.com/index.php?title=Absorb_Petrification&oldid=612627":
+                raise ValueError(f"{name}: changed absorption rule")
         if (tail or row.get("prefix") != [] or (row["revision"], row["url"], row["ml"], row["slot"], row["type"]) !=
-                (634637, "/page/Item:Shield_of_Reflecting", 10, "Offhand", "Large shields")
-                or row.get("source_revision_url") != "https://ddowiki.com/index.php?title=Item:Shield_of_Reflecting&oldid=634637"
+                (rev, "/page/" + title, level, "Offhand", "Large shields")
+                or row.get("source_revision_url") != f"https://ddowiki.com/index.php?title={title}&oldid={rev}"
                 or row.get("positions") != [[3, 0]] or row.get("absorb_receipt") != expected
-                or item.get("affix_carrier_source") != "partial:category:item:passive:8c63b7aa51190568ef24394c273f90c9ac1f92e51c1840c287a613b744b874f2"):
-            raise ValueError("Shield of Reflecting: changed absorption receipt or owner")
+                or item.get("affix_carrier_source") != carrier):
+            raise ValueError(f"{name}: changed absorption receipt or owner")
         # Preserve the intermediate label expected by correct_reflecting_absorption.
         return [dict(name="Absorb Petrification clicky", type="Bool", value=1)]
     cloak = {"Legendary Cloak of Night (level 32)": (32, 14),
@@ -2423,15 +2436,32 @@ def correct_palisade_absorption(records, receipts):
         raise ValueError("Palisade absorption projection changed")
 
 
+# #1323 and #911 direct rendered observations, 2026-12-27 UTC:
+# https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8132485653
+# https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8132768385
+# https://ddowiki.com/index.php?title=Item:Legendary_Shield_of_Reflecting&oldid=632848
+# https://ddowiki.com/index.php?title=Absorb_Petrification&oldid=612627
+# Printed 3: Absorb Petrification – 5 Charges (Recharged/Day: 5)
+# “This effect absorbs most petrification spells. Only a few such spells can be
+# absorbed before the item ceases to function and must have time to dissipate
+# the absorbed energy.” Neither immunity nor a player-activated ability.
+REFLECTING_SHIELDS = {
+    "Shield of Reflecting": (634637, 10, "Stone Prison Guard"),
+    "Legendary Shield of Reflecting": (632848, 31, "Legendary Stone Guard"),
+}
+
+
 def correct_reflecting_absorption(records, metadata):
-    """Shield of Reflecting revision 634637, printed enchantment 3 (#1323)."""
-    name = "Shield of Reflecting"
-    host, = [r for r in records if r["name"] == name]
-    if (metadata[name]["revid"], host["url"], host["ml"], host["slot"], host["type"]) != (
-            634637, "/page/Item:Shield_of_Reflecting", 10, "Off Hand", "Large shields"):
-        raise ValueError("Recheck Shield of Reflecting identity and revision")
-    matches = [a for a in host["affixes"] if a["name"] in ("Absorb Petrification clicky", "Absorb Petrification")]
-    if (len(matches) != 1 or matches[0]["name"] != "Absorb Petrification clicky"
-            or matches[0]["type"] != "Bool" or str(matches[0]["value"]) != "1"):
-        raise ValueError("Recheck Shield of Reflecting absorption occurrence")
-    matches[0]["name"] = "Absorb Petrification"
+    """Printed ordinal 3 follows the extra shield AC entry in the planner."""
+    for name, (revision, ml, guard) in REFLECTING_SHIELDS.items():
+        host, = [r for r in records if r["name"] == name]
+        if (metadata[name]["revid"], host["url"], host["ml"], host["slot"], host["type"]) != (
+                revision, "/page/Item:" + name.replace(" ", "_"), ml, "Off Hand", "Large shields"):
+            raise ValueError(f"Recheck {name} identity and revision")
+        affixes = host["affixes"]
+        if ([a["name"] for a in affixes] != [
+                "Armor Class", "Enhancement Bonus (Armor)", "Parrying", "Physical Sheltering",
+                "Absorb Petrification clicky", guard]
+                or affixes[4]["type"] != "Bool" or str(affixes[4]["value"]) != "1"):
+            raise ValueError(f"Recheck {name} absorption occurrence")
+        affixes[4]["name"] = "Absorb Petrification"

@@ -13087,13 +13087,7 @@
         "affix_carrier_source": "numeric:c984d32b7703b7dabc324093975272cf7a944691fc2c5d711d5eefa4a793c507"
     },
     {
-        "affixes": [
-            {
-                "name": "Curse Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "Demogorgon's Reign",
         "pack_source": "wiki_quests",
@@ -49227,19 +49221,14 @@
         "affix_carrier_source": "numeric:1be5c62e8fa9aa02fdcccae38ca1391b074c97f10ce908bc7d441c45ce09e375"
     },
     {
-        "affixes": [
-            {
-                "name": "Absorb Petrification clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Shield of Reflecting",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:28a24c957ac0cb0338f503685de74457bac29907f3250a3736c8dadb691a5b25"
+        "affix_carrier_source": "partial:category:item:passive:28a24c957ac0cb0338f503685de74457bac29907f3250a3736c8dadb691a5b25",
+        "armor_effect_source": "55e96f33b12b7c13dd96b83f61b3b9225627a3104880675af744b6be5dd9d304"
     },
     {
         "affixes": [],

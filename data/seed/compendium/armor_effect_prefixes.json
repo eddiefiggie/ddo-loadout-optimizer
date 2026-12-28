@@ -22310,6 +22310,32 @@
       "raw_index": 1,
       "prefix": [],
       "positions": []
+    },
+    "Legendary Shield of Reflecting": {
+      "name": "Legendary Shield of Reflecting",
+      "url": "/page/Item:Legendary_Shield_of_Reflecting",
+      "ml": 31,
+      "slot": "Offhand",
+      "type": "Large shields",
+      "revision": 632848,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Shield_of_Reflecting&oldid=632848",
+      "rule_revision_url": "https://ddowiki.com/index.php?title=Absorb_Petrification&oldid=612627",
+      "positions": [
+        [
+          3,
+          0
+        ]
+      ],
+      "absorb_receipt": {
+        "position": 3,
+        "printed": "Absorb Petrification – 5 Charges (Recharged/Day: 5)",
+        "scope": "Absorbs most petrification spells targeting the wielder.",
+        "charges": 5,
+        "recharge_per_day": 5,
+        "activation": null,
+        "tooltip": "This effect absorbs most petrification spells. Only a few such spells can be absorbed before the item ceases to function and must have time to dissipate the absorbed energy."
+      },
+      "prefix": []
     }
   }
 }

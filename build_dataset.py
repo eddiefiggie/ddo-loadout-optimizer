@@ -2987,9 +2987,12 @@ def _serialize_item(it: dict) -> dict:
     other pools (dino_inserts, membership set defs, legendary_green_steel, …) keep their
     legacy structured shape and their own consumers, so they are untouched."""
     affixes = [_native_affix(a) for a in (it.get("affixes") or [])]
-    if it.get("variant_id") == "Shield of Reflecting":
+    if it.get("variant_id") in wiki_armor_effects.REFLECTING_SHIELDS:
         passive, = [a for a in affixes if a["name"] == "Absorb Petrification"]
         passive.update(charges=5, recharge_per_day=5)
+        if it["variant_id"] == "Legendary Shield of Reflecting":
+            # Preserve its former saved priority without changing the heroic shield.
+            passive.update(activation="passive", legacy_clicky=True)
         return {**it, "affixes": affixes, "effect_note": "Absorbs most petrification spells targeting the wielder."}
     if it.get("variant_id") == "Palisade, the Ward of Karliath":
         passive, = [a for a in affixes if a["name"] == "Curse Absorption"]

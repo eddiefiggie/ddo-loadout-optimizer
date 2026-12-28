@@ -142,3 +142,39 @@ def test_nine_passive_sources_reconstruct_exactly_once_before_other_owners():
             restore(item, observation, dict(receipt, revid=revision + 1))
         with TestCase().assertRaises(ValueError):
             restore(item, observation, dict(receipt, unread=["unknown"]))
+
+
+def test_reign_restores_only_the_historic_curse_bool():
+    from src import wiki_affix_carriers as carriers
+
+    name = "Demogorgon's Reign"
+    directory = carriers.SHARD.parent
+    item = json.loads((directory / "raw/gearplanner_items.json").read_bytes())[1356]
+    prefix = json.loads((directory / "passive_item_prefix_rows.json").read_bytes())["records"][name]
+    typed = json.loads(carriers.SHARD.read_bytes())["records"][name]
+    assert item["name"] == name and item["affixes"] == []
+    assert item["affix_carrier_source"] == "partial:item:passive:6e8f5438d727d40babca595eb0868dc461a6f8d3b3f62c6f0461d71d34bf6db1"
+    encoded = "/page/Item:Demogorgon%27s_Reign"
+    assert prefix["url"] == encoded and prefix["item_revision"] == 703543
+    assert prefix["lines"] == ["Insightful Fortification +87%", "Insightful Spell Lore V",
+                               "Curse Absorption - 10 Charges (Recharged/Day: 10)", "Quality Potency +30"]
+    grant = dict(name="Curse Absorption clicky", type="Bool", value=1)
+    assert carriers.carrier_affixes(item) == (703543, [
+        dict(name="Fortification", type="Insight", value="87"), grant,
+        dict(name="Potency", type="Quality", value="30")])
+    for url in (encoded, encoded.replace("%27", "'")):
+        assert restore_carrier(item, dict(prefix, url=url), typed) == dict(item, affixes=[grant])
+    for url in ("https://wrong.example" + encoded, "//other" + encoded, encoded + "?oldid=1",
+                encoded.replace("/page/", "/wiki/"), encoded + "_II", encoded.replace("%27", "%2"),
+                encoded.replace("%27", "%2527"), encoded.replace("%27", "%2F"), encoded.replace("%27", "%ZZ")):
+        with TestCase().assertRaises(ValueError):
+            restore_carrier(item, dict(prefix, url=url), typed)
+    for bad in (dict(prefix, item_revision=703544), dict(prefix, lines=prefix["lines"][1:])):
+        with TestCase().assertRaises(ValueError):
+            restore_carrier(item, bad, typed)
+    for bad in (dict(typed, revid=703544), dict(typed, affixes=[["Curse Absorption", "Bool", 1]])):
+        with TestCase().assertRaises(ValueError):
+            restore_carrier(item, prefix, bad)
+    for bad in (dict(item, affixes=[grant]), dict(item, affix_carrier_source="partial:item:passive:changed")):
+        with TestCase().assertRaises(ValueError):
+            carriers.carrier_affixes(bad)
