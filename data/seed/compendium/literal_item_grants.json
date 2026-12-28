@@ -21580,6 +21580,306 @@
           ]
         }
       }
+    },
+    "Guardian's Helmet (level 27)": {
+      "ml": 27,
+      "slot": "Helm",
+      "type": "Head items",
+      "url": "/page/Item:Guardian%27s_Helmet_(level_27)",
+      "revision": 649924,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8157215027",
+        "material": "Steel",
+        "binding": "BtCoA",
+        "acquisition": [
+          "Breaking the Ranks end reward"
+        ],
+        "carrier": "partial:item:passive:3e77ce588af72927e0b884638fdb812f99368687debf6921a71811856f734bd4",
+        "neighbors": [
+          [
+            0,
+            "Fortification",
+            "Enhancement",
+            120
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Hammerblock",
+            "printed": "Hammerblock VII",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 7,
+            "physical_dr": 14,
+            "against": "Bludgeoning",
+            "bypassed_by": [
+              "Piercing",
+              "Slashing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617788,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155882945"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "socket": "Yellow"
+      }
+    },
+    "Slave Master's Cloak": {
+      "ml": 8,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Slave_Master%27s_Cloak",
+      "revision": 634866,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8157697474",
+        "material": "Leather",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Secret of the Slavers' Stockade end chest"
+        ],
+        "carrier": "partial:lines:5da5c832a3578a9513af924b35657ccb8ef8d25f9366acaea701cf4c1f63b3a6",
+        "neighbors": [
+          [
+            0,
+            "False Life",
+            "Insight",
+            8
+          ],
+          [
+            1,
+            "Armor Class",
+            "Deflection",
+            4
+          ],
+          [
+            3,
+            "Resistance",
+            "Insight",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock II",
+            "raw": 0,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "socket": "Green"
+      }
+    },
+    "Legendary Slave Master's Cloak": {
+      "ml": 28,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Legendary_Slave_Master%27s_Cloak",
+      "revision": 632948,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8157697474",
+        "material": "Leather",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Secret of the Slavers' Stockade end chest"
+        ],
+        "carrier": "partial:lines:8bf6709aeaf68df346a0f6b1d8a60a63d9d9a469227ac206b063235c408c0a90",
+        "neighbors": [
+          [
+            0,
+            "False Life",
+            "Insight",
+            24
+          ],
+          [
+            1,
+            "Armor Class",
+            "Deflection",
+            10
+          ],
+          [
+            3,
+            "Resistance",
+            "Insight",
+            4
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock VIII",
+            "raw": 0,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 8,
+            "physical_dr": 16,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "socket": "Green",
+        "neighbor_tip": "Bug: Insightful Resistance 6 is broken. Only provides 4 insightful fort and will saves."
+      }
+    },
+    "Guardian Mantle": {
+      "ml": 6,
+      "slot": "Offhand",
+      "type": "Tower shields",
+      "url": "/page/Item:Guardian_Mantle",
+      "revision": 631313,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8158143147",
+        "material": "Wood",
+        "binding": "BtCoE",
+        "acquisition": [
+          "The Tear of Dhakaan Champion Krazna's Chest"
+        ],
+        "carrier": "partial:category:0:0:f240e338923be920e923e42809481471888c7078e6485b5fd0a916a2fa01abfb",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            3
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock III",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "socket": "Purple",
+        "separate_shield_dr": 7
+      }
+    },
+    "Mantle of Stria": {
+      "ml": 5,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Mantle_of_Stria",
+      "revision": 633413,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8158991026",
+        "material": "Leather",
+        "binding": "BtCoE",
+        "acquisition": [
+          "The Bloody Crypt end chest",
+          "Veteran II Starter equipment"
+        ],
+        "carrier": null,
+        "neighbors": [],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock III",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "socket": "Yellow"
+      }
     }
   }
 }
