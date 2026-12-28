@@ -6003,19 +6003,14 @@
         "affix_carrier_source": "numeric:c2ce316941d55d7a668a810b2e62e51c942ecb1ad68a3c2fc5260a76737a53c8"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Bramble-Casters",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:4f01f9d425a199eb925df15d56ea33a7e0269e465622648808242b49097559be"
+        "affix_carrier_source": "partial:lines:4f01f9d425a199eb925df15d56ea33a7e0269e465622648808242b49097559be",
+        "literal_wiki_source": "18bb91694dbe274d5b3f8aeab3a5de6b2bc163fa53224ac781a5e5d5656b559c"
     },
     {
         "affixes": [],
@@ -18037,18 +18032,13 @@
         "affix_carrier_source": "numeric:3831eed44caa658340a30f0b49714925d11eaf528bc9115f8b0bcaf643c3ae21"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Bramble-Casters",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:81a275a2c23764691d7874966de8c7e07d1f548ce70ba171464b25c38eaec2ec"
+        "affix_carrier_source": "partial:lines:81a275a2c23764691d7874966de8c7e07d1f548ce70ba171464b25c38eaec2ec",
+        "literal_wiki_source": "c1d6633a9b4e5026ebd76300b33066b3236614894058876508d304a537e352f4"
     },
     {
         "affixes": [],
@@ -21292,19 +21282,14 @@
         "literal_wiki_source": "a0afaaa0b145e501405542e9e5e2250a848a8cc44e0c8a6970d8077253989a5c"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Ring of the Mire",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:b9e0b2bab728c5c5b1d08dab86591f5c0ece5540b45b714a15da168b4e2ad863"
+        "affix_carrier_source": "partial:item:passive:b9e0b2bab728c5c5b1d08dab86591f5c0ece5540b45b714a15da168b4e2ad863",
+        "literal_wiki_source": "498c9e47c4b436b8c367a791b608ab570af2962098d1aaae2df8a3867c1e8579"
     },
     {
         "affixes": [],
@@ -26624,17 +26609,12 @@
         "affix_carrier_source": "numeric:0fe8cddcd64ac79c19cce28e2f8d7f21c3e4a9563e1dada7dba9f1643c446056"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Furor's Hide",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d3a4c269cca0ad6b82f6c854d4200eb32c02ad801ae65c0889a0a125156ffe28"
+        "url_source": "wiki_receipt_path:d3a4c269cca0ad6b82f6c854d4200eb32c02ad801ae65c0889a0a125156ffe28",
+        "literal_wiki_source": "6df373c82812c1bb95b94021fb66fcd35dabddadb8281f7a61d06e6f34050322"
     },
     {
         "affixes": [],
@@ -35638,18 +35618,13 @@
         "affix_carrier_source": "numeric:9cd6fd136920620b93a0e9551ee6a36ebb28ab761d33b7ca23a32b7af851129e"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Bramble-Casters",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:a3d0bed8351d1a775d43d469c058f399e9c026aedb23af9888cb6c80da767353"
+        "affix_carrier_source": "partial:lines:a3d0bed8351d1a775d43d469c058f399e9c026aedb23af9888cb6c80da767353",
+        "literal_wiki_source": "edb6512a10a897c2fd46d753850bf0911fe6bd5184f295dc824648a845ad2507"
     },
     {
         "affixes": [],
@@ -64056,19 +64031,14 @@
         "affix_carrier_source": "numeric:2ae6ad81641fad6214e6757d0c4bfa17a29dedcda4e84e3c078f82878d6344be"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Ring of the Mire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:848500ce8bfb067979d1bfa3257e251f8d85d40e0da3241df4e07fd85c047f5a",
-        "affix_carrier_source": "partial:item:passive:b9413574d1f21a4fcb20d84cae444f5a9c21398cd04f840ddd5d17fbc75b4cfa"
+        "affix_carrier_source": "partial:item:passive:b9413574d1f21a4fcb20d84cae444f5a9c21398cd04f840ddd5d17fbc75b4cfa",
+        "literal_wiki_source": "68ca33f0d09a7c681e267527dee33d537af3fb84af4b6d3275f140fc44ed683d"
     },
     {
         "affixes": [],
@@ -68789,20 +68759,15 @@
         "affix_carrier_source": "numeric:41ca75ec7ddaad52cf72b550447b53afdbc189520ebd1873e68aa53e6db1f3f6"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Silken Mail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:lines:7309304769ca09ac6c788a1348f2df64c6306b5019ba10543dda1ffc2c6923e6"
+        "affix_carrier_source": "partial:category:lines:7309304769ca09ac6c788a1348f2df64c6306b5019ba10543dda1ffc2c6923e6",
+        "literal_wiki_source": "848c390b93f6bc7ca1eae831e2518868a96d7fd94af7de76cfa007f070601063"
     },
     {
         "affixes": [],

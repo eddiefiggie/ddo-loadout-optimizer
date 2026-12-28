@@ -504,6 +504,13 @@ def _restore_tendon_duration(item, meta, proof):
 # Only the printed rank enters historical intake, as for Stone Wall. Physical
 # DR, bypasses and highest-applicable scope are evidence, not scored grants.
 _BLOCK_RANK_HOSTS = {
+    "Furor's Hide": "524a1056fcbc03d36fedc53b21c6f0d9f630098a70b2b1a656aaa069674c7517",
+    'Ring of the Mire': "90032248b446e09738b8dea7c98c192af76bc32fc015ec22df4a6bc466a03d51",
+    'Epic Ring of the Mire': "478bae53ecef9874b75b72b353fd9cc98da29563be15a532dbb779b593d92121",
+    'Bramble-Casters': "f3c121f7351ad479e203b8e8499e493a091f844b2d04bd0333b08d670a3b4fe2",
+    'Epic Bramble-Casters': "c77068e5ea741f1721e7379d56fdf7046d1e5f26238c202b9def57001a097276",
+    'Legendary Bramble-Casters': "4404fa03167ae357de16918f6dee5b96ecc433244fa7eba031fd4e5735702367",
+    'Silken Mail': "aae8ad4dcdfa71af3f4f63c0aff6071f5eddfec49b703731ffac3da5b73e375c",
     "Guardian's Helmet (level 27)": "15f83aa85ac8e7439a6dc5c77eb4d05bce5cd7d2a180db3040fa0e63bbed2488",
     "Slave Master's Cloak": "7a3a5df57a9738a3a620e31305f92b1e65d7795701afe19ca0248bebe8dc65da",
     "Legendary Slave Master's Cloak": "279011f5bbab9f5a54ae69a171c049dfd4b4c10c8c4cb1892ab375e4e24a766a",

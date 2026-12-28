@@ -18,6 +18,13 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
     ["Legendary Slave Master's Cloak", 28, "Cloak", 2, 8, ["Spearblock"]],
     ["Guardian Mantle", 6, "Offhand", 2, 3, ["Spearblock"]],
     ["Mantle of Stria", 5, "Cloak", 0, 3, ["Axeblock"]],
+    ["Furor's Hide", 1, "Cloak", 0, 2, ["Axeblock"]],
+    ["Ring of the Mire", 7, "Ring", 0, 3, ["Spearblock"]],
+    ["Epic Ring of the Mire", 20, "Ring", 0, 10, ["Spearblock"]],
+    ["Bramble-Casters", 11, "Gloves", 6, 5, ["Spearblock"]],
+    ["Epic Bramble-Casters", 20, "Gloves", 6, 5, ["Spearblock"]],
+    ["Legendary Bramble-Casters", 30, "Gloves", 6, 5, ["Spearblock"]],
+    ["Silken Mail", 10, "Armor", 5, 5, ["Axeblock"]],
   ]) {
     const host = dataset.items.find(h => h.variant_id === id);
     const targets = [...stats, "DR"];
@@ -40,7 +47,11 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
       const removed = await solve({...host, affixes: host.affixes.filter(f => f.name !== stat)}, query);
       assert.deepStrictEqual(stats.map(t => removed.effective[t]), stats.map(t => t === stat ? 0 : rank));
     }
-    assert.strictEqual((await solve(host, {...query, mlCap: ml - 1})).status, "infeasible");
+    assert.strictEqual(host.ml, ml);
+    if (slot === "Armor") {
+      assert.strictEqual((await solve(host, {...query, race: "Warforged"})).status, "infeasible");
+    }
+    if (ml > 1) assert.strictEqual((await solve(host, {...query, mlCap: ml - 1})).status, "infeasible");
   }
 });
 

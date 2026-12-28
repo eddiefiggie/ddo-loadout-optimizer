@@ -21880,6 +21880,493 @@
         },
         "socket": "Yellow"
       }
+    },
+    "Furor's Hide": {
+      "ml": 1,
+      "slot": "Cloak",
+      "type": "Back items",
+      "url": "/page/Item:Furor%27s_Hide",
+      "revision": 631018,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8159577451",
+        "material": "Leather",
+        "binding": "Unbound",
+        "acquisition": [
+          "Garrison's Missing Pack — Furor's chest"
+        ],
+        "carrier": null,
+        "neighbors": [],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock II",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [],
+        "printed_ml": "None",
+        "race": "no race requirement"
+      }
+    },
+    "Ring of the Mire": {
+      "ml": 7,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Ring_of_the_Mire",
+      "revision": 634298,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8159985644",
+        "material": "Leather",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Into the Deep end reward"
+        ],
+        "carrier": "partial:item:passive:b9413574d1f21a4fcb20d84cae444f5a9c21398cd04f840ddd5d17fbc75b4cfa",
+        "neighbors": [
+          [
+            1,
+            "Feather Falling",
+            "Bool",
+            1
+          ],
+          [
+            2,
+            "Fortitude Save",
+            "Resistance",
+            5
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock III",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [],
+        "printed_ml": "7",
+        "race": "no race requirement"
+      }
+    },
+    "Epic Ring of the Mire": {
+      "ml": 20,
+      "slot": "Ring",
+      "type": "Finger items",
+      "url": "/page/Item:Epic_Ring_of_the_Mire",
+      "revision": 630337,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8159985644",
+        "material": "Leather",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Epic version of Ring of the Mire"
+        ],
+        "carrier": "partial:item:passive:b9e0b2bab728c5c5b1d08dab86591f5c0ece5540b45b714a15da168b4e2ad863",
+        "neighbors": [
+          [
+            1,
+            "Resistance",
+            "Resistance",
+            8
+          ],
+          [
+            2,
+            "Feather Falling",
+            "Bool",
+            1
+          ],
+          [
+            3,
+            "Improved Earthen Guard",
+            "Bool",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock X",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 10,
+            "physical_dr": 20,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Green",
+          "Colorless"
+        ],
+        "printed_ml": "20",
+        "race": "no race requirement"
+      }
+    },
+    "Bramble-Casters": {
+      "ml": 11,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Bramble-Casters",
+      "revision": 628747,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8160459689",
+        "material": "Leather",
+        "binding": "BtCoA",
+        "acquisition": [
+          "Zawabi's Revenge raid warded chest"
+        ],
+        "carrier": "partial:lines:4f01f9d425a199eb925df15d56ea33a7e0269e465622648808242b49097559be",
+        "neighbors": [
+          [
+            0,
+            "Blighted Lore",
+            "Equipment",
+            12
+          ],
+          [
+            1,
+            "Power of the Blight",
+            "Equipment",
+            80
+          ],
+          [
+            3,
+            "Greater Thorn Guard",
+            "Bool",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock V",
+            "raw": 0,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [],
+        "printed_ml": "11",
+        "race": "no race requirement"
+      }
+    },
+    "Epic Bramble-Casters": {
+      "ml": 20,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Epic_Bramble-Casters",
+      "revision": 629870,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8160459689",
+        "material": "Leather",
+        "binding": "BtCoA",
+        "acquisition": [
+          "Epic version of Bramble-Casters"
+        ],
+        "carrier": "partial:lines:81a275a2c23764691d7874966de8c7e07d1f548ce70ba171464b25c38eaec2ec",
+        "neighbors": [
+          [
+            0,
+            "Blighted Lore",
+            "Equipment",
+            16
+          ],
+          [
+            1,
+            "Power of the Blight",
+            "Equipment",
+            111
+          ],
+          [
+            3,
+            "Greater Thorn Guard",
+            "Bool",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock V",
+            "raw": 0,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Yellow",
+          "Green"
+        ],
+        "printed_ml": "20"
+      }
+    },
+    "Legendary Bramble-Casters": {
+      "ml": 30,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "url": "/page/Item:Legendary_Bramble-Casters",
+      "revision": 631883,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8160889390",
+        "material": "Leather",
+        "binding": "BtCoA",
+        "acquisition": [
+          "Legendary version of Epic Bramble-Casters"
+        ],
+        "carrier": "partial:lines:a3d0bed8351d1a775d43d469c058f399e9c026aedb23af9888cb6c80da767353",
+        "neighbors": [
+          [
+            0,
+            "Blighted Lore",
+            "Equipment",
+            22
+          ],
+          [
+            1,
+            "Power of the Blight",
+            "Equipment",
+            151
+          ],
+          [
+            3,
+            "Greater Thorn Guard",
+            "Bool",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock V",
+            "raw": 0,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Yellow",
+          "Green"
+        ],
+        "printed_ml": "30"
+      }
+    },
+    "Silken Mail": {
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Silken_Mail",
+      "revision": 708318,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8160889390",
+        "material": "Mithral",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Chamber of Raiyum treasure chamber chest"
+        ],
+        "carrier": "partial:category:lines:7309304769ca09ac6c788a1348f2df64c6306b5019ba10543dda1ffc2c6923e6",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            5
+          ],
+          [
+            1,
+            "Physical Sheltering",
+            "Enhancement",
+            14
+          ],
+          [
+            2,
+            "Move Silently",
+            "Competence",
+            12
+          ],
+          [
+            3,
+            "Hide",
+            "Competence",
+            12
+          ],
+          [
+            5,
+            "Mithral",
+            "Bool",
+            1
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock V",
+            "raw": 0,
+            "printed_index": 4,
+            "typed_index": null,
+            "rank": 5,
+            "physical_dr": 10,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "10",
+        "race": "excludes Warforged",
+        "proficiency": "Light Armor"
+      }
     }
   }
 }
