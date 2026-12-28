@@ -12389,6 +12389,11 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         (3106, "Guardian's Helmet (level 19)", 649921, 1, 5, ("Hammerblock",)),
         (3097, "Guardian's Cloak (level 19)", 649918, 0, 5, ("Axeblock", "Spearblock")),
         (3098, "Guardian's Cloak (level 27)", 649933, 0, 6, ("Axeblock", "Spearblock")),
+        (3107, "Guardian's Helmet (level 27)", 649924, 1, 7, ("Hammerblock",)),
+        (7150, "Slave Master's Cloak", 634866, 2, 2, ("Spearblock",)),
+        (5148, "Legendary Slave Master's Cloak", 632948, 2, 8, ("Spearblock",)),
+        (3089, "Guardian Mantle", 631313, 1, 3, ("Spearblock",)),
+        (5678, "Mantle of Stria", 633413, 0, 3, ("Axeblock",)),
     )
     scopes = {
         "Axeblock": (617790, "Slashing", ["Bludgeoning", "Piercing"]),

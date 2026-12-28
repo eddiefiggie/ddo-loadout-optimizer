@@ -29788,19 +29788,14 @@
         "affix_carrier_source": "numeric:9aa81767eb1d19232be6b3933cff219f947f74d89cf592a311e94d0d6a605c01"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Guardian Mantle",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0293e77fa99292000399183eca37df73e0d5836493436035a0cdc469d5a07e43",
-        "affix_carrier_source": "partial:category:0:0:f240e338923be920e923e42809481471888c7078e6485b5fd0a916a2fa01abfb"
+        "affix_carrier_source": "partial:category:0:0:f240e338923be920e923e42809481471888c7078e6485b5fd0a916a2fa01abfb",
+        "literal_wiki_source": "cf6bbde8c17389efad58db3fb6e645229be4256247de4369a2d93d244f9c5865"
     },
     {
         "affixes": [],
@@ -29959,20 +29954,15 @@
         "literal_wiki_source": "c698c2d71dd331a244e9ea7dbde291844eb9d2e4d3a475467fd3db508bcae8f3"
     },
     {
-        "affixes": [
-            {
-                "name": "Hammerblock",
-                "type": "Untyped",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Guardian's Helmet (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9cc6f9fad0f745ffc526765e2b3d71f8a3bd8667edd85d990412ed4c1dde87a8",
-        "affix_carrier_source": "partial:item:passive:3e77ce588af72927e0b884638fdb812f99368687debf6921a71811856f734bd4"
+        "affix_carrier_source": "partial:item:passive:3e77ce588af72927e0b884638fdb812f99368687debf6921a71811856f734bd4",
+        "literal_wiki_source": "d9bfb4f1ce81fa50a0db7307711d17a0fb88291a3897e0e8d4e9bea5106cafef"
     },
     {
         "affixes": [],
@@ -50211,13 +50201,7 @@
         "affix_carrier_source": "numeric:1cf463c8320adcbbe47836feedae40515c6f9202d47ef856d524ad7a6f63bf43"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -50225,7 +50209,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fb9df8f32e465d78beda97dcbfc73af483c3f565b50805bfb7b8237cc09ecb13",
         "slavers_set_source": "a830a2148dd815a3646377cb29eab865c37c3a861742f726bf2a193acb9355c4",
-        "affix_carrier_source": "partial:lines:8bf6709aeaf68df346a0f6b1d8a60a63d9d9a469227ac206b063235c408c0a90"
+        "affix_carrier_source": "partial:lines:8bf6709aeaf68df346a0f6b1d8a60a63d9d9a469227ac206b063235c408c0a90",
+        "literal_wiki_source": "8a90b2b36f0b8d56986133eb1691973d0290740a858bc29cbcf181b6e93587ba"
     },
     {
         "affixes": [],
@@ -55480,19 +55465,14 @@
         "url_source": "wiki_socket_path:b03c0fb7b385e991af82af21c9655990dc30641f1676df27d656641d16f1846c"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Mantle of Stria",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:79331d31c9c03bfecdb631807ed6d26960d973b64a419166d05f6b8cbfc174ce",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 1"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 1",
+        "literal_wiki_source": "789409c571036544ad5a0b87950a23f01a508b82196b6514d31c8c0f17aa8201"
     },
     {
         "affixes": [],
@@ -69692,13 +69672,7 @@
         "affix_carrier_source": "numeric:5ade4fdd864faab6fafa770c40108a8520bf4f11e38ba1148e201b4138ba6bf4"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -69706,7 +69680,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aa8a301297c15cfa1375350e137e2dee8772a33c4640eaaaa19a29120313ceb6",
         "slavers_set_source": "702be2243b61b4edf99b549b8b670c5c0d239664381b7e7f5afd435e5be0159a",
-        "affix_carrier_source": "partial:lines:5da5c832a3578a9513af924b35657ccb8ef8d25f9366acaea701cf4c1f63b3a6"
+        "affix_carrier_source": "partial:lines:5da5c832a3578a9513af924b35657ccb8ef8d25f9366acaea701cf4c1f63b3a6",
+        "literal_wiki_source": "11b22164e5e6e53dcd4fc2c679f59793d230ac757b33e4793d2de64fc79f4c3a"
     },
     {
         "affixes": [],

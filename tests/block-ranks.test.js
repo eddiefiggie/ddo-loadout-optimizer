@@ -13,6 +13,11 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
     ["Guardian's Helmet (level 19)", 19, "Helm", 1, 5, ["Hammerblock"]],
     ["Guardian's Cloak (level 19)", 19, "Cloak", 0, 5, ["Axeblock", "Spearblock"]],
     ["Guardian's Cloak (level 27)", 27, "Cloak", 0, 6, ["Axeblock", "Spearblock"]],
+    ["Guardian's Helmet (level 27)", 27, "Helm", 1, 7, ["Hammerblock"]],
+    ["Slave Master's Cloak", 8, "Cloak", 2, 2, ["Spearblock"]],
+    ["Legendary Slave Master's Cloak", 28, "Cloak", 2, 8, ["Spearblock"]],
+    ["Guardian Mantle", 6, "Offhand", 2, 3, ["Spearblock"]],
+    ["Mantle of Stria", 5, "Cloak", 0, 3, ["Axeblock"]],
   ]) {
     const host = dataset.items.find(h => h.variant_id === id);
     const targets = [...stats, "DR"];
@@ -36,5 +41,23 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
       assert.deepStrictEqual(stats.map(t => removed.effective[t]), stats.map(t => t === stat ? 0 : rank));
     }
     assert.strictEqual((await solve(host, {...query, mlCap: ml - 1})).status, "infeasible");
+  }
+});
+
+test("#911 revision-held armor keeps existing block ranks and race restrictions", async () => {
+  const {dataset, highs} = await solveEnv();
+  for (const [id, ml, race, stats, rank] of [
+    ["Kobold Admiral's Uniform", 4, "Human", ["Axeblock", "Spearblock"], 3],
+    ["Fencer's Garb", 8, "Human", ["Spearblock"], 3],
+    ["Lost Docent of the Mastermind", 2, "Warforged", ["Axeblock"], 2],
+  ]) {
+    const host = dataset.items.find(h => h.variant_id === id);
+    const solve = r => solveLexicographic(buildModel([host], {
+      mlCap: ml, race: r, targets: stats, slotConstraints: {Armor: {type: "pin", variant_id: id}},
+    }), highs);
+    const result = await solve(race);
+    assert.strictEqual(result.status, "optimal");
+    for (const stat of stats) assert.strictEqual(result.effective[stat], rank);
+    assert.strictEqual((await solve(race === "Human" ? "Warforged" : "Human")).status, "infeasible");
   }
 });

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12282026.5 verifies the printed block ranks on Guardian’s Helmet (level 27), both versions of [Slave Master’s Cloak](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8157697474), Guardian Mantle and Mantle of Stria. Priorities keep the same ranks. The Legendary cloak’s conflicting save bonus remains unresolved.
+
 Build 12282026.4 verifies the printed Axeblock, Hammerblock and Spearblock ranks on Kobold Admiral’s Tiller, Guardian’s Helmet (level 19) and Guardian’s Cloak (levels 19 and 27). Priorities still use the ranks. The [physical damage reduction amounts and bypass rules](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598) are documented separately.
 
 Build 12282026.3 uses the item tooltips for both versions of [Ludendorf Class Ring](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152225481), [Memories of the Mighty](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8152668893) and [Bottle o’ Rum](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8153150891) to verify Tendon Slice duration. These items keep their existing values and scoring.
@@ -326,7 +328,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12282026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12282026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

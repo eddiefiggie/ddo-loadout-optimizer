@@ -504,6 +504,11 @@ def _restore_tendon_duration(item, meta, proof):
 # Only the printed rank enters historical intake, as for Stone Wall. Physical
 # DR, bypasses and highest-applicable scope are evidence, not scored grants.
 _BLOCK_RANK_HOSTS = {
+    "Guardian's Helmet (level 27)": "15f83aa85ac8e7439a6dc5c77eb4d05bce5cd7d2a180db3040fa0e63bbed2488",
+    "Slave Master's Cloak": "7a3a5df57a9738a3a620e31305f92b1e65d7795701afe19ca0248bebe8dc65da",
+    "Legendary Slave Master's Cloak": "279011f5bbab9f5a54ae69a171c049dfd4b4c10c8c4cb1892ab375e4e24a766a",
+    'Guardian Mantle': "4d218b0831840b42adbf7a1b3074ba356fa6afe651a788de4597bee1dd5851dc",
+    'Mantle of Stria': "0f1d1803587a38cf52c44f55d37c36881e12db116d7dda05341f072c7c5881f7",
     "Kobold Admiral's Tiller": "f3d908426fa0a8ecad6b12a36dce986a55b7be6ad887e2393cc8c9d68c5a87db",
     "Guardian's Helmet (level 19)": "2dde85c8e327e896539017ba9beb653a96e5e44f752a65500d030e93fb42a53d",
     "Guardian's Cloak (level 19)": "4af74f25f1d6da64fa0981f09907c67e0ba2482c52a36ac28bc7688502dd352f",
