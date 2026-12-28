@@ -6347,6 +6347,31 @@
           "url_source": "wiki_receipt_path:f893d6eb41185580a305e4b606a6c0ca90535628b82161e76f350a4b0eb5040a"
         }
       }
+    },
+    "Ruler of Ruin": {
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "revision": 707445,
+      "url": "/page/Item:Ruler_of_Ruin",
+      "lines": [
+        "Kinetic Intensity +12%",
+        "Kinetic Lore +12%",
+        "Force Absorption +12%"
+      ],
+      "tooltips": {
+        "0": " Kinetic Intensity +12% Kinetic Intensity +12%: +12% Enhancement bonus to critical damage with Force and Physical spells."
+      },
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Ruler_of_Ruin&oldid=707445",
+      "rank_category": "Kinetic Intensity +12% items",
+      "rank_category_href": "/page/Category:Kinetic_Intensity_%2B12%25_items",
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8136000381"
     }
   }
 }
