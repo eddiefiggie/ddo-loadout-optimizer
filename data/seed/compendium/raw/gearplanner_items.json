@@ -74500,19 +74500,14 @@
         "literal_wiki_source": "9e6fed8eb1b2dbf68b3e77ccae83d16bb26874e91e4d11e409afec279ca1d845"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "The Falling Darkness",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:280065aeda667bc34b4c174c7ff53d4d115b59f9834fe2359e620b0a84c589cb",
         "upgrade_host_source": "3abe202c1090b15ab50633b1b0cf5cd3ae012e022217dc5dad9ce690aac31db6",
-        "affix_carrier_source": "partial:category:item:passive:c6e88d3674ce5b5988c00954497d0e52992e71175a2898160e0f74a20e1e7ca1"
+        "affix_carrier_source": "partial:category:item:passive:c6e88d3674ce5b5988c00954497d0e52992e71175a2898160e0f74a20e1e7ca1",
+        "literal_wiki_source": "66fdc1d0118e5ea0af0b28862430a9f30f087c8328825a0e2777ea61e8462fd8"
     },
     {
         "affixes": [],
@@ -79480,18 +79475,13 @@
         "affix_carrier_source": "numeric:2f5e1dd4c60d9544177cfee390d4d207cc6df2c9ec992fdbb7f74441d8ebbdd2"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Widow Weave Cloak",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "literal_wiki_source": "1dbc6cf276f64c9895fa26f2247c6731ec5ee1c0c89cea2d599c5f3e07e5bae9"
     },
     {
         "affixes": [],

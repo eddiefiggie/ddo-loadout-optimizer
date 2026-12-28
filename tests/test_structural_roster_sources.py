@@ -12401,6 +12401,8 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         (1856, "Epic Bramble-Casters", 629870, 2, 5, ("Spearblock",)),
         (3689, "Legendary Bramble-Casters", 631883, 2, 5, ("Spearblock",)),
         (7060, "Silken Mail", 708318, 4, 5, ("Axeblock",)),
+        (8152, "Widow Weave Cloak", 635811, 0, 3, ("Spearblock",)),
+        (7658, "The Falling Darkness", 635339, 3, 7, ("Spearblock",)),
     )
     scopes = {
         "Axeblock": (617790, "Slashing", ["Bludgeoning", "Piercing"]),
@@ -12415,6 +12417,11 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         block = proof["block_ranks"]
         assert block["rule"]["revision"] == 719268
         assert block["rule"]["stacking"] == "highest applicable non-bypassed passive source only"
+        if i == 7658:
+            assert block["separate_shield_dr"] == 12
+            assert block["sockets"] == ["Yellow or Blue or Red", "Green or Orange or Purple"]
+        if i == 8152:
+            assert block["sockets"] == ["Yellow"]
         if i == 2763:
             assert block["printed_ml"] == "None" and proof["ml"] == 1
         for key, value in (("printed_ml", "1"), ("sockets", ["wrong socket"]), ("neighbors", ["changed"])):
@@ -12433,6 +12440,14 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
             assert (field["rank"], field["physical_dr"], field["stated_bonus_type"]) == (rank, 2 * rank, None)
             assert (field["rule_revision"], field["against"], field["bypassed_by"]) == scopes[stat]
             assert ordered.count(expected[j]) == 1
+            if i in (8152, 7658):
+                assert field["tooltip"] == (
+                    f"{field['printed']}: Passive: Reduces physical damage taken by {2 * rank}, "
+                    f"except from Bludgeoning or Slashing weapons. (Damage Reduction: {2 * rank}/Slash, Bludgeon)")
+                bad = deepcopy(proof)
+                bad["block_ranks"]["fields"][j]["tooltip"] = field["tooltip"].replace("Slashing", "Piercing")
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta[name], bad)
             for key, change in (("rank", 2 * rank), ("physical_dr", rank), ("raw", j + 1),
                                 ("printed_index", start + j + 1), ("printed", stat + " IV"),
                                 ("against", "all"), ("bypassed_by", []), ("rule_revision", 1),
