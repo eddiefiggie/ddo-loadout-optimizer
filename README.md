@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12282026.2 records [Tendon Slice duration](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827) on Legendary Wallwatch Circlet and the four Forest’s Arrow and Forest’s Blade cloaks. The displayed number of seconds stays separate from the 6% chance on hit. Item values and scoring are unchanged.
+Build 12282026.2 uses item tooltips to verify [Tendon Slice duration](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150877827) on Legendary Wallwatch Circlet and the four Forest’s Arrow and Forest’s Blade cloaks. The displayed number of seconds stays separate from the 6% chance on hit. Item values and scoring are unchanged.
 
 Build 12282026.1 uses the [current item tooltips](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8141783671) for Incineration on the level 10 Flame Blade and DR 1/- on Protector’s Gloves. Both items keep their existing effects and level requirements.
 
