@@ -3231,6 +3231,22 @@ def _cooking_category_receipts():
     return json.loads(SHARD.with_name("cooking_category_receipts.json").read_text())
 
 
+def heroic_mane_health(row, receipt):
+    """#1365, rendered item r633261, #911 receipt 8177923954. Only ordinal zero."""
+    if (row["name"] != "Lion's Mane" or row["url"] != "/page/Item:Lion%27s_Mane"
+            or (row["revision"], row["ml"], row["slot"], row["type"]) != (633261, 14, "Necklace", "Neck items")
+            or row["prefix"] != ["Insightful False Life", "Insightful Constitution +2",
+                                 "Insightful Natural Armor Bonus +2", "Insightful Fortitude Save +1"]
+            or row["positions"] != [[i, i, i] for i in range(4)]
+            or row.get("fixed_health_tooltip") != {
+                "position": 0, "text": "Insightful False Life: Passive +10 Insight bonus to Hit Points."}
+            or receipt != {"revid": 633261, "affixes": [
+                ["Constitution", "Insight", 2], ["Armor Class", "Insight Natural", 2],
+                ["Fortitude Save", "Insight", 1]]}):
+        raise ValueError("Recheck heroic Lion's Mane Insightful False Life receipt")
+    return {"name": "False Life", "type": "Insight", "value": "10"}
+
+
 def restore_item_occurrences(item, receipt, row):
     """Reinsert independently sourced top-level effects before resolving earlier owners."""
     name = item["name"]
@@ -4057,6 +4073,12 @@ def restore_item_occurrences(item, receipt, row):
                 or grants != typed or row.get("melee_power_receipt") != power):
             raise ValueError(f"{name}: changed scoped Melee Power source or ownership")
         grants = [*grants, ["Melee Power", "Enhancement", 6]]
+    if name == "Lion's Mane":
+        health = heroic_mane_health(row, receipt)
+        if tail or item["affix_carrier_source"] != "partial:item:occurrences":
+            raise ValueError("Changed heroic Lion's Mane occurrence owner")
+        # Reconstruct historical intake. The direct tooltip corrects the type at harvest.
+        grants = [[health["name"], "Enhancement", int(health["value"])], *grants]
     if name == "Epic Lion's Mane":
         printed = "Improved Insightful False Life"
         tooltip = {"position": 0, "text": f"{printed}: Passive +20 Insight bonus to Hit Points."}

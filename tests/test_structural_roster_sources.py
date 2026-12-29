@@ -2785,7 +2785,7 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     assert {n: c for n, c in owner_counts.items() if c > 1} == {
         "First Course Finder": 2, "Legendary First Course Finder": 2,
     }
-    assert sum(len(row["positions"]) for row in records.values()) == 350
+    assert sum(len(row["positions"]) for row in records.values()) == 351
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -3023,7 +3023,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert sum(a["name"] == stat and a["value"] == amount for a in carriers.carrier_affixes(item)[1]) == 1
         fifth_count += 1
     assert fifth_count == 30
-    # The three new occurrence-owned placements are outside the armor subtotal.
+    # The four occurrence-owned placements are outside the armor subtotal.
     # Goristro Vitality is inside that subtotal, and the three literal proofs
     # were already restored in raw by resolve_raw above.
     sixth_count = 0
@@ -3032,6 +3032,9 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
          dict(name="Melee Power", type="Enhancement", value="6")),
         (2259, "Epic Shield of the Demonic Soldier", 630410, 4,
          dict(name="Melee Power", type="Enhancement", value="6")),
+        # #1365 restores historical intake before the direct Insight overlay.
+        (5506, "Lion's Mane", 633261, 0,
+         dict(name="False Life", type="Enhancement", value="10")),
         (2110, "Epic Lion's Mane", 630208, 0,
          dict(name="False Life", type="Insight", value="20")),
     ):
@@ -3040,7 +3043,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert item["name"] == name and rev == revision and grant not in item["affixes"]
         assert restored[position] == grant and restored.count(grant) == 1
         sixth_count += 1
-    assert sixth_count == 3
+    assert sixth_count == 4
     # #1435 counts each original rank once. Poison Lore is a derived component.
     restored_void_ranks = 0
     for index, name, revision, position, rank in (

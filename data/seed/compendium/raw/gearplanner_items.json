@@ -53691,13 +53691,7 @@
         "literal_wiki_source": "df3ba999e443002ac36b8ee9309053fd7d76d71efc89e3a896cb0e22334a6056"
     },
     {
-        "affixes": [
-            {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Lion's Mane",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -53705,7 +53699,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b2331a888851eb6cf9dc143b272b5a33b6f14a00d54c864be6ff16c70463896a",
         "affix_carrier_source": "partial:item:occurrences",
-        "occurrence_source": "42feae90ba6d4c03435fdd0f931a60b0ce46006a854bdd233d19a3a1c51142b6"
+        "occurrence_source": "7a3c49f77e57977d1c0b840b2dece29aafb9ad57a8b84285efd7ce7a2dd7ce7e"
     },
     {
         "affixes": [],

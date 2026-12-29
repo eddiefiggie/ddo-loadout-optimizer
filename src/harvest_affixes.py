@@ -703,6 +703,15 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             h = dict(h, affixes=[["Enhancement Bonus (Weapon)", "Enhancement", 16], *h["affixes"][1:]])
         affixes, ours = _merge([dict(a) for a in it.get("affixes") or []],
                                [(n, t, fmt(n, v, t)) for n, t, v in h.get("affixes") or []], stats)
+        if it["name"] == "Lion's Mane":
+            from src import wiki_affix_carriers
+            row = wiki_affix_carriers.item_occurrence_hosts()[it["name"]]
+            health = wiki_affix_carriers.heroic_mane_health(row, h)
+            if (any(it.get(k) != row[k] for k in ("url", "ml", "slot", "type"))
+                    or affixes[:1] != [dict(health, type="Enhancement")]
+                    or any(a["name"] == health["name"] for a in affixes[1:])):
+                raise ValueError("Recheck heroic Lion's Mane historical health grant")
+            affixes[0] = health
         if it["name"] in PHIARLAN_SHIELDS:
             # Enhanced shields retain their ordinary overlay and have no passive Acid Absorption.
             matches = [a for a in affixes if a.get("name") == ABSORB_ENCHANTMENTS + " clicky" and a.get("type") == "Bool"]
