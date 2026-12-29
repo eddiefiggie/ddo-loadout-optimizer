@@ -31,6 +31,38 @@ MARKERS = {
         "unique_label": False,
         "note": "Divine Augmentation IX — the Wiki reports a caster level reduction on this item. Effect not scored.",
     },
+    # #1464, https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8190759423
+    # https://ddowiki.com/index.php?title=Item:Coronach_(historic)&oldid=682836
+    # Raw 1099/0 is a placeholder. All five printed tier fields are undefined.
+    "Coronach (historic)": {
+        "retained_revision": 682836,
+        "identity": {"ml": 7, "slot": "Off Hand", "type": "Rune Arms",
+                     "wiki_url": "https://ddowiki.com/page/Item:Coronach_(historic)",
+                     "location_quest": "", "augment_slots": []},
+        "affixes": [("Maximum Charge Tier", "Bool", 1), ("Rune Arm Imbue: Light", "Untyped", 2),
+                    ("Disrupt Undead", "Bool", 1), ("Life Shield", "Bool", 1)],
+        "position": 0,
+        "unique_label": False,
+        "note": "Maximum Charge Tier — undefined on the historic rune arm. No tier scored.",
+    },
+    # https://ddowiki.com/index.php?title=Item:Enchanted_Chocolates_by_Fabiano_%26_Zelda&oldid=742413
+    # Raw 1785/0 follows three restored choices. ML 1 is the catalog convention
+    # for no minimum level. The fragment ends at the caster level, not damage.
+    "Enchanted Chocolates by Fabiano & Zelda": {
+        "retained_revision": 742413,
+        "identity": {"ml": 1, "slot": "Trinket", "type": "Trinket items",
+                     "wiki_url": "https://ddowiki.com/page/Item:Enchanted_Chocolates_by_Fabiano_%26_Zelda",
+                     "location_quest": "DDO Store", "augment_slots": []},
+        "affixes": [("Dark Chocolate 'Magma' Truffle (Lasting Haste, 3 minutes)", "Bool", 1),
+                    ("Nut-hull Toffee Surprise (Lasting Stoneskin, CL 10, 10 minutes)", "Bool", 1),
+                    ("Choco-Bacon-Berry Dream Bar (Lasting Bear's Endurance and Lasting Bear's Stamina, 1 hour)",
+                     "Bool", 1),
+                    ("Glacial Mint Bon Bon (Cone of Cold, CL", None, 10)],
+        "position": 3,
+        "unique_label": True,
+        "note": ("Glacial Mint Bon Bon (Cone of Cold, CL 10) — the Wiki reports it may deal no damage. "
+                 "Caster level is not scored. 10 charges shared across all four choices."),
+    },
 }
 DISABLED_NAMES = frozenset(row["affixes"][row["position"]][0] for row in MARKERS.values()
                            if row["unique_label"])
