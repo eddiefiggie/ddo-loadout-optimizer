@@ -1,0 +1,37 @@
+{
+  "records": {
+    "Mythic Arcane Armor": {
+      "name": "Mythic Arcane Armor",
+      "retained_revision": 708601,
+      "revision": 745188,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Mythic_Arcane_Armor&oldid=745188",
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8142754216",
+      "ordered_labels": [
+        "+10 Enhancement Bonus",
+        "Wizardry X",
+        "Insightful Constitution +4",
+        "Insightful Intelligence +4",
+        "Greater Arcane Casting Dexterity",
+        "Green Augment Slot"
+      ],
+      "printed_index": 4,
+      "rendered_text": "Greater Arcane Casting DexterityGreater Arcane Casting Dexterity: This ability reduces the arcane spell failure chance by -15%.",
+      "base_armor_asf_percent": 10
+    },
+    "Seeker Tap of Spellsight": {
+      "name": "Seeker Tap of Spellsight",
+      "retained_revision": 634547,
+      "revision": 744178,
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Seeker_Tap_of_Spellsight&oldid=744178",
+      "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8143402719",
+      "ordered_labels": [
+        "Toughness",
+        "Arcane Casting Dexterity",
+        "Seeker +10",
+        "Use Magic Device +5"
+      ],
+      "printed_index": 1,
+      "rendered_text": "Arcane Casting DexterityArcane Casting Dexterity: This ability reduces the arcane spell failure chance by -10%."
+    }
+  }
+}

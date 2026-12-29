@@ -4160,6 +4160,8 @@ _ACD_HOSTS = {
     "Arcane Armor": (708260, 18, "Armor", 4, _ACD, "numeric"),
     "Epic Arcane Armor": (665901, 26, "Armor", 4, _ACD, "numeric"),
     "Seven Fingered Gloves": (634554, 9, "Gloves", 3, _ACD, "numeric"),
+    "Mythic Arcane Armor": (708601, 26, "Armor", 4, "Greater " + _ACD, "numeric"),
+    "Seeker Tap of Spellsight": (634547, 16, "Quiver", 1, _ACD, "armor_prefix"),
 }
 
 
@@ -4178,17 +4180,57 @@ def _acd_tail(item, row, typed):
     return [dict(name=_ACD, type="Untyped", value=_ACD_RANKS[lines[pos]])]
 
 
-def restore_acd(item, stage):
+# Only ACD is sourced at the newer revision. Bind its rendered text to the
+# original ordered row, typed neighbors and their independently signed owners.
+_ACD_EFFECTS = {
+    "Mythic Arcane Armor": (745188, "7b9d988824fa3943c38a84f6bd5ca660a1de9f75e7c260d3fb8115320096136d"),
+    "Seeker Tap of Spellsight": (744178, "cdb4b594a35f26e9ad549e96a72ff02020c89d724237c9ad72f924c64503ca57"),
+}
+
+
+def _separate_acd_tail(item, proof, row, typed):
+    name = item["name"]
+    revision, digest = _ACD_EFFECTS[name]
+    payload = [proof, row, typed, item.get("affix_carrier_source"), item.get("armor_effect_source")]
+    encoded = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()
+    if hashlib.sha256(encoded).hexdigest() != digest:
+        raise ValueError(f"{name}: changed direct ACD receipt or neighboring owner")
+    # Adapt the armor prefix to the retained line format for the same rank,
+    # identity, empty-tail and single-owner checks as the numeric carriers.
+    if "prefix" in row:
+        row = dict(row, lines=row["prefix"], item_revision=row["revision"])
+    pos = proof["printed_index"]
+    label = row["lines"][pos]
+    tail = _acd_tail(item, row, typed)
+    text = f"{label}{label}: This ability reduces the arcane spell failure chance by -{tail[0]['value']}%."
+    if (proof["name"] != name or proof["revision"] != revision
+            or proof["retained_revision"] != row["item_revision"]
+            or proof["ordered_labels"] != row["lines"] or proof["rendered_text"] != text
+            or any(item.get(k, row[k]) != row[k] for k in ("ml", "slot", "type", "url"))):
+        raise ValueError(f"{name}: changed ACD host, order or reduction")
+    return tail
+
+
+def restore_acd(item, stage, *, armor_row=None):
     name = item["name"]
     if name not in _ACD_HOSTS:
         return item
     owner = _ACD_HOSTS[name][-1]
-    if stage != ("carrier" if owner in ("passive", "numeric") else owner):
+    if owner == "armor_prefix":
+        if stage != "armor":
+            return item
+        row = armor_row
+    elif stage != ("carrier" if owner in ("passive", "numeric") else owner):
         return item
-    path = SHARD.with_name("ordered_numeric_category_rows.json" if owner == "numeric"
-                           else "passive_item_prefix_rows.json")
-    row = _records(path, path.stat().st_mtime_ns)[name]
+    else:
+        path = SHARD.with_name("ordered_numeric_category_rows.json" if owner == "numeric"
+                               else "passive_item_prefix_rows.json")
+        row = _records(path, path.stat().st_mtime_ns)[name]
     typed = _records(SHARD, SHARD.stat().st_mtime_ns)[name]
+    if name in _ACD_EFFECTS:
+        path = SHARD.with_name("acd_effect_receipts.json")
+        proof = _records(path, path.stat().st_mtime_ns).get(name)
+        return dict(item, affixes=_separate_acd_tail(item, proof, row, typed))
     return dict(item, affixes=_acd_tail(item, row, typed))
 
 

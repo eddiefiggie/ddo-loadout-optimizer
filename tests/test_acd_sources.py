@@ -23,10 +23,16 @@ ROWS = (
 )
 
 
+SEPARATE = (
+    (5938, "Mythic Arcane Armor", 708601, 4, 4, 15),
+    (6817, "Seeker Tap of Spellsight", 634547, 1, 1, 10),
+)
+
+
 def test_owned_acd_ranks_and_held_hosts():
     raw = json.loads((SHARD.parent / "raw/gearplanner_items.json").read_bytes())
     stat = "Arcane Casting Dexterity"
-    for index, name, revision, printed, position, amount in ROWS:
+    for index, name, revision, printed, position, amount in ROWS + SEPARATE:
         item = raw[index]
         assert item["name"] == name and item["affixes"] == []
         grant = dict(name=stat, type="Untyped", value=str(amount))
@@ -39,7 +45,7 @@ def test_owned_acd_ranks_and_held_hosts():
                     _item_affixes(dict(item, **{field: "altered"}))
         with TestCase().assertRaises(ValueError):
             _item_affixes(dict(item, affixes=[grant]))
-    assert [i for i, r in enumerate(raw) if any(a["name"] == stat for a in r["affixes"])] == [5938, 6817]
+    assert [i for i, r in enumerate(raw) if any(a["name"] == stat for a in r["affixes"])] == []
 
 
 def test_acd_receipts_reject_rank_identity_and_typed_drift():
@@ -124,3 +130,63 @@ def test_fanged_gloves_and_marilith_exact_ownership():
         signed = armor.signature(bad, [], chain["affix_carrier_source"])
         with TestCase().assertRaises(ValueError):
             armor.restore(dict(chain, armor_effect_source=signed), bad, meta[name])
+
+
+def test_independent_acd_receipts_pin_both_revisions_and_prior_owners():
+    from src import wiki_affix_carriers as c, wiki_armor_effects as armor
+
+    raw = json.loads((SHARD.parent / "raw/gearplanner_items.json").read_bytes())
+    typed = json.loads(SHARD.read_bytes())["records"]
+    proofs = json.loads(SHARD.with_name("acd_effect_receipts.json").read_bytes())["records"]
+    assert set(proofs) == {entry[1] for entry in SEPARATE}
+    for index, name, old, pos, _, amount in SEPARATE:
+        item, proof, neighbors = raw[index], proofs[name], typed[name]
+        numeric = index == 5938
+        current = 745188 if numeric else 744178
+        row = (c.ordered_numeric_hosts() if numeric else armor.armor_effect_hosts())[name]
+        label = ("Greater " if numeric else "") + "Arcane Casting Dexterity"
+        assert proof["ordered_labels"] == row["lines" if numeric else "prefix"]
+        assert proof["ordered_labels"][pos] == label
+        assert proof["printed_index"] == pos
+        assert proof["rendered_text"] == (
+            f"{label}{label}: This ability reduces the arcane spell failure chance by -{amount}%.")
+        assert proof["retained_revision"] == old == neighbors["revid"]
+        assert proof["revision"] == current
+        assert proof["source_revision_url"] == (
+            f"https://ddowiki.com/index.php?title=Item:{name.replace(' ', '_')}&oldid={current}")
+        assert proof.get("base_armor_asf_percent") == (10 if numeric else None)
+        tail = c._separate_acd_tail(item, proof, row, neighbors)
+        assert tail == [dict(name="Arcane Casting Dexterity", type="Untyped", value=str(amount))]
+
+        def reject(host=item, direct=proof, ordered=row, typed_row=neighbors):
+            with TestCase().assertRaises(ValueError):
+                c._separate_acd_tail(host, direct, ordered, typed_row)
+
+        for key, value in (
+                ("name", "Other"), ("retained_revision", current), ("revision", old),
+                ("source_revision_url", "wrong"), ("printed_index", pos - 1),
+                ("ordered_labels", proof["ordered_labels"][::-1]),
+                ("rendered_text", proof["rendered_text"].replace(f"-{amount}%", "-5%")),
+                ("rendered_text", proof["rendered_text"] + " "), ("base_armor_asf_percent", 15)):
+            reject(direct=dict(proof, **{key: value}))
+        for field in ("ml", "type", "url", "slot"):
+            reject(host=dict(item, **{field: "Other"}))
+        reject(host=dict(item, affixes=tail))
+        reject(typed_row=dict(neighbors, revid=current))
+        reject(typed_row=dict(neighbors, affixes=neighbors["affixes"][::-1]))
+        reject(typed_row=dict(neighbors, affixes=neighbors["affixes"] + [
+            ["Arcane Casting Dexterity", "Untyped", amount]]))
+        reject(ordered=dict(row, positions=row["positions"][::-1]))
+        # Even a valid replacement signature for the earlier owner cannot
+        # authorize a change to the independent receipt.
+        changed = dict(row, extra_owner=label)
+        if numeric:
+            def sign(r):
+                return c.ordered_numeric_carrier(dict(item, affixes=tail), neighbors, r)[0]
+            key = "affix_carrier_source"
+        else:
+            def sign(r):
+                return armor.signature(r, tail, item["affix_carrier_source"])
+            key = "armor_effect_source"
+        assert sign(row) == item[key] and sign(changed) != item[key]
+        reject(host=dict(item, **{key: sign(changed)}), ordered=changed)

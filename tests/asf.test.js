@@ -221,3 +221,32 @@ atest("capped ASF respects exclusions and ignores an unplaced stronger Sapphire"
   assert.deepEqual(result.augmentsPlaced, []);
   assert.deepEqual(result.breakdown[stat].map(p => p.value), [10, 2]);
 });
+
+atest("historical armor and quiver keep one global ACD winner across saved pins", async () => {
+  const {dataset, vocab} = await env;
+  const {pinConflict} = require("../web/model");
+  const {makeVersion} = require("../web/versions");
+  const {migratePriorities, migrateLoadout} = require("../web/dataset");
+  const armor = "Mythic Arcane Armor", quiver = "Seeker Tap of Spellsight";
+  for (const [name, ml, value] of [[armor, 26, 15], [quiver, 16, 10]]) {
+    const host = dataset.items.find(v => v.variant_id === name);
+    assert.equal(host.no_drop_source, true);
+    assert.equal(pinConflict(host, {mlCap: ml, race: "Human"}), null);
+    assert.ok(pinConflict(host, {mlCap: ml - 1, race: "Human"}));
+    if (name === armor) assert.ok(pinConflict(host, {mlCap: ml, race: "Warforged"}));
+    const solo = await pinned([name], 0, {mlCap: ml});
+    assert.equal(solo.effective[stat], value);
+    assert.equal(solo.breakdown[stat].length, 1);
+  }
+  const result = await pinned([armor, quiver], 0, {mlCap: 26});
+  assert.equal(result.effective[stat], 15);
+  assert.deepEqual(result.breakdown[stat].map(p => [p.source, p.value]), [[armor, 15]]);
+  const saved = JSON.parse(JSON.stringify(makeVersion({
+    id: "acd", name: "ACD", inputs: {priorities: [stat]}, result,
+  })));
+  assert.deepEqual(migratePriorities(saved.inputs.priorities, vocab),
+    {priorities: [stat], substitutions: [], retired: []});
+  const restored = migrateLoadout(saved.snapshot);
+  assert.deepEqual(restored.chosen.map(c => c.variant.variant_id).sort(), [armor, quiver]);
+  assert.equal(restored.effective[stat], 15);
+});
