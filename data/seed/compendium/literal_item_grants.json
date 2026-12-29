@@ -22510,6 +22510,848 @@
         "proficiency": "Shield Proficiency (General)",
         "separate_shield_dr": 12
       }
+    },
+    "Stonedust Chain": {
+      "ml": 2,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Stonedust_Chain",
+      "revision": 745338,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8169680622",
+        "material": "Steel",
+        "binding": "BtAoA",
+        "acquisition": [
+          "The Seal of Shan-To-Kor, End reward"
+        ],
+        "carrier": "partial:category:0:0:06d42c1644932cecdda625a310c23bb56d6896e4e94e78f55ccfc8e500300907",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            2
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock II",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "2",
+        "race": "excludes Warforged",
+        "proficiency": "Light Armor Proficiency",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 2,
+              "slot": "Armor",
+              "type": "Light armor",
+              "quests": [
+                "The Seal of Shan-To-Kor"
+              ],
+              "revid": 708328
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  2
+                ]
+              ],
+              "revid": 708328
+            },
+            "url_source": "wiki_socket_path:cdbb6ab7eced3771af78e08b251558d5ce5b95d4feb0954bf2d22b7572335f5e",
+            "carrier": "partial:category:0:0:7e4d452132f89c4f56e70a8a7c5a74175381402ab9e06c913e9c63f5417fc086",
+            "category_first_enhancement": {
+              "item": "Stonedust Chain",
+              "path": "/page/Item:Stonedust_Chain",
+              "category": "Light armor",
+              "category_revision": "412487",
+              "item_revision": "708328",
+              "ml": "2",
+              "line": "+2 Enhancement Bonus"
+            }
+          },
+          "printed_order": [
+            "+2 Enhancement Bonus",
+            "Axeblock II",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "+2 Enhancement Bonus: +2 enhancement bonus to Armor Class.",
+            "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Steel items",
+            "Axeblock II items",
+            "Blue augment slot items",
+            "The Seal of Shan-To-Kor reward items",
+            "Minimum level 2 armor",
+            "Items",
+            "Light armor"
+          ],
+          "armor_bonus": 6,
+          "maximum_dexterity": 5,
+          "armor_check_penalty": "-1",
+          "arcane_spell_failure": "15%",
+          "durability": 52,
+          "material_tooltip": "Steel: Steel is the common metal used to make weapons and armor.",
+          "hardness": 11,
+          "base_value": "None",
+          "weight": "25 lbs",
+          "tips": "",
+          "description": "Despite the fact that ground stone is magically infused in between the chain links of this armor, it retains its flexibility.",
+          "notes": ""
+        }
+      }
+    },
+    "Stonedust Leather": {
+      "ml": 2,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Stonedust_Leather",
+      "revision": 745339,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8169680622",
+        "material": "Leather",
+        "binding": "BtAoA",
+        "acquisition": [
+          "The Seal of Shan-To-Kor, End reward"
+        ],
+        "carrier": "partial:category:0:0:920a3c83e692c46cd3279b8652af5ccab4724a47a7d3d82a330196d9478e7e71",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            2
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock II",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "2",
+        "race": "excludes Warforged",
+        "proficiency": "Light Armor Proficiency",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 2,
+              "slot": "Armor",
+              "type": "Light armor",
+              "quests": [
+                "The Seal of Shan-To-Kor"
+              ],
+              "revid": 708540
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  2
+                ]
+              ],
+              "revid": 708540
+            },
+            "url_source": "wiki_socket_path:f13f915c2d29e4d50ba5a5086d4d9c54864b18e0d18b7db822ccb1735ffc3e80",
+            "carrier": "partial:category:0:0:d61231793b2b60dc00dba54066cb2c8135a3019960d24c22b3ce1d51beac27e5",
+            "category_first_enhancement": {
+              "item": "Stonedust Leather",
+              "path": "/page/Item:Stonedust_Leather",
+              "category": "Light armor",
+              "category_revision": "412487",
+              "item_revision": "708540",
+              "ml": "2",
+              "line": "+2 Enhancement Bonus"
+            }
+          },
+          "printed_order": [
+            "+2 Enhancement Bonus",
+            "Axeblock II",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "+2 Enhancement Bonus: +2 enhancement bonus to Armor Class.",
+            "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Leather items",
+            "Axeblock II items",
+            "Blue augment slot items",
+            "The Seal of Shan-To-Kor reward items",
+            "Minimum level 2 armor",
+            "Items",
+            "Light armor"
+          ],
+          "armor_bonus": 5,
+          "maximum_dexterity": 6,
+          "armor_check_penalty": "",
+          "arcane_spell_failure": "10%",
+          "durability": 44,
+          "material_tooltip": "Leather: Leather armor is made of the hide of animals. It provides decent protection without excessively restricting the user's movements.",
+          "hardness": 10,
+          "base_value": "None",
+          "weight": "15 lbs",
+          "tips": "",
+          "description": "A layer of finely ground stone is infused onto the exterior of this suit of Studded leather, giving it a resistance to bladed weapons.",
+          "notes": ""
+        }
+      }
+    },
+    "Spider Silk Robe": {
+      "ml": 6,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "url": "/page/Item:Spider_Silk_Robe",
+      "revision": 745333,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170030075",
+        "material": "Cloth",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Assault on Splinterskull End reward"
+        ],
+        "carrier": "a5d6469d492f99c24d94dd28244f0f2018829f01c28ef1fbde0c98426ad51dd3",
+        "neighbors": [
+          [
+            2,
+            "Move Silently",
+            "Competence",
+            5
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock II",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "6",
+        "race": "excludes Warforged",
+        "proficiency": "None",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 6,
+              "slot": "Armor",
+              "type": "Cloth armor",
+              "quests": [
+                "Assault on Splinterskull"
+              ],
+              "revid": 708634
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Move Silently",
+                  "Competence",
+                  5
+                ]
+              ],
+              "revid": 708634
+            },
+            "url_source": "wiki_socket_path:2e3100b5e8e5952f33589d13a3d2aa5c0f9df9ea8e232205bc5841de78566525",
+            "carrier": "8a1e0567eb4858d3806c185ff4bef549d075a6a430b5e73185f4ae544606604f",
+            "armor_effect_prefix": {
+              "name": "Spider Silk Robe",
+              "url": "/page/Item:Spider_Silk_Robe",
+              "ml": 6,
+              "revision": 708634,
+              "slot": "Armor",
+              "type": "Cloth armor",
+              "wiki_type": "Clothing",
+              "race_excluded": "Warforged",
+              "required_feat": "None",
+              "prefix": [
+                "+5 Armor Bonus",
+                "Axeblock II",
+                "Move Silently +5"
+              ],
+              "positions": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "tooltips": {
+                "Axeblock II": "Passive damage reduction 4 except against Bludgeoning or Piercing weapons.",
+                "Move Silently +5": "+5 Competence bonus to Move Silently."
+              }
+            }
+          },
+          "printed_order": [
+            "Armor Bonus +5",
+            "Axeblock II",
+            "Move Silently +5",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "Armor Bonus +5: This item surrounds the wearer with an invisible but tangible field of force, granting +5 armor bonus to AC, just as though he were wearing armor.",
+            "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)",
+            "Move Silently +5: Passive: +5 Competence bonus to the Move Silently skill.",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Cloth items",
+            "Armor Bonus 5 items",
+            "Axeblock II items",
+            "Move Silently +5 items",
+            "Blue augment slot items",
+            "Assault on Splinterskull reward items",
+            "Minimum level 6 armor",
+            "Items",
+            "Cloth armor"
+          ],
+          "armor_bonus": 5,
+          "maximum_dexterity": "",
+          "armor_check_penalty": "",
+          "arcane_spell_failure": "",
+          "durability": 65,
+          "material_tooltip": "Cloth: Cloth is a very common material used in handwraps, robes, outfits. and other accessories.",
+          "hardness": 8,
+          "base_value": "None",
+          "weight": "None",
+          "tips": "",
+          "notes": "Not to be confused with the ML 22 Spidersilk Robes."
+        }
+      }
+    },
+    "Epic Silken Mail": {
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Epic_Silken_Mail",
+      "revision": 744942,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170030075",
+        "material": "Mithral",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Epic version of Silken Mail"
+        ],
+        "carrier": "partial:category:lines:76b21d7eaf0cc440e451ca033fb29148c37279838f89e509745d49aee5db1825",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            6
+          ],
+          [
+            1,
+            "Physical Sheltering",
+            "Enhancement",
+            24
+          ],
+          [
+            2,
+            "Hide",
+            "Competence",
+            17
+          ],
+          [
+            3,
+            "Move Silently",
+            "Competence",
+            17
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock X",
+            "raw": 0,
+            "printed_index": 4,
+            "typed_index": null,
+            "rank": 10,
+            "physical_dr": 20,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock X: Passive: Reduces physical damage taken by 20, except from Bludgeoning or Piercing weapons. (Damage Reduction: 20/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Colorless",
+          "Blue"
+        ],
+        "printed_ml": "20",
+        "race": "excludes Warforged",
+        "proficiency": "Light Armor Proficiency",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 20,
+              "slot": "Armor",
+              "type": "Light armor",
+              "revid": 683620,
+              "quests": []
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  6
+                ],
+                [
+                  "Physical Sheltering",
+                  "Enhancement",
+                  24
+                ],
+                [
+                  "Hide",
+                  "Competence",
+                  17
+                ],
+                [
+                  "Move Silently",
+                  "Competence",
+                  17
+                ]
+              ],
+              "revid": 683620
+            },
+            "url_source": "wiki",
+            "carrier": "partial:category:lines:5fc26eb8521074d6577ef32a6da71a667623cc29c6bfd81bbea2706cc7f61cf2",
+            "category_first_enhancement": {
+              "item": "Epic Silken Mail",
+              "path": "/page/Item:Epic_Silken_Mail",
+              "category": "Light armor",
+              "category_revision": "412487",
+              "item_revision": "683620",
+              "ml": "20",
+              "line": "+6 Enhancement Bonus"
+            },
+            "numeric_row": {
+              "name": "Epic Silken Mail",
+              "url": "/page/Item:Epic_Silken_Mail",
+              "ml": 20,
+              "type": "Light armor",
+              "slot": "Armor",
+              "category_revision": 412487,
+              "item_revision": 683620,
+              "lines": [
+                "+6 Enhancement Bonus",
+                "Physical Sheltering +24",
+                "Hide +17",
+                "Move Silently +17",
+                "Axeblock X",
+                "Mithral",
+                "Colorless Augment Slot",
+                "Blue Augment Slot",
+                "Epic Vulkoor's Chosen"
+              ],
+              "positions": [
+                1,
+                2,
+                3
+              ]
+            },
+            "material_label": {
+              "effect": "Mithral",
+              "revision": "412487",
+              "item_path": "/page/Item:Epic_Silken_Mail",
+              "printed": "Mithral",
+              "bonus_type": "Bool",
+              "ml": "20",
+              "slot": "Armor",
+              "category": "Light armor",
+              "catalog_name": "Epic Silken Mail",
+              "item_revision": "683620",
+              "position": "5",
+              "copies": "1"
+            }
+          },
+          "printed_order": [
+            "+6 Enhancement Bonus",
+            "Physical Sheltering +24",
+            "Hide +17",
+            "Move Silently +17",
+            "Axeblock X",
+            "Mithral",
+            "Colorless Augment Slot",
+            "Blue Augment Slot",
+            "Epic Vulkoor's Chosen"
+          ],
+          "ordered_text": [
+            "+6 Enhancement Bonus: +6 enhancement bonus to Armor Class.",
+            " Physical Sheltering +24: +24 Enhancement bonus to Physical Resistance Rating",
+            "Hide +17: Passive: +17 Competence bonus to the Hide skill.",
+            "Move Silently +17: Passive: +17 Competence bonus to the Move Silently skill.",
+            "Axeblock X: Passive: Reduces physical damage taken by 20, except from Bludgeoning or Piercing weapons. (Damage Reduction: 20/Pierce, Bludgeon)",
+            "Mithral: Mithral armor is one type lighter then normal. Arcane Spell Failure decreased by 10%. Maximum dexterity bonus increased by 2. Armor check penalty reduced by 3.",
+            "Colorless",
+            "Blue and/or Colorless",
+            "Epic Vulkoor's Chosen: 2 Pieces Equipped:+20 Artifact bonus to Poison Resistance+2 Artifact bonus to Sneak Attack Dice+2 Artifact bonus to Saving Throws+2 Artifact bonus to Dexterity and Constitution"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Mithral items",
+            "Physical Sheltering +24 items",
+            "Hide +17 items",
+            "Move Silently +17 items",
+            "Axeblock X items",
+            "Colorless augment slot items",
+            "Blue augment slot items",
+            "Epic Vulkoor's Chosen set items",
+            "Epic armor",
+            "Minimum level 20 armor",
+            "Epic items",
+            "Light armor",
+            "Sands of Menechtarun epic items"
+          ],
+          "armor_bonus": 16,
+          "maximum_dexterity": 13,
+          "armor_check_penalty": "0",
+          "arcane_spell_failure": "5%",
+          "durability": 280,
+          "material_tooltip": "Mithral: Mithral armor is one type lighter then normal. Arcane Spell Failure decreased by 10%. Maximum dexterity bonus increased by 2. Armor check penalty reduced by 3.",
+          "hardness": 34,
+          "base_value": "None",
+          "weight": "20 lbs",
+          "tips": "",
+          "upgrade": "Legendary Crafting to Legendary Silken Mail",
+          "notes": ""
+        }
+      }
+    },
+    "Legendary Silken Mail": {
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Legendary_Silken_Mail",
+      "revision": 745120,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170658441",
+        "material": "Mithral",
+        "binding": "BtAoA",
+        "acquisition": [
+          "Legendary version of Epic Silken Mail"
+        ],
+        "carrier": "partial:category:lines:c2b36e2d713c8351c8a27dad04a40517ffa7c0a1eaef56371bbe4664de980a8e",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            15
+          ],
+          [
+            1,
+            "Physical Sheltering",
+            "Enhancement",
+            34
+          ],
+          [
+            2,
+            "Dexterity",
+            "Enhancement",
+            13
+          ],
+          [
+            3,
+            "Nimble Skills Bonus",
+            "Exceptional",
+            10
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock X",
+            "raw": 0,
+            "printed_index": 4,
+            "typed_index": null,
+            "rank": 10,
+            "physical_dr": 20,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock X: Passive: Reduces physical damage taken by 20, except from Bludgeoning or Piercing weapons. (Damage Reduction: 20/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Colorless",
+          "Blue"
+        ],
+        "printed_ml": "30",
+        "race": "excludes Warforged",
+        "proficiency": "Light Armor Proficiency",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 30,
+              "slot": "Armor",
+              "type": "Light armor",
+              "revid": 632929,
+              "quests": []
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  15
+                ],
+                [
+                  "Physical Sheltering",
+                  "Enhancement",
+                  34
+                ],
+                [
+                  "Dexterity",
+                  "Enhancement",
+                  13
+                ],
+                [
+                  "Nimble Skills Bonus",
+                  "Exceptional",
+                  10
+                ]
+              ],
+              "revid": 632929
+            },
+            "url_source": "wiki",
+            "carrier": "partial:category:lines:fa6dae0848ea0964aa918893bcf37879b0feb7dd391f47b41e92db229beacd1a",
+            "category_first_enhancement": {
+              "item": "Legendary Silken Mail",
+              "path": "/page/Item:Legendary_Silken_Mail",
+              "category": "Light armor",
+              "category_revision": "412487",
+              "item_revision": "632929",
+              "ml": "30",
+              "line": "+15 Enhancement Bonus"
+            },
+            "numeric_row": {
+              "name": "Legendary Silken Mail",
+              "url": "/page/Item:Legendary_Silken_Mail",
+              "ml": 30,
+              "type": "Light armor",
+              "slot": "Armor",
+              "category_revision": 412487,
+              "item_revision": 632929,
+              "lines": [
+                "+15 Enhancement Bonus",
+                "Physical Sheltering +34",
+                "Dexterity +13",
+                "Exceptional Nimble Skills Bonus +10",
+                "Axeblock X",
+                "Mithral",
+                "Legendary Vulkoor's Chosen",
+                "Colorless Augment Slot",
+                "Blue Augment Slot"
+              ],
+              "positions": [
+                1,
+                2,
+                3
+              ]
+            },
+            "material_label": {
+              "effect": "Mithral",
+              "revision": "412487",
+              "item_path": "/page/Item:Legendary_Silken_Mail",
+              "printed": "Mithral",
+              "bonus_type": "Bool",
+              "ml": "30",
+              "slot": "Armor",
+              "category": "Light armor",
+              "catalog_name": "Legendary Silken Mail",
+              "item_revision": "632929",
+              "position": "5",
+              "copies": "1"
+            }
+          },
+          "printed_order": [
+            "+15 Enhancement Bonus",
+            "Physical Sheltering +34",
+            "Dexterity +13",
+            "Exceptional Nimble Skills Bonus +10",
+            "Axeblock X",
+            "Mithral",
+            "Legendary Vulkoor's Chosen",
+            "Colorless Augment Slot",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "+15 Enhancement Bonus: +15 enhancement bonus to Armor Class.",
+            " Physical Sheltering +34: +34 Enhancement bonus to Physical Resistance Rating",
+            " Dexterity +13: This item makes the wearer more nimble and dexterous, granting a +13 Enhancement bonus to Dexterity.",
+            "Exceptional Nimble Skills Bonus: +10 Exceptional bonus to Balance, Hide, Move Silently, Open Lock and Tumble.",
+            "Axeblock X: Passive: Reduces physical damage taken by 20, except from Bludgeoning or Piercing weapons. (Damage Reduction: 20/Pierce, Bludgeon)",
+            "Mithral: Mithral armor is one type lighter then normal. Arcane Spell Failure decreased by 10%. Maximum dexterity bonus increased by 2. Armor check penalty reduced by 3.",
+            "Legendary Vulkoor's Chosen: 2 Pieces Equipped:+30 Artifact bonus to Poison Resistance+3 Artifact bonus to Sneak Attack Dice+3 Artifact bonus to Saving Throws+3 Artifact bonus to Dexterity and Constitution",
+            "Colorless",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Mithral items",
+            "Physical Sheltering +34 items",
+            "Dexterity +13 items",
+            "Exceptional Nimble Skills Bonus +10 items",
+            "Axeblock X items",
+            "Legendary Vulkoor's Chosen set items",
+            "Colorless augment slot items",
+            "Blue augment slot items",
+            "Minimum level 30 armor",
+            "Legendary items",
+            "Light armor",
+            "Update 51 named items"
+          ],
+          "armor_bonus": 33,
+          "maximum_dexterity": 12,
+          "armor_check_penalty": "",
+          "arcane_spell_failure": "5%",
+          "durability": 444,
+          "material_tooltip": "Mithral: Mithral armor is one type lighter then normal. Arcane Spell Failure decreased by 10%. Maximum dexterity bonus increased by 2. Armor check penalty reduced by 3.",
+          "hardness": 44,
+          "base_value": "None",
+          "weight": "20 lbs",
+          "tips": "",
+          "upgrade": "",
+          "notes": ""
+        }
+      }
     }
   }
 }

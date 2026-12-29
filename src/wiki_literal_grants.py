@@ -504,6 +504,11 @@ def _restore_tendon_duration(item, meta, proof):
 # Only the printed rank enters historical intake, as for Stone Wall. Physical
 # DR, bypasses and highest-applicable scope are evidence, not scored grants.
 _BLOCK_RANK_HOSTS = {
+    "Stonedust Chain": "0fe926bcce0e6d988154e18058afc6ccf831a39d72bbd941330dc02d8ee5899b",
+    "Stonedust Leather": "8d02792e63cb80cefcd17047399d820634f59416be311f878bf6a788465f82c1",
+    "Spider Silk Robe": "3bc887e9540fc01f60eacdbe0ef167bc2a200d98a3450776a7d8e1ff348af26d",
+    "Epic Silken Mail": "db1752315ae26352b6ca203d0824983d38403c8ad746770dcf3a97a59b56b5de",
+    "Legendary Silken Mail": "fc8cdf51e76a2b035cf781706f5b6b0c77f4ad753b08ba5a55a4c61911ac311c",
     'Widow Weave Cloak': "70d50616576a589fa29c8e08e95028f46baf59853248b03d5e6241abf47ec38e",
     'The Falling Darkness': "59d2165235e92fb32ba3fe98062032798d12d1c5e3586e4d45d189b56d456436",
     "Furor's Hide": "524a1056fcbc03d36fedc53b21c6f0d9f630098a70b2b1a656aaa069674c7517",

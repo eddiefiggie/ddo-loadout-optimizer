@@ -19911,7 +19911,7 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 683620,
+   "revid": 744942,
    "quests": []
   },
   "Epic Silver Flame Bracers": {
@@ -45000,7 +45000,7 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 632929,
+   "revid": 745120,
    "quests": []
   },
   "Legendary Silver Blade of the Flame": {
@@ -63830,7 +63830,7 @@
    "quests": [
     "Assault on Splinterskull"
    ],
-   "revid": 708634
+   "revid": 745333
   },
   "Spider Spike": {
    "ml": 2,
@@ -64667,7 +64667,7 @@
    "quests": [
     "The Seal of Shan-To-Kor"
    ],
-   "revid": 708328
+   "revid": 745338
   },
   "Stonedust Handwraps": {
    "ml": 10,
@@ -64685,7 +64685,7 @@
    "quests": [
     "The Seal of Shan-To-Kor"
    ],
-   "revid": 708540
+   "revid": 745339
   },
   "Stonemeld Plate Armor": {
    "ml": 10,

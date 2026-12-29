@@ -12403,6 +12403,11 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         (7060, "Silken Mail", 708318, 4, 5, ("Axeblock",)),
         (8152, "Widow Weave Cloak", 635811, 0, 3, ("Spearblock",)),
         (7658, "The Falling Darkness", 635339, 3, 7, ("Spearblock",)),
+        (7361, "Stonedust Chain", 745338, 1, 2, ("Axeblock",)),
+        (7363, "Stonedust Leather", 745339, 1, 2, ("Axeblock",)),
+        (7268, "Spider Silk Robe", 745333, 1, 2, ("Axeblock",)),
+        (2275, "Epic Silken Mail", 744942, 4, 10, ("Axeblock",)),
+        (5128, "Legendary Silken Mail", 745120, 4, 10, ("Axeblock",)),
     )
     scopes = {
         "Axeblock": (617790, "Slashing", ["Bludgeoning", "Piercing"]),
@@ -12417,6 +12422,33 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         block = proof["block_ranks"]
         assert block["rule"]["revision"] == 719268
         assert block["rule"]["stacking"] == "highest applicable non-bypassed passive source only"
+        previous = {7361: 708328, 7363: 708540, 7268: 708634, 2275: 683620, 5128: 632929}
+        if i in previous:
+            rec = block["recertification"]
+            prior = rec["prior"]
+            assert prior["metadata"] == dict(meta[name], revid=previous[i])
+            typed = source._rows(source.SHARD / "wiki_item_affixes.json")[name]
+            assert prior["typed"] == dict(typed, revid=previous[i])
+            assert prior["url_source"] == item["url_source"]
+            key = "armor_effect_source" if i == 7268 else "affix_carrier_source"
+            assert prior["carrier"] != item[key] == block["carrier"]
+            field, = block["fields"]
+            assert rec["printed_order"][start] == field["printed"]
+            assert rec["ordered_text"][start] == field["tooltip"]
+            assert len(rec["ordered_text"]) == len(rec["printed_order"])
+            assert field["printed"] + " items" in rec["categories"]
+            assert block["race"] == "excludes Warforged"
+            assert rec["armor_check_penalty"] == {7361: "-1", 2275: "0"}.get(i, "")
+            if i in (2275, 5128):
+                assert rec["printed_order"] == prior["numeric_row"]["lines"]
+                assert block["sockets"] == ["Colorless", "Blue"]
+                assert rec["ordered_text"][5] == rec["material_tooltip"]
+            for k, v in (("categories", []), ("ordered_text", rec["ordered_text"][1:]),
+                         ("prior", dict(prior, carrier="changed")), ("armor_bonus", 0)):
+                bad = deepcopy(proof)
+                bad["block_ranks"]["recertification"][k] = v
+                with TestCase().assertRaises(ValueError):
+                    source.restore(dict(item, literal_wiki_source=source.digest(bad)), meta[name], bad)
         if i == 7658:
             assert block["separate_shield_dr"] == 12
             assert block["sockets"] == ["Yellow or Blue or Red", "Green or Orange or Purple"]
@@ -12432,7 +12464,9 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         expected = [dict(name=s, type="Untyped", value=str(rank)) for s in stats]
         assert source.resolve_raw(item)["affixes"] == expected
         ordered = _item_affixes(item)
-        assert ordered[start:start + len(stats)] == expected
+        # Spider Silk Robe's printed Armor Bonus is supplied outside raw intake.
+        offset = 0 if i == 7268 else start
+        assert ordered[offset:offset + len(stats)] == expected
         assert len(block["fields"]) == len(stats)
         for j, stat in enumerate(stats):
             field = block["fields"][j]
