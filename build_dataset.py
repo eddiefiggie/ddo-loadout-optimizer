@@ -22,7 +22,7 @@ import os
 import re
 
 from src.variants import expand_dataset
-from src import locus_manslayer, nonfunctional_markers
+from src import locus_manslayer, nonfunctional_markers, placeholder_labels
 from src import wizardry_ranks
 from src import fixed_power
 from src import null_sickle
@@ -252,7 +252,7 @@ def load_affix_vocabulary(path=None) -> tuple:
     # noise out of the picker's free-typed `known` set.
     # Keep the new Palisade source label out of the emitted registry for catalog parity.
     registry = [n for n in registry if not is_noise_affix_name(n)
-                and n not in nonfunctional_markers.DISABLED_NAMES
+                and n not in nonfunctional_markers.DISABLED_NAMES and n not in placeholder_labels.LABELS
                 and n not in (hunting_horn.MARKER, skybreaker.MARKER, "Curse Absorption")]
     alias_map, _distinct = vocabulary_mod.load_affix_aliases()
     return registry, alias_map
@@ -817,6 +817,7 @@ def build() -> dict:
     # build_dino derives each blank's intrinsic set membership from the native
     # records it shadows, and the artifact carry-over reads the same list.
     _raw_items = _raw_planner_items()
+    placeholder_labels.check_intake(_raw_items, harvest_meta_mod.load())
     # #906/#907 — the harvested metadata and enchantments are part of what a raw record
     # IS from here on: the [Upgraded] twins and the wiki supplement are derived from
     # these records below, and must inherit the harvest exactly as they used to inherit
@@ -1821,6 +1822,7 @@ def build() -> dict:
     cold_of_night.apply_presence(variants, harvest_meta_mod.load()["records"])
     with hunting_horn.RECEIPT.open(encoding="utf-8") as receipt:
         hunting_horn.separate_marker(variants, harvest_meta_mod.load()["records"], json.load(receipt))
+    placeholder_labels.separate(variants)
     variants, cov = verify_mod.apply(variants)          # per-affix verification gate
 
     # U4 — Dino Set-Bonus: activate the chosen-set-membership slot on the Dinosaur
@@ -2544,8 +2546,8 @@ def build() -> dict:
             # curated; disjoint from utility_counting_set by construction. The
             # app unions it with the untyped allow half above, which stays
             # armed for its own (now 25-name, fully quarantined) population.
-            "utility_presence_not_counted": utility_procs_mod.presence_not_counted(
-                planner_records, _utility_counting, _rankable_list),
+            "utility_presence_not_counted": [n for n in utility_procs_mod.presence_not_counted(
+                planner_records, _utility_counting, _rankable_list) if n not in placeholder_labels.LABELS],
             "utility_procs_coverage": {
                 "candidates": _uproc_checked,
                 "allowed": len(_uproc_allow),

@@ -105,12 +105,13 @@ def test_optional_audit_preserves_unresolved_export_occurrences():
     expect_failure(data["items"],
                    "unknown affix name 'Movement Speed' in items not in the frozen registry "
                    "(new-name event — regenerate + adjudicate)")
-    blank_rows = [(item["variant_id"], index, affix) for item in data["items"]
-                  for index, affix in enumerate(item["affixes"]) if affix["name"] == ""]
-    assert [(name, index) for name, index, _ in blank_rows] == [
-        ("Lousy Chain Docent?", 0), ("Lousy Chainshirt", 1), ("Lucky Hat", 0)]
-    for _, _, row in blank_rows:
-        assert row == {"name": "", "type": "Bool", "value": "1", "eligible": True}
+    # #1467 — no placeholder is exported. Replay the three historical
+    # malformed entries independently to keep the audit fail-closed.
+    assert not any(a["name"] in ("", "None", "TBD") for item in data["items"] for a in item["affixes"])
+    for name, index in [("Lousy Chain Docent?", 0), ("Lousy Chainshirt", 1), ("Lucky Hat", 0)]:
+        host, = [v for v in data["items"] if v["variant_id"] == name]
+        assert len(host["affixes"]) == index and "blank placeholder" in host["printed_effect_note"]
+        row = {"name": "", "type": "Bool", "value": "1", "eligible": True}
         expect_failure([row], "invalid name in items: expected a nonempty string")
 
 
