@@ -59,3 +59,31 @@ def test_conduit_requires_exact_rank_neighbors_and_source_but_keeps_shared_label
     assert host["affixes"] == original["affixes"][1:]
     assert "Wiki reports" in host["printed_effect_note"]
     assert other == original
+
+
+def test_unsupported_tier_and_chocolate_require_exact_occurrence_and_revision():
+    from src.nonfunctional_markers import MARKERS, DISABLED_NAMES
+    for name, revision, index, target in (
+        ("Coronach (historic)", 682836, 0, ("Maximum Charge Tier", "Bool", 1)),
+        ("Enchanted Chocolates by Fabiano & Zelda", 742413, 3, ("Glacial Mint Bon Bon (Cone of Cold, CL", None, 10)),
+    ):
+        row = MARKERS[name]
+        assert row["affixes"][index] == target
+        assert (target[0] in DISABLED_NAMES) == (index == 3)
+        grants = [dict(stat=s, bonus_type=t, value=v) for s, t, v in row["affixes"]]
+        host = dict(row["identity"], variant_id=name, source_item=name, affixes=grants)
+        records = {name: {"revid": revision}}
+        for changes in (dict(ml=99), dict(variant_id="Other"), dict(location_quest="Other"),
+                        dict(augment_slots=["Red"]), dict(affixes=grants[::-1]), dict(affixes=grants[:-1])):
+            with TestCase().assertRaises(ValueError):
+                separate_marker([dict(host, **changes)], records, name)
+        for field, value in (("stat", "Other"), ("bonus_type", "Untyped"), ("value", 5)):
+            changed = deepcopy(host)
+            changed["affixes"][index][field] = value
+            with TestCase().assertRaises(ValueError):
+                separate_marker([changed], records, name)
+        with TestCase().assertRaises(ValueError):
+            separate_marker([host], {name: {"revid": revision - 1}}, name)
+        separate_marker([host], records, name)
+        assert host["affixes"] == grants[:index] + grants[index + 1:]
+        assert host["printed_effect_note"]

@@ -450,9 +450,10 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1347 adds the Poison Lore companion on the base and upgraded Shroud.
   // #1435 adds a derived Poison Lore companion to Pale Rod and Skull Fetish Mask.
   // #1460 moves the Broken Music Box guard to display text. This Bool was never overridable.
+  // #1464 removes one Bool placeholder and one null-type CL fragment. Neither was overridable.
   // #1462 moves one overridable worn rank on Legendary Conduit to a warning.
   // Total, override-eligible and item counts each decrease by exactly one.
-  assert.strictEqual(total, 46394, "post-normalize pool size");
+  assert.strictEqual(total, 46392, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.

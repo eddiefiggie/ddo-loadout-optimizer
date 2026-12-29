@@ -188,7 +188,8 @@ def test_374_the_minted_union_moves_exactly_the_minted_names_and_nothing_else():
         "a minted name reappeared in the frozen section — the union would be a no-op"
     expected = sorted(({n for n in frozen if not B.is_noise_affix_name(n)} | set(minted))
                       - {"Spell: Summon Raptor", "The Reaver's Resolve", "Curse Absorption",
-                         "Cacophonic Guard, when all augments slots are filled."})
+                         "Cacophonic Guard, when all augments slots are filled.",
+                         "Glacial Mint Bon Bon (Cone of Cold, CL"})
     assert _build()["metadata"]["affix_registry"] == expected
 
 
