@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12292026.3 keeps [Broken Music Box](https://ddowiki.com/index.php?title=Item:Broken_Music_Box&oldid=741854) and its three augment slots available. Its hidden Cacophonic Guard stopped working with Update 48, so it no longer earns priority credit. We found [#1460](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1460) during the Wiki migration.
+
 Build 12292026.2 marks the five [historical Elfcrafted armors](https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529) as having no known live drop source. The old exchange no longer sells them. You can still use owned copies and saved builds. The five current Elfcraft trades remain available. We found [#1374](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1374) during the Wiki migration.
 
 Build 12292026.1 corrects [heroic Lion’s Mane](https://ddowiki.com/index.php?title=Item:Lion%27s_Mane&oldid=633261). Its +10 Insight bonus to hit points now stacks with Enhancement bonuses. Only the highest Insight bonus applies. Epic Lion’s Mane remains +20 Insight. We found [#1365](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1365) during the Wiki migration.
@@ -340,7 +342,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12292026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12292026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
