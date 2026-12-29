@@ -3076,24 +3076,25 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
     assert restored[1] == curse and restored.count(curse) == 1
     restored_absorption += 1
     # Five Nether Grasps tails are already in resolve_raw above. ML16 enters
-    # through the armor receipt. Only the six other carriers remain to count.
+    # through the armor receipt. Seeker Tap enters through armor too. Count the other seven here.
     restored_acd = 0
     for index, position, value in ((1705, 3, "15"), (4168, 3, "15"), (2035, 0, "10"),
-                                   (171, 4, "10"), (1815, 4, "10"), (6825, 3, "10")):
+                                   (171, 4, "10"), (1815, 4, "10"), (6825, 3, "10"),
+                                   (5938, 4, "15")):
         item = raw[index]
         assert item["affixes"] == []
         _, restored = carriers.carrier_affixes(item)
         grant = dict(name="Arcane Casting Dexterity", type="Untyped", value=value)
         assert restored[position] == grant and restored.count(grant) == 1
         restored_acd += 1
-    assert restored_acd == 6
+    assert restored_acd == 7
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
             + restored_absorption + restored_acd) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
-    assert count == 1272  # Two more DR grants from the Legendary Cloaks of Night
+    assert count == 1273  # Includes Seeker Tap’s independently sourced ACD.
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -4047,7 +4048,9 @@ def test_whirling_belt_seconds_and_quiver_untyped_residual():
         assert effects.restore(owners[name], row, HM.load()["records"][name])[0]["value"] == seconds
     name = "Seeker Tap of Spellsight"
     assert rows[name]["positions"] == [[0, 0], [2, 2], [3, 3]]
-    assert owners[name]["affixes"] == [dict(name="Arcane Casting Dexterity", type="Untyped", value="10")]
+    assert owners[name]["affixes"] == []
+    assert effects.restore(owners[name], rows[name], HM.load()["records"][name])[1] == dict(
+        name="Arcane Casting Dexterity", type="Untyped", value="10")
 
 def test_rune_arm_triggers_and_darkblade_fetters_gap():
     from unittest import TestCase

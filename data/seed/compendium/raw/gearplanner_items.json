@@ -57795,13 +57795,7 @@
         "affix_carrier_source": "numeric:eb192b6123c2ecdf935e3c9a19c8e219b78ac13c5e68c1a94d65f960676fa890"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Mythic Arcane Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -66297,13 +66291,7 @@
         "affix_carrier_source": "numeric:6ea9ba7fc9c8a8f72b7e7968f5abbba656fa40ab34ce73e2c7a2fbe573f485d2"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Seeker Tap of Spellsight",
         "quest_source": "wiki",
         "structure_source": "wiki",

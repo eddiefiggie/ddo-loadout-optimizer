@@ -1548,7 +1548,7 @@ _NOXIOUS_ENLARGE = {
 
 
 def restore(item, row, metadata):
-    item = restore_acd(item, "armor")
+    item = restore_acd(item, "armor", armor_row=row)
     tail = list(item["affixes"])
     identity_revision = metadata.get("revid")
     effect_revision = identity_revision
