@@ -57,7 +57,7 @@ Epic Infested Scalemail,/page/Item:Epic_Infested_Scalemail,Medium armor,412492,6
 Epic Marilith Chain,/page/Item:Epic_Marilith_Chain,Light armor,412487,708302,20,+6 Enhancement Bonus
 Epic Rakshasa Hide,/page/Item:Epic_Rakshasa_Hide,Light armor,412487,708466,20,+6 Enhancement Bonus
 Epic Red Dragonscale Docent,/page/Item:Epic_Red_Dragonscale_Docent,Docents,412496,630315,20,+6 Enhancement Bonus
-Epic Silken Mail,/page/Item:Epic_Silken_Mail,Light armor,412487,683620,20,+6 Enhancement Bonus
+Epic Silken Mail,/page/Item:Epic_Silken_Mail,Light armor,412487,744942,20,+6 Enhancement Bonus
 Epic Smuggler's Gear,/page/Item:Epic_Smuggler%27s_Gear,Light armor,412487,630449,20,+6 Enhancement Bonus
 Epic Stinkpelt's Hide,/page/Item:Epic_Stinkpelt%27s_Hide,Medium armor,412492,630478,20,+6 Enhancement Bonus
 Epic Templar's Bastion,/page/Item:Epic_Templar%27s_Bastion,Medium armor,412492,708417,20,+6 Enhancement Bonus
@@ -113,7 +113,7 @@ Legendary Poniard of Pain,/page/Item:Legendary_Poniard_of_Pain,Daggers,671053,67
 Legendary Rakshasa Hide,/page/Item:Legendary_Rakshasa_Hide,Light armor,412487,632722,30,+15 Enhancement Bonus
 Legendary Red Dragonscale Docent,/page/Item:Legendary_Red_Dragonscale_Docent,Docents,412496,632733,30,+15 Enhancement Bonus
 Legendary Scales of Demogorgon,/page/Item:Legendary_Scales_of_Demogorgon,Heavy armor,535846,699722,35,+16 Enhancement Bonus
-Legendary Silken Mail,/page/Item:Legendary_Silken_Mail,Light armor,412487,632929,30,+15 Enhancement Bonus
+Legendary Silken Mail,/page/Item:Legendary_Silken_Mail,Light armor,412487,745120,30,+15 Enhancement Bonus
 Legendary Templar's Bastion,/page/Item:Legendary_Templar%27s_Bastion,Medium armor,412492,633060,30,+15 Enhancement Bonus
 Legendary Templar's Docent,/page/Item:Legendary_Templar%27s_Docent,Docents,412496,633062,30,+15 Enhancement Bonus
 Legendary The Dragon Dagger,/page/Item:Legendary_The_Dragon_Dagger,Daggers,671053,718182,34,+15 Enhancement Bonus
@@ -155,8 +155,8 @@ Shadowmail (level 25),/page/Item:Shadowmail_(level_25),Medium armor,412492,70849
 Silken Mail,/page/Item:Silken_Mail,Light armor,412487,708318,10,+5 Enhancement Bonus
 Skiver,/page/Item:Skiver,Daggers,671053,671152,14,+5 Enhancement Bonus
 Stinkpelt's Hide,/page/Item:Stinkpelt%27s_Hide,Light armor,412487,635054,10,+5 Enhancement Bonus
-Stonedust Chain,/page/Item:Stonedust_Chain,Light armor,412487,708328,2,+2 Enhancement Bonus
-Stonedust Leather,/page/Item:Stonedust_Leather,Light armor,412487,708540,2,+2 Enhancement Bonus
+Stonedust Chain,/page/Item:Stonedust_Chain,Light armor,412487,745338,2,+2 Enhancement Bonus
+Stonedust Leather,/page/Item:Stonedust_Leather,Light armor,412487,745339,2,+2 Enhancement Bonus
 Templar's Bastion,/page/Item:Templar%27s_Bastion,Medium armor,412492,708411,16,+4 Enhancement Bonus
 Templar's Docent,/page/Item:Templar%27s_Docent,Docents,412496,635260,16,+4 Enhancement Bonus
 Terrorweb Chitin Breastplate,/page/Item:Terrorweb_Chitin_Breastplate,Medium armor,412492,708257,22,+6 Enhancement Bonus

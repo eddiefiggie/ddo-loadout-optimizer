@@ -27,6 +27,11 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
     ["Silken Mail", 10, "Armor", 5, 5, ["Axeblock"]],
     ["Widow Weave Cloak", 9, "Cloak", 0, 3, ["Spearblock"]],
     ["The Falling Darkness", 27, "Offhand", 5, 7, ["Spearblock"]],
+    ["Stonedust Chain", 2, "Armor", 2, 2, ["Axeblock"]],
+    ["Stonedust Leather", 2, "Armor", 2, 2, ["Axeblock"]],
+    ["Spider Silk Robe", 6, "Armor", 2, 2, ["Axeblock"]],
+    ["Epic Silken Mail", 20, "Armor", 5, 10, ["Axeblock"]],
+    ["Legendary Silken Mail", 30, "Armor", 9, 10, ["Axeblock"]],
   ]) {
     const host = dataset.items.find(h => h.variant_id === id);
     const targets = [...stats, "DR"];

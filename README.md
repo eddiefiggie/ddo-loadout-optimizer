@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12282026.8 verifies Axeblock II on [Stonedust Chain and Leather](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8169680622) and [Spider Silk Robe](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170030075), plus Axeblock X on Epic and [Legendary Silken Mail](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170658441). Priorities still use the printed ranks.
+
 Build 12282026.7 verifies the printed Spearblock ranks on [Widow Weave Cloak](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8162382312) and [The Falling Darkness](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8162793998). Priorities still use ranks III and VII. The buckler’s separate shield damage reduction stays independent.
 
 Build 12282026.6 verifies the printed block ranks on Furor’s Hide, [both Rings of the Mire](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8159985644), the three Bramble-Casters variants and heroic Silken Mail. Priorities and eligibility stay the same.
@@ -332,7 +334,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12282026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12282026.8 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

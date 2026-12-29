@@ -15442,14 +15442,14 @@
       "name": "Spider Silk Robe",
       "url": "/page/Item:Spider_Silk_Robe",
       "ml": 6,
-      "revision": 708634,
+      "revision": 745333,
       "slot": "Armor",
       "type": "Cloth armor",
       "wiki_type": "Clothing",
       "race_excluded": "Warforged",
       "required_feat": "None",
       "prefix": [
-        "+5 Armor Bonus",
+        "Armor Bonus +5",
         "Axeblock II",
         "Move Silently +5"
       ],
@@ -15460,8 +15460,9 @@
         ]
       ],
       "tooltips": {
-        "Axeblock II": "Passive damage reduction 4 except against Bludgeoning or Piercing weapons.",
-        "Move Silently +5": "+5 Competence bonus to Move Silently."
+        "Armor Bonus +5": "Armor Bonus +5: This item surrounds the wearer with an invisible but tangible field of force, granting +5 armor bonus to AC, just as though he were wearing armor.",
+        "Axeblock II": "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)",
+        "Move Silently +5": "Move Silently +5: Passive: +5 Competence bonus to the Move Silently skill."
       }
     },
     "Spite, the Fractured Shards": {

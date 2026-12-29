@@ -21954,18 +21954,13 @@
         "affix_carrier_source": "numeric:7f1a1e653a2605600979f5e3fbf647f4981e758791cb0979e253410ba8e3d4c2"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Epic Silken Mail",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:lines:5fc26eb8521074d6577ef32a6da71a667623cc29c6bfd81bbea2706cc7f61cf2"
+        "affix_carrier_source": "partial:category:lines:76b21d7eaf0cc440e451ca033fb29148c37279838f89e509745d49aee5db1825",
+        "literal_wiki_source": "8246e1dcf117f2857a771fb17fff6074daa61ccb20f24f7449cc0dec715772f4"
     },
     {
         "affixes": [],
@@ -49986,18 +49981,13 @@
         "armor_effect_source": "03200cc4cf76c6cedc162720e16d792aeb816d29e79063bc784f905bef16cb99"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Silken Mail",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:lines:fa6dae0848ea0964aa918893bcf37879b0feb7dd391f47b41e92db229beacd1a"
+        "affix_carrier_source": "partial:category:lines:c2b36e2d713c8351c8a27dad04a40517ffa7c0a1eaef56371bbe4664de980a8e",
+        "literal_wiki_source": "94e335e69f44d7a35fcce9fdb5620fcda6c89322cfb9e9c58c8d0e6449eb406e"
     },
     {
         "affixes": [],
@@ -70685,19 +70675,14 @@
         "affix_carrier_source": "offhand:2bd06cd2d19c7fff4a0047c34fabdbaca66cfd9f10901dd57646e917d30ed044"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Spider Silk Robe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2e3100b5e8e5952f33589d13a3d2aa5c0f9df9ea8e232205bc5841de78566525",
-        "armor_effect_source": "8a1e0567eb4858d3806c185ff4bef549d075a6a430b5e73185f4ae544606604f"
+        "armor_effect_source": "a5d6469d492f99c24d94dd28244f0f2018829f01c28ef1fbde0c98426ad51dd3",
+        "literal_wiki_source": "cc375c81ae1d8f944f0f344cc50228dbc49fafba901ce9d699952cb32b2460ae"
     },
     {
         "affixes": [],
@@ -71628,20 +71613,15 @@
         "affix_carrier_source": "numeric:0c30017ed94fc07cf3925602a8e3801f7e26a6f40bfbb016b0788c4781a2e6a3"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Stonedust Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:cdbb6ab7eced3771af78e08b251558d5ce5b95d4feb0954bf2d22b7572335f5e",
-        "affix_carrier_source": "partial:category:0:0:7e4d452132f89c4f56e70a8a7c5a74175381402ab9e06c913e9c63f5417fc086"
+        "affix_carrier_source": "partial:category:0:0:06d42c1644932cecdda625a310c23bb56d6896e4e94e78f55ccfc8e500300907",
+        "literal_wiki_source": "1786fae20a8d0a47256ca2fdfcd04ee8f12b6ddd0c6c0d0af23cb7587d3a8897"
     },
     {
         "affixes": [],
@@ -71652,20 +71632,15 @@
         "affix_carrier_source": "numeric:666cbf51a478149c441fdff8636be4e71e4b8aaebba7b99401fa56b80a23c74f"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Stonedust Leather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f13f915c2d29e4d50ba5a5086d4d9c54864b18e0d18b7db822ccb1735ffc3e80",
-        "affix_carrier_source": "partial:category:0:0:d61231793b2b60dc00dba54066cb2c8135a3019960d24c22b3ce1d51beac27e5"
+        "affix_carrier_source": "partial:category:0:0:920a3c83e692c46cd3279b8652af5ccab4724a47a7d3d82a330196d9478e7e71",
+        "literal_wiki_source": "316dab5199d51a77fe84b8369b8a85f0e30249b04c6481b0bb1aa5e4d511a1d4"
     },
     {
         "affixes": [],
