@@ -3093,7 +3093,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
             + restored_absorption + restored_acd) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
-    assert count == 1269  # Includes ML16 Nether Grasps and Legendary Shield of Reflecting
+    assert count == 1270  # Includes Marilith Chain’s compound bypass occurrence
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -5203,7 +5203,7 @@ def test_blade_receipts_reject_changed_scope_and_identity():
         ("Mithral Cloak of the Wolf", {"tooltips": {"Diversion 20% (Insight)": "Reduces all threat by 20%."}}),
         ("Mummy Wrappings", {"positions": [[2, 0], [4, 1]]}),
         ("Mummy Wrappings", {"tooltips": {"Fearsome": "Inflicts fear when the wearer attacks."}}),
-        ("Marilith Chain", {"positions": [[4, 0], [5, 1]]}),
+        ("Marilith Chain", {"positions": [[5, 1]]}),
         ("Marilith Chain", {"tooltips": {"DR 5/Good or Lawful": "Bypassed only by Good attacks."}}),
         ("Lenses of the Woodsman", {"positions": [[1, 0], [2, 1], [3, 2]]}),
         ("Lenses of the Woodsman", {"tooltips": {"Seeker +6": "Critical damage after multipliers."}}),
@@ -6703,6 +6703,7 @@ def test_exact_direct_passives_keep_neighbor_and_context_effects():
         (2929, 1, "Goggles of the Inquisition", "Intimidate", "Competence", "5"),
         (2887, 1, "Gloves of Titan's Grip", 'Strength', 'Enhancement', '6'),
         (3820, 1, 'Legendary Cavernous Chill', 'Wizardry', 'Enhancement', '319'),
+        (2493, 0, "Fanged Gloves", "Arcane Casting Dexterity", "Untyped", "5"),
         (2493, 1, "Fanged Gloves", "Strength", "Enhancement", "6"),
         (2481, 1, "Faedark Faerielights", "Wizardry", "Quality", "67"),
         (3376, 0, "Jeweled Cloak (level 12)", "Elemental Resistance", "Competence", "5"),

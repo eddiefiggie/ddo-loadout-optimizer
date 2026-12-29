@@ -159,12 +159,17 @@
       "url": "/page/Item:Fanged_Gloves",
       "revision": 630728,
       "lines": [
-        null,
+        "Lesser Arcane Casting Dexterity",
         "Strength +6"
       ],
       "tooltips": {
-        "1": " Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength."
-      }
+        "1": " Strength +6: This item gives the wearer the power of Ogre Strength, granting a +6 Enhancement bonus to Strength.",
+        "0": "Lesser Arcane Casting Dexterity: This ability reduces the arcane spell failure chance by -5%."
+      },
+      "rendered_labels": [
+        "Lesser Arcane Casting Dexterity",
+        " Strength +6"
+      ]
     },
     "Arcane Goggles": {
       "ml": 1,

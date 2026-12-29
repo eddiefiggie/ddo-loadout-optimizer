@@ -3232,8 +3232,16 @@
       "type": "Hand items",
       "url": "/page/Item:Fanged_Gloves",
       "revision": 630728,
-      "residual": "a118cf8c42c868b372572a1cf55beb898afee880f0b9f7952b62505dc154c4f8",
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "occurrences": [
+        {
+          "raw": 0,
+          "table": "direct_item_passive_values",
+          "position": 0,
+          "printed": "Lesser Arcane Casting Dexterity",
+          "kind": "direct_passive",
+          "tooltip": "Lesser Arcane Casting Dexterity: This ability reduces the arcane spell failure chance by -5%."
+        },
         {
           "raw": 1,
           "table": "direct_item_passive_values",

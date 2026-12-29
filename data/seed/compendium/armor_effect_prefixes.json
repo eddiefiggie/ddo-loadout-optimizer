@@ -12884,6 +12884,10 @@
       ],
       "positions": [
         [
+          4,
+          0
+        ],
+        [
           5,
           1
         ]
@@ -12893,7 +12897,7 @@
         "Seeker +6": "+6 Enhancement Seeker.",
         "Shatter +7": "+7 Enhancement Shatter.",
         "Sheltering +16": "+16 Enhancement physical and magical resistance ratings.",
-        "DR 5/Good or Lawful": "Reduces physical damage by 5 except from Good or Lawful aligned attacks.",
+        "DR 5/Good or Lawful": "Damage Reduction 5/Good or Lawful: Reduces  physical damage by 5, except from Good or Lawful aligned attacks.",
         "Taint of Evil": "A Good-aligned wearer gains a temporary negative level until the item is removed."
       }
     },
