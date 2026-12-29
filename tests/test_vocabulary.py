@@ -1,10 +1,22 @@
 """U10 — controlled-vocabulary foundation (registries, integrity, lint, freshness)."""
 import os
 import sys
+from functools import cache
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from src import name_corrections, vocabulary as V  # noqa: E402
+
+
+@cache
+def _registry_snapshot():
+    # Only read-only vocabulary checks share this snapshot of the shipped inputs.
+    return tuple((key, tuple(labels)) for key, labels in V.generate_registries().items())
+
+
+def _semantic_registries():
+    # Labels are strings. Recreate every mutable container for each test.
+    return {key: list(labels) for key, labels in _registry_snapshot()}
 
 
 def _raises(exc, fn, *args, **kwargs):
@@ -33,14 +45,14 @@ def test_registries_generate_nonempty_and_deterministic():
 
 def test_bonus_types_include_distinct_compounds():
     # The compound types are DISTINCT stacking buckets, not to be merged.
-    types = set(V.generate_registries()["bonus_types"])
+    types = set(_semantic_registries()["bonus_types"])
     assert "Insight" in types and "Insight Natural" in types
     assert "Insightful" not in types, "Insightful is a legacy wiki-parser artifact, not native"
 
 
 def test_alias_resolution_and_distinct_whitelist():
     alias_map, distinct = V.load_affix_aliases()
-    names = set(V.generate_registries()["affix_names"])
+    names = set(_semantic_registries()["affix_names"])
     # a curated variant resolves to its canonical entry
     assert V.resolve_affix_name("Greater Dragonmark charges", names, alias_map) == \
         "Greater Dragonmark Charges"
@@ -102,7 +114,7 @@ def test_lint_surfaces_collisions_without_mutating():
 def test_anti_false_merge_similar_names_stay_distinct():
     # Acid vs Acidic are genuinely different affixes — the lint may flag them, but they
     # remain two separate registry entries (never collapsed).
-    names = set(V.generate_registries()["affix_names"])
+    names = set(_semantic_registries()["affix_names"])
     assert "Acid" in names and "Acidic" in names
     assert "Armor Class" in names and "Armor Class (%)" in names
     assert "False Life" in names and "False Life (%)" in names
@@ -237,7 +249,7 @@ _COOCCUR_DISTINCT = [
 
 def test_ported_synonyms_resolve_to_valid_registry_canonicals():
     alias_map, _ = V.load_affix_aliases()
-    names = set(V.generate_registries()["affix_names"])
+    names = set(_semantic_registries()["affix_names"])
     for variant, canonical in _PORTED_SYNONYMS.items():
         # the alias is present and points at the expected canonical
         assert alias_map.get(variant) == canonical, f"{variant!r} should alias to {canonical!r}"
@@ -249,7 +261,7 @@ def test_ported_synonyms_resolve_to_valid_registry_canonicals():
 
 def test_prr_canonicalizes_to_physical_sheltering():
     alias_map, _ = V.load_affix_aliases()
-    names = set(V.generate_registries()["affix_names"])
+    names = set(_semantic_registries()["affix_names"])
     assert V.resolve_affix_name("PRR", names, alias_map) == "Physical Sheltering"
     assert V.resolve_affix_name("MRR", names, alias_map) == "Magical Sheltering"
 
@@ -258,7 +270,7 @@ def test_all_abilities_synonym_not_ported_canonical_absent():
     # Guard the "don't invent a canonical" decision: All Ability Scores is not native,
     # so no alias may point at it.
     alias_map, _ = V.load_affix_aliases()
-    names = set(V.generate_registries()["affix_names"])
+    names = set(_semantic_registries()["affix_names"])
     assert "All Ability Scores" not in names
     assert "All Abilities" not in alias_map
 
@@ -272,7 +284,7 @@ def test_cooccurring_pairs_are_classified_distinct():
 def test_cooccurring_pairs_never_share_a_canonical():
     # A co-occurring pair must NEVER resolve to one shared canonical (that would be a merge).
     alias_map, _ = V.load_affix_aliases()
-    names = set(V.generate_registries()["affix_names"])
+    names = set(_semantic_registries()["affix_names"])
     for a, b in _COOCCUR_DISTINCT:
         ra = V.resolve_affix_name(a, names, alias_map)
         rb = V.resolve_affix_name(b, names, alias_map)
@@ -323,7 +335,7 @@ def test_unit_marker_is_significant_flat_vs_percent_distinct():
 
 
 def test_anti_false_merge_insight_natural_and_ac_percent_hold():
-    reg = V.generate_registries()
+    reg = _semantic_registries()
     names, types = set(reg["affix_names"]), set(reg["bonus_types"])
     # Insight vs Insight Natural are distinct stacking BUCKETS (types), never merged.
     assert "Insight" in types and "Insight Natural" in types
