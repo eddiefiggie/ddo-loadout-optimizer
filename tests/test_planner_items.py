@@ -7,6 +7,8 @@ remap + structured_affixes/boolean-allowlist were purged in U7."""
 import json
 import os
 import sys
+from copy import deepcopy
+from functools import cache
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -17,8 +19,14 @@ HERE = os.path.dirname(__file__)
 RAW = os.path.join(HERE, "..", "data", "seed", "compendium", "raw", "gearplanner_items.json")
 
 
+@cache
+def _default_snapshot():
+    # Keep a private copy of the default records and stats for this module only.
+    return deepcopy(P.load_planner_items())
+
+
 def _records():
-    return P.load_planner_items()
+    return deepcopy(_default_snapshot())
 
 
 def _by_name(recs, name):
@@ -231,7 +239,8 @@ def test_per_item_host_count_reported_and_matches_the_live_pool():
 def test_915_a_dual_slot_item_carries_its_other_slot():
     r = _by_name(P.load_planner_items(harvest_meta=(HM.load(), HM.load_rulings()))[0], "Chains")
     assert (r["slot"], r["alt_slots"]) == ("Necklace", ["Belt"])
-    plain = _by_name(_records()[0], "Chains")
+    # Reload independently after the custom harvest to catch leaked state.
+    plain = _by_name(P.load_planner_items()[0], "Chains")
     assert "alt_slots" not in plain, "without the harvest there is no tips read, so no second slot"
 
 
