@@ -39,7 +39,7 @@ def test_owned_acd_ranks_and_held_hosts():
                     _item_affixes(dict(item, **{field: "altered"}))
         with TestCase().assertRaises(ValueError):
             _item_affixes(dict(item, affixes=[grant]))
-    assert [i for i, r in enumerate(raw) if any(a["name"] == stat for a in r["affixes"])] == [2493, 5938, 6817]
+    assert [i for i, r in enumerate(raw) if any(a["name"] == stat for a in r["affixes"])] == [5938, 6817]
 
 
 def test_acd_receipts_reject_rank_identity_and_typed_drift():
@@ -71,3 +71,56 @@ def test_acd_receipts_reject_rank_identity_and_typed_drift():
                     dict(receipt, affixes=receipt["affixes"] + [[stat, "Enhancement", amount]])):
             with TestCase().assertRaises(ValueError):
                 c._acd_tail(item, row, bad)
+
+
+def test_fanged_gloves_and_marilith_exact_ownership():
+    from src import wiki_armor_effects as armor, wiki_literal_grants as literal
+    from copy import deepcopy
+
+    raw = json.loads((SHARD.parent / "raw/gearplanner_items.json").read_bytes())
+    meta = json.loads(SHARD.with_name("wiki_item_meta.json").read_bytes())["records"]
+    gloves, chain = raw[2493], raw[5692]
+    assert gloves["name"] == "Fanged Gloves" and chain["name"] == "Marilith Chain"
+    assert gloves["affixes"] == chain["affixes"] == []
+    assert _item_affixes(gloves) == [
+        dict(name="Arcane Casting Dexterity", type="Untyped", value="5"),
+        dict(name="Strength", type="Enhancement", value="6")]
+    assert [a["name"] for a in _item_affixes(chain)] == [
+        "Enhancement Bonus (Armor)", "Seeker", "Sheltering", "DR", "Taint of Evil"]
+    assert _item_affixes(chain)[3] == dict(name="DR", type="Good", value="5")
+    for host in (gloves, chain):
+        with TestCase().assertRaises(ValueError):
+            _item_affixes(dict(host, affixes=[_item_affixes(host)[0 if host is gloves else 3]]))
+
+    name = gloves["name"]
+    proof = literal._rows(literal.RECEIPTS)[name]
+    for field, value in (("position", 1), ("raw", 1), ("printed", "Arcane Casting Dexterity"),
+                         ("tooltip", "Reduces failure by 10%.")):
+        bad = deepcopy(proof)
+        bad["occurrences"][0][field] = value
+        with TestCase().assertRaises(ValueError):
+            literal.restore(dict(gloves, literal_wiki_source=literal.digest(bad)), meta[name], bad)
+    for bad in (dict(meta[name], revid=630729), dict(meta[name], ml=27)):
+        with TestCase().assertRaises(ValueError):
+            literal.restore(gloves, bad)
+    from unittest.mock import patch
+    direct = literal._rows(literal.SHARD / "direct_item_passive_values.json")
+    typed = literal._rows(SHARD)
+    for table, bad in (
+        (direct, dict(direct[name], lines=["Strength +6", "Lesser Arcane Casting Dexterity"])),
+        (direct, dict(direct[name], tooltips={"0": "Reduces failure by 5%."})),
+        (typed, dict(typed[name], affixes=[["Arcane Casting Dexterity", "Untyped", 5],
+                                          ["Strength", "Enhancement", 6]])),
+    ):
+        with patch.dict(table, {name: bad}), TestCase().assertRaises(ValueError):
+            literal.restore(gloves, meta[name])
+    name = chain["name"]
+    row = json.loads(SHARD.with_name("armor_effect_prefixes.json").read_bytes())["records"][name]
+    assert row["positions"] == [[4, 0], [5, 1]]
+    for bad in (dict(row, revision=708315), dict(row, url="/page/Item:Epic_Marilith_Chain"),
+                dict(row, prefix=row["prefix"][:4] + ["DR 5/Good", "Taint of Evil"]),
+                dict(row, positions=[[5, 1]]), dict(row, positions=[[4, 0], [4, 1]]),
+                dict(row, tooltips={**row["tooltips"], "DR 5/Good or Lawful": "Good and Lawful"})):
+        signed = armor.signature(bad, [], chain["affix_carrier_source"])
+        with TestCase().assertRaises(ValueError):
+            armor.restore(dict(chain, armor_effect_source=signed), bad, meta[name])

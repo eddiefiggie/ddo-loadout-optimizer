@@ -23953,20 +23953,14 @@
         "armor_effect_source": "2104428c2573931c750d22681e9c6f759054f00b4d57718f772e4b27e5e4e9e0"
     },
     {
-        "affixes": [
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Fanged Gloves",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:37e6e8b0c55a7d08f9f730e37367dc7ce56dbcd4add55557e7d863c599875782",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "literal_wiki_source": "acf320af5593dfa1251dff128a1b668863f290450558f8c579b73cde8504a145"
+        "literal_wiki_source": "8dc725a7fb728dd8456d8e32624d38b30f4acacb8fbd13970d9e30738dfdd5d7"
     },
     {
         "affixes": [],
@@ -55533,20 +55527,14 @@
         "affix_carrier_source": "numeric:eccb2945bde9df41ba2a099d5796a0bad8b8c10f5002d0c5f976f73fadd05e9c"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Marilith Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
         "affix_carrier_source": "partial:category:item:passive:c4a5c7b8df623938fafe01586c4b9bab82a9a5f528339b1b5a25fe72dacecac9",
-        "armor_effect_source": "8e070f6ea2fa90316ad1d4e408741b75e42e4d1e32f05d7be96a7e08c705492a"
+        "armor_effect_source": "2b421958146b08328ae2d441e5919984b687576ea3041348cbebc005c281cfd7"
     },
     {
         "affixes": [],

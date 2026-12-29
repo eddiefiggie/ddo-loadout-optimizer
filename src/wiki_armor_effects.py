@@ -739,6 +739,9 @@ SCOPED_ITEM_GRANTS = {
         "Diversion 20% (Insight)": ("Diversion 20% (Insight)", "Bool", 1),
     },
     "Marilith Chain": {
+        # #911 receipt 8186093712. Restore only the truncated intake tuple.
+        # dr_qualifiers (#1302) emits the single full OR-bypass presence.
+        "DR 5/Good or Lawful": ("DR", "Good", "5"),
         "Taint of Evil": ("Taint of Evil", "Bool", 1),
     },
     "Litany of the Dead": {
@@ -1558,6 +1561,10 @@ def restore(item, row, metadata):
             or any(row[key] != metadata.get(key) for key in ("ml", "slot", "type"))
             or signature(row, tail, item.get("affix_carrier_source")) != item.get("armor_effect_source")):
         raise ValueError(f"{item['name']}: changed armor effect receipt or residual")
+    # Pin r708314, both alternatives, exact hover, adjacent owners and empty tail.
+    if item["name"] == "Marilith Chain" and item["armor_effect_source"] != (
+            "2b421958146b08328ae2d441e5919984b687576ea3041348cbebc005c281cfd7"):
+        raise ValueError("Marilith Chain: changed compound DR receipt or ownership")
     if row["name"] == "Epic Golden Guile":
         label = "Improved Deception +17"
         # #911 comment 8099176908. Preserve the space before the adjacent

@@ -113,6 +113,10 @@ _DIRECT_PASSIVE_FIELDS = {
 
 
 _DIRECT_PASSIVE_FIELDS_BY_POSITION = {
+    # #911 receipt 8195062165. Untyped preserves #1429's historical ASF encoding.
+    ('Fanged Gloves', 0): (630728, 0, 'Lesser Arcane Casting Dexterity',
+        'Lesser Arcane Casting Dexterity: This ability reduces the arcane spell failure chance by -5%.',
+        {'name': 'Arcane Casting Dexterity', 'type': 'Untyped', 'value': '5'}),
     # #911, 8138663103. The two hovers state different types despite the shared Inherent label.
     ("The Turmoil Within (level 25)", 3): (
         699746, 3, "Inherent Acid Resistance - 5",
@@ -573,6 +577,15 @@ def restore(item, meta, receipt=None):
             or proof["residual"] != digest(item["affixes"])):
         raise ValueError(f"{name}: mismatched literal source identity or residual order")
     out = list(item["affixes"])
+    if name == "Fanged Gloves":
+        direct = _rows(SHARD / "direct_item_passive_values.json")[name]
+        typed = _rows(SHARD / "wiki_item_affixes.json")[name]
+        # Bind both printed labels (including Strength's leading space) and
+        # the independent Strength receipt. ACD has no second typed owner.
+        if (out or digest(direct) != "1f1c2ed485280eb9c2fa8d76fec2a73acb5350e728448182c93b757b702c74eb"
+                or digest(proof) != "8dc725a7fb728dd8456d8e32624d38b30f4acacb8fbd13970d9e30738dfdd5d7"
+                or typed != {"revid": 630728, "affixes": [["Strength", "Enhancement", 6]]}):
+            raise ValueError(f"{name}: changed direct passive order, tooltip or ownership")
     if name == "The Turmoil Within (level 25)":
         # Recreate the original two-field tail before the independent Accuracy owner.
         typed = _rows(SHARD / "wiki_item_affixes.json")[name]

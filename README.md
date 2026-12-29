@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12292026.6 verifies Lesser Arcane Casting Dexterity on [Fanged Gloves](https://ddowiki.com/index.php?title=Item:Fanged_Gloves&oldid=630728) and the Good or Lawful bypass on [Marilith Chain](https://ddowiki.com/index.php?title=Item:Marilith_Chain&oldid=708314) against DDO Wiki. Both retain their existing scores and stacking behavior.
+
 Build 12292026.5 stops scoring the undefined maximum charge tier on [historic Coronach](https://ddowiki.com/index.php?title=Item:Coronach_(historic)&oldid=682836) and the caster level of Glacial Mint Bon Bon on [Enchanted Chocolates](https://ddowiki.com/index.php?title=Item:Enchanted_Chocolates_by_Fabiano_%26_Zelda&oldid=742413). Both items remain usable in saved builds. We found [#1464](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1464) during the Wiki migration.
 
 Build 12292026.4 excludes Divine Augmentation IX on [Legendary Conduit of the Soul](https://ddowiki.com/index.php?title=Item:Legendary_Conduit_of_the_Soul&oldid=631977) from scoring. The Wiki reports a caster level reduction despite the printed bonus. The optimizer assigns no penalty. Other items keep their Divine Augmentation ranks. We found [#1462](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1462) during the Wiki migration.
@@ -346,7 +348,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12292026.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12292026.6 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
