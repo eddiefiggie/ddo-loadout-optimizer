@@ -35,6 +35,10 @@ def verify_variant(v: dict) -> dict:
     if eligible_count > 0:
         v["verification"] = "verified"
         v["verification_reasons"] = []
+    elif v.pop("_placeholder_host", False):
+        # Reviewed identity remains available for a pin. No stat is eligible.
+        v["verification"] = "verified"
+        v["verification_reasons"] = ["Preserved item with an unresolved placeholder and no scored affixes"]
     elif aug_slots:
         v["verification"] = "verified"
         v["verification_reasons"] = ["augment-slot host (no base affixes) — value is its open slots"]

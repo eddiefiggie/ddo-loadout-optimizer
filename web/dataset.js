@@ -635,7 +635,18 @@ const RETIRED_METADATA = new Map([
   ["spell: summon raptor", "Spell: Summon Raptor"],
 ]);
 
+// #1467 — these are invalid stat keys only. Never interpret item data,
+// acquisition values or character names as target labels.
+const PLACEHOLDER_STATS = new Map([
+  ["none", "None placeholder"], ["tbd", "TBD placeholder"], ["", "blank placeholder"],
+]);
+
+function placeholderStat(name) {
+  return typeof name === "string" && PLACEHOLDER_STATS.get(name.trim().toLowerCase());
+}
+
 function metadataLabel(name) {
+  if (placeholderStat(name)) return placeholderStat(name);
   return typeof name === "string" && RETIRED_METADATA.get(name.trim().toLowerCase());
 }
 
@@ -1640,6 +1651,7 @@ function buildPickerVocabulary(dataset) {
   for (const key of labelKeys) labelMap[key] = provenanceLabels[key].to.slice();
   for (const names of [suggest, known, magnitude, presence, untypedOnly]) {
     for (const name of RETIRED_METADATA.values()) names.delete(name);
+    for (const name of names) if (placeholderStat(name)) names.delete(name);
   }
   return { suggestions: [...suggest].sort(), known, canonical, presence, magnitude, untypedOnly,
            utilityCounting, utilityNotCounted,
@@ -1715,6 +1727,7 @@ function retiredLabelFor(vocab, name) {
  *  started spelling one enchantment the way this build already scored it, so the
  *  priority keeps working and only its name changed. Say that. */
 function retiredLabelMessage(vocab, name) {
+  if (placeholderStat(name)) return "A placeholder cannot be ranked. Choose a named effect.";
   if (metadataLabel(name)) return metadataLabel(name) + " is item metadata and cannot be ranked.";
   const to = retiredLabelFor(vocab, name);
   return to ? `"${name}" is now recorded as ${to.join(", ")} — same enchantment, ` +
@@ -1845,7 +1858,9 @@ function migrationMessage(substitutions, droppedBounds, droppedCredits, opts) {
 function _retiredSentence(retired) {
   if (retired.some(s => metadataLabel(s.from))) {
     const other = retired.filter(s => !metadataLabel(s.from));
-    return retired.filter(s => metadataLabel(s.from)).map(s => metadataLabel(s.from) + " is item metadata and has been removed from your ranking.").join(" ") +
+    return retired.filter(s => metadataLabel(s.from)).map(s =>
+      placeholderStat(s.from) ? "Removed the " + placeholderStat(s.from) + " from your ranking." :
+      metadataLabel(s.from) + " is item metadata and has been removed from your ranking.").join(" ") +
       (other.length ? " " + _retiredSentence(other) : "");
   }
   const parts = retired.map((s) => `"${s.from}" -> ${s.to.join(", ")}`);
