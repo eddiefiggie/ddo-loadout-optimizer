@@ -1,7 +1,7 @@
-"""#1460: a printed bug report must match the exact retained host and marker."""
+"""#1460 and #1462: a printed bug report must match the exact retained host and marker."""
 from copy import deepcopy
 from unittest import TestCase
-from src.nonfunctional_markers import separate_markers
+from src.nonfunctional_markers import separate_marker
 
 
 def test_music_box_requires_exact_host_revision_slots_and_unique_bool():
@@ -11,19 +11,51 @@ def test_music_box_requires_exact_host_revision_slots_and_unique_bool():
                ml=24, location_quest="Precious Cargo", augment_slots=["Yellow", "Blue", "Colorless"],
                wiki_url="https://ddowiki.com/page/Item:Broken_Music_Box", affixes=[marker])
     retained = {name: {"revid": 628796}}
+
+    def separate_box(variants, records):
+        separate_marker(variants, records, name)
+
     for changes in (dict(variant_id="Other"), dict(ml=23), dict(printed_effect_note="Other"),
                     dict(location_quest="Other"), dict(augment_slots=["Blue"]), dict(affixes=[]),
                     dict(affixes=[marker, marker]), dict(affixes=[dict(marker, bonus_type="Insight")]),
                     dict(affixes=[dict(marker, value=2)]), dict(affixes=[dict(marker, stat="Cacophonic Guard")])):
         with TestCase().assertRaises(ValueError):
-            separate_markers([dict(box, **changes)], retained)
+            separate_box([dict(box, **changes)], retained)
     with TestCase().assertRaises(ValueError):
-        separate_markers([box], {name: {"revid": 741854}})
+        separate_box([box], {name: {"revid": 741854}})
     other = dict(box, source_item="Other", variant_id="Other")
     with TestCase().assertRaises(ValueError):
-        separate_markers([box, other], retained)
+        separate_box([box, other], retained)
     other["affixes"] = [dict(marker, stat="Cacophonic Guard")]
     original = deepcopy(other)
-    separate_markers([box, other], retained)
+    separate_box([box, other], retained)
     assert box["affixes"] == [] and "U48" in box["printed_effect_note"]
+    assert other == original
+
+
+def test_conduit_requires_exact_rank_neighbors_and_source_but_keeps_shared_labels():
+    name = "Legendary Conduit of the Soul"
+    grants = [dict(stat=s, bonus_type=t, value=v) for s, t, v in (
+        ("Divine Augmentation", "Untyped", 9), ("Wizardry", "Enhancement", 269),
+        ("Healing Lore", "Equipment", 21), ("Devotion", "Quality", 35))]
+    host = dict(variant_id=name, source_item=name, slot="Necklace", type="Neck items",
+                ml=29, location_quest="House of Pain", augment_slots=["Yellow"],
+                wiki_url="https://ddowiki.com/page/Item:Legendary_Conduit_of_the_Soul", affixes=grants)
+    retained = {name: {"revid": 631977}}
+    for changes in (dict(variant_id="Conduit of the Soul"), dict(ml=28), dict(slot="Ring"),
+                    dict(wiki_url=""), dict(location_quest="Other"), dict(augment_slots=[]),
+                    dict(printed_effect_note="Other"), dict(affixes=grants[::-1]),
+                    dict(affixes=grants[:-1]), dict(affixes=grants + grants[:1]),
+                    dict(affixes=[dict(grants[0], value=2)] + grants[1:]),
+                    dict(affixes=[dict(grants[0], bonus_type="Equipment")] + grants[1:])):
+        with TestCase().assertRaises(ValueError):
+            separate_marker([dict(host, **changes)], retained, name)
+    for variants, records in (([], retained), ([host, host], retained), ([host], {name: {"revid": 629110}})):
+        with TestCase().assertRaises(ValueError):
+            separate_marker(variants, records, name)
+    other = dict(host, source_item="Other", variant_id="Other")
+    original = deepcopy(other)
+    separate_marker([host, other], retained, name)
+    assert host["affixes"] == original["affixes"][1:]
+    assert "Wiki reports" in host["printed_effect_note"]
     assert other == original
