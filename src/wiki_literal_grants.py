@@ -504,6 +504,11 @@ def _restore_tendon_duration(item, meta, proof):
 # Only the printed rank enters historical intake, as for Stone Wall. Physical
 # DR, bypasses and highest-applicable scope are evidence, not scored grants.
 _BLOCK_RANK_HOSTS = {
+    "Kobold Admiral's Uniform": "45628b6c9a306e165fd725dcfc5f7bf598ae2f7527c916de8603c79ed53cd533",
+    "Fencer's Garb": "c7bf309d1a56b39332fa576228246606d2fcf509e62e2af3089592e9c3362ab1",
+    "Axe Bane": "051584ceb45a6fbd5024547348792d97e51386f5c24853e88935edc3a8812b4e",
+    "Spear Bane": "f043d5013d96980ad9c24ac31c6cd1b6342f1e291e897896f0d45481eb267906",
+    "Lost Docent of the Mastermind": "2e98e0c9c1dd36c6b39b04842179b1c4297a4df9861cac5d4c45b2d81a8c1303",
     "Stonedust Chain": "0fe926bcce0e6d988154e18058afc6ccf831a39d72bbd941330dc02d8ee5899b",
     "Stonedust Leather": "8d02792e63cb80cefcd17047399d820634f59416be311f878bf6a788465f82c1",
     "Spider Silk Robe": "3bc887e9540fc01f60eacdbe0ef167bc2a200d98a3450776a7d8e1ff348af26d",

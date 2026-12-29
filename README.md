@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12282026.9 verifies the printed Axeblock and Spearblock ranks on [Kobold Admiral’s Uniform and Fencer’s Garb](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8171966031), [Axe Bane and Spear Bane](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8172324319), and [Lost Docent of the Mastermind](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8172855403). Priorities continue to use rank II or III. The receipts record the corresponding 4 or 6 points of passive damage reduction separately.
+
 Build 12282026.8 verifies Axeblock II on [Stonedust Chain and Leather](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8169680622) and [Spider Silk Robe](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170030075), plus Axeblock X on Epic and [Legendary Silken Mail](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8170658441). Priorities still use the printed ranks.
 
 Build 12282026.7 verifies the printed Spearblock ranks on [Widow Weave Cloak](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8162382312) and [The Falling Darkness](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8162793998). Priorities still use ranks III and VII. The buckler’s separate shield damage reduction stays independent.
@@ -334,7 +336,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12282026.8 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12282026.9 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
