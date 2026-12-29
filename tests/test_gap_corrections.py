@@ -12,6 +12,8 @@ genuine gap ever appear).
 import json
 import os
 import sys
+from copy import deepcopy
+from functools import cache
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -21,12 +23,18 @@ ABILITIES = ["Strength", "Constitution", "Dexterity",
              "Intelligence", "Wisdom", "Charisma"]
 
 
-def _ophael():
+@cache
+def _ophael_snapshot():
+    # One default build per runner process. Keep only this item's private copy.
     ds = B.build()
     for it in ds["items"]:
         if it["source_item"] == "Ophael's Cincture":
-            return it
+            return deepcopy(it)
     raise AssertionError("Ophael's Cincture not in built dataset")
+
+
+def _ophael():
+    return deepcopy(_ophael_snapshot())
 
 
 def _affixes(it):
