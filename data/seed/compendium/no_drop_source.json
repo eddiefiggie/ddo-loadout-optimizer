@@ -1398,6 +1398,101 @@
       "wiki_url": "https://ddowiki.com/page/Item:Lucky_Hat",
       "harvested": "2026-08-13"
     },
+    "Elfcrafted Chain Armor": {
+      "verdict": "confirmed_no_source",
+      "provenance": "stated",
+      "evidence": "The item page marks this armor as historical. The Elfcraft Armor historical versions table says it can no longer be purchased, although some copies may still exist.",
+      "wiki_url": "https://ddowiki.com/page/Item:Elfcrafted_Chain_Armor",
+      "harvested": "2026-12-29",
+      "historical_drop": {
+        "quest": "Elfcraft Armor",
+        "location": "Elfcraft Armor exchange (no longer sold)",
+        "ml": 10,
+        "slot": "Armor",
+        "type": "Light armor",
+        "retained_revision": 708271,
+        "notice_revision": 744887,
+        "notice_url": "https://ddowiki.com/index.php?title=Item:Elfcrafted_Chain_Armor&oldid=744887",
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8183513626",
+        "family_notice": "https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529"
+      }
+    },
+    "Elfcrafted Chain Shirt": {
+      "verdict": "confirmed_no_source",
+      "provenance": "stated",
+      "evidence": "The item page marks this armor as historical. The Elfcraft Armor historical versions table says it can no longer be purchased, although some copies may still exist.",
+      "wiki_url": "https://ddowiki.com/page/Item:Elfcrafted_Chain_Shirt",
+      "harvested": "2026-12-29",
+      "historical_drop": {
+        "quest": "Elfcraft Armor",
+        "location": "Elfcraft Armor exchange (no longer sold)",
+        "ml": 10,
+        "slot": "Armor",
+        "type": "Light armor",
+        "retained_revision": 708295,
+        "notice_revision": 744888,
+        "notice_url": "https://ddowiki.com/index.php?title=Item:Elfcrafted_Chain_Shirt&oldid=744888",
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8183513626",
+        "family_notice": "https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529"
+      }
+    },
+    "Elfcrafted Docent": {
+      "verdict": "confirmed_no_source",
+      "provenance": "stated",
+      "evidence": "The item page marks this armor as historical. The Elfcraft Armor historical versions table says it can no longer be purchased, although some copies may still exist.",
+      "wiki_url": "https://ddowiki.com/page/Item:Elfcrafted_Docent",
+      "harvested": "2026-12-29",
+      "historical_drop": {
+        "quest": "Elfcraft Armor",
+        "location": "Elfcraft Armor exchange (no longer sold)",
+        "ml": 10,
+        "slot": "Armor",
+        "type": "Docents",
+        "retained_revision": 629756,
+        "notice_revision": 629756,
+        "notice_url": "https://ddowiki.com/index.php?title=Item:Elfcrafted_Docent&oldid=629756",
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-7849719256",
+        "family_notice": "https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529"
+      }
+    },
+    "Elfcrafted Plate Armor": {
+      "verdict": "confirmed_no_source",
+      "provenance": "stated",
+      "evidence": "The item page marks this armor as historical. The Elfcraft Armor historical versions table says it can no longer be purchased, although some copies may still exist.",
+      "wiki_url": "https://ddowiki.com/page/Item:Elfcrafted_Plate_Armor",
+      "harvested": "2026-12-29",
+      "historical_drop": {
+        "quest": "Elfcraft Armor",
+        "location": "Elfcraft Armor exchange (no longer sold)",
+        "ml": 10,
+        "slot": "Armor",
+        "type": "Medium armor",
+        "retained_revision": 708386,
+        "notice_revision": 744890,
+        "notice_url": "https://ddowiki.com/index.php?title=Item:Elfcrafted_Plate_Armor&oldid=744890",
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8183927933",
+        "family_notice": "https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529"
+      }
+    },
+    "Elfcrafted Robe": {
+      "verdict": "confirmed_no_source",
+      "provenance": "stated",
+      "evidence": "The item page marks this armor as historical. The Elfcraft Armor historical versions table says it can no longer be purchased, although some copies may still exist.",
+      "wiki_url": "https://ddowiki.com/page/Item:Elfcrafted_Robe",
+      "harvested": "2026-12-29",
+      "historical_drop": {
+        "quest": "Elfcraft Armor",
+        "location": "Elfcraft Armor exchange (no longer sold)",
+        "ml": 10,
+        "slot": "Armor",
+        "type": "Cloth armor",
+        "retained_revision": 708644,
+        "notice_revision": 708644,
+        "notice_url": "https://ddowiki.com/index.php?title=Item:Elfcrafted_Robe&oldid=708644",
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-7849719256",
+        "family_notice": "https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529"
+      }
+    },
     "Mythic Arcane Armor": {
       "verdict": "confirmed_no_source",
       "provenance": "stated",

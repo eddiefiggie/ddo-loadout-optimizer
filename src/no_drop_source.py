@@ -117,6 +117,26 @@ def confirmed_names(entries: dict) -> set:
             if (e or {}).get("verdict") == CONFIRMED}
 
 
+# #1374: the family page distinguishes retired Elfcrafted purchases from
+# current Elfcraft trades. Docent and Robe already had the notice at intake.
+_ELFCRAFTED_REVISIONS = {
+    "Elfcrafted Chain Armor": (708271, 744887),
+    "Elfcrafted Chain Shirt": (708295, 744888),
+    "Elfcrafted Docent": (629756, 629756),
+    "Elfcrafted Plate Armor": (708386, 744890),
+    "Elfcrafted Robe": (708644, 708644),
+}
+
+
+def _valid_notice(name, history):
+    revisions = _ELFCRAFTED_REVISIONS.get(name)
+    if revisions is None:
+        return "family_notice" not in history and history["notice_revision"] > history["retained_revision"]
+    return (history["quest"] == "Elfcraft Armor"
+            and history.get("family_notice") == "https://ddowiki.com/index.php?title=Elfcraft_Armor&oldid=509529"
+            and (history["retained_revision"], history["notice_revision"]) == revisions)
+
+
 def check(entries: dict, planner_records: list) -> dict:
     """Assert every entry against the roster and its own evidence. Offline.
 
@@ -190,7 +210,7 @@ def check(entries: dict, planner_records: list) -> dict:
                     or page != e["wiki_url"] or not page.startswith("https://ddowiki.com/page/Item:")
                     or not h.get("receipt") or not isinstance(h.get("notice_revision"), int)
                     or not isinstance(h.get("retained_revision"), int)
-                    or h["notice_revision"] <= h["retained_revision"]
+                    or not _valid_notice(name, h)
                     or h.get("notice_url") != page.replace("/page/", "/index.php?title=")
                     + "&oldid=" + str(h["notice_revision"])):
                 problems.append(f"{name}: historical drop evidence or original route changed; re-verify")
