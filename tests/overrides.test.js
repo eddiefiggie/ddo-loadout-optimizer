@@ -449,7 +449,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1321 adds the printed Bluff component on Rahl's Might.
   // #1347 adds the Poison Lore companion on the base and upgraded Shroud.
   // #1435 adds a derived Poison Lore companion to Pale Rod and Skull Fetish Mask.
-  assert.strictEqual(total, 46396, "post-normalize pool size");
+  // #1460 moves the Broken Music Box guard to display text. This Bool was never overridable.
+  assert.strictEqual(total, 46395, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
