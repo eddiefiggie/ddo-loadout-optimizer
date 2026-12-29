@@ -296,3 +296,60 @@ test("#1430 Mythic Arcane Armor remains usable without a live farming route", as
     assert.equal(variant.historical_source, undefined);
   }
 });
+
+const legacyElfcraft = ["Chain Armor", "Chain Shirt", "Docent", "Plate Armor", "Robe"]
+  .map(s => item("Elfcrafted " + s));
+
+test("#1374 owned and saved ML10 Elfcrafted armor remains selectable", async () => {
+  const I = require("../web/import");
+  const {highs} = await require("./parity/capture_golden").solveEnv();
+  const stat = "Minor Spell Penetration";
+  const base = {...q, mlCap: 10, targets: [stat], race: "Human", armorTypes: ["cloth"]};
+  const unpinned = await S.solveLexicographic(M.buildModel(legacyElfcraft, base), highs);
+  assert.equal(unpinned.chosen[0].variant.variant_id, "Elfcrafted Robe");
+  for (const armor of legacyElfcraft) {
+    const name = armor.variant_id;
+    const owned = I.parseTroveCsv("Name,Quantity\n" + name + ",1");
+    const pool = I.filterItemsToOwned(d.items, owned.ownedNames);
+    assert.deepStrictEqual(pool, [armor]);
+    const query = {...base, race: armor.race_req || "Human", armorTypes: ["cloth", "light", "medium"],
+      slotConstraints: {Armor: {type: "pin", variant_id: name}}};
+    assert.ok(M.pinConflict(armor, {...query, mlCap: 9}));
+    assert.equal(M.pinConflict(armor, query), null);
+    const store = {getItem() { return this.value; }, setItem(k, v) { this.value = v; }};
+    assert(Store.saveCharacter(Store.serializeCharacter(name, {priorities: [stat]}, {query}), store).ok);
+    const saved = Store.loadCharacter(name, store);
+    const result = await S.solveLexicographic(M.buildModel(pool, saved.query), highs);
+    assert.equal(result.status, "optimal");
+    assert.equal(result.chosen[0].variant.variant_id, name);
+    // Preserve the prior optimizer output only. This does not verify the spell mechanic.
+    assert.equal(result.effective[stat], 7);
+  }
+});
+
+test("#1374 only current Elfcraft trades appear as live sources", () => {
+  const F = require("../web/farming");
+  const R = require("../web/results");
+  const B = require("../web/browse");
+  const plan = variant => F.farmingPlan({snapshot: {chosen: [{slot: "Armor", variant}]}});
+  for (const suffix of ["Breastplate", "Docent", "Leather Armor", "Plate Armor", "Robe"]) {
+    const v = item("Elfcraft " + suffix);
+    assert.equal(v.location_kind, "crafting");
+    assert.equal(v.location_url, "https://ddowiki.com/page/Elfcraft_Armor");
+    assert.equal(plan(v).sources[0].name, "Elfcraft Armor");
+    assert.equal(B.noDropBadge(v), "");
+    assert.equal(v.historical_source, undefined);
+  }
+  for (const v of legacyElfcraft) {
+    const p = plan(v);
+    assert.match(B.noDropBadge(v), /no known live drop source/i);
+    assert.deepStrictEqual(p.sources, []);
+    assert.deepStrictEqual(p.groups, []);
+    assert.deepStrictEqual(p.retired.map(x => x.item), [v.variant_id]);
+    for (const text of [R.farmingPanel(p, {}), F.farmingMarkdown(p), R.sourceLine(v)]) {
+      assert.match(text, /Historical only — Elfcraft Armor exchange/);
+      assert.doesNotMatch(text, /page\/Elfcraft_Armor/);
+    }
+    assert.ok(F.farmingMarkdown(p).includes(v.wiki_url));
+  }
+});

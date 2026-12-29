@@ -4,7 +4,7 @@ The shard may only carry claims the wiki settled, and every claim must be able
 to go stale LOUDLY: these tests prove the closed-vocabulary, anti-orphan,
 evidence-completeness, and staleness guards each fire, that the empty seed is
 FULLY inert (AE2 — no per-variant flags AND no coverage metadata block), and
-that the shipped 2-entry shard passes the whole guard set against the real
+that the shipped shard passes the whole guard set against the real
 roster and flags exactly the seeded items in the built dataset.
 """
 import json
@@ -335,8 +335,8 @@ def test_the_shipped_shard_passes_the_guards_against_the_real_roster():
     # rather than deleted: they must now be absent from the live shard and present
     # in the retirement, which is a stronger statement than dropping the names.
     entries = no_drop_source.load(SHARD)
-    # #1430 adds a confirmed historical chest, with no new live route.
-    assert len(entries) == 209
+    # #1430 and #1374 add one historical chest and five discontinued purchases.
+    assert len(entries) == 214
     retired = _retired_2026_08_18()
     assert len(retired) == 6 and not (set(retired) & set(entries)), \
         "a retired entry must leave the live shard, not sit in both"
@@ -348,7 +348,7 @@ def test_the_shipped_shard_passes_the_guards_against_the_real_roster():
     assert "Coronach (historic) [Crafted]" not in entries
     records, _stats = planner_items.load_planner_items()
     result = no_drop_source.check(entries, records)
-    assert len(result["confirmed"]) == 29
+    assert len(result["confirmed"]) == 34
     assert BRACERS_HEROIC not in result["confirmed"]
     assert BRACERS_LEGENDARY not in result["confirmed"]
     assert "Cataclysmic Buckler" in result["confirmed"]  # the #244 verdict
@@ -356,7 +356,7 @@ def test_the_shipped_shard_passes_the_guards_against_the_real_roster():
     assert "Seeker Tap of Spellsight" in result["confirmed"]
     assert "Green Steel Greatclub" in result["wiki_has_source"]
     assert "The Admiral of Bling" in result["wiki_has_source"]
-    assert result["checked"] == 209
+    assert result["checked"] == 214
     # Every confirmed entry carries its evidence chain (the guard enforces it;
     # this asserts the shipped data actually exercises that path 19 times).
     for name in result["confirmed"]:
@@ -380,8 +380,16 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
     # 397c673 — re-ratified 36 -> 28: the eight `Raiding the Raiders` retirements,
     # all of which had carried `confirmed_no_source`. The Spider Queen bracers are
     # two of them, so their pin is inverted (see the sibling shard test).
-    assert len(flagged) == 29
-    assert [v["source_item"] for v in ds["items"] if "historical_source" in v] == ["Mythic Arcane Armor"]
+    assert len(flagged) == 34
+    historical = [v for v in ds["items"] if "historical_source" in v]
+    assert sorted(v["source_item"] for v in historical) == [
+        "Elfcrafted Chain Armor", "Elfcrafted Chain Shirt", "Elfcrafted Docent",
+        "Elfcrafted Plate Armor", "Elfcrafted Robe", "Mythic Arcane Armor"]
+    for v in historical:
+        if v["source_item"].startswith("Elfcrafted "):
+            assert v["historical_source"] == "Elfcraft Armor exchange (no longer sold)"
+            assert v["no_drop_source"] and v["location_quest"] == ""
+            assert not any(v.get(k) for k in ("location_pack", "location_url", "location_pack_url", "acquisition_routes"))
     armor = next(v for v in ds["items"] if v["variant_id"] == "Mythic Arcane Armor")
     assert armor["historical_source"] == "Fashion Madness end chest"
     assert armor["no_drop_source"] and armor["location_quest"] == ""
@@ -438,16 +446,14 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
     # shows the player nothing.
     # Sir Squilliam IV now has a predecessor instead of the generic Epic Crafting
     # quest label. The empty-direct-quest triage census therefore includes it.
-    assert cov["triage_universe"] == 241
-    assert cov["confirmed_no_source"] == 29
+    assert cov["triage_universe"] == 246
+    assert cov["confirmed_no_source"] == 34
     assert cov["wiki_has_source"] == 180
-    # 224-item universe, 216 dispositioned in the shard: the remainder is the
-    # single invalid-title item recorded tracker-only, plus the seven new
-    # `Flame Blade` tiers awaiting triage. Named, so a NINTH cannot appear silently.
-    assert cov["unverified"] == cov["triage_universe"] - 209 == 32
+    # Five discontinued Elfcrafted trades enter triage already confirmed.
+    assert cov["unverified"] == cov["triage_universe"] - 214 == 32
     undispositioned = sorted({v["source_item"] for v in universe}
                              - set(no_drop_source.load(SHARD)))
-    # Named in full, so a THIRTY-FIRST cannot appear silently. Everything here is
+    # Named in full, so a THIRTY-THIRD cannot appear silently. Everything here is
     # awaiting triage, not flagged: an unverified item shows nothing player-facing.
     assert undispositioned == sorted(
         ["Sir Squilliam IV, Esq.", "Epic Diabolist's Ring", "Epic Infested Chainmail",
@@ -455,10 +461,10 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
         + [f"{fam} (level {n})"
            for fam in ("Flame Blade", "Mindcleaver", "Shadowblade", "Thorn Blade")
            for n in (1, 5, 10, 15, 20, 25, 30)]), undispositioned
-    assert cov["flagged_variants"] == 29
+    assert cov["flagged_variants"] == 34
     assert BRACERS_HEROIC not in cov["confirmed_items"]
     assert BRACERS_LEGENDARY not in cov["confirmed_items"]
-    assert len(cov["confirmed_items"]) == 29
+    assert len(cov["confirmed_items"]) == 34
     # the six retired items really did leave the universe — that is the premise
     # the retirement rests on, checked at the built-dataset level too
     assert not (set(_retired_2026_08_18()) & {v["source_item"] for v in universe})
@@ -501,9 +507,9 @@ def test_374_every_retired_entry_records_the_review_that_un_flagged_it():
             f"but the refreshed roster still records none — the no-drop flag is "
             f"still live and must not be retired")
     # and the retirement really is what moved the pinned counts
-    assert len(no_drop_source.load(SHARD)) + len(entries) == 223, \
+    assert len(no_drop_source.load(SHARD)) + len(entries) == 228, \
         ("222 was the entry count before the 2026-08-18 refresh; every departure since "
-         "must be a recorded retirement, not a deletion. One #1430 addition gives 209 live + 6 + 8 retired = 223.")
+         "must be a recorded retirement, not a deletion. #1430 and #1374 give 214 live + 6 + 8 retired = 228.")
 
 
 def test_historical_chest_requires_the_exact_variant_route_and_notice():
@@ -533,3 +539,25 @@ def test_historical_chest_requires_the_exact_variant_route_and_notice():
                 {name: {"revid": revision}})
     no_drop_source.separate_historical_drops([v], entries, {name: {"revid": 708601}})
     assert v["location_quest"] == "" and v["historical_source"] == "Fashion Madness end chest"
+
+
+def test_elfcrafted_retirement_requires_the_reviewed_exchange_and_exact_notice():
+    entries = no_drop_source.load(SHARD)
+    for suffix, receipt in (("Chain Armor", "8183513626"), ("Chain Shirt", "8183513626"),
+                            ("Docent", "7849719256"), ("Plate Armor", "8183927933"),
+                            ("Robe", "7849719256")):
+        name = "Elfcrafted " + suffix
+        entry = entries[name]
+        h = entry["historical_drop"]
+        assert h["receipt"].endswith("/issues/911#issuecomment-" + receipt)
+        rec = dict(name=name, wiki_url="https://ddowiki.com/page/Item:" + name.replace(" ", "_"),
+                   ml=10, slot="Armor", type=h["type"], quests=["Elfcraft Armor"])
+        assert no_drop_source.check({name: entry}, [rec])["confirmed"] == [name]
+        for change in (dict(ml=9), dict(type="Other"), dict(quests=["Elfcraft Armor", "New source"])):
+            _raises(SystemExit, no_drop_source.check, {name: entry}, [dict(rec, **change)])
+        for change in (dict(family_notice=""), dict(retained_revision=h["retained_revision"] - 1),
+                       dict(notice_revision=h["notice_revision"] + 1), dict(notice_url="")):
+            bad = dict(entry, historical_drop=dict(h, **change))
+            _raises(SystemExit, no_drop_source.check, {name: bad}, [rec])
+        current = "Elfcraft " + suffix
+        _raises(SystemExit, no_drop_source.check, {current: entry}, [dict(rec, name=current)])
