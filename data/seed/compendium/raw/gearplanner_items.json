@@ -2658,17 +2658,12 @@
         "affix_carrier_source": "numeric:087794ea81319f707b787131d00c7b923bc433683cc5fe32c595e1625f0b5e70"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Axe Bane",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c5770384923032b80f0d346c3bea2d1199f77e17fcdf5dce10d7556b7a54c326"
+        "url_source": "wiki_receipt_path:c5770384923032b80f0d346c3bea2d1199f77e17fcdf5dce10d7556b7a54c326",
+        "literal_wiki_source": "c2b2b0435297d93aea5f1677d36469f658fb2338dd5ab27554645c3e5f85242f"
     },
     {
         "affixes": [],
@@ -24162,19 +24157,14 @@
         "affix_carrier_source": "numeric:6c9d459bdd32610eb00b4489b3a5249556440784f1bd8b33c09316fba5bed3fd"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Fencer's Garb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:51b344151507052a34c2e1ec87e75c609f08fb0e1a659081239d255e4684f95c",
-        "affix_carrier_source": "partial:category:0:0:59479e425a735b8454b7a5f30e2697eba0d5c8fda77b9268b36b4005bbb98e11"
+        "affix_carrier_source": "partial:category:0:0:f63fb77ba36ebedc10d7ac9ca4f2d9638dab1b36b37a319fd89b9bf7462d779f",
+        "literal_wiki_source": "16468b9bee2dadc211d1bd8b7347f9ab89413e7c7415517069c687ab58e6dc84"
     },
     {
         "affixes": [],
@@ -33190,24 +33180,14 @@
         "literal_wiki_source": "b14e1ce04a71f3df56fdd63c7b26ddf8dcdb54f8a1f455a762e321e5b8c25b71"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Kobold Admiral's Uniform",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ec12e15204b32c9a2f9418461c0454e2e62c5808a1df1e997e50fa8afb43484d",
-        "affix_carrier_source": "partial:category:0:0:b84265280bc453aa7a34ff544b87c928e98c3922e61b2de8ac6ecba03baa0f73"
+        "affix_carrier_source": "partial:category:0:0:3f7402d05b6c5607f7762dbbe1f0cedd8ee0aee889c8168e4e8d391722c17e8f",
+        "literal_wiki_source": "14193b93b1869dece20d76951e202050e01e356e77d547704ab46ca59326abbe"
     },
     {
         "affixes": [],
@@ -54121,19 +54101,14 @@
         "affix_carrier_source": "partial:lines:c733b66912a04d946fa0a4d22983c9523af086f22ff41228a85dcd42f0f9f72e"
     },
     {
-        "affixes": [
-            {
-                "name": "Axeblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Lost Docent of the Mastermind",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:81c293f1b110d33cd79dc8c0eda437183e5e5951493b627bcf076315a3d6a0d9",
-        "affix_carrier_source": "partial:category:0:0:41a06c6ce15ba4c1ad759f131c9bcd1e3d8775af7391854c720460aea5db80e0"
+        "affix_carrier_source": "partial:category:0:0:7b06cebc0dc243dcd6a33eb80bf921589cfbfee4524779cf8422456e5b97c8f1",
+        "literal_wiki_source": "7d3eefe05a8a09d29d7ce68a7172ffa976b9fcb6a0fce259504763b3c071b0ce"
     },
     {
         "affixes": [
@@ -70046,17 +70021,12 @@
         "affix_carrier_source": "numeric:abc20e4f231f2867903356503a3a636fc4485019544a1c2dd27dbd9b3f5d2849"
     },
     {
-        "affixes": [
-            {
-                "name": "Spearblock",
-                "type": "Untyped",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Spear Bane",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5c429a29993baa8cbc59cce8315488aeae8b480e69c473126ba775a536cafd40"
+        "url_source": "wiki_receipt_path:5c429a29993baa8cbc59cce8315488aeae8b480e69c473126ba775a536cafd40",
+        "literal_wiki_source": "ed3b4ace512b032d8f1846a84e875464b94686b2be9225c96281be676af61258"
     },
     {
         "affixes": [],

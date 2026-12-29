@@ -12408,6 +12408,11 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         (7268, "Spider Silk Robe", 745333, 1, 2, ("Axeblock",)),
         (2275, "Epic Silken Mail", 744942, 4, 10, ("Axeblock",)),
         (5128, "Legendary Silken Mail", 745120, 4, 10, ("Axeblock",)),
+        (3445, "Kobold Admiral's Uniform", 745048, 1, 3, ("Axeblock", "Spearblock")),
+        (2511, "Fencer's Garb", 744955, 1, 3, ("Spearblock",)),
+        (274, "Axe Bane", 741878, 0, 2, ("Axeblock",)),
+        (7193, "Spear Bane", 741876, 0, 2, ("Spearblock",)),
+        (5547, "Lost Docent of the Mastermind", 745144, 1, 2, ("Axeblock",)),
     )
     scopes = {
         "Axeblock": (617790, "Slashing", ["Bludgeoning", "Piercing"]),
@@ -12422,7 +12427,10 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
         block = proof["block_ranks"]
         assert block["rule"]["revision"] == 719268
         assert block["rule"]["stacking"] == "highest applicable non-bypassed passive source only"
-        previous = {7361: 708328, 7363: 708540, 7268: 708634, 2275: 683620, 5128: 632929}
+        previous = {
+            7361: 708328, 7363: 708540, 7268: 708634, 2275: 683620, 5128: 632929,
+            3445: 708546, 2511: 708552, 274: 628388, 7193: 634916, 5547: 633294,
+        }
         if i in previous:
             rec = block["recertification"]
             prior = rec["prior"]
@@ -12431,14 +12439,31 @@ def test_block_rank_receipts_keep_physical_reduction_separate_from_rank():
             assert prior["typed"] == dict(typed, revid=previous[i])
             assert prior["url_source"] == item["url_source"]
             key = "armor_effect_source" if i == 7268 else "affix_carrier_source"
-            assert prior["carrier"] != item[key] == block["carrier"]
-            field, = block["fields"]
-            assert rec["printed_order"][start] == field["printed"]
-            assert rec["ordered_text"][start] == field["tooltip"]
             assert len(rec["ordered_text"]) == len(rec["printed_order"])
-            assert field["printed"] + " items" in rec["categories"]
-            assert block["race"] == "excludes Warforged"
-            assert rec["armor_check_penalty"] == {7361: "-1", 2275: "0"}.get(i, "")
+            for field in block["fields"]:
+                index = field["printed_index"]
+                assert rec["printed_order"][index] == field["printed"]
+                assert rec["ordered_text"][index] == field["tooltip"]
+                assert field["printed"] + " items" in rec["categories"]
+            if i in (274, 7193):
+                assert key not in item and prior["carrier"] is block["carrier"] is None
+                assert block["printed_ml"] == "None" and proof["ml"] == 1
+                assert block["race"] == "None" and not block["sockets"]
+                assert len(rec["printed_order"]) == 1 and not typed["affixes"]
+            else:
+                assert prior["carrier"] != item[key] == block["carrier"]
+                assert rec["armor_check_penalty"] == {7361: "-1", 2275: "0", 3445: "None"}.get(i, "")
+                if i == 5547:
+                    assert block["race"] == "requires Warforged"
+                    assert rec["armor_bonus"] == {"Adamantine Body": 8, "Mithral Body": 4}
+                    assert rec["maximum_dexterity"] == rec["arcane_spell_failure"] == ""
+                else:
+                    assert block["race"] == "excludes Warforged"
+            if i in (3445, 2511, 5547):
+                assert rec["printed_order"] == [prior["category_first_enhancement"]["line"],
+                                                *(f["printed"] for f in block["fields"]), "Blue Augment Slot"]
+                assert rec["ordered_text"][-1] == "Blue and/or Colorless"
+                assert block["neighbors"] == [[0, *typed["affixes"][0]]]
             if i in (2275, 5128):
                 assert rec["printed_order"] == prior["numeric_row"]["lines"]
                 assert block["sockets"] == ["Colorless", "Blue"]

@@ -8,7 +8,7 @@ const Store = require("../web/persist");
 
 test("#911 saved block priorities retain individual ranks and eligibility", async () => {
   const {dataset, highs, vocab} = await solveEnv();
-  for (const [id, ml, slot, offset, rank, stats] of [
+  for (const [id, ml, slot, offset, rank, stats, race = "Human"] of [
     ["Kobold Admiral's Tiller", 24, "Offhand", 3, 7, ["Axeblock", "Hammerblock"]],
     ["Guardian's Helmet (level 19)", 19, "Helm", 1, 5, ["Hammerblock"]],
     ["Guardian's Cloak (level 19)", 19, "Cloak", 0, 5, ["Axeblock", "Spearblock"]],
@@ -27,6 +27,11 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
     ["Silken Mail", 10, "Armor", 5, 5, ["Axeblock"]],
     ["Widow Weave Cloak", 9, "Cloak", 0, 3, ["Spearblock"]],
     ["The Falling Darkness", 27, "Offhand", 5, 7, ["Spearblock"]],
+    ["Kobold Admiral's Uniform", 4, "Armor", 2, 3, ["Axeblock", "Spearblock"]],
+    ["Fencer's Garb", 8, "Armor", 2, 3, ["Spearblock"]],
+    ["Axe Bane", 1, "Bracers", 0, 2, ["Axeblock"]],
+    ["Spear Bane", 1, "Bracers", 0, 2, ["Spearblock"]],
+    ["Lost Docent of the Mastermind", 2, "Armor", 1, 2, ["Axeblock"], "Warforged"],
     ["Stonedust Chain", 2, "Armor", 2, 2, ["Axeblock"]],
     ["Stonedust Leather", 2, "Armor", 2, 2, ["Axeblock"]],
     ["Spider Silk Robe", 6, "Armor", 2, 2, ["Axeblock"]],
@@ -35,7 +40,7 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
   ]) {
     const host = dataset.items.find(h => h.variant_id === id);
     const targets = [...stats, "DR"];
-    const query = {mlCap: ml, race: "Human", targets, slotConstraints: {[slot]: {type: "pin", variant_id: id}}};
+    const query = {mlCap: ml, race, targets, slotConstraints: {[slot]: {type: "pin", variant_id: id}}};
     const store = {getItem() { return this.value; }, setItem(k, v) { this.value = v; }};
     assert(Store.saveCharacter(Store.serializeCharacter(id, {priorities: targets}, {query}), store).ok);
     const loaded = Store.loadCharacter(id, store);
@@ -56,13 +61,13 @@ test("#911 saved block priorities retain individual ranks and eligibility", asyn
     }
     assert.strictEqual(host.ml, ml);
     if (slot === "Armor") {
-      assert.strictEqual((await solve(host, {...query, race: "Warforged"})).status, "infeasible");
+      assert.strictEqual((await solve(host, {...query, race: race === "Human" ? "Warforged" : "Human"})).status, "infeasible");
     }
     if (ml > 1) assert.strictEqual((await solve(host, {...query, mlCap: ml - 1})).status, "infeasible");
   }
 });
 
-test("#911 revision-held armor keeps existing block ranks and race restrictions", async () => {
+test("#911 recertified armor keeps existing block ranks and race restrictions", async () => {
   const {dataset, highs} = await solveEnv();
   for (const [id, ml, race, stats, rank] of [
     ["Kobold Admiral's Uniform", 4, "Human", ["Axeblock", "Spearblock"], 3],

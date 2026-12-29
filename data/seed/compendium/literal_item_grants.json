@@ -23352,6 +23352,612 @@
           "notes": ""
         }
       }
+    },
+    "Kobold Admiral's Uniform": {
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Kobold_Admiral%27s_Uniform",
+      "revision": 745048,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8171966031",
+        "material": "Leather",
+        "binding": "BtCoE",
+        "acquisition": [
+          "Three-Barrel Cove (heroic), Admiral Ancker's Chest (Rare Encounter)"
+        ],
+        "carrier": "partial:category:0:0:3f7402d05b6c5607f7762dbbe1f0cedd8ee0aee889c8168e4e8d391722c17e8f",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            3
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock III",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Piercing weapons. (Damage Reduction: 6/Pierce, Bludgeon)"
+          },
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock III",
+            "raw": 1,
+            "printed_index": 2,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189",
+            "tooltip": "Spearblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Slashing weapons. (Damage Reduction: 6/Slash, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "4",
+        "race": "excludes Warforged",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 4,
+              "slot": "Armor",
+              "type": "Light armor",
+              "quests": [
+                "Three-Barrel Cove (heroic)"
+              ],
+              "revid": 708546
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  3
+                ]
+              ],
+              "revid": 708546
+            },
+            "url_source": "wiki_socket_path:ec12e15204b32c9a2f9418461c0454e2e62c5808a1df1e997e50fa8afb43484d",
+            "carrier": "partial:category:0:0:b84265280bc453aa7a34ff544b87c928e98c3922e61b2de8ac6ecba03baa0f73",
+            "category_first_enhancement": {
+              "item": "Kobold Admiral's Uniform",
+              "path": "/page/Item:Kobold_Admiral%27s_Uniform",
+              "category": "Light armor",
+              "category_revision": "412487",
+              "item_revision": "708546",
+              "ml": "4",
+              "line": "+3 Enhancement Bonus"
+            }
+          },
+          "printed_order": [
+            "+3 Enhancement Bonus",
+            "Axeblock III",
+            "Spearblock III",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "+3 Enhancement Bonus: +3 enhancement bonus to Armor Class.",
+            "Axeblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Piercing weapons. (Damage Reduction: 6/Pierce, Bludgeon)",
+            "Spearblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Slashing weapons. (Damage Reduction: 6/Slash, Bludgeon)",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to character",
+            "Binds on equip",
+            "Leather items",
+            "Axeblock III items",
+            "Spearblock III items",
+            "Blue augment slot items",
+            "Three-Barrel Cove (heroic) loot",
+            "Minimum level 4 armor",
+            "Items",
+            "Light armor",
+            "Update 14 named items"
+          ],
+          "durability": 64,
+          "material_tooltip": "Leather: Leather armor is made of the hide of animals. It provides decent protection without excessively restricting the user's movements.",
+          "hardness": 12,
+          "base_value": "None",
+          "weight": "15 lbs",
+          "tips": "",
+          "upgradeable": "",
+          "armor_bonus": 6,
+          "maximum_dexterity": 6,
+          "armor_check_penalty": "None",
+          "arcane_spell_failure": "10%",
+          "armor_type": "Light Armor",
+          "notes": ""
+        },
+        "proficiency": "Light Armor Proficiency"
+      }
+    },
+    "Fencer's Garb": {
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Fencer%27s_Garb",
+      "revision": 744955,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8171966031",
+        "material": "Leather",
+        "binding": "BtAoA",
+        "acquisition": [
+          "The Abandoned Excavation End reward"
+        ],
+        "carrier": "partial:category:0:0:f63fb77ba36ebedc10d7ac9ca4f2d9638dab1b36b37a319fd89b9bf7462d779f",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            5
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock III",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 3,
+            "physical_dr": 6,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189",
+            "tooltip": "Spearblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Slashing weapons. (Damage Reduction: 6/Slash, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "8",
+        "race": "excludes Warforged",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 8,
+              "slot": "Armor",
+              "type": "Light armor",
+              "quests": [
+                "The Abandoned Excavation"
+              ],
+              "revid": 708552
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  5
+                ]
+              ],
+              "revid": 708552
+            },
+            "url_source": "wiki_socket_path:51b344151507052a34c2e1ec87e75c609f08fb0e1a659081239d255e4684f95c",
+            "carrier": "partial:category:0:0:59479e425a735b8454b7a5f30e2697eba0d5c8fda77b9268b36b4005bbb98e11",
+            "category_first_enhancement": {
+              "item": "Fencer's Garb",
+              "path": "/page/Item:Fencer%27s_Garb",
+              "category": "Light armor",
+              "category_revision": "412487",
+              "item_revision": "708552",
+              "ml": "8",
+              "line": "+5 Enhancement Bonus"
+            }
+          },
+          "printed_order": [
+            "+5 Enhancement Bonus",
+            "Spearblock III",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "+5 Enhancement Bonus: +5 enhancement bonus to Armor Class.",
+            "Spearblock III: Passive: Reduces physical damage taken by 6, except from Bludgeoning or Slashing weapons. (Damage Reduction: 6/Slash, Bludgeon)",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Leather items",
+            "Spearblock III items",
+            "Blue augment slot items",
+            "The Abandoned Excavation reward items",
+            "Minimum level 8 armor",
+            "Items",
+            "Light armor"
+          ],
+          "durability": 112,
+          "material_tooltip": "Leather: Leather armor is made of the hide of animals. It provides decent protection without excessively restricting the user's movements.",
+          "hardness": 16,
+          "base_value": "None",
+          "weight": "15 lbs",
+          "tips": "",
+          "upgradeable": "",
+          "armor_bonus": 9,
+          "maximum_dexterity": 9,
+          "armor_check_penalty": "",
+          "arcane_spell_failure": "10%",
+          "armor_type": "Light Armor",
+          "notes": ""
+        },
+        "proficiency": "Light Armor Proficiency"
+      }
+    },
+    "Axe Bane": {
+      "ml": 1,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Axe_Bane",
+      "revision": 741878,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8172324319",
+        "material": "Leather",
+        "binding": "BtCoA",
+        "acquisition": [
+          "The Cannith Crystal, End reward"
+        ],
+        "carrier": null,
+        "neighbors": [],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock II",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [],
+        "printed_ml": "None",
+        "race": "None",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 1,
+              "slot": "Bracers",
+              "type": "Wrist items",
+              "quests": [
+                "The Cannith Crystal"
+              ],
+              "revid": 628388
+            },
+            "typed": {
+              "affixes": [],
+              "revid": 628388
+            },
+            "url_source": "wiki_receipt_path:c5770384923032b80f0d346c3bea2d1199f77e17fcdf5dce10d7556b7a54c326",
+            "carrier": null
+          },
+          "printed_order": [
+            "Axeblock II"
+          ],
+          "ordered_text": [
+            "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)"
+          ],
+          "categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Leather items",
+            "The Cannith Crystal reward items",
+            "Axeblock II items",
+            "Non-sentient food items",
+            "Wrist items"
+          ],
+          "durability": 20,
+          "material_tooltip": "Leather: Leather armor is made of the hide of animals. It provides decent protection without excessively restricting the user's movements.",
+          "hardness": 6,
+          "base_value": "None",
+          "weight": "0.10 lbs.",
+          "tips": "non-sentient food",
+          "upgradeable": "",
+          "printed_item_type": "Jewelry / Bracers",
+          "printed_slot": "Wrist"
+        }
+      }
+    },
+    "Spear Bane": {
+      "ml": 1,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "url": "/page/Item:Spear_Bane",
+      "revision": 741876,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8172324319",
+        "material": "Leather",
+        "binding": "BtCoA",
+        "acquisition": [
+          "The Cannith Crystal, End reward"
+        ],
+        "carrier": null,
+        "neighbors": [],
+        "fields": [
+          {
+            "name": "Spearblock",
+            "printed": "Spearblock II",
+            "raw": 0,
+            "printed_index": 0,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Piercing",
+            "bypassed_by": [
+              "Slashing",
+              "Bludgeoning"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617789,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156332189",
+            "tooltip": "Spearblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Slashing weapons. (Damage Reduction: 4/Slash, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [],
+        "printed_ml": "None",
+        "race": "None",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 1,
+              "slot": "Bracers",
+              "type": "Wrist items",
+              "quests": [
+                "The Cannith Crystal"
+              ],
+              "revid": 634916
+            },
+            "typed": {
+              "affixes": [],
+              "revid": 634916
+            },
+            "url_source": "wiki_receipt_path:5c429a29993baa8cbc59cce8315488aeae8b480e69c473126ba775a536cafd40",
+            "carrier": null
+          },
+          "printed_order": [
+            "Spearblock II"
+          ],
+          "ordered_text": [
+            "Spearblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Slashing weapons. (Damage Reduction: 4/Slash, Bludgeon)"
+          ],
+          "categories": [
+            "No minimum level items",
+            "Binds to character",
+            "Binds on acquire",
+            "Leather items",
+            "The Cannith Crystal reward items",
+            "Spearblock II items",
+            "Non-sentient food items",
+            "Wrist items"
+          ],
+          "durability": 20,
+          "material_tooltip": "Leather: Leather armor is made of the hide of animals. It provides decent protection without excessively restricting the user's movements.",
+          "hardness": 6,
+          "base_value": "None",
+          "weight": "0.10 lbs.",
+          "tips": "non-sentient food",
+          "upgradeable": "",
+          "printed_item_type": "Jewelry / Bracers",
+          "printed_slot": "Wrist"
+        }
+      }
+    },
+    "Lost Docent of the Mastermind": {
+      "ml": 2,
+      "slot": "Armor",
+      "type": "Docents",
+      "url": "/page/Item:Lost_Docent_of_the_Mastermind",
+      "revision": 745144,
+      "residual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "occurrences": [],
+      "block_ranks": {
+        "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8172855403",
+        "material": "Gem",
+        "binding": "BtAoA",
+        "acquisition": [
+          "The Lost Seekers, End reward"
+        ],
+        "carrier": "partial:category:0:0:7b06cebc0dc243dcd6a33eb80bf921589cfbfee4524779cf8422456e5b97c8f1",
+        "neighbors": [
+          [
+            0,
+            "Enhancement Bonus (Armor)",
+            "Enhancement",
+            2
+          ]
+        ],
+        "fields": [
+          {
+            "name": "Axeblock",
+            "printed": "Axeblock II",
+            "raw": 0,
+            "printed_index": 1,
+            "typed_index": null,
+            "rank": 2,
+            "physical_dr": 4,
+            "against": "Slashing",
+            "bypassed_by": [
+              "Bludgeoning",
+              "Piercing"
+            ],
+            "stated_bonus_type": null,
+            "rule_revision": 617790,
+            "rule_receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8155439611",
+            "tooltip": "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)"
+          }
+        ],
+        "rule": {
+          "revision": 719268,
+          "receipt": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8156792598",
+          "scope": "player passive flat physical weapon damage reduction before PRR",
+          "stacking": "highest applicable non-bypassed passive source only",
+          "exceptions": [
+            "Warforged feat/enhancement Adamantine",
+            "active blocking"
+          ]
+        },
+        "sockets": [
+          "Blue"
+        ],
+        "printed_ml": "2",
+        "race": "requires Warforged",
+        "recertification": {
+          "prior": {
+            "metadata": {
+              "ml": 2,
+              "slot": "Armor",
+              "type": "Docents",
+              "quests": [
+                "The Lost Seekers"
+              ],
+              "revid": 633294
+            },
+            "typed": {
+              "affixes": [
+                [
+                  "Enhancement Bonus (Armor)",
+                  "Enhancement",
+                  2
+                ]
+              ],
+              "revid": 633294
+            },
+            "url_source": "wiki_socket_path:81c293f1b110d33cd79dc8c0eda437183e5e5951493b627bcf076315a3d6a0d9",
+            "carrier": "partial:category:0:0:41a06c6ce15ba4c1ad759f131c9bcd1e3d8775af7391854c720460aea5db80e0",
+            "category_first_enhancement": {
+              "item": "Lost Docent of the Mastermind",
+              "path": "/page/Item:Lost_Docent_of_the_Mastermind",
+              "category": "Docents",
+              "category_revision": "412496",
+              "item_revision": "633294",
+              "ml": "2",
+              "line": "+2 Enhancement Bonus"
+            }
+          },
+          "printed_order": [
+            "+2 Enhancement Bonus",
+            "Axeblock II",
+            "Blue Augment Slot"
+          ],
+          "ordered_text": [
+            "+2 Enhancement Bonus: +2 enhancement bonus to Armor Class.",
+            "Axeblock II: Passive: Reduces physical damage taken by 4, except from Bludgeoning or Piercing weapons. (Damage Reduction: 4/Pierce, Bludgeon)",
+            "Blue and/or Colorless"
+          ],
+          "categories": [
+            "Binds to account",
+            "Binds on acquire",
+            "Gem items",
+            "Axeblock II items",
+            "Blue augment slot items",
+            "The Lost Seekers reward items",
+            "Minimum level 2 docents",
+            "Items",
+            "Docents"
+          ],
+          "durability": 70,
+          "material_tooltip": "Gem: Items made of gem are generally extremely durable and have a very high hardness. Most commonly used to make trinkets and docents.",
+          "hardness": 12,
+          "base_value": "None",
+          "weight": "None",
+          "tips": "",
+          "upgradeable": "",
+          "armor_bonus": {
+            "Adamantine Body": 8,
+            "Mithral Body": 4
+          },
+          "maximum_dexterity": "",
+          "armor_check_penalty": "",
+          "arcane_spell_failure": "",
+          "armor_type": "Docent"
+        },
+        "proficiency": "None"
+      }
     }
   }
 }
