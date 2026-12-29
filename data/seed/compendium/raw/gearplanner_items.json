@@ -37319,32 +37319,20 @@
         "affix_carrier_source": "numeric:47cc7d219257b9e9e93a3fbb9c24b421c417182391259eee43c8046afcc33720"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cloak of Night (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "d51aba5136172fc5f4754ebbfd895fea8fef398e01b5f83577a56b4b3ae1f072"
+        "armor_effect_source": "54872e443339a80fdbbaae928bb49ea34b10dcf8d450ddc832076f7430760d1f"
     },
     {
-        "affixes": [
-            {
-                "name": "DR",
-                "type": "Good",
-                "value": "15"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Cloak of Night (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "armor_effect_source": "379334cd159d1e49905f63b9ea152802514b7213509364faa7bf44ef80c17aa8"
+        "armor_effect_source": "05cd372f1884ed53e3c7b41c494e6515d140c7f9791c2efd0a9c7d919c39faba"
     },
     {
         "affixes": [],

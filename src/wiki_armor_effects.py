@@ -1648,19 +1648,31 @@ def restore(item, row, metadata):
             raise ValueError(f"{name}: changed absorption receipt or owner")
         # Preserve the intermediate label expected by correct_reflecting_absorption.
         return [dict(name="Absorb Petrification clicky", type="Bool", value=1)]
-    cloak = {"Legendary Cloak of Night (level 32)": (32, 14),
-             "Legendary Cloak of Night (level 36)": (36, 15)}.get(row["name"])
+    # #911 comment 8200369368. The six current lines corroborate the earlier
+    # Dodge owner. Only the final line supplies a new grant. Pin the complete
+    # receipt (including both exact hovers), empty residual and carrier.
+    cloak = {
+        "Legendary Cloak of Night (level 32)": (
+            32, 14, 745757, "54872e443339a80fdbbaae928bb49ea34b10dcf8d450ddc832076f7430760d1f"),
+        "Legendary Cloak of Night (level 36)": (
+            36, 15, 745758, "05cd372f1884ed53e3c7b41c494e6515d140c7f9791c2efd0a9c7d919c39faba"),
+    }.get(row["name"])
     if cloak:
-        ml, percent = cloak
+        ml, percent, dr_revision, digest = cloak
         title = row["name"].replace(" ", "_")
-        if (row.get("prefix") != [] or (row["url"], row["ml"], row["slot"], row["type"]) !=
+        typed = _records(SHARD, SHARD.stat().st_mtime_ns).get(row["name"])
+        if (item["armor_effect_source"] != digest or tail
+                or row.get("prefix") != [] or (row["url"], row["ml"], row["slot"], row["type"]) !=
                 ("/page/Item:" + title, ml, "Cloak", "Back items")
                 or row.get("source_revision_url") != f"https://ddowiki.com/index.php?title=Item:{title}&oldid={effect_revision}"
-                or row.get("positions") != [[4, 0]]
                 or row.get("grant") != dict(stat="Dodge", bonus_type="Enhancement", percent=percent)
-                or tail != [dict(name="DR", type="Good", value="15")]):
-            raise ValueError("Legendary Cloak of Night: changed Dodge receipt or residual")
-        return [dict(name="Dodge", type="Enhancement", value=str(percent)), *tail]
+                or typed != dict(revid=identity_revision, affixes=[["Dodge", "Enhancement", percent]])
+                or row["dr_receipt"]["revision"] != dr_revision
+                or row["positions"] != [[4, 0], [5, 1]]):
+            raise ValueError("Legendary Cloak of Night: changed Dodge or DR receipt or owner")
+        (stat, bypass, amount), = printed_grants(row["dr_receipt"]["labels"][5])
+        return [dict(name="Dodge", type="Enhancement", value=str(percent)),
+                dict(name=stat, type=bypass, value=amount)]
     if row["name"] == "Incandescent Band":
         if (row.get("prefix") != [] or row.get("positions") != [] or (row["url"], row["ml"], row["slot"], row["type"]) !=
                 ("/page/Item:Incandescent_Band", 15, "Necklace", "Neck items")
