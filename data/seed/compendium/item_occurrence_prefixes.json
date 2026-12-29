@@ -1211,21 +1211,30 @@
       ],
       "positions": [
         [
-          1,
           0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
           1
         ],
         [
           2,
-          1,
+          2,
           2
         ],
         [
           3,
-          2,
+          3,
           3
         ]
-      ]
+      ],
+      "fixed_health_tooltip": {
+        "position": 0,
+        "text": "Insightful False Life: Passive +10 Insight bonus to Hit Points."
+      }
     },
     "Legendary Mad Brew Bottle": {
       "name": "Legendary Mad Brew Bottle",
