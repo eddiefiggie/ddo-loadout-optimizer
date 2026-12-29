@@ -22,7 +22,7 @@ import os
 import re
 
 from src.variants import expand_dataset
-from src import locus_manslayer
+from src import locus_manslayer, nonfunctional_markers
 from src import wizardry_ranks
 from src import fixed_power
 from src import null_sickle
@@ -252,6 +252,7 @@ def load_affix_vocabulary(path=None) -> tuple:
     # noise out of the picker's free-typed `known` set.
     # Keep the new Palisade source label out of the emitted registry for catalog parity.
     registry = [n for n in registry if not is_noise_affix_name(n)
+                and n not in nonfunctional_markers.DISABLED_NAMES
                 and n not in (hunting_horn.MARKER, skybreaker.MARKER, "Curse Absorption")]
     alias_map, _distinct = vocabulary_mod.load_affix_aliases()
     return registry, alias_map
@@ -1812,6 +1813,7 @@ def build() -> dict:
     skybreaker.separate_marker(variants, harvest_meta_mod.load()["records"])
     avithoul_bluff.restore(variants, harvest_meta_mod.load()["records"])
     locus_manslayer.separate_marker(variants, harvest_meta_mod.load()["records"])
+    nonfunctional_markers.separate_markers(variants, harvest_meta_mod.load()["records"])
     wizardry_ranks.correct_fixed_ranks(variants, harvest_meta_mod.load()["records"])
     fixed_power.correct_power(variants, harvest_meta_mod.load()["records"])
     null_sickle.bind_hands(variants, harvest_meta_mod.load()["records"])
