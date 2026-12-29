@@ -3093,7 +3093,7 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
             + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
             + restored_absorption + restored_acd) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
-    assert count == 1270  # Includes Marilith Chain’s compound bypass occurrence
+    assert count == 1272  # Two more DR grants from the Legendary Cloaks of Night
     for name, spell, ml, revision in (
         ("Epic Sapphire Studded Buckles", "Shield", 21, 630371),
         ("Epic Shimmering Pendant", "Suggestion", 20, 630413),
@@ -12177,13 +12177,40 @@ def test_direct_shield_absorption_and_legendary_cloak_and_bead_receipts():
         name = f"Legendary Cloak of Night (level {level})"
         row = records[name]
         assert item["name"] == name and row["revision"] == revision
-        assert item["affixes"] == [dict(name="DR", type="Good", value="15")]
+        assert item["affixes"] == []
+        dr = dict(name="DR", type="Good", value="15")
         assert effects.restore(item, row, meta[name]) == [
-            dict(name="Dodge", type="Enhancement", value=str(amount)), *item["affixes"]]
-        rejects(item, row, positions=[[3, 0]])
+            dict(name="Dodge", type="Enhancement", value=str(amount)), dr]
+        receipt = row["dr_receipt"]
+        current = 745757 if level == 32 else 745758
+        assert receipt["revision"] == current
+        assert receipt["source_revision_url"] == f"https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_{level})&oldid={current}"
+        assert receipt["labels"] == ["Invisibility Guard", "Enhanced Ghostly", "Deathblock",
+                                     "Nightmare Guard", f"Dodge +{amount}%", "DR 15/Good"]
+        assert receipt["tooltip"] == "Damage Reduction 15/Good: Reduces  physical damage by 15, except from Good attacks."
+        assert receipt["dodge_tooltip"] == f" Dodge +{amount}%: +{amount}% Enhancement bonus to Dodge."
+        assert row["positions"] == [[4, 0], [5, 1]]
+        # Replay the previous signed Dodge receipt with its original residual.
+        previous = dict(row, positions=[[4, 0]])
+        del previous["dr_receipt"]
+        assert effects.signature(previous, [dr], None) == (
+            "d51aba5136172fc5f4754ebbfd895fea8fef398e01b5f83577a56b4b3ae1f072" if level == 32 else
+            "379334cd159d1e49905f63b9ea152802514b7213509364faa7bf44ef80c17aa8")
+        rejects(item, row, positions=[[4, 0], [3, 1]])
+        rejects(item, row, positions=[[4, 0], [5, 0]])
+        rejects(item, row, identity_revision=revision)
+        rejects(item, row, revision=current)
         rejects(item, row, grant=dict(row["grant"], percent=amount + 1))
         rejects(item, row, grant=dict(row["grant"], bonus_type="Insight"))
-        rejects(dict(item, affixes=[]), row)
+        rejects(dict(item, affixes=[dr]), row)
+        rejects(item, row, dr_receipt=records[raw[3853 if index == 3852 else 3852]["name"]]["dr_receipt"])
+        for key, value in (("revision", revision), ("source_revision_url", row["source_revision_url"]),
+                           ("labels", list(reversed(receipt["labels"]))),
+                           ("labels", receipt["labels"][:-1] + ["DR 15/Evil"]),
+                           ("tooltip", receipt["tooltip"].replace("  ", " ")),
+                           ("tooltip", receipt["tooltip"].replace("Good", "Lawful")),
+                           ("dodge_tooltip", receipt["dodge_tooltip"].strip())):
+            rejects(item, row, dr_receipt=dict(receipt, **{key: value}))
 
     item, row = raw[3296], records["Incandescent Band"]
     assert item["name"] == "Incandescent Band" and row["revision"] == 729286

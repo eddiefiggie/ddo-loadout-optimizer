@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12292026.8 verifies DR 15/Good on both Legendary Cloaks of Night against the DDO Wiki pages for [level 32](https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_32)&oldid=745757) and [level 36](https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_36)&oldid=745758). Scores and item choices are unchanged.
+
 Build 12292026.7 removes invalid “None”, blank and “TBD” priorities from active rankings. The optimizer explains unresolved placeholders on affected items and preserves pins, owned gear and saved results. Found during the catalog audit (#1467).
 
 Build 12292026.6 verifies Lesser Arcane Casting Dexterity on [Fanged Gloves](https://ddowiki.com/index.php?title=Item:Fanged_Gloves&oldid=630728) and the Good or Lawful bypass on [Marilith Chain](https://ddowiki.com/index.php?title=Item:Marilith_Chain&oldid=708314) against DDO Wiki. Both retain their existing scores and stacking behavior.
@@ -350,7 +352,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12292026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12292026.8 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

@@ -22238,6 +22238,10 @@
         [
           4,
           0
+        ],
+        [
+          5,
+          1
         ]
       ],
       "grant": {
@@ -22245,7 +22249,22 @@
         "bonus_type": "Enhancement",
         "percent": 14
       },
-      "prefix": []
+      "prefix": [],
+      "dr_receipt": {
+        "revision": 745757,
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_32)&oldid=745757",
+        "labels": [
+          "Invisibility Guard",
+          "Enhanced Ghostly",
+          "Deathblock",
+          "Nightmare Guard",
+          "Dodge +14%",
+          "DR 15/Good"
+        ],
+        "dodge_tooltip": " Dodge +14%: +14% Enhancement bonus to Dodge.",
+        "tooltip": "Damage Reduction 15/Good: Reduces  physical damage by 15, except from Good attacks.",
+        "category": "DR 15/Good items"
+      }
     },
     "Legendary Cloak of Night (level 36)": {
       "name": "Legendary Cloak of Night (level 36)",
@@ -22260,6 +22279,10 @@
         [
           4,
           0
+        ],
+        [
+          5,
+          1
         ]
       ],
       "grant": {
@@ -22267,7 +22290,22 @@
         "bonus_type": "Enhancement",
         "percent": 15
       },
-      "prefix": []
+      "prefix": [],
+      "dr_receipt": {
+        "revision": 745758,
+        "source_revision_url": "https://ddowiki.com/index.php?title=Item:Legendary_Cloak_of_Night_(level_36)&oldid=745758",
+        "labels": [
+          "Invisibility Guard",
+          "Enhanced Ghostly",
+          "Deathblock",
+          "Nightmare Guard",
+          "Dodge +15%",
+          "DR 15/Good"
+        ],
+        "dodge_tooltip": " Dodge +15%: +15% Enhancement bonus to Dodge.",
+        "tooltip": "Damage Reduction 15/Good: Reduces  physical damage by 15, except from Good attacks.",
+        "category": "DR 15/Good items"
+      }
     },
     "Incandescent Band": {
       "name": "Incandescent Band",
