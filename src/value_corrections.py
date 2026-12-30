@@ -189,3 +189,44 @@ def restore_quiver_sneak_damage(records, item_meta):
         raise ValueError(f"{name}: recheck the printed qualifying bonus and existing grants")
     affixes.insert(4, {"name": "Sneak Attack Damage", "type": "Insight", "value": "6",
                        "via": "Insightful Sneak Attack Bonus +4"})
+
+
+# #1375. Direct fixed percentage tooltips, distinct from charges and clickies.
+# https://ddowiki.com/index.php?title=Negative_Energy_Absorption&oldid=591676
+# Item revision, ML, planner slot, category, zero-based planner position, percent.
+# The existing Enhancement bucket is a compatibility check, not a source claim.
+_FIXED_NEGATIVE_PERCENT = {
+    # #1375 comments 7861667178 and 7862420833
+    "Fleshshaper's Brigandine": (708282, 14, "Armor", "Medium armor", 2, "20"),
+    "Fleshshaper's Docent": (630955, 14, "Armor", "Docents", 1, "20"),
+    "Carved Bone Shield": (628888, 12, "Off Hand", "Large shields", 3, "20"),
+    # #1375 comments 7875867795 and 7876279040
+    "First Light (level 10)": (672550, 10, "Weapon", "Light Hammers", 1, "20"),
+    "Ir'Kesslan's Most Prescient Lens": (636033, 29, "Goggles", "Eye items", 4, "37"),
+    "Belt of Thoughtful Rememberance": (628525, 13, "Belt", "Waist items", 2, "20"),
+}
+
+
+def correct_fixed_negative_units(records, item_meta):
+    """Correct the display unit after signed roster and neighbor reconstruction."""
+    stat = "Negative Energy Absorption"
+    pending = {}
+    for host in records:
+        name = host["name"]
+        if name not in _FIXED_NEGATIVE_PERCENT:
+            continue
+        revision, ml, slot, category, pos, amount = _FIXED_NEGATIVE_PERCENT[name]
+        path = "/page/Item:" + name.replace(" ", "_").replace("'", "%27")
+        if (name in pending or item_meta.get(name, {}).get("revid") != revision
+                or (host["url"], host["ml"], host["slot"], host["type"]) != (path, ml, slot, category)):
+            raise ValueError(f"{name}: recheck fixed absorption identity or revision")
+        affixes = host["affixes"]
+        if ([i for i, a in enumerate(affixes) if a["name"] == stat] != [pos]
+                or affixes[pos] != dict(name=stat, type="Enhancement", value=amount)):
+            raise ValueError(f"{name}: recheck fixed absorption position, value or bucket")
+        pending[name] = affixes[pos]
+    missing = _FIXED_NEGATIVE_PERCENT.keys() - pending.keys()
+    if missing:
+        raise ValueError(f"Missing fixed absorption hosts: {sorted(missing)}")
+    for affix in pending.values():
+        affix["value"] += "%"

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12292026.11 corrects Negative Energy Absorption to 20% on Fleshshaper’s Brigandine and Docent, Carved Bone Shield, First Light (level 10) and Belt of Thoughtful Rememberance, and to 37% on Ir’Kesslan’s Most Prescient Lens. Priority scores stay the same. Found during the catalog audit (#1375).
+
 Build 12292026.10 fixes [Death’s Touch](https://ddowiki.com/index.php?title=Item:Death%27s_Touch&oldid=742294). Its Void Lore IV now counts the 14% Equipment bonus to spell critical chance for both Negative Energy and Poison. Found during the catalog audit (#1471).
 
 Build 12292026.9 verifies the arcane spell failure reductions on [Mythic Arcane Armor](https://ddowiki.com/index.php?title=Item:Mythic_Arcane_Armor&oldid=745188) (15%) and [Seeker Tap of Spellsight](https://ddowiki.com/index.php?title=Item:Seeker_Tap_of_Spellsight&oldid=744178) (10%). The optimizer still uses the higher reduction when both are equipped.
@@ -356,7 +358,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12292026.10 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12292026.11 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

@@ -541,3 +541,68 @@ def test_quiver_sneak_damage_requires_exact_host_revision_and_existing_attack():
     for population, metadata in (([other], meta), ([host, host], meta), ([host], {name: {"revid": 717901}})):
         with check.assertRaises(ValueError):
             restore(population, metadata)
+
+
+def test_fixed_negative_absorption_units_and_stale_guards():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import harvest_meta
+
+    # Independent reviewed positions in the public export. Undo the six units
+    # in a private copy to exercise the planner correction in both directions.
+    expected = {
+        "Belt of Thoughtful Rememberance": (2, "20"),
+        "Carved Bone Shield": (3, "20"),
+        "First Light (level 10)": (1, "20"),
+        "Fleshshaper's Brigandine": (2, "20"),
+        "Fleshshaper's Docent": (1, "20"),
+        "Ir'Kesslan's Most Prescient Lens": (4, "37"),
+    }
+    with open(DATASET, encoding="utf-8") as stream:
+        items = json.load(stream)["items"]
+    meta = harvest_meta.load()["records"]
+    records = []
+    for name, (pos, amount) in expected.items():
+        host, = [v for v in items if v["variant_id"] == name]
+        affixes = [{k: a[k] for k in ("name", "type", "value")} for a in host["affixes"]]
+        assert affixes[pos] == dict(name="Negative Energy Absorption", type="Enhancement", value=amount + "%")
+        records.append(dict(name=name, url=host["wiki_url"].removeprefix("https://ddowiki.com"),
+                            ml=host["ml"], slot=host["slot"], type=host["type"], affixes=affixes))
+    correct = value_corrections.correct_fixed_negative_units
+    original = deepcopy(records)
+    for host in original:
+        pos, amount = expected[host["name"]]
+        host["affixes"][pos]["value"] = amount
+    restored = deepcopy(original)
+    correct(restored, meta)
+    assert restored == records
+
+    def reject(rows, metadata=meta):
+        before = deepcopy(rows)
+        with TestCase().assertRaises(ValueError):
+            correct(rows, metadata)
+        assert rows == before
+
+    reject(records)
+    reject(original[:-1])
+    reject(original + [original[0]])
+    for i, host in enumerate(original):
+        name = host["name"]
+        pos, _ = expected[name]
+        reject(original, {**meta, name: dict(meta[name], revid=0)})
+        for key in ("name", "url", "ml", "slot", "type"):
+            bad = deepcopy(original)
+            bad[i][key] = "Other"
+            reject(bad)
+        bad = deepcopy(original)
+        affixes = bad[i]["affixes"]
+        affixes.insert(0, affixes.pop(pos))
+        reject(bad)
+        bad = deepcopy(original)
+        bad[i]["affixes"].append(bad[i]["affixes"][pos])
+        reject(bad)
+        for change in (dict(value="21"), dict(type="Insight"), dict(name="Negative Resistance"),
+                       dict(name="Negative Energy Absorption clicky"), dict(via="Other")):
+            bad = deepcopy(original)
+            bad[i]["affixes"][pos].update(change)
+            reject(bad)
