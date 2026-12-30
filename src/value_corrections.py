@@ -230,3 +230,55 @@ def correct_fixed_negative_units(records, item_meta):
         raise ValueError(f"Missing fixed absorption hosts: {sorted(missing)}")
     for affix in pending.values():
         affix["value"] += "%"
+
+
+# #1474. Retained item revision, weapon enhancement, absorption %, resistance,
+# Blazing and Coruscating ranks. Newer #911 observations (8187782586,
+# 8188578928, 8189409486) corroborate the unit only. Do not replace the
+# original owners or infer absorption's bonus type from Negative Resistance.
+_FIRST_LIGHT_UNITS = {
+    5: (672555, 2, 16, 14, 5, 2),
+    15: (672551, 5, 24, 29, 9, 4),
+    20: (672552, 6, 27, 36, 10, 4),
+    25: (672553, 7, 31, 44, 12, 5),
+    30: (672554, 14, 35, 51, 14, 6),
+}
+
+
+def correct_first_light_units(records, item_meta, prefixes):
+    """Restore the signed printed unit only after the original flat grant is checked."""
+    levels = {f"First Light (level {ml})": ml for ml in _FIRST_LIGHT_UNITS}
+    pending = {}
+    for host in records:
+        name = host["name"]
+        if name not in levels:
+            continue
+        ml = levels[name]
+        revision, enhancement, amount, resistance, blazing, coruscating = _FIRST_LIGHT_UNITS[ml]
+        path = f"/page/Item:First_Light_(level_{ml})"
+        row = prefixes.get(name, {})
+        identity = (name, path, ml, "Weapon", "Light Hammers")
+        keys = ("name", "url", "ml", "slot", "type")
+        if (name in pending or tuple(host.get(k) for k in keys) != identity
+                or tuple(row.get(k) for k in keys) != identity
+                or item_meta.get(name, {}).get("revid") != revision
+                or row.get("item_revision") != revision or row.get("category_revision") != 670922
+                or host["quests"] != ["Anniversary Party"]
+                or host["crafting"] != ["Purple Augment Slot"] or host["augment_slots"] != ["Purple"]):
+            raise ValueError(f"{name}: recheck First Light host, revision, event or socket")
+        if row.get("lines") != [
+            f"+{enhancement} Enhancement Bonus", f"Negative Energy Absorption +{amount}%",
+            f"Negative Resistance +{resistance}", f"Blazing {blazing}", f"Coruscating {coruscating}",
+        ] or host["affixes"] != [
+            dict(name="Enhancement Bonus (Weapon)", type="Enhancement", value=f"+{enhancement}"),
+            dict(name="Negative Energy Absorption", type="Enhancement", value=str(amount)),
+            dict(name="Negative Resistance", type="Enhancement", value=str(resistance)),
+            dict(name="Blazing", type="Bool", value=1),
+            dict(name="Coruscating", type="Bool", value=1),
+        ]:
+            raise ValueError(f"{name}: recheck First Light printed labels and ordered grants")
+        pending[name] = host["affixes"][1]
+    if missing := levels.keys() - pending.keys():
+        raise ValueError(f"Missing First Light hosts: {sorted(missing)}")
+    for grant in pending.values():
+        grant["value"] += "%"

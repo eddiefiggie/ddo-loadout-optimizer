@@ -11,7 +11,12 @@ const stat = "Negative Energy Absorption";
 const cases = [
   ["Belt of Thoughtful Rememberance", 13, "Human", 20],
   ["Carved Bone Shield", 12, "Human", 20],
-  ["First Light (level 10)", 10, "Human", 20],
+  ["First Light (level 10)", 10, "Human", 20, 21],
+  ["First Light (level 5)", 5, "Human", 16, 14],
+  ["First Light (level 15)", 15, "Human", 24, 29],
+  ["First Light (level 20)", 20, "Human", 27, 36],
+  ["First Light (level 25)", 25, "Human", 31, 44],
+  ["First Light (level 30)", 30, "Human", 35, 51],
   ["Fleshshaper's Brigandine", 14, "Human", 20],
   ["Fleshshaper's Docent", 14, "Warforged", 20],
   ["Ir'Kesslan's Most Prescient Lens", 29, "Human", 37],
@@ -20,8 +25,8 @@ const cases = [
 (async () => {
   const {dataset, highs, vocab} = await solveEnv();
   const get = id => dataset.items.find(v => v.variant_id === id);
-  for (const [id, ml, race, amount] of cases) {
-    await atest("#1375 percent unit and unchanged numeric priority on " + id, async () => {
+  for (const [id, ml, race, amount, resistance = 0] of cases) {
+    await atest((resistance && ml !== 10 ? "#1474" : "#1375") + " percent unit and unchanged numeric priority on " + id, async () => {
       const host = get(id);
       const slot = host.slot === "Weapon" ? "Main Hand" : host.slot;
       const query = {mlCap: ml, race, targets: [stat, "Negative Resistance"],
@@ -38,16 +43,14 @@ const cases = [
         assert.equal(result.status, "optimal");
         assert.equal(result.chosen[0].variant.variant_id, id);
         assert.equal(result.effective[stat], remove ? 0 : amount);
-        assert.equal(result.effective["Negative Resistance"], ml === 10 ? 21 : 0);
+        assert.equal(result.effective["Negative Resistance"], resistance);
         if (!remove) assert.equal(result.breakdown[stat].length, 1);
       }
     });
   }
   await atest("#1375 saved priority, unreviewed ranks and charge markers stay distinct", async () => {
     assert.deepEqual(migratePriorities([stat], vocab), {priorities: [stat], retired: [], substitutions: []});
-    for (const id of ["Mummy Wrappings", ...[5, 15, 20, 25, 30].map(ml => "First Light (level " + ml + ")")]) {
-      assert.equal(get(id).affixes.find(a => a.name === stat).unit, "flat");
-    }
+    assert.equal(get("Mummy Wrappings").affixes.find(a => a.name === stat).unit, "flat");
     for (const id of ["Death's Locket (level 23)", "Black Pearl Ring"]) {
       const affixes = get(id).affixes;
       assert.ok(!affixes.some(a => a.name === stat));

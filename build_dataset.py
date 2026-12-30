@@ -945,6 +945,9 @@ def build() -> dict:
     value_corrections_mod.correct_legendary_madness(planner_records)
     value_corrections_mod.correct_legendary_null_blade(planner_records)
     value_corrections_mod.correct_fixed_negative_units(planner_records, harvest_meta_mod.load()["records"])
+    with open(os.path.join(COMPENDIUM_DIR, "passive_item_prefix_rows.json"), encoding="utf-8") as fh:
+        value_corrections_mod.correct_first_light_units(
+            planner_records, harvest_meta_mod.load()["records"], json.load(fh)["records"])
     value_corrections_mod.restore_quiver_sneak_damage(planner_records, harvest_meta_mod.load()["records"])
     rahl_bluff.restore(planner_records, wiki_armor_effects.armor_effect_hosts().get(rahl_bluff.NAME))
     wiki_armor_effects.correct_reflecting_absorption(planner_records, harvest_meta_mod.load()["records"])
