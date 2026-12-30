@@ -944,6 +944,7 @@ def build() -> dict:
     _value_coverage = value_corrections_mod.apply(planner_records, _value_corrections)
     value_corrections_mod.correct_legendary_madness(planner_records)
     value_corrections_mod.correct_legendary_null_blade(planner_records)
+    value_corrections_mod.correct_fixed_negative_units(planner_records, harvest_meta_mod.load()["records"])
     value_corrections_mod.restore_quiver_sneak_damage(planner_records, harvest_meta_mod.load()["records"])
     rahl_bluff.restore(planner_records, wiki_armor_effects.armor_effect_hosts().get(rahl_bluff.NAME))
     wiki_armor_effects.correct_reflecting_absorption(planner_records, harvest_meta_mod.load()["records"])
