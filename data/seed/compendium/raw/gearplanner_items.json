@@ -12305,13 +12305,7 @@
         "literal_wiki_source": "350abc90f7df10a0c968a6850d44048ddfa8fe0cd7d36aa0ec8bfc27b87b9836"
     },
     {
-        "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Death's Touch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",

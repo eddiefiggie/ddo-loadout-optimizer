@@ -61,6 +61,25 @@ const { resolveBundle } = require("../web/wizard");
         .map(a => [a.type, a.value, a.eligible, a.via]), [["Equipment", amount, true, "Void Lore"]]);
     });
   }
+  await atest("#1471 Death's Touch grants both channels once on the unupgraded ML18 sickle", async () => {
+    const [host, mask, stronger, insight] = ["Death's Touch", "Skull Fetish Mask", "Legendary Sewersight",
+      "Drow Priestess' Mantle"].map(name => dataset.items.find(v => v.variant_id === name));
+    const targets = ["Void Lore", "Poison Lore"];
+    assert.deepStrictEqual(await pinned([host], [...targets, "Healing Lore", "Fire Lore"]),
+      {"Void Lore": 14, "Poison Lore": 14, "Healing Lore": 0, "Fire Lore": 0});
+    for (const [items, value] of [[[host, mask], 14], [[host, stronger], 23], [[host, insight], 22]]) {
+      assert.deepStrictEqual(await pinned(items, targets), {"Void Lore": value, "Poison Lore": value});
+    }
+    const {pinConflict} = require("../web/model");
+    assert.ok(pinConflict(host, {race: "Human", mlCap: 17}));
+    assert.strictEqual(pinConflict(host, {race: "Human", mlCap: 18}), null);
+    assert.strictEqual(host.location_quest, "The Mindsunder");
+    assert.strictEqual(host.upgraded_from, null);
+    assert.deepStrictEqual(host.affixes.filter(a => a.name === "Poison Lore")
+      .map(a => [a.type, a.value, a.eligible, a.via]), [["Equipment", 14, true, "Void Lore"]]);
+    assert.ok(host.affixes.some(a => a.name === "Suppressed Power"));
+    assert.ok(!host.affixes.some(a => ["Unholy Burst", "Necromancy Focus"].includes(a.name)));
+  });
   await atest("#1435 highest Equipment once plus separate Insight on both channels", async () => {
     const hosts = ["Pale Rod", "Skull Fetish Mask", "Drow Priestess' Mantle"]
       .map(name => dataset.items.find(v => v.variant_id === name));

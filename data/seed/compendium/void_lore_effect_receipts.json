@@ -1,0 +1,36 @@
+{
+  "records": {
+    "Death's Touch": {
+      "name": "Death's Touch",
+      "source_revision_url": "https://ddowiki.com/index.php?title=Item:Death%27s_Touch&oldid=742294",
+      "revision": 742294,
+      "retained_revision": 690585,
+      "printed_index": 5,
+      "typed_index": 3,
+      "ordered_labels": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Negative Energy Spike",
+        "Lesser Vampirism",
+        "Nullification +84",
+        "Void Lore IV",
+        "Taint of Evil",
+        "Suppressed Power",
+        "Mythic Weapon Boost +2/+4",
+        "possible Reaper bonuses"
+      ],
+      "upgrade_only": [
+        "Unholy Burst",
+        "Necromancy Focus II",
+        "BtCoA"
+      ],
+      "tooltip": "Void Lore IV: Passive: Your Negative Energy and Poison spells gain a 14% Equipment bonus to their chance to critical hit.",
+      "category": "/page/Category:Void_Lore_IV_items",
+      "rule": "https://ddowiki.com/index.php?title=Spell_Lore&oldid=682774",
+      "receipts": [
+        8142390759,
+        8204316275
+      ]
+    }
+  }
+}

@@ -6501,6 +6501,11 @@ def test_literal_wiki_grants_preserve_explicit_labels_types_values_and_order():
         if name in {f"Nether Grasps (level {level})" for level in (17, 18, 23, 24, 25)}:
             assert tail == []
             tail = [dict(name="Arcane Casting Dexterity", type="Untyped", value="5" if proof["ml"] < 24 else "10")]
+        if name == "Death's Touch":
+            # #1471 restores the printed rank before the original Spike owner.
+            assert tail == [] and indices == {0}
+            tail = [dict(name="Negative Lore", type="Equipment", value="4")]
+            assert source.digest(tail) == proof["residual"]
         assert [a for i, a in enumerate(restored["affixes"]) if i not in indices] == tail
         for o in classic.get(name, []):
             grant = restored["affixes"][o["raw"]]
