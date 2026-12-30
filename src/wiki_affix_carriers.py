@@ -4117,13 +4117,43 @@ def armor_effect_affixes(item):
     return row["revision"], restored
 
 
-def _roman_void_tail(item, receipt):
+# #911 receipts 8142390759 and 8204316275. Restore the historical rank
+# before its signed literal neighbor, never a second time at the carrier.
+_LITERAL_VOID = {
+    "Death's Touch": (742294, "d6ed9df356178079305b000b032aac82ac5be1a0c4bf22cefeefb363bc394e20"),
+}
+
+
+def restore_literal_void(item, literal):
+    name = item["name"]
+    if name not in _LITERAL_VOID:
+        return item
+    def record(filename):
+        path = SHARD.with_name(filename)
+        return _records(path, path.stat().st_mtime_ns).get(name)
+    return dict(item, affixes=_roman_void_tail(
+        item, record(SHARD.name), literal, record("void_lore_effect_receipts.json"),
+        record("passive_item_prefix_rows.json")))
+
+
+def _roman_void_tail(item, receipt, literal=None, proof=None, prefix=None):
     """Recover the signed historical rank before the ordinary typed overlay supplies the percentage."""
     name = item["name"]
     identity, revision, position, numeral, percent = ROMAN_VOID_LORE[name]
     path = SHARD.with_name("roman_element_lore.json")
     members = _lore_members(path, path.stat().st_mtime_ns).get(name)
-    rank = {"VI": "6", "III": "3"}[numeral]
+    if name in _LITERAL_VOID:
+        from src.wiki_literal_grants import digest
+        current, seal = _LITERAL_VOID[name]
+        if (digest([proof, literal, receipt, prefix, item.get("affix_carrier_source")]) != seal
+                or item.get("literal_wiki_source") != digest(literal)
+                or proof["revision"] != current or proof["retained_revision"] != revision
+                or proof["printed_index"] != position
+                or proof["ordered_labels"][:len(prefix["lines"])] != prefix["lines"]
+                or prefix["lines"][position] != f"Void Lore {numeral}"):
+            raise ValueError(f"{name}: changed Void Lore effect or neighboring ownership")
+        position = proof["typed_index"]
+    rank = {"VI": "6", "III": "3", "IV": "4"}[numeral]
     expected = {"stat": "Void Lore", "numeral": numeral, "from": rank, "to": str(percent),
                 "category": f"Category:Void Lore {numeral} items"}
     grants = receipt.get("affixes", [])
@@ -4245,7 +4275,7 @@ def carrier_affixes(item):
     if name in charged_absorption.CARRIER_FILES:
         path = SHARD.with_name(charged_absorption.CARRIER_FILES[name])
         item = charged_absorption.restore_carrier(item, _records(path, path.stat().st_mtime_ns)[name], receipt)
-    if name in ROMAN_VOID_LORE:
+    if name in ROMAN_VOID_LORE and name not in _LITERAL_VOID:
         item = dict(item, affixes=_roman_void_tail(item, receipt))
     if "armor_effect_source" in item:
         revision, restored = armor_effect_affixes(item)

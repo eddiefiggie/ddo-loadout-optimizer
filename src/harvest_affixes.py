@@ -398,9 +398,13 @@ def _fixed_destruction():
 
 # #1435, #911 receipts 8119176776 and 8119677434. The item tooltips and
 # Spell Lore r682774 grant passive Equipment critical chance to Negative
-# Energy and Poison spells. Printed, typed and exported positions coincide.
+# Energy and Poison spells. Use the printed/exported ordinal here.
 # Identity, item revision, zero-based ordinal, printed numeral, percentage.
 ROMAN_VOID_LORE = {
+    # #1471: retained structural revision. The independent effect receipt
+    # binds r742294 before the literal Negative Energy Spike is restored.
+    "Death's Touch": (("/page/Item:Death%27s_Touch", 18, "Sickles", "Death's Touch", "Weapon"),
+                      690585, 5, "IV", 14),
     "Pale Rod": (("/page/Item:Pale_Rod", 20, "Clubs", "Pale Rod", "Weapon"), 633869, 3, "VI", 16),
     "Skull Fetish Mask": (("/page/Item:Skull_Fetish_Mask", 9, "Head items", "Skull Fetish Mask", "Helm"),
                           718598, 1, "III", 13),

@@ -549,7 +549,10 @@ def test_374_every_canonical_survives_split_type_with_a_stat_left():
 # --- per-channel reach: never asserted in aggregate --------------------------
 
 def test_374_the_items_channel_renames_every_flipped_name():
-    items = _flip(vocabulary._load(vocabulary.ITEMS_PATH))
+    from src.harvest_meta import load_structural_roster
+    # #1471 moved the last raw Negative Lore into a Wiki receipt. Exercise
+    # the same restored item input as the build and the end-to-end test below.
+    items = _flip(load_structural_roster(vocabulary.ITEMS_PATH))
     before = set(_names(items)) & set(FLIPPED.values())
     assert before, "the synthetic refreshed items must carry upstream's spelling"
     name_corrections.apply(items, _shard())

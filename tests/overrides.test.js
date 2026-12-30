@@ -454,7 +454,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1462 moves one overridable worn rank on Legendary Conduit to a warning.
   // Total, override-eligible and item counts each decrease by exactly one.
   // #1467 removes nine None and three blank Bool placeholders. None were overridable.
-  assert.strictEqual(total, 46380, "post-normalize pool size");
+  // #1471 adds one derived Poison Lore component to Death’s Touch.
+  assert.strictEqual(total, 46381, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.

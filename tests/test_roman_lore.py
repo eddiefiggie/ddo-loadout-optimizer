@@ -191,3 +191,64 @@ def test_verified_roman_void_ownership_and_scope():
         item, = [v for v in items if v["variant_id"] == name]
         assert [(a["name"], a["type"], a["value"], a.get("via")) for a in item["affixes"][pos:pos+2]] == [
             ("Void Lore", "Equipment", amount, None), ("Poison Lore", "Equipment", amount, "Void Lore")]
+
+
+def test_deaths_touch_independent_void_lore_receipt():
+    from unittest import TestCase
+    from src import harvest_affixes as harvest, wiki_affix_carriers as carriers
+    from src import wiki_literal_grants as literal
+    from src.vocabulary import _item_affixes
+
+    name = "Death's Touch"
+    raw = json.loads((literal.SHARD / "raw/gearplanner_items.json").read_text())[1274]
+    assert raw["name"] == name and raw["affixes"] == []
+    typed = literal._rows(carriers.SHARD)[name]
+    prefix = literal._rows(literal.SHARD / "passive_item_prefix_rows.json")[name]
+    proof = literal._rows(literal.SHARD / "void_lore_effect_receipts.json")[name]
+    spike = literal._rows(literal.RECEIPTS)[name]
+    assert proof["revision"] == 742294
+    assert proof["source_revision_url"] == "https://ddowiki.com/index.php?title=Item:Death%27s_Touch&oldid=742294"
+    assert proof["retained_revision"] == prefix["item_revision"] == spike["revision"] == typed["revid"] == 690585
+    assert (proof["printed_index"], proof["typed_index"]) == (5, 3)
+    assert proof["ordered_labels"][4:8] == ["Nullification +84", "Void Lore IV", "Taint of Evil", "Suppressed Power"]
+    assert proof["tooltip"] == ("Void Lore IV: Passive: Your Negative Energy and Poison spells gain a 14% "
+                                "Equipment bonus to their chance to critical hit.")
+    assert typed["affixes"][3] == ["Negative Lore", "Equipment", 14]
+    rank = dict(name="Negative Lore", type="Equipment", value="4")
+    assert literal.resolve_raw(raw)["affixes"] == [dict(name="Negative Energy Spike", type="Bool", value=1), rank]
+    restored = _item_affixes(raw)
+    assert restored[4] == rank and restored.count(rank) == 1
+    assert not any(a["name"] == "Poison Lore" for a in restored)
+
+    def reject(host=raw, receipt=typed, old=spike, direct=proof, adjacent=prefix):
+        with TestCase().assertRaises(ValueError):
+            carriers._roman_void_tail(host, receipt, old, direct, adjacent)
+
+    for k, v in (("revision", 690585), ("retained_revision", 742294), ("printed_index", 4),
+                 ("typed_index", 2), ("category", "Void Lore VI"), ("name", "Pale Rod"),
+                 ("ordered_labels", proof["ordered_labels"][::-1]), ("upgrade_only", [])):
+        reject(direct=dict(proof, **{k: v}))
+    for text in (" and Poison", "14%", "Equipment", "Passive"):
+        reject(direct=dict(proof, tooltip=proof["tooltip"].replace(text, "")))
+    reject(host=dict(raw, affixes=[rank]))
+    reject(host=dict(raw, ml=17))
+    reject(host=dict(raw, url="/page/Item:Other"))
+    reject(host=dict(raw, affix_carrier_source="changed"))
+    reject(receipt=dict(typed, revid=742294))
+    reject(receipt=dict(typed, affixes=typed["affixes"] + [typed["affixes"][3]]))
+    reject(adjacent=dict(prefix, lines=prefix["lines"][::-1]))
+    for bad in (dict(spike, residual=literal.digest([])), dict(spike, occurrences=[])):
+        reject(host=dict(raw, literal_wiki_source=literal.digest(bad)), old=bad)
+
+    key = harvest.ROMAN_VOID_LORE[name][0]
+    source = dict(rank, value="14")
+    host = dict(name=name, ml=18, slot="Weapon", type="Sickles", url=prefix["url"], affixes=restored)
+    (projected,), _ = harvest.apply([host], {"records": {name: typed}})
+    grants = projected["affixes"]
+    assert grants[5:7] == [source, dict(source, name="Poison Lore", via="Void Lore")]
+    grants = grants[:6] + grants[7:]
+    assert harvest._roman_void_source(key, grants, 690585) == source
+    with TestCase().assertRaises(ValueError):
+        harvest._roman_void_source(key, grants + [dict(source, name="Poison Lore")], 690585)
+    with TestCase().assertRaises(ValueError):
+        harvest._roman_void_source(key, grants, 742294)
