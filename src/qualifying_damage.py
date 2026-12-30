@@ -112,6 +112,27 @@ FIXED_ORDER = {
 }
 
 
+
+# #1338. Raw index, retained revision, enhancement, third line, residual HP,
+# Insight hit, Insight damage, #911 comment. HP only identifies the prior
+# fallback. It is not a sourced type or a second transfer.
+WHISPERCHAIN = {
+    16: (8138, 708310, 4, "Ethereal", 20, 1, 2, 7682879940),
+    17: (8139, 708309, 5, "Ethereal", 20, 1, 2, 7683351386),
+    18: (8140, 708308, 5, "Ethereal", 30, 2, 3, 7683351386),
+    23: (8141, 708300, 6, "Ghostly", 40, 3, 5, 7683867898),
+    24: (8142, 708298, 7, "Ghostly", 40, 4, 6, 7683867898),
+    25: (8143, 708297, 7, "Ghostly", 40, 5, 8, 7684368851),
+}
+for ml, (_, revision, _, third, _, hit, damage, _) in WHISPERCHAIN.items():
+    name = f"Whisperchain (level {ml})"
+    IDENTITY[name] = (ml, "Armor", "Light armor", revision)
+    # Armor Class precedes the five enchantments in the planner only.
+    FIXED_ORDER[name] = ["Armor Class", "Enhancement Bonus (Armor)", "Blurry", third,
+                         "False Life", "Deception", "Heightened Awareness"]
+    COMPONENTS[name] = [(5, "Insight", str(hit), str(damage), f"Insightful Sneak Attack Bonus +{hit}")]
+
+
 def restore(records, item_meta):
     """Apply the reviewed fixed occurrences; retain separately printed procs and sets."""
     pending = {}

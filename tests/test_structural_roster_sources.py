@@ -2780,12 +2780,12 @@ def test_supplemental_item_occurrences_pin_prefix_order_identity_and_residual():
     # First Course Finder has two matching ordinal hosts at each tier.
     from collections import Counter
     owner_counts = Counter(item["name"] for item in owners)
-    assert len(owners) == 224 and len(records) == 222
+    assert len(owners) == 230 and len(records) == 228
     assert owner_counts.keys() == records.keys()
     assert {n: c for n, c in owner_counts.items() if c > 1} == {
         "First Course Finder": 2, "Legendary First Course Finder": 2,
     }
-    assert sum(len(row["positions"]) for row in records.values()) == 351
+    assert sum(len(row["positions"]) for row in records.values()) == 357
     from src import wiki_armor_effects
     meta = HM.load()["records"]
     for item in owners:
@@ -3088,11 +3088,24 @@ def test_reviewed_armor_effects_pin_host_revision_prefix_and_residual():
         assert restored[position] == grant and restored.count(grant) == 1
         restored_acd += 1
     assert restored_acd == 7
+    # #1338 restores one historical attack per host. Derived damage is
+    # deliberately absent from the original ordered grant denominator.
+    restored_whisperchain = 0
+    for index, level, hit in ((8138, 16, 1), (8139, 17, 1), (8140, 18, 2),
+                              (8141, 23, 3), (8142, 24, 4), (8143, 25, 5)):
+        item = raw[index]
+        assert item["name"] == f"Whisperchain (level {level})"
+        assert [a["name"] for a in item["affixes"]] == ["False Life"]
+        _, restored = carriers.carrier_affixes(item)
+        grant = dict(name="Deception", type="Insight", value=str(hit))
+        assert restored[3:] == [*item["affixes"], grant] and restored.count(grant) == 1
+        restored_whisperchain += 1
+    assert restored_whisperchain == 6
     assert (sum(len(item["affixes"]) for item in raw) + count + restored_banes + restored_conduits
             + followon + restored_visor_spot + sourced_prototypes + independently_restored_empower
             + independently_restored_empower_healing + independently_restored_maximize + independently_restored_followon
             + independent_third_count + fourth_count + fifth_count + sixth_count + restored_void_ranks
-            + restored_absorption + restored_acd) == 2178 + 342
+            + restored_absorption + restored_acd + restored_whisperchain) == 2178 + 342
     # Guile adds the qualified intake field. #1043 still supplies Bluff.
     assert count == 1273  # Includes Seeker Tap’s independently sourced ACD.
     for name, spell, ml, revision in (

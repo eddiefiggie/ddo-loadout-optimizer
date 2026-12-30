@@ -6304,6 +6304,192 @@
           "Purple"
         ]
       }
+    },
+    "Whisperchain (level 16)": {
+      "name": "Whisperchain (level 16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Whisperchain_(level_16)",
+      "revision": 708310,
+      "prefix": [
+        "+4 Enhancement Bonus",
+        "Blurry",
+        "Ethereal",
+        "Improved False Life",
+        "Insightful Sneak Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "qualifying_attack": {
+        "raw_index": 8138,
+        "comment": 7682879940,
+        "bonus": "Insight",
+        "hit": 1,
+        "damage": 2,
+        "condition": "qualifying sneak attack",
+        "requires_rogue": false
+      }
+    },
+    "Whisperchain (level 17)": {
+      "name": "Whisperchain (level 17)",
+      "ml": 17,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Whisperchain_(level_17)",
+      "revision": 708309,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Blurry",
+        "Ethereal",
+        "Improved False Life",
+        "Insightful Sneak Attack Bonus +1"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "qualifying_attack": {
+        "raw_index": 8139,
+        "comment": 7683351386,
+        "bonus": "Insight",
+        "hit": 1,
+        "damage": 2,
+        "condition": "qualifying sneak attack",
+        "requires_rogue": false
+      }
+    },
+    "Whisperchain (level 18)": {
+      "name": "Whisperchain (level 18)",
+      "ml": 18,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Whisperchain_(level_18)",
+      "revision": 708308,
+      "prefix": [
+        "+5 Enhancement Bonus",
+        "Blurry",
+        "Ethereal",
+        "Greater False Life",
+        "Insightful Sneak Attack Bonus +2"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "qualifying_attack": {
+        "raw_index": 8140,
+        "comment": 7683351386,
+        "bonus": "Insight",
+        "hit": 2,
+        "damage": 3,
+        "condition": "qualifying sneak attack",
+        "requires_rogue": false
+      }
+    },
+    "Whisperchain (level 23)": {
+      "name": "Whisperchain (level 23)",
+      "ml": 23,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Whisperchain_(level_23)",
+      "revision": 708300,
+      "prefix": [
+        "+6 Enhancement Bonus",
+        "Blurry",
+        "Ghostly",
+        "Superior False Life",
+        "Insightful Sneak Attack Bonus +3"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "qualifying_attack": {
+        "raw_index": 8141,
+        "comment": 7683867898,
+        "bonus": "Insight",
+        "hit": 3,
+        "damage": 5,
+        "condition": "qualifying sneak attack",
+        "requires_rogue": false
+      }
+    },
+    "Whisperchain (level 24)": {
+      "name": "Whisperchain (level 24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Whisperchain_(level_24)",
+      "revision": 708298,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Blurry",
+        "Ghostly",
+        "Superior False Life",
+        "Insightful Sneak Attack Bonus +4"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "qualifying_attack": {
+        "raw_index": 8142,
+        "comment": 7683867898,
+        "bonus": "Insight",
+        "hit": 4,
+        "damage": 6,
+        "condition": "qualifying sneak attack",
+        "requires_rogue": false
+      }
+    },
+    "Whisperchain (level 25)": {
+      "name": "Whisperchain (level 25)",
+      "ml": 25,
+      "slot": "Armor",
+      "type": "Light armor",
+      "url": "/page/Item:Whisperchain_(level_25)",
+      "revision": 708297,
+      "prefix": [
+        "+7 Enhancement Bonus",
+        "Blurry",
+        "Ghostly",
+        "Superior False Life",
+        "Insightful Sneak Attack Bonus +5"
+      ],
+      "positions": [
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "qualifying_attack": {
+        "raw_index": 8143,
+        "comment": 7684368851,
+        "bonus": "Insight",
+        "hit": 5,
+        "damage": 8,
+        "condition": "qualifying sneak attack",
+        "requires_rogue": false
+      }
     }
   }
 }

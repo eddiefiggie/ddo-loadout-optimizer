@@ -455,7 +455,9 @@ test("the classified affix population matches the reviewed dataset census", () =
   // Total, override-eligible and item counts each decrease by exactly one.
   // #1467 removes nine None and three blank Bool placeholders. None were overridable.
   // #1471 adds one derived Poison Lore component to Death’s Touch.
-  assert.strictEqual(total, 46381, "post-normalize pool size");
+  // #1338 adds six derived Whisperchain damage components. Their via labels
+  // exclude them from the independent override-eligible counts below.
+  assert.strictEqual(total, 46381 + 6, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
