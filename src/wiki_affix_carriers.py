@@ -3275,6 +3275,29 @@ def restore_item_occurrences(item, receipt, row):
             raise ValueError(f"{name}: changed Cooking membership evidence or ownership")
         return [dict(name=label,type="Bool",value=1)]
     grants = receipt["affixes"]
+    if name.startswith("Whisperchain (level ") or "qualifying_attack" in row:
+        from src.qualifying_damage import WHISPERCHAIN
+        ml = row["ml"]
+        if ml not in WHISPERCHAIN:
+            raise ValueError(f"{name}: unknown qualifying attack host")
+        index, revision, enhancement, third, hp, hit, damage, comment = WHISPERCHAIN[ml]
+        # Only the fourth typed grant is new. False Life stays in the raw tail
+        # and its historical bucket is checked for drift, never sourced here.
+        life = {20: "Improved", 30: "Greater", 40: "Superior"}[hp] + " False Life"
+        scope = dict(raw_index=index, comment=comment, bonus="Insight", hit=hit, damage=damage,
+                     condition="qualifying sneak attack", requires_rogue=False)
+        if (name != f"Whisperchain (level {ml})" or row["revision"] != revision
+                or row["url"] != f"/page/Item:Whisperchain_(level_{ml})"
+                or (row["slot"], row["type"]) != ("Armor", "Light armor")
+                or row["prefix"] != [f"+{enhancement} Enhancement Bonus", "Blurry", third,
+                                     life, f"Insightful Sneak Attack Bonus +{hit}"]
+                or row.get("qualifying_attack") != scope or row["positions"] != [[4, 3, 1]]
+                or not item["affix_carrier_source"].startswith("partial:category:item:passive:")
+                or tail != [dict(name="False Life", type="Enhancement", value=str(hp))]
+                or grants != [["Enhancement Bonus (Armor)", "Enhancement", enhancement],
+                              ["Blurry", "Bool", 1], [third, "Bool", 1]]):
+            raise ValueError(f"{name}: changed qualifying attack receipt, neighbors or ownership")
+        grants = [*grants, ["Deception", "Insight", hit]]
     if name == "Greater Cunning Trinket":
         path = "/page/Item:Greater_Cunning_Trinket"
         marker, found_path = item.get("url_source"), item.get("url")

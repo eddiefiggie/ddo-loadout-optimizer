@@ -78,6 +78,18 @@ def test_qualifying_damage_rejects_mismatched_sources_and_upgrade():
         meta[name] = {"revid": rev}
         hosts.append(dict(name=name, url="/page/Item:" + name.replace(" ", "_").replace("'", "%27"), ml=ml,
                           slot=slot, type=kind, affixes=[dict(name=n,type=t,value=v) for n,t,v in grants]))
+    for ml, rev, third, hp, hit in [
+        (16, 708310, "Ethereal", 20, 1), (17, 708309, "Ethereal", 20, 1),
+        (18, 708308, "Ethereal", 30, 2), (23, 708300, "Ghostly", 40, 3),
+        (24, 708298, "Ghostly", 40, 4), (25, 708297, "Ghostly", 40, 5),
+    ]:
+        name = f"Whisperchain (level {ml})"
+        meta[name] = {"revid": rev}
+        grants = [("Armor Class", "Armor", "11"), ("Enhancement Bonus (Armor)", "Enhancement", "+4"),
+                  ("Blurry", "Bool", 1), (third, "Bool", 1), ("False Life", "Enhancement", str(hp)),
+                  ("Deception", "Insight", str(hit)), ("Heightened Awareness", "Insight", "3")]
+        hosts.append(dict(name=name, url=f"/page/Item:Whisperchain_(level_{ml})", ml=ml, slot="Armor",
+                          type="Light armor", affixes=[dict(name=n, type=t, value=v) for n, t, v in grants]))
     case = TestCase()
     for idx in range(len(hosts)):
         for field, wrong in [("ml", 1), ("url", "/wrong"), ("slot", "Feet")]:
@@ -108,6 +120,12 @@ def test_qualifying_damage_rejects_mismatched_sources_and_upgrade():
     rows[2]["upgraded_from"]["upgrader"] = "Unverified"
     with case.assertRaises(ValueError):
         restore(rows, meta)
+    for i in range(len(hosts) - 6, len(hosts)):
+        for change in ({"type": "Enhancement"}, {"value": "99"}, {"name": "Improved Deception"}):
+            rows = deepcopy(hosts)
+            rows[i]["affixes"][5].update(change)
+            with case.assertRaises(ValueError):
+                restore(rows, meta)
     restore(hosts, meta)
     assert [[(a["type"], a["value"]) for a in h["affixes"] if a["name"] == "Sneak Attack Damage"]
             for h in hosts] == [[("Enhancement", "6")], [("Enhancement", "8"), ("Insight", "5")],
@@ -119,4 +137,51 @@ def test_qualifying_damage_rejects_mismatched_sources_and_upgrade():
                                 [("Enhancement", "6")], [("Enhancement", "8"), ("Insight", "2")],
                                 [("Enhancement", "8"), ("Insight", "3")], [("Enhancement", "8"), ("Insight", "5")],
                                 [("Enhancement", "6")], [("Enhancement", "8")],
-                                [("Enhancement", "8")], [("Enhancement", "8")]]
+                                [("Enhancement", "8")], [("Enhancement", "8")],
+                                [("Insight", "2")], [("Insight", "2")], [("Insight", "3")],
+                                [("Insight", "5")], [("Insight", "6")], [("Insight", "8")]]
+
+
+def test_whisperchain_rejects_resigned_receipt_and_residual_drift():
+    import hashlib
+    import json
+    from src import wiki_affix_carriers as c
+
+    raw = json.loads((c.SHARD.parent / "raw/gearplanner_items.json").read_text())
+    typed = json.loads(c.SHARD.read_text())["records"]
+    rows = c.item_occurrence_hosts()
+    for index, ml, revision, hp, hit, damage in [
+        (8138, 16, 708310, 20, 1, 2), (8139, 17, 708309, 20, 1, 2),
+        (8140, 18, 708308, 30, 2, 3), (8141, 23, 708300, 40, 3, 5),
+        (8142, 24, 708298, 40, 4, 6), (8143, 25, 708297, 40, 5, 8),
+    ]:
+        item = raw[index]
+        name = f"Whisperchain (level {ml})"
+        row, receipt = rows[name], typed[name]
+        assert item["name"] == name and row["revision"] == revision
+        assert row["qualifying_attack"]["raw_index"] == index
+        assert row["qualifying_attack"]["damage"] == damage
+        assert row["positions"] == [[4, 3, 1]]
+        assert item["affixes"] == [dict(name="False Life", type="Enhancement", value=str(hp))]
+        pair = item["affixes"] + [dict(name="Deception", type="Insight", value=str(hit))]
+        assert c.restore_item_occurrences(item, receipt, row) == pair
+        assert c.carrier_affixes(item)[1][3:] == pair
+
+        def reject(source=row, host=item, grants=receipt):
+            payload = [source, c.signature(host["name"], grants), host["affixes"], host["affix_carrier_source"]]
+            token = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+            with TestCase().assertRaises(ValueError):
+                c.restore_item_occurrences(dict(host, occurrence_source=token), grants, source)
+
+        reject(dict(row, revision=1), grants=dict(receipt, revid=1))
+        reject(dict(row, name="Other"), dict(item, name="Other"))
+        reject(dict(row, url="/page/Item:Other"))
+        reject(dict(row, prefix=row["prefix"][::-1]))
+        reject(dict(row, positions=[[5, 3, 1]]))
+        reject(dict(row, positions=[[4, 3, 0]]))
+        reject(host=dict(item, affixes=pair))
+        reject(host=dict(item, affixes=[]))
+        reject(grants=dict(receipt, affixes=receipt["affixes"] + [["Deception", "Insight", hit]]))
+        for key, value in (("raw_index", 0), ("hit", 9), ("damage", 99), ("bonus", "Enhancement"),
+                           ("condition", "unconditional"), ("requires_rogue", True), ("comment", 0)):
+            reject(dict(row, qualifying_attack={**row["qualifying_attack"], key: value}))

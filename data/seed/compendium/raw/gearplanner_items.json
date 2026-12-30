@@ -79189,11 +79189,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "1"
             }
         ],
         "name": "Whisperchain (level 16)",
@@ -79201,7 +79196,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:0c54fbc908fb5e8fb3aa8916f5734142c49bac50b8aa2ba8d05dd131394fd0c4"
+        "affix_carrier_source": "partial:category:item:passive:0c54fbc908fb5e8fb3aa8916f5734142c49bac50b8aa2ba8d05dd131394fd0c4",
+        "occurrence_source": "d65b31aa43b6175d4b675d511e1dd23dae8578488a41d53874ad632c1c90cbf4"
     },
     {
         "affixes": [
@@ -79209,11 +79205,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "1"
             }
         ],
         "name": "Whisperchain (level 17)",
@@ -79221,7 +79212,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:66b39f9ac41604cf38bf546e9ca1eb89c2c075a1e3b294f50b0f49b223b174f4"
+        "affix_carrier_source": "partial:category:item:passive:66b39f9ac41604cf38bf546e9ca1eb89c2c075a1e3b294f50b0f49b223b174f4",
+        "occurrence_source": "4911a417f5535cde266d0f19bd619048d86f48e799380bf905baa68eb53f2272"
     },
     {
         "affixes": [
@@ -79229,11 +79221,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Whisperchain (level 18)",
@@ -79241,7 +79228,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:4f1fe2ebd2a1c2a03862f2ef5dc525210bb81dba278b8a558acf88e1122b9437"
+        "affix_carrier_source": "partial:category:item:passive:4f1fe2ebd2a1c2a03862f2ef5dc525210bb81dba278b8a558acf88e1122b9437",
+        "occurrence_source": "0dcffdd014f5cec810d0b675595d01c99852a893919b6ab74ce7807ace5007a8"
     },
     {
         "affixes": [
@@ -79249,11 +79237,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Whisperchain (level 23)",
@@ -79261,7 +79244,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:234ce2c21f874d00414e6ca4a14124df19c6a2d93a8718035ce74b233745fbe2"
+        "affix_carrier_source": "partial:category:item:passive:234ce2c21f874d00414e6ca4a14124df19c6a2d93a8718035ce74b233745fbe2",
+        "occurrence_source": "0940a1f806da7a56b2e4932b6b066daf369cab3bfc7476c21b50b9d5b265dad2"
     },
     {
         "affixes": [
@@ -79269,11 +79253,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "name": "Whisperchain (level 24)",
@@ -79281,7 +79260,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:dc45a22f0418f665271f66e2c9091c4188e58ead2009c4803c319dee91f4cb26"
+        "affix_carrier_source": "partial:category:item:passive:dc45a22f0418f665271f66e2c9091c4188e58ead2009c4803c319dee91f4cb26",
+        "occurrence_source": "6dd9467699a0a6dac9fbc944b802b112dc08ba685ff68b08e5718b119ccbf70d"
     },
     {
         "affixes": [
@@ -79289,11 +79269,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Whisperchain (level 25)",
@@ -79301,7 +79276,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:217eaafd9b9e1ca35fb92f89a33ddc0cbbd618c4aff0b3660a8f6c0d726edc1d"
+        "affix_carrier_source": "partial:category:item:passive:217eaafd9b9e1ca35fb92f89a33ddc0cbbd618c4aff0b3660a8f6c0d726edc1d",
+        "occurrence_source": "8f3be560416f46b84c984abb2ed0a1b4be7e6ead6ded6cf89c002deda00b1a1d"
     },
     {
         "affixes": [],

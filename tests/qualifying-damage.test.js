@@ -98,3 +98,42 @@ test("Epic gloves stack their separate Insight damage alongside the highest Enha
     }
   }
 });
+
+for (const [ml, hit, damage, hp] of [
+  [16, 1, 2, 20], [17, 1, 2, 20], [18, 2, 3, 30],
+  [23, 3, 5, 40], [24, 4, 6, 40], [25, 5, 8, 40],
+]) {
+  test("#1338 Whisperchain ML" + ml + " keeps qualifying attack and damage independent", async () => {
+    const {dataset, highs} = await solveEnv();
+    const get = id => dataset.items.find(v => v.variant_id === id);
+    const armor = get("Whisperchain (level " + ml + ")");
+    const targets = ["Deception", "Sneak Attack Damage", "Accuracy", "Deadly",
+      "Sneak Attack Dice", "Improved Deception", "Bluff", "False Life"];
+    const query = {race: "Human", mlCap: ml, targets};
+    const {pinConflict} = require("../web/model");
+    assert.ok(pinConflict(armor, {...query, mlCap: ml - 1}));
+    assert.ok(pinConflict(armor, {...query, race: "Warforged"}));
+    async function solve(...hosts) {
+      const slotConstraints = Object.fromEntries(hosts.map(v => [v.slot, {type: "pin", variant_id: v.variant_id}]));
+      const result = await solveLexicographic(buildModel(hosts, {...query, slotConstraints}), highs);
+      assert.strictEqual(result.status, "optimal");
+      assert.strictEqual(result.chosen.length, hosts.length);
+      return targets.map(k => result.effective[k]);
+    }
+    assert.deepStrictEqual(await solve(armor), [hit, damage, 0, 0, 0, 0, 0, hp]);
+    assert.deepStrictEqual(armor.affixes.slice(5, 7).map(a => [a.name, a.type, a.value]),
+      [["Deception", "Insight", hit], ["Sneak Attack Damage", "Insight", damage]]);
+    assert.ok(affixText(armor).includes("Sneak Attack Damage +" + damage + " Insight"));
+    assert.ok(equippedBody(armor, -1, null, new Map()).includes("Insightful Sneak Attack Bonus +" + hit + " +" + damage));
+    const without = (...names) => ({...armor, affixes: armor.affixes.filter(a => !names.includes(a.name))});
+    assert.deepStrictEqual(await solve(without(...targets.slice(0, 2))), [0, 0, 0, 0, 0, 0, 0, hp]);
+    assert.deepStrictEqual(await solve(without(targets[1])), [hit, 0, 0, 0, 0, 0, 0, hp]);
+    assert.deepStrictEqual(await solve(without(targets[0])), [0, damage, 0, 0, 0, 0, 0, hp]);
+    // Stronger competing hit and weaker damage must select independent maxima.
+    const control = {...get("Wretched Twilight"), affixes: [
+      ...get("Wretched Twilight").affixes,
+      {...armor.affixes[5], value: hit + 1}, {...armor.affixes[6], value: damage - 1},
+    ]};
+    assert.deepStrictEqual(await solve(armor, control), [4 + hit + 1, 6 + damage, 0, 0, 0, 0, 0, hp]);
+  });
+}

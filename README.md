@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12292026.13 restores Whisperchain’s missing Insight bonus to damage on attacks that qualify as Sneak Attacks, including for non-Rogues. Levels 16, 17, 18, 23, 24 and 25 grant +2, +2, +3, +5, +6 and +8 damage respectively. Found during the catalog audit (#1338).
+
 Build 12292026.12 restores the missing percent signs on First Light’s Negative Energy Absorption at levels 5, 15, 20, 25 and 30. Negative Resistance and priority scores stay the same. Found during the catalog audit (#1474).
 
 Build 12292026.11 corrects Negative Energy Absorption to 20% on Fleshshaper’s Brigandine and Docent, Carved Bone Shield, First Light (level 10) and Belt of Thoughtful Rememberance, and to 37% on Ir’Kesslan’s Most Prescient Lens. Priority scores stay the same. Found during the catalog audit (#1375).
@@ -360,7 +362,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12292026.12 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12292026.13 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
