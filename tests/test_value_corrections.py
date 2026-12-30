@@ -606,3 +606,70 @@ def test_fixed_negative_absorption_units_and_stale_guards():
             bad = deepcopy(original)
             bad[i]["affixes"][pos].update(change)
             reject(bad)
+
+
+def test_first_light_retained_percent_and_order_guards():
+    from copy import deepcopy
+    from unittest import TestCase
+    from src import harvest_meta
+
+    with open(DATASET, encoding="utf-8") as stream:
+        items = json.load(stream)["items"]
+    with open(os.path.join(os.path.dirname(SHARD), "passive_item_prefix_rows.json"), encoding="utf-8") as stream:
+        prefixes = json.load(stream)["records"]
+    meta = harvest_meta.load()["records"]
+    correct = value_corrections.correct_first_light_units
+    records = []
+    for ml, amount, resistance in [(5, 16, 14), (15, 24, 29), (20, 27, 36), (25, 31, 44), (30, 35, 51)]:
+        name = f"First Light (level {ml})"
+        item, = [v for v in items if v["variant_id"] == name]
+        assert item["acquisition_routes"] == ["event"]
+        assert item["affixes"][1]["value"] == f"{amount}%"
+        assert item["affixes"][2]["value"] == str(resistance)
+        host = {k: item[k] for k in ("ml", "slot", "type", "crafting", "augment_slots")}
+        host.update(name=name, url=item["wiki_url"].removeprefix("https://ddowiki.com"),
+                    quests=[item["location_quest"]],
+                    affixes=[{k: a[k] for k in ("name", "type", "value")} for a in item["affixes"]])
+        # Undo export formatting to reproduce the signed planner grants.
+        host["affixes"][0]["value"] = "+" + host["affixes"][0]["value"]
+        for grant in host["affixes"][3:]:
+            grant["value"] = int(grant["value"])
+        records.append(host)
+
+    original = deepcopy(records)
+    for host in original:
+        host["affixes"][1]["value"] = host["affixes"][1]["value"].removesuffix("%")
+    restored = deepcopy(original)
+    correct(restored, meta, prefixes)
+    assert restored == records
+
+    def reject(rows, metadata=meta, sources=prefixes):
+        before = deepcopy(rows)
+        with TestCase().assertRaises(ValueError):
+            correct(rows, metadata, sources)
+        assert rows == before
+
+    reject(records)
+    reject(original[:-1])
+    reject(original + [original[0]])
+    for i, host in enumerate(original):
+        name = host["name"]
+        reject(original, {**meta, name: dict(meta[name], revid=0)})
+        for key in ("name", "url", "ml", "slot", "type", "quests", "crafting", "augment_slots"):
+            bad = deepcopy(original)
+            bad[i][key] = "Other"
+            reject(bad)
+        for key in ("name", "url", "ml", "slot", "type", "item_revision", "category_revision"):
+            reject(original, sources={**prefixes, name: {**prefixes[name], key: "Other"}})
+        for pos in range(5):
+            source = deepcopy(prefixes[name])
+            source["lines"][pos] += "?"
+            reject(original, sources={**prefixes, name: source})
+            bad = deepcopy(original)
+            bad[i]["affixes"][pos]["value"] = "99"
+            reject(bad)
+        for mutate in (lambda a: a.append(a[1]), lambda a: a.insert(2, a.pop(1)),
+                       lambda a: a[1].update(type="Insight"), lambda a: a[2].update(type="Insight")):
+            bad = deepcopy(original)
+            mutate(bad[i]["affixes"])
+            reject(bad)
