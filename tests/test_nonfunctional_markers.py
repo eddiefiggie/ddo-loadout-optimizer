@@ -87,3 +87,31 @@ def test_unsupported_tier_and_chocolate_require_exact_occurrence_and_revision():
         separate_marker([host], records, name)
         assert host["affixes"] == grants[:index] + grants[index + 1:]
         assert host["printed_effect_note"]
+
+
+def test_wallwatch_requires_exact_heroic_host_and_ordered_duration():
+    from src.nonfunctional_markers import MARKERS, DISABLED_NAMES
+    name = "Wallwatch Circlet"
+    row = MARKERS[name]
+    assert row["position"] == 0 and "Tendon Slice" not in DISABLED_NAMES
+    assert row["affixes"][0] == ("Tendon Slice", "Untyped", 6)
+    grants = [dict(stat=s, bonus_type=t, value=v) for s, t, v in row["affixes"]]
+    host = dict(row["identity"], variant_id=name, source_item=name, affixes=grants)
+    records = {name: {"revid": 635751}}
+    for changes in (dict(source_item="Legendary Wallwatch Circlet"), dict(variant_id="Other"),
+                    dict(ml=29), dict(slot="Other"), dict(wiki_url=""), dict(location_quest="Other"),
+                    dict(augment_slots=[]), dict(affixes=grants[1:] + grants[:1]),
+                    dict(affixes=grants + grants[:1]), dict(affixes=grants[:1] + grants[:0:-1])):
+        with TestCase().assertRaises(ValueError):
+            separate_marker([dict(host, **changes)], records, name)
+    for index, field, value in ((0, "stat", "Other"), (0, "value", 10),
+                                (0, "bonus_type", "Enhancement"), (1, "value", 20)):
+        changed = deepcopy(host)
+        changed["affixes"][index][field] = value
+        with TestCase().assertRaises(ValueError):
+            separate_marker([changed], records, name)
+    with TestCase().assertRaises(ValueError):
+        separate_marker([host], {name: {"revid": 633161}}, name)
+    separate_marker([host], records, name)
+    assert host["affixes"] == grants[1:]
+    assert "Wiki reports" in host["printed_effect_note"]

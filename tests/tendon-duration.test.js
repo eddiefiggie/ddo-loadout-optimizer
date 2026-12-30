@@ -44,3 +44,32 @@ test("#911 numeric duration carriers preserve saved priorities and independent g
     assert.strictEqual((await solve(host, {...query, mlCap: ml - 1})).status, "infeasible");
   }
 });
+
+test("Heroic Wallwatch keeps its saved pin and neighbors without rewarding the reported broken proc", async () => {
+  const {dataset, highs, vocab} = await solveEnv();
+  const name = "Wallwatch Circlet";
+  const stat = "Tendon Slice";
+  const targets = [stat, "Accuracy", "Reflex Save", "Doubleshot"];
+  const host = dataset.items.find(h => h.variant_id === name);
+  assert(require("../web/wizard").resolvePriorityAdd(stat, vocab, []).ok);
+  const query = {mlCap: 15, race: "Human", targets,
+    slotConstraints: {Helm: {type: "pin", variant_id: name}}};
+  const store = {getItem() { return this.value; }, setItem(k, v) { this.value = v; }};
+  assert(Store.saveCharacter(Store.serializeCharacter(name, {priorities: targets}, {query}), store).ok);
+  const saved = Store.loadCharacter(name, store);
+  assert.deepStrictEqual(saved.inputs.priorities, targets);
+  const result = await solveLexicographic(buildModel([host], saved.query), highs);
+  assert.strictEqual(result.status, "optimal");
+  assert.strictEqual(result.chosen[0].variant.variant_id, name);
+  assert.deepStrictEqual(targets.map(t => result.effective[t]), [0, 12, 7, 5]);
+  assert.deepStrictEqual(result.breakdown[stat], []);
+  assert.deepStrictEqual(host.augment_slots_norm.colors, ["Blue"]);
+  assert.deepStrictEqual(host.sets, ["Wallwatch"]);
+  assert.strictEqual(host.location_quest, "Ruinous Schemes");
+  assert.strictEqual(host.eligible_affix_count, 3);
+  for (const text of [require("../web/browse").affixText(host).join(" "),
+    require("../web/results").equippedBody(host, -1, null, new Map())]) {
+    assert.match(text, /Tendon Slice.*Wiki reports.*does not proc.*not scored/i);
+  }
+  assert(!dataset.items.find(h => h.variant_id === "Legendary Wallwatch Circlet").printed_effect_note);
+});

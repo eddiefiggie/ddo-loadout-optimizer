@@ -63,6 +63,20 @@ MARKERS = {
         "note": ("Glacial Mint Bon Bon (Cone of Cold, CL 10) — the Wiki reports it may deal no damage. "
                  "Caster level is not scored. 10 charges shared across all four choices."),
     },
+    # https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911#issuecomment-8150472616
+    # https://ddowiki.com/index.php?title=Item:Wallwatch_Circlet&oldid=635751
+    # Only the heroic Tips report a failed proc. Keep the shared duration priority.
+    "Wallwatch Circlet": {
+        "retained_revision": 635751,
+        "identity": {"ml": 15, "slot": "Helmet", "type": "Head items",
+                     "wiki_url": "https://ddowiki.com/page/Item:Wallwatch_Circlet",
+                     "location_quest": "Ruinous Schemes", "augment_slots": ["Blue"]},
+        "affixes": [("Tendon Slice", "Untyped", 6), ("Accuracy", "Competence", 12),
+                    ("Reflex Save", "Resistance", 7), ("Doubleshot", "Enhancement", 5)],
+        "position": 0,
+        "unique_label": False,
+        "note": "Tendon Slice +6 — the Wiki reports that this effect does not proc. Effect not scored.",
+    },
 }
 DISABLED_NAMES = frozenset(row["affixes"][row["position"]][0] for row in MARKERS.values()
                            if row["unique_label"])
