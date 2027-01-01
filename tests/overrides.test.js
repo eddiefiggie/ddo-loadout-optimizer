@@ -459,7 +459,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // exclude them from the independent override-eligible counts below.
   // #1477 moves the heroic Wallwatch Tendon Slice to a warning. The worn
   // grant was overridable, so total, eligible and item each decrease by one.
-  assert.strictEqual(total, 46381 + 6 - 1, "post-normalize pool size");
+  // #1340 adds four Bool presences via Legendary Mineral, none independently overridable.
+  assert.strictEqual(total, 46381 + 6 - 1 + 4, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
