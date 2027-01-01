@@ -294,3 +294,24 @@ def test_risk_and_reward_wiki_tooltip_retains_two_piece_non_scoring_effect():
     assert [(f["threshold"], f["affix"]) for f in entry["flagged"]] == [
         (2, {"name": text, "type": "Bool", "value": 1})
     ]
+
+
+def test_heroic_curse_necromancer_two_piece_passive_and_separate_curse():
+    name = "Curse Necromancer"
+    # Read the physical fallback too. load_raw filters duplicates by design.
+    with open(SC.CATALOG_PATH, encoding="utf-8") as source:
+        raw = {SC.canonical(k) for k in json.load(source)}
+    assert name not in raw and "Curse Necromancer (Legendary)" in raw
+    entry = SC.catalog_from_raw({})[name]
+    assert entry["set_bonus"] == {
+        "set": name, "type": "set",
+        "source": "DDO Wiki: Cursed Skull revision 690850 and Cursekeeper revision 629275",
+        "wiki_url": "https://ddowiki.com/index.php?title=Item:Cursed_Skull&oldid=690850",
+        "piece_bonuses": {"2 Pieces": "+5 Artifact bonus to Negative Amplification"},
+    }
+    text = ("Whenever you cast a Negative or Poison spell, you have a chance to apply a "
+            "stack of Dreadful Curse, reducing the enemy's Fortitude by 1. This can stack "
+            "up to 3 times, and each stack lasts 30 seconds.")
+    assert [(f["threshold"], f["affix"]) for f in entry["flagged"]] == [
+        (2, {"name": text, "type": "Bool", "value": 1})
+    ]

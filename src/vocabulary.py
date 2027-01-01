@@ -193,6 +193,10 @@ def generate_registries(items=None, crafting=None, sets=None):
         # The conditional Mountainskin flag is part of the legacy name inventory.
         for set_name in ("Mountainskin", "Henshin Mystic", "Risk and Reward"):
             names.update(effect["text"] for effect in definitions[set_name]["non_scoring_effects"])
+        # The frozen inventory records the old diagnostic, which omitted Poison.
+        # Reverse only that wording here. The Wiki catalog retains both triggers.
+        curse, = definitions["Curse Necromancer"]["non_scoring_effects"]
+        names.add(curse["text"].replace("a Negative or Poison spell", "a Negative spell", 1))
         tier = definitions["Renegade Champion (Legendary)"]["piece_bonuses"]["3 Pieces"]
         for clause in tier.split("; "):
             match = re.fullmatch(r"\+\d+ (Artifact) bonus to (.+)", clause)

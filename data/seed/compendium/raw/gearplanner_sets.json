@@ -124,23 +124,6 @@
             "threshold": 4
         }
     ],
-    "Curse Necromancer": [
-        {
-            "affixes": [
-                {
-                    "name": "Negative Amplification",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Whenever you cast a Negative spell, you have a chance to apply a stack of Dreadful Curse, reducing the enemy's Fortitude by 1. This can stack up to 3 times, and each stack lasts 30 seconds.",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Curse Necromancer (Legendary)": [
         {
             "affixes": [
