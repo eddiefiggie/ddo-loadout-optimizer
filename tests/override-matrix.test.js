@@ -110,7 +110,7 @@ test("#851: every query key and every persisted input key is classified", () => 
 // 2. Every reason `variantConflict` can return maps to a column.
 // ---------------------------------------------------------------------------
 const REASON_TO_COLUMN = [
-  [/isn't verified/, "verification"],
+  [/isn't verified|Source verification pending/, "verification"],
   [/above your ML .* cap/, "ml-cap"],
   [/below your ML .* floor/, "ml-floor"],
   [/augment ML .* ceiling/, "aug-ceiling"],
@@ -233,8 +233,11 @@ const MATRIX = {
         assert.deepStrictEqual(W.pinnedUnownedNames("owned", new Set(["Other"]), { Ring: { type: "pin", variant_id: "X" } }, [v], owns), ["X"]); } },
     "owned-augments": { ruling: "n/a", why: "the owned-augments filter admits augments only; a worn pin never meets it",
       assert: () => assert.strictEqual(W.ownedPoolAdmits(V(), () => true, new Set(), true), true) },
-    verification: { ruling: "n/a", why: "the picker offers only verified items (KTD3), so a pin cannot name an unverified one; the gate is kept for eligible() parity",
-      assert: () => assert.match(M.variantConflict(V({ verification: "unverified" }), pinQ("X")), /isn't verified/) },
+    verification: { ruling: "refused", why: "only verified items are offered and historical pins cannot override a pending source",
+      assert: () => {
+        assert.match(M.variantConflict(V({ verification: "unverified" }), pinQ("X")), /isn't verified/);
+        assert.equal(M.variantConflict(V({ source_pending: ["1/0"] }), pinQ("X")), "Source verification pending");
+      } },
     dominance: { ruling: "honored", why: "a pinned variant survives the pre-filter even when a peer dominates it, or its pick var would not exist for the = 1 constraint",
       assert: () => { const A = V({ variant_id: "A", source_item: "A", affixes: [{ name: "Strength", type: "Enhancement", value: "2" }] });
         const B = V({ variant_id: "B", source_item: "B" });

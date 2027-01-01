@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const {test} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
@@ -21,7 +22,7 @@ test("#1365 Lion's Mane stacks with Enhancement and competes with Insight", asyn
     assert.deepStrictEqual(result.chosen.map(c => c.variant.variant_id).sort(), hosts.map(h => h.variant_id).sort());
     return result.effective[hp];
   };
-  const cap = item("Mushroom Cap");
+  const cap = historicalVariant(item("Mushroom Cap"));
   const removed = {...mane, affixes: mane.affixes.slice(1)};
   const totals = [
     await solve([mane], 14),

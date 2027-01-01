@@ -122,7 +122,7 @@ function filterVariants(items, c) {
     if (v.preview_only === true) return false;
     // #915 — a dual-slot item (Chains) is listed under both of its slots.
     if (c.slot && v.slot !== c.slot && !(v.alt_slots || []).includes(c.slot)) return false;
-    if (c.verification && c.verification !== "all" && v.verification !== c.verification) return false;
+    if (c.verification && c.verification !== "all" && (v.source_pending ? "pending" : v.verification) !== c.verification) return false;
     if (c.maxMl != null && c.maxMl !== "" && Number(itemMl(v)) > Number(c.maxMl)) return false;
     // U4 — two SEPARATE match modes. `stat` means "the item carries this affix"
     // and behaves exactly as before; `setStat` means "a set this item belongs to
@@ -612,6 +612,7 @@ function initBrowse(dataset, vocab, hooks) {
     <select id="f-verif">
       <option value="all">All</option>
       <option value="verified">Verified only</option>
+      <option value="pending">Source verification pending</option>
       <option value="quarantined">Quarantined only</option>
       <option value="indexed">Indexed (not yet sourced)</option>
     </select>
@@ -706,7 +707,9 @@ function initBrowse(dataset, vocab, hooks) {
     const body = shown.map((v) => {
       // #262 (U4) — the no-drop-source badge rides the same status cell; the row
       // struct carries the flag because browsableItems passes real variants through.
-      const badge = `<span class="badge ${esc(v.verification)}">${esc(v.verification)}</span>` + noDropBadge(v);
+      const badge = (v.source_pending
+        ? '<span class="badge quarantined source-pending">Source verification pending</span> <small>Excluded from new builds</small>'
+        : `<span class="badge ${esc(v.verification)}">${esc(v.verification)}</span>`) + noDropBadge(v);
       // U3 — item-carried chips first, then set-granted ones. Beyond three set
       // chips the remainder collapses: 1,381 items carry threshold tiers and five
       // carry twelve, so an uncapped list would swamp the cell.

@@ -1838,6 +1838,7 @@
     const open = report.open || [];
     const closed = report.closedByFilters || [];
     if (!open.length && !closed.length) {
+      if (report.sourcePending) return [`Source verification pending for ${stat}. These items cannot be recommended.`];
       // Never-existed. Deliberately does NOT mention filters: blaming a gate that
       // was never shut sends the player hunting for a setting to change.
       return report.anyCatalogRoute === false
@@ -1911,6 +1912,7 @@
     const open = report.open || [];
     const closed = report.closedByFilters || [];
     if (!open.length && !closed.length) {
+      if (report.sourcePending) return slotReachabilityLines(stat, report)[0];
       // Never-existed. Same sentence as the full form, deliberately verbatim: it
       // is the same fact, and two wordings for it would drift apart.
       return report.anyCatalogRoute === false
@@ -3818,6 +3820,10 @@
     const absent = f.absent || [];
     const filtered = f.filtered || [];
     const entries = [];
+    if (f.pending && f.pending.length) {
+      entries.push({ id: "stat-source-pending", title: "SOURCE VERIFICATION PENDING", class: NOTICE_QUALIFYING,
+        sentence: `Items carrying ${f.pending.map(s => e(s)).join(", ")} are awaiting source verification. Changing filters cannot make those items eligible.` });
+    }
     if (absent.length) {
       entries.push({ id: "stat-not-in-data", title: "STAT NOT IN DATA", class: NOTICE_QUALIFYING,
         sentence: `Nothing in the current data carries ${absent.map((s) => e(s)).join(", ")}`

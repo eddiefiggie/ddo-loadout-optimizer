@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("node:assert/strict");
 const { atest, fail } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
@@ -27,7 +28,7 @@ const cases = [
   const get = id => dataset.items.find(v => v.variant_id === id);
   for (const [id, ml, race, amount, resistance = 0] of cases) {
     await atest((resistance && ml !== 10 ? "#1474" : "#1375") + " percent unit and unchanged numeric priority on " + id, async () => {
-      const host = get(id);
+      const host = historicalVariant(get(id));
       const slot = host.slot === "Weapon" ? "Main Hand" : host.slot;
       const query = {mlCap: ml, race, targets: [stat, "Negative Resistance"],
         slotConstraints: {[slot]: {type: "pin", variant_id: id}}};

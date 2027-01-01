@@ -1303,7 +1303,7 @@ function pinnedIdSet(slotConstraints, pinnedAugments) {
  *  honoured through the owned-augments filter exactly as a worn pin is honoured
  *  through the owned pool, and disclosed the same way. */
 function ownedPoolAdmits(v, owns, pinnedIds, ownedAugments) {
-  if (!v) return false;
+  if (!v || v.source_pending) return false;
   // `pinIdOf` is the pin flow's OWN id derivation, reused rather than restated:
   // if the two ever disagreed about what to call a variant, the exemption would
   // miss exactly the pins it exists to protect.
@@ -1510,6 +1510,7 @@ function applyPinId(slotConstraints, slot, id, cardOf) {
   return slotConstraints;
 }
 function applyPin(slotConstraints, v, cardOf, hand) {
+  if (v.source_pending) return slotConstraints;
   return applyPinId(slotConstraints, pinWornSlotOf(v, hand), pinIdOf(v), cardOf);
 }
 function removePinFrom(slotConstraints, slot, id, cardOf) {
@@ -1535,6 +1536,7 @@ function pinnableSets(dataset) {
   for (const k of Object.keys((dataset && dataset.augment_set_defs) || {})) out.add(k);
   for (const k of Object.keys((dataset && dataset.membership_set_defs) || {})) out.add(k);
   for (const it of (dataset && dataset.items) || []) {
+    if (it.source_pending) continue;
     for (const t of it.parsed_set_bonuses || []) {
       if (t && t.set && t.pieces_required != null && (t.affixes || []).length) out.add(t.set);
     }
@@ -2067,6 +2069,7 @@ function reconcilePinLegality(slotConstraints, itemByPinId, query, cardOf) {
     if (!c || c.type !== "pin") return;
     _pinnedVariantIds(c).forEach((vid) => {
       const it = itemByPinId(vid);
+      if (it && it.source_pending) return; // Preserve until explicitly removed or replaced.
       // plan 003 U5/KTD6 — two authorities, both consulted. `_pinConflict` is the
       // per-variant gate list; `_pinSlotConflict` adds the slot-aware layer, which is
       // what makes R7 real: an off-hand weapon pin without the declaration is dropped
@@ -3589,6 +3592,7 @@ if (typeof window !== "undefined" && window.App) {
           const c = Object.values(state.slotConstraints || {})
             .reduce((n, con) => n + _pinnedVariantIds(con).length, 0)
             + n(state.pinnedAugments);
+          if (pendingPinNames().length) return `${c} pinned · Source verification pending`;
           return c ? `${c} pinned` : "nothing pinned";
         }
         case "block": {
@@ -3649,6 +3653,13 @@ if (typeof window !== "undefined" && window.App) {
       if (sub) sub.textContent = ` · ${poolStatus(key)}`;
     }
 
+    function pendingInventory() {
+      if (!state.ownedNames) return "";
+      const names = dataset.items.filter(v => v.source_pending &&
+        TroveImport.ownedHasCatalogName(state.ownedNames, v.source_item || v.variant_id)).map(pinIdOf);
+      return names.length ? `<details><summary>Source verification pending · ${names.length} matching variant${names.length === 1 ? "" : "s"} excluded from new builds</summary>${esc(names.join(", "))}</details>` : "";
+    }
+
     function stepPool() {
       const owned = state.pool === "owned";
       return `<section class="wz-card">
@@ -3657,7 +3668,7 @@ if (typeof window !== "undefined" && window.App) {
         <p class="wz-lead">Crafting options come from the catalog and respect your filters. Owned mode restricts your base
           gear, and — if you turn it on below — your augments too.</p>
         <div class="wz-seg wz-pool">
-          <button class="wz-chip big ${!owned ? "on" : ""}" data-pool="all"><strong>All gear in the game</strong><small>Every wiki-sourced named item — theoretical best-in-slot.</small></button>
+          <button class="wz-chip big ${!owned ? "on" : ""}" data-pool="all"><strong>All gear in the game</strong><small>Items pending source verification remain in Browse and are excluded from new builds.</small></button>
           <button class="wz-chip big ${owned ? "on" : ""}" data-pool="owned"><strong>Only what I own</strong><small>Upload your Trove inventory export.</small></button>
         </div>
         <div id="wz-upload" class="${owned ? "" : "wz-hidden"}">
@@ -3666,6 +3677,7 @@ if (typeof window !== "undefined" && window.App) {
             <input id="wz-file-label" type="text" readonly placeholder="Click to choose a .csv file…" class="wz-file">
             <input id="wz-file" type="file" accept=".csv" class="wz-hidden"></label>
           <div id="wz-file-stat" class="wz-filestat"></div>
+          <div id="wz-pending-owned" role="status">${pendingInventory()}</div>
           <!-- #359 — the augment half of inventory mode, OPT-IN and default off.
                Off is today's shipped behavior, so no saved character changes what it
                solves until the player asks. "Acquirable" is not a guess about the
@@ -3821,6 +3833,10 @@ ${(() => {
       return out;
     }
 
+    function pendingPinNames() {
+      return currentPins().map(p => _originalIdOf(p.id)).filter(id => itemByPinId(id)?.source_pending);
+    }
+
     // Thin wrappers over the exported pure core; they add the live cardinality
     // lookup and the constraintsDirty flag (so a re-solve is offered).
     function addPin(v, hand) {
@@ -3851,7 +3867,13 @@ ${(() => {
         && `${v.source_item || ""} ${v.variant_id || ""}`.toLowerCase().includes(ql));
       const rank = (v) => { const n = (v.source_item || v.variant_id || "").toLowerCase(); return n === ql ? 0 : n.startsWith(ql) ? 1 : 2; };
       matches.sort((a, b) => rank(a) - rank(b) || (a.source_item || "").localeCompare(b.source_item || ""));
-      if (!matches.length) { box.innerHTML = `<p class="wz-pin-hint">No items match “${esc(q)}”.</p>`; return; }
+      if (!matches.length) {
+        const pending = dataset.items.some(v => v.source_pending && pinIdOf(v).toLowerCase().includes(ql));
+        box.innerHTML = pending
+          ? '<p class="wz-pin-hint">Source verification pending. See Browse for details.</p>'
+          : `<p class="wz-pin-hint">No items match “${esc(q)}”.</p>`;
+        return;
+      }
       const pinned = new Set(currentPins().map((p) => p.id));
       // #110 (U5/R4) — a blocked variant cannot be pinned; its row says why.
       const blockedIds = new Set(state.blocklist || []);
@@ -3939,7 +3961,7 @@ ${(() => {
         ? `<p class="wz-pin-mutexwarn">⚠ You've pinned a two-handed weapon and an off-hand item, but a two-handed weapon uses both hands — the solver can't equip both. Unpin one.</p>`
         : "";
       box.innerHTML = augRows + mutexWarn + artWarn + pins.map(({ slot, id }) => {
-        const it = itemByPinId(id);
+        const it = itemByPinId(_originalIdOf(id));
         const name = it ? (it.source_item || it.variant_id) : id;
         // plan 003 U5 — three states, in precedence order. The per-variant gate list
         // first, then the slot-aware layer (R7: this pin will be dropped from the
@@ -3950,7 +3972,7 @@ ${(() => {
         const overrides = !why && it && slot === "Off Hand" && it.category !== "weapon"
           && _offHandItemsExcluded(query);
         const flag = why
-          ? `<span class="wz-pin-warn">⚠ ${esc(why)} — this pin is dropped from the solve</span>`
+          ? `<span class="wz-pin-warn">⚠ ${esc(why)} — ${it && it.source_pending ? "remove or replace this pin to optimize" : "this pin is dropped from the solve"}</span>`
           : (overrides
             ? `<span class="wz-pin-note">Overrides your Two Weapon Fighting off-hand rule — equipped because you pinned it</span>`
             : "");
@@ -6592,6 +6614,16 @@ ${(() => {
         if (state.step === "character") showMissingRequired();
         return;
       }
+      if (pendingPinNames().length) {
+        // Refusal is not a navigation save. Leave any historical snapshot intact.
+        go("pool");
+        const pins = document.getElementById("wz-pin-list");
+        const fold = pins.closest("details");
+        if (fold) fold.open = true;
+        pins.setAttribute("tabindex", "-1");
+        pins.focus();
+        return;
+      }
       solving = true;
       abandonRequested = false;   // #582 — a stop never leaks into the next run
       const n = candidateItems().length;
@@ -6628,7 +6660,7 @@ ${(() => {
         query.ownedAugments = query.ownedMode && !!state.ownedAugments;
         query.ownedSlotsCovered = query.ownedMode
           ? [...new Set(dataset.items
-              .filter((v) => v.category !== "augment" && state.ownedNames.has(v.source_item || v.variant_id))
+              .filter((v) => !v.source_pending && v.category !== "augment" && state.ownedNames.has(v.source_item || v.variant_id))
               .flatMap((v) => v.category === "weapon" ? ["Main Hand", "Off Hand"] : [v.slot, ...(v.alt_slots || [])]))]
           : [];
         // #91 (U3, KTD3) — the utility counting set rides as a buildModel
@@ -7744,6 +7776,10 @@ ${(() => {
     // needs to be told their ranking changed on both paths.
     function migrationBanner() {
       let out = "";
+      const pending = pendingPinNames();
+      if (pending.length && state.step !== "pool") {
+        out += `<div class="wz-cbar" role="alert">Source verification pending — remove or replace these pins in Gear pool before solving: ${esc(pending.join(", "))}.</div>`;
+      }
       if (state.expandedAwayMigrated) {
         out += `<div id="wz-awaymig" class="wz-cbar">${esc(state.expandedAwayMigrated)}
         <button class="btn ghost" id="wz-awaymig-ok" type="button">Got it</button></div>`;
@@ -8189,17 +8225,19 @@ ${(() => {
                   // #411 — the honest half of the recovery. A Trove export has no
                   // level column, and 288 named items exist at several minimum
                   // levels, so owning the name cannot say WHICH one is in the bags.
-                  // Every version is considered, capped by the ML you set. Silence
+                  // Every eligible version is considered, capped by the ML you set. Silence
                   // here would let a build quietly assume the best tier of an item
                   // the player might hold at the lowest.
                   + (m.tierAmbiguous
-                    ? ` <span class="wz-sub">${m.tierAmbiguous.toLocaleString()} of those come in more than one minimum level, and the export doesn't say which you hold — every version is considered, up to your ML cap.</span>`
+                    ? ` <span class="wz-sub">${m.tierAmbiguous.toLocaleString()} of those come in more than one minimum level, and the export doesn't say which you hold — every eligible version is considered, up to your ML cap.</span>`
                     : "");
               } catch (err) {
                 state.ownedNames = null;
                 stat.className = "wz-filestat warn";
                 stat.textContent = `Couldn't read that file: ${err.message}`;
               }
+              const pending = document.getElementById("wz-pending-owned");
+              if (pending) pending.innerHTML = pendingInventory();
             };
             reader.readAsText(f);
           };
@@ -8483,6 +8521,11 @@ ${(() => {
             openOverridePicker(act.closest(".pd-row"), variant);
             return;
           } else if (act.dataset.act === "pin" && variant) {
+            if (itemByPinId(_originalIdOf(variant))?.source_pending) {
+              act.textContent = "Source verification pending";
+              act.disabled = true;
+              return;
+            }
             // #110 (U5/R4) — the deep-dive pin surface refuses a blocked variant
             // too, with the reason inline (no browser dialog: those block the tab).
             if (pinBlockedConflict(state.blocklist, variant)) {

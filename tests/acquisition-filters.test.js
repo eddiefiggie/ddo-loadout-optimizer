@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const path = require("path");
 const { test } = require("./_harness");
@@ -87,7 +88,7 @@ test("reviewed event reward and augment census survives normalization", () => {
   })) {
     const rewards = d.items.filter(v => v.location_quest === source);
     assert.equal(rewards.length, count, source);
-    for (const v of rewards) assert.match(M.pinConflict(v, query), /event/, v.variant_id);
+    for (const v of rewards) assert.match(M.acquisitionConflict(v, query), /event/, v.variant_id);
   }
   for (const name of ["Sapphire of Snowpeaks Speed", "Ruby of Ghostbane", "Ruby of the Adamantine Blessing",
     "Ruby of the Endless Night", "Ruby of the Iron Hand", "Ruby of the Snowpeaks", "Ruby of the Surging Tide",
@@ -300,12 +301,13 @@ test("#1430 Mythic Arcane Armor remains usable without a live farming route", as
 const legacyElfcraft = ["Chain Armor", "Chain Shirt", "Docent", "Plate Armor", "Robe"]
   .map(s => item("Elfcrafted " + s));
 
-test("#1374 owned and saved ML10 Elfcrafted armor remains selectable", async () => {
+test("#1374 owned ML10 Elfcrafted armor keeps historical grants but cannot enter new solves", async () => {
   const I = require("../web/import");
   const {highs} = await require("./parity/capture_golden").solveEnv();
   const stat = "Minor Spell Penetration";
   const base = {...q, mlCap: 10, targets: [stat], race: "Human", armorTypes: ["cloth"]};
-  const unpinned = await S.solveLexicographic(M.buildModel(legacyElfcraft, base), highs);
+  assert.equal(M.eligible(legacyElfcraft, base).length, 0);
+  const unpinned = await S.solveLexicographic(M.buildModel(legacyElfcraft.map(historicalVariant), base), highs);
   assert.equal(unpinned.chosen[0].variant.variant_id, "Elfcrafted Robe");
   for (const armor of legacyElfcraft) {
     const name = armor.variant_id;
@@ -314,12 +316,15 @@ test("#1374 owned and saved ML10 Elfcrafted armor remains selectable", async () 
     assert.deepStrictEqual(pool, [armor]);
     const query = {...base, race: armor.race_req || "Human", armorTypes: ["cloth", "light", "medium"],
       slotConstraints: {Armor: {type: "pin", variant_id: name}}};
-    assert.ok(M.pinConflict(armor, {...query, mlCap: 9}));
-    assert.equal(M.pinConflict(armor, query), null);
+    const prior = historicalVariant(armor);
+    assert.ok(M.pinConflict(prior, {...query, mlCap: 9}));
+    assert.equal(M.pinConflict(prior, query), null);
     const store = {getItem() { return this.value; }, setItem(k, v) { this.value = v; }};
     assert(Store.saveCharacter(Store.serializeCharacter(name, {priorities: [stat]}, {query}), store).ok);
     const saved = Store.loadCharacter(name, store);
-    const result = await S.solveLexicographic(M.buildModel(pool, saved.query), highs);
+    const blocked = await S.solveLexicographic(M.buildModel(pool, saved.query), highs);
+    assert.match(blocked.reason, /Source verification pending/);
+    const result = await S.solveLexicographic(M.buildModel([prior], saved.query), highs);
     assert.equal(result.status, "optimal");
     assert.equal(result.chosen[0].variant.variant_id, name);
     // Preserve the prior optimizer output only. This does not verify the spell mechanic.

@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const { test, fail } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden.js");
@@ -83,7 +84,10 @@ const groups = [
       const stat = target === "Spell Focus Mastery" ? "Conjuration Focus" :
         target === "Sheltering" ? "Physical Sheltering" : target;
       for (const [count, declared] of [[1, 0], [2, 0], [2, value + 1]]) {
-        const pool = ids.slice(0, count).map(id => members.find(item => item.variant_id === id));
+        const pool = ids.slice(0, count).map(id => {
+          const member = members.find(item => item.variant_id === id);
+          return member.source_pending ? historicalVariant(member) : member;
+        });
         const slotConstraints = {};
         const dualWield = pool.length === 2 && pool.every(item => item.slot === "Weapon");
         for (const item of pool) {

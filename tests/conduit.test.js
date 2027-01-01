@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const { test } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
@@ -53,7 +54,7 @@ test("#1462 shared rank stays selectable and only the Conduit warns", async () =
   assert.ok(resolvePriorityAdd(stat, vocab, []).ok);
   const neck = dataset.items.find(i => i.variant_id === name);
   for (const id of ["Gilded Gloves of Sanctity", "Breath of Vitality"]) {
-    const item = dataset.items.find(i => i.variant_id === id);
+    const item = historicalVariant(dataset.items.find(i => i.variant_id === id));
     const result = await solveLexicographic(buildModel([item],
       {mlCap: 35, includeArtifact: true, targets: [stat]}), highs);
     assert.equal(result.effective[stat], 9);

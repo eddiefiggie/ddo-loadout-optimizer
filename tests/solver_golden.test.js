@@ -10,6 +10,13 @@
 //   node tests/parity/capture_golden.js
 //
 // Ratifications:
+//   #911 — suspend exact variants pending source verification. Only six
+//   loadouts change, all previously wearing at least one suspended item.
+//   ML34 tank loses Epic Emerald Gaze and Lindal's Mighty Belt (PRR 131→130).
+//   ML36 dex replaces the same helmet with Epic Minos Legens at equal scores.
+//   Both ML34 displacement fixtures replace Lindal's belt (124 stays 124,
+//   credited 126→125). Both ML32 additive fixtures replace Epic Sacred Band
+//   and Epic Sacred Helm with no change to their scores or additive delta.
 //   #1245 — excluding four heroic Lamannia-only shields replaces Cataclysmic
 //   Buckler with Shield of the Scorpion in heroic-str-melee. Physical Sheltering
 //   drops from 41 to 29 at the same Strength and Constitution (18 each).
@@ -322,7 +329,7 @@ const { test, fail } = require("./_harness");
     // displacement claim survives per component: the declared Insight 7 beats
     // the catalog's capped Insight Vertigo source (+1), while Stunning and
     // Shatter already carry Insight sources >= 7 and stay put. The freed
-    // capacity serves the LAST priority (Physical Sheltering +2) — a gain a
+    // capacity serves the LAST priority (Physical Sheltering +1) — a gain a
     // lexicographic solve may only take below every credited rank, which is
     // exactly what pins the credit as a displacement rather than an add-on.
     const on = golden.solves["trance-credit-displaces-ml34"];
@@ -336,7 +343,7 @@ const { test, fail } = require("./_harness");
         `${stat} must be untouched (${off.perTarget[stat]} -> ${on.perTarget[stat]})`);
     }
     assert.strictEqual(on.perTarget["Physical Sheltering"] -
-      off.perTarget["Physical Sheltering"], 2,
+      off.perTarget["Physical Sheltering"], 1,
       "the freed capacity serves the last priority, with attribution");
     assert.deepStrictEqual(
       Object.keys(on.perTarget).filter((k) => on.perTarget[k] !== off.perTarget[k]).sort(),
