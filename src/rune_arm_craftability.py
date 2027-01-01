@@ -42,7 +42,8 @@ def restore_menus(item, hosts):
             or item.get("type") != "Rune Arms" or item.get("slot") != "Offhand"
             or unquote(path[11:]).replace("_", " ") != item["name"]):
         raise ValueError("unverified Rune Arm Essence host")
-    retained = [EXTRA] if ml <= 10 else []
-    if ("crafting" in item) != bool(retained) or item.get("crafting", []) != retained:
+    # #1366: all three menus are receipt-owned where supported. Never
+    # reattach an obsolete Extra declaration from the historical roster.
+    if "crafting" in item:
         raise ValueError("unexpected retained Rune Arm Essence declarations")
-    return [*retained, *menus_at_level(ml)]
+    return list(menus_at_level(ml))

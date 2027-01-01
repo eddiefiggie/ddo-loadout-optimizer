@@ -2737,7 +2737,7 @@ def passive_item_carrier(item, receipt, row):
                 or grants != [["Wizardry", "Enhancement", 7], ["Spell Resistance", "Enhancement", 22]]
                 or row.get("metamagic_receipt") != {"position": 0, "discount_sp": 2, "stated_bonus_type": None}):
             raise ValueError(f"{name}: changed Heroic Thelis Empower source or ownership")
-        # Keep the existing Wizardry output for byte parity; the magnitude fix is tracked separately in #1363.
+        # Retain the printed rank here. wizardry_ranks converts the final fixed grant to SP (#1363).
         retained.pop(label, None)
         grant = ["Efficient Metamagic - Empower", "Enhancement", 2]
         grants = [grant, *grants]

@@ -352,6 +352,26 @@ async function solve(model) {
     assert.strictEqual(M.craftedMlOf(ring, M_gates(q)), 3);
   });
 
+  await test("#1366 named low-level Rune Arms offer Prefix and Suffix only", async () => {
+    const {items, essence_crafting} = require("../web/dataset").normalizeDataset(
+      JSON.parse(require("fs").readFileSync(path.join(__dirname, "../web/data/items.json"), "utf8")));
+    const {filterVariants} = require("../web/browse");
+    const craftingSlot = "Essence Crafting: Rune Arm - Extra";
+    assert.strictEqual(filterVariants(items, {maxMl: 9, craftingSlot}).length, 0);
+    const options = essence_crafting.filter(o => o.slot_label === craftingSlot && o.effect === "Insightful Disable Device");
+    assert.strictEqual(options.length, 1);
+    for (const [name, value] of [["Candlelight", 0], ["Titan's Fist", 6]]) {
+      const host = items.find(v => v.variant_id === name);
+      const menus = ["Prefix", "Suffix"].concat(value ? ["Extra"] : []);
+      assert.deepStrictEqual(host.essence_slots.map(o => o.menu), menus);
+      const {result} = await solve({targets: ["Disable Device"], mlCap: host.ml,
+        worn: [slot(host.slot, [host])], essenceCrafting: options});
+      assert.strictEqual(result.status, "optimal");
+      assert.strictEqual(result.effective["Disable Device"], value);
+      assert.strictEqual((result.essPlaced || []).length, value ? 1 : 0);
+    }
+  });
+
   await test("#927: real dataset — at cap 3 Titan's Fist is out, and only Trinket/Ring hosts are crafted down", async () => {
     const fs = require("fs");
     const { normalizeDataset } = require("../web/dataset.js");
