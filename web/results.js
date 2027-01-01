@@ -2677,9 +2677,7 @@ function renderResults(container, { model, result, query, dataset, highs, onAfte
 
   // Saved totals come from the snapshot. Resolve availability against today's
   // catalog (including second copies) without modifying that historical record.
-  const chosenIds = new Set((result.chosen || []).map(c => Proj.itemIdOf(c.variant)));
-  const pendingIds = new Set(((dataset && dataset.items) || [])
-    .filter(v => v.source_pending && chosenIds.has(v.variant_id)).map(v => v.variant_id));
+  const pendingIds = Proj.sourcePendingIds(result, dataset);
   if (pendingIds.size || model?.sourcePendingPins?.length) highs = null;
   const optimum = result;
   // #499 — the upgrade bar: the most a suggestion may cost any one ranked

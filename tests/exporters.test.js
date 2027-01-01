@@ -2093,7 +2093,7 @@ const ALL_NOTICES_REC = {
   query: { targets: ["Dodge", "Jump", "Critical Multiplier on a 19-20", "Doublestrike", "Doubleshot", "Magical Sheltering", "Orb Bonus", "Ethereal"], armorType: "light", craftingRung: "no-niche-crafting", augCeiling: 30 },
   inputs: { ml: 34, armor: "light", pool: "all", priorities: ["Dodge", "Jump", "Critical Multiplier on a 19-20", "Doublestrike", "Doubleshot", "Magical Sheltering", "Orb Bonus", "Ethereal"], craftingRung: "no-niche-crafting" },
   snapshot: {
-    status: "optimal", chosen: [], setsActive: [],
+    status: "optimal", chosen: [{slot: "Ring", variant: {variant_id: "Pending ring", affixes: [], source_pending: ["1/0"]}}], setsActive: [],
     // #742/#851 — one pinned augment the gates excluded, one pin kept through a filter.
     augPinReport: [{ variant_id: "Deconstructor", color: "Red", reason: "above your ML 20 cap" }],
     pinnedThrough: [{ variant_id: "Ring of Zed", name: "Ring of Zed", filter: "excluded-set", detail: "Zed Set" }],
@@ -2382,4 +2382,25 @@ test("#866: the portable JSON inherits the source model from the view", () => {
   assert.ok(found.some((s) => s.quest === "The Reaver's Fate" && s.pack === "Ruins of Gianthold"
     && s.packUrl === "https://ddowiki.com/page/Ruins_of_Gianthold"),
     "the resolved view's source model rides into the bundle");
+});
+
+test("#911 Share checks old and current snapshots against today's catalog without rewriting the core", () => {
+  const ring = {variant_id: "Epic Sacred Band", slot: "Ring", affixes: []};
+  const saved = {name:"Old", stampedBuildId:"old-build", inputs:{ml:20},
+    snapshot:{status:"optimal", chosen:[{slot:"Ring", variant:ring}], effective:{Wisdom:9}}};
+  const before = JSON.stringify(saved);
+  const catalog = {items:[{...ring, source_pending:["2219/0"]}]};
+  const notice = /Source verification pending.*Epic Sacred Band.*historical/i;
+  for (const fn of [toMarkdown, toBBCode, toCsv, toPrintHtml, toGearset]) {
+    const text = fn(saved, catalog);
+    assert.match(text, notice);
+    assert.doesNotMatch(text, /Optimal loadout/);
+    assert.doesNotMatch(fn(saved, {items:[ring]}), notice);
+  }
+  assert.strictEqual(toGearset(saved,catalog).split("#")[0], toGearset(saved).split("#")[0]);
+  const exported = toPortableJSON(saved, "then", catalog);
+  assert.match(exported.resolved.character.sourcePendingNotice, notice);
+  assert.match(require("../web/exporters").toReportJSON(saved,{dataset:catalog}).resolved.character.sourcePendingNotice, notice);
+  assert.strictEqual(JSON.stringify(exported.core), before);
+  assert.strictEqual(JSON.stringify(saved), before);
 });

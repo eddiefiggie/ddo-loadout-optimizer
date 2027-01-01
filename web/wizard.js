@@ -5079,6 +5079,7 @@ ${(() => {
             <label class="wz-label" for="wz-share-sel">Loadout</label>
             <select id="wz-share-sel"></select>
           </div>
+          <p id="wz-share-source" class="wz-filestat warn" role="status" hidden></p>
           <div class="wz-share-btns">
             <button class="btn ghost" id="wz-share-md" type="button">Markdown</button>
             <button class="btn ghost" id="wz-share-bb" type="button">BBCode</button>
@@ -5103,10 +5104,22 @@ ${(() => {
     // Wire the Share tab's picker + MD/CSV/print buttons (U5). Reuses the global
     // LoadoutExport + downloadFile/printLoadout, and guards a record with no
     // solved loadout so a share never produces a misleading empty file.
+    function refreshShareSource() {
+      const box = document.getElementById("wz-share-source");
+      if (!box) return;
+      const name = document.getElementById("wz-share-sel").value;
+      const snap = name === "__current__" ? state.lastRun?.result
+        : name && CharacterStore.loadCharacter(name)?.snapshot;
+      const notice = Projection.sourcePendingNotice(snap, dataset);
+      box.textContent = notice ? notice + " DDOBuilderV2 imports the saved equipment unchanged." : "";
+      box.hidden = !notice;
+    }
+
     function wireShareExports() {
       const shareSel = document.getElementById("wz-share-sel");
       if (!shareSel) return;
       renderSharePicker();
+      shareSel.onchange = refreshShareSource;
       const selected = () => {
         const n = shareSel.value;
         let rec;
@@ -5138,17 +5151,17 @@ ${(() => {
       const jsonBtn = document.getElementById("wz-share-json");
       const gearsetBtn = document.getElementById("wz-share-gearset");
       const reportBtn = document.getElementById("wz-share-report");
-      if (mdBtn) mdBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.md`, LoadoutExport.toMarkdown(rec), "text/markdown"); };
-      if (csvBtn) csvBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.csv`, LoadoutExport.toCsv(rec), "text/csv"); };
+      if (mdBtn) mdBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.md`, LoadoutExport.toMarkdown(rec, dataset), "text/markdown"); };
+      if (csvBtn) csvBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.csv`, LoadoutExport.toCsv(rec, dataset), "text/csv"); };
       if (printBtn) printBtn.onclick = () => { const rec = selected(); if (rec) printLoadout(rec); };
       // Portable JSON (U5): the versioned ddo-loadout/v1 envelope — the proven save
       // snapshot as an opaque `core` plus the resolved view — designed to be
       // re-imported and compared later. Pretty-printed for readability.
-      if (jsonBtn) jsonBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.json`, JSON.stringify(LoadoutExport.toPortableJSON(rec), null, 2), "application/json"); };
+      if (jsonBtn) jsonBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.json`, JSON.stringify(LoadoutExport.toPortableJSON(rec, undefined, dataset), null, 2), "application/json"); };
       // DDOBuilderV2: the `.gearset` extension is what its file picker filters on
       // (Gear Planner Files (*.gearset)), so the download must carry it or the user
       // has to switch the dialog to "All files" to see their own export.
-      if (gearsetBtn) gearsetBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.gearset`, LoadoutExport.toGearset(rec), "text/plain"); };
+      if (gearsetBtn) gearsetBtn.onclick = () => { const rec = selected(); if (rec) downloadFile(`${slug(rec.name)}.gearset`, LoadoutExport.toGearset(rec, dataset), "text/plain"); };
       // #849 — Report a problem: the envelope plus a `report` block, saved as a
       // file and the issue form opened with the build fields prefilled. A file,
       // never the clipboard: a one-priority build already serializes to 56 KB
@@ -5161,7 +5174,7 @@ ${(() => {
       if (reportBtn) reportBtn.onclick = () => {
         const rec = selected(); if (!rec) return;
         // eslint-disable-next-line no-undef
-        const ctx = { appBuild: (typeof BUILD !== "undefined" ? BUILD : null), datasetBuild: currentBuildId(),
+        const ctx = { dataset, appBuild: (typeof BUILD !== "undefined" ? BUILD : null), datasetBuild: currentBuildId(),
           userAgent: (typeof navigator !== "undefined" && navigator.userAgent) || null };
         const text = JSON.stringify(LoadoutExport.toReportJSON(rec, ctx));
         const url = LoadoutExport.reportIssueUrl(ctx);
@@ -5179,7 +5192,7 @@ ${(() => {
       // .txt download fallback if the clipboard API is blocked), and confirm.
       if (bbBtn) bbBtn.onclick = () => {
         const rec = selected(); if (!rec) return;
-        const bb = LoadoutExport.toBBCode(rec);
+        const bb = LoadoutExport.toBBCode(rec, dataset);
         const s = document.getElementById("wz-share-stat");
         const ok = () => { if (s) { s.className = "wz-filestat"; s.textContent = "BBCode copied — paste it into your forum post."; } };
         if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -6777,7 +6790,7 @@ ${(() => {
       let area = document.getElementById("wz-printarea");
       if (!area) { area = document.createElement("div"); area.id = "wz-printarea"; document.body.appendChild(area); }
       // eslint-disable-next-line no-undef
-      area.innerHTML = LoadoutExport.toPrintHtml(rec);
+      area.innerHTML = LoadoutExport.toPrintHtml(rec, dataset);
       document.body.classList.add("printing");
       const cleanup = () => { document.body.classList.remove("printing"); window.removeEventListener("afterprint", cleanup); };
       window.addEventListener("afterprint", cleanup);
@@ -7451,6 +7464,7 @@ ${(() => {
       shareSel.innerHTML = opts.length ? opts.join("") : `<option value="">No solved or saved loadout</option>`;
       if (prev && [...shareSel.options].some((o) => o.value === prev)) shareSel.value = prev;
       else if (hasCurrent) shareSel.value = "__current__";
+      refreshShareSource();
     }
 
     // #428 U7 (R22/R23/KD2/KTD6) — the "Your data" block: export every saved
