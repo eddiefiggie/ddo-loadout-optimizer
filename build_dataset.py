@@ -718,6 +718,25 @@ def rankable_affixes(planner_records, untyped_allow=frozenset(), variants=None) 
     return sorted(names)
 
 
+def _expand_legendary_mineral(variants, records):
+    # #1340: wiki_literal_grants.restore authenticates r744106's exact tooltip
+    # and raw marker. Expand only its four distinct materials on that weapon.
+    name = "Reflection of the Warblade"
+    hosts = [v for v in variants if v["source_item"] == name]
+    if len(hosts) != 1 or records.get(name, {}).get("revid") != 744106:
+        raise ValueError("Review Legendary Mineral host and revision")
+    host = hosts[0]
+    grants = host["affixes"]
+    marker = "Legendary Mineral"
+    materials = ("Adamantine", "Byeshk", "Cold Iron", "Mithral")
+    if ((host["variant_id"], host["ml"], host["slot"], host["type"]) != (name, 33, "Weapon", "Long Swords")
+            or [a["stat"] for a in grants] != ["Enhancement Bonus (Weapon)", marker, "The Warblade's Wrath",
+                                               "Legendary Electric Storm", "Dripping with Magma"]
+            or (grants[1]["bonus_type"], grants[1]["value"]) != ("Bool", 1)):
+        raise ValueError("Review Warblade identity and ordered Legendary Mineral grants")
+    grants.extend(dict(grants[1], stat=material, via=marker) for material in materials)
+
+
 def build() -> dict:
     """Transform the gear-planner authority into the optimizer dataset.
 
@@ -1823,6 +1842,7 @@ def build() -> dict:
     fixed_power.correct_power(variants, harvest_meta_mod.load()["records"])
     null_sickle.bind_hands(variants, harvest_meta_mod.load()["records"])
     perfected_helm.separate_augmentation(variants, harvest_meta_mod.load()["records"])
+    _expand_legendary_mineral(variants, harvest_meta_mod.load()["records"])
     cold_of_night.apply_presence(variants, harvest_meta_mod.load()["records"])
     with hunting_horn.RECEIPT.open(encoding="utf-8") as receipt:
         hunting_horn.separate_marker(variants, harvest_meta_mod.load()["records"], json.load(receipt))

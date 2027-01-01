@@ -2204,6 +2204,30 @@ async function withCrossAdd(map, fn) {
       "no NC slot on the item -> pool unused");
   });
 
+  await test("#1340: Legendary Mineral supplies four distinct presences on the worn Warblade", async () => {
+    const { buildModel } = require("../web/model.js");
+    const data = normalizeDataset(JSON.parse(require("fs").readFileSync(path.join(__dirname, "../web/data/items.json"), "utf8")));
+    const id = "Reflection of the Warblade";
+    const blade = data.items.find(v => v.variant_id === id);
+    const marker = "Legendary Mineral";
+    const materials = ["Adamantine", "Byeshk", "Cold Iron", "Mithral"];
+    const adjacent = ["Enhancement Bonus (Weapon)", "The Warblade's Wrath", "Legendary Electric Storm", "Dripping with Magma"];
+    const targets = [marker, ...materials, ...adjacent, "Silver", "Crystal"];
+    const solve = (weapon, mlCap) => S.solveLexicographic(buildModel([weapon], {
+      mlCap, race: "Human", targets, slotConstraints: { "Main Hand": { type: "pin", variant_id: id } },
+    }), highs);
+    const result = await solve(blade, 33);
+    assert.strictEqual(result.status, "optimal");
+    assert.deepStrictEqual(targets.map(t => result.perTarget[t]), [1, 1, 1, 1, 1, 15, 1, 1, 1, 0, 0]);
+    assert.deepStrictEqual(blade.affixes.filter(a => a.via === marker).map(a => a.name), materials);
+    for (const t of materials) {
+      assert.deepStrictEqual(result.breakdown[t].map(a => [a.source, a.slot, a.via]), [[id, "Main Hand", marker]]);
+    }
+    const removed = await solve({ ...blade, affixes: blade.affixes.filter(a => a.name !== marker && a.via !== marker) }, 33);
+    assert.deepStrictEqual(targets.map(t => removed.perTarget[t]), [0, 0, 0, 0, 0, 15, 1, 1, 1, 0, 0]);
+    assert.strictEqual((await solve(blade, 32)).status, "infeasible");
+  });
+
   await test("enriched compendium item is solver-selectable end-to-end (real dataset)", async () => {
     const fs = require("fs");
     const { buildModel } = require("../web/model.js");
