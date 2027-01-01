@@ -1,4 +1,5 @@
 // #953/#951 — real catalog, real HiGHS; only the Wiki-verified paired Seeker bonus.
+const historicalVariant = require("./_historicalVariant");
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
@@ -12,7 +13,10 @@ const data = D.normalizeDataset(raw);
 const vendor = path.join(__dirname, '../web/vendor') + '/';
 const Highs = require(vendor + 'highs.js');
 const clone = x => JSON.parse(JSON.stringify(x));
-const item = id => clone(data.items.find(v => v.variant_id === id));
+const item = id => {
+  const live = clone(data.items.find(v => v.variant_id === id));
+  return id === "Dice" || id === "Epic Dice" ? historicalVariant(live) : live;
+};
 const isSlice = s => s.set === "Slice 'n Dice" || s.set === "Epic Slice 'n Dice";
 const active = r => r.setsActive.filter(isSlice);
 const setGrant = r => (r.breakdown.Seeker || []).filter(a => a.sourceKind === 'set');

@@ -2946,6 +2946,8 @@ def build() -> dict:
     # Apply the reviewed charged absorption labels after acquisition variants are expanded.
     from src.charged_absorption import correct_exports
     correct_exports(out["items"], GEARPLANNER_ITEMS_PATH, artifact_records, _wiki_affixes["records"])
+    from src import source_dispositions
+    source_dispositions.annotate(out["items"], GEARPLANNER_ITEMS_PATH, artifact_records)
 
     # build_id hashes the full assembled dataset (everything except metadata) so
     # drift in sets, augments, or crafting inputs — not just base variants —

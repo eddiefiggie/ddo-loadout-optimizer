@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 01012027.1 keeps 225 entries marked **Source verification pending** in Browse, inventory and saved loadouts. New solves exclude them. If you pinned one, remove or replace it in Gear pool before solving. [How verification works](docs/wiki-evidence/source-dispositions.md) (#911).
+
 Build 12302026.2 stops awarding Tendon Slice on the level 15 Wallwatch Circlet. The Wiki reports that the effect does not proc. The legendary version is unchanged. Found during the catalog audit (#911).
 
 Build 12302026.1 restores Whisperchain’s missing Insight bonus to damage on attacks that qualify as Sneak Attacks, including for non-Rogues. Levels 16, 17, 18, 23, 24 and 25 grant +2, +2, +3, +5, +6 and +8 damage respectively. Found during the catalog audit (#1338).
@@ -364,7 +366,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12302026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 01012027.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

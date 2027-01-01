@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("node:assert/strict");
 const {atest} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
@@ -53,7 +54,10 @@ atest("#1467 preserve owned pins, routes and AC without anonymous checks", async
     const stat = idx < 9 ? "None" : "";
     const query = {mlCap:36, race:v.type==="Docents"?"Warforged":"Human", targets:[stat, "Armor Class"],
       slotConstraints:{[slot]:{type:"pin",variant_id:name}}};
-    const result = await solveLexicographic(buildModel(pool,query),highs);
+    const current = await solveLexicographic(buildModel(pool,query),highs);
+    const lucky = name === "Lucky Hat";
+    if (!lucky) assert.match(current.reason, /Source verification pending/);
+    const result = lucky ? current : await solveLexicographic(buildModel([historicalVariant(v)],query),highs);
     assert.equal(result.status,"optimal");
     assert.equal(result.chosen[0].variant.variant_id,name);
     assert.equal(result.effective[stat] ?? 0,0);

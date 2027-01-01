@@ -911,6 +911,7 @@ function acquisitionConflict(v, query) {
 }
 
 function variantConflict(v, query, gates) {
+  if (v.source_pending) return "Source verification pending";
   if (v.preview_only === true) return "this item was only released on Lamannia";
   const g = gates || queryGates(query);
   // Verification: a gate for the solver's filter. Never surfaces from a pin because
@@ -1282,7 +1283,9 @@ function slotReachabilityFor(stat, variants, pools) {
   // --- native affixes on equippable items ---------------------------------
   const hosts = [];
   const augments = [];
-  for (const v of variants) (_isAugment(v) ? augments : hosts).push(v);
+  for (const v of variants) {
+    if (!v.source_pending) (_isAugment(v) ? augments : hosts).push(v);
+  }
   for (const v of hosts) addHost(v, "native", null, _typesSupplying(v, stat));
 
   // --- augments, joined to hosts by the host's DECLARED colour -------------
@@ -1405,6 +1408,8 @@ function slotReachabilityReport(stat, variants, query, pools) {
     open,
     closedByFilters: all.filter((r) => !openKeys.has(key(r))),
     anyCatalogRoute: all.length > 0,
+    ...(!all.length && variants.some(v => v.source_pending && _typesSupplying(v, stat).length)
+      ? {sourcePending: true} : {}),
   };
 }
 
@@ -2162,6 +2167,9 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
     seal = seal.filter(o => !["Gloom", "Mist", "Fire", "Undeath"].includes(o.seal_type));
     viktranium = viktranium.filter(o => !acquisitionConflict(o, query));
   }
+  // Record blocked pins before pool filters. Missing a pin must never allow a substitute.
+  const requested = new Set(Array.from(queryGates(query).pinnedIds, originalIdOf));
+  const sourcePendingPins = variants.filter(v => v.source_pending && requested.has(variantKey(v))).map(variantKey);
   const originView = originExclusionView(query.excludedTypes);
   [variants, dinoInserts, nearlyComplete, viktranium, seal, membershipSetDefs,
     legendaryGreenSteel, augmentSetDefs, nearlyCompletePerItem, essenceCrafting, slavers] =
@@ -2677,7 +2685,7 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
   const _setPins = classifySetPins(query, elig, augmentSetDefs, membershipSetDefs, _setAugGated);
 
   return originView.restore({
-    query, targets: query.targets, worn, augments,
+    query, targets: query.targets, worn, augments, sourcePendingPins,
     // #742 — gate 3 rides on the model rather than being re-read from the query
     // in solver.js, so the solver and the pool agree on one resolved set.
     pinnedAugments: pinnedAugs,

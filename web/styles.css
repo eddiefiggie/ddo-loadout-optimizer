@@ -279,6 +279,7 @@ button.primary:hover { filter: brightness(1.08); }
 }
 .badge.verified { background: rgba(67,197,158,0.16); color: var(--verified); border: 1px solid rgba(67,197,158,0.5); }
 .badge.quarantined { background: rgba(224,164,74,0.14); color: var(--quarantined); border: 1px solid rgba(224,164,74,0.5); }
+.badge.source-pending { text-transform: none; }
 .badge.indexed { background: rgba(152,162,179,0.12); color: var(--muted); border: 1px solid var(--border); }
 /* #262 — the no-known-drop-source disclosure badge (browse rows) */
 .badge.no-drop { background: rgba(224,164,74,0.14); color: var(--quarantined); border: 1px solid rgba(224,164,74,0.5); }

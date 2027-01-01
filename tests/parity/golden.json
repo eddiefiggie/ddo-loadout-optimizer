@@ -1,6 +1,6 @@
 {
  "schema_note": "U8 forward golden guard — ratified post-overhaul accepted solves (perTarget, effective, chosen slot+variant). Regenerate with: node tests/parity/capture_golden.js",
- "generated": "2026-12-06",
+ "generated": "2027-01-01",
  "dataset": "web/data/items.json (9232 items)",
  "fixture_count": 24,
  "solves": {
@@ -150,13 +150,13 @@
    "status": "optimal",
    "perTarget": {
     "Constitution": 37,
-    "Physical Sheltering": 131,
+    "Physical Sheltering": 130,
     "Magical Sheltering": 146,
     "Fortification": 283
    },
    "effective": {
     "Constitution": 37,
-    "Physical Sheltering": 131,
+    "Physical Sheltering": 130,
     "Magical Sheltering": 146,
     "Fortification": 283
    },
@@ -167,7 +167,7 @@
     },
     {
      "slot": "Belt",
-     "variant": "Lindal's Mighty Belt"
+     "variant": "Braided Cutcord"
     },
     {
      "slot": "Boots",
@@ -183,15 +183,15 @@
     },
     {
      "slot": "Gloves",
-     "variant": "The Cruel Hands of Fate"
+     "variant": "Legendary Jetscale Gauntlets"
     },
     {
      "slot": "Goggles",
-     "variant": "Legendary Mining Lenses"
+     "variant": "Legendary Electric Eyes"
     },
     {
      "slot": "Helmet",
-     "variant": "Epic Emerald Gaze"
+     "variant": "Epic Minos Legens"
     },
     {
      "slot": "Main Hand",
@@ -207,11 +207,11 @@
     },
     {
      "slot": "Ring",
-     "variant": "Legendary Nocturne Ring"
+     "variant": "Legendary Band of Faith and Fortress"
     },
     {
      "slot": "Ring",
-     "variant": "Ring of Shadows (level 23)"
+     "variant": "Legendary Nocturne Ring"
     },
     {
      "slot": "Trinket",
@@ -254,7 +254,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Epic Emerald Gaze"
+     "variant": "Epic Minos Legens"
     },
     {
      "slot": "Main Hand",
@@ -469,7 +469,7 @@
     },
     {
      "slot": "Belt",
-     "variant": "Lindal's Mighty Belt"
+     "variant": "Legendary Belt of the Ram"
     },
     {
      "slot": "Boots",
@@ -493,7 +493,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Aspect of the Wild Hunt"
+     "variant": "Legendary Helm of Workplace Safety"
     },
     {
      "slot": "Main Hand",
@@ -524,14 +524,14 @@
     "Vertigo": 35,
     "Shatter": 35,
     "Constitution": 36,
-    "Physical Sheltering": 126
+    "Physical Sheltering": 125
    },
    "effective": {
     "Stunning": 37,
     "Vertigo": 35,
     "Shatter": 35,
     "Constitution": 36,
-    "Physical Sheltering": 126
+    "Physical Sheltering": 125
    },
    "chosen": [
     {
@@ -540,7 +540,7 @@
     },
     {
      "slot": "Belt",
-     "variant": "Lindal's Mighty Belt"
+     "variant": "Legendary Belt of the Ram"
     },
     {
      "slot": "Boots",
@@ -552,7 +552,7 @@
     },
     {
      "slot": "Cloak",
-     "variant": "Legendary Cloak of Summer"
+     "variant": "Legendary Cloak of the Warblade"
     },
     {
      "slot": "Gloves",
@@ -603,7 +603,7 @@
    "chosen": [
     {
      "slot": "Armor",
-     "variant": "Epic Docent of Grace"
+     "variant": "Legendary Vambraces of Inner Light"
     },
     {
      "slot": "Belt",
@@ -631,7 +631,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Epic Sacred Helm"
+     "variant": "Legendary Shining Crest of St. Markus"
     },
     {
      "slot": "Main Hand",
@@ -651,7 +651,7 @@
     },
     {
      "slot": "Ring",
-     "variant": "Epic Sacred Band"
+     "variant": "Legendary Neglected Wedding Ring"
     },
     {
      "slot": "Trinket",
@@ -674,7 +674,7 @@
    "chosen": [
     {
      "slot": "Armor",
-     "variant": "Epic Docent of Grace"
+     "variant": "Legendary Vambraces of Inner Light"
     },
     {
      "slot": "Belt",
@@ -702,7 +702,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Epic Sacred Helm"
+     "variant": "Legendary Shining Crest of St. Markus"
     },
     {
      "slot": "Main Hand",
@@ -722,7 +722,7 @@
     },
     {
      "slot": "Ring",
-     "variant": "Epic Sacred Band"
+     "variant": "Legendary Neglected Wedding Ring"
     },
     {
      "slot": "Trinket",

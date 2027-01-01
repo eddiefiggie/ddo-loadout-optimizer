@@ -328,7 +328,8 @@ function equippedRow(label, pick, slotConstraints, satisfied, maps, augById, own
   const locked = c && c.type === "empty";
   const owned = ownedInfo || { mode: false, augments: false, slotsCovered: new Set() };
   const v = pick ? pick.variant : null;
-  const canPin = v && !locked;
+  const pending = v && (v.source_pending || prioCtx?.pendingIds?.has(Proj.itemIdOf(v)));
+  const canPin = v && !locked && !pending;
   // U4/F1+F2 — per-ROW identity. A Ring slot shares the label "Ring" across both
   // rows, so pin/free must target THIS row's variant (not the whole slot) and the
   // "pinned" badge must fire only when THIS row's item is one of the slot's pins.
@@ -336,7 +337,7 @@ function equippedRow(label, pick, slotConstraints, satisfied, maps, augById, own
   const rowPinned = !!(c && c.type === "pin" && rowId && _pinnedVariantIds(c).includes(rowId));
   const ctl = `<button class="pd-ctl" data-slot="${esc(label)}" title="constrain this slot" aria-label="constrain ${esc(label)}">&#9881;</button>`;
   const menu = `<div class="pd-menu" hidden>
-    <button data-act="pin" data-slot="${esc(label)}" data-variant="${canPin ? esc(rowId) : ""}"${canPin ? "" : " disabled"}>Pin this item</button>
+    <button data-act="pin" data-slot="${esc(label)}" data-variant="${canPin ? esc(rowId) : ""}"${canPin ? "" : " disabled"}>${pending ? "Source verification pending" : "Pin this item"}</button>
     <button data-act="empty" data-slot="${esc(label)}">Lock empty</button>
     <button data-act="free" data-slot="${esc(label)}" data-variant="${v ? esc(rowId) : ""}">Free (optimize)</button>
     <button data-act="override" data-slot="${esc(label)}" data-variant="${v ? esc(rowId) : ""}"${v && !locked ? "" : " disabled"}>Correct a bonus type…</button>
@@ -2103,6 +2104,7 @@ const NOTICE_ENTRY_SUBJECTS = {
   // about the answer ("your own items"), not for the mechanism that produced it.
   "player-authored": "your own items",
   "stat-not-in-data": "stat not in data",
+  "stat-source-pending": "source verification pending",
   "stat-filtered-out": "stat filtered out",
   "gear-ml-floor": "gear ML floor",
   "floor-not-reached": "floor not reached",
@@ -2457,8 +2459,9 @@ var _resultsPoolStatNames = (typeof poolStatNames !== "undefined")
 
 /** True when the whole dataset carries the stat somewhere — used only to tell the
  *  two causes apart, and only for stats already known to be pool-unreachable. */
-function datasetHasStat(dataset, stat) {
+function datasetHasStat(dataset, stat, pending = false) {
   for (const v of (dataset && dataset.items) || []) {
+    if (!!v.source_pending !== pending) continue;
     for (const a of v.affixes || []) if ((a.name != null ? a.name : a.stat) === stat) return true;
     for (const s of v.scaling || []) if (s && s.stat === stat) return true;
     for (const t of v.parsed_set_bonuses || []) {
@@ -2539,9 +2542,13 @@ function zeroSourceNoticeEntries(query, result, model, dataset) {
   // site (mirrors the `stat === _UTILITY_SENTINEL` exclusion above).
   const unsourced = targets.filter((t) => t !== _UTILITY_SENTINEL && !reachable.has(t));
   if (!unsourced.length) return [];
-  // Two causes, two different player actions.
-  const absent = [], filtered = [];
-  for (const t of unsourced) (datasetHasStat(dataset, t) ? filtered : absent).push(t);
+  // Widening filters cannot restore items awaiting source verification.
+  const absent = [], filtered = [], pending = [];
+  for (const t of unsourced) {
+    if (datasetHasStat(dataset, t)) filtered.push(t);
+    else if (datasetHasStat(dataset, t, true)) pending.push(t);
+    else absent.push(t);
+  }
   // The filtered branch deliberately does NOT name a single cause. The pool the
   // solver sees is the product of the ML band, the gear pool, the character gates
   // AND the dominance pre-filter, and this function cannot tell which one removed
@@ -2565,7 +2572,7 @@ function zeroSourceNoticeEntries(query, result, model, dataset) {
   // projection.js deliberately falls back to, which is why the fallback stays.
   const removedByRung = _rungRemovedStats(dataset, rung);
   return Proj.zeroSourceNoticeEntries({
-    absent,
+    pending, absent,
     filtered,
     owned,
     rungRestricts: filtered.some((s) => removedByRung.has(s)),
@@ -2668,6 +2675,10 @@ function renderResults(container, { model, result, query, dataset, highs, onAfte
     return;
   }
 
+  // Saved totals come from the snapshot. Resolve availability against today's
+  // catalog (including second copies) without modifying that historical record.
+  const pendingIds = Proj.sourcePendingIds(result, dataset);
+  if (pendingIds.size || model?.sourcePendingPins?.length) highs = null;
   const optimum = result;
   // #499 — the upgrade bar: the most a suggestion may cost any one ranked
   // priority, as a percentage of that priority's total. Ships at
@@ -2731,6 +2742,7 @@ function renderResults(container, { model, result, query, dataset, highs, onAfte
     canUpgrade: canFindUpgrades(), upgradeBar: barPct });
   container.innerHTML = `
     ${banner}
+    ${pendingIds.size ? `<p role="alert"><strong>Source verification pending</strong> — ${esc([...pendingIds].join(", "))}. Saved totals are historical. New builds exclude these items. Remove or replace affected pins to optimize.</p>` : ""}
     ${noticePanel(notices, { latched: !!notesSeen })}
     <div class="active-build-bar" hidden>
       <span class="active-build-msg"></span>
@@ -2780,7 +2792,7 @@ function renderResults(container, { model, result, query, dataset, highs, onAfte
   // than only at first render.
   function renderBuild(build) {
     activeBuild = build;
-    const v = buildViews(build, model, query, { concessions: build === optimum && canProbeConcession() });
+    const v = buildViews(build, model, query, { pendingIds, concessions: build === optimum && canProbeConcession() });
     q("#rp-doll").innerHTML = v.paperdoll;
     q("#rp-weapons").innerHTML = v.weapons;
     q("#rp-cards").innerHTML = v.cards;
@@ -3537,7 +3549,7 @@ function buildViews(build, model, query, opts) {
     for (const g of groups) {
       const pick = g.indices.map((i) => picks[i]).filter(Boolean)[0] || null;
       rows.push(equippedRow(slot.slot, pick, query.slotConstraints, satisfied, maps, augById, ownedInfo, contributors,
-        { result: build, attr, targets: query.targets, copies: g.count,
+        { result: build, attr, targets: query.targets, pendingIds: opts?.pendingIds, copies: g.count,
           copyPicks: g.indices.map((i) => picks[i]).filter(Boolean) }));
     }
     for (let r = picks.length; r < cardinality; r++) {

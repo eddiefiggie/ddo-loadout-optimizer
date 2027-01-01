@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const { test } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
@@ -11,7 +12,10 @@ test("Eight fixed Wizardry suffixes grant their printed SP and stack by Enhancem
   const {dataset, highs} = await solveEnv();
   const names = ["Mysterious Bauble", "Amara's Belt", "Singed Belt", "Telvi's Sash",
     "Thamor's Belt", "Tokala's Belt", "Epic Eye of the Beholder", "Shadowmail (level 25)"];
-  const items = names.map(name => dataset.items.find(item => item.variant_id === name));
+  const items = names.map(name => {
+    const item = dataset.items.find(item => item.variant_id === name);
+    return name === "Epic Eye of the Beholder" ? historicalVariant(item) : item;
+  });
   async function solve(picks) {
     const slotConstraints = Object.fromEntries(picks.map(item =>
       [item.slot, {type: "pin", variant_id: item.variant_id}]));

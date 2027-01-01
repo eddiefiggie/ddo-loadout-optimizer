@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const {test} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
@@ -106,7 +107,7 @@ for (const [ml, hit, damage, hp] of [
   test("#1338 Whisperchain ML" + ml + " keeps qualifying attack and damage independent", async () => {
     const {dataset, highs} = await solveEnv();
     const get = id => dataset.items.find(v => v.variant_id === id);
-    const armor = get("Whisperchain (level " + ml + ")");
+    const armor = historicalVariant(get("Whisperchain (level " + ml + ")"));
     const targets = ["Deception", "Sneak Attack Damage", "Accuracy", "Deadly",
       "Sneak Attack Dice", "Improved Deception", "Bluff", "False Life"];
     const query = {race: "Human", mlCap: ml, targets};

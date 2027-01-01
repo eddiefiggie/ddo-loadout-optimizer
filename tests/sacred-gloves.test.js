@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const { test } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
@@ -32,7 +33,10 @@ test("#1267 Scoped turning descriptions preserve the saved target and scored con
     ["Legendary Band of the Holy Way", [14, 14, 0, 0, 0]],
     ["Chainmail Coif", [6, 6, 3, 0, 0]],
   ]) {
-    const item = dataset.items.find(i => i.variant_id === name);
+    const live = dataset.items.find(i => i.variant_id === name);
+    const item = ["Chainmail Coif", "Epic Chainmail Coif", "Legendary Chainmail Coif", "Epic Sacred Helm",
+      "Legendary Sacred Helm", "The Dark Six-Fingered Glove", "Legendary The Dark Six-Fingered Glove",
+      "Band of the Holy Way", "Legendary Band of the Holy Way"].includes(name) ? historicalVariant(live) : live;
     const marker = name.includes("Band of the Holy Way") ? (expected[0] === 7 ? "Lesser Turning" : "Greater Turning") : null;
     const solveTargets = marker ? [...targets, marker] : targets;
     const result = await solveLexicographic(buildModel([item], {

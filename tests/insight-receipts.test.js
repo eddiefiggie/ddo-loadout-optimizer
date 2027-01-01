@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("node:assert/strict");
 const { test } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
@@ -15,7 +16,8 @@ test("engraved Seeker and four-element resistance use one Insight channel per ta
     ["Horseshoe Crab Shield (level 26)", 5], ["Barnacled Buckler", 10],
     ["Jeweled Cloak (level 23)", 10], ["Jeweled Cloak (level 24)", 10], ["Jeweled Cloak (level 25)", 10],
   ]) {
-    const host = dataset.items.find(i => i.variant_id === id);
+    const live = dataset.items.find(i => i.variant_id === id);
+    const host = id.endsWith("Helm of the Warblade") ? historicalVariant(live) : live;
     const slot = host.slot === "Weapon" ? "Main Hand" : host.slot;
     const stats = value === 10 ? elements : ["Seeker"];
     const targets = [...stats, "Sonic Resistance"];

@@ -3155,6 +3155,10 @@ async function probeConcession(model, program, highs, stat, targetList, perTarge
 }
 
 async function solveLexicographic(model, highs, opts = {}) {
+  if (model.sourcePendingPins && model.sourcePendingPins.length) {
+    return {status: "infeasible", failure: "infeasible",
+      reason: "Source verification pending. Remove or replace these pins: " + model.sourcePendingPins.join(", ")};
+  }
   const tierCleanup = (typeof window !== "undefined" && window.DatasetNormalizer || require("./dataset.js")).retireMetadataTargets(model);
   if (tierCleanup.notice) model = { ...model, ...tierCleanup.changes };
   let program = buildProgram(model);

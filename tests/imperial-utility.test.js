@@ -57,7 +57,7 @@ test('Imperial Utility: real solves secure either carrier once without sonic cre
   assert.deepStrictEqual(ranked.utilityOrdered.unsecured, [{name:NAME, reason:'outbid'}]);
   assert.ok(ranked.chosen.some(c => c.variant.source_item === control.source_item));
   // A filtered pool with ordinary gear but no carrier.
-  const ordinary = ds.items.find(i => i.slot === 'Necklace' && !i.artifact && i.ml <= 34 && !i.affixes.some(a => a.name === NAME));
+  const ordinary = ds.items.find(i => i.slot === 'Necklace' && !i.source_pending && !i.artifact && i.ml <= 34 && !i.affixes.some(a => a.name === NAME));
   assert.ok(ordinary);
   const missing = await S.solveLexicographic(model([ordinary], [NAME]), highs);
   assert.deepStrictEqual(missing.utilityOrdered.unsecured, [{name:NAME, reason:'unreachable'}]);

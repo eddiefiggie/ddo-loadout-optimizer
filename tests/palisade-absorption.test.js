@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const {test} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
@@ -18,7 +19,8 @@ test("#1322 Palisade absorbs curses passively in its off-hand slot", async () =>
     ["Reflection of the Artblade", "Main Hand", [1, 0, 0, 0]]
   ];
   for (const [name, slot, expected] of cases) {
-    const host = dataset.items.find(i => i.variant_id === name);
+    const live = dataset.items.find(i => i.variant_id === name);
+    const host = name === "Reflection of the Artblade" ? historicalVariant(live) : live;
     const result = await solveLexicographic(buildModel([host], {mlCap: host.ml, race: "Human",
       targets, slotConstraints: {[slot]: {type: "pin", variant_id: name}}}), highs);
     assert.strictEqual(result.status, "optimal");

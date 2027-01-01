@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const {test} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
@@ -12,7 +13,7 @@ test("Red dragon helms keep their conditional fire caster levels in Browse and R
   const target = "Improved Fire Augmentation";
   for (const [id, strength] of [["Perfected Helm of the Red Dragon", 14],
     ["Legendary Helm of the Red Dragon", 14], ["Epic Helm of the Red Dragon", 9]]) {
-    const host = dataset.items.find(x => x.variant_id === id);
+    const host = historicalVariant(dataset.items.find(x => x.variant_id === id));
     const result = await solveLexicographic(buildModel([host], {mlCap: 30, includeArtifact: true,
       targets: [target, "Strength"], slotConstraints: {Helmet: {type: "pin", variant_id: id}}}), highs);
     assert.strictEqual(result.status, "optimal");

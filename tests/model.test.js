@@ -1105,7 +1105,7 @@ test("#90 case 3: a real docent is eligible for a Bladeforged (and Warforged) at
 const REAL_ICONIC = data.items.find((x) => x.source_item === "Hidden Armlets");
 const REAL_UNGATED = data.items.find((x) => x.source_item === "Cowl of the Drow Devotee");
 const REAL_BLADEFORGED = data.items.find(
-  (x) => x.race_req === "Bladeforged" && x.slot !== "Armor");
+  (x) => x.race_req === "Bladeforged" && x.slot !== "Armor" && !x.source_pending);
 
 test("#740 dataset tag: Hidden Armlets carries its wiki-stated race lock", () => {
   assert.ok(REAL_ICONIC, "Hidden Armlets missing from dataset");

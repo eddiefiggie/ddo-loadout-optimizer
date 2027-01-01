@@ -51,6 +51,7 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
    *  Values may be a string or an array of lines; `noticeLines` normalizes both, so
    *  a new notice needs one row here and no renderer change at all. */
   const CHARACTER_NOTICES = [
+    { key: "sourcePendingNotice", csv: "Source verification pending" },
     { key: "creditNotice", csv: "Declared" },
     { key: "saturationNotice", csv: "Saturated" },
     { key: "outbidNotice", csv: "Outbid" },
@@ -337,10 +338,10 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
 
   // ---- Markdown ----
 
-  function toMarkdown(rec) {
-    const view = Proj.project(rec);
+  function toMarkdown(rec, dataset) {
+    const view = Proj.project(rec, dataset);
     let out = `# ${mdEsc(view.character.name)}\n\n`;
-    out += `_Optimal loadout — built with the DDO Loadout Optimizer._\n\n`;
+    out += `_${view.character.sourcePendingNotice ? "Historical" : "Optimal"} loadout — built with the DDO Loadout Optimizer._\n\n`;
     // U4 (R9) — the qualifier must ride with the claim it qualifies. A shared build
     // asserting an optimal loadout, with a player-typed number folded into its
     // totals and no statement that it was unverified, is exactly the
@@ -422,10 +423,10 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
 
   // ---- BBCode ----
 
-  function toBBCode(rec) {
-    const view = Proj.project(rec);
+  function toBBCode(rec, dataset) {
+    const view = Proj.project(rec, dataset);
     let out = `[b]${bbEsc(view.character.name)}[/b]\n`;
-    out += `[i]Optimal loadout — built with the DDO Loadout Optimizer.[/i]\n\n`;
+    out += `[i]${view.character.sourcePendingNotice ? "Historical" : "Optimal"} loadout — built with the DDO Loadout Optimizer.[/i]\n\n`;
     for (const n of CHARACTER_NOTICES)
       for (const line of noticeLines(view.character, n.key)) out += `[i]${bbEsc(line)}[/i]\n\n`;
     out += view.character.constraints.filter(([k]) => k !== "Character").map(([k, v]) => `[b]${bbEsc(k)}:[/b] ${bbEsc(v)}`).join(" | ") + "\n\n";
@@ -501,8 +502,8 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
 
   // ---- CSV ----
 
-  function toCsv(rec) {
-    const view = Proj.project(rec);
+  function toCsv(rec, dataset) {
+    const view = Proj.project(rec, dataset);
     const rows = [];
     for (const [k, v] of view.character.constraints) rows.push(csvRow([k, v]));
     for (const n of CHARACTER_NOTICES)
@@ -588,8 +589,8 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
 
   // ---- print-friendly HTML fragment ----
 
-  function toPrintHtml(rec) {
-    const view = Proj.project(rec);
+  function toPrintHtml(rec, dataset) {
+    const view = Proj.project(rec, dataset);
     let h = `<h1>${htmlEsc(view.character.name)}</h1>`;
     h += `<p class="pc">${view.character.constraints.filter(([k]) => k !== "Character").map(([k, v]) => `<strong>${htmlEsc(k)}:</strong> ${htmlEsc(v)}`).join(" &middot; ")}</p>`;
     for (const n of CHARACTER_NOTICES)
@@ -694,14 +695,14 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
   // by reference. The only caller stringifies immediately (safe). The future
   // import/compare effort MUST deep-clone (or treat the envelope as read-only) before
   // retaining or mutating it, or it would edit the user's saved build in place.
-  function toPortableJSON(rec, nowIso) {
+  function toPortableJSON(rec, nowIso, dataset) {
     return {
       format: "ddo-loadout/v1",
       schema_version: 1,
       exported_at: nowIso || (typeof Date !== "undefined" ? new Date().toISOString() : null),
       app_build_id: (rec && rec.stampedBuildId) || null,
       core: rec,
-      resolved: Proj.project(rec),
+      resolved: Proj.project(rec, dataset),
     };
   }
 
@@ -734,7 +735,7 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
     const c = ctx || {};
     const inputs = (rec && rec.inputs) || {};
     const owned = inputs.pool === "owned";
-    return Object.assign(toPortableJSON(rec, c.nowIso), {
+    return Object.assign(toPortableJSON(rec, c.nowIso, c.dataset), {
       report: {
         app_build: c.appBuild || null,
         dataset_build: (rec && rec.stampedBuildId) || null,
@@ -805,8 +806,8 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
   // The importable half plus the record half, split by a single blank line —
   // DDOBuilder's file parser stops at the first empty line, so everything below
   // is invisible to it and fully visible to a reader.
-  function toGearset(rec) {
-    const view = Proj.project(rec);
+  function toGearset(rec, dataset) {
+    const view = Proj.project(rec, dataset);
     const inputs = (rec && rec.inputs) || {};
 
     // Group chosen items by app slot so the two Ring rows can be consumed in order.
@@ -832,6 +833,7 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
     const say = (s) => rl.push(`# ${gsInline(s)}`.replace(/\s+$/, ""));
     say(`${view.character.name} — DDO Loadout Optimizer`);
     say("Everything below this point is ignored by DDOBuilderV2's importer.");
+    if (view.character.sourcePendingNotice) say(view.character.sourcePendingNotice);
     rl.push("#");
     say("Solve inputs");
     const ml = inputs.ml == null ? null : inputs.ml;

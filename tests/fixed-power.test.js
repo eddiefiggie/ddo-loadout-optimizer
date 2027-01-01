@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const { test } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
@@ -10,7 +11,7 @@ const { solveLexicographic } = require("../web/solver");
 
 test("Reviewed fixed Power suffixes grant their SP amounts and share Enhancement stacking", async () => {
   const {dataset, highs, vocab} = await solveEnv();
-  const robe = dataset.items.find(item => item.variant_id === "Necromantic Robe");
+  const robe = historicalVariant(dataset.items.find(item => item.variant_id === "Necromantic Robe"));
   const goggles = dataset.items.find(item => item.variant_id === "Arcane Goggles");
   async function power(items) {
     const slotConstraints = Object.fromEntries(items.map(x => [x.slot, {type: "pin", variant_id: x.variant_id}]));
@@ -30,7 +31,7 @@ test("Reviewed fixed Power suffixes grant their SP amounts and share Enhancement
   ];
   for (const [amount, names] of expected) {
     for (const name of names) {
-      const item = dataset.items.find(x => x.variant_id === name);
+      const item = name === robe.variant_id ? robe : dataset.items.find(x => x.variant_id === name);
       assert.strictEqual(await power([item]), amount, name);
       assert.ok(affixText(item).includes("Power +" + amount), name);
       assert.ok(equippedBody(item, -1, null, new Map()).includes(">Power +" + amount + "<"), name);

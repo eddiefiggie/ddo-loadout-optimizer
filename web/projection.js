@@ -1838,6 +1838,7 @@
     const open = report.open || [];
     const closed = report.closedByFilters || [];
     if (!open.length && !closed.length) {
+      if (report.sourcePending) return [`Source verification pending for ${stat}. These items cannot be recommended.`];
       // Never-existed. Deliberately does NOT mention filters: blaming a gate that
       // was never shut sends the player hunting for a setting to change.
       return report.anyCatalogRoute === false
@@ -1911,6 +1912,7 @@
     const open = report.open || [];
     const closed = report.closedByFilters || [];
     if (!open.length && !closed.length) {
+      if (report.sourcePending) return slotReachabilityLines(stat, report)[0];
       // Never-existed. Same sentence as the full form, deliberately verbatim: it
       // is the same fact, and two wordings for it would drift apart.
       return report.anyCatalogRoute === false
@@ -3060,10 +3062,25 @@
     return out;
   }
 
+  // Resolve historical choices against the current catalog when available.
+  // Never patch the portable core or rely on an old saved availability flag.
+  function sourcePendingIds(snap, dataset) {
+    const variants = ((snap && snap.chosen) || []).map(c => c.variant).filter(Boolean);
+    const ids = new Set(variants.map(v => itemIdOf(v)));
+    const rows = (dataset && dataset.items) || variants;
+    return new Set(rows.filter(v => v.source_pending && ids.has(itemIdOf(v))).map(v => itemIdOf(v)));
+  }
+
+  function sourcePendingNotice(snap, dataset) {
+    const ids = [...sourcePendingIds(snap, dataset)];
+    return ids.length ? "Source verification pending — " + ids.join(", ") +
+      ". Saved totals are historical. New solves exclude these items." : null;
+  }
+
   /** Turn a saved record into the resolved content model every output renders from.
    *  Header from `rec.name`/`rec.inputs`; loadout/sets/attribution from `rec.snapshot`.
    *  Attribution covers the ranked priority stats only (in priority order). */
-  function project(rec) {
+  function project(rec, dataset) {
     const snap = (rec && rec.snapshot) || {};
     const chosen = snap.chosen || [];
     const augAssign = assignAugments(chosen, snap.augmentsPlaced, canonicalSetAugments(snap));
@@ -3202,6 +3219,7 @@
         // U4 (R9) — the declared-credit qualifier travels with the shared
         // content model, so every export renders it from the same source the
         // app's bound notice does. Empty array when nothing was declared.
+        sourcePendingNotice: sourcePendingNotice(snap, dataset),
         creditNotice: creditNoticeLines(snap),
         // #239 — the saturation and free-slot disclosures travel with the shared
         // content model for the same reason the credit qualifier does: a
@@ -3818,6 +3836,10 @@
     const absent = f.absent || [];
     const filtered = f.filtered || [];
     const entries = [];
+    if (f.pending && f.pending.length) {
+      entries.push({ id: "stat-source-pending", title: "SOURCE VERIFICATION PENDING", class: NOTICE_QUALIFYING,
+        sentence: `Items carrying ${f.pending.map(s => e(s)).join(", ")} are awaiting source verification. Changing filters cannot make those items eligible.` });
+    }
     if (absent.length) {
       entries.push({ id: "stat-not-in-data", title: "STAT NOT IN DATA", class: NOTICE_QUALIFYING,
         sentence: `Nothing in the current data carries ${absent.map((s) => e(s)).join(", ")}`
@@ -3947,7 +3969,7 @@
     // #335 U4 — the render-layer ×2 collapse and its derived receipt line.
     collapseTwins, secondCopyContribution, itemIdOf,
     // resolved-view assembler
-    project, creditNoticeLines, saturationNoticeLines, emptySlotNoticeLines,
+    project, sourcePendingIds, sourcePendingNotice, creditNoticeLines, saturationNoticeLines, emptySlotNoticeLines,
     absorptionQuarantineNoticeLines, declaredCreditsLine, overridesLine, overrideNoticeLines,
     correctionReport,
     // #91 (U6) — the one utility sentence + the tier's display name (from

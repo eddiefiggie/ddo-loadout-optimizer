@@ -1,4 +1,5 @@
 "use strict";
+const historicalVariant = require("./_historicalVariant");
 const assert = require("assert");
 const {test} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
@@ -101,7 +102,7 @@ test("#1432 separate spell and curse presence, no addition and no global clicky 
     ["Jeweled Cloak (level 12)", spell, 1], ["Palisade, the Ward of Karliath", curse, 1],
     ["Pale Lavender Ioun Stone (unsuppressed)", spell, 0], ["Reflection of the Artblade", curse, 0],
   ]) {
-    const v = item(name), legacy = stat + " clicky";
+    const v = value ? item(name) : historicalVariant(item(name)), legacy = stat + " clicky";
     if (!value) {
       assert.ok(affixText(v).includes("✓ " + legacy));
       assert.strictEqual((await solve([v], pinned([v], [stat]))).effective[stat], 0);
