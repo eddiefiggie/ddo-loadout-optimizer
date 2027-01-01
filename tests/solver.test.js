@@ -1742,6 +1742,7 @@ async function withCrossAdd(map, fn) {
     const a = await S.solveLexicographic(withHost, highs);
     assert.strictEqual(a.effective.Constitution, 14, "placed into the open Scale slot");
     assert.ok(a.dinoPlaced.some((d) => d.affixes.some((x) => x.stat === "Constitution")), "reported as placed");
+    assert.strictEqual(a.breakdown.Constitution[0].source, "Scale insert", "unnamed legacy insert");
 
     const noHost = {
       targets: ["Constitution"], mlCap: 34,
