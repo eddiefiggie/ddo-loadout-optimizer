@@ -387,7 +387,18 @@ def test_only_verified_hosts_get_live_menus():
 def test_the_built_dataset_gives_every_essence_host_its_menus():
     """End of the pipeline: every verified host that declares a menu — 3 Gem tiers
     plus 39 Rune Arm, 1 Ring and 1 Melee blank — with slots naming its OWN family
-    and all three menus, so nothing can craft across families."""
+    and exactly the menus available on that host."""
+    import csv
+    from urllib.parse import unquote
+
+    # #1366: independently match the printed host levels, not a filter on
+    # emitted menus. Unknown-level projectors are not named crafting hosts.
+    with open(os.path.join(ROOT, "data", "seed", "compendium", "rune_arm_craftability.csv"),
+              encoding="utf-8", newline="") as stream:
+        arms = {unquote(r["item_path"].removeprefix("/page/Item:")).replace("_", " "): int(r["printed_ml"])
+                for r in csv.DictReader(stream) if r["printed_ml"] != "???"}
+    low = {name for name, ml in arms.items() if 1 <= ml < 10}
+    assert len(arms) == 39 and len(low) == 23
     hosts = {it["source_item"]: it for it in _dataset()["items"] if it.get("essence_slots")}
     assert len(hosts) == 44, sorted(hosts)
     # 397c673 — the `[Crafted]` suffix is gone: upstream collapsed each twin onto its
@@ -402,7 +413,11 @@ def test_the_built_dataset_gives_every_essence_host_its_menus():
         assert len(fams) == 1, f"{name} declares menus in more than one family: {fams}"
         fam = fams.pop()
         by_family[fam] = by_family.get(fam, 0) + 1
-        assert [s["menu"] for s in it["essence_slots"]] == ["Prefix", "Suffix", "Extra"], name
+        assert (fam == "Rune Arm") == (name in arms), name
+        if name in arms:
+            assert it["ml"] == arms[name], name
+        expected = ["Prefix", "Suffix"] if name in low else ["Prefix", "Suffix", "Extra"]
+        assert [s["menu"] for s in it["essence_slots"]] == expected, name
     assert by_family == {"Trinket": 3, "Rune Arm": 39, "Ring": 1, "Melee": 1}, by_family
 
 

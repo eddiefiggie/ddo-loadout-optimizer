@@ -19,6 +19,16 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     def digest(records):
         return hashlib.sha256(json.dumps(records, ensure_ascii=True, indent=4).encode()).hexdigest()
 
+    # #1366: reverse only the 23 low-level Extra markers removed from
+    # the reviewed roster. Every other field must still match the old hashes.
+    from src.rune_arm_craftability import EXTRA, PREFIX_SUFFIX
+    low = [r for source, r in zip(raw, restored)
+           if "rune_arm_essence_source" in source and 1 <= r["ml"] < 10]
+    assert len(low) == 23
+    for r in low:
+        assert r["crafting"][:2] == list(PREFIX_SUFFIX) and EXTRA not in r["crafting"]
+        r["crafting"].insert(0, EXTRA)
+
     # .10 retires three stale intermediate projections while preserving
     # already-correct public values. Pin the entire current ordered array,
     # then reverse only the three verified changes for the historical checks.
@@ -938,7 +948,7 @@ def test_numeric_carrier_rejects_changed_receipt_fields_and_ambiguous_amount():
     assert build([item], {}) == {}
 
 
-def test_rune_arm_prefixes_preserve_mixed_domains_and_only_hold_unsupported_extra():
+def test_rune_arm_prefixes_preserve_mixed_domains_and_exclude_unsupported_extra():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if "runearm_prefix_source" in r]
     assert len(owners) == 8 and all("crafting" not in r for r in owners)
@@ -959,12 +969,16 @@ def test_rune_arm_prefixes_preserve_mixed_domains_and_only_hold_unsupported_extr
     from src.rune_arm_craftability import EXTRA, menus_at_level
     assert menus_at_level(10) == tuple(labels[1:]) and menus_at_level(11) == tuple(labels)
     essence = [r for r in raw if "rune_arm_essence_source" in r]
-    assert len(essence) == 39 and sum(r.get("crafting") == [EXTRA] for r in essence) == 23
-    assert sum("crafting" not in r for r in essence) == 16
-    assert all(r["crafting"][:3] == labels for r in HM.resolve_structure(essence))
+    assert len(essence) == 39 and all("crafting" not in r for r in essence)
+    resolved = list(HM.resolve_structure(essence))
+    assert sum(r["ml"] < 10 for r in resolved) == 23
+    for r in resolved:
+        menus = labels[1:] if r["ml"] < 10 else labels
+        assert r["crafting"][:len(menus)] == menus
+        assert not set(labels).intersection(r["crafting"][len(menus):])
     by_name = {r["name"]: r for r in essence}
     low, high = by_name["Candlelight"], by_name["Titan's Fist"]
-    for changed in (dict(low, crafting=[]), dict(high, crafting=[EXTRA]),
+    for changed in (dict(low, crafting=[]), dict(low, crafting=[EXTRA]), dict(high, crafting=[EXTRA]),
                     dict(high, rune_arm_essence_source=low["rune_arm_essence_source"])):
         try:
             list(HM.resolve_structure([changed]))

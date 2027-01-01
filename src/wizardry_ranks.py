@@ -1,4 +1,4 @@
-"""Eight fixed Wizardry suffixes whose imported value is the Roman rank (#1304).
+"""Reviewed fixed Wizardry suffixes whose imported value is the Roman rank (#1304, #1363, #1369).
 
 Wizardry revision 617801: the ordinary Roman suffix gives 25 SP per rank
 as an Enhancement bonus. Each entry pins an item revision, not a general
@@ -7,6 +7,11 @@ conversion for numeric Wizardry values or selectable spell rolls.
 
 # Item revision, ML, slot, Roman rank, previous fixed exported affix.
 HOSTS = {
+    # #1363: the ML13 tooltip independently states 175 SP. The raw carrier
+    # retains VII for historical reconstruction. Correct the final grant here.
+    "Ring of Thelis": (634268, 13, "Ring", 7, "Efficient Metamagic - Empower"),
+    "Calitomes' Sash": (628848, 18, "Belt", 6, "Greater Spark clicky"),
+    "Shadowmail (level 16)": (708483, 16, "Armor", 7, "Twilight"),
     "Mysterious Bauble": (633640, 18, "Trinket", 6, "Major Mnemonic Aid clicky"),
     "Amara's Belt": (628239, 18, "Belt", 6, "Greater Ardor clicky"),
     "Singed Belt": (634796, 18, "Belt", 6, "Greater Inferno clicky"),

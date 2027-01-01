@@ -51,7 +51,7 @@ for (const [name, stat, warning] of rows) {
       assert.deepStrictEqual(plan.sources, []);
       assert.deepStrictEqual(plan.unsourced.map(v => [v.item, v.noDropSource]), [[name, true]]);
       assert.ok(farmingMarkdown(plan).includes(name));
-      assert.deepStrictEqual(item.essence_slots.map(s => s.menu), ["Prefix", "Suffix", "Extra"]);
+      assert.deepStrictEqual(item.essence_slots.map(s => s.menu), ["Prefix", "Suffix"]);
       assert.deepStrictEqual(item.affixes.map(a => a.name), ["Rune Arm Imbue: Light", "Disrupt Undead", "Life Shield"]);
     } else {
       assert.ok(!resolvePriorityAdd(fragment, vocab, []).ok);

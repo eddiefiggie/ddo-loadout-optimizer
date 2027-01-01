@@ -300,9 +300,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Acid Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -7654,9 +7651,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Candlelight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -8751,9 +8745,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Chimera's Breath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -8829,9 +8820,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Chulchannad's Claw",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -10597,9 +10585,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Coronach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -10615,9 +10600,6 @@
                 "type": "Bool",
                 "value": 1
             }
-        ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Coronach (historic)",
         "structure_source": "wiki",
@@ -24729,9 +24711,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Fire Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -25183,9 +25162,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Flame Warden",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -25877,9 +25853,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Flicker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -26017,9 +25990,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Force Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -30237,9 +30207,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Hand of the Tombs",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -31452,9 +31419,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Ice Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -32922,9 +32886,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Khyber's Fury",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -53609,9 +53570,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Lightning Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -59273,9 +59231,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Ol' Ironsides",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -62375,9 +62330,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Radiant Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -62725,9 +62677,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Recoyle",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -71799,9 +71748,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Strinati's Hand Cannon",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -74120,9 +74066,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "The Devourer's Hunger",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -74207,9 +74150,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "The Disciplinator",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -75358,9 +75298,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "The Pea Shooter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -76137,9 +76074,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Thought Spike",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -76148,9 +76082,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra"
-        ],
         "name": "Thought Spike (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",

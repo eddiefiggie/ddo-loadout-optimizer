@@ -23,8 +23,15 @@ def test_fixed_wizardry_checks_receipts_before_updating():
                           (items, {**meta, items[-1]["source_item"]: {"revid": 1}})]:
         with case.assertRaises(ValueError):
             correct_fixed_ranks(bad, evidence)
+    ring = items[0]
+    assert ring["source_item"] == "Ring of Thelis"
+    for previous in (dict(stat="Spell Resistance"), dict(stat="Wizardry")):
+        moved = deepcopy(items)
+        moved[0]["affixes"][0] = previous
+        with case.assertRaisesRegex(ValueError, "position"):
+            correct_fixed_ranks(moved, meta)
     unrelated = dict(source_item="Other numeric Wizardry", affixes=[
         dict(stat="Wizardry", bonus_type="Enhancement", value="6")])
     correct_fixed_ranks(items + [unrelated], meta)
     assert unrelated["affixes"][0]["value"] == "6"
-    assert [x["affixes"][1]["value"] for x in items] == ["150"] * 6 + ["250"] * 2
+    assert [x["affixes"][1]["value"] for x in items] == ["175", "150", "175"] + ["150"] * 6 + ["250"] * 2
