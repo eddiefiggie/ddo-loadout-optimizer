@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 01012027.4 names Dinosaur Bone inserts in Ranked Priorities and exports for new solves. It shows the equipped slot when the insert has a known host or only one equipped item fits. Thanks to galvarian for the example that led to this display fix (#1481).
+
 Build 01012027.3 corrects Wizardry on Calitomes’ Sash (+150 spell points), heroic Ring of Thelis and level 16 Shadowmail (+175 each). Browse now shows only Prefix and Suffix for the 23 named craftable rune arms below level 10. The catalog audit found both issues (#1363, #1369, #1366).
 
 Build 01012027.2 uses the level 14 [Cursed Skull](https://ddowiki.com/index.php?title=Item:Cursed_Skull&oldid=690850) and [Cursekeeper](https://ddowiki.com/index.php?title=Item:Cursekeeper&oldid=629275) tooltips for Curse Necromancer. The pair still grants +5 Artifact Negative Amplification. The unscored curse can trigger on Negative or Poison spells (#908).

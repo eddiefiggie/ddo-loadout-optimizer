@@ -31,6 +31,10 @@ test("#1069: artifact and ordinary Dino capacities, scores and saved placements"
   assert.deepStrictEqual(Object.values(both.effective), [15, 38, 14, 35]);
   const snapshot = JSON.parse(JSON.stringify(stripResult(both)));
   const saved = migrateResult(snapshot);
+  const part = saved.breakdown.Intelligence.find(p => p.sourceKind === "dino");
+  assert.strictEqual(part.source, "Scale: Intelligence");
+  assert.strictEqual(part.slot, belt.slot);
+  assert.deepStrictEqual(part.hostIds, [belt.variant_id]);
   const chosen = saved.chosen.slice().reverse();
   const assignment = assignDinoInserts(chosen, saved.dinoPlaced);
   assert.strictEqual(assignment.unplaced.length, 0);
@@ -108,4 +112,36 @@ test("Dinosaur Bone weapon recipes use the worn weapon's caster grants", async (
       }
     }
   }
+});
+
+test("#1481: name the selected Fang but attribute only a uniquely compatible hand", async () => {
+  const { dataset, highs } = await solveEnv();
+  const stat = "Good Aligned";
+  const flame = dataset.dino_inserts.find(i => i.name === "Flamefang");
+  const orb = "Dinosaur Bone Orb";
+  async function pinned(main, inserts) {
+    const items = dataset.items.filter(i => [main, orb].includes(i.variant_id));
+    const query = { mlCap: 34, race: "Human", targets: [stat], slotConstraints: {
+      "Main Hand": { type: "pin", variant_id: main },
+      "Off Hand": { type: "pin", variant_id: orb },
+    } };
+    const result = await solveLexicographic(buildModel(items, query, inserts), highs);
+    assert.strictEqual(result.status, "optimal");
+    return result;
+  }
+  const sword = "Legendary Cataclysmic Longsword";
+  const empty = await pinned(sword, []);
+  assert.strictEqual(empty.effective[stat], 0);
+  assert.deepStrictEqual(empty.breakdown[stat], []);
+  const unique = await pinned(sword, [flame]);
+  const ambiguous = await pinned("Dinosaur Bone Longsword", [flame]);
+  for (const r of [unique, ambiguous]) {
+    assert.strictEqual(r.effective[stat], 1);
+    assert.deepStrictEqual(r.dinoPlaced.map(p => p.name), ["Flamefang"]);
+    assert.deepStrictEqual(r.breakdown[stat].map(p => p.source), ["Flamefang"]);
+  }
+  assert.strictEqual(unique.breakdown[stat][0].slot, "Off Hand");
+  assert.deepStrictEqual(unique.breakdown[stat][0].hostIds, [orb]);
+  assert.strictEqual(ambiguous.breakdown[stat][0].slot, null);
+  assert.strictEqual(ambiguous.breakdown[stat][0].hostIds, null);
 });

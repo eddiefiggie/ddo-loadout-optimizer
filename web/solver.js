@@ -107,6 +107,7 @@ const _dinoWeaponVariant = (typeof dinoWeaponVariant !== "undefined")
   ? dinoWeaponVariant
   // eslint-disable-next-line global-require
   : require("./model.js").dinoWeaponVariant;
+const dinoSlotKey = (ins) => `${ins.dino_type}||${ins.category || "Accessory"}`;
 
 // U4b-i — stacking-equivalence: canonicalize an affix `type` to its stacking
 // bucket token before it forms a bucket KEY, so equivalent-but-distinct native
@@ -954,7 +955,6 @@ function buildProgram(model) {
   // dino_slots_norm — the list of `type||category` slots it exposes. A unit none
   // of whose affixes advances a ranked target is left out; a unit whose key has no
   // open slot on any equipped item is forced to 0 by an empty-capacity constraint.
-  const dinoSlotKey = (ins) => `${ins.dino_type}||${ins.category || "Accessory"}`;
   const dinoByKey = new Map();     // "type||category" -> [every placement var]
   // #283 — the variant-restricted subsets of the same keys. A record marked
   // `quarterstaff: true` may only be placed on a quarterstaff host, `false` only
@@ -2293,7 +2293,20 @@ function breakdownByTarget(program, prim, precomputedVisible) {
       };
     }
     if (program.sealMeta && program.sealMeta.has(gate)) { const m = program.sealMeta.get(gate); return { kind: "seal", label: `Sealed in ${m.seal_type}`, slot: slotOfItem.get(m.item) || null, hostIds: [m.item] }; }
-    if (program.dinoMeta && program.dinoMeta.has(gate)) return { kind: "dino", label: `${program.dinoMeta.get(gate).dino_type} insert` };
+    if (program.dinoMeta && program.dinoMeta.has(gate)) {
+      const insert = program.dinoMeta.get(gate);
+      const source = { kind: "dino", label: insert.name || `${insert.dino_type} insert` };
+      if (insert.hostId) return { ...source, slot: insert.hostSlot, hostIds: [insert.hostId] };
+      // Aggregate capacity proves a host only when one equipped item has
+      // the typed slot. Loadout's first-fit display order cannot break a tie.
+      const key = dinoSlotKey(insert);
+      const hosts = program.xVars.filter(x => prim(x.name) > 0.5 &&
+        (x.variant.dino_slots_norm || []).includes(key));
+      if (hosts.length !== 1) return source;
+      const { slot, variant } = hosts[0];
+      const id = variant.variant_id || variant.source_item;
+      return { ...source, slot, hostIds: id ? [id] : null };
+    }
     if (program.ncMeta && program.ncMeta.has(gate)) { const m = program.ncMeta.get(gate); return { kind: "nc", label: m.pool || "Nearly Completed", slot: slotOfItem.get(m.item) || null, hostIds: [m.item] }; }
     if (program.rollMeta && program.rollMeta.has(gate)) { const m = program.rollMeta.get(gate); return { kind: "roll", label: "choice slot", slot: slotOfItem.get(m.item) || null, hostIds: [m.item] }; }
     if (program.vikMeta && program.vikMeta.has(gate)) { const m = program.vikMeta.get(gate); return { kind: "vik", label: `Slot ${m.slot_type} Viktranium augment`, slot: slotOfItem.get(m.item) || null, hostIds: [m.item] }; }
@@ -2400,7 +2413,7 @@ function breakdownByTarget(program, prim, precomputedVisible) {
             slot: src.slot != null ? src.slot : null,
             setYieldingSlots: src.setYieldingSlots || null,
             // host variant_id(s) driving this contribution — worn is its own item;
-            // sets/crafts carry their hosts; augment/dino are resolved in results.js.
+            // sets/crafts carry known hosts; projection resolves ordinary augments.
             hostIds: src.hostIds || (src.kind === "worn" ? [src.label] : null),
             // #205 — the enchantment this contribution is actually printed as.
             via: z.via || null,
