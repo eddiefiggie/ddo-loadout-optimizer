@@ -1586,7 +1586,7 @@
     "non_scoring_effects": [
       {
         "pieces": 2,
-        "text": "Negative or Poison spells can apply Dreadful Curse, reducing the enemy's Fortitude by 1 per stack, up to 3 stacks. Each stack lasts 30 seconds."
+        "text": "Whenever you cast a Negative or Poison spell, you have a chance to apply a stack of Dreadful Curse, reducing the enemy's Fortitude by 1. This can stack up to 3 times, and each stack lasts 30 seconds."
       }
     ]
   }

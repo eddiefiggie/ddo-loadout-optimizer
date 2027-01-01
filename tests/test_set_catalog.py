@@ -309,8 +309,9 @@ def test_heroic_curse_necromancer_two_piece_passive_and_separate_curse():
         "wiki_url": "https://ddowiki.com/index.php?title=Item:Cursed_Skull&oldid=690850",
         "piece_bonuses": {"2 Pieces": "+5 Artifact bonus to Negative Amplification"},
     }
-    text = ("Negative or Poison spells can apply Dreadful Curse, reducing the enemy's "
-            "Fortitude by 1 per stack, up to 3 stacks. Each stack lasts 30 seconds.")
+    text = ("Whenever you cast a Negative or Poison spell, you have a chance to apply a "
+            "stack of Dreadful Curse, reducing the enemy's Fortitude by 1. This can stack "
+            "up to 3 times, and each stack lasts 30 seconds.")
     assert [(f["threshold"], f["affix"]) for f in entry["flagged"]] == [
         (2, {"name": text, "type": "Bool", "value": 1})
     ]
