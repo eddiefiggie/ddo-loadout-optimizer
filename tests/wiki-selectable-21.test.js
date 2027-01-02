@@ -48,9 +48,11 @@ const { solveLexicographic } = require("../web/solver");
     const stronger = await solve([...winter, overlap], targets);
     assert.equal(stronger.effective["Armor Class (%)"], 20);
   });
-  await test("#1279 heroic Cooking awards only the reviewed physical tiers on legal pins", async () => {
+  await test("#1279 heroic Cooking awards only the reviewed bonuses on legal pins", async () => {
     const { buildModel } = require("../web/model");
     const set = "Cooking by the Book", marker = "Cooking By the Book";
+    const powers = ["Combustion", "Corrosion", "Devotion", "Glaciation", "Impulse",
+      "Magnetism", "Nullification", "Radiance", "Reconstruction", "Resonance"];
     const category = require("../data/seed/compendium/cooking_category_receipts.json")[marker];
     assert.strictEqual(category.revision, 569985);
     const members = dataset.items.filter(v => v.sets?.includes(set));
@@ -60,11 +62,11 @@ const { solveLexicographic } = require("../web/solver");
       assert.ok(!v.source_pending);
       assert.deepStrictEqual(v.parsed_set_bonuses.filter(t => t.set === set).map(t =>
         [t.pieces_required, t.affixes.map(a => [a.stat, a.bonus_type, a.value])]), [
-        [3, [["Imbue Dice", "Artifact", 1]]],
+        [3, [...powers.map(stat => [stat, "Artifact", 20]), ["Imbue Dice", "Artifact", 1]]],
         [4, [["Melee Power", "Artifact", 5], ["Ranged Power", "Artifact", 5]]],
       ]);
     }
-    const targets = ["Imbue Dice", "Melee Power", "Ranged Power", marker];
+    const targets = ["Imbue Dice", "Melee Power", "Ranged Power", marker, ...powers, "Fire Lore", "Fire Intensity"];
     const gear = ["Sword Fish", "Cook's Coat", "Hat of the Head Chef", "Capelet of Cuisine"].map(item);
     for (const count of [2, 3, 4]) {
       const pool = gear.slice(0, count);
@@ -76,9 +78,19 @@ const { solveLexicographic } = require("../web/solver");
       assert.strictEqual(result.status, "optimal");
       assert.strictEqual(result.perTarget[marker], 1);
       const values = stat => (result.breakdown[stat] || []).filter(a => a.source === set).map(a => a.value);
+      for (const stat of powers) assert.deepStrictEqual(values(stat), count >= 3 ? [20] : [], stat);
+      assert.deepStrictEqual(values("Fire Lore"), []);
+      assert.deepStrictEqual(values("Fire Intensity"), []);
       assert.deepStrictEqual(values("Imbue Dice"), count >= 3 ? [1] : []);
       for (const stat of ["Melee Power", "Ranged Power"]) assert.deepStrictEqual(values(stat), count === 4 ? [5] : []);
     }
+    const overlap = { variant_id: "Power overlap", slot: "Necklace", affixes: [
+      { name: "Combustion", type: "Artifact", value: 25, eligible: true },
+      { name: "Combustion", type: "Equipment", value: 7, eligible: true },
+    ] };
+    const stronger = await solve([...gear.slice(0, 3), overlap], ["Imbue Dice", "Combustion"]);
+    assert.strictEqual(stronger.effective["Imbue Dice"], 1);
+    assert.strictEqual(stronger.effective.Combustion, 32);
   });
   await test("Legendary Cooking covers all eight Wiki members and preserves both sword sets", async () => {
     const set = "Legendary Cooking by the Book";

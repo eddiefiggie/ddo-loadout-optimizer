@@ -117,12 +117,12 @@ def _slice_dice_verified_tiers(name, tiers):
                    "reason": SLICE_DICE_QUARANTINE}]
 
 
-# #1279 — the heroic member list and physical subset only. Keep the raw
+# #1279 — the heroic member list and reviewed non-critical bonuses. Keep the raw
 # definition for comparison. Do not count it as a complete Wiki definition.
 COOKING = "Cooking by the Book"
 
 
-def _cooking_physical_tiers(tiers):
+def _cooking_reviewed_tiers(tiers):
     # Named item sets r739434 and item receipts in #1279. A later change
     # must be reviewed before any additional clause reaches the parser.
     expected = [
@@ -137,15 +137,15 @@ def _cooking_physical_tiers(tiers):
     kept = copy.deepcopy(tiers)
     held = []
     for tier in kept:
-        physical = []
+        reviewed = []
         for a in tier["affixes"]:
-            if a["name"] in ("Imbue Dice", "Melee Power", "Ranged Power"):
-                physical.append(a)
+            if a["name"] in ("Universal Spell Power", "Imbue Dice", "Melee Power", "Ranged Power"):
+                reviewed.append(a)
             else:
-                reason = ("Spell bonuses outside the physical subset" if tier["threshold"] == 3
+                reason = ("Stacking with Artifact Universal Spell Lore is unresolved" if tier["threshold"] == 3
                           else "Wiki item tooltips say critical chance, named set table says damage")
                 held.append({"threshold": tier["threshold"], "affix": a, "raw": a["name"], "reason": reason})
-        tier["affixes"] = physical
+        tier["affixes"] = reviewed
     return kept, held
 
 
@@ -259,7 +259,7 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
         if ckey in SLICE_DICE_PAIRS:
             tiers, quarantined = _slice_dice_verified_tiers(ckey, tiers)
         elif ckey == COOKING:
-            tiers, quarantined = _cooking_physical_tiers(tiers)
+            tiers, quarantined = _cooking_reviewed_tiers(tiers)
         piece_bonuses, flagged = _synthesize(tiers)
         flagged.extend(quarantined)
         entry = None
@@ -272,7 +272,7 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
                 "wiki_url": WIKI_URL,
             }
             if ckey == COOKING:
-                entry["source"] = "DDO Wiki: Named item sets r739434, physical bonuses only"
+                entry["source"] = "DDO Wiki: Named item sets r739434, partial definition"
                 entry["wiki_url"] = "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
                 # Keep the comparison affix only in the catalog audit. Public
                 # diagnostics are text, never a second (unexpanded) stat object.
@@ -282,7 +282,8 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
                     for n in (3, 4)
                 }
                 entry["verification_note"] = (
-                    "Only Imbue Dice and Melee and Ranged Power are scored. Spell bonuses are excluded. "
+                    "Three pieces add 20 Artifact to each Spell Power and one Imbue Die. Four add 5 Melee and Ranged Power. "
+                    "Three-piece spell critical stacking is unresolved. "
                     "The four-piece item tooltips say spell critical chance, but the set table says damage."
                 )
             if ckey in SLICE_DICE_PAIRS:

@@ -30,7 +30,7 @@ The [Legendary Cooking category](https://ddowiki.com/page/Category:Legendary_Coo
 
 The [Sphere of Souls Winter tooltip](https://ddowiki.com/page/Item:Sphere_of_Souls) states a 15% Artifact AC bonus at seven pieces. The effect now scores against the percentage AC priority, separate from flat AC. The same correction applies when the Sphere supplies the seventh piece. Other sets retain their current AC treatment pending verification.
 
-## Heroic physical bonuses (#1279, January 2, 2027)
+## Heroic reviewed bonuses (#1279, January 2, 2027)
 
 The retained [heroic category r569985](https://ddowiki.com/index.php?title=Category:Cooking_By_the_Book_set_items&oldid=569985)
 lists eight ML18 members. The two First Course Finder intake records yield one published bow.
@@ -39,12 +39,15 @@ The original Cooking By the Book presence marker remains a separate saved key.
 
 The [named set table](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434)
 and [direct item observations](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1279#issuecomment-7539327398)
-support the heroic physical subset. Three pieces grant +1 Artifact Imbue Dice.
+agree on the three-piece bonuses, including +1 Artifact Imbue Dice and +20 Artifact to each Spell Power.
 Four add +5 Artifact Melee Power and +5 Artifact Ranged Power.
 The retained table pairs the heroic and Legendary amounts as 1/3 and 5/15 respectively.
-The parser admits only the heroic physical clauses from the existing ordinary definition.
+The Spell Power pair is 20/25. The [set expansion rule](set-bonus-universal-per-element.md)
+applies the heroic 20 to each of the ten powers, taking the highest Artifact bonus per channel.
 
-Third-tier spell bonuses are outside this physical correction. At four pieces,
+The three-piece +2% spell critical chance remains excluded because the
+[bare and universal Lore stacking distinction](named-item-sets-structure.md#open-bare-spell-critical-chance-is-not-mapped)
+is unresolved. At four pieces,
 [Sword Fish r635150](https://ddowiki.com/index.php?title=Item:Sword_Fish&oldid=635150),
 [Cook's Coat r629125](https://ddowiki.com/index.php?title=Item:Cook%27s_Coat&oldid=629125)
 and [Hat of the Head Chef r631375](https://ddowiki.com/index.php?title=Item:Hat_of_the_Head_Chef&oldid=631375)

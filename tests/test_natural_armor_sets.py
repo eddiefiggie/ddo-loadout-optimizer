@@ -197,14 +197,13 @@ def test_unrelated_sets_and_crafting_consumers_preserve_their_catalog_definition
         pieces, flags = SC._synthesize(tiers)
         entry = cat[SC.canonical(name)]
         if name == "Cooking by the Book":
-            # #1279: only the physical subset is admitted. Keep all three
+            # #1279: admit each Spell Power. Keep both critical
             # omitted comparison clauses in the audit, as text in the export.
             assert entry['set_bonus']['piece_bonuses'] == {
-                '3 Pieces': '+1 Artifact bonus to Imbue Dice',
+                '3 Pieces': '+20 Artifact bonus to Universal Spell Power; +1 Artifact bonus to Imbue Dice',
                 '4 Pieces': '+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power',
             }
             assert [(f['threshold'], f['affix']) for f in entry['flagged']] == [
-                (3, dict(name='Universal Spell Power', type='Artifact', value='20')),
                 (3, dict(name='Universal Spell Lore', type='Artifact', value='2')),
                 (4, dict(name='Spell Critical Damage', type='Legendary', value='5')),
             ]
