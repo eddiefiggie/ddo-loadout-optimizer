@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 01022027.1 credits Metalline through Murderous Edge on The Cleaving Claw and The Reaper of Lives. The catalog audit found this omission (#1332).
+
 Build 01012027.5 credits Adamantine, Byeshk, Cold Iron and Mithral priorities to Legendary Mineral on Reflection of the Warblade. The catalog audit found this omission (#1340).
 
 Build 01012027.4 names Dinosaur Bone inserts in Ranked Priorities and exports for new solves. It shows the equipped slot when the insert has a known host or only one equipped item fits. Thanks to galvarian for the example that led to this display fix (#1481).
@@ -374,7 +376,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 01012027.5 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 01022027.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

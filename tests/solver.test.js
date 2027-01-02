@@ -2204,6 +2204,28 @@ async function withCrossAdd(map, fn) {
       "no NC slot on the item -> pool unused");
   });
 
+  await test("#1332: Murderous Edge credits Metalline only on the equipped source", async () => {
+    const { buildModel } = require("../web/model.js");
+    const data = normalizeDataset(JSON.parse(require("fs").readFileSync(path.join(__dirname, "../web/data/items.json"), "utf8")));
+    const marker = "Murderous Edge";
+    const targets = [marker, "Metalline", "Enhancement Bonus (Weapon)", "Revel in Blood (Slashing)",
+      "Adamantine", "Byeshk", "Cold Iron", "Mithral", "Silver", "Crystal", "Aligned"];
+    for (const [id, hand] of [["The Cleaving Claw", "Main Hand"], ["The Reaper of Lives", "Off Hand"]]) {
+      const weapon = data.items.find(v => v.variant_id === id);
+      const solve = (v, mlCap = 34) => S.solveLexicographic(buildModel([v], {
+        mlCap, race: "Human", targets, style: "one-hand", twoWeaponFighting: hand === "Off Hand",
+        slotConstraints: { [hand]: { type: "pin", variant_id: id } },
+      }), highs);
+      const r = await solve(weapon);
+      assert.strictEqual(r.status, "optimal");
+      assert.deepStrictEqual(targets.map(t => r.perTarget[t]), [1, 1, 15, 1, 0, 0, 0, 0, 0, 0, 0], id);
+      assert.deepStrictEqual(r.breakdown.Metalline.map(a => [a.source, a.slot, a.via]), [[id, hand, marker]]);
+      const removed = await solve({ ...weapon, affixes: weapon.affixes.filter(a => a.name !== marker && a.via !== marker) });
+      assert.deepStrictEqual(targets.map(t => removed.perTarget[t]), [0, 0, 15, 1, 0, 0, 0, 0, 0, 0, 0]);
+      assert.strictEqual((await solve(weapon, 33)).status, "infeasible");
+    }
+  });
+
   await test("#1340: Legendary Mineral supplies four distinct presences on the worn Warblade", async () => {
     const { buildModel } = require("../web/model.js");
     const data = normalizeDataset(JSON.parse(require("fs").readFileSync(path.join(__dirname, "../web/data/items.json"), "utf8")));

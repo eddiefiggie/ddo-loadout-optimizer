@@ -718,6 +718,35 @@ def rankable_affixes(planner_records, untyped_allow=frozenset(), variants=None) 
     return sorted(names)
 
 
+def _expand_murderous_edge(variants, records):
+    # #1332: the authenticated printed occurrence explicitly names Metalline.
+    # A shared marker name on a different weapon is insufficient evidence.
+    from src import wiki_literal_grants as literal
+
+    receipts = literal._rows(literal.RECEIPTS)
+    marker = "Murderous Edge"
+    tooltip = ("Murderous EdgeMurderous Edge: On hit: 16d6 Slashing Damage. "
+               "This item is considered Metalline, bypassing all kinds of material damage resistance.")
+    for name, revision, weapon_type in (
+        ("The Cleaving Claw", 678377, "Kamas"),
+        ("The Reaper of Lives", 700887, "Sickles"),
+    ):
+        hosts = [v for v in variants if v["source_item"] == name]
+        proof = receipts[name]
+        if (len(hosts) != 1 or records[name]["revid"] != revision or proof["revision"] != revision
+                or [(o["position"], o["raw"], o["printed"], o["tooltip"]) for o in proof["occurrences"]]
+                != [(1, 0, marker, tooltip)]):
+            raise ValueError(f"{name}: review Murderous Edge source and position")
+        host = hosts[0]
+        grants = host["affixes"]
+        if ((host["variant_id"], host["ml"], host["slot"], host["type"]) != (name, 34, "Weapon", weapon_type)
+                or [(a["stat"], a["bonus_type"], a["value"]) for a in grants] != [
+                    ("Enhancement Bonus (Weapon)", "Enhancement", 15),
+                    (marker, "Bool", 1), ("Revel in Blood (Slashing)", "Bool", 1)]):
+            raise ValueError(f"{name}: review Murderous Edge weapon and adjacent grants")
+        grants.append(dict(grants[1], stat="Metalline", via=marker))
+
+
 def _expand_legendary_mineral(variants, records):
     # #1340: wiki_literal_grants.restore authenticates r744106's exact tooltip
     # and raw marker. Expand only its four distinct materials on that weapon.
@@ -1842,6 +1871,7 @@ def build() -> dict:
     fixed_power.correct_power(variants, harvest_meta_mod.load()["records"])
     null_sickle.bind_hands(variants, harvest_meta_mod.load()["records"])
     perfected_helm.separate_augmentation(variants, harvest_meta_mod.load()["records"])
+    _expand_murderous_edge(variants, harvest_meta_mod.load()["records"])
     _expand_legendary_mineral(variants, harvest_meta_mod.load()["records"])
     cold_of_night.apply_presence(variants, harvest_meta_mod.load()["records"])
     with hunting_horn.RECEIPT.open(encoding="utf-8") as receipt:
