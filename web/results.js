@@ -1276,6 +1276,7 @@ function attributionList(contribs) {
     // it, because untyped is a real and meaningful bucket in DDO: it collides with
     // nothing, so it always adds on top of every typed bonus to the same stat.
     const typeLabel = isBool ? "feature"
+      : c.bonus_type == null && c.via ? "named bonus"
       : (c.bonus_type == null || c.bonus_type === "" ? "untyped" : c.bonus_type);
     // #205 — an expanded enchantment is credited to the ranked stat but is printed
     // on the item under its own name. Show that name, or a player checking the

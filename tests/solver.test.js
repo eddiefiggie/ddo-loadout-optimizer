@@ -2204,6 +2204,41 @@ async function withCrossAdd(map, fn) {
       "no NC slot on the item -> pool unused");
   });
 
+  await test("#1337: War Wizard maximum SP stacks by printed name without replacing saved flags", async () => {
+    const { buildModel } = require("../web/model.js");
+    const D = require("../web/dataset.js");
+    const data = normalizeDataset(JSON.parse(require("fs").readFileSync(path.join(__dirname, "../web/data/items.json"), "utf8")));
+    const get = id => data.items.find(v => v.variant_id === id);
+    const amulet = get("War Wizard's Amulet"), bracers = get("War Wizard's Bracers");
+    const saved = ["Wizardry", "Greater Elemental Spell Power", "Elemental Spell Power"];
+    assert.deepStrictEqual(D.migratePriorities(saved, D.buildPickerVocabulary(data)).priorities, saved);
+    const targets = [...saved, "Battle Arcanist", "Armor Class", "Spell Penetration", "Evocation Focus",
+      "Power", "Maximum Spell Points (%)", "Combustion", "Glaciation", "Corrosion", "Magnetism"];
+    const solve = async (pool, mlCap = 20) => {
+      const slotConstraints = Object.fromEntries(pool.map(v => [v.slot === "Weapon" ? "Main Hand" : v.slot,
+        { type: "pin", variant_id: v.variant_id }]));
+      const r = await S.solveLexicographic(buildModel(pool, { targets, mlCap, race: "Human", slotConstraints }), highs);
+      assert.strictEqual(r.status, "optimal");
+      return r;
+    };
+    const both = await solve([amulet, bracers]);
+    assert.deepStrictEqual(targets.map(t => both.perTarget[t]), [150, 1, 1, 1, 15, 3, 1, 0, 0, 0, 0, 0, 0]);
+    assert.deepStrictEqual(both.breakdown.Wizardry.map(c => c.via).sort(), saved.slice(1).sort());
+    for (const [host, expected] of [[amulet, [100, 1, 0]], [bracers, [50, 0, 1]]]) {
+      const single = await solve([host]);
+      assert.deepStrictEqual(saved.map(t => single.perTarget[t]), expected);
+    }
+    const removed = await solve([amulet, bracers].map(v => ({ ...v,
+      affixes: v.affixes.filter(a => !a.stack_group && !saved.slice(1).includes(a.name)) })));
+    assert.deepStrictEqual(targets.map(t => removed.perTarget[t]), [0, 0, 0, 1, 15, 3, 1, 0, 0, 0, 0, 0, 0]);
+    // A second copy of the same component competes even on a separate host.
+    const duplicate = amulet.affixes.find(a => a.name === "Wizardry");
+    const copy = { ...bracers, affixes: [...bracers.affixes, duplicate] };
+    assert.strictEqual((await solve([amulet, copy, get("Adversion")])).perTarget.Wizardry, 262);
+    const other = await solve([get("Marro, the Bone of Demons")], 32);
+    assert.deepStrictEqual(saved.map(t => other.perTarget[t]), [0, 1, 0]);
+  });
+
   await test("#1332: Murderous Edge credits Metalline only on the equipped source", async () => {
     const { buildModel } = require("../web/model.js");
     const data = normalizeDataset(JSON.parse(require("fs").readFileSync(path.join(__dirname, "../web/data/items.json"), "utf8")));

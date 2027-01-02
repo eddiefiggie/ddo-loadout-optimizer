@@ -536,7 +536,13 @@ function scaledValue(s, mlCap) {
   return Math.round(s.val_lo + (s.val_hi - s.val_lo) * t);
 }
 
-/** Map of "stat||type" -> best value this variant provides for a target stat. */
+// #1337: a printed same-name stacking exception is independent of bonus
+// type. Pruning and the solver must agree on these extra maximum buckets.
+function wornBucketKey(stat, type, stackGroup) {
+  const key = `${stat}||${equivType(type)}`;
+  return stackGroup ? key + "||" + stackGroup : key;
+}
+
 // Keep one physical identity while scoring only inscriptions active in this hand.
 function weaponForHand(variant, hand) {
   const effects = variant.hand_effects;
@@ -549,12 +555,12 @@ function weaponForHand(variant, hand) {
 
 function variantBuckets(variant, targetSet, mlCap) {
   const b = new Map();
-  const put = (stat, type, val) => {
+  const put = (stat, type, val, stackGroup) => {
     if (!targetSet.has(stat)) return;
-    const key = `${stat}||${equivType(type)}`;
+    const key = wornBucketKey(stat, type, stackGroup);
     if (!b.has(key) || b.get(key) < val) b.set(key, val);
   };
-  for (const a of variant.affixes || []) put(presencePriorityName(a, targetSet), a.type, a.value);
+  for (const a of variant.affixes || []) put(presencePriorityName(a, targetSet), a.type, a.value, a.stack_group);
   for (const s of variant.scaling || []) put(s.stat, s.bonus_type, scaledValue(s, mlCap));
   return b;
 }
@@ -1246,7 +1252,7 @@ function _typesSupplying(rec, stat) {
   const out = [];
   for (const a of _affixesOf(rec)) {
     if (_affixStat(a) !== stat && !(a?.legacy_clicky && a.name + " clicky" === stat)) continue;
-    const t = _affixType(a);
+    const t = a.stack_group || _affixType(a);
     if (t && !out.includes(t)) out.push(t);
   }
   return out;
@@ -2979,7 +2985,7 @@ if (typeof module !== "undefined" && module.exports) {
     slotReachabilityFor, slotReachabilityReport, filterEligiblePool,
     classifySetPins, setAugmentGateReasons, lowestSetTier, intrinsicPieceSlots, acquisitionConflict, pinConflict, pinnedVariantIds, pinnedAugmentIds, dominanceFilter, dominates,
     offHandItemsExcluded, twfDeclaredButInert, allowedOffHandWeaponTypes, pinSlotConflict,
-    presencePriorityName, variantBuckets, variantSets, setItemIdentity, requiredSetItems, setRequirementsMet, scaledValue, ncTier, NC_HEROIC_ML, NC_LEGENDARY_ML,
+    presencePriorityName, wornBucketKey, variantBuckets, variantSets, setItemIdentity, requiredSetItems, setRequirementsMet, scaledValue, ncTier, NC_HEROIC_ML, NC_LEGENDARY_ML,
     NICHE_CRAFTING_POOLS, nicheCraftingClause,
     lamordiaTier, lamordiaSlotKeys, lamordiaWeaponVariant,
     dinoWeaponVariant, dinoSlotKeys,

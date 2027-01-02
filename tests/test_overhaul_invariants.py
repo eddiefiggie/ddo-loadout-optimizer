@@ -208,6 +208,13 @@ def test_no_legacy_affix_keys_at_rest():
             if keys & _LEGACY_AFFIX_KEYS:
                 offenders.append((it.get("source_item"), sorted(keys)))
             allowed = _ALLOWED_AFFIX_KEYS
+            if "stack_group" in a:
+                group, value = {
+                    "War Wizard's Amulet": ("Greater Elemental Spell Power", "100"),
+                    "War Wizard's Bracers": ("Elemental Spell Power", "50"),
+                }[it["variant_id"]]
+                assert a == dict(name="Wizardry", type=None, value=value, eligible=True, stack_group=group)
+                allowed = allowed | {"stack_group"}
             if a is absorption:
                 allowed = allowed | {"charges", "recharge_per_day", "activation", "legacy_clicky"}
             if a is passive_charge_affix:

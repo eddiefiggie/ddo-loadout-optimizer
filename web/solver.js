@@ -122,6 +122,7 @@ const _solverPoolStatNames = (typeof poolStatNames !== "undefined")
   // eslint-disable-next-line global-require
   : require("./model.js").poolStatNames;
 
+const _wornBucketKey = typeof wornBucketKey === "function" ? wornBucketKey : require("./model.js").wornBucketKey;
 const _presencePriorityName = typeof presencePriorityName === "function"
   ? presencePriorityName : require("./model.js").presencePriorityName;
 
@@ -473,9 +474,9 @@ function buildProgram(model) {
     const best = new Map();
     for (const a of xv.variant.affixes || []) {
       const stat = _presencePriorityName(a, targetSet);
-      const k = `${stat}||${_equivType(a.type)}`;
+      const k = _wornBucketKey(stat, a.type, a.stack_group);
       if (targetSet.has(stat) && a.value > 0 && (!best.has(k) || best.get(k).value < a.value)) {
-        best.set(k, { value: a.value, via: a.via || null, affix: a });
+        best.set(k, { value: a.value, via: a.via || a.stack_group || null, affix: a });
       }
     }
     for (const s of xv.variant.scaling || []) {
@@ -2328,7 +2329,8 @@ function breakdownByTarget(program, prim, precomputedVisible) {
       const counts = bucketCountsFor(key, stat);
       if (!counts) continue;
       const crossAdd = counts.source;
-      const bonusType = key.split("||")[1];
+      const [, type, stackGroup] = key.split("||");
+      const bonusType = stackGroup ? null : type;
       // #626 (tie-break) — on a CAPPED stat the LP's choice inside a bucket is
       // free, and it picked arbitrarily.
       //
@@ -3892,8 +3894,8 @@ function buildCeilingCensus(program, prim) {
         if (!bonusTypes.includes("Global ASF reduction")) bonusTypes.push("Global ASF reduction");
         continue;
       }
-      const type = key.split("||")[1];
-      bonusTypes.push(type === "null" || type === "undefined" ? "untyped" : type);
+      const [, type, stackGroup] = key.split("||");
+      bonusTypes.push(stackGroup || (type === "null" || type === "undefined" ? "untyped" : type));
     }
 
     ceiling += asfGain;
