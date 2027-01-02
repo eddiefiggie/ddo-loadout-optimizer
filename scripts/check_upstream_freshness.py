@@ -34,10 +34,10 @@ TITLE = "Upstream gear-planner data is stale"
 #: failure is weather; two in a row is an outage worth a look.
 BROKEN_AFTER = 2
 #: Days our pin may trail a HEALTHY upstream before it is called behind. Upstream
-#: commits near-daily, so a week means a re-vendor is due.
+#: commits near-daily, so report lag only after a week.
 BEHIND_AFTER_DAYS = 7
 #: #932 — after a re-vendor is evaluated and HELD (SOURCE.json `_held_upstream`),
-#: days before upstream's newer commits ask for a re-test. Upstream's bot commits
+#: days before notices for newer upstream commits resume. Upstream's bot commits
 #: `[auto-update] Latest data` near-daily, so "any commit past the held one" alone
 #: would undo a hold the next morning.
 RETEST_AFTER_DAYS = 5
@@ -58,7 +58,7 @@ def assess(pin_date, upstream_commit_date, updater_runs, today, upstream_commit=
     last upstream commit evaluated and declined. A pin that lags only because of
     that decision is `held`, quiet, while upstream is still at the held commit or
     within RETEST_AFTER_DAYS of the hold. After that, newer upstream commits make
-    it `behind` again, with a reason that asks for a re-test."""
+    it `behind` again. The legacy `retest` flag records that transition only."""
     reasons = []
     failed = 0
     for _, conclusion in updater_runs:
@@ -81,15 +81,15 @@ def assess(pin_date, upstream_commit_date, updater_runs, today, upstream_commit=
             ref = f" (#{held['issue']})" if held.get("issue") else ""
             if at_held or since < RETEST_AFTER_DAYS:
                 state = ("upstream is still at it" if at_held else
-                         f"upstream has moved on, re-test due in {RETEST_AFTER_DAYS - since} days")
+                         f"upstream has moved on, freshness notices resume in {RETEST_AFTER_DAYS - since} days")
                 reasons.append(f"our pin ({pin_date}) lags by decision: re-vendor to `{hc}` held "
                                f"{held['held_on']}{ref}; {state}")
                 return {"status": "held", "reasons": reasons}
             reasons.append(f"upstream ({upstream_commit_date}) has moved past held commit `{hc}` "
-                           f"(held {held['held_on']}{ref}) — re-test the re-vendor with the held method")
+                           f"(held {held['held_on']}{ref}) — informational only")
             return {"status": "behind", "reasons": reasons, "retest": True}
         reasons.append(f"our pin ({pin_date}) trails upstream's latest commit "
-                       f"({upstream_commit_date}) by {lag} days — a re-vendor is due")
+                       f"({upstream_commit_date}) by {lag} days — informational only")
         return {"status": "behind", "reasons": reasons}
     age = (today - _date(pin_date)).days
     reasons.append(f"pin {pin_date} ({age} days old); upstream {upstream_commit_date}; "
@@ -140,12 +140,10 @@ def report(inp, verdict):
         lines += ["", "Upstream is down, so a re-vendor cannot help. Run the wiki-delta loop "
                   "(`docs/wiki-evidence/harvest-method.md`, *When upstream is stale*) to bring "
                   "new items in through `src/wiki_supplement.py`."]
-    elif verdict["status"] == "behind" and verdict.get("retest"):
-        lines += ["", "A re-vendor was held, and upstream has moved on since. Re-test it with the "
-                  "held method (scratch build, junk names, lost `location_quest`, vocabulary gate) "
-                  "before adopting; record the result and update `_held_upstream` in `raw/SOURCE.json`."]
     elif verdict["status"] == "behind":
-        lines += ["", "Upstream is healthy and ahead: re-vendor per `raw/SOURCE.json` `_vendoring`."]
+        lines += ["", "Keep the current pin (#933). A newer upstream revision alone requires no action. "
+                  "Consider a re-vendor only in a separate review if a specific fallback or evidence need "
+                  "has been demonstrated."]
     return "\n".join(lines)
 
 
@@ -153,7 +151,7 @@ def sync_issue(repo, verdict, body):
     open_issues = _get(f"repos/{repo}/issues?state=open&labels={LABEL}&per_page=5")
     if verdict["status"] == "held":
         # A decision, not an alarm: close any open issue once, then stay silent. The
-        # next `behind` (a re-test due) opens a fresh one.
+        # next `behind` notice opens a fresh one.
         for iss in open_issues:
             _send("POST", f"repos/{repo}/issues/{iss['number']}/comments", {"body": "Held by decision.\n\n" + body})
             _send("PATCH", f"repos/{repo}/issues/{iss['number']}", {"state": "closed", "state_reason": "not_planned"})

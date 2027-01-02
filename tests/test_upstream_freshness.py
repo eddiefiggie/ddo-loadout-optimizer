@@ -75,7 +75,7 @@ def test_upstream_still_at_the_held_commit_reads_held():
 def test_upstreams_daily_bot_commit_does_not_undo_a_fresh_hold():
     # 2026-10-26: upstream's [auto-update] moved to 41da3c8 hours after the hold.
     v = F.assess("2026-10-13", "2026-10-26", HEALTHY, dt.date(2026, 10, 26), upstream_commit="41da3c8", held=HELD)
-    assert v["status"] == "held" and "re-test due in 5 days" in v["reasons"][0]
+    assert v["status"] == "held" and "freshness notices resume in 5 days" in v["reasons"][0]
 
 
 def test_past_the_held_commit_after_the_cooldown_asks_for_a_retest():
@@ -86,7 +86,9 @@ def test_past_the_held_commit_after_the_cooldown_asks_for_a_retest():
     inp = {"pin_commit": "c36b45e", "pin_date": "2026-10-13", "upstream_commit": "9abcdef",
            "upstream_commit_date": "2026-10-31", "updater_runs": HEALTHY}
     body = F.report(inp, v)
-    assert "Re-test" in body and "_held_upstream" in body and "re-vendor per" not in body
+    assert "informational" in v["reasons"][0] and "Keep the current pin" in body
+    assert "separate review" in body and "specific fallback or evidence need" in body
+    assert "scratch build" not in body and "re-test" not in body.lower()
 
 
 def test_broken_still_outranks_a_hold():
@@ -97,7 +99,7 @@ def test_broken_still_outranks_a_hold():
 
 def test_no_hold_recorded_reads_behind_as_before():
     v = F.assess("2026-10-13", "2026-10-25", HEALTHY, dt.date(2026, 10, 26), upstream_commit="0412da1", held=None)
-    assert v["status"] == "behind" and not v.get("retest") and "re-vendor is due" in v["reasons"][0]
+    assert v["status"] == "behind" and not v.get("retest") and "informational" in v["reasons"][0]
 
 
 def test_a_hold_never_hides_a_pin_that_is_not_lagging():
