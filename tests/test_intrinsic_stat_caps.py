@@ -19,6 +19,7 @@ checked and rejected, so the cheap wrong answer is one edit away.
 import json
 import os
 import sys
+from functools import cache
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -43,6 +44,24 @@ HARVESTED = {
     # 2026-09-01 (#661, #662)
     "Strikethrough", "Incorporeal", "Shield Bashing",
 }
+
+
+@cache
+def _metadata_snapshot():
+    # Three read-only checks use the same default build. Share only immutable
+    # text for the fields under test. Each check still reads its own evidence.
+    meta = build_dataset.build()["metadata"]
+    fields = {key: meta[key] for key in (
+        "rankable_affixes", "intrinsic_stat_caps", "intrinsic_stat_caps_refused",
+        "intrinsic_soft_caps",
+    )}
+    snapshot = json.dumps(fields)
+    assert json.loads(snapshot) == fields, "cap fixture lost data during serialization"
+    return snapshot
+
+
+def _built_metadata():
+    return json.loads(_metadata_snapshot())
 
 
 def _shard():
@@ -160,7 +179,7 @@ def test_the_shield_bash_refusal_is_not_vacuous():
     Its sibling `Incorporeal` is deliberately NOT asserted here: it is not rankable
     today, and its refusal is prospective by design. See that entry's note.
     """
-    rankable = set(build_dataset.build()["metadata"]["rankable_affixes"])
+    rankable = set(_built_metadata()["rankable_affixes"])
     assert "Shield Bashing" in rankable, (
         "Shield Bashing is no longer rankable, so its refusal now guards nothing reachable. "
         "Re-read the entry's note before deleting either the stat or this assertion.")
@@ -195,7 +214,7 @@ def test_the_shard_is_actually_populated():
 
 def test_the_build_emits_exactly_the_shard_caps():
     """The emitted metadata is the shard, not a subset or a stale copy."""
-    built = build_dataset.build()["metadata"]
+    built = _built_metadata()
     expected = {c["stat"]: c["cap"] for c in _shard()["caps"]}
     assert built["intrinsic_stat_caps"] == expected, (
         f"emitted {built['intrinsic_stat_caps']} but the shard says {expected}")
@@ -233,7 +252,7 @@ def test_both_soft_caps_carry_their_wiki_sentence_and_shape():
 
 
 def test_the_build_emits_exactly_the_shard_soft_caps():
-    built = build_dataset.build()["metadata"]
+    built = _built_metadata()
     expected = {e["stat"]: {"at": e["at"], "rate": e["rate"]} for e in _shard()["soft_caps"]}
     assert built["intrinsic_soft_caps"] == expected
     assert not (set(built["intrinsic_soft_caps"]) & set(built["intrinsic_stat_caps"])), (
