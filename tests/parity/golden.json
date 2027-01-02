@@ -1,6 +1,6 @@
 {
  "schema_note": "U8 forward golden guard — ratified post-overhaul accepted solves (perTarget, effective, chosen slot+variant). Regenerate with: node tests/parity/capture_golden.js",
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "dataset": "web/data/items.json (9232 items)",
  "fixture_count": 24,
  "solves": {
@@ -863,17 +863,17 @@
    "perTarget": {
     "Fire Absorption": 57,
     "Electric Absorption": 64,
-    "Wizardry": 871
+    "Wizardry": 1021
    },
    "effective": {
     "Fire Absorption": 57,
     "Electric Absorption": 64,
-    "Wizardry": 871
+    "Wizardry": 1021
    },
    "chosen": [
     {
      "slot": "Armor",
-     "variant": "Epic Docent of Grace"
+     "variant": "Brimstone Boulder Warden's Robe"
     },
     {
      "slot": "Belt",
@@ -882,6 +882,10 @@
     {
      "slot": "Boots",
      "variant": "Legendary Doctor Gustav's Rubber Boots"
+    },
+    {
+     "slot": "Bracers",
+     "variant": "War Wizard's Bracers"
     },
     {
      "slot": "Cloak",
@@ -901,7 +905,7 @@
     },
     {
      "slot": "Necklace",
-     "variant": "Hypnotic Pendant"
+     "variant": "War Wizard's Amulet"
     },
     {
      "slot": "Off Hand",
@@ -910,6 +914,10 @@
     {
      "slot": "Ring",
      "variant": "Celestial Topaz Ring"
+    },
+    {
+     "slot": "Ring",
+     "variant": "Legendary Neglected Wedding Ring"
     },
     {
      "slot": "Trinket",

@@ -718,6 +718,35 @@ def rankable_affixes(planner_records, untyped_allow=frozenset(), variants=None) 
     return sorted(names)
 
 
+def _expand_war_wizard_sp(variants, records):
+    # #1337: preserve the two Bool priorities. The authenticated tooltips
+    # give a stacking exception by name, without supplying a bonus type.
+    from src import wiki_literal_grants as literal
+
+    receipts = literal._rows(literal.RECEIPTS)
+    for name, slot, revision, marker, amount in (
+        ("War Wizard's Amulet", "Necklace", 690579, "Greater Elemental Spell Power", 100),
+        ("War Wizard's Bracers", "Bracers", 635768, "Elemental Spell Power", 50),
+    ):
+        hosts = [v for v in variants if v["source_item"] == name]
+        proof = receipts[name]
+        occurrence = proof["occurrences"][0]
+        tooltip = (f"{marker}{marker}: Harnessing a small amount of the power and potential of the raw "
+                   f"elements, this item gives you a +{amount} bonus to your maximum spell points. "
+                   f"This stacks with all other bonuses except {marker}.")
+        if (len(hosts) != 1 or records[name]["revid"] != revision or proof["revision"] != revision
+                or (occurrence["position"], occurrence["raw"], occurrence["printed"]) != (2, 0, marker)
+                or occurrence["tooltip"].replace("except  ", "except ") != tooltip):
+            raise ValueError(f"{name}: review maximum spell point source and stacking")
+        host = hosts[0]
+        grants = host["affixes"]
+        if ((host["variant_id"], host["ml"], host["slot"]) != (name, 20, slot)
+                or [(a["stat"], a["bonus_type"], a["value"]) for a in grants
+                    if a["stat"] in (marker, "Wizardry")] != [(marker, "Bool", 1)]):
+            raise ValueError(f"{name}: review maximum spell point host and grants")
+        grants.append(dict(stat="Wizardry", bonus_type=None, value=amount, unit="flat", stack_group=marker))
+
+
 def _expand_murderous_edge(variants, records):
     # #1332: the authenticated printed occurrence explicitly names Metalline.
     # A shared marker name on a different weapon is insufficient evidence.
@@ -1871,6 +1900,7 @@ def build() -> dict:
     fixed_power.correct_power(variants, harvest_meta_mod.load()["records"])
     null_sickle.bind_hands(variants, harvest_meta_mod.load()["records"])
     perfected_helm.separate_augmentation(variants, harvest_meta_mod.load()["records"])
+    _expand_war_wizard_sp(variants, harvest_meta_mod.load()["records"])
     _expand_murderous_edge(variants, harvest_meta_mod.load()["records"])
     _expand_legendary_mineral(variants, harvest_meta_mod.load()["records"])
     cold_of_night.apply_presence(variants, harvest_meta_mod.load()["records"])
@@ -3033,6 +3063,8 @@ def _native_affix(a: dict) -> dict:
     # The key check is generic on purpose: every expansion family stamps it.
     if spell_focus_mod.PROVENANCE_KEY in a:
         out[spell_focus_mod.PROVENANCE_KEY] = a[spell_focus_mod.PROVENANCE_KEY]
+    if "stack_group" in a:
+        out["stack_group"] = a["stack_group"]
     if "origin_stat" in a:
         out["origin_stat"] = a["origin_stat"]
     if a.get("legacy_clicky"):

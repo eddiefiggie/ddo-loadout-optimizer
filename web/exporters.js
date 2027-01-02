@@ -254,6 +254,7 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
     // share format printed the literal "null". Matches the label results.js uses,
     // so a shared loadout reads the same as the one on screen.
     const type = isBool ? "feature"
+      : p.bonusType == null && p.viaAffix ? "named bonus"
       : esc(p.bonusType == null || p.bonusType === "" ? "untyped" : p.bonusType);
     const val = isBool ? "✓" : "+" + esc(p.value);
     const slots = (p.slots && p.slots.length) ? ` via ${p.slots.map(esc).join(", ")}` : "";
