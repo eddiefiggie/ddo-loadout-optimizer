@@ -274,8 +274,13 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
             if ckey == COOKING:
                 entry["source"] = "DDO Wiki: Named item sets r739434, physical bonuses only"
                 entry["wiki_url"] = "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
-                entry["quarantined"] = {f"{n} Pieces": [q for q in quarantined if q["threshold"] == n]
-                                        for n in (3, 4)}
+                # Keep the comparison affix only in the catalog audit. Public
+                # diagnostics are text, never a second (unexpanded) stat object.
+                entry["quarantined"] = {
+                    f"{n} Pieces": [{"raw": q["raw"], "reason": q["reason"]}
+                                    for q in quarantined if q["threshold"] == n]
+                    for n in (3, 4)
+                }
                 entry["verification_note"] = (
                     "Only Imbue Dice and Melee and Ranged Power are scored. Spell bonuses are excluded. "
                     "The four-piece item tooltips say spell critical chance, but the set table says damage."
