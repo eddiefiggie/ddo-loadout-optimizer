@@ -1274,14 +1274,20 @@ def build() -> dict:
     # _set_catalog was loaded once above (before build_dino) and is reused here.
     _enriched_set_names = set()
     # Terminal Wiki category, cross-checked against the Legendary item tooltip.
-    cooking_members = {"Legendary " + item for item in (
+    heroic_cooking = {
         "Capelet of Cuisine", "Cook's Coat", "Feast of the Four Fighters Commemorative Cookbook",
-        "First Course Finder", "Fried Sword Fish", "Frozen Sword Fish", "Hat of the Head Chef", "Sword Fish")}
+        "First Course Finder", "Fried Sword Fish", "Frozen Sword Fish", "Hat of the Head Chef", "Sword Fish"}
+    cooking_members = {"Legendary " + item for item in heroic_cooking}
     vision_members = {"Mantle of the Worldshaper", "Voice of the Master", "Epic Voice of the Master"}
     for it in enriched_items:
         if it["name"] in vision_members and "DM's Vision" not in it["sets"]:
             it["sets"].append("DM's Vision")
             it["enhancements"].append("DM's Vision (set)")
+        if it["name"] in heroic_cooking:
+            if it["ml"] != 18 or any(label.lower() == "cooking by the book" for label in it["sets"]):
+                raise ValueError(f"Review heroic Cooking membership on {it['name']}")
+            it["sets"].append(set_catalog_mod.COOKING)
+            it["enhancements"].append(set_catalog_mod.COOKING + " (set)")
         if it["name"] in cooking_members and "Legendary Cooking by the Book" not in it["sets"]:
             it["sets"].append("Legendary Cooking by the Book")
             it["enhancements"].append("Legendary Cooking by the Book (set)")

@@ -26,6 +26,28 @@ Armaments of the Archons remains held for percentage AC and Sheltering verificat
 
 ## Ordinary membership and Winter Armor Class
 
-The [Legendary Cooking category](https://ddowiki.com/page/Category:Legendary_Cooking_By_the_Book_set_items) contains eight members. The [Legendary Cook's Coat tooltip](https://ddowiki.com/page/Item:Legendary_Cook%27s_Coat) confirms three pieces grant Artifact +25 to each spell power, +6% critical chance and +3 Imbue Dice. Four grant +15 Artifact Melee and Ranged Power and +15% Legendary spell critical damage. Both Sword Fish variants that previously carried Fried & Frozen Frenzy keep that membership. The heroic [coat](https://ddowiki.com/page/Item:Cook%27s_Coat) says critical chance at four pieces, while the named-sets aggregate says critical damage. Heroic remains held.
+The [Legendary Cooking category](https://ddowiki.com/page/Category:Legendary_Cooking_By_the_Book_set_items) contains eight members. The [Legendary Cook's Coat tooltip](https://ddowiki.com/page/Item:Legendary_Cook%27s_Coat) confirms three pieces grant Artifact +25 to each spell power, +6% critical chance and +3 Imbue Dice. Four grant +15 Artifact Melee and Ranged Power and +15% Legendary spell critical damage. Both Sword Fish variants that previously carried Fried & Frozen Frenzy keep that membership. The heroic [coat](https://ddowiki.com/page/Item:Cook%27s_Coat) says critical chance at four pieces, while the named-sets aggregate says critical damage. The heroic spell conflict remains held. See the partial physical correction below.
 
 The [Sphere of Souls Winter tooltip](https://ddowiki.com/page/Item:Sphere_of_Souls) states a 15% Artifact AC bonus at seven pieces. The effect now scores against the percentage AC priority, separate from flat AC. The same correction applies when the Sphere supplies the seventh piece. Other sets retain their current AC treatment pending verification.
+
+## Heroic physical bonuses (#1279, January 2, 2027)
+
+The retained [heroic category r569985](https://ddowiki.com/index.php?title=Category:Cooking_By_the_Book_set_items&oldid=569985)
+lists eight ML18 members. The two First Course Finder intake records yield one published bow.
+Fried Sword Fish and Frozen Sword Fish also keep Fried & Frozen Frenzy.
+The original Cooking By the Book presence marker remains a separate saved key.
+
+The [named set table](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434)
+and [direct item observations](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1279#issuecomment-7539327398)
+support the heroic physical subset. Three pieces grant +1 Artifact Imbue Dice.
+Four add +5 Artifact Melee Power and +5 Artifact Ranged Power.
+The retained table pairs the heroic and Legendary amounts as 1/3 and 5/15 respectively.
+The parser admits only the heroic physical clauses from the existing ordinary definition.
+
+Third-tier spell bonuses are outside this physical correction. At four pieces,
+[Sword Fish r635150](https://ddowiki.com/index.php?title=Item:Sword_Fish&oldid=635150),
+[Cook's Coat r629125](https://ddowiki.com/index.php?title=Item:Cook%27s_Coat&oldid=629125)
+and [Hat of the Head Chef r631375](https://ddowiki.com/index.php?title=Item:Hat_of_the_Head_Chef&oldid=631375)
+say spell critical chance, while the table says damage. Both interpretations remain excluded.
+This partial correction leaves the ordinary definition on the comparison roster and earns no
+additional full-definition or fixed-affix source credit.

@@ -117,6 +117,38 @@ def _slice_dice_verified_tiers(name, tiers):
                    "reason": SLICE_DICE_QUARANTINE}]
 
 
+# #1279 — the heroic member list and physical subset only. Keep the raw
+# definition for comparison. Do not count it as a complete Wiki definition.
+COOKING = "Cooking by the Book"
+
+
+def _cooking_physical_tiers(tiers):
+    # Named item sets r739434 and item receipts in #1279. A later change
+    # must be reviewed before any additional clause reaches the parser.
+    expected = [
+        (3, [("Universal Spell Power", "Artifact", "20"), ("Universal Spell Lore", "Artifact", "2"),
+             ("Imbue Dice", "Artifact", "1")]),
+        (4, [("Melee Power", "Artifact", "5"), ("Ranged Power", "Artifact", "5"),
+             ("Spell Critical Damage", "Legendary", "5")]),
+    ]
+    if [(t["threshold"], [(a["name"], a["type"], a["value"]) for a in t["affixes"]])
+            for t in tiers] != expected:
+        raise ValueError("Recheck heroic Cooking by the Book tiers against the Wiki")
+    kept = copy.deepcopy(tiers)
+    held = []
+    for tier in kept:
+        physical = []
+        for a in tier["affixes"]:
+            if a["name"] in ("Imbue Dice", "Melee Power", "Ranged Power"):
+                physical.append(a)
+            else:
+                reason = ("Spell bonuses outside the physical subset" if tier["threshold"] == 3
+                          else "Wiki item tooltips say critical chance, named set table says damage")
+                held.append({"threshold": tier["threshold"], "affix": a, "raw": a["name"], "reason": reason})
+        tier["affixes"] = physical
+    return kept, held
+
+
 def _clause(affix: dict):
     """Render one catalog affix `{name,type,value}` to a value-first `piece_bonuses`
     clause, or return `(None, reason)` when it must be flagged (strict — never mint).
@@ -226,6 +258,8 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
         quarantined = []
         if ckey in SLICE_DICE_PAIRS:
             tiers, quarantined = _slice_dice_verified_tiers(ckey, tiers)
+        elif ckey == COOKING:
+            tiers, quarantined = _cooking_physical_tiers(tiers)
         piece_bonuses, flagged = _synthesize(tiers)
         flagged.extend(quarantined)
         entry = None
@@ -237,6 +271,20 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
                 "piece_bonuses": piece_bonuses,
                 "wiki_url": WIKI_URL,
             }
+            if ckey == COOKING:
+                entry["source"] = "DDO Wiki: Named item sets r739434, physical bonuses only"
+                entry["wiki_url"] = "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+                # Keep the comparison affix only in the catalog audit. Public
+                # diagnostics are text, never a second (unexpanded) stat object.
+                entry["quarantined"] = {
+                    f"{n} Pieces": [{"raw": q["raw"], "reason": q["reason"]}
+                                    for q in quarantined if q["threshold"] == n]
+                    for n in (3, 4)
+                }
+                entry["verification_note"] = (
+                    "Only Imbue Dice and Melee and Ranged Power are scored. Spell bonuses are excluded. "
+                    "The four-piece item tooltips say spell critical chance, but the set table says damage."
+                )
             if ckey in SLICE_DICE_PAIRS:
                 members = list(SLICE_DICE_PAIRS[ckey])
                 entry["required_items"] = members
